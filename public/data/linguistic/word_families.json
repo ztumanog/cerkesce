@@ -40118,7 +40118,7 @@
       "L-WIKT-KBD-36254"
     ],
     "productivity": {
-      "totalLexemes": 3,
+      "totalLexemes": 6,
       "corpusFrequency": 60
     },
     "rootForm": "shchy",
@@ -44930,7 +44930,10 @@
       "corpusFrequency": 679
     },
     "_source": "lexemes-sync-2026",
-    "rootForm": "guer"
+    "rootForm": "guer",
+    "rootIds": [
+      "R-GUER"
+    ]
   },
   {
     "id": "WF-GUENYH",
