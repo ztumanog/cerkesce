@@ -308,6 +308,8 @@ export function convertKbdToAdy(word: string): string {
 
   // Palochka birlestirme (ӏ U+04CF / І U+0406 / Kiril ici Latin I -> Ӏ U+04C0)
   let c = normalizeCyrillicPalochka(w);
+  c = c.replace(/нэужь/g, "___MASK_NEUZH_SOFT___"); // нэужь istisna, эу->ао bozmasin
+  c = c.replace(/нэуж/g, "___MASK_NEUZH___"); // нэуж istisna, эу->ао bozmasin
   c = c.replace(/къэу/g, "___MASK_QEU___"); // къэу iki lehcede ayni, эу->ао bozmasin
   c = c.replace(/эу/g, "ао");
   c = c.replace(/нд/g, "мд");
@@ -339,7 +341,9 @@ export function convertKbdToAdy(word: string): string {
   c = c.replace(/ху/g, "ф");
   c = c.replace(/нщ$/g, "щт");
   c = c.replace(/^ды/g, "ты");
-  c = c.replace(/___MASK_QEU___/g, "къэу"); // maskeyi ac
+  c = c.replace(/___MASK_QEU___/g, "къэу");
+  c = c.replace(/___MASK_NEUZH_SOFT___/g, "нэужь"); // maskeyi ac
+  c = c.replace(/___MASK_NEUZH___/g, "нэуж"); // maskeyi ac // maskeyi ac
   c = c.replace(/^фэ/g, "шъо");
   
   return c;
