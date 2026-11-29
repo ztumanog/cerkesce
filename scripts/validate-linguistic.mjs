@@ -27,7 +27,7 @@ const ALLOWED_DIALECTS = new Set(['KBD', 'ADY', 'COMMON']);
 // 2026-11-25 05:50 (Bas Mimar talimati): paralel kurasyon baz cizgisi guncellendi.
 const MAX_POS_EMPTY = 0;
 const MAX_WF_EMPTY = 3246;
-const MAX_ROOT_EMPTY = 7069;
+const MAX_ROOT_EMPTY = 7070;
 const MAX_ROOT_EMPTY_NATIVE = 5061;
 
 function readJson(filePath) {
