@@ -163,3 +163,110 @@ describe("AUDIT-01: bulk route yan etkileri yalnizca basarili kayitlar icin", ()
     expect(auditEntry.diff[0].newValue).toBe("yeni ceviri");
   });
 });
+
+describe("bulk route kompakt JSON, rootId ve meaning senkronu", () => {
+  beforeEach(() => {
+    vi.restoreAllMocks();
+  });
+
+  it("lexemes.json'i tek satir kompakt JSON yazar", async () => {
+    installFsMocks();
+    const { status } = await callRoute({
+      updates: [{ id: "L-OK", patch: { translations: { tr: "yeni" } } }],
+    });
+
+    expect(status).toBe(200);
+    expect(writes[LEX_PATH]).toBeDefined();
+    expect(writes[LEX_PATH].includes("\n")).toBe(false);
+  });
+
+  it("rootIds yamalandiginda rootId alanini da esitler ve bosaltinca temizler", async () => {
+    installFsMocks();
+    const { status: st1 } = await callRoute({
+      updates: [{ id: "L-OK", patch: { rootIds: ["R-2", "R-1"] } }],
+      confirmStructural: true,
+    });
+    expect(st1).toBe(200);
+    const written1 = JSON.parse(writes[LEX_PATH]);
+    const rec1 = written1.find((x: any) => x.id === "L-OK");
+    expect(rec1.rootIds).toEqual(["R-2", "R-1"]);
+    expect(rec1.rootId).toBe("R-2");
+
+    vi.restoreAllMocks();
+    installFsMocks();
+    const { status: st2 } = await callRoute({
+      updates: [{ id: "L-OK", patch: { rootIds: [] } }],
+      confirmStructural: true,
+    });
+    expect(st2).toBe(200);
+    const written2 = JSON.parse(writes[LEX_PATH]);
+    const rec2 = written2.find((x: any) => x.id === "L-OK");
+    expect(rec2.rootIds).toEqual([]);
+    expect(rec2.rootId).toBe("");
+  });
+
+  it("translations.tr degisince eslesen meaning'i gunceller, bagimsiz meaning'i korur", async () => {
+    writes = {};
+    const customLexemes = [
+      {
+        id: "L-MATCH-TR",
+        form: "a",
+        conceptId: "C1",
+        translations: { tr: "eski" },
+        meaning: "eski",
+        literalMeaning: "",
+      },
+      {
+        id: "L-MATCH-LIT",
+        form: "b",
+        conceptId: "C1",
+        translations: { tr: "hukumet" },
+        meaning: "government",
+        literalMeaning: "government",
+      },
+      {
+        id: "L-CUSTOM",
+        form: "c",
+        conceptId: "C1",
+        translations: { tr: "eski" },
+        meaning: "ozel anlam",
+        literalMeaning: "",
+      },
+    ];
+    const files: Record<string, string> = {
+      [LEX_PATH]: JSON.stringify(customLexemes),
+      [FAM_PATH]: JSON.stringify([]),
+      [ROOTS_PATH]: JSON.stringify([]),
+    };
+    const realRead = fs.readFileSync.bind(fs);
+    const realExists = fs.existsSync.bind(fs);
+    vi.spyOn(fs, "readFileSync").mockImplementation(((p: any, ...rest: any[]) => {
+      const key = String(p);
+      if (key in files) return files[key];
+      return realRead(p, ...rest);
+    }) as any);
+    vi.spyOn(fs, "writeFileSync").mockImplementation(((p: any, content: any) => {
+      writes[String(p)] = String(content);
+    }) as any);
+    vi.spyOn(fs, "appendFileSync").mockImplementation(((p: any, content: any) => {
+      const key = String(p);
+      writes[key] = (writes[key] || "") + String(content);
+    }) as any);
+    vi.spyOn(fs, "copyFileSync").mockImplementation((() => {}) as any);
+    vi.spyOn(fs, "existsSync").mockImplementation(((p: any) => String(p) in files || realExists(p)) as any);
+
+    const { status } = await callRoute({
+      updates: [
+        { id: "L-MATCH-TR", patch: { translations: { tr: "yeni1" } } },
+        { id: "L-MATCH-LIT", patch: { translations: { tr: "yeni2" } } },
+        { id: "L-CUSTOM", patch: { translations: { tr: "yeni3" } } },
+      ],
+    });
+
+    expect(status).toBe(200);
+    const written = JSON.parse(writes[LEX_PATH]);
+    expect(written.find((x: any) => x.id === "L-MATCH-TR").meaning).toBe("yeni1");
+    expect(written.find((x: any) => x.id === "L-MATCH-LIT").meaning).toBe("yeni2");
+    expect(written.find((x: any) => x.id === "L-CUSTOM").meaning).toBe("ozel anlam");
+  });
+});

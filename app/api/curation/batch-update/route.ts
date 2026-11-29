@@ -51,7 +51,7 @@ export async function POST(req: Request) {
     });
 
     const finalData = isArray ? newList : { ...lexemes, lexemes: newList };
-    fs.writeFileSync(filePath, JSON.stringify(finalData, null, 2), 'utf-8');
+    fs.writeFileSync(filePath, JSON.stringify(finalData), 'utf-8');
 
     // ADR-GOV-016 Seçenek C: veri değişti — governance raporları arka planda yenilenir
     scheduleReportRefresh();

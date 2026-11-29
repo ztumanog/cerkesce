@@ -160,7 +160,7 @@ const reason = body.reason.trim();
     fs.writeFileSync(backupPath, raw, { flag: 'wx' });
 
     rows[index] = after;
-    const output = JSON.stringify(rows, null, 2) + '\n';
+    const output = JSON.stringify(rows);
     temp = file + '.' + token + '.tmp';
     const fd = fs.openSync(temp, 'wx');
     try {

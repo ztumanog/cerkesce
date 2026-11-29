@@ -74,6 +74,9 @@ export async function POST(req: Request) {
           before[k] = (rec as any)[k];
         }
       }
+      const prevTr = s((rec as any)?.translations?.tr ?? (rec as any)?.tr);
+      const prevMeaning = s((rec as any)?.meaning);
+      const prevLit = s((rec as any)?.literalMeaning);
       for (const [k, v] of Object.entries(patch)) {
         if (k === "translations" && v && typeof v === "object") {
           (rec as Record<string, unknown>).translations = {
@@ -88,8 +91,21 @@ export async function POST(req: Request) {
             ...curDv,
             ...(v as Record<string, unknown>),
           };
+        } else if (k === "rootIds" && Array.isArray(v)) {
+          const cleanRoots = v.map((r: unknown) => s(r).trim()).filter(Boolean);
+          (rec as any).rootIds = cleanRoots;
+          (rec as any).rootId = cleanRoots[0] ?? "";
         }
         else if (k === "tr" && typeof v === "string") { (rec as Record<string, unknown>).translations = { ...(((rec as Record<string, unknown>).translations as Record<string, unknown>) || {}), tr: v }; } else (rec as any)[k] = v;
+      }
+      if (
+        patchTr !== undefined &&
+        patchTr.trim() &&
+        !patchKeys.has("meaning") &&
+        Object.prototype.hasOwnProperty.call(rec, "meaning") &&
+        (!prevMeaning || prevMeaning === prevTr || (prevLit !== "" && prevMeaning === prevLit))
+      ) {
+        (rec as any).meaning = patchTr;
       }
       // AUDIT-02: degisim sonrasi diff hesapla - yalnizca gercekten degisen alanlar.
       const auditDiff: AuditDiffEntry[] = [];
@@ -220,7 +236,7 @@ export async function POST(req: Request) {
     const bak = LEX_PATH + ".bak-" + stamp;
     fs.copyFileSync(LEX_PATH, bak);
     const out = Array.isArray(data) ? list : { ...(data as any), lexemes: list };
-    fs.writeFileSync(LEX_PATH, JSON.stringify(out, null, 2), "utf-8");
+    fs.writeFileSync(LEX_PATH, JSON.stringify(out), "utf-8");
     try {
       appendAudit(auditEntries);
     } catch {

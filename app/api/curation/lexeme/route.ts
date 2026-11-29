@@ -64,14 +64,33 @@ export async function PATCH(req: Request) {
     }
 
     // 3) GÜNCELLE — lexeme
-    if (tr !== undefined) lex.list[idx].tr = tr;
-    if (lit !== undefined) lex.list[idx].literalMeaning = lit;
-    if (newWF !== undefined) lex.list[idx].wordFamilyId = newWF;
-    if (newConcept !== undefined) lex.list[idx].conceptId = newConcept;
-    if (newRootIds !== undefined) lex.list[idx].rootIds = newRootIds;
+    const rec = lex.list[idx];
+    const prevTr = str(rec.translations?.tr ?? rec.tr);
+    const prevMeaning = str(rec.meaning);
+    const prevLit = str(rec.literalMeaning);
+    if (tr !== undefined) {
+      rec.tr = tr;
+      if (rec.translations && typeof rec.translations === "object" && !Array.isArray(rec.translations)) {
+        rec.translations.tr = tr;
+      }
+      if (
+        tr.trim() &&
+        Object.prototype.hasOwnProperty.call(rec, "meaning") &&
+        (!prevMeaning || prevMeaning === prevTr || (prevLit !== "" && prevMeaning === prevLit))
+      ) {
+        rec.meaning = tr;
+      }
+    }
+    if (lit !== undefined) rec.literalMeaning = lit;
+    if (newWF !== undefined) rec.wordFamilyId = newWF;
+    if (newConcept !== undefined) rec.conceptId = newConcept;
+    if (newRootIds !== undefined) {
+      rec.rootIds = newRootIds;
+      rec.rootId = newRootIds[0] ?? "";
+    }
 
     const outLex = lex.key ? { ...(lex.data as any), [lex.key]: lex.list } : lex.list;
-    fs.writeFileSync(LEXEMES_PATH, JSON.stringify(outLex, null, 2), "utf-8");
+    fs.writeFileSync(LEXEMES_PATH, JSON.stringify(outLex), "utf-8");
 
     // 4) SENKRON — roots.json: olmayan kökü yarat, var olana dokunma
     if (newRootIds !== undefined && roots) {
