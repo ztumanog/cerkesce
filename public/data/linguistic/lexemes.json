@@ -52222,7 +52222,7 @@
       "tr": "sonra, ardından",
       "ar": "بَعْد، فيما بعد"
     },
-    "subConceptId": "COMPARISON",
+    "subConceptId": null,
     "taxonomyFamily": "Karşılaştırma",
     "rootForm": "нэ",
     "examples": [
@@ -52243,7 +52243,7 @@
       "L-CORPUS-00042"
     ],
     "concept": "COMPARISON",
-    "conceptId": "COMPARISON",
+    "conceptId": "AFTER",
     "pos": "adp",
     "senses": [
       {
@@ -52251,6 +52251,12 @@
         "en": "after sth",
         "ru": "после чего-л",
         "ar": "بَعْد، فيما بعد"
+      },
+      {
+        "tr": "-dıktan sonra",
+        "en": "after that",
+        "ru": "после того, как",
+        "ar": ""
       }
     ]
   },
@@ -56528,7 +56534,7 @@
     "isLemma": true,
     "translations": {
       "ru": "звук",
-      "tr": "büyük; buyuk",
+      "tr": "ses",
       "ar": "الصوت، الحس",
       "en": "noise; sound; voice; vote"
     },
@@ -56546,7 +56552,7 @@
     "ipa": "/mɑ:qʹ/",
     "root": "шэ",
     "etymologyType": "native",
-    "meaning": "büyük; buyuk",
+    "meaning": "ses",
     "rootId": "R-SHE2",
     "dialect": "ADY",
     "legacyIds": [
@@ -68984,14 +68990,14 @@
     "ipa": "/'gʷǝfʹɐ/",
     "ipaSource": "root-derived",
     "translations": {
-      "tr": "بَيْن، بَيْن شيئين اثنين",
+      "tr": "ara, aralık, arasında",
       "ar": "بَيْن، بَيْن شيئين اثنين",
       "en": "among; between; ara; mesafe",
       "ru": "между; промежуток; пространство; среди"
     },
     "root": "гу",
     "etymologyType": "loanword",
-    "meaning": "بَيْن، بَيْن شيئين اثنين",
+    "meaning": "ara, aralık, arasında",
     "dialect": "ADY",
     "dialectNote": "Ady kaynakli",
     "wordFamilyId": "WF-GU",
@@ -90382,13 +90388,13 @@
     "translations": {
       "en": "adult, grown-up",
       "ru": "взрослый",
-      "tr": "büyük; buyuk",
+      "tr": "yetişkin, ergin, baliğ",
       "ar": "بالغ"
     },
     "audioUrl": "https://upload.wikimedia.org/wikipedia/commons/5/53/%D0%91035%D0%B1%D0%B0%D0%BB%D0%B8%D0%B3%D1%8A.ogg",
     "root": "Ӏэ",
     "etymologyType": "native",
-    "meaning": "büyük; buyuk",
+    "meaning": "yetişkin, ergin, baliğ",
     "oldFamily": "WF-1E",
     "wordFamilyId": "WF-BALIGH",
     "rootId": "R-1E",
@@ -104620,14 +104626,14 @@
     "rootForm": "нэ",
     "ipa": "/wɐn/",
     "translations": {
-      "tr": "بَعْد، فيما بعد",
+      "tr": "sonra, ardından",
       "ar": "بَعْد، فيما بعد",
       "en": "than (in comparative structures)",
       "ru": "нэуж. гущыӀэлъ. после"
     },
     "root": "нэ",
     "etymologyType": "native",
-    "meaning": "بَعْد، فيما بعد",
+    "meaning": "sonra, ardından",
     "dialect": "ADY",
     "dialectNote": "Ady kaynakli",
     "WF": "WF-NE-DIGER",
@@ -107387,14 +107393,14 @@
     "ipa": "/'gʷǝfʹɐ/",
     "ipaSource": "root-derived",
     "translations": {
-      "tr": "فكرة، رأي",
+      "tr": "düşünce, fikir",
       "ar": "فكرة، رأي",
       "en": "thought; us; akil; mefhum",
       "ru": "умный, рассудительный, смышлёный"
     },
     "root": "гу",
     "etymologyType": "native",
-    "meaning": "فكرة، رأي",
+    "meaning": "düşünce, fikir",
     "dialect": "ADY",
     "dialectNote": "Ady kaynakli",
     "rootId": "R-GU",
@@ -137579,14 +137585,14 @@
     "ipaSource": "root-derived",
     "ipa": "/nɐpɐntʂɐ/",
     "translations": {
-      "tr": "عار، شنار (صفة)، جالب العار",
+      "tr": "utanmaz, yüzsüz, kepaze",
       "ar": "عار، شنار (صفة)، جالب العار",
       "en": "impudent; insolent; shameless; kepaze",
       "ru": "двуличный; безобразный; подлый; хам"
     },
     "root": "нэ",
     "etymologyType": "native",
-    "meaning": "عار، شنار (صفة)، جالب العار",
+    "meaning": "utanmaz, yüzsüz, kepaze",
     "dialect": "ADY",
     "dialectNote": "Ady kaynakli",
     "rootId": "R-NE",
@@ -141287,13 +141293,13 @@
     "translations": {
       "en": "noise, racket, uproar, ruckus, scandal, scene",
       "ru": "шум, гам, скандал",
-      "tr": "büyük; buyuk",
+      "tr": "gürültü, patırtı, şamata, skandal",
       "ar": "ضجيج، صخب، فوضى، فضيحة"
     },
     "literalMeaningSource": "translations.ru->tr (orta)",
     "root": "шы",
     "etymologyType": "native",
-    "meaning": "büyük; buyuk",
+    "meaning": "gürültü, patırtı, şamata, skandal",
     "rootId": "R-SHY",
     "dialect": "COMMON",
     "legacyIds": [
@@ -191628,14 +191634,14 @@
     "ipa": "/'gʷǝfʹɐ/",
     "ipaSource": "root-derived",
     "translations": {
-      "tr": "إضافة، ثانوي، ملحق، نائب، مساعد، وزير",
+      "tr": "ek, ikincil, yardımcı, yan",
       "ar": "إضافة، ثانوي، ملحق، نائب، مساعد، وزير",
       "en": "additional; minor; secondary; subordinate",
       "ru": "побочный; уч; мэхьэнэ гуадз побочное значение"
     },
     "root": "гу",
     "etymologyType": "native",
-    "meaning": "إضافة، ثانوي، ملحق، نائب، مساعد، وزير",
+    "meaning": "ek, ikincil, yardımcı, yan",
     "dialect": "ADY",
     "dialectNote": "Ady kaynakli",
     "rootId": "R-GU",
@@ -213991,13 +213997,13 @@
     "ipaSource": "root-derived",
     "translations": {
       "ru": "ХЬАЛЭ-БАЛЫКЪ, -къыр / хьалэ-балыкъ. 1. Суматоха, переполох, неразбериха. Зэрыгъэзехь. Бгъэу чэткъуртэм къеуагъэм, чэтмэ хьалэ-балыкъ къахигъэтэджагъ. 2. Дрязги, волнение, шум. Зэрэшх, зэщыхьэ, зэхэ",
-      "tr": "büyük; buyuk",
+      "tr": "kargaşa, telaş, velvele, şamata",
       "en": "olay; acele; vak'a; velvele",
       "ar": "جلبة، هرج ومرج، ضجة، فوضى"
     },
     "root": "шы",
     "etymologyType": "native",
-    "meaning": "büyük; buyuk",
+    "meaning": "kargaşa, telaş, velvele, şamata",
     "rootId": "R-SHY",
     "dialect": "ADY",
     "legacyIds": [
@@ -225138,14 +225144,14 @@
     "ipaSource": "root-derived",
     "ipa": "/nɐqoqoʁʷ/",
     "translations": {
-      "tr": "منافس",
+      "tr": "rakip",
       "ar": "منافس",
       "en": "rival; rakip",
       "ru": "конкурент; соперник; гъух; нэкъокъогъу"
     },
     "root": "нэ",
     "etymologyType": "native",
-    "meaning": "منافس",
+    "meaning": "rakip",
     "dialect": "ADY",
     "dialectNote": "Ady kaynakli",
     "kesisen": "KOK_DISI",
@@ -225891,14 +225897,14 @@
     },
     "ipa": "/ʁɐgʷǝb'ʑǝn/",
     "translations": {
-      "tr": "يُغضب",
+      "tr": "kızdırmak, öfkelendirmek",
       "ar": "يُغضب",
       "en": "enrage; infuriate; sinirlendirmek; kizdirmak",
       "ru": "взбесить; возмутить; разозлить; рассердить"
     },
     "root": "гу",
     "etymologyType": "native",
-    "meaning": "يُغضب",
+    "meaning": "kızdırmak, öfkelendirmek",
     "dialect": "ADY",
     "dialectNote": "Ady kaynakli",
     "wordFamilyId": "WF-GU",
@@ -226156,12 +226162,12 @@
     "ipa": "/kʷo-ħaw/",
     "translations": {
       "ru": "шум, шумиха ◊ куо-хьау къэӀэтын (шӀын) поднять шум (шумиху)",
-      "tr": "büyük; buyuk",
+      "tr": "gürültü, yaygara, şamata",
       "en": "yaygara",
       "ar": "ضجة، صخب، جلبة"
     },
     "etymologyType": "native",
-    "meaning": "büyük; buyuk",
+    "meaning": "gürültü, yaygara, şamata",
     "rootId": "R-KUU",
     "dialect": "ADY",
     "legacyIds": [
@@ -244345,7 +244351,7 @@
     "form": "ГЪУАН",
     "partOfSpeech": "propn",
     "translations": {
-      "tr": "Çatal",
+      "tr": "delik, oyuk, yarık",
       "ar": "ثقب، فتحة",
       "en": "delik; kovmak; gedik; kovuk",
       "ru": "отверстие; нора; щель; цыгъор гъуанэм ихьэжьыгъ"
@@ -244357,7 +244363,7 @@
     "literalMeaning": "DELİK; нора, щель",
     "literalMeaningSource": "translations.tr (yuksek)",
     "etymologyType": "proper_noun",
-    "meaning": "Çatal",
+    "meaning": "delik, oyuk, yarık",
     "wordFamilyId": "WF-GHU",
     "rootId": "R-GHWALH",
     "root": "гъу",
@@ -265492,7 +265498,7 @@
     "rootForm": "гугъэ",
     "ipa": "/'gʷǝʁɐ/",
     "translations": {
-      "tr": "مؤلم، مفجع، محزن جداً، تراجيديا",
+      "tr": "trajedi, yürek parçalayıcı, acıklı",
       "ar": "مؤلم، مفجع، محزن جداً، تراجيديا",
       "en": "harrowing; heartbreaking; heartrending; tragical",
       "ru": "трагедия; трагичный"
@@ -265503,7 +265509,7 @@
       "Гъатхэм гугъэ къуетри нысэми гугъэ куэд ирапх",
       "гугъехь шэчын."
     ],
-    "meaning": "مؤلم، مفجع، محزن جداً، تراجيديا",
+    "meaning": "trajedi, yürek parçalayıcı, acıklı",
     "dialect": "ADY",
     "dialectNote": "Ady kaynakli",
     "wordFamilyId": "WF-GUGH",
@@ -265536,7 +265542,7 @@
     "translations": {
       "en": "lay; lie down; yatmak; to lie down",
       "ru": "гъуэлъын: лечь, прилечь куда-л., улечься где-л.",
-      "tr": "يستلقي، يضطجع، يرقد",
+      "tr": "yatmak, uzanmak",
       "ar": "يستلقي، يضطجع، يرقد"
     },
     "rootIds": [
@@ -265552,7 +265558,7 @@
     "ipa": "/ʁʷɐ'ɬǝn/",
     "root": "гу",
     "etymologyType": "native",
-    "meaning": "يستلقي، يضطجع، يرقد",
+    "meaning": "yatmak, uzanmak",
     "dialect": "ADY",
     "dialectNote": "Ady kaynakli",
     "wordFamilyId": "WF-BORROWING",
@@ -296803,14 +296809,14 @@
     "translations": {
       "en": "noise, racket, din, hubbub",
       "ru": "шум",
-      "tr": "büyük; buyuk",
+      "tr": "gürültü, patırtı, şamata",
       "ar": "مزعج"
     },
     "literalMeaningSource": "translations.ru->tr (orta)",
     "root": "Ӏэ",
     "wordFamilyId": "WF-NOISE",
     "etymologyType": "native",
-    "meaning": "büyük; buyuk",
+    "meaning": "gürültü, patırtı, şamata",
     "dialect": "KBD",
     "rootId": "R-1E",
     "legacyIds": [
@@ -309868,14 +309874,14 @@
     "rootForm": "нэ",
     "ipa": "/nɐptʹs/",
     "translations": {
-      "tr": "مزيف، كاذب، مغشوش/ غير أصلي",
+      "tr": "sahte, yalan, uydurma",
       "ar": "مزيف، كاذب، مغشوش/ غير أصلي",
       "en": "fallacious; false; lie; untrue",
       "ru": "вывеска; нэпцӀы; утка; ложный"
     },
     "root": "нэ",
     "etymologyType": "loanword",
-    "meaning": "مزيف، كاذب، مغشوش/ غير أصلي",
+    "meaning": "sahte, yalan, uydurma",
     "dialect": "ADY",
     "dialectNote": "Ady kaynakli",
     "kesisen": "KOK_DISI",
@@ -325270,13 +325276,13 @@
     "translations": {
       "en": "explain; suggest; etkilemek; anlatmak",
       "ru": "гурыгъэӀуэн: объяснить, растолковать что-л. кому-л.",
-      "tr": "يُفَّهِم، يشرح له، يُقَّرب من إدراكه، يفسر لـ",
+      "tr": "anlatmak, açıklamak, kavratmak",
       "ar": "يُفَّهِم، يشرح له، يُقَّرب من إدراكه، يفسر لـ"
     },
     "audioUrl": "https://upload.wikimedia.org/wikipedia/commons/8/85/%D0%93%D1%83394%D0%B3%D1%83%D1%80%D1%8B%D0%B3%D1%8A%D1%8D%D3%8F%D1%83%D1%8D%D0%BD.ogg",
     "root": "гу",
     "etymologyType": "native",
-    "meaning": "يُفَّهِم، يشرح له، يُقَّرب من إدراكه، يفسر لـ",
+    "meaning": "anlatmak, açıklamak, kavratmak",
     "dialect": "ADY",
     "dialectNote": "Ady kaynakli",
     "literalMeaning": "kavratmak, anlatmak",
@@ -332234,14 +332240,14 @@
     "ipa": "/gʷǝɕʹɐ/",
     "ipaSource": "root-derived",
     "translations": {
-      "tr": "كلمة محدثة، تعبير حديث",
+      "tr": "yeni sözcük, neolojizm",
       "ar": "كلمة محدثة، تعبير حديث",
       "en": "call out to sb, hail sb, summon sb",
       "ru": "кӀэх; гущыӀакӀ; гущыӀакӀэ; уч. неологизм"
     },
     "root": "гу",
     "etymologyType": "native",
-    "meaning": "كلمة محدثة، تعبير حديث",
+    "meaning": "yeni sözcük, neolojizm",
     "dialect": "ADY",
     "dialectNote": "Ady kaynakli",
     "literalMeaning": "konuşma biçimi",
@@ -364192,7 +364198,7 @@
     "isLemma": true,
     "translations": {
       "ru": "переполох, шум, скандал, суматоха ◊ хьэлэбалыкъы хэфэн натолкнуться на что-л",
-      "tr": "büyük; buyuk",
+      "tr": "kargaşa, gürültü, telaş, patırtı",
       "en": "to make something up commotion",
       "ar": "ضجّة، جلبة، فوضى، شغب"
     },
@@ -364213,7 +364219,7 @@
     "ipa": "/'ħɐɮɐ/",
     "root": "лъэ",
     "etymologyType": "native",
-    "meaning": "büyük; buyuk",
+    "meaning": "kargaşa, gürültü, telaş, patırtı",
     "rootId": "R-LHE",
     "dialect": "ADY",
     "concept": "DISORDER",
@@ -399751,14 +399757,14 @@
     "ipaSource": "root-derived",
     "ipa": "/nɐʃχɐiʁ/",
     "translations": {
-      "tr": "كآبة، كَمَد، حزن/ تشاؤم",
+      "tr": "hüzün, keder, üzüntü",
       "ar": "كآبة، كَمَد، حزن/ تشاؤم",
       "en": "hem; keder; elem; gam",
       "ru": "печаль; грусть; нэшхъэигъ."
     },
     "root": "нэ",
     "etymologyType": "native",
-    "meaning": "كآبة، كَمَد، حزن/ تشاؤم",
+    "meaning": "hüzün, keder, üzüntü",
     "dialect": "ADY",
     "dialectNote": "Ady kaynakli",
     "WF": "WF-NE-EXPRESSION",
@@ -401426,7 +401432,7 @@
     "translations": {
       "en": "find; bulmak; bulgulamak",
       "ru": "гъуэтын: найти, отыскать кого-что-л.",
-      "tr": "يعثر على، يجد/ يُرزق بمولود",
+      "tr": "bulmak",
       "ar": "يعثر على، يجد/ يُرزق بمولود"
     },
     "rootIds": [
@@ -401442,7 +401448,7 @@
     "ipa": "/ʁʷɐ'tǝn/",
     "root": "гу",
     "etymologyType": "native",
-    "meaning": "يعثر على، يجد/ يُرزق بمولود",
+    "meaning": "bulmak",
     "dialect": "ADY",
     "dialectNote": "Ady kaynakli",
     "wordFamilyId": "WF-BORROWING",
@@ -401493,14 +401499,14 @@
     "ipa": "/'gʷǝfʹɐ/",
     "ipaSource": "root-derived",
     "translations": {
-      "tr": "اهتمام، حماس، غيرة، تركيز",
+      "tr": "gayret, özen, heves, adanmışlık",
       "ar": "اهتمام، حماس، غيرة، تركيز",
       "en": "diligence, zeal, dedication, perseverance",
       "ru": "усердие, старание, рвение, энтузиазм"
     },
     "root": "гу",
     "etymologyType": "native",
-    "meaning": "اهتمام، حماس، غيرة، تركيز",
+    "meaning": "gayret, özen, heves, adanmışlık",
     "dialect": "ADY",
     "dialectNote": "Ady kaynakli",
     "literalMeaning": "kendini adama, adanmışlık",
@@ -426271,7 +426277,7 @@
     "translations": {
       "ru": "посторонний шум в ушах.",
       "en": "buzzing, humming, droning sound",
-      "tr": "büyük; buyuk",
+      "tr": "uğultu, vızıltı, kulak çınlaması",
       "ar": "طنين، أزيز، دندنة"
     },
     "rootIds": [
@@ -426284,7 +426290,7 @@
     },
     "audioUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a4/%D0%92106%D0%B2%D1%83.ogg",
     "etymologyType": "native",
-    "meaning": "büyük; buyuk",
+    "meaning": "uğultu, vızıltı, kulak çınlaması",
     "wordFamilyId": "WF-VU",
     "rootId": "R-VU",
     "root": "ву",
@@ -450733,14 +450739,14 @@
     "ipaSource": "root-derived",
     "ipa": "/nɐpɐtex/",
     "translations": {
-      "tr": "مسيء، جالب العار/ مهين، مشين",
+      "tr": "rezil, yüz kızartıcı, onursuz",
       "ar": "مسيء، جالب العار/ مهين، مشين",
       "en": "rezil; namussuz; rezi̇l",
       "ru": "пошлый; бесчестный; пошляк; хых"
     },
     "root": "нэ",
     "etymologyType": "native",
-    "meaning": "مسيء، جالب العار/ مهين، مشين",
+    "meaning": "rezil, yüz kızartıcı, onursuz",
     "dialect": "ADY",
     "dialectNote": "Ady kaynakli",
     "WF": "WF-NE-EXPRESSION",
@@ -451792,12 +451798,12 @@
     "translations": {
       "ar": "غضبان، زعلان",
       "ru": "сердитый, надутый цӀыф губжыгъ сердитый человек",
-      "tr": "غضبان، زعلان",
+      "tr": "kızgın, öfkeli",
       "en": "state of grief, sorrow"
     },
     "root": "гу",
     "etymologyType": "native",
-    "meaning": "غضبان، زعلان",
+    "meaning": "kızgın, öfkeli",
     "dialect": "ADY",
     "dialectNote": "Ady kaynakli",
     "literalMeaning": "öfkeli, kızgın",
@@ -484654,12 +484660,12 @@
     "translations": {
       "en": "noise, din, hubbub (human)",
       "ru": "шум, гам, гомон (людской)",
-      "tr": "büyük; buyuk",
+      "tr": "uğultu, kalabalık gürültüsü, şamata",
       "ar": "ضوضاء، صخب، لغط الناس"
     },
     "audioUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d7/%D0%92065%D0%B2%D1%8D%D1%80%D0%B6%D1%8C%D1%8D%D1%80.ogg",
     "etymologyType": "native",
-    "meaning": "büyük; buyuk",
+    "meaning": "uğultu, kalabalık gürültüsü, şamata",
     "wordFamilyId": "WF-VER",
     "rootId": "R-VER",
     "root": "вэр",
@@ -495701,11 +495707,11 @@
     "translations": {
       "en": "fill some space with loud sounds or noise",
       "ru": "наполнить громкими звуками (какое-л. пространство), распространить шум",
-      "tr": "büyük; buyuk",
+      "tr": "gürültüye boğmak, yüksek sesle doldurmak",
       "ar": "ملأ المكان ضجيجاً وأصواتاً مدوّية"
     },
     "etymologyType": "native",
-    "meaning": "büyük; buyuk",
+    "meaning": "gürültüye boğmak, yüksek sesle doldurmak",
     "rootId": "R-DYM",
     "partOfSpeech": "verb",
     "root": "дым",
@@ -502150,12 +502156,12 @@
     "translations": {
       "en": "noise, gossip, rumour",
       "ru": "шум, толки, молва",
-      "tr": "büyük; buyuk",
+      "tr": "gürültü, söylenti, dedikodu",
       "ar": "ضوضاء، لغط، شائعات"
     },
     "root": "пщэд",
     "etymologyType": "native",
-    "meaning": "büyük; buyuk",
+    "meaning": "gürültü, söylenti, dedikodu",
     "rootId": "R-DAUSHCH",
     "dialect": "KBD",
     "concept": "MORNING",
@@ -555480,12 +555486,12 @@
     "translations": {
       "en": "screams, cries, shouts, yells, hollers; noise, din",
       "ru": "гам, шум",
-      "tr": "büyük; buyuk",
+      "tr": "çığlık, bağrışma, gürültü",
       "ar": "صياح وضجيج، صراخ وصخب"
     },
     "root": "гу",
     "etymologyType": "native",
-    "meaning": "büyük; buyuk",
+    "meaning": "çığlık, bağrışma, gürültü",
     "dialect": "KBD",
     "dialectNote": "Kbd kaynakli",
     "wordFamilyId": "WF-GU",
@@ -689570,14 +689576,14 @@
     "ipa": "/'gʷǝfʹɐ/",
     "ipaSource": "root-derived",
     "translations": {
-      "tr": "صحيح/ غير مدقوق أو مجروش (للحبوب عادة)",
+      "tr": "dövülmemiş, bütün (tahıl/darı)",
       "ar": "صحيح/ غير مدقوق أو مجروش (للحبوب عادة)",
       "en": "unground millet; whole millet",
       "ru": "мыгу; мыгу."
     },
     "root": "гу",
     "etymologyType": "native",
-    "meaning": "صحيح/ غير مدقوق أو مجروش (للحبوب عادة)",
+    "meaning": "dövülmemiş, bütün (tahıl/darı)",
     "dialect": "KBD",
     "dialectNote": "Kbd kaynakli",
     "pos_status": "PENDING",
@@ -838163,7 +838169,7 @@
     "partOfSpeech": "noun",
     "translations": {
       "ru": "шум",
-      "tr": "büyük; buyuk",
+      "tr": "gürültü, bağrışma",
       "en": "shout, noise",
       "ar": "ضجيج، صياح، جلبة"
     },
@@ -838183,7 +838189,7 @@
     "wordFamilyId": "WF-UVY",
     "etymologyType": "native",
     "conceptNorm": "ШУМ",
-    "meaning": "büyük; buyuk",
+    "meaning": "gürültü, bağrışma",
     "rootId": "R-V",
     "dialect": "KBD",
     "legacyIds": [
@@ -924275,7 +924281,7 @@
     "partOfSpeech": "noun",
     "translations": {
       "ru": "шум",
-      "tr": "büyük; buyuk",
+      "tr": "gürültü, patırtı, şamata",
       "en": "raise scandal noise. end the scandal",
       "ar": "ضجيج / جلبة / صخب"
     },
@@ -924295,7 +924301,7 @@
     "wordFamilyId": "WF-MAQH",
     "etymologyType": "native",
     "conceptNorm": "ШУМ",
-    "meaning": "büyük; buyuk",
+    "meaning": "gürültü, patırtı, şamata",
     "rootId": "R-1E",
     "root": "кӀакъ",
     "rootForm": "кӀакъ",
@@ -1190407,7 +1190413,7 @@
     "partOfSpeech": "noun",
     "translations": {
       "ru": "проявление щедрости",
-      "tr": "كرم، سخاء، جود",
+      "tr": "cömertlik, eli açıklık",
       "ar": "كرم، سخاء، جود",
       "en": "show/display of generosity"
     },
@@ -1190420,7 +1190426,7 @@
     "wordFamilyId": "WF-GU",
     "etymologyType": "native",
     "conceptNorm": "ACTION_VERB",
-    "meaning": "كرم، سخاء، جود",
+    "meaning": "cömertlik, eli açıklık",
     "dialect": "KBD",
     "dialectNote": "Kbd kaynakli",
     "literalMeaning": "Gruptan ayrılma",
@@ -1253437,7 +1253443,7 @@
     "partOfSpeech": "noun",
     "translations": {
       "ru": "гвалт; шум",
-      "tr": "büyük; buyuk",
+      "tr": "gürültü, şamata, yaygara",
       "en": "noise, din",
       "ar": "ضجيج / صخب / جلبة"
     },
@@ -1253454,7 +1253460,7 @@
     ],
     "etymologyType": "native",
     "conceptNorm": "ГВАЛТ",
-    "meaning": "büyük; buyuk",
+    "meaning": "gürültü, şamata, yaygara",
     "wordFamilyId": "WF-V",
     "rootId": "R-V",
     "root": "в",
@@ -1326388,7 +1326394,7 @@
   {
     "form": "гукъэбзагъ",
     "translations": {
-      "tr": "صفاء القلب، نقاء السريرة",
+      "tr": "içtenlik, samimiyet, kalp temizliği",
       "ru": "искренность, чистосердечность",
       "ar": "صفاء القلب، نقاء السريرة",
       "en": "samimiyet"
@@ -1326401,7 +1326407,7 @@
     "wordFamilyId": "WF-GU",
     "etymologyType": "native",
     "id": "L-AUTO-01720",
-    "meaning": "صفاء القلب، نقاء السريرة",
+    "meaning": "içtenlik, samimiyet, kalp temizliği",
     "dialect": "ADY",
     "dialectNote": "Ady kaynakli",
     "status": "SYNTHETIC",
