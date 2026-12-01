@@ -3043,7 +3043,9 @@
       "L-BLANK",
       "L-KBD-00418",
       "L-VERIFIED-00272",
-      "L-WIKT-KBD-28048"
+      "L-WIKT-KBD-28048",
+      "L-HAKUNOV-PLANT-113",
+      "L-HAKUNOV-PLANT-115"
     ],
     "productivity": {
       "totalLexemes": 10,
@@ -3056,8 +3058,12 @@
       "PLANT_KINGDOM",
       "STRENGTH"
     ],
-    "rootForm": "блан",
-    "rootId": "R-BLAGH"
+    "rootForm": "бланэ",
+    "rootId": "R-BLANE",
+    "rootIds": [
+      "R-BLAGH",
+      "R-BLANE"
+    ]
   },
   {
     "id": "WF-BLE",
@@ -9525,7 +9531,31 @@
       "L-APAZHEV-P3-057",
       "L-APAZHEV-P3-058",
       "L-APAZHEV-P3-059",
-      "L-APAZHEV-G9-17"
+      "L-APAZHEV-G9-17",
+      "L-WIKT-KBD-31495",
+      "L-WIKT-KBD-31496",
+      "L-WIKT-KBD-31711",
+      "L-WIKT-KBD-33403",
+      "L-WIKT-KBD-33404",
+      "L-WIKT-KBD-33589",
+      "L-WIKT-KBD-34058",
+      "L-WIKT-KBD-34476",
+      "L-WIKT-KBD-35657",
+      "L-WIKT-KBD-35658",
+      "L-WIKT-KBD-35660",
+      "L-WIKT-KBD-35774",
+      "L-WIKT-KBD-35946",
+      "L-WIKT-KBD-35947",
+      "L-ABAZE-P5-001",
+      "L-ABAZE-P5-008",
+      "L-ZEGUKHA",
+      "L-ZEGUKHAUE",
+      "L-ZEGUKHE",
+      "L-KAGUPSYSA",
+      "L-KYGUKHA",
+      "L-TEGUPSYSYKHYN",
+      "L-UZEGUPSYSYF",
+      "L-KBDNEW-41018"
     ],
     "productivity": {
       "totalLexemes": 654,
@@ -17371,7 +17401,18 @@
       "L-WIKT-KBD-29156",
       "L-WIKT-KBD-29478",
       "L-YAGHEMASHCH-E",
-      "L-ZYMASHCH-ERE"
+      "L-ZYMASHCH-ERE",
+      "L-AUTO-01382",
+      "L-WIKT-KBD-28549",
+      "L-WIKT-KBD-31177",
+      "L-WIKT-KBD-32519",
+      "L-WIKT-KBD-34475",
+      "L-WIKT-KBD-34854",
+      "L-WIKT-KBD-36094",
+      "L-ABAZE-P4-009",
+      "L-ABAZE-P4-016",
+      "L-MESHCH1EN",
+      "L-YAGEMESHCH1A"
     ],
     "productivity": {
       "totalLexemes": 8,
@@ -27694,7 +27735,8 @@
   {
     "id": "WF-SHCHTE",
     "rootIds": [
-      "R-SHCHT"
+      "R-SHCHT",
+      "R-SHCHTE"
     ],
     "conceptIds": [
       "STEEL"
@@ -27703,14 +27745,22 @@
     "notes": "Otomatik onarıldı (lexemes.json referansı)",
     "_source": "word_families.json",
     "lexemeIds": [
-      "L-VERIFIED-02412"
+      "L-VERIFIED-02412",
+      "L-SHCHTEGHUAF-E",
+      "L-KEEGHESHCHTEGHUAF-E",
+      "L-KEESHCHTEGHUAF-E",
+      "L-KEEGHESHCHTEGHUEY",
+      "L-KEESHCHTEGHUEY",
+      "L-UZGASHCHTE",
+      "L-SHCHTEPK1",
+      "L-KHEKHYGUE-37556"
     ],
     "productivity": {
       "totalLexemes": 1,
       "corpusFrequency": 5
     },
     "rootForm": "щтэ",
-    "rootId": null
+    "rootId": "R-SHCHTE"
   },
   {
     "id": "WF-SHE",
@@ -29617,7 +29667,9 @@
       "L-SHTEN-ADY",
       "L-SHTE",
       "L-SHTENYR",
-      "L-SHTA"
+      "L-SHTA",
+      "L-MAKYSHCHTE",
+      "L-GURYSHCHTE"
     ],
     "productivity": {
       "totalLexemes": 3,
@@ -32303,7 +32355,37 @@
       "L-K-ERYT-YSHEN",
       "L-KEYDET-YSHEZHYN",
       "L-ZEXEGHET-YSHEN",
-      "L-AUTO-00759"
+      "L-AUTO-00759",
+      "L-ET-YSEXYNYGHE",
+      "L-YAGHET-YSA",
+      "L-WIKT-KBD-29756",
+      "L-WIKT-KBD-30577",
+      "L-WIKT-KBD-31217",
+      "L-WIKT-KBD-31417",
+      "L-WIKT-KBD-31538",
+      "L-WIKT-KBD-31539",
+      "L-WIKT-KBD-31783",
+      "L-WIKT-KBD-33231",
+      "L-WIKT-KBD-33291",
+      "L-WIKT-KBD-33953",
+      "L-WIKT-KBD-33994",
+      "L-WIKT-KBD-34001",
+      "L-WIKT-KBD-34072",
+      "L-WIKT-KBD-34140",
+      "L-WIKT-KBD-34285",
+      "L-WIKT-KBD-34356",
+      "L-WIKT-KBD-35257",
+      "L-WIKT-KBD-35714",
+      "L-WIKT-KBD-36017",
+      "L-WIKT-KBD-36018",
+      "L-WIKT-KBD-36120",
+      "L-WIKT-KBD-36288",
+      "L-WIKT-KBD-36401",
+      "L-WIKT-KBD-36873",
+      "L-WIKT-KBD-37134",
+      "L-PKHET1YSYP1E",
+      "L-T1YSA",
+      "L-YAMGET1YSA"
     ],
     "productivity": {
       "totalLexemes": 29,
@@ -32313,7 +32395,8 @@
       "R-H",
       "R-P1E",
       "R-TYSH",
-      "R-ZHE"
+      "R-ZHE",
+      "R-T1YS"
     ],
     "conceptIds": [
       "ACTION",
@@ -32338,7 +32421,7 @@
       "WHO"
     ],
     "rootForm": "тӀыс",
-    "rootId": "R-P1E"
+    "rootId": "R-T1YS"
   },
   {
     "id": "WF-UA",
@@ -34101,7 +34184,11 @@
       "L-VAK-UE",
       "L-VAKEE",
       "L-VAKEENZHEY",
-      "L-VAKUEE"
+      "L-VAKUEE",
+      "L-LHASHCHHEVAKEE",
+      "L-LHEYVAKEE",
+      "L-VAKEELHEPS",
+      "L-KHEKHYGUE-37666"
     ],
     "productivity": {
       "totalLexemes": 8,
@@ -34112,8 +34199,12 @@
       "GIYIM",
       "THREAD"
     ],
-    "rootForm": "вакъ",
-    "rootId": "R-V"
+    "rootForm": "вакъэ",
+    "rootId": "R-VAKE",
+    "rootIds": [
+      "R-V",
+      "R-VAKE"
+    ]
   },
   {
     "id": "WF-VEN",
@@ -59440,7 +59531,8 @@
       "L-PESHCH1EUV",
       "L-PESHCH-EGHUVEN",
       "L-PESHCH-EUVEN",
-      "L-PESHCH-EUVENYGHE"
+      "L-PESHCH-EUVENYGHE",
+      "L-ZEDEGUEUVEN"
     ],
     "notes": "BARIKAT ailesi (ув).",
     "productivity": {
@@ -98752,7 +98844,14 @@
       "L-P1ASHCH1EL1U",
       "L-P1ASHCH1EL1YGE",
       "L-WIKT-KBD-29278",
-      "L-WIKT-KBD-29279"
+      "L-WIKT-KBD-29279",
+      "L-WIKT-KBD-28648",
+      "L-WIKT-KBD-33283",
+      "L-WIKT-KBD-34865",
+      "L-WIKT-KBD-35819",
+      "L-WIKT-KBD-36545",
+      "L-WIKT-KBD-36546",
+      "L-KBDNEW-40971"
     ],
     "productivity": {
       "lexemeCount": 1,
@@ -169845,7 +169944,10 @@
       "L-WIKT-KBD-28479",
       "L-WIKT-KBD-28480",
       "L-WIKT-KBD-31151",
-      "L-WIKT-KBD-36218"
+      "L-WIKT-KBD-36218",
+      "L-WIKT-KBD-34667",
+      "L-WIKT-KBD-35321",
+      "L-WIKT-KBD-35322"
     ]
   },
   {
@@ -171835,5 +171937,149 @@
     "lexemeIds": [
       "L-APAZHEV-G3-09"
     ]
+  },
+  {
+    "id": "WF-PSHAKHUE",
+    "_source": "notebooklm-curation-2026",
+    "lexemeIds": [
+      "L-PSHAKHUEPLH",
+      "L-PSHEKHUASHCHHE",
+      "L-WIKT-KBD-32710",
+      "L-WIKT-KBD-33038",
+      "L-WIKT-KBD-33433",
+      "L-WIKT-KBD-33434",
+      "L-WIKT-KBD-34800",
+      "L-WIKT-KBD-35255",
+      "L-WIKT-KBD-35256",
+      "L-WIKT-KBD-35572",
+      "L-WIKT-KBD-37166",
+      "L-PSHEKHUALE",
+      "L-PSHEKHUALEN",
+      "L-PSHAKHUEMYVE",
+      "L-PSHAKHUEKHUMYVE",
+      "L-KBDNEW-40961"
+    ],
+    "productivity": {
+      "totalLexemes": 16,
+      "corpusFrequency": 0
+    },
+    "rootIds": [
+      "R-PSHAKHUE"
+    ],
+    "conceptIds": [
+      "BECOME_MIXED",
+      "BLUE",
+      "CALCAREOUS_SANDSTONE",
+      "CARRY",
+      "CLOUD",
+      "DISAPPEAR_QUICKLY",
+      "HIDE",
+      "INVISIBLY_PENETRATE_INSIDE",
+      "JOY",
+      "RED",
+      "SANDSTONE",
+      "STEAL",
+      "STEALTHILY",
+      "TO_BECOME_SOIL_WITH_A_HIGH_SAND"
+    ],
+    "rootForm": "пшахъуэ",
+    "rootId": "R-PSHAKHUE"
+  },
+  {
+    "id": "WF-UXUENSHCH1",
+    "_source": "notebooklm-curation-2026",
+    "lexemeIds": [
+      "L-XEUXUENSHCH-EN",
+      "L-UXUENSHCH-YN",
+      "L-UXUENSHCH-A",
+      "L-WIKT-KBD-32598",
+      "L-WIKT-KBD-34819",
+      "L-WIKT-KBD-36881"
+    ],
+    "productivity": {
+      "totalLexemes": 6,
+      "corpusFrequency": 0
+    },
+    "rootIds": [
+      "R-UXUENSHCH1"
+    ],
+    "conceptIds": [
+      "BUILDING",
+      "CAUSATIVE_FOR",
+      "FLOUR",
+      "MOVE",
+      "SIFTING"
+    ],
+    "rootForm": "ухуэнщӀ",
+    "rootId": "R-UXUENSHCH1"
+  },
+  {
+    "id": "WF-P1EZHEZH",
+    "_source": "notebooklm-curation-2026",
+    "lexemeIds": [
+      "L-ZYGHEP-EZHEZHEN",
+      "L-WIKT-KBD-31206",
+      "L-WIKT-KBD-31406",
+      "L-WIKT-KBD-32810",
+      "L-WIKT-KBD-35862"
+    ],
+    "productivity": {
+      "totalLexemes": 5,
+      "corpusFrequency": 0
+    },
+    "rootIds": [
+      "R-P1EZHEZH"
+    ],
+    "conceptIds": [
+      "DIG_IN",
+      "MOVE"
+    ],
+    "rootForm": "пӀэжьэжь",
+    "rootId": "R-P1EZHEZH"
+  },
+  {
+    "id": "WF-UTK1EREPTS",
+    "_source": "notebooklm-curation-2026",
+    "lexemeIds": [
+      "L-UTK-EREPSHCH",
+      "L-WIKT-KBD-31099",
+      "L-WIKT-KBD-32437",
+      "L-WIKT-KBD-35886"
+    ],
+    "productivity": {
+      "totalLexemes": 4,
+      "corpusFrequency": 0
+    },
+    "rootIds": [
+      "R-UTK1EREPTS"
+    ],
+    "conceptIds": [
+      "CAUSATIVE_FOR",
+      "COVERED_IN_BLISTERS",
+      "PIMPLE"
+    ],
+    "rootForm": "уткӀэрэпщ",
+    "rootId": "R-UTK1EREPTS"
+  },
+  {
+    "id": "WF-SHCHABZ",
+    "_source": "notebooklm-curation-2026",
+    "lexemeIds": [
+      "L-SHCHABZ",
+      "L-SHABZIY"
+    ],
+    "productivity": {
+      "totalLexemes": 2,
+      "corpusFrequency": 3
+    },
+    "rootIds": [
+      "R-SHCHABZ"
+    ],
+    "conceptIds": [
+      "ARROWHEAD",
+      "BOW"
+    ],
+    "rootForm": "щабз",
+    "rootId": "R-SHCHABZ"
   }
 ]
