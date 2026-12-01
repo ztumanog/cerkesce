@@ -1,6 +1,6 @@
 # Guncel Test Baseline
 
-**Tarih:** 2026-11-24
+**Tarih:** 2026-12-01
 **Durum:** KANONIK (SSOT)
 
 ---
@@ -9,21 +9,21 @@
 
 | Olcut | Deger |
 |---|---|
-| Ana Test Files | 193 |
-| Ana Tests | 1080 |
-| Ana PASS | 1079 (1 harici veri başarısızlığı — bkz. not) |
+| Ana Test Files | 195 |
+| Ana Tests | 1102 |
+| Ana PASS | 1102 |
 | Cert Test Files | 22 |
 | Cert Tests | 92 |
 | Cert PASS | 92 |
+| Toplam PASS | 1194 / 1194 |
 | FAIL | 0 |
 
-**Komut:** `npm test` + `npm run test:cert`
-**Tarih:** 2026-11-25 03:19 (ana) / 03:19 (cert)
+**Komutlar:** `npm test` + `npm run test:cert` + `npm run validate:data` (`15/15 PASS`)
+**Tarih:** 2026-12-01 15:19 (ana: `1102/1102`, cert: `92/92`)
 
-> **Not (2026-11-25 03:19):** `valueObjects.test.ts` içindeki "40841 kayıt"
-> doğrulaması, paralel kürasyon oturumunun lexemes.json'a eklediği 40842. kayıt
-> nedeniyle başarısız — kod regresyonu değil, sabit sayı gömülü kırılgan test.
-> Kürasyon oturumu kapanınca güncellenmeli.
+> **Not (2026-12-01):** Veri sertleştirme (`41.899` lexeme, `3.683` root, `7.192` word family),
+> ADR-GOV-016 v1-v3 yönetişim testleri ve `/sozluk/alfabe` sesletim rehberi testleri dahil
+> ana ve sertifika testlerinin tamamı sıfır hata ile geçmektedir.
 
 ---
 
@@ -63,9 +63,10 @@
 | **2026-11-25 (3. paket)** | **1099 (+93 cert)** | **−4 ana** | B1 başlangıcı: kök dialect.ts tip dökümü + DialectRule alt-zinciri silindi (kural depoları: 2×IDialectRuleRepository, DialectRuleRepository, DialectRule + self-contained test — hiçbiri gerçek kodu test etmiyordu). İzlenmeyen yetim kopya Dialect.ts diskten temizlendi. Alt-zincir B (Variant/DialectResolver/Bridge) incelemede |
 | **2026-11-25 (MULTILINGUAL-RETIRE-001)** | **1072 (+92 cert)** | **−27 ana / −1 cert** | MultilingualExplorer alt sistemi tam emeklilik: 10 kod dosyası (~380 satır) + 11 test dosyası (28 test). Üretim tüketicisi sıfırdı; canlı servis kapsamı kaybı yok (GraphTraversal/Assembler/ConceptId/DTO testleri bağımsız duruyor). Dialect.ts ve DialectTypes.ts KORU kararı. Kod referansı ripgrep ile sıfır doğrulandı, tsc+build PASS |
 | **2026-11-26 (Gunun-Kelimesi-001)** | **1080 (+92 cert)** | **+8 ana** | Günün Kelimesi yeniden yapılandırıldı: build-time havuz (SSOT senses.examples + Abaze İbrahim, 292 KB), örnekli aday önceliklendirme, çevirili iki katmanlı örnek gösterimi; GK-001..008 testleri |
+| **2026-11-27 .. 2026-12-01 (ADR-GOV-016, Alfabe Rehberi & Kürasyon)** | **1102 (+92 cert)** | **+22 ana** | ADR-GOV-016 v1–v3 (`reportGovernance.test.ts`, `/admin/ceviri-denetimi`), `dialectConverter` (`щ/ш`, Palochka, Latin koruması), kompakt `lexemes.json` kürasyon yazım testleri (`bulk-route.test.ts`, `valueObjects.test.ts`), Çerkes Alfabeleri ve Sesletim Rehberi (`/sozluk/alfabe`, `AlphabetGuide.test.ts`) ve `41.899` kayıt veri/çeviri temizliği (`validate:data` 15/15 PASS) |
 
-> **Not (2026-11-25):** Ana suit `npm test` (vitest run), sertifika suiti `npm run test:cert`
-> (vitest.cert.config.ts) ayrı çalışır. Toplam = 1103 + 95 = 1198.
+> **Not (2026-12-01):** Ana suit `npm test` (vitest run), sertifika suiti `npm run test:cert`
+> (vitest.cert.config.ts) ayrı çalışır. Toplam = 1102 + 92 = 1194 PASS.
 
 ---
 

@@ -30,6 +30,16 @@ Kasim 2026'dan itibaren gelisme MVP modeliyle yurutuluyor (asagiya bakin).
 **İlke (KARAR-14):** Yeni özellikler mevcut MVP-1 akışına eklenir; yeni paralel sistem kurulmaz.
 **Kürasyon yazma yeri:** doğrudan `lexemes.json` (KARAR-16, 2026-11-14).
 
+## Son Tamamlanan Teslimatlar ve Güncel Yol Haritası (2026-12-01)
+
+| Alan | Durum | Özet |
+|---|---|---|
+| **ADR-GOV-016 v1–v3 Yönetişim Merkezi** | TAMAMLANDI | Sağlık, kök, kavram, çeviri, POS ve lehçe denetimleri + `/admin/ceviri-denetimi` arayüzü |
+| **Çerkes Alfabeleri ve Sesletim Rehberi (`/sozluk/alfabe`)** | TAMAMLANDI | Batı/Doğu Kiril, Evrensel Latin, 2015 Türkiye Çerkes Alfabesi ve IPA sesletim tablosu (`AlphabetGuide.test.ts`) |
+| **Veri Sertleştirme ve Çeviri Temizliği** | TAMAMLANDI | `41.899` lexeme için ölü kök/WF referansı, Kiril/Arapça/RU Latin/TR-EN sızıntıları ve boş temel alanlar sıfırlandı (`validate:data` 15/15 PASS) |
+| **Süregelen Kürasyon & Boşluk Kapatma** | AKTİF | Kalan `AR boş` (`8.185`), `WF boş` (`3.246`) ve `rootId boş` (`7.070`, native `5.042`) kapsamlarının hedefli kapatılması |
+| **Devreye Hazır Test Tabanı** | DOĞRULANDI | Ana `1102/1102` + Cert `92/92` PASS (`CURRENT_TEST_BASELINE.md`) |
+
 ## Ayri Arastirma Hatti (Faz Değil)
 
 | Ad | Durum |

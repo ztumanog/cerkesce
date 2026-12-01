@@ -3,7 +3,7 @@
 ## Faz Özeti (Tek Gerçek)
 
 > Bu tablo, PHASES.md ve ROADMAP.md ile birebir uyumludur.
-> Son güncelleme: 2026-11-23
+> Son güncelleme: 2026-12-01
 
 | Faz | Ad | Durum |
 |-----|-----|-------|
@@ -152,8 +152,25 @@ analytics/services/* grubu arşiv adayı (KARAR-14).
 **İlke (KARAR-14):** Yeni özellikler mevcut MVP-1 akışına eklenir; yeni paralel sistem kurulmaz.
 **Kürasyon yazma yeri:** doğrudan `lexemes.json` (KARAR-16, 2026-11-14).
 **SSOT ConceptId migration:** TAMAMLANDI (2026-11-13).
-**Güncel test:** Ana 1006/1006 + Cert 102/102 PASS (2026-11-23)
+**Güncel test:** Ana 1102/1102 + Cert 92/92 PASS (Toplam 1194/1194, 2026-12-01)
 — kanonik kaynak: CURRENT_TEST_BASELINE.md
+
+---
+
+## Veri Kalitesi, Yönetişim (ADR-GOV-016) ve UI Durumu (2026-12-01)
+
+| Ölçüt / Bileşen | Güncel Değer / Durum |
+|---|---|
+| **Veri Büyüklüğü (`validate:data`)** | `41.899` lexeme · `3.683` kök · `7.192` word family (`15/15 PASS`, `0` mükerrer ID, `0` kırık kök/WF ref) |
+| **Lehçe Dağılımı** | `KBD`: `30.929` · `COMMON`: `7.440` · `ADY`: `3.530` (`0` geçersiz dialect; Apazhev işaretli: `518`) |
+| **POS Dağılımı** | `noun`: `19.516`, `verb`: `16.005`, `adj`: `2.661`, `adv`: `1.742`, `phrase`: `876`, `propn`: `441`, `interj`: `233`, `num`: `120`, `part`: `91`, `pron`: `71`, `prefix`: `41`, `adp`: `39`, `symbol`: `32`, `conj`: `31` (`0` boş/çakışma) |
+| **Çeviri Temizliği (ADR-GOV-016)** | `TR/EN Kiril: 0` · `TR/EN Arapça: 0` · `RU Latin: 0` · `TR/EN/RU boş: 0` · `conceptId boş: 0` |
+| **`TR == EN` & İngilizce Taraması** | `TR == EN: 96` (yalnızca geçerli uluslararası ortak sözcük/özel adlar) · `TR İngilizce A: 4` (tümü Türkçe `Kur'an`/`not`/`an` yanlış pozitifleri) · `TR İngilizce B: 0` |
+| **Kürasyon & Zenginleştirme** | *Çerkes Alfabeleri (2015)* (`51` yeni `ADY` madde), `L-GHEY` anlam düzeltmesi, `families`/`roots`/`word_families`/`derivation.rootIds` ölü referans temizliği, `Synonyms Batch 21–32`, `Apasev Batch 1–4`, `Wiktionary IPA 590` & `AR` |
+| **Yeni UI / Yönetişim Teslimatları** | `/sozluk/alfabe` (Çerkes Alfabeleri ve Sesletim Rehberi), `/admin/ceviri-denetimi` ve `ADR-GOV-016 v1–v3` panelleri, `GununKelimesi` birleşik havuzu |
+| **Açık Veri Alanları (Bilinen Kapsam)** | `AR boş: 8.185` · `WF boş: 3.246` · `rootId boş (ham): 7.070` (native boş: `5.042`) |
+
+> Detaylı oturum ve temizlik özeti: `docs/governance/reports/PROJE_DURUM_VE_TEMIZLIK_OZETI_2026-12-01.md`
 
 
 
