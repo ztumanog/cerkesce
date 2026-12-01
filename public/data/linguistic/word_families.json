@@ -4161,7 +4161,8 @@
       "L-WIKT-KBD-35915",
       "L-WIKT-KBD-35942",
       "L-WIKT-KBD-36838",
-      "L-WIKT-KBD-36909"
+      "L-WIKT-KBD-36909",
+      "L-BZHELEMYZH"
     ],
     "productivity": {
       "totalLexemes": 32,
@@ -9624,7 +9625,14 @@
       "L-KYGUKHA",
       "L-TEGUPSYSYKHYN",
       "L-UZEGUPSYSYF",
-      "L-KBDNEW-41018"
+      "L-KBDNEW-41018",
+      "L-GUPEGU",
+      "L-GUNAG",
+      "L-GUNEGU",
+      "L-GUKH",
+      "L-DAMEGU",
+      "L-GUAK1UASHCH1E",
+      "L-GUAK1UESHCH1"
     ],
     "productivity": {
       "totalLexemes": 654,
@@ -13877,7 +13885,8 @@
       "L-APAZHEV-XAB-01",
       "L-APAZHEV-XAB-11",
       "L-APAZHEV-XAB-17",
-      "L-APAZHEV-XAB-38"
+      "L-APAZHEV-XAB-38",
+      "L-KHYT1UALE"
     ],
     "productivity": {
       "totalLexemes": 484,
@@ -15012,7 +15021,8 @@
       "L-ZEMYK1UEN",
       "L-ZYSHCH1YZH",
       "L-SHCH1YZHAK1UE",
-      "L-SHCH1YZH"
+      "L-SHCH1YZH",
+      "L-SH1YKHEKHU"
     ],
     "productivity": {
       "totalLexemes": 187,
@@ -26278,7 +26288,8 @@
       "L-SHCH1YP1EMYBEV",
       "L-SHCH1YP1EPSHCHA",
       "L-SHCH1YDEBZE",
-      "L-KBDNEW-41040"
+      "L-KBDNEW-41040",
+      "L-SH1YT1GUEGU"
     ],
     "productivity": {
       "totalLexemes": 47,
@@ -34616,7 +34627,10 @@
       "L-XYVYSHK-E",
       "L-ZHUMEREN",
       "L-APAZHEV-P1-008",
-      "L-APAZHEV-P3-052"
+      "L-APAZHEV-P3-052",
+      "L-VYPIT",
+      "L-VYPL1EKU",
+      "L-VYSHCHKHEF1ECH"
     ],
     "productivity": {
       "totalLexemes": 35,
@@ -60854,7 +60868,8 @@
       "L-ZYXEGHETXEN",
       "L-PERYTX",
       "L-TETKHYK1YZHA",
-      "L-SHCH1ETKHYK1YZHA"
+      "L-SHCH1ETKHYK1YZHA",
+      "L-DAMYGERYTKH"
     ],
     "notes": "Yazmak ailesi (тх).",
     "productivity": {
@@ -173274,5 +173289,57 @@
     ],
     "rootForm": "лъапӀэ",
     "rootId": "R-LHAP1E"
+  },
+  {
+    "id": "WF-KEBDZ",
+    "_source": "notebooklm-curation-2026",
+    "lexemeIds": [
+      "L-KHEKHYGUE-37932",
+      "L-KHEKHYGUE-37933",
+      "L-KHEKHYGUE-37959",
+      "L-KHEKHYGUE-37960",
+      "L-KHEKHYGUE-37961",
+      "L-KHEKHYGUE-37994"
+    ],
+    "productivity": {
+      "totalLexemes": 6,
+      "corpusFrequency": 0
+    },
+    "rootIds": [
+      "R-KEBDZ"
+    ],
+    "conceptIds": [
+      "CARPAL_BONES",
+      "FINGER_PHALANGES",
+      "HIND_HOOF",
+      "HIND_LEGS_AND_STOCKINGS",
+      "HOCK_JOINT",
+      "METATARSUS"
+    ],
+    "rootForm": "кӀэбдз",
+    "rootId": "R-KEBDZ"
+  },
+  {
+    "id": "WF-AFE",
+    "_source": "notebooklm-curation-2026",
+    "lexemeIds": [
+      "L-AFELEY",
+      "L-AFESHCH1AGUE",
+      "L-AFE1ELE"
+    ],
+    "productivity": {
+      "totalLexemes": 3,
+      "corpusFrequency": 0
+    },
+    "rootIds": [
+      "R-AFE"
+    ],
+    "conceptIds": [
+      "DUE_TO_ITS_HEAVINESS_AND_HIGH_CO",
+      "INSTRUCT",
+      "LEGGINGS"
+    ],
+    "rootForm": "афэ",
+    "rootId": "R-AFE"
   }
 ]
