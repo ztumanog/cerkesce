@@ -76,6 +76,7 @@ export default function UnifiedHeader() {
 
   const isSozlukGroup =
     pathname === '/sozluk' ||
+    pathname?.startsWith('/sozluk/alfabe') ||
     pathname?.startsWith('/kavram') ||
     pathname?.startsWith('/explorer') ||
     pathname?.startsWith('/sozluk/favoriler') ||
@@ -184,6 +185,11 @@ export default function UnifiedHeader() {
                   <DropdownMenu.Item asChild onSelect={() => setOpen(false)}>
                     <Link href="/sozluk/favoriler" className={itemCls}>
                       Favoriler
+                    </Link>
+                  </DropdownMenu.Item>
+                  <DropdownMenu.Item asChild onSelect={() => setOpen(false)}>
+                    <Link href="/sozluk/alfabe" className={itemCls}>
+                      Alfabe &amp; Sesletim
                     </Link>
                   </DropdownMenu.Item>
                   <DropdownMenu.Item asChild onSelect={() => setOpen(false)}>

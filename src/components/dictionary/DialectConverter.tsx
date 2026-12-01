@@ -229,7 +229,13 @@ export function DialectConverterComponent() {
               Adıgece ↔ Kabardeyce • Huvaj &amp; 16 Akademik Sözlük + Morfolojik Çözümleme Motoru
             </p>
           </div>
-          <div className="flex items-center gap-2">
+          <div className="flex flex-wrap items-center gap-2">
+            <Link
+              href="/sozluk/alfabe"
+              className="px-3 py-2 rounded-lg border border-slate-300 dark:border-slate-600 bg-white dark:bg-slate-800 hover:border-emerald-500 text-sm font-medium transition-colors"
+            >
+              Alfabe &amp; Sesletim
+            </Link>
             <button
               type="button"
               onClick={() => setKlavyeAcik((v) => !v)}
