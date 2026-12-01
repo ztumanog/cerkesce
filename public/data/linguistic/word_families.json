@@ -924,7 +924,11 @@
   {
     "id": "WF-ABE",
     "rootIds": [
-      "R-ABE"
+      "R-AB",
+      "R-BOSTSYEY",
+      "R-K",
+      "R-P1E",
+      "R-PSHCH"
     ],
     "conceptIds": [
       "CLOTHES"
@@ -948,7 +952,7 @@
   {
     "id": "WF-ABI",
     "rootIds": [
-      "R-ABI"
+      "R-BI"
     ],
     "conceptIds": [
       "VERB"
@@ -990,7 +994,8 @@
   {
     "id": "WF-ABY",
     "rootIds": [
-      "R-ABY"
+      "R-A",
+      "R-AB"
     ],
     "conceptIds": [
       "HIM"
@@ -1157,7 +1162,7 @@
   {
     "id": "WF-AIE",
     "rootIds": [
-      "R-AIE"
+      "R-AE"
     ],
     "conceptIds": [
       "NO"
@@ -1178,7 +1183,7 @@
   {
     "id": "WF-AIO",
     "rootIds": [
-      "R-AIO"
+      "R-OZE"
     ],
     "conceptIds": [
       "SAY"
@@ -1483,7 +1488,7 @@
   {
     "id": "WF-APCH",
     "rootIds": [
-      "R-APCH"
+      "R-PCH"
     ],
     "conceptIds": [
       "GLASS"
@@ -1504,7 +1509,7 @@
   {
     "id": "WF-AR",
     "rootIds": [
-      "R-AR"
+      "R-A"
     ],
     "conceptIds": [
       "HE"
@@ -1525,7 +1530,11 @@
   {
     "id": "WF-ARA",
     "rootIds": [
-      "R-ARA"
+      "R-A",
+      "R-ALHANDERE",
+      "R-R",
+      "R-RAB",
+      "R-RAMI"
     ],
     "conceptIds": [
       "FOR",
@@ -1607,7 +1616,7 @@
   {
     "id": "WF-ARI",
     "rootIds": [
-      "R-ARI"
+      "R-A"
     ],
     "conceptIds": [
       "HOWEVER"
@@ -1649,7 +1658,13 @@
   {
     "id": "WF-ARY",
     "rootIds": [
-      "R-ARY"
+      "R-RY",
+      "R-RYGHE",
+      "R-RYMI",
+      "R-RYSHCHTY",
+      "R-RYTI",
+      "R-SY",
+      "R-ZHE"
     ],
     "conceptIds": [
       "ONCE"
@@ -1699,7 +1714,7 @@
   {
     "id": "WF-ATTITUDE",
     "rootIds": [
-      "R-ATTITUDE"
+      "R-DZHE_1"
     ],
     "conceptIds": [
       "NEGLECT"
@@ -1773,7 +1788,7 @@
   {
     "id": "WF-AUI",
     "rootIds": [
-      "R-AUI"
+      "R-AU"
     ],
     "conceptIds": [
       "SKIN"
@@ -1815,7 +1830,9 @@
   {
     "id": "WF-AUZH",
     "rootIds": [
-      "R-AUZH"
+      "R-U",
+      "R-ZHYPQHE",
+      "R-ZHYRE"
     ],
     "conceptIds": [
       "ANTONYM",
@@ -2234,7 +2251,11 @@
   {
     "id": "WF-BEHAVIOR",
     "rootIds": [
-      "R-BEHAVIOR"
+      "R-HELE",
+      "R-S",
+      "R-SEN",
+      "R-SHCHEN",
+      "R-U"
     ],
     "conceptIds": [
       "BETRAYAL",
@@ -2478,7 +2499,7 @@
   {
     "id": "WF-BEY",
     "rootIds": [
-      "R-BEY"
+      "R-BYEY"
     ],
     "conceptIds": [
       "MAN"
@@ -3280,9 +3301,7 @@
   },
   {
     "id": "WF-BLUEBERRY",
-    "rootIds": [
-      "R-PYRAMYZH"
-    ],
+    "rootIds": [],
     "conceptIds": [
       "BLUEBERRY"
     ],
@@ -3386,7 +3405,7 @@
   {
     "id": "WF-BOU",
     "rootIds": [
-      "R-BOU"
+      "R-BO"
     ],
     "conceptIds": [
       "VERY"
@@ -4449,7 +4468,9 @@
   {
     "id": "WF-CHAN",
     "rootIds": [
-      "R-CHAN"
+      "R-CH",
+      "R-CHANYGH",
+      "R-CHANYGHE"
     ],
     "conceptIds": [
       "AGILITY",
@@ -4495,7 +4516,8 @@
   {
     "id": "WF-CHAR",
     "rootIds": [
-      "R-CHAR"
+      "R-CHA",
+      "R-CHARE"
     ],
     "conceptIds": [
       "SNOW"
@@ -4575,7 +4597,7 @@
   {
     "id": "WF-CHEKH",
     "rootIds": [
-      "R-CHEKH"
+      "R-CHYEX"
     ],
     "conceptIds": [
       "MAN"
@@ -4616,7 +4638,7 @@
   {
     "id": "WF-CHEY",
     "rootIds": [
-      "R-CHEY"
+      "R-CHYEY"
     ],
     "conceptIds": [
       "BARREL"
@@ -4816,7 +4838,10 @@
   {
     "id": "WF-CRAFT",
     "rootIds": [
-      "R-CRAFT"
+      "R-BDZ",
+      "R-BDZE",
+      "R-ZH",
+      "R-ZHEN"
     ],
     "conceptIds": [
       "FASTENING",
@@ -4839,7 +4864,8 @@
   {
     "id": "WF-CREATION",
     "rootIds": [
-      "R-CREATION"
+      "R-BGHESHCH",
+      "R-SH1E"
     ],
     "conceptIds": [
       "BUILDING"
@@ -4860,7 +4886,9 @@
   {
     "id": "WF-DA",
     "rootIds": [
-      "R-DA"
+      "R-ECHEYE",
+      "R-EO",
+      "R-K"
     ],
     "conceptIds": [
       "ATTRACT_NOTICE",
@@ -4995,7 +5023,7 @@
   {
     "id": "WF-DAO",
     "rootIds": [
-      "R-DAO"
+      "R-AO"
     ],
     "conceptIds": [
       "QUARREL"
@@ -5329,7 +5357,9 @@
   {
     "id": "WF-DES",
     "rootIds": [
-      "R-DES"
+      "R-ES",
+      "R-ESYGH",
+      "R-S"
     ],
     "conceptIds": [
       "BETWEEN"
@@ -5418,7 +5448,9 @@
   {
     "id": "WF-DEZ",
     "rootIds": [
-      "R-DEZ"
+      "R-Z",
+      "R-ZEGH",
+      "R-ZJYZJ"
     ],
     "conceptIds": [
       "ENOUGH",
@@ -5589,7 +5621,8 @@
   {
     "id": "WF-DUKH",
     "rootIds": [
-      "R-DUKH"
+      "R-DUH",
+      "R-X"
     ],
     "conceptIds": [
       "PRAYER"
@@ -5846,7 +5879,7 @@
   {
     "id": "WF-DYS",
     "rootIds": [
-      "R-DYS"
+      "R-SY"
     ],
     "conceptIds": [
       "STUBBORN"
@@ -6487,7 +6520,12 @@
   {
     "id": "WF-EFA",
     "rootIds": [
-      "R-EFA"
+      "R-F",
+      "R-FEN",
+      "R-NYBGHU",
+      "R-P1E",
+      "R-SHKH",
+      "R-YEFA"
     ],
     "conceptIds": [
       "DRUNKARD"
@@ -6536,7 +6574,7 @@
   {
     "id": "WF-EIO",
     "rootIds": [
-      "R-EIO"
+      "R-YEO"
     ],
     "conceptIds": [
       "MAGPIE"
@@ -6557,7 +6595,9 @@
   {
     "id": "WF-EIU",
     "rootIds": [
-      "R-EIU"
+      "R-IWO",
+      "R-LHE",
+      "R-US"
     ],
     "conceptIds": [
       "HEAR",
@@ -6642,7 +6682,8 @@
   {
     "id": "WF-ELEMENT",
     "rootIds": [
-      "R-ELEMENT"
+      "R-ZH",
+      "R-ZHE"
     ],
     "conceptIds": [
       "HEAT_GLOW"
@@ -6664,7 +6705,7 @@
   {
     "id": "WF-EM",
     "rootIds": [
-      "R-EM"
+      "R-YE"
     ],
     "conceptIds": [
       "EAT"
@@ -6720,7 +6761,8 @@
   {
     "id": "WF-EON",
     "rootIds": [
-      "R-EON"
+      "R-YEO",
+      "R-YEON"
     ],
     "conceptIds": [
       "GAME",
@@ -6893,7 +6935,7 @@
   {
     "id": "WF-ETU",
     "rootIds": [
-      "R-ETU"
+      "R-YETU"
     ],
     "conceptIds": [
       "FOR"
@@ -6938,7 +6980,9 @@
   {
     "id": "WF-EVENT",
     "rootIds": [
-      "R-EVENT"
+      "R-LHES",
+      "R-LHESYN",
+      "R-QHE"
     ],
     "conceptIds": [
       "DISPERSAL_BY_WATER"
@@ -6988,7 +7032,7 @@
   {
     "id": "WF-EYSHCH",
     "rootIds": [
-      "R-EYSHCH"
+      "R-YEY"
     ],
     "conceptIds": [
       "BELONG"
@@ -7032,7 +7076,9 @@
   {
     "id": "WF-EZY",
     "rootIds": [
-      "R-EZY"
+      "R-KWA",
+      "R-YEZ",
+      "R-YEZY"
     ],
     "conceptIds": [
       "SELF"
@@ -8069,7 +8115,7 @@
   {
     "id": "WF-G",
     "rootIds": [
-      "R-G"
+      "R-GH"
     ],
     "conceptIds": [
       "LETTER"
@@ -8599,7 +8645,7 @@
   {
     "id": "WF-GOT",
     "rootIds": [
-      "R-GOT"
+      "R-GO"
     ],
     "conceptIds": [
       "SIDE"
@@ -8620,7 +8666,9 @@
   {
     "id": "WF-GOU",
     "rootIds": [
-      "R-GOU"
+      "R-GO",
+      "R-GOUTSO",
+      "R-GOUTY"
     ],
     "conceptIds": [
       "JOY",
@@ -10031,7 +10079,13 @@
   {
     "id": "WF-HUMAN",
     "rootIds": [
-      "R-HUMAN"
+      "R-BZ",
+      "R-BZEGU",
+      "R-C1YQ1U",
+      "R-GU",
+      "R-GUESH",
+      "R-GUESHYN",
+      "R-SH"
     ],
     "conceptIds": [
       "ALLY_PARTNER",
@@ -10056,7 +10110,7 @@
   {
     "id": "WF-IAE",
     "rootIds": [
-      "R-IAE"
+      "R-AYE"
     ],
     "conceptIds": [
       "BAD",
@@ -10080,7 +10134,7 @@
   {
     "id": "WF-IAY",
     "rootIds": [
-      "R-IAY"
+      "R-AY"
     ],
     "conceptIds": [
       "MAGPIE"
@@ -10184,7 +10238,7 @@
   {
     "id": "WF-IEU",
     "rootIds": [
-      "R-IEU"
+      "R-YE"
     ],
     "conceptIds": [
       "BELONG"
@@ -10223,7 +10277,7 @@
   {
     "id": "WF-II",
     "rootIds": [
-      "R-II"
+      "R-IIE"
     ],
     "conceptIds": [
       "DEER"
@@ -10347,7 +10401,12 @@
   {
     "id": "WF-IKU",
     "rootIds": [
-      "R-IKU"
+      "R-KU",
+      "R-KUDEN",
+      "R-KU_2",
+      "R-KWD",
+      "R-SH1E",
+      "R-ZY"
     ],
     "conceptIds": [
       "CENTER",
@@ -10753,7 +10812,7 @@
   {
     "id": "WF-IO",
     "rootIds": [
-      "R-IO"
+      "R-O"
     ],
     "conceptIds": [
       "SAYING"
@@ -10800,7 +10859,8 @@
   {
     "id": "WF-ION",
     "rootIds": [
-      "R-ION"
+      "R-ON",
+      "R-ONTAGHE"
     ],
     "conceptIds": [
       "CROOKED",
@@ -10846,7 +10906,8 @@
   {
     "id": "WF-ISA",
     "rootIds": [
-      "R-ISA"
+      "R-AUE",
+      "R-IS"
     ],
     "conceptIds": [
       "BURN",
@@ -10870,7 +10931,10 @@
   {
     "id": "WF-ISHCHI",
     "rootIds": [
-      "R-ISHCHI"
+      "R-ISHCH",
+      "R-NUM",
+      "R-SH1E",
+      "R-SH1Y"
     ],
     "conceptIds": [
       "EIGHTY"
@@ -10893,7 +10957,7 @@
   {
     "id": "WF-IT",
     "rootIds": [
-      "R-IT"
+      "R-NUM"
     ],
     "conceptIds": [
       "BE_IN"
@@ -10914,7 +10978,7 @@
   {
     "id": "WF-IUN",
     "rootIds": [
-      "R-IUN"
+      "R-U"
     ],
     "conceptIds": [
       "THREAD"
@@ -10954,7 +11018,7 @@
   {
     "id": "WF-IY",
     "rootIds": [
-      "R-IY"
+      "R-Y"
     ],
     "conceptIds": [
       "EIGHT"
@@ -11953,7 +12017,7 @@
   {
     "id": "WF-KHET",
     "rootIds": [
-      "R-TYS"
+      "R-KHET"
     ],
     "conceptIds": [
       "HANDWRITING"
@@ -12005,7 +12069,7 @@
   {
     "id": "WF-KHEZ",
     "rootIds": [
-      "R-KHEZ"
+      "R-XEZ"
     ],
     "conceptIds": [
       "ABUNDANCE",
@@ -12091,7 +12155,7 @@
   {
     "id": "WF-KHIZ",
     "rootIds": [
-      "R-KHIZ"
+      "R-XIZ"
     ],
     "conceptIds": [
       "MAGPIE"
@@ -12112,7 +12176,7 @@
   {
     "id": "WF-KHOR",
     "rootIds": [
-      "R-KHOR"
+      "R-XOR"
     ],
     "conceptIds": [
       "GROUP"
@@ -12994,7 +13058,8 @@
   {
     "id": "WF-KHUR",
     "rootIds": [
-      "R-KHUR"
+      "R-XHW",
+      "R-XUR"
     ],
     "conceptIds": [
       "ENOUGH"
@@ -14529,7 +14594,7 @@
   {
     "id": "WF-KUM",
     "rootIds": [
-      "R-KUM"
+      "R-KU"
     ],
     "conceptIds": [
       "COL",
@@ -14590,9 +14655,7 @@
   },
   {
     "id": "WF-KUSH",
-    "rootIds": [
-      "R-KUSH"
-    ],
+    "rootIds": [],
     "conceptIds": [
       "NOT"
     ],
@@ -15117,7 +15180,8 @@
   {
     "id": "WF-LECH",
     "rootIds": [
-      "R-LECH"
+      "R-CH",
+      "R-L"
     ],
     "conceptIds": [
       "MOVE"
@@ -15215,7 +15279,9 @@
   {
     "id": "WF-LEY",
     "rootIds": [
-      "R-LEY"
+      "R-H",
+      "R-KWA",
+      "R-LYEY"
     ],
     "conceptIds": [
       "ASIRI",
@@ -16738,7 +16804,9 @@
   {
     "id": "WF-LIA",
     "rootIds": [
-      "R-LIA"
+      "R-L",
+      "R-LAGHE",
+      "R-LIY"
     ],
     "conceptIds": [
       "DEAD",
@@ -16761,7 +16829,8 @@
   {
     "id": "WF-LINDEN",
     "rootIds": [
-      "R-LINDEN"
+      "R-BZHYXHU",
+      "R-BZIY"
     ],
     "conceptIds": [
       "LINDEN"
@@ -17054,7 +17123,7 @@
   {
     "id": "WF-LYE",
     "rootIds": [
-      "R-LYE"
+      "R-LYYE"
     ],
     "conceptIds": [
       "LOVE"
@@ -17269,7 +17338,7 @@
   {
     "id": "WF-MAPLE",
     "rootIds": [
-      "R-K1EY"
+      "R-K"
     ],
     "conceptIds": [
       "MAPLE"
@@ -17487,7 +17556,7 @@
   {
     "id": "WF-MEKH",
     "rootIds": [
-      "R-MEKH"
+      "R-MEX"
     ],
     "conceptIds": [
       "EPILEPSY"
@@ -17835,7 +17904,7 @@
   {
     "id": "WF-MOSHCH",
     "rootIds": [
-      "R-MOSHCH"
+      "R-MOSHCHTE"
     ],
     "conceptIds": [
       "LIKE_THAT"
@@ -17856,7 +17925,7 @@
   {
     "id": "WF-MOU",
     "rootIds": [
-      "R-MOU"
+      "R-MO"
     ],
     "conceptIds": [
       "ONLY",
@@ -17879,7 +17948,7 @@
   {
     "id": "WF-MOVEMENT",
     "rootIds": [
-      "R-MOVEMENT"
+      "R-KHUN"
     ],
     "conceptIds": [
       "DRIVING"
@@ -18021,7 +18090,9 @@
   {
     "id": "WF-MYR",
     "rootIds": [
-      "R-MYR"
+      "R-MY",
+      "R-MYREUSHCHTE",
+      "R-MYRY"
     ],
     "conceptIds": [
       "THIS",
@@ -18090,7 +18161,7 @@
   {
     "id": "WF-MYSHCH",
     "rootIds": [
-      "R-MYSHCH"
+      "R-MY"
     ],
     "conceptIds": [
       "MUCH"
@@ -18200,7 +18271,7 @@
   {
     "id": "WF-NAN",
     "rootIds": [
-      "R-NAN"
+      "R-N"
     ],
     "conceptIds": [
       "MOTHER"
@@ -18245,7 +18316,7 @@
   {
     "id": "WF-NAR",
     "rootIds": [
-      "R-NAR"
+      "R-NA"
     ],
     "conceptIds": [
       "ANECDOTE",
@@ -20051,7 +20122,8 @@
   {
     "id": "WF-OAK",
     "rootIds": [
-      "R-BZHEY"
+      "R-BZH",
+      "R-BZHE"
     ],
     "conceptIds": [
       "OAK"
@@ -20590,7 +20662,7 @@
   {
     "id": "WF-PAE",
     "rootIds": [
-      "R-PAE"
+      "R-PAYE"
     ],
     "conceptIds": [
       "POSTPOSITION"
@@ -21576,7 +21648,8 @@
   {
     "id": "WF-PERCEPTION",
     "rootIds": [
-      "R-PERCEPTION"
+      "R-DE",
+      "R-LHE"
     ],
     "conceptIds": [
       "LISTENING"
@@ -23750,7 +23823,7 @@
   {
     "id": "WF-PYY",
     "rootIds": [
-      "R-PYY"
+      "R-Y"
     ],
     "conceptIds": [
       "JUSTICE"
@@ -23923,7 +23996,7 @@
   {
     "id": "WF-R-BE",
     "rootIds": [
-      "R-R-BE"
+      "R-BE"
     ],
     "conceptIds": [
       "IF_MANY"
@@ -23944,7 +24017,8 @@
   {
     "id": "WF-R-DEN",
     "rootIds": [
-      "R-R-DEN"
+      "R-TYD",
+      "R-TYDE"
     ],
     "conceptIds": [
       "WHERE"
@@ -23966,7 +24040,8 @@
   {
     "id": "WF-R-ME",
     "rootIds": [
-      "R-R-ME"
+      "R-MO",
+      "R-MOBY"
     ],
     "conceptIds": [
       "DEMONSTRATIVE",
@@ -23990,7 +24065,7 @@
   {
     "id": "WF-R-PASE",
     "rootIds": [
-      "R-R-PASE"
+      "R-PASE"
     ],
     "conceptIds": [
       "ANCIENT",
@@ -24013,7 +24088,7 @@
   {
     "id": "WF-R-SE",
     "rootIds": [
-      "R-R-SE"
+      "R-MYS"
     ],
     "conceptIds": [
       "GUILTY"
@@ -24034,7 +24109,7 @@
   {
     "id": "WF-R-SHTE",
     "rootIds": [
-      "R-R-SHTE"
+      "R-PSHTE"
     ],
     "conceptIds": [
       "TAKE_IF"
@@ -24055,7 +24130,7 @@
   {
     "id": "WF-R-SY",
     "rootIds": [
-      "R-R-SY"
+      "R-S"
     ],
     "conceptIds": [
       "SIT_IN"
@@ -24076,7 +24151,7 @@
   {
     "id": "WF-R-TEN",
     "rootIds": [
-      "R-R-TEN"
+      "R-T"
     ],
     "conceptIds": [
       "DEDICATE",
@@ -24099,7 +24174,7 @@
   {
     "id": "WF-R-TOXWE",
     "rootIds": [
-      "R-R-TOXWE"
+      "R-TOX"
     ],
     "conceptIds": [
       "FAWN_COLOR"
@@ -24120,7 +24195,7 @@
   {
     "id": "WF-R-WT",
     "rootIds": [
-      "R-R-WT"
+      "R-UTYN"
     ],
     "conceptIds": [
       "STRIKE_PRESS"
@@ -24141,7 +24216,7 @@
   {
     "id": "WF-R-ZANDE",
     "rootIds": [
-      "R-R-ZANDE"
+      "R-ZANDE"
     ],
     "conceptIds": [
       "STRAIGHTLY"
@@ -24183,9 +24258,7 @@
   },
   {
     "id": "WF-RASPBERRY",
-    "rootIds": [
-      "R-MAMKUT"
-    ],
+    "rootIds": [],
     "conceptIds": [
       "RASPBERRY"
     ],
@@ -24240,7 +24313,7 @@
   {
     "id": "WF-RIM",
     "rootIds": [
-      "R-RIM"
+      "R-NUM"
     ],
     "conceptIds": [
       "NAME"
@@ -24340,7 +24413,7 @@
   {
     "id": "WF-SAD",
     "rootIds": [
-      "R-SAD"
+      "R-AD"
     ],
     "conceptIds": [
       "BAHCE"
@@ -27621,7 +27694,7 @@
   {
     "id": "WF-SHCHTE",
     "rootIds": [
-      "R-SHCHTE"
+      "R-SHCHT"
     ],
     "conceptIds": [
       "STEEL"
@@ -28111,7 +28184,8 @@
   {
     "id": "WF-SHEY",
     "rootIds": [
-      "R-SHEY"
+      "R-SHYEY",
+      "R-T"
     ],
     "conceptIds": [
       "CAY"
@@ -29556,7 +29630,7 @@
   {
     "id": "WF-SHUM",
     "rootIds": [
-      "R-SHUM"
+      "R-SHU"
     ],
     "conceptIds": [
       "FEAST"
@@ -30267,7 +30341,7 @@
   {
     "id": "WF-SI",
     "rootIds": [
-      "R-SI"
+      "R-NUM"
     ],
     "conceptIds": [
       "PRONOUN"
@@ -30330,9 +30404,7 @@
   },
   {
     "id": "WF-SOUND",
-    "rootIds": [
-      "R-ZHGEY"
-    ],
+    "rootIds": [],
     "conceptIds": [
       "ONOMATOPOEIA"
     ],
@@ -30441,7 +30513,13 @@
   {
     "id": "WF-SYD",
     "rootIds": [
-      "R-SYD"
+      "R-D",
+      "R-DIGHO",
+      "R-DIGHUI",
+      "R-DMI",
+      "R-DRE",
+      "R-RE",
+      "R-SHCHTEU"
     ],
     "conceptIds": [
       "AGRICULTURE"
@@ -30879,7 +30957,8 @@
   {
     "id": "WF-TEO",
     "rootIds": [
-      "R-TEO"
+      "R-O",
+      "R-ONYGH"
     ],
     "conceptIds": [
       "COLLIDE",
@@ -31129,7 +31208,8 @@
   {
     "id": "WF-THOUGHT",
     "rootIds": [
-      "R-THOUGHT"
+      "R-GUPSYS",
+      "R-GWP"
     ],
     "conceptIds": [
       "JOINT_THINKING"
@@ -31171,7 +31251,8 @@
   {
     "id": "WF-TIME",
     "rootIds": [
-      "R-TIME"
+      "R-HHEULEY",
+      "R-ULYEY"
     ],
     "conceptIds": [
       "TIME_WASTE"
@@ -31192,7 +31273,8 @@
   {
     "id": "WF-TIU",
     "rootIds": [
-      "R-TIU"
+      "R-SH1Y",
+      "R-T1U"
     ],
     "conceptIds": [
       "TWO"
@@ -31798,7 +31880,7 @@
   {
     "id": "WF-TSEKH",
     "rootIds": [
-      "R-TSEKH"
+      "R-TSYEX"
     ],
     "conceptIds": [
       "SHOP"
@@ -31848,7 +31930,8 @@
   {
     "id": "WF-TSIU",
     "rootIds": [
-      "R-TSIU"
+      "R-TSUT",
+      "R-TSUU"
     ],
     "conceptIds": [
       "NOT"
@@ -32228,7 +32311,10 @@
       "corpusFrequency": 164
     },
     "rootIds": [
-      "R-TYS"
+      "R-H",
+      "R-P1E",
+      "R-TYSH",
+      "R-ZHE"
     ],
     "conceptIds": [
       "ACTION",
@@ -32737,7 +32823,8 @@
   {
     "id": "WF-UEKH",
     "rootIds": [
-      "R-UEKH"
+      "R-UEX",
+      "R-UEXU"
     ],
     "conceptIds": [
       "VALLEY"
@@ -33080,7 +33167,8 @@
   {
     "id": "WF-UEY",
     "rootIds": [
-      "R-UEY"
+      "R-EY_2",
+      "R-U"
     ],
     "conceptIds": [
       "STORM"
@@ -33170,7 +33258,7 @@
   {
     "id": "WF-UI",
     "rootIds": [
-      "R-UI"
+      "R-NUM"
     ],
     "conceptIds": [
       "YOUR"
@@ -33235,7 +33323,9 @@
   {
     "id": "WF-UKI",
     "rootIds": [
-      "R-UKI"
+      "R-UK1YN",
+      "R-UKYT",
+      "R-X"
     ],
     "conceptIds": [
       "CATTLE",
@@ -33561,7 +33651,7 @@
   {
     "id": "WF-UT",
     "rootIds": [
-      "R-UT"
+      "R-UT_2"
     ],
     "conceptIds": [
       "ADVERB",
@@ -33829,7 +33919,7 @@
   {
     "id": "WF-UZHE",
     "rootIds": [
-      "R-UZHE"
+      "R-UZHEGHU"
     ],
     "conceptIds": [
       "BORE"
@@ -34334,7 +34424,11 @@
       "corpusFrequency": 258
     },
     "rootIds": [
-      "R-WBYD"
+      "R-1E",
+      "R-BYD",
+      "R-P1E",
+      "R-UBYTYN",
+      "R-XHW"
     ],
     "conceptIds": [
       "CALM",
@@ -34805,7 +34899,7 @@
   {
     "id": "WF-YAE",
     "rootIds": [
-      "R-YAE"
+      "R-YAY"
     ],
     "conceptIds": [
       "FAT"
@@ -34826,7 +34920,8 @@
   {
     "id": "WF-YAKU",
     "rootIds": [
-      "R-YAKU"
+      "R-KU",
+      "R-KU_2"
     ],
     "conceptIds": [
       "BETWEEN"
@@ -34847,7 +34942,7 @@
   {
     "id": "WF-YAN",
     "rootIds": [
-      "R-YAN"
+      "R-YA"
     ],
     "conceptIds": [
       "MOTHER"
@@ -34868,7 +34963,7 @@
   {
     "id": "WF-YANI",
     "rootIds": [
-      "R-YANI"
+      "R-NI"
     ],
     "conceptIds": [
       "MILK"
@@ -34889,7 +34984,7 @@
   {
     "id": "WF-YASHKH",
     "rootIds": [
-      "R-YASHKH"
+      "R-SHKH"
     ],
     "conceptIds": [
       "FODDER"
@@ -34985,7 +35080,7 @@
   {
     "id": "WF-YAZ",
     "rootIds": [
-      "R-YAZ"
+      "R-Z"
     ],
     "conceptIds": [
       "ONE"
@@ -35046,7 +35141,7 @@
   {
     "id": "WF-ZAO",
     "rootIds": [
-      "R-ZAO"
+      "R-AO"
     ],
     "conceptIds": [
       "BATTLE"
@@ -35317,7 +35412,8 @@
   {
     "id": "WF-ZEO",
     "rootIds": [
-      "R-ZEO"
+      "R-EO",
+      "R-EOL"
     ],
     "conceptIds": [
       "BATTLE",
@@ -35392,7 +35488,7 @@
   {
     "id": "WF-ZET",
     "rootIds": [
-      "R-ZET"
+      "R-T"
     ],
     "conceptIds": [
       "GEOGRAPHY"
@@ -35505,7 +35601,11 @@
   {
     "id": "WF-ZEY",
     "rootIds": [
-      "R-ZEY"
+      "R-EY",
+      "R-EYTY",
+      "R-EY_2",
+      "R-YEY",
+      "R-ZYEY"
     ],
     "conceptIds": [
       "PLANT_KINGDOM",
@@ -37072,7 +37172,8 @@
   {
     "id": "WF-ZI",
     "rootIds": [
-      "R-ZI"
+      "R-NUM",
+      "R-Z"
     ],
     "conceptIds": [
       "THAT"
@@ -37153,7 +37254,7 @@
   {
     "id": "WF-ZYM",
     "rootIds": [
-      "R-ZYM"
+      "R-Z"
     ],
     "conceptIds": [
       "HIC"
@@ -37201,7 +37302,10 @@
   {
     "id": "WF-ZYR",
     "rootIds": [
-      "R-ZYR"
+      "R-RI",
+      "R-Z",
+      "R-ZYRYZ",
+      "R-ZYRYZE"
     ],
     "conceptIds": [
       "HIC",
@@ -38780,7 +38884,11 @@
     "id": "WF-TKHE-GOD",
     "_source": "faz4-i4-split",
     "rootIds": [
-      "R-TKHE"
+      "R-IWO",
+      "R-LHYT",
+      "R-SHKHU",
+      "R-TH",
+      "R-TKH"
     ],
     "conceptIds": [
       "GOD",
@@ -38815,7 +38923,13 @@
     "id": "WF-TKHE-OATH",
     "_source": "faz4-i4-split",
     "rootIds": [
-      "R-TKHE"
+      "R-IWO",
+      "R-LHE",
+      "R-P1C1",
+      "R-P1E",
+      "R-TH",
+      "R-TKH",
+      "R-U"
     ],
     "conceptIds": [
       "OATH"
@@ -38844,7 +38958,7 @@
     "id": "WF-TKHE-POOR",
     "_source": "faz4-i4-split",
     "rootIds": [
-      "R-TKHE"
+      "R-TKH"
     ],
     "conceptIds": [
       "POOR"
@@ -38869,7 +38983,10 @@
     "id": "WF-TKHE-LEAF",
     "_source": "faz4-i4-split",
     "rootIds": [
-      "R-TKHE"
+      "R-DAX",
+      "R-P",
+      "R-TH",
+      "R-TKH"
     ],
     "conceptIds": [
       "LEAF",
@@ -38893,7 +39010,11 @@
     "id": "WF-TKHE-FOLKLORE",
     "_source": "faz4-i4-split",
     "rootIds": [
-      "R-TKHE"
+      "R-GU",
+      "R-N",
+      "R-TH",
+      "R-TKH",
+      "R-ZAQHU"
     ],
     "conceptIds": [
       "BEAUTY",
@@ -38947,7 +39068,9 @@
     "id": "WF-TKHE-EAR",
     "_source": "faz4-i4-split",
     "rootIds": [
-      "R-TKHE"
+      "R-GU",
+      "R-TKH",
+      "R-TKHEK1UME"
     ],
     "conceptIds": [
       "DEAF"
@@ -38968,7 +39091,10 @@
     "id": "WF-TKHE-PRAYER",
     "_source": "faz4-i4-split",
     "rootIds": [
-      "R-TKHE"
+      "R-LHEU",
+      "R-P",
+      "R-TH",
+      "R-TKH"
     ],
     "conceptIds": [
       "PRAYER"
@@ -39124,7 +39250,14 @@
     "id": "WF-GHATXE",
     "_source": "faz4-nape-split",
     "rootIds": [
-      "R-GHATXE"
+      "R-GHAGH",
+      "R-GHATX",
+      "R-GHAVE",
+      "R-GHET",
+      "R-K",
+      "R-P",
+      "R-PKH",
+      "R-S"
     ],
     "conceptIds": [
       "CEREAL",
@@ -39154,7 +39287,11 @@
     "id": "WF-SURET",
     "_source": "faz4-nape-split",
     "rootIds": [
-      "R-SURET"
+      "R-J",
+      "R-SURET_2",
+      "R-TKH",
+      "R-TX_2",
+      "R-X"
     ],
     "conceptIds": [
       "A_PICTURE_FRAME",
@@ -39188,7 +39325,14 @@
     "id": "WF-NART",
     "_source": "faz4-nape-split",
     "rootIds": [
-      "R-NART"
+      "R-1E",
+      "R-BAN_2",
+      "R-DZ",
+      "R-H",
+      "R-NART_2",
+      "R-PQH",
+      "R-SH",
+      "R-TS"
     ],
     "conceptIds": [
       "HERO",
@@ -39218,9 +39362,7 @@
   {
     "id": "WF-LOAN-RUSSIAN",
     "_source": "faz4-nape-split",
-    "rootIds": [
-      "R-LOAN-RUSSIAN"
-    ],
+    "rootIds": [],
     "conceptIds": [
       "DEGREE",
       "FOR",
@@ -39259,7 +39401,7 @@
     "id": "WF-GHAZE",
     "_source": "faz4-nape-split",
     "rootIds": [
-      "R-GHAZE"
+      "R-Z"
     ],
     "conceptIds": [
       "WRITE"
@@ -39338,9 +39480,7 @@
   {
     "id": "WF-LOAN-ETHNONYM",
     "_source": "faz4-nape-split",
-    "rootIds": [
-      "R-ZHURT"
-    ],
+    "rootIds": [],
     "conceptIds": [
       "JEW"
     ],
@@ -39361,7 +39501,7 @@
     "id": "WF-MATE",
     "_source": "faz4-nape-split",
     "rootIds": [
-      "R-MATE"
+      "R-MAT"
     ],
     "conceptIds": [
       "WRITE"
@@ -39383,7 +39523,8 @@
     "id": "WF-PSHALHE",
     "_source": "faz4-gu35-split",
     "rootIds": [
-      "R-PSHALHE"
+      "R-PSCHALE",
+      "R-PSHCH"
     ],
     "conceptIds": [
       "OLCU"
@@ -39404,7 +39545,7 @@
     "id": "WF-KULSHE",
     "_source": "faz4-gu35-split",
     "rootIds": [
-      "R-KULSHE"
+      "R-P1E"
     ],
     "conceptIds": [
       "REFUGE"
@@ -39425,7 +39566,8 @@
     "id": "WF-EUWEL",
     "_source": "faz4-gu35-split",
     "rootIds": [
-      "R-EUWEL"
+      "R-P1E",
+      "R-U"
     ],
     "conceptIds": [
       "REFUGE"
@@ -39446,7 +39588,7 @@
     "id": "WF-ZADE",
     "_source": "faz4-gu35-split",
     "rootIds": [
-      "R-ZADE"
+      "R-ZAD"
     ],
     "conceptIds": [
       "ADVERB"
@@ -39467,7 +39609,9 @@
     "id": "WF-GUSE",
     "_source": "faz4-gu35-split",
     "rootIds": [
-      "R-GUSE"
+      "R-GU",
+      "R-GUGU",
+      "R-GUS"
     ],
     "conceptIds": [
       "MOVE"
@@ -39490,7 +39634,7 @@
     "id": "WF-K1EDZH",
     "_source": "faz4-gu35-split",
     "rootIds": [
-      "R-K1EDZH"
+      "R-KEJ"
     ],
     "conceptIds": [
       "FRIVOLOUS"
@@ -39511,7 +39655,8 @@
     "id": "WF-MAZHE",
     "_source": "faz4-gu35-split",
     "rootIds": [
-      "R-MAZHE"
+      "R-QHUANSH",
+      "R-ZH"
     ],
     "conceptIds": [
       "COMB"
@@ -39531,9 +39676,7 @@
   {
     "id": "WF-SHCHINE",
     "_source": "faz4-gu35-split",
-    "rootIds": [
-      "R-SHCHINE"
-    ],
+    "rootIds": [],
     "conceptIds": [
       "SOME"
     ],
@@ -39553,7 +39696,9 @@
     "id": "WF-ZHAK1E",
     "_source": "faz4-gu35-split",
     "rootIds": [
-      "R-ZHAK1E"
+      "R-K",
+      "R-UPS",
+      "R-ZH"
     ],
     "conceptIds": [
       "MULTICOLOR"
@@ -39575,9 +39720,7 @@
   {
     "id": "WF-K1YRY",
     "_source": "faz4-gu35-split",
-    "rootIds": [
-      "R-K1YRY"
-    ],
+    "rootIds": [],
     "conceptIds": [
       "FRIVOLOUS"
     ],
@@ -39597,7 +39740,7 @@
     "id": "WF-GHUESHEN",
     "_source": "faz4-gu35-split",
     "rootIds": [
-      "R-GHUESHEN"
+      "R-GHUESHCH"
     ],
     "conceptIds": [
       "ERROR"
@@ -39617,9 +39760,7 @@
   {
     "id": "WF-NAK1UE",
     "_source": "faz4-gu35-split",
-    "rootIds": [
-      "R-NAK1UE"
-    ],
+    "rootIds": [],
     "conceptIds": [
       "ADVERB"
     ],
@@ -39639,7 +39780,7 @@
     "id": "WF-KHUEMYKHU",
     "_source": "faz4-gu35-split",
     "rootIds": [
-      "R-KHUEMYKHU"
+      "R-XHW"
     ],
     "conceptIds": [
       "ECONOMY"
@@ -39660,9 +39801,7 @@
   {
     "id": "WF-SH1UMP1E",
     "_source": "faz4-gu35-split",
-    "rootIds": [
-      "R-SH1UMP1E"
-    ],
+    "rootIds": [],
     "conceptIds": [
       "CRAFT"
     ],
@@ -39682,7 +39821,8 @@
     "id": "WF-AKMY",
     "_source": "faz4-gu35-split",
     "rootIds": [
-      "R-AKMY"
+      "R-AQHMYQH",
+      "R-GH"
     ],
     "conceptIds": [
       "STUPIDITY"
@@ -39702,9 +39842,7 @@
   {
     "id": "WF-PAGUA",
     "_source": "faz4-gu35-split",
-    "rootIds": [
-      "R-PAGUA"
-    ],
+    "rootIds": [],
     "conceptIds": [
       "MAGPIE"
     ],
@@ -39724,7 +39862,7 @@
     "id": "WF-AKHMAQ",
     "_source": "faz4-gu35-split",
     "rootIds": [
-      "R-AKHMAQ"
+      "R-AHMAQH"
     ],
     "conceptIds": [
       "STUPIDITY"
@@ -39787,7 +39925,8 @@
     "id": "WF-EUZHY",
     "_source": "faz4-gu35-split",
     "rootIds": [
-      "R-EUZHY"
+      "R-UZHYGW",
+      "R-X"
     ],
     "conceptIds": [
       "LEAD"
@@ -39807,9 +39946,7 @@
   {
     "id": "WF-FOCHY",
     "_source": "faz4-gu35-split",
-    "rootIds": [
-      "R-FOCHY"
-    ],
+    "rootIds": [],
     "conceptIds": [
       "ADVERB",
       "RAMROD"
@@ -39832,7 +39969,7 @@
     "id": "WF-KHUEZAN",
     "_source": "faz4-gu35-split",
     "rootIds": [
-      "R-KHUEZAN"
+      "R-ZANSHCH"
     ],
     "conceptIds": [
       "ADVERB"
@@ -39852,9 +39989,7 @@
   {
     "id": "WF-SEBEP",
     "_source": "faz4-gu35-split",
-    "rootIds": [
-      "R-SEBEP"
-    ],
+    "rootIds": [],
     "conceptIds": [
       "CROWN_OF_HEAD"
     ],
@@ -39873,9 +40008,7 @@
   {
     "id": "WF-1URY",
     "_source": "faz4-gu35-split",
-    "rootIds": [
-      "R-1URY"
-    ],
+    "rootIds": [],
     "conceptIds": [
       "GARRULOUS"
     ],
@@ -39894,9 +40027,7 @@
   {
     "id": "WF-F1ET1YS",
     "_source": "faz4-gu35-split",
-    "rootIds": [
-      "R-F1ET1YS"
-    ],
+    "rootIds": [],
     "conceptIds": [
       "NOT"
     ],
@@ -39916,7 +40047,8 @@
     "id": "WF-TSAK1E",
     "_source": "faz4-gu35-split",
     "rootIds": [
-      "R-TSAK1E"
+      "R-K",
+      "R-TS1E"
     ],
     "conceptIds": [
       "NIT"
@@ -39937,7 +40069,7 @@
     "id": "WF-KUEBZE",
     "_source": "faz4-gu35-split",
     "rootIds": [
-      "R-KUEBZE"
+      "R-KU_2"
     ],
     "conceptIds": [
       "BODY_PART"
@@ -39958,7 +40090,8 @@
     "id": "WF-NEHEK1E",
     "_source": "faz4-gu35-split",
     "rootIds": [
-      "R-NEHEK1E"
+      "R-H",
+      "R-K"
     ],
     "conceptIds": [
       "OPENLY"
@@ -39980,7 +40113,7 @@
     "id": "WF-KHUEK1E",
     "_source": "faz4-gu35-split",
     "rootIds": [
-      "R-KHUEK1E"
+      "R-BZHYE"
     ],
     "conceptIds": [
       "BODY_PART"
@@ -40001,7 +40134,7 @@
     "id": "WF-SH1ALAGHE",
     "_source": "faz4-gu35-split",
     "rootIds": [
-      "R-SH1ALAGHE"
+      "R-SH1Y"
     ],
     "conceptIds": [
       "YOUTH"
