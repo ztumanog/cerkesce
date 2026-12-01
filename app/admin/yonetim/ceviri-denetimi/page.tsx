@@ -142,7 +142,7 @@ export default function CeviriDenetimiPage() {
             />
             <SampleTable
               title={`TR İngilizce — B: Karma (${report.trEnglishMixed.toLocaleString('tr-TR')})`}
-              note="İngilizce kelime + Türkçe karakter/Kiril bir arada — yanlış pozitif olabilir (Türkçe 'not', 'an' gibi homograflar), insan incelemesi gerekir."
+              note="İngilizce kelime + Türkçe karakter/Kiril bir arada (Türkçe 'not', 'an', 'in' homografları hariç) — insan incelemesi gerekir."
               items={report.samples.trEnglishMixed}
             />
             <SampleTable

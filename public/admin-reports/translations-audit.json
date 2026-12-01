@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-11-28T17:25:31.621Z",
-  "trCyrillic": 203,
-  "trArabic": 23,
+  "generatedAt": "2026-11-30T23:29:20.771Z",
+  "trCyrillic": 201,
+  "trArabic": 3,
   "enCyrillic": 112,
   "enArabic": 0,
   "ruLatinWords": 101,
   "trEnglishFull": 232,
-  "trEnglishMixed": 13,
+  "trEnglishMixed": 0,
   "trEqualsEn": 382,
-  "trEmpty": 0,
-  "enEmpty": 0,
-  "arEmpty": 9121,
-  "ruEmpty": 0,
+  "trEmpty": 1,
+  "enEmpty": 1,
+  "arEmpty": 8666,
+  "ruEmpty": 1,
   "samples": {
     "trCyrillic": [
       {
@@ -221,92 +221,12 @@
         "value": "ييبس في"
       },
       {
-        "id": "L-AZYFAGU",
-        "value": "بَيْن، بَيْن شيئين اثنين"
-      },
-      {
-        "id": "L-NEUZH-ADY",
-        "value": "بَعْد، فيما بعد"
-      },
-      {
-        "id": "L-GUPSHYSE",
-        "value": "فكرة، رأي"
-      },
-      {
-        "id": "L-NEPENCHE",
-        "value": "عار، شنار (صفة)، جالب العار"
-      },
-      {
-        "id": "L-GUADZ",
-        "value": "إضافة، ثانوي، ملحق، نائب، مساعد، وزير"
-      },
-      {
-        "id": "L-NEKEOKEOGHU",
-        "value": "منافس"
-      },
-      {
-        "id": "L-GHEGUBZHYN",
-        "value": "يُغضب"
-      },
-      {
         "id": "L-NEUTX",
         "value": "سريع الإدراك والبديهة، حاد الذهن/ الرحيق (عسل الزهور)"
       },
       {
         "id": "L-MEGHY",
         "value": "يبكي"
-      },
-      {
-        "id": "L-GUGHEUZ",
-        "value": "مؤلم، مفجع، محزن جداً، تراجيديا"
-      },
-      {
-        "id": "L-GHOLHYN",
-        "value": "يستلقي، يضطجع، يرقد"
-      },
-      {
-        "id": "L-NEPTS-Y",
-        "value": "مزيف، كاذب، مغشوش/ غير أصلي"
-      },
-      {
-        "id": "L-GURYGHE-ON",
-        "value": "يُفَّهِم، يشرح له، يُقَّرب من إدراكه، يفسر لـ"
-      },
-      {
-        "id": "L-GUSHCHY-AK",
-        "value": "كلمة محدثة، تعبير حديث"
-      },
-      {
-        "id": "L-VERIFIED-01359",
-        "value": "كآبة، كَمَد، حزن/ تشاؤم"
-      },
-      {
-        "id": "L-VERIFIED-01403",
-        "value": "يعثر على، يجد/ يُرزق بمولود"
-      },
-      {
-        "id": "L-VERIFIED-01404",
-        "value": "اهتمام، حماس، غيرة، تركيز"
-      },
-      {
-        "id": "L-VERIFIED-02493",
-        "value": "مسيء، جالب العار/ مهين، مشين"
-      },
-      {
-        "id": "L-VERIFIED-02521",
-        "value": "غضبان، زعلان"
-      },
-      {
-        "id": "L-KBD-05584",
-        "value": "صحيح/ غير مدقوق أو مجروش (للحبوب عادة)"
-      },
-      {
-        "id": "L-GUPYK",
-        "value": "كرم، سخاء، جود"
-      },
-      {
-        "id": "L-AUTO-01720",
-        "value": "صفاء القلب، نقاء السريرة"
       }
     ],
     "enCyrillic": [
@@ -1092,100 +1012,7 @@
         ]
       }
     ],
-    "trEnglishMixed": [
-      {
-        "id": "L-GHEUVYN",
-        "value": "inşa etmek, kurmak; sağlam dikmek, dikey koymak; noktalama işareti / not koymak; oyun sahnelemek; deney yapmak, düzenlem",
-        "hits": [
-          "not"
-        ]
-      },
-      {
-        "id": "L-IDZHYK-E",
-        "value": "şimdilik, şu an için",
-        "hits": [
-          "an"
-        ]
-      },
-      {
-        "id": "L-ZESHEZEP-E",
-        "value": "anlık, bir an, ani",
-        "hits": [
-          "an"
-        ]
-      },
-      {
-        "id": "L-PYTXENYGHE",
-        "value": "not, ek yazı, dipnot",
-        "hits": [
-          "not"
-        ]
-      },
-      {
-        "id": "L-WIKT-KBD-28344",
-        "value": "maç, oyun, an",
-        "hits": [
-          "an"
-        ]
-      },
-      {
-        "id": "L-WIKT-KBD-29056",
-        "value": "geçer not",
-        "hits": [
-          "not"
-        ]
-      },
-      {
-        "id": "L-WIKT-KBD-29264",
-        "value": "şimdilik, şu an için",
-        "hits": [
-          "an"
-        ]
-      },
-      {
-        "id": "L-WIKT-KBD-29405",
-        "value": "bir an önce, olabildiğince çabuk",
-        "hits": [
-          "an"
-        ]
-      },
-      {
-        "id": "L-WIKT-KBD-30285",
-        "value": "Kur'an-ı Kerim'in belirli surelerini içeren dinî kitap, en'am",
-        "hits": [
-          "an",
-          "in"
-        ]
-      },
-      {
-        "id": "L-WIKT-KBD-30449",
-        "value": "Kur'an-ı Kerim okunarak yapılan cenaze anma ve hatim meclisi",
-        "hits": [
-          "an"
-        ]
-      },
-      {
-        "id": "L-WIKT-KBD-30988",
-        "value": "kenarına yazmak, not düşmek",
-        "hits": [
-          "not"
-        ]
-      },
-      {
-        "id": "L-DZHYP1E-2",
-        "value": "şimdiki zaman, şu an",
-        "hits": [
-          "an"
-        ]
-      },
-      {
-        "id": "L-KHEKHYGUE-37778",
-        "value": "an (bir göz kırpma süresi)",
-        "hits": [
-          "an"
-        ]
-      }
-    ],
+    "trEnglishMixed": [],
     "trEqualsEn": [
       {
         "id": "L-PSYXUABE",

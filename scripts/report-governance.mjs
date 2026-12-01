@@ -269,6 +269,10 @@ const TR_ENGLISH_TOKENS = [
   'with', 'without',
 ];
 const TR_ENGLISH_PATTERNS = ['^causative\\b', '^indefinite\\b'];
+// B (karma) dalında Türkçe karakter veya Kiril içeren metinlerde Türkçe homograf /
+// kesme-ek kalıntısı olarak geçen belirteçler ("not koymak", "bir an", "Kur'an-ı Kerim'in"):
+// A (tamamen İngilizce) dalında dokunulmaz — yalnız B (karma) filtresinde hariç tutulur.
+const TR_HOMOGRAPH_TOKENS = new Set(['not', 'an', 'in']);
 
 /** TR metninde eşleşen İngilizce belirteçlerini döndürür (boşsa hiçbiri).
  *
@@ -344,8 +348,11 @@ export function computeTranslationsAudit(lexemes) {
       const hits = detectTrEnglish(tr);
       if (hits.length > 0) {
         if (TURKISH_CHAR_RE.test(tr) || CYRILLIC_RE.test(tr)) {
-          trEnglishMixed += 1;
-          push('trEnglishMixed', x, tr, hits);
+          const mixedHits = hits.filter((h) => !TR_HOMOGRAPH_TOKENS.has(h));
+          if (mixedHits.length > 0) {
+            trEnglishMixed += 1;
+            push('trEnglishMixed', x, tr, mixedHits);
+          }
         } else {
           trEnglishFull += 1;
           push('trEnglishFull', x, tr, hits);

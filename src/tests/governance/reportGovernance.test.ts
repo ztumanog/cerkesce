@@ -139,8 +139,8 @@ describe('computeTranslationsAudit', () => {
       id: 'L-ENG', translations: { tr: 'indefinite someone', en: 'شخص', ru: 'бук восточный (Fadus orientalis)', ar: 'شخص' },
     },
     {
-      // TR İngilizce B (karma): İngilizce kelime + Türkçe karakter ("not" homografı)
-      id: 'L-MIX', translations: { tr: 'işareti not koymak', en: 'to put', ru: 'класть', ar: 'يضع' },
+      // TR İngilizce B (karma): gerçek İngilizce kelime + Türkçe karakter
+      id: 'L-MIX', translations: { tr: 'işareti with koymak', en: 'to put', ru: 'класть', ar: 'يضع' },
     },
     {
       // Tümü boş
@@ -173,6 +173,19 @@ describe('computeTranslationsAudit', () => {
     expect(t.trEnglishFull).toBe(0);
     expect(t.trEnglishMixed).toBe(0);
     expect(t.trEqualsEn).toBe(0);
+  });
+
+  it("B (karma) dalında Türkçe not/an/in homograflarını eler, A dalına dokunmaz", () => {
+    const t = computeTranslationsAudit([
+      { id: 'L-HOM-1', translations: { tr: 'noktalama işareti / not koymak', en: 'to note', ru: 'отмечать', ar: 'يسجل' } },
+      { id: 'L-HOM-2', translations: { tr: 'şimdilik, şu an için', en: 'for now', ru: 'пока', ar: 'حاليا' } },
+      { id: 'L-HOM-3', translations: { tr: "Kur'an-ı Kerim'in belirli surelerini içeren dinî kitap, en'am", en: 'prayer book', ru: 'сборник сур', ar: 'كتاب' } },
+      // Tamamen İngilizce (Türkçe karakter/Kiril yok): A dalında sayılmaya devam etmeli
+      { id: 'L-ENG-A', translations: { tr: 'not strong, gem in a ring, an adult look', en: 'different', ru: 'разный', ar: 'مختلف' } },
+    ]);
+    expect(t.trEnglishMixed).toBe(0);
+    expect(t.trEnglishFull).toBe(1);
+    expect(t.samples.trEnglishFull[0].id).toBe('L-ENG-A');
   });
 });
 
