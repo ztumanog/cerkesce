@@ -26386,7 +26386,8 @@
       "L-ZYZMYSHCH1EZH",
       "L-WIKT-KBD-36060",
       "L-USHCH1A",
-      "L-WIKT-KBD-33520"
+      "L-WIKT-KBD-33520",
+      "L-SHCH1EKHEGUE"
     ],
     "productivity": {
       "totalLexemes": 407,
@@ -26604,7 +26605,8 @@
       "L-ZEDESHCH1YGUU",
       "L-AUTO-01392",
       "L-ISHCH1AGYMK1E",
-      "L-SHCH1AGSHCH1EDZ"
+      "L-SHCH1AGSHCH1EDZ",
+      "L-ZEK1ERYSHCH1A"
     ],
     "productivity": {
       "totalLexemes": 47,
@@ -37837,7 +37839,9 @@
       "L-AUTO-00970",
       "L-WIKT-KBD-33208",
       "L-ZHE1E",
-      "L-WIKT-KBD-31305"
+      "L-WIKT-KBD-31305",
+      "L-ZYKHUZHA1ER",
+      "L-KHUZHA1ER"
     ],
     "productivity": {
       "totalLexemes": 28,
@@ -51375,7 +51379,8 @@
       "L-ZESHCH-ENEN",
       "L-ZETENEN",
       "L-ZIGHENEN",
-      "L-APAZHEV-P1-068"
+      "L-APAZHEV-P1-068",
+      "L-NAKHUU"
     ],
     "notes": "KİLİTLENMEK ailesi (н).",
     "productivity": {
@@ -54575,7 +54580,8 @@
       "L-ZEXEDEZHYN",
       "L-ZEXEDYZHEN",
       "L-ZEXUEDIT",
-      "L-KBDNEW-40905"
+      "L-KBDNEW-40905",
+      "L-MYPKHUEDU"
     ],
     "notes": "Üzerine dikmek, ilintelmek ailesi (д).",
     "productivity": {
@@ -68301,7 +68307,8 @@
       "L-PASHENYGHE",
       "L-AUTO-00915",
       "L-PASHTYKH",
-      "L-APAZHEV-G9-30"
+      "L-APAZHEV-G9-30",
+      "L-PASHTYKHYGUE"
     ],
     "notes": "championship, leadership ailesi (паш).",
     "productivity": {
@@ -172799,7 +172806,8 @@
       "L-WIKT-KBD-35640",
       "L-WIKT-KBD-35772",
       "L-KBDNEW-40921",
-      "L-KBDNEW-40986"
+      "L-KBDNEW-40986",
+      "L-UZYSHCHYMYGUGU"
     ]
   },
   {
@@ -177936,5 +177944,26 @@
     ],
     "rootForm": "хыжь",
     "rootId": "R-XYZH"
+  },
+  {
+    "id": "WF-R-KHERZH",
+    "_source": "notebooklm-curation-2026",
+    "lexemeIds": [
+      "L-GHEKHERZHEN",
+      "L-WIKT-KBD-31120"
+    ],
+    "productivity": {
+      "totalLexemes": 2,
+      "corpusFrequency": 0
+    },
+    "rootIds": [
+      "R-KHERZH"
+    ],
+    "conceptIds": [
+      "MOVE",
+      "NOT"
+    ],
+    "rootForm": "хъэрж",
+    "rootId": "R-KHERZH"
   }
 ]
