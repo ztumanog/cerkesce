@@ -10226,7 +10226,6 @@
         "L-PESHCH-EK-UETYN",
         "L-PESHCH-EUVEN",
         "L-TXYKUTS",
-        "L-TXY-UPSHCH-E",
         "L-PE-USHE",
         "L-PEGHUM",
         "L-PERYTS-EFTYN",
@@ -11122,7 +11121,6 @@
       "L-PESHCH-EK-UETYN",
       "L-PESHCH-EUVEN",
       "L-TXYKUTS",
-      "L-TXY-UPSHCH-E",
       "L-PE-USHE",
       "L-PEGHUM",
       "L-PERYTS-EFTYN",
@@ -30674,7 +30672,8 @@
         "L-WIKT-KBD-35560",
         "L-IF-ESHCHYPSU",
         "L-F1ESHCHKUEANSHE",
-        "L-F1ESHCHNYGHEKUEANSHE"
+        "L-F1ESHCHNYGHEKUEANSHE",
+        "L-F1ESHCHNYGHEPXENZH"
       ]
     },
     "lexemeIds": [
@@ -30713,7 +30712,8 @@
       "L-WIKT-KBD-35560",
       "L-IF-ESHCHYPSU",
       "L-F1ESHCHKUEANSHE",
-      "L-F1ESHCHNYGHEKUEANSHE"
+      "L-F1ESHCHNYGHEKUEANSHE",
+      "L-F1ESHCHNYGHEPXENZH"
     ],
     "meaning": "ciddiyet, ciddi",
     "translations": {
@@ -63946,16 +63946,13 @@
       "L-WIKT-KBD-31508",
       "L-ZHE",
       "L-KEEDZHEN",
-      "L-KEEMYZEGH",
       "L-ZHEU",
       "L-MAZHUSIY",
-      "L-KEEZEGH",
       "L-KEELYN",
       "L-KEEUEN",
       "L-SHCHOLEKHU",
       "L-KEEBLAGHE",
       "L-KEEGHELYN",
-      "L-KEEZEGHYU",
       "L-KEEKUEN",
       "L-ZHA-2",
       "L-KEESYN-2",
@@ -64004,7 +64001,6 @@
       "L-KBD-02391",
       "L-KBD-02394",
       "L-KBD-02395",
-      "L-KBD-02397",
       "L-KBD-02398",
       "L-KBD-02399",
       "L-KBD-02401",
@@ -64974,8 +64970,6 @@
       "L-ZERYSHCH-EMYZEGHEN",
       "L-UZEGHEN",
       "L-AUTO-00661",
-      "L-KEEMYZEGH",
-      "L-KEEZEGH",
       "L-EZEGHYN",
       "L-TEGHEZEGHEN",
       "L-IGHEZEGHEN",
@@ -64995,7 +64989,6 @@
       "L-KBD-01534",
       "L-KBD-01537",
       "L-KBD-01701",
-      "L-KBD-02397",
       "L-KBD-05235",
       "L-XUEZEGHEN",
       "L-SHCHHERYZEGHEN",
@@ -65017,7 +65010,11 @@
       "L-ZEXEMYZAGHE",
       "L-IGHEZEGHEZEN",
       "L-KEEZEGHUU",
-      "L-KBDNEW-41006"
+      "L-KBDNEW-41006",
+      "L-KBD-02397",
+      "L-KEEZEGH",
+      "L-KEEMYZEGH",
+      "L-KEEZEGHYU"
     ],
     "productivity": {
       "lexemeCount": 10,
@@ -65056,7 +65053,11 @@
         "L-ZEXEMYZAGHE",
         "L-IGHEZEGHEZEN",
         "L-KEEZEGHUU",
-        "L-KBDNEW-41006"
+        "L-KBDNEW-41006",
+        "L-KBD-02397",
+        "L-KEEZEGH",
+        "L-KEEMYZEGH",
+        "L-KEEZEGHYU"
       ]
     }
   },
@@ -95201,7 +95202,8 @@
       "L-KHUAPSERILE",
       "L-KHUAPSENE-U",
       "L-KBD-04774",
-      "L-KHUAPSEN"
+      "L-KHUAPSEN",
+      "L-KHUAPSASHE"
     ],
     "productivity": {
       "lexemeCount": 3,
@@ -95215,7 +95217,8 @@
         "L-KHUAPSAP-E",
         "L-KHUAPSERILE",
         "L-KHUAPSENE-U",
-        "L-KHUAPSEN"
+        "L-KHUAPSEN",
+        "L-KHUAPSASHE"
       ]
     }
   },
@@ -148300,7 +148303,8 @@
         "L-KHEKHYGUE-37992",
         "L-ZEF-ETKHA",
         "L-ZYF-ETKHYN",
-        "L-URATKHEN"
+        "L-URATKHEN",
+        "L-KEETKHYXA"
       ]
     },
     "lexemeIds": [
@@ -148419,7 +148423,8 @@
       "L-KHEKHYGUE-37992",
       "L-ZEF-ETKHA",
       "L-ZYF-ETKHYN",
-      "L-URATKHEN"
+      "L-URATKHEN",
+      "L-KEETKHYXA"
     ]
   },
   {
@@ -165407,6 +165412,542 @@
     "lexemeIds": [
       "L-KBD-02618",
       "L-KURMAKEEYSYDZH"
+    ]
+  },
+  {
+    "id": "R-CHET-FOLD",
+    "form": "чэт",
+    "ipa": "tʂɐt",
+    "primaryMeaning": "ağıl, koyun ağılı",
+    "secondaryMeanings": [
+      "овчарня",
+      "sheep pen, sheepfold"
+    ],
+    "semanticDomains": [
+      "Hayvancılık",
+      "Mimari"
+    ],
+    "dialectVariants": {
+      "kbd": "чэт"
+    },
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 14,
+      "compoundCount": 0
+    },
+    "notes": "Kabardeyce 'koyun ağılı / kümes' (tavuk anlamındaki R-DZHED'den ayrı leksik kök).",
+    "_source": "notebooklm-curation-2026",
+    "wordFamily": {
+      "id": "WF-R-CHET-FOLD",
+      "lexemeIds": [
+        "L-CHET"
+      ]
+    },
+    "lexemeIds": [
+      "L-CHET"
+    ]
+  },
+  {
+    "id": "R-F1AMYSHCH1",
+    "form": "фӀамыщӀ",
+    "ipa": "fʼamǝɕʼ",
+    "primaryMeaning": "kömür",
+    "secondaryMeanings": [
+      "уголь",
+      "coal"
+    ],
+    "semanticDomains": [
+      "Doğa",
+      "Madde"
+    ],
+    "dialectVariants": {
+      "ady": "фӀамыщӀ",
+      "kbd": "фӀамыщӀ"
+    },
+    "productivity": {
+      "lemmaCount": 2,
+      "corpusFrequency": 45,
+      "compoundCount": 0
+    },
+    "notes": "Özgün Çerkesçe 'kömür' kökü (L-F1AMYSHCH1 ve L-F1AMESHCH1 birleştirildi).",
+    "_source": "notebooklm-curation-2026",
+    "wordFamily": {
+      "id": "WF-F1AMYSHCH1",
+      "lexemeIds": [
+        "L-F1AMYSHCH1",
+        "L-F1AMESHCH1"
+      ]
+    },
+    "lexemeIds": [
+      "L-F1AMYSHCH1",
+      "L-F1AMESHCH1"
+    ]
+  },
+  {
+    "id": "R-TXY-UPSHCH",
+    "form": "тхыӀупщӀэ",
+    "ipa": "txǝʔʷpɕʼɐ",
+    "primaryMeaning": "omur, omurga kemiği",
+    "secondaryMeanings": [
+      "позвонок",
+      "vertebra, spine"
+    ],
+    "semanticDomains": [
+      "Anatomi"
+    ],
+    "dialectVariants": {
+      "ady": "тхыӀупчӀэ",
+      "kbd": "тхыӀупщӀэ"
+    },
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0,
+      "compoundCount": 0
+    },
+    "notes": "Omurga/omur kemiği gövdesi (L-TXY-UPSHCH-E yanlış R-PE'den taşındı).",
+    "_source": "notebooklm-curation-2026",
+    "wordFamily": {
+      "id": "WF-R-TXY-UPSHCH",
+      "lexemeIds": [
+        "L-TXY1UPSHCH1E",
+        "L-TXY-UPSHCH-E"
+      ]
+    },
+    "lexemeIds": [
+      "L-TXY1UPSHCH1E",
+      "L-TXY-UPSHCH-E"
+    ]
+  },
+  {
+    "id": "R-QUMAL",
+    "form": "къумал",
+    "ipa": "qʹʷǝmɑ:l",
+    "primaryMeaning": "hain, kalleş, düzenbaz",
+    "secondaryMeanings": [
+      "изменник, предатель",
+      "traitor"
+    ],
+    "semanticDomains": [
+      "İnsan",
+      "Sıfat"
+    ],
+    "dialectVariants": {
+      "ady": "къумал",
+      "kbd": "къумал"
+    },
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 8,
+      "compoundCount": 0
+    },
+    "notes": "Hain, kurnaz/hilekâr kimse (къумалэ 'şefkat' maddesinden ayrıdır).",
+    "_source": "notebooklm-curation-2026",
+    "wordFamily": {
+      "id": "WF-QUMAL",
+      "lexemeIds": [
+        "L-KUEMAL"
+      ]
+    },
+    "lexemeIds": [
+      "L-KUEMAL"
+    ]
+  },
+  {
+    "id": "R-QUDAN",
+    "form": "къудан",
+    "ipa": "qʹʷǝ'dɑ:n",
+    "primaryMeaning": "babayiğit, iri yarı, heybetli",
+    "secondaryMeanings": [
+      "статный, стройный",
+      "burly, well-built"
+    ],
+    "semanticDomains": [
+      "İnsan",
+      "Sıfat"
+    ],
+    "dialectVariants": {
+      "kbd": "къудан"
+    },
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0,
+      "compoundCount": 0
+    },
+    "notes": "Statur/heybet bildiren niteleme kökü.",
+    "_source": "notebooklm-curation-2026",
+    "wordFamily": {
+      "id": "WF-QUDAN",
+      "lexemeIds": [
+        "L-KBD-02600"
+      ]
+    },
+    "lexemeIds": [
+      "L-KBD-02600"
+    ]
+  },
+  {
+    "id": "R-QUBAS",
+    "form": "къубас",
+    "ipa": "qʹʷǝ'bɑ:s",
+    "primaryMeaning": "ham deri, tabaklanmamış deri",
+    "secondaryMeanings": [
+      "сыромять",
+      "raw hide, untanned leather"
+    ],
+    "semanticDomains": [
+      "Zanaat",
+      "Hayvancılık"
+    ],
+    "dialectVariants": {
+      "kbd": "къубас"
+    },
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0,
+      "compoundCount": 0
+    },
+    "notes": "Tabaklanmamış ham deri.",
+    "_source": "notebooklm-curation-2026",
+    "wordFamily": {
+      "id": "WF-QUBAS",
+      "lexemeIds": [
+        "L-KBD-02599"
+      ]
+    },
+    "lexemeIds": [
+      "L-KBD-02599"
+    ]
+  },
+  {
+    "id": "R-QURYQU",
+    "form": "къурыкъу",
+    "ipa": "qʹʷǝ'rǝqʹʷ",
+    "primaryMeaning": "sırık, uzun değnek",
+    "secondaryMeanings": [
+      "жердь, шест",
+      "pole, rod"
+    ],
+    "semanticDomains": [
+      "Aletler",
+      "Ölçü"
+    ],
+    "dialectVariants": {
+      "kbd": "къурыкъу"
+    },
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0,
+      "compoundCount": 0
+    },
+    "notes": "Uzun sırık / geleneksel uzunluk ölçüsü (4 kulaç / 10 arşın).",
+    "_source": "notebooklm-curation-2026",
+    "wordFamily": {
+      "id": "WF-QW-ROD",
+      "lexemeIds": [
+        "L-KBD-02621"
+      ]
+    },
+    "lexemeIds": [
+      "L-KBD-02621"
+    ]
+  },
+  {
+    "id": "R-QURGHAQ",
+    "form": "къургъакъ",
+    "ipa": "qʹʷǝr'ʁɑ:qʹ",
+    "primaryMeaning": "yol çukuru, engebe",
+    "secondaryMeanings": [
+      "ухабы",
+      "potholes"
+    ],
+    "semanticDomains": [
+      "Doğa",
+      "Yer"
+    ],
+    "dialectVariants": {
+      "kbd": "къургъакъ"
+    },
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0,
+      "compoundCount": 0
+    },
+    "notes": "Bozuk/engebeli yol yarıkları.",
+    "_source": "notebooklm-curation-2026",
+    "wordFamily": {
+      "id": "WF-QURGHAQ",
+      "lexemeIds": [
+        "L-KBD-02616"
+      ]
+    },
+    "lexemeIds": [
+      "L-KBD-02616"
+    ]
+  },
+  {
+    "id": "R-KUARDE",
+    "form": "къуардэ-шардэ",
+    "ipa": "qʹʷɐrdɐˈʂɑ:rdɐ",
+    "primaryMeaning": "şölen, ziyafet telaşı",
+    "secondaryMeanings": [
+      "возня, хлопоты",
+      "feast bustle"
+    ],
+    "semanticDomains": [
+      "Kültür",
+      "Toplum"
+    ],
+    "dialectVariants": {
+      "kbd": "къуардэ-шардэ"
+    },
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0,
+      "compoundCount": 0
+    },
+    "notes": "Bayramlık / şölen hazırlığı telaşını anlatan ikilemeli gövde.",
+    "_source": "notebooklm-curation-2026",
+    "wordFamily": {
+      "id": "WF-KUARDE",
+      "lexemeIds": [
+        "L-KBD-02596"
+      ]
+    },
+    "lexemeIds": [
+      "L-KBD-02596"
+    ]
+  },
+  {
+    "id": "R-ZHAPKHALH",
+    "form": "жьапхъалъэ",
+    "ipa": "ʑapχaɬɐ",
+    "primaryMeaning": "tava, sac, ocak kabı",
+    "secondaryMeanings": [
+      "жаровня",
+      "frying pan, brazier"
+    ],
+    "semanticDomains": [
+      "Mutfak",
+      "Eşya"
+    ],
+    "dialectVariants": {
+      "ady": "жьапхъалъэ",
+      "kbd": "жьапхъалъэ"
+    },
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0,
+      "compoundCount": 0
+    },
+    "notes": "Bileşik ocak kabı adı (жьэ + пхъэ + -лъэ).",
+    "_source": "notebooklm-curation-2026",
+    "wordFamily": {
+      "id": "WF-ZHAPKHALH",
+      "lexemeIds": [
+        "L-ZHAPKHALHE"
+      ]
+    },
+    "lexemeIds": [
+      "L-ZHAPKHALHE"
+    ]
+  },
+  {
+    "id": "R-ZHEGUNDE",
+    "form": "жьэгундэ",
+    "ipa": "ʑɐgʷndɐ",
+    "primaryMeaning": "pancar, şalgam",
+    "secondaryMeanings": [
+      "свёкла",
+      "beet"
+    ],
+    "semanticDomains": [
+      "Bitkiler",
+      "Beslenme"
+    ],
+    "dialectVariants": {
+      "ady": "жьэгундэ",
+      "kbd": "жьэгундэ"
+    },
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0,
+      "compoundCount": 0
+    },
+    "notes": "Özgün sebze adı.",
+    "_source": "notebooklm-curation-2026",
+    "wordFamily": {
+      "id": "WF-ZHEGUND",
+      "lexemeIds": [
+        "L-ZHEGUNDE"
+      ]
+    },
+    "lexemeIds": [
+      "L-ZHEGUNDE"
+    ]
+  },
+  {
+    "id": "R-KHISHCHE",
+    "form": "хъищэ",
+    "ipa": "χiɕɐ",
+    "primaryMeaning": "rivayet, hikâye, masal",
+    "secondaryMeanings": [
+      "предание, сказание",
+      "legend, tale"
+    ],
+    "semanticDomains": [
+      "Edebiyat",
+      "Kültür"
+    ],
+    "dialectVariants": {
+      "ady": "хъищэ",
+      "kbd": "хъищэ"
+    },
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0,
+      "compoundCount": 0
+    },
+    "notes": "Sözlü anlatı / rivayet terimi.",
+    "_source": "notebooklm-curation-2026",
+    "wordFamily": {
+      "id": "WF-KHISHCH",
+      "lexemeIds": [
+        "L-KHISHCHE"
+      ]
+    },
+    "lexemeIds": [
+      "L-KHISHCHE"
+    ]
+  },
+  {
+    "id": "R-K-ENTS-YGHU",
+    "form": "кӀэнцӀыгъу",
+    "ipa": "kʼɐntsʼǝʁʷ",
+    "primaryMeaning": "zayıf, cılız, arık",
+    "secondaryMeanings": [
+      "тощий, худой",
+      "thin, lean"
+    ],
+    "semanticDomains": [
+      "Sıfat",
+      "Anatomi"
+    ],
+    "dialectVariants": {
+      "kbd": "кӀэнцӀыгъу"
+    },
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0,
+      "compoundCount": 0
+    },
+    "notes": "Fiziksel zayıflık bildiren sıfat.",
+    "_source": "notebooklm-curation-2026",
+    "wordFamily": {
+      "id": "WF-K_ENTS_YGHU",
+      "lexemeIds": [
+        "L-K-ENTS-YGHU"
+      ]
+    },
+    "lexemeIds": [
+      "L-K-ENTS-YGHU"
+    ]
+  },
+  {
+    "id": "R-EXUTEM",
+    "form": "ехутэм",
+    "ipa": "exwtɐm",
+    "primaryMeaning": "sert, katı",
+    "secondaryMeanings": [
+      "жёсткий, твёрдый",
+      "hard, strict"
+    ],
+    "semanticDomains": [
+      "Sıfat"
+    ],
+    "dialectVariants": {
+      "ady": "ефтэм",
+      "kbd": "ехутэм"
+    },
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0,
+      "compoundCount": 0
+    },
+    "notes": "Karakter veya doku sertliği nitelemesi.",
+    "_source": "notebooklm-curation-2026",
+    "wordFamily": {
+      "id": "WF-EXUTEM",
+      "lexemeIds": [
+        "L-EXUTEM"
+      ]
+    },
+    "lexemeIds": [
+      "L-EXUTEM"
+    ]
+  },
+  {
+    "id": "R-KUEENARU",
+    "form": "къуенару",
+    "ipa": "qʷenarw",
+    "primaryMeaning": "hastalık (senüroz)",
+    "secondaryMeanings": [
+      "ценуроз",
+      "coenurosis"
+    ],
+    "semanticDomains": [
+      "Sağlık",
+      "Hayvancılık"
+    ],
+    "dialectVariants": {
+      "kbd": "къуенару"
+    },
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0,
+      "compoundCount": 0
+    },
+    "notes": "Küçükbaş hayvan hastalığı / dert.",
+    "_source": "notebooklm-curation-2026",
+    "wordFamily": {
+      "id": "WF-KUEENARU",
+      "lexemeIds": [
+        "L-KUEENARU"
+      ]
+    },
+    "lexemeIds": [
+      "L-KUEENARU"
+    ]
+  },
+  {
+    "id": "R-GHAKH",
+    "form": "гъахъэ",
+    "ipa": "ʁaχɐ",
+    "primaryMeaning": "eylem, fiil",
+    "secondaryMeanings": [
+      "действие, глагол",
+      "action, deed"
+    ],
+    "semanticDomains": [
+      "Dilbilgisi"
+    ],
+    "dialectVariants": {
+      "ady": "ГЪАХЪЭ"
+    },
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0,
+      "compoundCount": 0
+    },
+    "notes": "Adıgece dilbilgisinde eylem/fiil terimi.",
+    "_source": "notebooklm-curation-2026",
+    "wordFamily": {
+      "id": "WF-GHAKH",
+      "lexemeIds": [
+        "L-GHAKHE"
+      ]
+    },
+    "lexemeIds": [
+      "L-GHAKHE"
     ]
   }
 ]

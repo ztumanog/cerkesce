@@ -4726,7 +4726,6 @@
     "id": "WF-CHET",
     "_source": "roots.json",
     "lexemeIds": [
-      "L-CHET",
       "L-VERIFIED-00694"
     ],
     "productivity": {
@@ -7351,7 +7350,6 @@
       "L-F-EKHUS",
       "L-F-EL-YK",
       "L-F-EY",
-      "L-F1AMESHCH1",
       "L-FA",
       "L-FABE",
       "L-FABRIK",
@@ -21886,7 +21884,6 @@
       "L-TANALHXUE",
       "L-TAPEK-E",
       "L-TSUMPE",
-      "L-TXY-UPSHCH-E",
       "L-TXYKUTS",
       "L-UAPEK-E",
       "L-UPELE",
@@ -36540,7 +36537,6 @@
       "L-KEEDZHEN",
       "L-CHYZHEU",
       "L-EZHEN",
-      "L-KEEMYZEGH",
       "L-ZHEU",
       "L-MELAZHE",
       "L-MAZHUSIY",
@@ -36549,7 +36545,6 @@
       "L-EGHEZHEN",
       "L-ZHEXEUEN",
       "L-FEZHEN",
-      "L-KEEZEGH",
       "L-KEELYN",
       "L-EZHEZHYN",
       "L-CHYZHE",
@@ -36565,7 +36560,6 @@
       "L-KHYZHE",
       "L-EZHE",
       "L-ZHAZHE",
-      "L-KEEZEGHYU",
       "L-KEEKUEN",
       "L-ZHA-2",
       "L-KEESYN-2",
@@ -36658,7 +36652,6 @@
       "L-KBD-02392",
       "L-KBD-02394",
       "L-KBD-02395",
-      "L-KBD-02397",
       "L-KBD-02398",
       "L-KBD-02399",
       "L-KBD-02401",
@@ -41571,8 +41564,11 @@
     "conceptIds": [
       "FUSS"
     ],
-    "rootForm": "kuarde",
-    "rootId": null
+    "rootForm": "къуардэ-шардэ",
+    "rootId": "R-KUARDE",
+    "rootIds": [
+      "R-KUARDE"
+    ]
   },
   {
     "id": "WF-ADYGE-DIALECT",
@@ -41803,7 +41799,10 @@
       "ARAB_CART"
     ],
     "rootForm": "къурыкъу",
-    "rootId": null
+    "rootId": "R-QURYQU",
+    "rootIds": [
+      "R-QURYQU"
+    ]
   },
   {
     "id": "WF-QW-DRY",
@@ -41961,8 +41960,11 @@
     "conceptIds": [
       "RAWHIDE"
     ],
-    "rootForm": "qubas",
-    "rootId": null
+    "rootForm": "къубас",
+    "rootId": "R-QUBAS",
+    "rootIds": [
+      "R-QUBAS"
+    ]
   },
   {
     "id": "WF-QUDAN",
@@ -41978,8 +41980,11 @@
     "conceptIds": [
       "SLENDER"
     ],
-    "rootForm": "qudan",
-    "rootId": null
+    "rootForm": "къудан",
+    "rootId": "R-QUDAN",
+    "rootIds": [
+      "R-QUDAN"
+    ]
   },
   {
     "id": "WF-QUEYSHTHE",
@@ -42047,8 +42052,11 @@
     "conceptIds": [
       "ROAD"
     ],
-    "rootForm": "qurghaq",
-    "rootId": null
+    "rootForm": "къургъакъ",
+    "rootId": "R-QURGHAQ",
+    "rootIds": [
+      "R-QURGHAQ"
+    ]
   },
   {
     "id": "WF-KUE-BEHIND",
@@ -42907,8 +42915,11 @@
     "conceptIds": [
       "TRAITOR"
     ],
-    "rootForm": "qumal",
-    "rootId": null
+    "rootForm": "къумал",
+    "rootId": "R-QUMAL",
+    "rootIds": [
+      "R-QUMAL"
+    ]
   },
   {
     "id": "WF-BEKXH",
@@ -67734,7 +67745,11 @@
       "L-ZEMYZEGH",
       "L-ZERYSHCH-EMYZEGHEN",
       "L-APAZHEV-P2-001",
-      "L-KBDNEW-41006"
+      "L-KBDNEW-41006",
+      "L-KBD-02397",
+      "L-KEEZEGH",
+      "L-KEEMYZEGH",
+      "L-KEEZEGHYU"
     ],
     "notes": "удержаться <font color='slategray' ailesi (зэгъ).",
     "productivity": {
@@ -124608,8 +124623,11 @@
       "totalLexemes": 1,
       "corpusFrequency": 0
     },
-    "rootForm": "ГЪАХЪЭ",
-    "rootId": null
+    "rootForm": "гъахъэ",
+    "rootId": "R-GHAKH",
+    "rootIds": [
+      "R-GHAKH"
+    ]
   },
   {
     "id": "WF-GHUABZHE_F_YTS_AF",
@@ -128464,7 +128482,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "ехутэм",
-    "rootId": null
+    "rootId": "R-EXUTEM",
+    "rootIds": [
+      "R-EXUTEM"
+    ]
   },
   {
     "id": "WF-EKHUL_ENYGHENSH",
@@ -129114,7 +129135,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "жьапхъалъэ",
-    "rootId": null
+    "rootId": "R-ZHAPKHALH",
+    "rootIds": [
+      "R-ZHAPKHALH"
+    ]
   },
   {
     "id": "WF-ZHEBYD",
@@ -129155,7 +129179,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "жьэгундэ",
-    "rootId": null
+    "rootId": "R-ZHEGUNDE",
+    "rootIds": [
+      "R-ZHEGUNDE"
+    ]
   },
   {
     "id": "WF-ZHEGUHEKU",
@@ -140657,7 +140684,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "къуенару",
-    "rootId": null
+    "rootId": "R-KUEENARU",
+    "rootIds": [
+      "R-KUEENARU"
+    ]
   },
   {
     "id": "WF-KUELAY",
@@ -144515,7 +144545,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "кӀэнцӀыгъу",
-    "rootId": null
+    "rootId": "R-K-ENTS-YGHU",
+    "rootIds": [
+      "R-K-ENTS-YGHU"
+    ]
   },
   {
     "id": "WF-K_EPEGHU",
@@ -159947,15 +159980,19 @@
     "notes": "karisik govde ailesi - batch 46",
     "_source": "mixed-batch46-2026-safe",
     "lexemeIds": [
-      "L-F1AMYSHCH1"
+      "L-F1AMYSHCH1",
+      "L-F1AMESHCH1"
     ],
     "productivity": {
-      "lemmaCount": 1,
-      "totalLexemes": 1,
+      "lemmaCount": 2,
+      "totalLexemes": 2,
       "corpusFrequency": 0
     },
-    "rootForm": "фІамыщІ",
-    "rootId": null
+    "rootForm": "фӀамыщӀ",
+    "rootId": "R-F1AMYSHCH1",
+    "rootIds": [
+      "R-F1AMYSHCH1"
+    ]
   },
   {
     "id": "WF-F1ANEZHAN",
@@ -161735,7 +161772,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "хъищэ",
-    "rootId": null
+    "rootId": "R-KHISHCHE",
+    "rootIds": [
+      "R-KHISHCHE"
+    ]
   },
   {
     "id": "WF-KHU_BZY",
@@ -178002,5 +178042,44 @@
     ],
     "rootForm": "къурмакъей",
     "rootId": "R-KURMAK"
+  },
+  {
+    "id": "WF-R-CHET-FOLD",
+    "_source": "notebooklm-curation-2026",
+    "lexemeIds": [
+      "L-CHET"
+    ],
+    "productivity": {
+      "totalLexemes": 1,
+      "corpusFrequency": 14
+    },
+    "rootIds": [
+      "R-CHET-FOLD"
+    ],
+    "conceptIds": [
+      "SHEEPFOLD"
+    ],
+    "rootForm": "чэт",
+    "rootId": "R-CHET-FOLD"
+  },
+  {
+    "id": "WF-R-TXY-UPSHCH",
+    "_source": "notebooklm-curation-2026",
+    "lexemeIds": [
+      "L-TXY1UPSHCH1E",
+      "L-TXY-UPSHCH-E"
+    ],
+    "productivity": {
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootIds": [
+      "R-TXY-UPSHCH"
+    ],
+    "conceptIds": [
+      "OMUR"
+    ],
+    "rootForm": "тхыӀупщӀэ",
+    "rootId": "R-TXY-UPSHCH"
   }
 ]
