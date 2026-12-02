@@ -33232,7 +33232,8 @@
       "L-WIKT-KBD-35536",
       "L-WIKT-KBD-36127",
       "L-WIKT-KBD-36924",
-      "L-WIKT-KBD-37414"
+      "L-WIKT-KBD-37414",
+      "L-UAUBEN"
     ],
     "productivity": {
       "totalLexemes": 5,
@@ -177662,5 +177663,57 @@
     ],
     "rootForm": "мыблэж",
     "rootId": "R-MYBLEZH"
+  },
+  {
+    "id": "WF-R-GHEZ",
+    "_source": "notebooklm-curation-2026",
+    "lexemeIds": [
+      "L-KEIGHEZEZHAR",
+      "L-KEYZYPXUEMYGHEZEZHYN",
+      "L-KEYTEGHEZEZH",
+      "L-EGAZE",
+      "L-TEGAZE",
+      "L-DEGEZEYA"
+    ],
+    "productivity": {
+      "totalLexemes": 6,
+      "corpusFrequency": 0
+    },
+    "rootIds": [
+      "R-GHEZ"
+    ],
+    "conceptIds": [
+      "HANDING",
+      "IRREVERSIBLE",
+      "NARRATE",
+      "RECURRING",
+      "TURNS",
+      "VERTICALLY"
+    ],
+    "rootForm": "гъэз",
+    "rootId": "R-GHEZ"
+  },
+  {
+    "id": "WF-R-FEDZH",
+    "_source": "notebooklm-curation-2026",
+    "lexemeIds": [
+      "L-FEDZHAGE",
+      "L-FEDZHENYGE",
+      "L-WIKT-KBD-32444"
+    ],
+    "productivity": {
+      "totalLexemes": 3,
+      "corpusFrequency": 0
+    },
+    "rootIds": [
+      "R-FEDZH"
+    ],
+    "conceptIds": [
+      "DAMAGE_BY_WIND_ROB",
+      "EMOTION",
+      "PLAINNESS"
+    ],
+    "rootForm": "фэдж",
+    "rootId": "R-FEDZH"
   }
 ]

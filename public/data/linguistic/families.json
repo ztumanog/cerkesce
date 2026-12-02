@@ -127029,7 +127029,7 @@
       "R-UBE"
     ],
     "rootCount": 3,
-    "lexemeCount": 16,
+    "lexemeCount": 17,
     "corpusFrequency": 11,
     "dialects": {
       "COMMON": 2,
@@ -127051,7 +127051,8 @@
       "L-WIKT-KBD-35536",
       "L-WIKT-KBD-36127",
       "L-WIKT-KBD-36924",
-      "L-WIKT-KBD-37414"
+      "L-WIKT-KBD-37414",
+      "L-UAUBEN"
     ]
   },
   {
@@ -154519,6 +154520,46 @@
     "lexemeIds": [
       "L-ZEMYBLEZH",
       "L-EMYBLEZH"
+    ]
+  },
+  {
+    "id": "WF-R-GHEZ",
+    "kind": "root-family",
+    "rootIds": [
+      "R-GHEZ"
+    ],
+    "rootCount": 1,
+    "lexemeCount": 6,
+    "corpusFrequency": 0,
+    "dialects": {
+      "KBD": 5,
+      "COMMON": 1
+    },
+    "lexemeIds": [
+      "L-KEIGHEZEZHAR",
+      "L-KEYZYPXUEMYGHEZEZHYN",
+      "L-KEYTEGHEZEZH",
+      "L-EGAZE",
+      "L-TEGAZE",
+      "L-DEGEZEYA"
+    ]
+  },
+  {
+    "id": "WF-R-FEDZH",
+    "kind": "root-family",
+    "rootIds": [
+      "R-FEDZH"
+    ],
+    "rootCount": 1,
+    "lexemeCount": 3,
+    "corpusFrequency": 0,
+    "dialects": {
+      "KBD": 3
+    },
+    "lexemeIds": [
+      "L-FEDZHAGE",
+      "L-FEDZHENYGE",
+      "L-WIKT-KBD-32444"
     ]
   }
 ]

@@ -24878,7 +24878,8 @@
         "L-MASHINEGHELAZHE",
         "L-LEZHEPSHCH",
         "L-AUTO-00012",
-        "L-TEGELEZHEK1YN"
+        "L-TEGELEZHEK1YN",
+        "L-BEDZHENDYRYLAZHE"
       ],
       "conceptIds": [
         "ABOUT",
@@ -25009,7 +25010,8 @@
       "L-MASHINEGHELAZHE",
       "L-LEZHEPSHCH",
       "L-AUTO-00012",
-      "L-TEGELEZHEK1YN"
+      "L-TEGELEZHEK1YN",
+      "L-BEDZHENDYRYLAZHE"
     ],
     "productivity": {
       "lemmaCount": 77
@@ -43514,7 +43516,8 @@
         "L-WIKT-KBD-35536",
         "L-WIKT-KBD-36127",
         "L-WIKT-KBD-37414",
-        "L-IUBA"
+        "L-IUBA",
+        "L-UAUBEN"
       ],
       "conceptIds": [
         "KITCHEN",
@@ -43560,7 +43563,8 @@
       "L-WIKT-KBD-35536",
       "L-WIKT-KBD-36127",
       "L-WIKT-KBD-37414",
-      "L-IUBA"
+      "L-IUBA",
+      "L-UAUBEN"
     ],
     "productivity": {
       "lemmaCount": 24
@@ -80813,7 +80817,8 @@
       "L-WIKT-KBD-35938",
       "L-WIKT-KBD-35939",
       "L-WIKT-KBD-36489",
-      "L-IBEN"
+      "L-IBEN",
+      "L-BENYSHCH"
     ],
     "productivity": {
       "lexemeCount": 7,
@@ -80844,7 +80849,8 @@
         "L-WIKT-KBD-35939",
         "L-WIKT-KBD-36489",
         "L-IBEN",
-        "L-SHCHEBEN"
+        "L-SHCHEBEN",
+        "L-BENYSHCH"
       ]
     }
   },
@@ -117789,7 +117795,8 @@
     ],
     "lexemeIds": [
       "L-PSHCH-ASHCHE",
-      "L-PSHCHASHCHAPLHE"
+      "L-PSHCHASHCHAPLHE",
+      "L-PSHCH-ASHCHELHELHEGHUE"
     ],
     "productivity": {
       "lexemeCount": 2,
@@ -117801,7 +117808,8 @@
       "id": "WF-PSHCHASHCH",
       "lexemeIds": [
         "L-PSHCH-ASHCHE",
-        "L-PSHCHASHCHAPLHE"
+        "L-PSHCHASHCHAPLHE",
+        "L-PSHCH-ASHCHELHELHEGHUE"
       ]
     }
   },
@@ -122668,7 +122676,8 @@
     ],
     "lexemeIds": [
       "L-KEANTS-UUAPSHCHE",
-      "L-KBD-02341"
+      "L-KBD-02341",
+      "L-AUTO-00745"
     ],
     "productivity": {
       "lexemeCount": 1,
@@ -164442,6 +164451,88 @@
     "lexemeIds": [
       "L-ZEMYBLEZH",
       "L-EMYBLEZH"
+    ]
+  },
+  {
+    "id": "R-GHEZ",
+    "form": "гъэз",
+    "ipa": "ʁaz",
+    "primaryMeaning": "dönmek, çevirmek, geri dönmek",
+    "secondaryMeanings": [
+      "поворачивать, возвращаться",
+      "to turn, return"
+    ],
+    "semanticDomains": [
+      "Hareket",
+      "Eylem"
+    ],
+    "dialectVariants": {
+      "kbd": "гъэз",
+      "ady": "гъаз"
+    },
+    "productivity": {
+      "lemmaCount": 6,
+      "corpusFrequency": 0,
+      "compoundCount": 0
+    },
+    "notes": "KBD гъэз / ADY гъаз ortak fiil kökü: къигъэзэжар (iade), къызыпхуемыгъэзэжын (geri dönülemez), къытегъэзэж (yineleyen), егъазэ (çeviriyor), тегъазэ, дэгъэзея.",
+    "_source": "notebooklm-curation-2026",
+    "wordFamily": {
+      "id": "WF-R-GHEZ",
+      "lexemeIds": [
+        "L-KEIGHEZEZHAR",
+        "L-KEYZYPXUEMYGHEZEZHYN",
+        "L-KEYTEGHEZEZH",
+        "L-EGAZE",
+        "L-TEGAZE",
+        "L-DEGEZEYA"
+      ]
+    },
+    "lexemeIds": [
+      "L-KEIGHEZEZHAR",
+      "L-KEYZYPXUEMYGHEZEZHYN",
+      "L-KEYTEGHEZEZH",
+      "L-EGAZE",
+      "L-TEGAZE",
+      "L-DEGEZEYA"
+    ]
+  },
+  {
+    "id": "R-FEDZH",
+    "form": "фэдж",
+    "ipa": "fad͡ʒ",
+    "primaryMeaning": "çirkinleşmek, bozulmak, hor görülme",
+    "secondaryMeanings": [
+      "невзрачность, обида, портить вид",
+      "ugliness, disfigurement, offense"
+    ],
+    "semanticDomains": [
+      "Durum",
+      "Özellik"
+    ],
+    "dialectVariants": {
+      "kbd": "фэдж",
+      "ady": "фэдж"
+    },
+    "productivity": {
+      "lemmaCount": 3,
+      "corpusFrequency": 0,
+      "compoundCount": 0
+    },
+    "notes": "Ortak fiil/isim kökü: фэджагъэ (hor/обида), фэджэныгъэ (çirkinlik), уфэджын (dövüp bozmak, çirkinleştirmek).",
+    "_source": "notebooklm-curation-2026",
+    "wordFamily": {
+      "id": "WF-R-FEDZH",
+      "lexemeIds": [
+        "L-FEDZHAGE",
+        "L-FEDZHENYGE",
+        "L-WIKT-KBD-32444"
+      ]
+    },
+    "lexemeIds": [
+      "L-FEDZHAGE",
+      "L-FEDZHENYGE",
+      "L-WIKT-KBD-32444"
     ]
   }
 ]
