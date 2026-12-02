@@ -763085,7 +763085,11 @@
     "en": "kebap",
     "ru": "чэрэзрыжъ; джэрэзрыжьэ",
     "ar": "شاورما، كباب دوّار",
-    "rootIds": []
+    "rootIds": [
+      "R-JEREZ"
+    ],
+    "rootId": "R-JEREZ",
+    "root": "джэрэз"
   },
   {
     "id": "L-DZHESHGYN",
@@ -1072534,7 +1072538,11 @@
     "en": "spread",
     "ru": "растечься",
     "ar": "تفرق / تشتت في كل اتجاه",
-    "rootIds": []
+    "rootIds": [
+      "R-TET"
+    ],
+    "rootId": "R-TET",
+    "root": "тӀэтӀ"
   },
   {
     "id": "L-ZEK-UETS-YT-ET-YN",
@@ -1298809,7 +1298817,11 @@
     "en": "lioness",
     "ru": "львица",
     "ar": "لبؤة (أنثى الأسد)",
-    "rootIds": []
+    "rootIds": [
+      "R-ASLAN"
+    ],
+    "rootId": "R-ASLAN",
+    "root": "аслъэн"
   },
   {
     "id": "L-ASPIRANTURE",
@@ -1331423,7 +1331435,11 @@
     "en": "pickled cucumber, salted cucumber",
     "ru": "солёный огурец",
     "ar": "خيار مخلل / مملح",
-    "rootIds": []
+    "rootIds": [
+      "R-FEU"
+    ],
+    "rootId": "R-FEU",
+    "root": "фӀэӀу"
   },
   {
     "id": "L-NOBERIZE",
@@ -1898360,7 +1898376,12 @@
     "tr": "daim, hababam",
     "en": "always, my dear",
     "ru": "всегда.",
-    "rootIds": []
+    "rootIds": [
+      "R-UVY"
+    ],
+    "rootId": "R-UVY",
+    "root": "увыӀэ",
+    "wordFamilyId": "WF-UVY"
   },
   {
     "form": "муфти",
@@ -1932952,7 +1932973,12 @@
     "tr": "unutulmaz",
     "en": "unforgettable, memorable, indelible",
     "ru": "незабываемый, памятный",
-    "rootIds": []
+    "rootIds": [
+      "R-GHUPSHCH"
+    ],
+    "rootId": "R-GHUPSHCH",
+    "root": "гъупщ",
+    "wordFamilyId": "WF-GHUPSHCH"
   },
   {
     "form": "ящӀа",
@@ -1936000,7 +1936026,12 @@
     "tr": "şefaatçi",
     "en": "intercessor",
     "ru": "заступник, ходатай",
-    "rootIds": []
+    "rootIds": [
+      "R-GHEGHUN"
+    ],
+    "rootId": "R-GHEGHUN",
+    "root": "гъэгъу",
+    "wordFamilyId": "WF-R-GHEGHUN"
   },
   {
     "form": "хуэлӀыкӀуэ",
@@ -1938867,7 +1938898,12 @@
     "tr": "özdenetim",
     "en": "self control",
     "ru": "осмотреться, оглядеться, самоконтроль",
-    "rootIds": []
+    "rootIds": [
+      "R-PLH"
+    ],
+    "rootId": "R-PLH",
+    "root": "плъ",
+    "wordFamilyId": "WF-PLH"
   },
   {
     "form": "хэпхъыхьын",
@@ -1940992,7 +1941028,12 @@
     "tr": "bürümcük",
     "en": "crepe",
     "ru": "креп (шёлковая ткань)",
-    "rootIds": []
+    "rootIds": [
+      "R-SHYL"
+    ],
+    "rootId": "R-SHYL",
+    "root": "шыл",
+    "wordFamilyId": "WF-SHYL"
   },
   {
     "form": "шылэщ",
@@ -2013117,7 +2013158,12 @@
     "tr": "pof!, pat! (yumuşak bir nesnenin yere düşme sesi)",
     "en": "plop!, thump! (sound of a soft object falling)",
     "ru": "междом. звук падения мягкого предмета",
-    "rootIds": []
+    "rootIds": [
+      "R-FUMP1"
+    ],
+    "rootId": "R-FUMP1",
+    "root": "фымпӀэ",
+    "wordFamilyId": "WF-R-FUMP1"
   },
   {
     "id": "L-APAZHEV-P2-067",
@@ -2013220,7 +2013266,12 @@
     "tr": "şlap!, pat! (yoğun/çamurlu kütlenin düşme sesi)",
     "en": "plop!, splat! (sound of viscous mass falling)",
     "ru": "междом. шлёп!",
-    "rootIds": []
+    "rootIds": [
+      "R-FUMP1"
+    ],
+    "rootId": "R-FUMP1",
+    "root": "фымпӀэ",
+    "wordFamilyId": "WF-R-FUMP1"
   },
   {
     "id": "L-APAZHEV-P3-002",

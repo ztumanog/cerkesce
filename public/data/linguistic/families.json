@@ -35609,7 +35609,7 @@
       "R-SHXIY"
     ],
     "rootCount": 2,
-    "lexemeCount": 10,
+    "lexemeCount": 11,
     "corpusFrequency": 10,
     "dialects": {
       "COMMON": 2,
@@ -35625,7 +35625,8 @@
       "L-WIKT-KBD-35682",
       "L-SHCHYMYGUPSHCHEN",
       "L-UASHCHYGUPSHCHEN",
-      "L-SHCHYGUPSHCHEREY"
+      "L-SHCHYGUPSHCHEREY",
+      "L-YASHCHYMYGUPSHCHEZHYN"
     ]
   },
   {
@@ -86662,7 +86663,7 @@
       "R-ZHEPLH"
     ],
     "rootCount": 21,
-    "lexemeCount": 123,
+    "lexemeCount": 124,
     "corpusFrequency": 40,
     "dialects": {
       "COMMON": 7,
@@ -86792,7 +86793,8 @@
       "L-ZETEGHEPLHEN",
       "L-ZEXEPLHEN",
       "L-ZHEDEPLHYHYN",
-      "L-K1ELYPL"
+      "L-K1ELYPL",
+      "L-KHEPLYKHYZHYN"
     ]
   },
   {
@@ -113060,7 +113062,7 @@
       "R-SHYL"
     ],
     "rootCount": 3,
-    "lexemeCount": 3,
+    "lexemeCount": 4,
     "corpusFrequency": 0,
     "dialects": {
       "KBD": 3
@@ -113068,7 +113070,8 @@
     "lexemeIds": [
       "L-SHYLEDZHED",
       "L-SHYLESHCH",
-      "L-SHYLYCH"
+      "L-SHYLYCH",
+      "L-SHYLEP1ASHCH1E"
     ]
   },
   {
@@ -133362,7 +133365,7 @@
       "R-ӀUV"
     ],
     "rootCount": 9,
-    "lexemeCount": 37,
+    "lexemeCount": 38,
     "corpusFrequency": 263,
     "dialects": {
       "COMMON": 6,
@@ -133405,7 +133408,8 @@
       "L-WIKT-KBD-36632",
       "L-ZEPYMYUVY1ENYGE",
       "L-ZESHCH-EUVY-YK-YN",
-      "L-ZETEGHEUVY-EN"
+      "L-ZETEGHEUVY-EN",
+      "L-MUVY1EU"
     ]
   },
   {
@@ -154378,7 +154382,7 @@
       "R-GHEGHUN"
     ],
     "rootCount": 1,
-    "lexemeCount": 3,
+    "lexemeCount": 4,
     "corpusFrequency": 0,
     "dialects": {
       "KBD": 3
@@ -154386,7 +154390,8 @@
     "lexemeIds": [
       "L-KHUEGEGU",
       "L-KYPKHUAGEGUN",
-      "L-KBDNEW-40945"
+      "L-KBDNEW-40945",
+      "L-KHUEZYGEGU"
     ]
   },
   {
@@ -154601,6 +154606,23 @@
     "lexemeIds": [
       "L-APAZHEV-P1-012",
       "L-APAZHEV-P1-013"
+    ]
+  },
+  {
+    "id": "WF-R-FUMP1",
+    "kind": "root-family",
+    "rootIds": [
+      "R-FUMP1"
+    ],
+    "rootCount": 1,
+    "lexemeCount": 2,
+    "corpusFrequency": 0,
+    "dialects": {
+      "KBD": 2
+    },
+    "lexemeIds": [
+      "L-APAZHEV-P2-066",
+      "L-APAZHEV-P3-001"
     ]
   }
 ]

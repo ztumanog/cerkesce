@@ -34496,7 +34496,8 @@
       "L-WIKT-KBD-36632",
       "L-ZEPYMYUVY1ENYGE",
       "L-ZESHCH-EUVY-YK-YN",
-      "L-ZETEGHEUVY-EN"
+      "L-ZETEGHEUVY-EN",
+      "L-MUVY1EU"
     ],
     "productivity": {
       "totalLexemes": 21,
@@ -62450,7 +62451,8 @@
     "lexemeIds": [
       "L-SHYLYCH",
       "L-SHYLEDZHED",
-      "L-SHYLESHCH"
+      "L-SHYLESHCH",
+      "L-SHYLEP1ASHCH1E"
     ],
     "notes": "obsolete. cm. ailesi (шыл).",
     "productivity": {
@@ -62614,7 +62616,8 @@
       "L-ZETEGHEPLHEN",
       "L-ZEXEPLHEN",
       "L-ZHEDEPLHYHYN",
-      "L-K1ELYPL"
+      "L-K1ELYPL",
+      "L-KHEPLYKHYZHYN"
     ],
     "notes": "Bakmak ailesi (плъ).",
     "productivity": {
@@ -72501,7 +72504,8 @@
       "L-WIKT-KBD-35682",
       "L-SHCHYMYGUPSHCHEN",
       "L-UASHCHYGUPSHCHEN",
-      "L-SHCHYGUPSHCHEREY"
+      "L-SHCHYGUPSHCHEREY",
+      "L-YASHCHYMYGUPSHCHEZHYN"
     ],
     "notes": "oblivion ailesi (гъупщ).",
     "productivity": {
@@ -177484,7 +177488,8 @@
     "lexemeIds": [
       "L-KHUEGEGU",
       "L-KYPKHUAGEGUN",
-      "L-KBDNEW-40945"
+      "L-KBDNEW-40945",
+      "L-KHUEZYGEGU"
     ],
     "productivity": {
       "totalLexemes": 3,
@@ -177763,5 +177768,25 @@
     ],
     "rootForm": "гъыр",
     "rootId": "R-GHYRGH"
+  },
+  {
+    "id": "WF-R-FUMP1",
+    "_source": "notebooklm-curation-2026",
+    "lexemeIds": [
+      "L-APAZHEV-P2-066",
+      "L-APAZHEV-P3-001"
+    ],
+    "productivity": {
+      "totalLexemes": 2,
+      "corpusFrequency": 0
+    },
+    "rootIds": [
+      "R-FUMP1"
+    ],
+    "conceptIds": [
+      "SOUND"
+    ],
+    "rootForm": "фымпӀэ",
+    "rootId": "R-FUMP1"
   }
 ]
