@@ -49197,7 +49197,8 @@
       "L-TEUBYDE",
       "L-TEUBYDEGUENSHE",
       "L-KHEGEUBYDE",
-      "L-UKAUBYDYN"
+      "L-UKAUBYDYN",
+      "L-KAUBYDYN"
     ],
     "notes": "яубыдын / аубытын YAKALAMAK, HAPSETMEK ailesi (убыдын).",
     "productivity": {
@@ -60977,7 +60978,8 @@
       "L-KHUEYZHAPKHE",
       "L-WIKT-KBD-29553",
       "L-WIKT-KBD-30447",
-      "L-HAKUNOV-PLANT-164"
+      "L-HAKUNOV-PLANT-164",
+      "L-MATEKKHUEY"
     ],
     "notes": "kaymakta yumurtalı ailesi (кхъуей).",
     "productivity": {
@@ -99876,7 +99878,8 @@
     "lexemeIds": [
       "L-KEEGHESHCH-AK-UE",
       "L-AUTO-01552",
-      "L-KHEKHYGUE-37759"
+      "L-KHEKHYGUE-37759",
+      "L-SHCH1AK1UEZEPYDZE"
     ],
     "productivity": {
       "lexemeCount": 1,
@@ -99933,7 +99936,8 @@
       "L-WIKT-KBD-31500",
       "L-WIKT-KBD-32996",
       "L-WIKT-KBD-33311",
-      "L-ZYGHEHEZYRA"
+      "L-ZYGHEHEZYRA",
+      "L-KHEZYRYS"
     ],
     "productivity": {
       "lemmaCount": 2,
@@ -177574,5 +177578,89 @@
     ],
     "rootForm": "гъуэш",
     "rootId": "R-GUESH_CALL"
+  },
+  {
+    "id": "WF-R-LHEK1",
+    "_source": "notebooklm-curation-2026",
+    "lexemeIds": [
+      "L-LEK1YNSHE",
+      "L-LEK1YNSHAGE"
+    ],
+    "productivity": {
+      "totalLexemes": 2,
+      "corpusFrequency": 0
+    },
+    "rootIds": [
+      "R-LHEK1"
+    ],
+    "conceptIds": [
+      "HAND",
+      "IMPOSSIBILITY"
+    ],
+    "rootForm": "лъэкӀ",
+    "rootId": "R-LHEK1"
+  },
+  {
+    "id": "WF-R-LENTS1",
+    "_source": "notebooklm-curation-2026",
+    "lexemeIds": [
+      "L-WIKT-KBD-32429",
+      "L-LENTS1EN"
+    ],
+    "productivity": {
+      "totalLexemes": 2,
+      "corpusFrequency": 0
+    },
+    "rootIds": [
+      "R-LENTS1"
+    ],
+    "conceptIds": [
+      "ANIMAL",
+      "RUIN_SPOIL_NEW_CLOTHES"
+    ],
+    "rootForm": "лэнцӀ",
+    "rootId": "R-LENTS1"
+  },
+  {
+    "id": "WF-R-SHCHINEN",
+    "_source": "notebooklm-curation-2026",
+    "lexemeIds": [
+      "L-SHCHINEN",
+      "L-SHCHINEZHYN"
+    ],
+    "productivity": {
+      "totalLexemes": 2,
+      "corpusFrequency": 0
+    },
+    "rootIds": [
+      "R-SHCHINEN"
+    ],
+    "conceptIds": [
+      "HOLE",
+      "SOME"
+    ],
+    "rootForm": "щинэ",
+    "rootId": "R-SHCHINEN"
+  },
+  {
+    "id": "WF-R-MYBLEZH",
+    "_source": "notebooklm-curation-2026",
+    "lexemeIds": [
+      "L-ZEMYBLEZH",
+      "L-EMYBLEZH"
+    ],
+    "productivity": {
+      "totalLexemes": 2,
+      "corpusFrequency": 0
+    },
+    "rootIds": [
+      "R-MYBLEZH"
+    ],
+    "conceptIds": [
+      "DEVOTED",
+      "SELFLESS"
+    ],
+    "rootForm": "мыблэж",
+    "rootId": "R-MYBLEZH"
   }
 ]
