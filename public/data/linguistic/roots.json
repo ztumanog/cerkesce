@@ -19012,7 +19012,6 @@
         "L-SHKHYN",
         "L-DEKHASHCHKHYN",
         "L-DYKHESHKHYN",
-        "L-UXYN",
         "L-EXYN",
         "L-KQYZE1UXYN",
         "L-GHESHXYN",
@@ -19092,7 +19091,6 @@
         "L-PEGHEMBAR",
         "L-EZHEXYN",
         "L-DIHEXYNYGHE",
-        "L-KEEUXYN",
         "L-DYXU",
         "L-EGHEZYXYN",
         "L-EUDYXYN",
@@ -19103,7 +19101,6 @@
         "L-KEEGHEZHEXYN",
         "L-PXYUDYN",
         "L-SHXYDEN",
-        "L-MYUXYZH",
         "L-TEHAGHU",
         "L-ZETRIHA",
         "L-DEXYN",
@@ -19190,7 +19187,6 @@
         "L-PYUPK-YN",
         "L-EXUL-EN",
         "L-ET-YSEXYN",
-        "L-IUXYN",
         "L-ZE-UK",
         "L-XYSHCH-RE",
         "L-ZE-UXAUE",
@@ -19231,7 +19227,6 @@
         "L-VERIFIED-00790",
         "L-VERIFIED-00856",
         "L-VERIFIED-00973",
-        "L-VERIFIED-00983",
         "L-VERIFIED-00984",
         "L-VERIFIED-01000",
         "L-VERIFIED-01019",
@@ -19257,7 +19252,6 @@
         "L-VERIFIED-01257",
         "L-VERIFIED-01275",
         "L-VERIFIED-01291",
-        "L-VERIFIED-01295",
         "L-VERIFIED-01309",
         "L-VERIFIED-01313",
         "L-VERIFIED-01384",
@@ -19279,7 +19273,6 @@
         "L-VERIFIED-01935",
         "L-VERIFIED-01969",
         "L-VERIFIED-01981",
-        "L-VERIFIED-02081",
         "L-VERIFIED-02140",
         "L-VERIFIED-02163",
         "L-VERIFIED-02170",
@@ -19633,7 +19626,6 @@
       "L-SHKHYN",
       "L-DEKHASHCHKHYN",
       "L-DYKHESHKHYN",
-      "L-UXYN",
       "L-EXYN",
       "L-KQYZE1UXYN",
       "L-GHESHXYN",
@@ -19713,7 +19705,6 @@
       "L-PEGHEMBAR",
       "L-EZHEXYN",
       "L-DIHEXYNYGHE",
-      "L-KEEUXYN",
       "L-DYXU",
       "L-EGHEZYXYN",
       "L-EUDYXYN",
@@ -19724,7 +19715,6 @@
       "L-KEEGHEZHEXYN",
       "L-PXYUDYN",
       "L-SHXYDEN",
-      "L-MYUXYZH",
       "L-TEHAGHU",
       "L-ZETRIHA",
       "L-DEXYN",
@@ -19811,7 +19801,6 @@
       "L-PYUPK-YN",
       "L-EXUL-EN",
       "L-ET-YSEXYN",
-      "L-IUXYN",
       "L-ZE-UK",
       "L-XYSHCH-RE",
       "L-ZE-UXAUE",
@@ -19852,7 +19841,6 @@
       "L-VERIFIED-00790",
       "L-VERIFIED-00856",
       "L-VERIFIED-00973",
-      "L-VERIFIED-00983",
       "L-VERIFIED-00984",
       "L-VERIFIED-01000",
       "L-VERIFIED-01019",
@@ -19878,7 +19866,6 @@
       "L-VERIFIED-01257",
       "L-VERIFIED-01275",
       "L-VERIFIED-01291",
-      "L-VERIFIED-01295",
       "L-VERIFIED-01309",
       "L-VERIFIED-01313",
       "L-VERIFIED-01384",
@@ -19900,7 +19887,6 @@
       "L-VERIFIED-01935",
       "L-VERIFIED-01969",
       "L-VERIFIED-01981",
-      "L-VERIFIED-02081",
       "L-VERIFIED-02140",
       "L-VERIFIED-02163",
       "L-VERIFIED-02170",
@@ -59272,7 +59258,8 @@
     "lexemeIds": [
       "L-MELAZHE",
       "L-LAZHENSHAGE",
-      "L-KHEKHYGUE-38029"
+      "L-KHEKHYGUE-38029",
+      "L-IRILAZHER"
     ],
     "productivity": {
       "lexemeCount": 1,
@@ -59291,7 +59278,8 @@
         "L-KBD-04884",
         "L-MYLAZHE",
         "L-LAZHENSHAGE",
-        "L-KHEKHYGUE-38029"
+        "L-KHEKHYGUE-38029",
+        "L-IRILAZHER"
       ]
     }
   },
@@ -104052,7 +104040,9 @@
       "L-EGEKUTEN",
       "L-ZEKHEKUTE",
       "L-KUTAK1UE",
-      "L-KUTEREY"
+      "L-KUTEREY",
+      "L-KEUKUBIYKUTE",
+      "L-IGUEDZHEKUTE"
     ],
     "productivity": {
       "lexemeCount": 8,
@@ -104087,7 +104077,9 @@
         "L-ZEKHEKUTE",
         "L-KUTAK1UE",
         "L-KUTEREY",
-        "L-WIKT-KBD-34840"
+        "L-WIKT-KBD-34840",
+        "L-KEUKUBIYKUTE",
+        "L-IGUEDZHEKUTE"
       ]
     }
   },
@@ -107750,7 +107742,9 @@
       "L-KEEP-ET-EUEN",
       "L-KBD-00774",
       "L-KBD-03775",
-      "L-P-ET-EUEN"
+      "L-P-ET-EUEN",
+      "L-MYP1ET1EREUEN",
+      "L-P1ET1ERAUE"
     ],
     "productivity": {
       "lexemeCount": 1,
@@ -107761,7 +107755,9 @@
     "wordFamily": {
       "id": "WF-PET",
       "lexemeIds": [
-        "L-KEEP-ET-EUEN"
+        "L-KEEP-ET-EUEN",
+        "L-MYP1ET1EREUEN",
+        "L-P1ET1ERAUE"
       ]
     }
   },
@@ -120809,7 +120805,16 @@
       "L-MUKHYN",
       "L-MUKHYNYGE",
       "L-MYUKHYGUE",
-      "L-UXYP-E"
+      "L-UXYP-E",
+      "L-PYUXYK-YN",
+      "L-PUKHYK1A",
+      "L-UXYN",
+      "L-KEEUXYN",
+      "L-MYUXYZH",
+      "L-VERIFIED-00983",
+      "L-VERIFIED-01295",
+      "L-VERIFIED-02081",
+      "L-IUXYN"
     ],
     "productivity": {
       "lexemeCount": 3,
@@ -120843,7 +120848,16 @@
         "L-MUKHYN",
         "L-MUKHYNYGE",
         "L-MYUKHYGUE",
-        "L-UXYP-E"
+        "L-UXYP-E",
+        "L-PYUXYK-YN",
+        "L-PUKHYK1A",
+        "L-UXYN",
+        "L-KEEUXYN",
+        "L-MYUXYZH",
+        "L-VERIFIED-00983",
+        "L-VERIFIED-01295",
+        "L-VERIFIED-02081",
+        "L-IUXYN"
       ]
     }
   },
@@ -154715,7 +154729,8 @@
     "wordFamily": {
       "id": "WF-1EXHWE",
       "lexemeIds": [
-        "L-PY1EKHUREY"
+        "L-PY1EKHUREY",
+        "L-WIKT-KBD-30079"
       ]
     },
     "lexemeIds": [
@@ -154725,7 +154740,8 @@
       "L-EKHUEKUEEDZE",
       "L-WIKT-KBD-28241",
       "L-WIKT-KBD-30096",
-      "L-PY1EKHUREY"
+      "L-PY1EKHUREY",
+      "L-WIKT-KBD-30079"
     ]
   },
   {
@@ -165363,6 +165379,40 @@
     "lexemeIds": [
       "L-GHEKHERZHEN",
       "L-WIKT-KBD-31120"
+    ]
+  },
+  {
+    "id": "R-KURMAK",
+    "form": "къурмакъей",
+    "ipa": "qʷərmaːqaj",
+    "primaryMeaning": "gırtlak, boğaz",
+    "secondaryMeanings": [
+      "горло, дыхательное горло, кадык",
+      "throat, larynx"
+    ],
+    "semanticDomains": [
+      "Anatomi"
+    ],
+    "dialectVariants": {
+      "kbd": "къурмакъей"
+    },
+    "productivity": {
+      "lemmaCount": 2,
+      "corpusFrequency": 0,
+      "compoundCount": 0
+    },
+    "notes": "Boğaz/gırtlak adı ve türevi (кьурмакъейсыдж 'âdem elması').",
+    "_source": "notebooklm-curation-2026",
+    "wordFamily": {
+      "id": "WF-R-KURMAK",
+      "lexemeIds": [
+        "L-KBD-02618",
+        "L-KURMAKEEYSYDZH"
+      ]
+    },
+    "lexemeIds": [
+      "L-KBD-02618",
+      "L-KURMAKEEYSYDZH"
     ]
   }
 ]

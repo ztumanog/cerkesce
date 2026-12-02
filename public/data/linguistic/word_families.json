@@ -13595,7 +13595,6 @@
       "L-GOHY",
       "L-ISHXASHCH",
       "L-ISHXYN",
-      "L-IUXYN",
       "L-IXYN",
       "L-K-ET-IYUZ",
       "L-KBD-00070",
@@ -13747,7 +13746,6 @@
       "L-KEETEKEOXYN",
       "L-KEETKHUXYN",
       "L-KEEUDYXYN",
-      "L-KEEUXYN",
       "L-KEEXUEXYN",
       "L-KEEXYN",
       "L-KEEXYN-2",
@@ -13780,7 +13778,6 @@
       "L-LHYFSYFUZ",
       "L-LHYMESHCH-AGHE",
       "L-MYUK-YTEU",
-      "L-MYUXYZH",
       "L-MYUXYZH-2",
       "L-PEGHEMBAR",
       "L-PEGHYMBAR",
@@ -13828,7 +13825,6 @@
       "L-UKHYGEM",
       "L-UKHYGUE",
       "L-UXYGHE",
-      "L-UXYN",
       "L-VERIFIED-00031",
       "L-VERIFIED-00032",
       "L-VERIFIED-00036",
@@ -13857,7 +13853,6 @@
       "L-VERIFIED-00790",
       "L-VERIFIED-00856",
       "L-VERIFIED-00973",
-      "L-VERIFIED-00983",
       "L-VERIFIED-00984",
       "L-VERIFIED-01000",
       "L-VERIFIED-01019",
@@ -13883,7 +13878,6 @@
       "L-VERIFIED-01257",
       "L-VERIFIED-01275",
       "L-VERIFIED-01291",
-      "L-VERIFIED-01295",
       "L-VERIFIED-01309",
       "L-VERIFIED-01313",
       "L-VERIFIED-01384",
@@ -13905,7 +13899,6 @@
       "L-VERIFIED-01935",
       "L-VERIFIED-01969",
       "L-VERIFIED-01981",
-      "L-VERIFIED-02081",
       "L-VERIFIED-02140",
       "L-VERIFIED-02163",
       "L-VERIFIED-02170",
@@ -68958,7 +68951,9 @@
       "L-ZYKUETEZHYN",
       "L-ZYXEKUETEN",
       "L-ZYKHEKUTEZHYN",
-      "L-WIKT-KBD-34840"
+      "L-WIKT-KBD-34840",
+      "L-KEUKUBIYKUTE",
+      "L-IGUEDZHEKUTE"
     ],
     "notes": "Kırmak ailesi (къут).",
     "productivity": {
@@ -71438,7 +71433,9 @@
     ],
     "morphemeIds": [],
     "lexemeIds": [
-      "L-KEEP-ET-EUEN"
+      "L-KEEP-ET-EUEN",
+      "L-MYP1ET1EREUEN",
+      "L-P1ET1ERAUE"
     ],
     "notes": "neşelenmek ailesi (пӀэтӀ).",
     "productivity": {
@@ -85598,7 +85595,15 @@
       "L-UUKHYN",
       "L-MUKHYN",
       "L-MUKHYNYGE",
-      "L-MYUKHYGUE"
+      "L-MYUKHYGUE",
+      "L-PUKHYK1A",
+      "L-UXYN",
+      "L-KEEUXYN",
+      "L-MYUXYZH",
+      "L-VERIFIED-00983",
+      "L-VERIFIED-01295",
+      "L-VERIFIED-02081",
+      "L-IUXYN"
     ],
     "notes": "Son, bitim ailesi (ух).",
     "productivity": {
@@ -174273,7 +174278,8 @@
     "headword": "Ӏэхъу",
     "gloss": "",
     "lexemeIds": [
-      "L-PY1EKHUREY"
+      "L-PY1EKHUREY",
+      "L-WIKT-KBD-30079"
     ]
   },
   {
@@ -177975,5 +177981,26 @@
     ],
     "rootForm": "хъэрж",
     "rootId": "R-KHERZH"
+  },
+  {
+    "id": "WF-R-KURMAK",
+    "_source": "notebooklm-curation-2026",
+    "lexemeIds": [
+      "L-KBD-02618",
+      "L-KURMAKEEYSYDZH"
+    ],
+    "productivity": {
+      "totalLexemes": 2,
+      "corpusFrequency": 0
+    },
+    "rootIds": [
+      "R-KURMAK"
+    ],
+    "conceptIds": [
+      "APPLE",
+      "BODY_PART"
+    ],
+    "rootForm": "къурмакъей",
+    "rootId": "R-KURMAK"
   }
 ]
