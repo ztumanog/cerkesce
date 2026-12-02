@@ -4110,7 +4110,8 @@
       "L-BRATOV-BIRD-008",
       "L-APAZHEV-XAB-02",
       "L-WIKT-KBD-33447",
-      "L-WIKT-KBD-33526"
+      "L-WIKT-KBD-33526",
+      "L-ABAZE-P2-002"
     ],
     "productivity": {
       "totalLexemes": 71,
@@ -8109,7 +8110,8 @@
       "L-APAZHEV-G11-22",
       "L-F1YGELAGU",
       "L-F1YKHUAKHUE",
-      "L-SHCHYGUF1YK1"
+      "L-SHCHYGUF1YK1",
+      "L-WIKT-KBD-32800"
     ],
     "productivity": {
       "totalLexemes": 105,
@@ -17159,7 +17161,8 @@
       "L-WIKT-KBD-35243",
       "L-SHCH1EMYLYZH",
       "L-LAKUEPSHCH",
-      "L-LAKUETOP"
+      "L-LAKUETOP",
+      "L-APAZHEV-P3-072"
     ],
     "productivity": {
       "totalLexemes": 922,
@@ -20130,7 +20133,8 @@
       "L-ZENET-EUEN",
       "L-WIKT-KBD-30100",
       "L-WIKT-KBD-36096",
-      "L-NET1ALE"
+      "L-NET1ALE",
+      "L-WIKT-KBD-35192"
     ],
     "productivity": {
       "totalLexemes": 3,
@@ -35519,7 +35523,8 @@
       "L-XAMESHCH",
       "L-KHAMESHCH1YM",
       "L-WIKT-KBD-33309",
-      "L-WIKT-KBD-35227"
+      "L-WIKT-KBD-35227",
+      "L-APAZHEV-YON-002"
     ],
     "productivity": {
       "totalLexemes": 3,
@@ -76521,7 +76526,8 @@
       "L-WIKT-KBD-34550",
       "L-WIKT-KBD-34977",
       "L-WIKT-KBD-36038",
-      "L-ZYDEGHESHESYN"
+      "L-ZYDEGHESHESYN",
+      "L-SHESYZHYBZHE"
     ],
     "notes": "İLTİCA, SIĞINMAK ailesi (шэс).",
     "productivity": {
@@ -83730,7 +83736,8 @@
       "L-WIKT-KBD-35766",
       "L-WIKT-KBD-35921",
       "L-WIKT-KBD-36675",
-      "L-ZESHCH-EBZEEN"
+      "L-ZESHCH-EBZEEN",
+      "L-WIKT-KBD-33401"
     ],
     "notes": "Temizlenmek ailesi (бзей).",
     "productivity": {
@@ -99850,7 +99857,8 @@
       "L-WIKT-KBD-37319",
       "L-ZEKHEBEGA",
       "L-UAGEBEGUEN",
-      "L-WIKT-KBD-28680"
+      "L-WIKT-KBD-28680",
+      "L-WIKT-KBD-33020"
     ],
     "productivity": {
       "lexemeCount": 1,
@@ -177858,5 +177866,45 @@
     ],
     "rootForm": "укъулэ",
     "rootId": "R-UQULE"
+  },
+  {
+    "id": "WF-R-K1UNT1RIY",
+    "_source": "notebooklm-curation-2026",
+    "lexemeIds": [
+      "L-WIKT-KBD-35082",
+      "L-WIKT-KBD-35087"
+    ],
+    "productivity": {
+      "totalLexemes": 2,
+      "corpusFrequency": 0
+    },
+    "rootIds": [
+      "R-K1UNT1RIY"
+    ],
+    "conceptIds": [
+      "SWAY"
+    ],
+    "rootForm": "кӀунтӀрие",
+    "rootId": "R-K1UNT1RIY"
+  },
+  {
+    "id": "WF-R-QUPESHCHYP",
+    "_source": "notebooklm-curation-2026",
+    "lexemeIds": [
+      "L-WIKT-KBD-31938",
+      "L-WIKT-KBD-31937"
+    ],
+    "productivity": {
+      "totalLexemes": 2,
+      "corpusFrequency": 0
+    },
+    "rootIds": [
+      "R-QUPESHCHYP"
+    ],
+    "conceptIds": [
+      "SMALL"
+    ],
+    "rootForm": "къупэщыпэ",
+    "rootId": "R-QUPESHCHYP"
   }
 ]
