@@ -49803,7 +49803,9 @@
       "L-DEKUZE",
       "L-KHEKUZESHCH",
       "L-APAZHEV-P2-029",
-      "L-ZYK-ERYKUEZENYGHE"
+      "L-ZYK-ERYKUEZENYGHE",
+      "L-KUEZGHUN",
+      "L-KUZGUUN"
     ],
     "wordFamily": {
       "id": "WF-QUZ",
@@ -49826,7 +49828,9 @@
         "L-DEKUZE",
         "L-KHEKUZESHCH",
         "L-APAZHEV-P2-029",
-        "L-ZYK-ERYKUEZENYGHE"
+        "L-ZYK-ERYKUEZENYGHE",
+        "L-KUEZGHUN",
+        "L-KUZGUUN"
       ]
     }
   },
@@ -147212,7 +147216,8 @@
       "L-DZELXUZH",
       "L-DZELYPTS-E",
       "L-MEZDZEL",
-      "L-HEDZEL"
+      "L-HEDZEL",
+      "L-VERIFIED-01752"
     ],
     "productivity": {
       "lexemeCount": 1,
@@ -163681,6 +163686,251 @@
     "lexemeIds": [
       "L-KBD-02619",
       "L-APAZHEV-P2-032"
+    ]
+  },
+  {
+    "id": "R-SETENEY",
+    "form": "сэтэней",
+    "ipa": "satanaj",
+    "primaryMeaning": "Satanay (Nart kahramanı); gülhatmi / çayır kraliçesi (Filipendula)",
+    "secondaryMeanings": [
+      "лабазник",
+      "Filipendula"
+    ],
+    "semanticDomains": [
+      "Mitoloji",
+      "Botanik"
+    ],
+    "dialectVariants": {
+      "kbd": "сэтэней",
+      "ady": "сэтэнай"
+    },
+    "productivity": {
+      "lemmaCount": 3,
+      "corpusFrequency": 72,
+      "compoundCount": 0
+    },
+    "notes": "3 üyeli aile: сэтэней (Filipendula / Satanay), сэтэнеилъэ (güllük), сэтэнеипс (gülsuyu).",
+    "_source": "notebooklm-curation-2026",
+    "wordFamily": {
+      "id": "WF-SETENEY",
+      "lexemeIds": [
+        "L-SETENEY",
+        "L-SETENEILE",
+        "L-SETENEIPS"
+      ]
+    },
+    "lexemeIds": [
+      "L-SETENEY",
+      "L-SETENEILE",
+      "L-SETENEIPS"
+    ]
+  },
+  {
+    "id": "R-DYKUEAKUEE",
+    "form": "дыкъуакъуэ",
+    "ipa": "dəqʷʼaqʷʼa",
+    "primaryMeaning": "çatal, iki kola ayrılan çıkıntı",
+    "secondaryMeanings": [
+      "развилина",
+      "fork, branch in two directions"
+    ],
+    "semanticDomains": [
+      "Şekil",
+      "Doğa",
+      "Alet"
+    ],
+    "dialectVariants": {
+      "kbd": "дыкъуакъуэ",
+      "ady": "дыкъуакъо"
+    },
+    "productivity": {
+      "lemmaCount": 2,
+      "corpusFrequency": 17,
+      "compoundCount": 0
+    },
+    "notes": "Ortak çatal/çıkıntı kökü: дыкъуакъуэ (çatal), Ӏупэдыкъуакъуэ (dudak/ağız çıkıntısı).",
+    "_source": "notebooklm-curation-2026",
+    "wordFamily": {
+      "id": "WF-DYQUAQUA",
+      "lexemeIds": [
+        "L-DYKUEAKUEE",
+        "L-UPEDYKUEAKUEE"
+      ]
+    },
+    "lexemeIds": [
+      "L-DYKUEAKUEE",
+      "L-UPEDYKUEAKUEE"
+    ]
+  },
+  {
+    "id": "R-ZHYKKHUN",
+    "form": "жьыкхъу",
+    "ipa": "ʑəq͡χʷ",
+    "primaryMeaning": "küfretmek, sövmek, sövüşmek",
+    "secondaryMeanings": [
+      "ругаться, браниться",
+      "to curse, swear at one another"
+    ],
+    "semanticDomains": [
+      "Eylem",
+      "İletişim"
+    ],
+    "dialectVariants": {
+      "kbd": "жьыкхъу",
+      "ady": "жьыч"
+    },
+    "productivity": {
+      "lemmaCount": 2,
+      "corpusFrequency": 0,
+      "compoundCount": 0
+    },
+    "notes": "İki diyalekt/yazım varyantı: зэрыгъэжьыкхъун ve зэрыгъэжьычын (birbirine küfretmek).",
+    "_source": "notebooklm-curation-2026",
+    "wordFamily": {
+      "id": "WF-R-ZHYKKHUN",
+      "lexemeIds": [
+        "L-WIKT-KBD-34480",
+        "L-WIKT-KBD-34481"
+      ]
+    },
+    "lexemeIds": [
+      "L-WIKT-KBD-34480",
+      "L-WIKT-KBD-34481"
+    ]
+  },
+  {
+    "id": "R-ONTEGHU",
+    "form": "онтэгъу",
+    "ipa": "wantaʁʷ",
+    "primaryMeaning": "ağır, külfetli, yük",
+    "secondaryMeanings": [
+      "тяжёлый",
+      "heavy, burden"
+    ],
+    "semanticDomains": [
+      "Özellik",
+      "Fizik"
+    ],
+    "dialectVariants": {
+      "ady": "онтэгъу"
+    },
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 30,
+      "compoundCount": 0
+    },
+    "notes": "Adıgece temel tek morfemli sıfat/isim kökü (онтэгъу = ağır).",
+    "_source": "notebooklm-curation-2026",
+    "wordFamily": {
+      "id": "WF-WNETH",
+      "lexemeIds": [
+        "L-ONTEGHU"
+      ]
+    },
+    "lexemeIds": [
+      "L-ONTEGHU"
+    ]
+  },
+  {
+    "id": "R-LHXANCHE",
+    "form": "лъхъанчэ",
+    "ipa": "ɬχaːntʃa",
+    "primaryMeaning": "alçak, basık",
+    "secondaryMeanings": [
+      "низкий, приземистый",
+      "low, lowered"
+    ],
+    "semanticDomains": [
+      "Özellik",
+      "Boyut"
+    ],
+    "dialectVariants": {
+      "ady": "лъхъанчэ"
+    },
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 6,
+      "compoundCount": 0
+    },
+    "notes": "Adıgece temel yalın sıfat kökü (лъхъанчэ = alçak, basık).",
+    "_source": "notebooklm-curation-2026",
+    "wordFamily": {
+      "id": "WF-LHXANCHA",
+      "lexemeIds": [
+        "L-VERIFIED-01317"
+      ]
+    },
+    "lexemeIds": [
+      "L-VERIFIED-01317"
+    ]
+  },
+  {
+    "id": "R-SETEY",
+    "form": "сэтей",
+    "ipa": "satej",
+    "primaryMeaning": "ova, düz alan, bozkır",
+    "secondaryMeanings": [
+      "равнина",
+      "plain, steppe"
+    ],
+    "semanticDomains": [
+      "Coğrafya",
+      "Doğa"
+    ],
+    "dialectVariants": {
+      "kbd": "сэтей",
+      "ady": "сэтей"
+    },
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 58,
+      "compoundCount": 0
+    },
+    "notes": "Ortak coğrafya isim kökü (сэтей = ova).",
+    "_source": "notebooklm-curation-2026",
+    "wordFamily": {
+      "id": "WF-SETEY",
+      "lexemeIds": [
+        "L-SETEY"
+      ]
+    },
+    "lexemeIds": [
+      "L-SETEY"
+    ]
+  },
+  {
+    "id": "R-OGHU",
+    "form": "огъу",
+    "ipa": "waʁʷ",
+    "primaryMeaning": "kuraklık, kurak",
+    "secondaryMeanings": [
+      "засуха",
+      "drought"
+    ],
+    "semanticDomains": [
+      "Doğa",
+      "İklim"
+    ],
+    "dialectVariants": {
+      "ady": "огъу",
+      "kbd": "гъуэ"
+    },
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 17,
+      "compoundCount": 0
+    },
+    "notes": "Adıgece doğa/iklim isim kökü (огъу = kuraklık).",
+    "_source": "notebooklm-curation-2026",
+    "wordFamily": {
+      "id": "WF-WEGHW",
+      "lexemeIds": [
+        "L-OGHU"
+      ]
+    },
+    "lexemeIds": [
+      "L-OGHU"
     ]
   }
 ]

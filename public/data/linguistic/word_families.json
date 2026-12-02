@@ -25787,18 +25787,23 @@
     "id": "WF-SETENEY",
     "_source": "roots.json",
     "lexemeIds": [
-      "L-SETENEY"
+      "L-SETENEY",
+      "L-SETENEILE",
+      "L-SETENEIPS"
     ],
     "productivity": {
-      "totalLexemes": 1,
+      "totalLexemes": 3,
       "corpusFrequency": 72
     },
     "conceptIds": [
       "FLOWER_MYTH",
       "MITOLOJI"
     ],
-    "rootForm": "сэтэ",
-    "rootId": null
+    "rootForm": "сэтэней",
+    "rootId": "R-SETENEY",
+    "rootIds": [
+      "R-SETENEY"
+    ]
   },
   {
     "id": "WF-SETEY",
@@ -25813,8 +25818,11 @@
     "conceptIds": [
       "PLAIN"
     ],
-    "rootForm": "сэте",
-    "rootId": null
+    "rootForm": "сэтей",
+    "rootId": "R-SETEY",
+    "rootIds": [
+      "R-SETEY"
+    ]
   },
   {
     "id": "WF-SH1E",
@@ -35216,7 +35224,10 @@
       "DROUGHT"
     ],
     "rootForm": "огъу",
-    "rootId": null
+    "rootId": "R-OGHU",
+    "rootIds": [
+      "R-OGHU"
+    ]
   },
   {
     "id": "WF-WNA",
@@ -35373,8 +35384,11 @@
     "conceptIds": [
       "HEAVY"
     ],
-    "rootForm": "онтэ",
-    "rootId": null
+    "rootForm": "онтэгъу",
+    "rootId": "R-ONTEGHU",
+    "rootIds": [
+      "R-ONTEGHU"
+    ]
   },
   {
     "id": "WF-WTS",
@@ -42861,8 +42875,11 @@
     "conceptIds": [
       "LOW_STRUCTURE"
     ],
-    "rootForm": "lhxancha",
-    "rootId": null
+    "rootForm": "лъхъанчэ",
+    "rootId": "R-LHXANCHE",
+    "rootIds": [
+      "R-LHXANCHE"
+    ]
   },
   {
     "id": "WF-T1AQUE",
@@ -43042,18 +43059,22 @@
     "id": "WF-DYQUAQUA",
     "notes": "dyquaqua - catal degnek ailesi",
     "lexemeIds": [
-      "L-DYKUEAKUEE"
+      "L-DYKUEAKUEE",
+      "L-UPEDYKUEAKUEE"
     ],
     "_source": "asama-3c",
     "productivity": {
-      "totalLexemes": 1,
+      "totalLexemes": 2,
       "corpusFrequency": 17
     },
     "conceptIds": [
       "BRANCH"
     ],
-    "rootForm": "dyquaqua",
-    "rootId": null
+    "rootForm": "дыкъуакъуэ",
+    "rootId": "R-DYKUEAKUEE",
+    "rootIds": [
+      "R-DYKUEAKUEE"
+    ]
   },
   {
     "id": "WF-DEQUEN",
@@ -98863,7 +98884,8 @@
       "L-WIKT-KBD-37014",
       "L-WIKT-KBD-37150",
       "L-XEKUEZA",
-      "L-APAZHEV-P2-029"
+      "L-APAZHEV-P2-029",
+      "L-KUZGUUN"
     ],
     "productivity": {
       "lexemeCount": 3,
@@ -174835,5 +174857,25 @@
     ],
     "rootForm": "къуртӀ",
     "rootId": "R-QHURT1"
+  },
+  {
+    "id": "WF-R-ZHYKKHUN",
+    "_source": "notebooklm-curation-2026",
+    "lexemeIds": [
+      "L-WIKT-KBD-34480",
+      "L-WIKT-KBD-34481"
+    ],
+    "productivity": {
+      "totalLexemes": 2,
+      "corpusFrequency": 0
+    },
+    "rootIds": [
+      "R-ZHYKKHUN"
+    ],
+    "conceptIds": [
+      "SCOLD"
+    ],
+    "rootForm": "жьыкхъу",
+    "rootId": "R-ZHYKKHUN"
   }
 ]
