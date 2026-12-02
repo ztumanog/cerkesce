@@ -48207,12 +48207,16 @@
         "L-FESHCHE",
         "L-FESHCHEN",
         "L-SHYFE",
-        "L-FESHCHEKHU"
+        "L-FESHCHEKHU",
+        "L-DETKHENERAMI",
+        "L-KBDNEW-40869"
       ]
     },
     "lexemeIds": [
       "L-DETXENEMI",
-      "L-DETXENERI"
+      "L-DETXENERI",
+      "L-DETKHENERAMI",
+      "L-KBDNEW-40869"
     ],
     "productivity": {
       "lemmaCount": 2
@@ -65139,7 +65143,9 @@
     ],
     "lexemeIds": [
       "L-TAKHTE",
-      "L-WIKT-KBD-30139"
+      "L-WIKT-KBD-30139",
+      "L-TAKHTEBEN",
+      "L-TEKHTEBAN"
     ],
     "productivity": {
       "lexemeCount": 1,
@@ -65150,7 +65156,9 @@
     "wordFamily": {
       "id": "WF-TAKHT",
       "lexemeIds": [
-        "L-TAKHTE"
+        "L-TAKHTE",
+        "L-TAKHTEBEN",
+        "L-TEKHTEBAN"
       ]
     }
   },
@@ -80468,7 +80476,8 @@
       "L-WIKT-KBD-28664",
       "L-WIKT-KBD-32659",
       "L-WIKT-KBD-34923",
-      "L-VERIFIED-00056"
+      "L-VERIFIED-00056",
+      "L-IBYBYK-YN"
     ],
     "productivity": {
       "lexemeCount": 1,
@@ -80483,7 +80492,8 @@
         "L-WIKT-KBD-28664",
         "L-WIKT-KBD-32659",
         "L-WIKT-KBD-34923",
-        "L-VERIFIED-00056"
+        "L-VERIFIED-00056",
+        "L-IBYBYK-YN"
       ]
     }
   },
@@ -105193,7 +105203,8 @@
       "L-AUTO-01327",
       "L-DAKHEDYDE",
       "L-GHEDEXALH",
-      "L-DAXAP-E"
+      "L-DAXAP-E",
+      "L-XUUMYGHEDEXEN"
     ],
     "productivity": {
       "lexemeCount": 3,
@@ -105211,7 +105222,8 @@
         "L-AUTO-01327",
         "L-DAKHEDYDE",
         "L-GHEDEXALH",
-        "L-DAXAP-E"
+        "L-DAXAP-E",
+        "L-XUUMYGHEDEXEN"
       ]
     }
   },
@@ -109334,7 +109346,9 @@
       "L-KBD-00657",
       "L-KBD-00658",
       "L-GHUPSHCHSHXIY",
-      "L-SHXIY"
+      "L-SHXIY",
+      "L-UASHCHYGUPSHCHEN",
+      "L-SHCHYGUPSHCHEREY"
     ],
     "productivity": {
       "lexemeCount": 2,
@@ -109349,7 +109363,9 @@
         "L-SHCHYGHUPSHCHENYGHE",
         "L-GHUPSHCHSHXIY",
         "L-AUTO-01232",
-        "L-SHCHYMYGUPSHCHEN"
+        "L-SHCHYMYGUPSHCHEN",
+        "L-UASHCHYGUPSHCHEN",
+        "L-SHCHYGUPSHCHEREY"
       ]
     }
   },
@@ -110322,7 +110338,9 @@
       "L-WIKT-KBD-35664",
       "L-WIKT-KBD-36035",
       "L-WIKT-KBD-36185",
-      "L-SHCH1EGEKHUEPSEN"
+      "L-SHCH1EGEKHUEPSEN",
+      "L-WIKT-KBD-30937",
+      "L-WIKT-KBD-33733"
     ],
     "productivity": {
       "lexemeCount": 1,
@@ -110342,7 +110360,9 @@
         "L-WIKT-KBD-36035",
         "L-WIKT-KBD-36185",
         "L-KHUSHCHKHUEPS",
-        "L-SHCH1EGEKHUEPSEN"
+        "L-SHCH1EGEKHUEPSEN",
+        "L-WIKT-KBD-30937",
+        "L-WIKT-KBD-33733"
       ]
     }
   },
@@ -164179,6 +164199,83 @@
     "lexemeIds": [
       "L-KBDNEW-40890",
       "L-ZECHIY"
+    ]
+  },
+  {
+    "id": "R-UEY_INTERJ",
+    "form": "уэй",
+    "ipa": "wej",
+    "primaryMeaning": "ay!, oy!, ah!, oh!, vah! (şaşkınlık/acı ünlemi)",
+    "secondaryMeanings": [
+      "ой, ух, ах, эй",
+      "oh!, ah!, alas!"
+    ],
+    "semanticDomains": [
+      "Ünlem",
+      "Duygu"
+    ],
+    "dialectVariants": {
+      "kbd": "уэй",
+      "ady": "уей"
+    },
+    "productivity": {
+      "lemmaCount": 5,
+      "corpusFrequency": 0,
+      "compoundCount": 0
+    },
+    "notes": "Ortak ünlem kümesi (5 ses/yazım varyantı): уэй, уей, уэӀ, у-у, уо-о.",
+    "_source": "notebooklm-curation-2026",
+    "wordFamily": {
+      "id": "WF-R-UEY_INTERJ",
+      "lexemeIds": [
+        "L-KBDNEW-40991",
+        "L-UEY-INTERJ",
+        "L-KBDNEW-40993",
+        "L-KBDNEW-40984",
+        "L-KBDNEW-40988"
+      ]
+    },
+    "lexemeIds": [
+      "L-KBDNEW-40991",
+      "L-UEY-INTERJ",
+      "L-KBDNEW-40993",
+      "L-KBDNEW-40984",
+      "L-KBDNEW-40988"
+    ]
+  },
+  {
+    "id": "R-GUESH_CALL",
+    "form": "гъуэш",
+    "ipa": "ʁʷaʃ",
+    "primaryMeaning": "deh!, yürütme ünlemi (öküz sürme çağrısı)",
+    "secondaryMeanings": [
+      "клич для посыла волов в упряжке",
+      "gee up! (ox-driving call)"
+    ],
+    "semanticDomains": [
+      "Ünlem",
+      "Tarım"
+    ],
+    "dialectVariants": {
+      "ady": "гъуэш"
+    },
+    "productivity": {
+      "lemmaCount": 2,
+      "corpusFrequency": 0,
+      "compoundCount": 0
+    },
+    "notes": "Adıgece koşum/sürü ünlemi (iki yazım varyantı: гъуэш!, хъуэш!).",
+    "_source": "notebooklm-curation-2026",
+    "wordFamily": {
+      "id": "WF-R-GUESH_CALL",
+      "lexemeIds": [
+        "L-GUESH-2",
+        "L-KHUESH-2"
+      ]
+    },
+    "lexemeIds": [
+      "L-GUESH-2",
+      "L-KHUESH-2"
     ]
   }
 ]

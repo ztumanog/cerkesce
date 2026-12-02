@@ -22792,7 +22792,9 @@
       "L-FESHCHE",
       "L-FESHCHEN",
       "L-SHYFE",
-      "L-FESHCHEKHU"
+      "L-FESHCHEKHU",
+      "L-DETKHENERAMI",
+      "L-KBDNEW-40869"
     ],
     "productivity": {
       "totalLexemes": 6,
@@ -72488,7 +72490,9 @@
       "L-WIKT-KBD-32987",
       "L-WIKT-KBD-34906",
       "L-WIKT-KBD-35682",
-      "L-SHCHYMYGUPSHCHEN"
+      "L-SHCHYMYGUPSHCHEN",
+      "L-UASHCHYGUPSHCHEN",
+      "L-SHCHYGUPSHCHEREY"
     ],
     "notes": "oblivion ailesi (гъупщ).",
     "productivity": {
@@ -73206,7 +73210,9 @@
       "L-WIKT-KBD-35898",
       "L-WIKT-KBD-36035",
       "L-WIKT-KBD-36184",
-      "L-WIKT-KBD-36185"
+      "L-WIKT-KBD-36185",
+      "L-WIKT-KBD-30937",
+      "L-WIKT-KBD-33733"
     ],
     "notes": "niyet, fikir, plan ailesi (хъуэпс).",
     "productivity": {
@@ -177523,5 +177529,50 @@
     ],
     "rootForm": "зэчий",
     "rootId": "R-ZECHIY"
+  },
+  {
+    "id": "WF-R-UEY_INTERJ",
+    "_source": "notebooklm-curation-2026",
+    "lexemeIds": [
+      "L-KBDNEW-40991",
+      "L-UEY-INTERJ",
+      "L-KBDNEW-40993",
+      "L-KBDNEW-40984",
+      "L-KBDNEW-40988"
+    ],
+    "productivity": {
+      "totalLexemes": 5,
+      "corpusFrequency": 0
+    },
+    "rootIds": [
+      "R-UEY_INTERJ"
+    ],
+    "conceptIds": [
+      "EXCLAMATION",
+      "JOY"
+    ],
+    "rootForm": "уэй",
+    "rootId": "R-UEY_INTERJ"
+  },
+  {
+    "id": "WF-R-GUESH_CALL",
+    "_source": "notebooklm-curation-2026",
+    "lexemeIds": [
+      "L-GUESH-2",
+      "L-KHUESH-2"
+    ],
+    "productivity": {
+      "totalLexemes": 2,
+      "corpusFrequency": 0
+    },
+    "rootIds": [
+      "R-GUESH_CALL"
+    ],
+    "conceptIds": [
+      "CRY_FOR_SENDING_OXEN_IN_HARNESS",
+      "THE_FOLLOWING_IS_THE_CASE"
+    ],
+    "rootForm": "гъуэш",
+    "rootId": "R-GUESH_CALL"
   }
 ]
