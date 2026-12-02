@@ -10175,7 +10175,8 @@
       "L-APAZHEV-G12-22",
       "L-APAZHEV-G12-23",
       "L-APAZHEV-G12-25",
-      "L-HAKUNOV-PLANT-213"
+      "L-HAKUNOV-PLANT-213",
+      "L-WIKT-KBD-30640"
     ],
     "productivity": {
       "totalLexemes": 301,
@@ -12555,7 +12556,8 @@
       "L-APAZHEV-P2-010",
       "L-APAZHEV-P3-029",
       "L-APAZHEV-G11-18",
-      "L-KHUEBEPSHCH"
+      "L-KHUEBEPSHCH",
+      "L-WIKT-KBD-30471"
     ],
     "productivity": {
       "totalLexemes": 16,
@@ -15204,7 +15206,9 @@
       "L-WIKT-KBD-34909",
       "L-ZETEMYK1UEFYN",
       "L-UZTEMYK1UEFYN",
-      "L-PSHCH1YURE"
+      "L-PSHCH1YURE",
+      "L-EK1UEL1EREY",
+      "L-UZEMYK1UEL1EF"
     ],
     "productivity": {
       "totalLexemes": 187,
@@ -60881,7 +60885,8 @@
       "L-EDZHERYLAZHE",
       "L-WIKT-KBD-28944",
       "L-ABAZE-P7-008",
-      "L-WIKT-KBD-35843"
+      "L-WIKT-KBD-35843",
+      "L-EDZHAK1UESHCHKHUE"
     ],
     "notes": "изучить что-л ailesi (дж).",
     "productivity": {
@@ -61420,7 +61425,8 @@
       "L-AUTO-01472",
       "L-IPERYTKH",
       "L-DYSHCHEPSK1ERYTKH",
-      "L-TKHYGEK1ESHCH"
+      "L-TKHYGEK1ESHCH",
+      "L-TKHAK1UEPSHCH"
     ],
     "notes": "Yazmak ailesi (тх).",
     "productivity": {
@@ -62617,7 +62623,8 @@
       "L-ZEXEPLHEN",
       "L-ZHEDEPLHYHYN",
       "L-K1ELYPL",
-      "L-KHEPLYKHYZHYN"
+      "L-KHEPLYKHYZHYN",
+      "L-PLAK1UEPSHCH"
     ],
     "notes": "Bakmak ailesi (плъ).",
     "productivity": {
@@ -81772,7 +81779,8 @@
       "L-BAMP-EGHET-YS",
       "L-MYBAMP1E",
       "L-MYBAMP1EN",
-      "L-WIKT-KBD-30292"
+      "L-WIKT-KBD-30292",
+      "L-BAMP1EUZ"
     ],
     "notes": "Nota ailesi (бампӀ).",
     "productivity": {
@@ -88992,7 +89000,8 @@
       "L-SHERKHTS1ANTKHUE",
       "L-WIKT-KBD-29539",
       "L-WIKT-KBD-29791",
-      "L-WIKT-KBD-30143"
+      "L-WIKT-KBD-30143",
+      "L-SHAUERSHERKH"
     ],
     "notes": "Bileği taşı ailesi (шэрхъ).",
     "productivity": {
@@ -92745,7 +92754,8 @@
     "lexemeIds": [
       "L-TS-YRGHYN",
       "L-TS-YRGHE-TS-YRGHE",
-      "L-WIKT-KBD-31128"
+      "L-WIKT-KBD-31128",
+      "L-KBDNEW-41012"
     ],
     "notes": "Çember ailesi (цӀыргъ).",
     "productivity": {
@@ -174388,7 +174398,9 @@
     "headword": "шыгъу",
     "gloss": "",
     "lexemeIds": [
-      "L-KHESHYGUE"
+      "L-KHESHYGUE",
+      "L-DZEKHUSHYGU",
+      "L-GYNSHYGU"
     ]
   },
   {
@@ -177180,7 +177192,8 @@
       "L-KAFEN",
       "L-KAFEK1YKH",
       "L-KEAFAP-E",
-      "L-UKAGEFEN"
+      "L-UKAGEFEN",
+      "L-KEFAK1UEL1"
     ],
     "productivity": {
       "totalLexemes": 4,
@@ -177788,5 +177801,29 @@
     ],
     "rootForm": "фымпӀэ",
     "rootId": "R-FUMP1"
+  },
+  {
+    "id": "WF-R-BYRGHU",
+    "_source": "notebooklm-curation-2026",
+    "lexemeIds": [
+      "L-WIKT-KBD-31928",
+      "L-WIKT-KBD-36419",
+      "L-WIKT-KBD-36988",
+      "L-KEIBYRYGHUK-YN"
+    ],
+    "productivity": {
+      "totalLexemes": 4,
+      "corpusFrequency": 0
+    },
+    "rootIds": [
+      "R-BYRGHU"
+    ],
+    "conceptIds": [
+      "BOIL",
+      "BUBBLE",
+      "VERB"
+    ],
+    "rootForm": "быргъу",
+    "rootId": "R-BYRGHU"
   }
 ]
