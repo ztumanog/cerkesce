@@ -1180,7 +1180,8 @@
       "L-ADE-MODE",
       "L-ADEMYUSHCHIY-ANEMYUSHCHIY",
       "L-WIKT-KBD-28019",
-      "L-STAD"
+      "L-STAD",
+      "L-ADEPELYT"
     ],
     "productivity": {
       "totalLexemes": 62,
@@ -10868,7 +10869,8 @@
       "L-APAZHEV-P2-003",
       "L-APAZHEV-P3-070",
       "L-APAZHEV-P4-019",
-      "L-WIKT-KBD-35824"
+      "L-WIKT-KBD-35824",
+      "L-KBDNEW-40906"
     ],
     "productivity": {
       "totalLexemes": 258,
@@ -11658,7 +11660,8 @@
       "L-APAZHEV-XAB-29",
       "L-PERYK-YN",
       "L-PERYK-EN",
-      "L-KYKUEK1YP1E"
+      "L-KYKUEK1YP1E",
+      "L-ABAZE-P2-011"
     ],
     "productivity": {
       "totalLexemes": 269,
@@ -23611,7 +23614,9 @@
       "L-PSHCHYNYN",
       "L-YAMYPSHCHYNA",
       "L-KHEKHYGUE-37952",
-      "L-APAZHEV-G10-02"
+      "L-APAZHEV-G10-02",
+      "L-PSHCHYSHCHKHUE",
+      "L-PSHCHYZEKHUES"
     ],
     "productivity": {
       "totalLexemes": 115,
@@ -29786,7 +29791,8 @@
       "L-TKHAK1UASHCHKHE",
       "L-TKHYGASHCHKHE",
       "L-WIKT-KBD-35630",
-      "L-WIKT-KBD-35631"
+      "L-WIKT-KBD-35631",
+      "L-SHCHYGASHCHKHE"
     ],
     "productivity": {
       "totalLexemes": 38,
@@ -33387,7 +33393,9 @@
       "L-UER",
       "L-UERKE",
       "L-UERKEYGHE",
-      "L-KHEKHYGUE-37710"
+      "L-KHEKHYGUE-37710",
+      "L-UERK",
+      "L-UERKUASE"
     ],
     "productivity": {
       "totalLexemes": 3,
@@ -33501,7 +33509,8 @@
       "L-WIKT-KBD-36019",
       "L-WIKT-KBD-36126",
       "L-APAZHEV-G11-07",
-      "L-APAZHEV-XAB-28"
+      "L-APAZHEV-XAB-28",
+      "L-UESYL1"
     ],
     "productivity": {
       "totalLexemes": 48,
@@ -45594,7 +45603,8 @@
       "L-WIKT-KBD-29161",
       "L-WIKT-KBD-29704",
       "L-WIKT-KBD-30000",
-      "L-WIKT-KBD-30378"
+      "L-WIKT-KBD-30378",
+      "L-PSEGUEGU"
     ],
     "notes": "null ailesi (гъуэгу).",
     "productivity": {
@@ -52159,7 +52169,9 @@
       "L-ZESHCH-EUPSHCH-A",
       "L-ZYK-ESHCH-EUPSHCH-EN",
       "L-ZYZESHCH-EUPSHCH-EN",
-      "L-PYUPSHCH1YGUE"
+      "L-PYUPSHCH1YGUE",
+      "L-PAUPSHCH1YN",
+      "L-PAUPSHCH1A"
     ],
     "notes": "Kesmek ailesi (упщӀ).",
     "productivity": {
@@ -60749,7 +60761,13 @@
       "L-WIKT-KBD-37156",
       "L-ZERYLHXUZERYP",
       "L-PELHXUE",
-      "L-WIKT-KBD-32547"
+      "L-WIKT-KBD-32547",
+      "L-TKHURYLKHU",
+      "L-PL1YLKHUANE",
+      "L-SHCHYLKHUANE",
+      "L-BZADZHERYLKHU",
+      "L-AUTO-01428",
+      "L-AUTO-01534"
     ],
     "notes": "doğmak ailesi (лъху).",
     "productivity": {
@@ -68650,7 +68668,9 @@
       "L-ABRIKOS",
       "L-ABRIKOSEY",
       "L-BOTANIK-S17-27981",
-      "L-BOTANIK-S17-27982"
+      "L-BOTANIK-S17-27982",
+      "L-BOTANIK-S17-27983",
+      "L-BOTANIK-S17-27986"
     ],
     "notes": "Kayısı ağacı ailesi (абрикос).",
     "productivity": {
@@ -170961,7 +170981,8 @@
       "L-KHEKHYGUE-37636",
       "L-WIKT-KBD-32376",
       "L-WIKT-KBD-33482",
-      "L-WIKT-KBD-35849"
+      "L-WIKT-KBD-35849",
+      "L-LYKHEZHA"
     ],
     "conceptIds": [
       "BURN_STH",
@@ -173761,5 +173782,70 @@
     ],
     "rootForm": "хьэпӀацӀэ",
     "rootId": "R-HAP1ATS1E"
+  },
+  {
+    "id": "WF-TS1ALE",
+    "_source": "notebooklm-curation-2026",
+    "lexemeIds": [
+      "L-TS1ALE",
+      "L-ZYTS-ALE",
+      "L-ZERYTS1ALE"
+    ],
+    "productivity": {
+      "totalLexemes": 3,
+      "corpusFrequency": 0
+    },
+    "rootIds": [
+      "R-TS1ALE"
+    ],
+    "conceptIds": [
+      "INFECTION",
+      "INFECTIOUS",
+      "SMEAR"
+    ],
+    "rootForm": "цӀалэ",
+    "rootId": "R-TS1ALE"
+  },
+  {
+    "id": "WF-KUANDE",
+    "_source": "notebooklm-curation-2026",
+    "lexemeIds": [
+      "L-HAKUNOV-TERM-003",
+      "L-BOTANIK-KBD-27996"
+    ],
+    "productivity": {
+      "totalLexemes": 2,
+      "corpusFrequency": 0
+    },
+    "rootIds": [
+      "R-KUANDE"
+    ],
+    "conceptIds": [
+      "BOTANY_TERM",
+      "THICKET"
+    ],
+    "rootForm": "куандэ",
+    "rootId": "R-KUANDE"
+  },
+  {
+    "id": "WF-SHKHUNCHYP",
+    "_source": "notebooklm-curation-2026",
+    "lexemeIds": [
+      "L-HAKUNOV-PLANT-090",
+      "L-HAKUNOV-PLANT-091",
+      "L-HAKUNOV-PLANT-092"
+    ],
+    "productivity": {
+      "totalLexemes": 3,
+      "corpusFrequency": 0
+    },
+    "rootIds": [
+      "R-SHKHUNCHYP"
+    ],
+    "conceptIds": [
+      "TREE"
+    ],
+    "rootForm": "шхунчып",
+    "rootId": "R-SHKHUNCHYP"
   }
 ]
