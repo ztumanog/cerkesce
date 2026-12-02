@@ -10415,7 +10415,8 @@
       "L-WIKT-KBD-30092",
       "L-KHEKHYGUE-37974",
       "L-HAKUNOV-PLANT-225",
-      "L-HAKUNOV-PLANT-069"
+      "L-HAKUNOV-PLANT-069",
+      "L-WIKT-KBD-35242"
     ],
     "productivity": {
       "totalLexemes": 3,
@@ -22442,7 +22443,8 @@
       "L-PXENEY",
       "L-WIKT-KBD-28561",
       "L-YAMYPKHA",
-      "L-YAPKHA"
+      "L-YAPKHA",
+      "L-WIKT-KBD-31599"
     ],
     "productivity": {
       "totalLexemes": 13,
@@ -34201,7 +34203,8 @@
       "L-UNEGUEDZHE",
       "L-UNEDEZHYN",
       "L-UNEDYBZ",
-      "L-WIKT-KBD-31891"
+      "L-WIKT-KBD-31891",
+      "L-ZERYUNAGUEU"
     ],
     "productivity": {
       "totalLexemes": 29,
@@ -35514,7 +35517,9 @@
       "L-WIKT-KBD-35226",
       "L-XAME",
       "L-XAMESHCH",
-      "L-KHAMESHCH1YM"
+      "L-KHAMESHCH1YM",
+      "L-WIKT-KBD-33309",
+      "L-WIKT-KBD-35227"
     ],
     "productivity": {
       "totalLexemes": 3,
@@ -37820,7 +37825,8 @@
       "L-APAZHEV-P4-005",
       "L-AUTO-00970",
       "L-WIKT-KBD-33208",
-      "L-ZHE1E"
+      "L-ZHE1E",
+      "L-WIKT-KBD-31305"
     ],
     "productivity": {
       "totalLexemes": 28,
@@ -71731,7 +71737,10 @@
       "L-PKYMYDAKHE",
       "L-PKYGUEBE",
       "L-PKYMYGUE",
-      "L-PKYSHCHZHA"
+      "L-PKYSHCHZHA",
+      "L-ZYGEPKYGUEN",
+      "L-MYDAKHEPK",
+      "L-KUESHCHEPKYSHCHE"
     ],
     "notes": "vücut ailesi (пкъ).",
     "productivity": {
@@ -96952,7 +96961,8 @@
       "L-AUTO-00693",
       "L-WIKT-KBD-34971",
       "L-WIKT-KBD-35334",
-      "L-WIKT-KBD-36923"
+      "L-WIKT-KBD-36923",
+      "L-WIKT-KBD-29395"
     ],
     "notes": "iyi gitmek ailesi (хуэп).",
     "productivity": {
@@ -96970,7 +96980,8 @@
     ],
     "morphemeIds": [],
     "lexemeIds": [
-      "L-AUTO-00695"
+      "L-AUTO-00695",
+      "L-WIKT-KBD-29264"
     ],
     "notes": "daima ailesi (иджы).",
     "productivity": {
@@ -174334,7 +174345,8 @@
       "L-SHCH1EMBRYUA",
       "L-USHCH1AGEMBRYUEN",
       "L-WIKT-KBD-36990",
-      "L-WIKT-KBD-36999"
+      "L-WIKT-KBD-36999",
+      "L-SHCH1EGEMBRYUEN"
     ]
   },
   {
@@ -177825,5 +177837,26 @@
     ],
     "rootForm": "быргъу",
     "rootId": "R-BYRGHU"
+  },
+  {
+    "id": "WF-R-UQULE",
+    "_source": "notebooklm-curation-2026",
+    "lexemeIds": [
+      "L-WIKT-KBD-31227",
+      "L-WIKT-KBD-31226",
+      "L-WIKT-KBD-31245"
+    ],
+    "productivity": {
+      "totalLexemes": 3,
+      "corpusFrequency": 0
+    },
+    "rootIds": [
+      "R-UQULE"
+    ],
+    "conceptIds": [
+      "ASK"
+    ],
+    "rootForm": "укъулэ",
+    "rootId": "R-UQULE"
   }
 ]
