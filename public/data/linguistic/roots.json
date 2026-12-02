@@ -26833,7 +26833,9 @@
         "L-F1YSHCH1EMYSHCH1E",
         "L-XUSHCHYTYK-EF",
         "L-PKHYF-E",
-        "L-MYLHKUF"
+        "L-MYLHKUF",
+        "L-GHEF1Y1UA",
+        "L-GHEF1Y1UPS"
       ]
     },
     "lexemeIds": [
@@ -27068,7 +27070,9 @@
       "L-F1YSHCH1EMYSHCH1E",
       "L-XUSHCHYTYK-EF",
       "L-PKHYF-E",
-      "L-MYLHKUF"
+      "L-MYLHKUF",
+      "L-GHEF1Y1UA",
+      "L-GHEF1Y1UPS"
     ]
   },
   {
@@ -41398,7 +41402,8 @@
         "L-KHEKHYGUE-37857",
         "L-KHEKHYGUE-37864",
         "L-KHEKHYGUE-37844",
-        "L-KHEKHYGUE-37850"
+        "L-KHEKHYGUE-37850",
+        "L-ZHAGHEUZ"
       ]
     },
     "lexemeIds": [
@@ -41446,7 +41451,8 @@
       "L-KHEKHYGUE-37857",
       "L-KHEKHYGUE-37864",
       "L-KHEKHYGUE-37844",
-      "L-KHEKHYGUE-37850"
+      "L-KHEKHYGUE-37850",
+      "L-ZHAGHEUZ"
     ]
   },
   {
@@ -85988,7 +85994,8 @@
       "L-AUTO-00971",
       "L-WIKT-KBD-28642",
       "L-WIKT-KBD-33619",
-      "L-WIKT-KBD-33677"
+      "L-WIKT-KBD-33677",
+      "L-WIKT-KBD-28544"
     ],
     "productivity": {
       "lexemeCount": 1,
@@ -86001,7 +86008,8 @@
       "lexemeIds": [
         "L-WIKT-KBD-28642",
         "L-WIKT-KBD-33619",
-        "L-WIKT-KBD-33677"
+        "L-WIKT-KBD-33677",
+        "L-WIKT-KBD-28544"
       ]
     }
   },
@@ -93446,7 +93454,8 @@
       "L-PXUEMYGHEKHEY",
       "L-GHEKHEINYGHE",
       "L-KHEIGHUEY",
-      "L-MYKHEIZH"
+      "L-MYKHEIZH",
+      "L-GHEKHEYA"
     ],
     "productivity": {
       "lexemeCount": 4,
@@ -93462,7 +93471,8 @@
         "L-KEEKHEIZHYN",
         "L-KEYZESHCH-EKHEEN",
         "L-ZYKEEGHEKHEIN",
-        "L-KBDNEW-40903"
+        "L-KBDNEW-40903",
+        "L-GHEKHEYA"
       ]
     }
   },
@@ -147545,7 +147555,8 @@
         "L-KEYPSHCHYKHUN",
         "L-KEYZERYSHCHYKHUAR",
         "L-KEYZYTEKHUK-A",
-        "L-YAGEKHUF"
+        "L-YAGEKHUF",
+        "L-EREKHU"
       ]
     },
     "lexemeIds": [
@@ -147820,7 +147831,8 @@
       "L-KEYPSHCHYKHUN",
       "L-KEYZERYSHCHYKHUAR",
       "L-KEYZYTEKHUK-A",
-      "L-YAGEKHUF"
+      "L-YAGEKHUF",
+      "L-EREKHU"
     ]
   },
   {
@@ -162969,12 +162981,14 @@
       "id": "WF-R-KULKESHGH",
       "lexemeIds": [
         "L-KBD-02606",
-        "L-WIKT-KBD-29799"
+        "L-WIKT-KBD-29799",
+        "L-KBD-02607"
       ]
     },
     "lexemeIds": [
       "L-KBD-02606",
-      "L-WIKT-KBD-29799"
+      "L-WIKT-KBD-29799",
+      "L-KBD-02607"
     ]
   },
   {
@@ -163679,13 +163693,13 @@
     "wordFamily": {
       "id": "WF-R-QHURT1",
       "lexemeIds": [
-        "L-KBD-02619",
-        "L-APAZHEV-P2-032"
+        "L-APAZHEV-P2-032",
+        "L-KBD-02619"
       ]
     },
     "lexemeIds": [
-      "L-KBD-02619",
-      "L-APAZHEV-P2-032"
+      "L-APAZHEV-P2-032",
+      "L-KBD-02619"
     ]
   },
   {
@@ -163931,6 +163945,40 @@
     },
     "lexemeIds": [
       "L-OGHU"
+    ]
+  },
+  {
+    "id": "R-QUSH",
+    "form": "къущ",
+    "ipa": "qʷəɕ",
+    "primaryMeaning": "kuru, kurumuş, susuz",
+    "secondaryMeanings": [
+      "сухой, несочный",
+      "dry, not juicy"
+    ],
+    "semanticDomains": [
+      "Özellik",
+      "Doğa"
+    ],
+    "dialectVariants": {
+      "kbd": "къущ",
+      "ady": "къущ"
+    },
+    "productivity": {
+      "lemmaCount": 0,
+      "corpusFrequency": 0,
+      "compoundCount": 0
+    },
+    "notes": "Ortak temel sıfat kökü (къущ = kuru, kurumuş). WF-KUSH alıntı çakışmasından ayrıştırıldı.",
+    "_source": "notebooklm-curation-2026",
+    "wordFamily": {
+      "id": "WF-R-QUSH",
+      "lexemeIds": [
+        "L-VERIFIED-00748"
+      ]
+    },
+    "lexemeIds": [
+      "L-VERIFIED-00748"
     ]
   }
 ]

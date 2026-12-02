@@ -61423,14 +61423,13 @@
     "kind": "root-family",
     "rootIds": [],
     "rootCount": 0,
-    "lexemeCount": 2,
+    "lexemeCount": 1,
     "corpusFrequency": 14,
     "dialects": {
       "COMMON": 2
     },
     "lexemeIds": [
-      "L-KUSH",
-      "L-VERIFIED-00748"
+      "L-KUSH"
     ]
   },
   {
@@ -69034,7 +69033,7 @@
       "R-LYNTS"
     ],
     "rootCount": 1,
-    "lexemeCount": 4,
+    "lexemeCount": 5,
     "corpusFrequency": 0,
     "dialects": {
       "KBD": 4
@@ -69043,7 +69042,8 @@
       "L-WIKT-KBD-28642",
       "L-WIKT-KBD-33619",
       "L-WIKT-KBD-33677",
-      "L-WIKT-KBD-35021"
+      "L-WIKT-KBD-35021",
+      "L-WIKT-KBD-28544"
     ]
   },
   {
@@ -96294,14 +96294,13 @@
     "kind": "root-family",
     "rootIds": [],
     "rootCount": 0,
-    "lexemeCount": 2,
+    "lexemeCount": 1,
     "corpusFrequency": 0,
     "dialects": {
       "KBD": 2
     },
     "lexemeIds": [
-      "L-KBD-02618",
-      "L-KBD-02619"
+      "L-KBD-02618"
     ]
   },
   {
@@ -152526,6 +152525,20 @@
     "lexemeIds": [
       "L-WIKT-KBD-34480",
       "L-WIKT-KBD-34481"
+    ]
+  },
+  {
+    "id": "WF-R-QUSH",
+    "kind": "root-family",
+    "rootIds": [
+      "R-QUSH"
+    ],
+    "rootCount": 1,
+    "lexemeCount": 1,
+    "corpusFrequency": 0,
+    "dialects": {},
+    "lexemeIds": [
+      "L-VERIFIED-00748"
     ]
   }
 ]

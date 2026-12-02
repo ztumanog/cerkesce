@@ -14915,8 +14915,7 @@
     "notes": "Otomatik onarıldı (lexemes.json referansı)",
     "_source": "word_families.json",
     "lexemeIds": [
-      "L-KUSH",
-      "L-VERIFIED-00748"
+      "L-KUSH"
     ],
     "productivity": {
       "totalLexemes": 2,
@@ -41664,8 +41663,7 @@
   {
     "id": "WF-QW-MAQUEY",
     "lexemeIds": [
-      "L-KBD-02618",
-      "L-KBD-02619"
+      "L-KBD-02618"
     ],
     "notes": "Girtlak/bogaz ailesi. kyurmakhey + kyurt1 (yudum).",
     "_source": "faz4-diger-2-qw",
@@ -170110,7 +170108,8 @@
       "L-WIKT-KBD-28642",
       "L-WIKT-KBD-33619",
       "L-WIKT-KBD-33677",
-      "L-WIKT-KBD-35021"
+      "L-WIKT-KBD-35021",
+      "L-WIKT-KBD-28544"
     ]
   },
   {
@@ -174877,5 +174876,22 @@
     ],
     "rootForm": "жьыкхъу",
     "rootId": "R-ZHYKKHUN"
+  },
+  {
+    "id": "WF-R-QUSH",
+    "_source": "notebooklm-curation-2026",
+    "lexemeIds": [
+      "L-VERIFIED-00748"
+    ],
+    "productivity": {
+      "totalLexemes": 0,
+      "corpusFrequency": 0
+    },
+    "rootIds": [
+      "R-QUSH"
+    ],
+    "conceptIds": [],
+    "rootForm": "къущ",
+    "rootId": "R-QUSH"
   }
 ]
