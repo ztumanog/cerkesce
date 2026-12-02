@@ -2053,7 +2053,8 @@
       "L-WIKT-KBD-30295",
       "L-WIKT-KBD-30523",
       "L-ZEPEBASH",
-      "L-APAZHEV-P3-043"
+      "L-APAZHEV-P3-043",
+      "L-WIKT-KBD-28325"
     ],
     "productivity": {
       "totalLexemes": 5,
@@ -3365,7 +3366,9 @@
   },
   {
     "id": "WF-BLUEBERRY",
-    "rootIds": [],
+    "rootIds": [
+      "R-PYRAMYZH"
+    ],
     "conceptIds": [
       "BLUEBERRY"
     ],
@@ -3380,7 +3383,7 @@
       "corpusFrequency": 1
     },
     "rootForm": "pyramyzh",
-    "rootId": null
+    "rootId": "R-PYRAMYZH"
   },
   {
     "id": "WF-BO",
@@ -4738,8 +4741,11 @@
       "TURKEY"
     ],
     "rootForm": "чэт",
-    "rootId": null,
-    "notes": "Kbd: чэт (ağıl), Ady: чэт (tavuk)."
+    "rootId": "R-DZHED",
+    "notes": "Kbd: чэт (ağıl), Ady: чэт (tavuk).",
+    "rootIds": [
+      "R-DZHED"
+    ]
   },
   {
     "id": "WF-CHEY",
@@ -9727,7 +9733,8 @@
       "L-KHUEGUZAVE",
       "L-WIKT-KBD-34526",
       "L-WIKT-KBD-35165",
-      "L-SHESHENYGU"
+      "L-SHESHENYGU",
+      "L-WIKT-KBD-28814"
     ],
     "productivity": {
       "totalLexemes": 654,
@@ -13112,7 +13119,6 @@
       "L-KHUZH-2",
       "L-KHUZHEY",
       "L-KHUZHYPS",
-      "L-KHY-E",
       "L-KHYRSHYN",
       "L-KKHEKHUME",
       "L-KQEB",
@@ -15739,7 +15745,8 @@
       "L-TEMYLEZHYKHA",
       "L-KBDNEW-40924",
       "L-MYLEZHEZH_2",
-      "L-LEZHEPSHCH"
+      "L-LEZHEPSHCH",
+      "L-TEGELEZHEK1YN"
     ],
     "productivity": {
       "totalLexemes": 66,
@@ -21173,7 +21180,11 @@
       "DOOR"
     ],
     "rootForm": "пчъэ",
-    "rootId": null
+    "rootId": "R-BZHE",
+    "rootIds": [
+      "R-BZHE",
+      "R-TS1E"
+    ]
   },
   {
     "id": "WF-PCHHAGHE",
@@ -21189,7 +21200,10 @@
       "DATA"
     ],
     "rootForm": "пчъа",
-    "rootId": null
+    "rootId": "R-BZHY",
+    "rootIds": [
+      "R-BZHY"
+    ]
   },
   {
     "id": "WF-PE",
@@ -22116,7 +22130,10 @@
       "WAIT"
     ],
     "rootForm": "пӀэщӀэ",
-    "rootId": null
+    "rootId": "R-P1ASHCH1",
+    "rootIds": [
+      "R-P1ASHCH1"
+    ]
   },
   {
     "id": "WF-PK",
@@ -23805,7 +23822,10 @@
       "ALL"
     ],
     "rootForm": "пстэ",
-    "rootId": null
+    "rootId": "R-PSTEW",
+    "rootIds": [
+      "R-PSTEW"
+    ]
   },
   {
     "id": "WF-PSY",
@@ -24757,7 +24777,9 @@
   },
   {
     "id": "WF-RASPBERRY",
-    "rootIds": [],
+    "rootIds": [
+      "R-MAMKUT"
+    ],
     "conceptIds": [
       "RASPBERRY"
     ],
@@ -24772,7 +24794,7 @@
       "corpusFrequency": 13
     },
     "rootForm": "mamkut",
-    "rootId": null
+    "rootId": "R-MAMKUT"
   },
   {
     "id": "WF-RAZE",
@@ -31040,7 +31062,9 @@
   },
   {
     "id": "WF-SOUND",
-    "rootIds": [],
+    "rootIds": [
+      "R-ZHGHYZHGH"
+    ],
     "conceptIds": [
       "ONOMATOPOEIA"
     ],
@@ -31055,7 +31079,7 @@
       "corpusFrequency": 0
     },
     "rootForm": "жьгъ",
-    "rootId": null
+    "rootId": "R-ZHGHYZHGH"
   },
   {
     "id": "WF-SOV",
@@ -35504,7 +35528,10 @@
       "GARDEN"
     ],
     "rootForm": "хатэ",
-    "rootId": null
+    "rootId": "R-KHAD",
+    "rootIds": [
+      "R-KHAD"
+    ]
   },
   {
     "id": "WF-XAXWE",
@@ -35542,7 +35569,10 @@
       "SLOW"
     ],
     "rootForm": "хуом",
-    "rootId": null
+    "rootId": "R-KHUOM",
+    "rootIds": [
+      "R-KHUOM"
+    ]
   },
   {
     "id": "WF-XWEN",
@@ -35614,7 +35644,10 @@
       "OK_LET_IT_BE"
     ],
     "rootForm": "ерэх",
-    "rootId": null
+    "rootId": "R-XU_2",
+    "rootIds": [
+      "R-XU_2"
+    ]
   },
   {
     "id": "WF-YABGE",
@@ -35910,7 +35943,10 @@
       "ALONE"
     ],
     "rootForm": "язак",
-    "rootId": null
+    "rootId": "R-ZAQUE",
+    "rootIds": [
+      "R-ZAQUE"
+    ]
   },
   {
     "id": "WF-ZAU",
@@ -37653,7 +37689,10 @@
       "SLEEP"
     ],
     "rootForm": "чъые",
-    "rootId": null
+    "rootId": "R-ZHEY",
+    "rootIds": [
+      "R-ZHEY"
+    ]
   },
   {
     "id": "WF-ZHYG",
@@ -40533,7 +40572,9 @@
   {
     "id": "WF-NAK1UE",
     "_source": "faz4-gu35-split",
-    "rootIds": [],
+    "rootIds": [
+      "R-KWA"
+    ],
     "conceptIds": [
       "ADVERB"
     ],
@@ -40547,7 +40588,7 @@
       "corpusFrequency": 0
     },
     "rootForm": "nak1ue",
-    "rootId": null
+    "rootId": "R-KWA"
   },
   {
     "id": "WF-KHUEMYKHU",
@@ -40574,7 +40615,9 @@
   {
     "id": "WF-SH1UMP1E",
     "_source": "faz4-gu35-split",
-    "rootIds": [],
+    "rootIds": [
+      "R-SHY"
+    ],
     "conceptIds": [
       "CRAFT"
     ],
@@ -40588,7 +40631,7 @@
       "corpusFrequency": 0
     },
     "rootForm": "sh1ump1e",
-    "rootId": null
+    "rootId": "R-SHY"
   },
   {
     "id": "WF-AKMY",
@@ -40719,7 +40762,9 @@
   {
     "id": "WF-FOCHY",
     "_source": "faz4-gu35-split",
-    "rootIds": [],
+    "rootIds": [
+      "R-FOCH"
+    ],
     "conceptIds": [
       "ADVERB",
       "RAMROD"
@@ -40736,7 +40781,7 @@
       "corpusFrequency": 0
     },
     "rootForm": "fochy",
-    "rootId": null
+    "rootId": "R-FOCH"
   },
   {
     "id": "WF-KHUEZAN",
@@ -40762,7 +40807,9 @@
   {
     "id": "WF-SEBEP",
     "_source": "faz4-gu35-split",
-    "rootIds": [],
+    "rootIds": [
+      "R-SEB"
+    ],
     "conceptIds": [
       "CROWN_OF_HEAD"
     ],
@@ -40776,7 +40823,7 @@
       "corpusFrequency": 0
     },
     "rootForm": "sebep",
-    "rootId": null
+    "rootId": "R-SEB"
   },
   {
     "id": "WF-1URY",
@@ -41066,7 +41113,8 @@
     "id": "WF-LOAN-GOAL",
     "_source": "faz4-i6-fix",
     "rootIds": [
-      "R-LOAN-GOAL"
+      "R-LOAN-GOAL",
+      "R-MURAD"
     ],
     "conceptIds": [
       "GOAL",
@@ -41085,7 +41133,7 @@
       "corpusFrequency": 289
     },
     "rootForm": "loan-goal",
-    "rootId": null
+    "rootId": "R-LOAN-GOAL"
   },
   {
     "id": "WF-LOAN-DELEGATION",
@@ -41108,7 +41156,7 @@
       "corpusFrequency": 0
     },
     "rootForm": "loan-delegation",
-    "rootId": null
+    "rootId": "R-LOAN-DELEGATION"
   },
   {
     "id": "WF-LOAN-HONOR",
@@ -41129,7 +41177,7 @@
       "corpusFrequency": 2
     },
     "rootForm": "loan-honor",
-    "rootId": null
+    "rootId": "R-LOAN-HONOR"
   },
   {
     "id": "WF-NUM-7",
@@ -41173,7 +41221,7 @@
       "corpusFrequency": 450
     },
     "rootForm": "ethnonym-circassian",
-    "rootId": null
+    "rootId": "R-ETHNONYM-CIRCASSIAN"
   },
   {
     "id": "WF-ZAQUE",
@@ -41386,7 +41434,10 @@
       "ESCAPE"
     ],
     "rootForm": "kulkesh",
-    "rootId": null
+    "rootId": "R-KULKESHGH",
+    "rootIds": [
+      "R-KULKESHGH"
+    ]
   },
   {
     "id": "WF-KWE-BROTHER",
@@ -41458,7 +41509,10 @@
       "CROW"
     ],
     "rootForm": "kuarg",
-    "rootId": null
+    "rootId": "R-KUEARGH",
+    "rootIds": [
+      "R-KUEARGH"
+    ]
   },
   {
     "id": "WF-KUATSE",
@@ -41527,7 +41581,11 @@
       "CHEESE"
     ],
     "rootForm": "къуае",
-    "rootId": null
+    "rootId": "R-LHH",
+    "rootIds": [
+      "R-LHH",
+      "R-QHUANSH"
+    ]
   },
   {
     "id": "WF-KUDEY",
@@ -41547,7 +41605,10 @@
       "BLACK"
     ],
     "rootForm": "kudey",
-    "rootId": null
+    "rootId": "R-KUDEY",
+    "rootIds": [
+      "R-KUDEY"
+    ]
   },
   {
     "id": "WF-KUDE",
@@ -41598,7 +41659,10 @@
       "GREEDY"
     ],
     "rootForm": "kuzgun",
-    "rootId": null
+    "rootId": "R-QUZ",
+    "rootIds": [
+      "R-QUZ"
+    ]
   },
   {
     "id": "WF-QW-HANDLE",
@@ -41710,7 +41774,10 @@
       "CROWN_OF_HEAD"
     ],
     "rootForm": "къуи",
-    "rootId": null
+    "rootId": "R-K1UY",
+    "rootIds": [
+      "R-K1UY"
+    ]
   },
   {
     "id": "WF-QW-ROD",
@@ -41812,7 +41879,10 @@
       "MOVE"
     ],
     "rootForm": "quenthq",
-    "rootId": null
+    "rootId": "R-KUEENTKH",
+    "rootIds": [
+      "R-KUEENTKH"
+    ]
   },
   {
     "id": "WF-LOAN-KUNDUZ",
@@ -41863,7 +41933,10 @@
       "STURGEON"
     ],
     "rootForm": "qunth",
-    "rootId": null
+    "rootId": "R-KUNTKH",
+    "rootIds": [
+      "R-KUNTKH"
+    ]
   },
   {
     "id": "WF-QUBAS",
@@ -42440,7 +42513,10 @@
       "OATH"
     ],
     "rootForm": "loan-arabic",
-    "rootId": null
+    "rootId": "R-YELBET",
+    "rootIds": [
+      "R-YELBET"
+    ]
   },
   {
     "id": "WF-BAQUE",
@@ -42964,7 +43040,10 @@
       "MULTICOLOR"
     ],
     "rootForm": "debyben",
-    "rootId": null
+    "rootId": "R-BYBEN",
+    "rootIds": [
+      "R-BYBEN"
+    ]
   },
   {
     "id": "WF-TOPONYM",
@@ -42982,7 +43061,11 @@
       "MAGPIE"
     ],
     "rootForm": "дзэлыкъуэ",
-    "rootId": null
+    "rootId": "R-DZEL",
+    "rootIds": [
+      "R-DZEL",
+      "R-QHAMYL"
+    ]
   },
   {
     "id": "WF-ZHEQUE",
@@ -43142,7 +43225,10 @@
       "AGRICULTURE"
     ],
     "rootForm": "bek1e",
-    "rootId": null
+    "rootId": "R-BE",
+    "rootIds": [
+      "R-BE"
+    ]
   },
   {
     "id": "WF-UQWENTS1EN",
@@ -43176,7 +43262,10 @@
       "MUSICAL_INSTRUMENTS"
     ],
     "rootForm": "pshyne",
-    "rootId": null
+    "rootId": "R-PSHYN",
+    "rootIds": [
+      "R-PSHYN"
+    ]
   },
   {
     "id": "WF-BYFE",
@@ -44415,7 +44504,6 @@
       "L-BOSTON",
       "L-ARKEYM",
       "L-ARKEE",
-      "L-ZECHIY",
       "L-ALEYUE",
       "L-ARKEEN",
       "L-DELEL",
@@ -60528,7 +60616,8 @@
       "L-WIKT-KBD-28450",
       "L-TS1YN",
       "L-KHEKHYGUE-37738",
-      "L-PETS-YNE"
+      "L-PETS-YNE",
+      "L-WIKT-KBD-30996"
     ],
     "notes": "Islak, yaş ailesi (цӀын).",
     "productivity": {
@@ -88136,7 +88225,7 @@
   },
   {
     "id": "WF-MAMKUT",
-    "rootId": null,
+    "rootId": "R-MAMKUT",
     "conceptIds": [
       "BOT"
     ],
@@ -88150,7 +88239,10 @@
       "corpusFrequency": 0
     },
     "_source": "lexemes-sync-2026",
-    "rootForm": "mamkut"
+    "rootForm": "mamkut",
+    "rootIds": [
+      "R-MAMKUT"
+    ]
   },
   {
     "id": "WF-MAMONT",
@@ -94407,7 +94499,8 @@
     ],
     "morphemeIds": [],
     "lexemeIds": [
-      "L-F-ETELHYDZHEN"
+      "L-F-ETELHYDZHEN",
+      "L-KBDNEW-40979"
     ],
     "notes": "HAYRAN, OLMAK ailesi (телъыдж).",
     "productivity": {
@@ -99672,7 +99765,8 @@
       "L-WIKT-KBD-37062",
       "L-WIKT-KBD-37213",
       "L-WIKT-KBD-37404",
-      "L-WIKT-KBD-28627"
+      "L-WIKT-KBD-28627",
+      "L-WIKT-KBD-30981"
     ],
     "productivity": {
       "lexemeCount": 1,
@@ -108837,7 +108931,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "къуацэ-чыцэ",
-    "rootId": null
+    "rootId": "R-QHUATS",
+    "rootIds": [
+      "R-QHUATS"
+    ]
   },
   {
     "id": "WF-KEEBYSHKIY",
@@ -119872,7 +119969,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "ааӀудз",
-    "rootId": null
+    "rootId": "R-UDZ",
+    "rootIds": [
+      "R-UDZ"
+    ]
   },
   {
     "id": "WF-ABONEMENT",
@@ -119948,7 +120048,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "абхъазыпхъу",
-    "rootId": null
+    "rootId": "R-PKHU",
+    "rootIds": [
+      "R-PKHU"
+    ]
   },
   {
     "id": "WF-ABKHEZXEM",
@@ -120328,7 +120431,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "Адыгэкъон",
-    "rootId": null
+    "rootId": "R-ADYG",
+    "rootIds": [
+      "R-ADYG"
+    ]
   },
   {
     "id": "WF-ADYGEKUEEN",
@@ -120366,7 +120472,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "Адыгэкъэб",
-    "rootId": null
+    "rootId": "R-QHEB",
+    "rootIds": [
+      "R-QHEB"
+    ]
   },
   {
     "id": "WF-ADYGENARTYXUSHYDZ",
@@ -120385,7 +120494,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "Адыгэнартыхушыдзэ",
-    "rootId": null
+    "rootId": "R-ADYG",
+    "rootIds": [
+      "R-ADYG"
+    ]
   },
   {
     "id": "WF-AZHMYZHY",
@@ -120883,7 +120995,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "алэрыбгъущӀ",
-    "rootId": null
+    "rootId": "R-SH1Y-VERB",
+    "rootIds": [
+      "R-SH1Y-VERB"
+    ]
   },
   {
     "id": "WF-AMERIKANETS",
@@ -121997,7 +122112,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "ахъшэрыбжэ",
-    "rootId": null
+    "rootId": "R-AKHSH",
+    "rootIds": [
+      "R-AKHSH"
+    ]
   },
   {
     "id": "WF-AKHSHESHCHEK",
@@ -122016,7 +122134,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "ахъшэщэкӀ",
-    "rootId": null
+    "rootId": "R-AKHSH",
+    "rootIds": [
+      "R-AKHSH"
+    ]
   },
   {
     "id": "WF-AXER_EZY",
@@ -122303,7 +122424,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "бапхъэу",
-    "rootId": null
+    "rootId": "R-BAPKH",
+    "rootIds": [
+      "R-BAPKH"
+    ]
   },
   {
     "id": "WF-BARAK",
@@ -122498,7 +122622,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "бауэн",
-    "rootId": null
+    "rootId": "R-BEU",
+    "rootIds": [
+      "R-BEU"
+    ]
   },
   {
     "id": "WF-BATSILL",
@@ -122555,7 +122682,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "бгыкъупхъэ",
-    "rootId": null
+    "rootId": "R-BGY",
+    "rootIds": [
+      "R-BGY"
+    ]
   },
   {
     "id": "WF-BGYSHX",
@@ -122574,7 +122704,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "бгышхуэ",
-    "rootId": null
+    "rootId": "R-BGY",
+    "rootIds": [
+      "R-BGY"
+    ]
   },
   {
     "id": "WF-BGE",
@@ -122593,7 +122726,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "бгэ",
-    "rootId": null
+    "rootId": "R-BGE",
+    "rootIds": [
+      "R-BGE"
+    ]
   },
   {
     "id": "WF-BDZAK_UENEF",
@@ -122612,7 +122748,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "бдзакӀуэнэф",
-    "rootId": null
+    "rootId": "R-NEF",
+    "rootIds": [
+      "R-NEF"
+    ]
   },
   {
     "id": "WF-BDZATH",
@@ -122631,7 +122770,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "бдзатхьэ",
-    "rootId": null
+    "rootId": "R-BDZANTKHE",
+    "rootIds": [
+      "R-BDZANTKHE"
+    ]
   },
   {
     "id": "WF-BDZYRYBDZ",
@@ -122728,7 +122870,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "бжакъуэ",
-    "rootId": null
+    "rootId": "R-BZHE",
+    "rootIds": [
+      "R-BZHE"
+    ]
   },
   {
     "id": "WF-BZHYRYBZH",
@@ -122766,7 +122911,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "бжьэдэудэ",
-    "rootId": null
+    "rootId": "R-BZHYE",
+    "rootIds": [
+      "R-BZHYE"
+    ]
   },
   {
     "id": "WF-BZHEZAKUE",
@@ -122785,7 +122933,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "бжьэзакъуэ",
-    "rootId": null
+    "rootId": "R-BZHYE",
+    "rootIds": [
+      "R-BZHYE"
+    ]
   },
   {
     "id": "WF-BZAGUALH",
@@ -122880,7 +123031,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "биийныгъэ",
-    "rootId": null
+    "rootId": "R-BIY",
+    "rootIds": [
+      "R-BIY"
+    ]
   },
   {
     "id": "WF-BISKVIT",
@@ -123305,7 +123459,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "бэрэскэжьей",
-    "rootId": null
+    "rootId": "R-BEREZHYEY",
+    "rootIds": [
+      "R-BEREZHYEY"
+    ]
   },
   {
     "id": "WF-BERESKESHXU",
@@ -123324,7 +123481,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "бэрэскэшхуэ",
-    "rootId": null
+    "rootId": "R-BERESK",
+    "rootIds": [
+      "R-BERESK"
+    ]
   },
   {
     "id": "WF-BETYRBAK",
@@ -123858,7 +124018,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "выгудз",
-    "rootId": null
+    "rootId": "R-UDZ",
+    "rootIds": [
+      "R-UDZ"
+    ]
   },
   {
     "id": "WF-VYNDYZH",
@@ -123896,7 +124059,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "вэпхъу",
-    "rootId": null
+    "rootId": "R-PKHU",
+    "rootIds": [
+      "R-PKHU"
+    ]
   },
   {
     "id": "WF-GAB",
@@ -124259,7 +124425,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "гъагъалъэ",
-    "rootId": null
+    "rootId": "R-GHAGH",
+    "rootIds": [
+      "R-GHAGH"
+    ]
   },
   {
     "id": "WF-GHAK",
@@ -124298,7 +124467,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "гъапцІэхуэщІ",
-    "rootId": null
+    "rootId": "R-P1C1",
+    "rootIds": [
+      "R-P1C1"
+    ]
   },
   {
     "id": "WF-GHAF",
@@ -124336,7 +124508,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "гъафІэ",
-    "rootId": null
+    "rootId": "R-FIY",
+    "rootIds": [
+      "R-FIY"
+    ]
   },
   {
     "id": "WF-GHAKH",
@@ -124374,7 +124549,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "гъуабжэ-фӀыцӀафэ",
-    "rootId": null
+    "rootId": "R-FYTS",
+    "rootIds": [
+      "R-FYTS"
+    ]
   },
   {
     "id": "WF-GHUABL",
@@ -124412,7 +124590,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "гъуазэпщӀэ",
-    "rootId": null
+    "rootId": "R-PSHCHI",
+    "rootIds": [
+      "R-PSHCHI"
+    ]
   },
   {
     "id": "WF-GHUAPLHEXU",
@@ -124507,7 +124688,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "ГЪУКІЭ",
-    "rootId": null
+    "rootId": "R-GHUK",
+    "rootIds": [
+      "R-GHUK"
+    ]
   },
   {
     "id": "WF-GHUMY_U",
@@ -124545,7 +124729,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "гъумэтӀымэныгъэ",
-    "rootId": null
+    "rootId": "R-GHUMETYM",
+    "rootIds": [
+      "R-GHUMETYM"
+    ]
   },
   {
     "id": "WF-GHUNEGHU",
@@ -124566,7 +124753,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "гъунэгъуагъкӀэ",
-    "rootId": null
+    "rootId": "R-GHUN",
+    "rootIds": [
+      "R-GHUN"
+    ]
   },
   {
     "id": "WF-GHUOGHE1U",
@@ -124623,7 +124813,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "гъутхъэпсырыжэ",
-    "rootId": null
+    "rootId": "R-GHUTH",
+    "rootIds": [
+      "R-GHUTH"
+    ]
   },
   {
     "id": "WF-GHYRBZHER",
@@ -124724,7 +124917,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "гъэбыдапӀэ",
-    "rootId": null
+    "rootId": "R-BYD",
+    "rootIds": [
+      "R-BYD"
+    ]
   },
   {
     "id": "WF-GHEGUGHE_GHEPTS1EZH",
@@ -124743,7 +124939,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "гъэгугъэ-гъэпцІэж",
-    "rootId": null
+    "rootId": "R-GUG",
+    "rootIds": [
+      "R-GUG"
+    ]
   },
   {
     "id": "WF-VAK_UE",
@@ -124764,7 +124963,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "вакӀуэв",
-    "rootId": null
+    "rootId": "R-VAKUE",
+    "rootIds": [
+      "R-VAKUE"
+    ]
   },
   {
     "id": "WF-GHEGULEZY",
@@ -124783,7 +124985,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "гъэгулэзыныгъэ",
-    "rootId": null
+    "rootId": "R-GULEZ",
+    "rootIds": [
+      "R-GULEZ"
+    ]
   },
   {
     "id": "WF-GHEGHU",
@@ -124821,7 +125026,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "гъэгъэлъэгъуэн",
-    "rootId": null
+    "rootId": "R-LHEGHU",
+    "rootIds": [
+      "R-LHEGHU"
+    ]
   },
   {
     "id": "WF-GHEDYRGH",
@@ -124840,7 +125048,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "гъэдыргъ",
-    "rootId": null
+    "rootId": "R-DYRGH",
+    "rootIds": [
+      "R-DYRGH"
+    ]
   },
   {
     "id": "WF-GHEDEXALH",
@@ -124859,7 +125070,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "ГЪЭДЭХАЛЪ",
-    "rootId": null
+    "rootId": "R-DAX",
+    "rootIds": [
+      "R-DAX"
+    ]
   },
   {
     "id": "WF-GHEZHB",
@@ -124917,7 +125131,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "гъэзэщӀэгъуей",
-    "rootId": null
+    "rootId": "R-GHWEEY",
+    "rootIds": [
+      "R-GHWEEY"
+    ]
   },
   {
     "id": "WF-GHEIK_E",
@@ -125050,7 +125267,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "гъэлъэщыныгъэ",
-    "rootId": null
+    "rootId": "R-LESHCH",
+    "rootIds": [
+      "R-LESHCH"
+    ]
   },
   {
     "id": "WF-GHEL_EZHYN",
@@ -125069,7 +125289,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "гъэлӀэжын",
-    "rootId": null
+    "rootId": "R-L1E",
+    "rootIds": [
+      "R-L1E"
+    ]
   },
   {
     "id": "WF-GHEMESHCH",
@@ -125088,7 +125311,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "гъэмэщӀа",
-    "rootId": null
+    "rootId": "R-MASHCH",
+    "rootIds": [
+      "R-MASHCH"
+    ]
   },
   {
     "id": "WF-GHEMESHCH_E",
@@ -125107,7 +125333,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "гъэмэщӀэныгъэ",
-    "rootId": null
+    "rootId": "R-MASHCH",
+    "rootIds": [
+      "R-MASHCH"
+    ]
   },
   {
     "id": "WF-GHENE1UES",
@@ -125145,7 +125374,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "гъэпскӀыныгъэ",
-    "rootId": null
+    "rootId": "R-PSK",
+    "rootIds": [
+      "R-PSK"
+    ]
   },
   {
     "id": "WF-GHEPSYFYN",
@@ -125221,7 +125453,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "гъэсэгъуей",
-    "rootId": null
+    "rootId": "R-ESE",
+    "rootIds": [
+      "R-ESE"
+    ]
   },
   {
     "id": "WF-GHETYSHEN",
@@ -125259,7 +125494,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "гъэтӀылъыгъэу",
-    "rootId": null
+    "rootId": "R-TYLH",
+    "rootIds": [
+      "R-TYLH"
+    ]
   },
   {
     "id": "WF-GHEUK_YTEGHUAF",
@@ -125297,7 +125535,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "гъэунтӀэрэзын",
-    "rootId": null
+    "rootId": "R-UTEREZ",
+    "rootIds": [
+      "R-UTEREZ"
+    ]
   },
   {
     "id": "WF-GHEUF_E_U",
@@ -125335,7 +125576,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "гъэфІа",
-    "rootId": null
+    "rootId": "R-FIY",
+    "rootIds": [
+      "R-FIY"
+    ]
   },
   {
     "id": "WF-GHEF1APSHCH1",
@@ -125354,7 +125598,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "гъэфІапщІэ",
-    "rootId": null
+    "rootId": "R-FIY",
+    "rootIds": [
+      "R-FIY"
+    ]
   },
   {
     "id": "WF-GHEF1Y1U",
@@ -125373,7 +125620,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "гъэфІыІуа",
-    "rootId": null
+    "rootId": "R-FIY",
+    "rootIds": [
+      "R-FIY"
+    ]
   },
   {
     "id": "WF-GHEF1Y1UPS",
@@ -125392,7 +125642,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "гъэфІыІупс",
-    "rootId": null
+    "rootId": "R-FIY",
+    "rootIds": [
+      "R-FIY"
+    ]
   },
   {
     "id": "WF-GHEKHAX",
@@ -125432,7 +125685,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "гъэхъея",
-    "rootId": null
+    "rootId": "R-KHYEY",
+    "rootIds": [
+      "R-KHYEY"
+    ]
   },
   {
     "id": "WF-GHEKHERZHEN",
@@ -125470,7 +125726,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "гъэша",
-    "rootId": null
+    "rootId": "R-SH",
+    "rootIds": [
+      "R-SH"
+    ]
   },
   {
     "id": "WF-GHESHCHYK",
@@ -125527,7 +125786,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "гъэщІэрэщІалъэ",
-    "rootId": null
+    "rootId": "R-SHCHERESHCH",
+    "rootIds": [
+      "R-SHCHERESHCH"
+    ]
   },
   {
     "id": "WF-GHESHCH_EGHUENYSHCHEU",
@@ -125546,7 +125808,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "гъэщӀэгъуэныщэу",
-    "rootId": null
+    "rootId": "R-SHCHEGHU",
+    "rootIds": [
+      "R-SHCHEGHU"
+    ]
   },
   {
     "id": "WF-GHESHCH_ERASHCH_E",
@@ -125565,7 +125830,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "гъэщӀэращӀэхэр",
-    "rootId": null
+    "rootId": "R-SH1E",
+    "rootIds": [
+      "R-SH1E"
+    ]
   },
   {
     "id": "WF-GHE1U",
@@ -125603,7 +125871,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "гъэӀурыщӀапӀэ",
-    "rootId": null
+    "rootId": "R-URYSHCH",
+    "rootIds": [
+      "R-URYSHCH"
+    ]
   },
   {
     "id": "WF-DAVLE",
@@ -125679,7 +125950,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "дамащхъуэ",
-    "rootId": null
+    "rootId": "R-SCHKHWA",
+    "rootIds": [
+      "R-SCHKHWA"
+    ]
   },
   {
     "id": "WF-DAMYGHEPSHCH",
@@ -125717,7 +125991,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "дамэкъуэзэгуэгъэза",
-    "rootId": null
+    "rootId": "R-DAM",
+    "rootIds": [
+      "R-DAM"
+    ]
   },
   {
     "id": "WF-DAMEKUEESHYHA",
@@ -125736,7 +126013,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "дамэкъуэшыхьа",
-    "rootId": null
+    "rootId": "R-DAM",
+    "rootIds": [
+      "R-DAM"
+    ]
   },
   {
     "id": "WF-DAMESHCH_ELH",
@@ -125755,7 +126035,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "дамэщӀэлъ",
-    "rootId": null
+    "rootId": "R-DAM",
+    "rootIds": [
+      "R-DAM"
+    ]
   },
   {
     "id": "WF-DANALH",
@@ -125831,7 +126114,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "дапхуэдизи",
-    "rootId": null
+    "rootId": "R-DAP",
+    "rootIds": [
+      "R-DAP"
+    ]
   },
   {
     "id": "WF-DAPSHCHEMI",
@@ -125850,7 +126136,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "дапщэми",
-    "rootId": null
+    "rootId": "R-DAPSHCH",
+    "rootIds": [
+      "R-DAPSHCH"
+    ]
   },
   {
     "id": "WF-DAXAP",
@@ -125869,7 +126158,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "дахапӀэ",
-    "rootId": null
+    "rootId": "R-DAX",
+    "rootIds": [
+      "R-DAX"
+    ]
   },
   {
     "id": "WF-DAXEZHY_EL",
@@ -125888,7 +126180,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "дахэжыӀэлэ",
-    "rootId": null
+    "rootId": "R-ZHYI",
+    "rootIds": [
+      "R-ZHYI"
+    ]
   },
   {
     "id": "WF-DAXEK_EY",
@@ -125926,7 +126221,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "дахэцӀыкӀу",
-    "rootId": null
+    "rootId": "R-C1YQ1U",
+    "rootIds": [
+      "R-C1YQ1U"
+    ]
   },
   {
     "id": "WF-DEGHEK_UEIN_KBD",
@@ -125945,7 +126243,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "дегъэкӀуеин",
-    "rootId": null
+    "rootId": "R-KWA",
+    "rootIds": [
+      "R-KWA"
+    ]
   },
   {
     "id": "WF-DEMAKRAT",
@@ -126021,7 +126322,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "дехьэжьэн",
-    "rootId": null
+    "rootId": "R-HEZH",
+    "rootIds": [
+      "R-HEZH"
+    ]
   },
   {
     "id": "WF-DESHEZHEN",
@@ -126040,7 +126344,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "дешэжьэн",
-    "rootId": null
+    "rootId": "R-SHEZH",
+    "rootIds": [
+      "R-SHEZH"
+    ]
   },
   {
     "id": "WF-DZHEYHEV",
@@ -126174,7 +126481,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "джыдэрыщӀ",
-    "rootId": null
+    "rootId": "R-JYD",
+    "rootIds": [
+      "R-JYD"
+    ]
   },
   {
     "id": "WF-DZHYL",
@@ -126383,7 +126693,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "дзыхъудзышх",
-    "rootId": null
+    "rootId": "R-SHKH",
+    "rootIds": [
+      "R-SHKH"
+    ]
   },
   {
     "id": "WF-DZYHMYSHCH_YGH",
@@ -126402,7 +126715,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "дзыхьмыщӀыгъэ",
-    "rootId": null
+    "rootId": "R-SH1Y-VERB",
+    "rootIds": [
+      "R-SH1Y-VERB"
+    ]
   },
   {
     "id": "WF-DZYHXUESHCH",
@@ -126897,7 +127213,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "дызэрыпэплъэ",
-    "rootId": null
+    "rootId": "R-PLH",
+    "rootIds": [
+      "R-PLH"
+    ]
   },
   {
     "id": "WF-DYHIL",
@@ -126954,7 +127273,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "дыхьэшхыпцӀ",
-    "rootId": null
+    "rootId": "R-DYHESHX",
+    "rootIds": [
+      "R-DYHESHX"
+    ]
   },
   {
     "id": "WF-DEGHEUK_UREIN",
@@ -127130,7 +127452,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "ебииныгъэ",
-    "rootId": null
+    "rootId": "R-BIY",
+    "rootIds": [
+      "R-BIY"
+    ]
   },
   {
     "id": "WF-EBEKUEEXY",
@@ -127149,7 +127474,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "ебэкъуэхыныгъэ",
-    "rootId": null
+    "rootId": "R-BEQHU",
+    "rootIds": [
+      "R-BEQHU"
+    ]
   },
   {
     "id": "WF-EVRAZI",
@@ -127206,7 +127534,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "егугъуауэ",
-    "rootId": null
+    "rootId": "R-GUGU",
+    "rootIds": [
+      "R-GUGU"
+    ]
   },
   {
     "id": "WF-EGUGHUSHCHEN",
@@ -127225,7 +127556,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "егугъущэн",
-    "rootId": null
+    "rootId": "R-GUGU",
+    "rootIds": [
+      "R-GUGU"
+    ]
   },
   {
     "id": "WF-EGUXY",
@@ -127244,7 +127578,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "егухыныгъэ",
-    "rootId": null
+    "rootId": "R-GU",
+    "rootIds": [
+      "R-GU"
+    ]
   },
   {
     "id": "WF-EGUSHCHKHUE",
@@ -127282,7 +127619,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "егуэкӀуа",
-    "rootId": null
+    "rootId": "R-KWA",
+    "rootIds": [
+      "R-KWA"
+    ]
   },
   {
     "id": "WF-EGHEZY",
@@ -127320,7 +127660,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "егъэзырабгъу",
-    "rootId": null
+    "rootId": "R-BGHW",
+    "rootIds": [
+      "R-BGHW"
+    ]
   },
   {
     "id": "WF-YEGHEK_YL_EN",
@@ -127339,7 +127682,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "егъэкӀылӀэн",
-    "rootId": null
+    "rootId": "R-KYN",
+    "rootIds": [
+      "R-KYN"
+    ]
   },
   {
     "id": "WF-EGHELEISHCHE",
@@ -127457,7 +127803,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "ежьащхъуэ",
-    "rootId": null
+    "rootId": "R-SCHKHWA",
+    "rootIds": [
+      "R-SCHKHWA"
+    ]
   },
   {
     "id": "WF-EZYGHADZH",
@@ -127514,7 +127863,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "езэуэныгъэ",
-    "rootId": null
+    "rootId": "R-ZEU",
+    "rootIds": [
+      "R-ZEU"
+    ]
   },
   {
     "id": "WF-EZESHA",
@@ -127533,7 +127885,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "езэшауэ",
-    "rootId": null
+    "rootId": "R-ZESH",
+    "rootIds": [
+      "R-ZESH"
+    ]
   },
   {
     "id": "WF-EK_UNYGHENSH",
@@ -127552,7 +127907,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "екӀуныгъэншэ",
-    "rootId": null
+    "rootId": "R-KWA",
+    "rootIds": [
+      "R-KWA"
+    ]
   },
   {
     "id": "WF-EK_URABGHUNSH",
@@ -127571,7 +127929,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "екӀурабгъуншэ",
-    "rootId": null
+    "rootId": "R-KWA",
+    "rootIds": [
+      "R-KWA"
+    ]
   },
   {
     "id": "WF-EK_UEL_E",
@@ -127590,7 +127951,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "екӀуэлӀэныгъэ",
-    "rootId": null
+    "rootId": "R-KWA",
+    "rootIds": [
+      "R-KWA"
+    ]
   },
   {
     "id": "WF-EK_UESEL_EN",
@@ -127609,7 +127973,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "екӀуэсэлӀэн",
-    "rootId": null
+    "rootId": "R-KUES",
+    "rootIds": [
+      "R-KUES"
+    ]
   },
   {
     "id": "WF-ELHAGHUL_EN",
@@ -127628,7 +127995,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "елъагъулӀэн",
-    "rootId": null
+    "rootId": "R-LA_1",
+    "rootIds": [
+      "R-LA_1"
+    ]
   },
   {
     "id": "WF-EL_AL_EU",
@@ -127649,7 +128019,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "елӀалӀэу",
-    "rootId": null
+    "rootId": "R-L1E",
+    "rootIds": [
+      "R-L1E"
+    ]
   },
   {
     "id": "WF-EMSYKU",
@@ -127687,7 +128060,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "емынэрылъху",
-    "rootId": null
+    "rootId": "R-LHXU",
+    "rootIds": [
+      "R-LHXU"
+    ]
   },
   {
     "id": "WF-ENDZHYLYZ",
@@ -127763,7 +128139,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "еплъакӀуэ",
-    "rootId": null
+    "rootId": "R-PLHE",
+    "rootIds": [
+      "R-PLHE"
+    ]
   },
   {
     "id": "WF-EPKHUEZHYN",
@@ -127801,7 +128180,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "епщыкӀуханэу",
-    "rootId": null
+    "rootId": "R-PSHCHYKU",
+    "rootIds": [
+      "R-PSHCHYKU"
+    ]
   },
   {
     "id": "WF-EPESEUE",
@@ -127820,7 +128202,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "епэсэуэныгъэ",
-    "rootId": null
+    "rootId": "R-PES",
+    "rootIds": [
+      "R-PES"
+    ]
   },
   {
     "id": "WF-ERAGHUU",
@@ -127839,7 +128224,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "ерагъуу",
-    "rootId": null
+    "rootId": "R-YERAGH",
+    "rootIds": [
+      "R-YERAGH"
+    ]
   },
   {
     "id": "WF-EREVAN",
@@ -127915,7 +128303,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "есэжа",
-    "rootId": null
+    "rootId": "R-ESE",
+    "rootIds": [
+      "R-ESE"
+    ]
   },
   {
     "id": "WF-ET_YSEXY",
@@ -127934,7 +128325,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "етӀысэхыныгъэ",
-    "rootId": null
+    "rootId": "R-T1YS",
+    "rootIds": [
+      "R-T1YS"
+    ]
   },
   {
     "id": "WF-EUZHYREK_YN",
@@ -128012,7 +128406,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "ехъулӀэныгъэншэ",
-    "rootId": null
+    "rootId": "R-XU_2",
+    "rootIds": [
+      "R-XU_2"
+    ]
   },
   {
     "id": "WF-EHETIEK_YN",
@@ -128050,7 +128447,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "ехьэхукӀуэн",
-    "rootId": null
+    "rootId": "R-XEXU",
+    "rootIds": [
+      "R-XEXU"
+    ]
   },
   {
     "id": "WF-ESHXYDE",
@@ -128069,7 +128469,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "ешхыдэныгъэ",
-    "rootId": null
+    "rootId": "R-SHXYD",
+    "rootIds": [
+      "R-SHXYD"
+    ]
   },
   {
     "id": "WF-ESHCHANERA",
@@ -128088,7 +128491,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "ещанэрауэ",
-    "rootId": null
+    "rootId": "R-ANA",
+    "rootIds": [
+      "R-ANA"
+    ]
   },
   {
     "id": "WF-ESHCHHY",
@@ -128145,7 +128551,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "еӀубыныгъэ",
-    "rootId": null
+    "rootId": "R-UB",
+    "rootIds": [
+      "R-UB"
+    ]
   },
   {
     "id": "WF-E_UNSHCH_Y",
@@ -128164,7 +128573,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "еӀунщӀыныгъэ",
-    "rootId": null
+    "rootId": "R-UNSHCH",
+    "rootIds": [
+      "R-UNSHCH"
+    ]
   },
   {
     "id": "WF-E_USE",
@@ -128183,7 +128595,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "еӀусэныгъэ",
-    "rootId": null
+    "rootId": "R-US",
+    "rootIds": [
+      "R-US"
+    ]
   },
   {
     "id": "WF-E_UEK",
@@ -128221,7 +128636,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "еӀэдэкъэуэныгъэ",
-    "rootId": null
+    "rootId": "R-YEUE",
+    "rootIds": [
+      "R-YEUE"
+    ]
   },
   {
     "id": "WF-ZHAKET",
@@ -128432,7 +128850,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "жумэрэныгъуэ",
-    "rootId": null
+    "rootId": "R-ZHUMEREN",
+    "rootIds": [
+      "R-ZHUMEREN"
+    ]
   },
   {
     "id": "WF-ZHUNYGU",
@@ -128510,7 +128931,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "жыӀыжын",
-    "rootId": null
+    "rootId": "R-ZHYI",
+    "rootIds": [
+      "R-ZHYI"
+    ]
   },
   {
     "id": "WF-ZHAGHEUZ",
@@ -128529,7 +128953,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "жьагъэуз",
-    "rootId": null
+    "rootId": "R-UZ",
+    "rootIds": [
+      "R-UZ"
+    ]
   },
   {
     "id": "WF-ZHAK1EUPS",
@@ -128586,7 +129013,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "жьакӀэфӀыцӀэ",
-    "rootId": null
+    "rootId": "R-FYTS",
+    "rootIds": [
+      "R-FYTS"
+    ]
   },
   {
     "id": "WF-ZHAPKHALH",
@@ -128624,7 +129054,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "жьэбыдэ",
-    "rootId": null
+    "rootId": "R-ZE",
+    "rootIds": [
+      "R-ZE"
+    ]
   },
   {
     "id": "WF-ZHEGUND",
@@ -128681,7 +129114,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "жьэдэз",
-    "rootId": null
+    "rootId": "R-ZE",
+    "rootIds": [
+      "R-ZE"
+    ]
   },
   {
     "id": "WF-ZHENAX",
@@ -128700,7 +129136,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "жьэнахуэ",
-    "rootId": null
+    "rootId": "R-ZE",
+    "rootIds": [
+      "R-ZE"
+    ]
   },
   {
     "id": "WF-ZHENUZ",
@@ -128719,7 +129158,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "жьэнуз",
-    "rootId": null
+    "rootId": "R-ZE",
+    "rootIds": [
+      "R-ZE"
+    ]
   },
   {
     "id": "WF-ZHEPEPS",
@@ -128738,7 +129180,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "жьэпэпс",
-    "rootId": null
+    "rootId": "R-ZE",
+    "rootIds": [
+      "R-ZE"
+    ]
   },
   {
     "id": "WF-ZHERY1UETEZH",
@@ -128757,7 +129202,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "жьэрыІуэтэж",
-    "rootId": null
+    "rootId": "R-ZE",
+    "rootIds": [
+      "R-ZE"
+    ]
   },
   {
     "id": "WF-ZHEREGHU",
@@ -128776,7 +129224,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "ЖЬЭРЭГЪУ",
-    "rootId": null
+    "rootId": "R-ZE",
+    "rootIds": [
+      "R-ZE"
+    ]
   },
   {
     "id": "WF-ZHEXU",
@@ -128795,7 +129246,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "жьэхуагъэ",
-    "rootId": null
+    "rootId": "R-ZE",
+    "rootIds": [
+      "R-ZE"
+    ]
   },
   {
     "id": "WF-ZHEXEUE",
@@ -128814,7 +129268,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "жьэхэуэныгъэ",
-    "rootId": null
+    "rootId": "R-ZE",
+    "rootIds": [
+      "R-ZE"
+    ]
   },
   {
     "id": "WF-ZHEGHURMA_UU",
@@ -128833,7 +129290,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "жэгъурмаӀуу",
-    "rootId": null
+    "rootId": "R-ZHEGHU",
+    "rootIds": [
+      "R-ZHEGHU"
+    ]
   },
   {
     "id": "WF-ZHEXAF",
@@ -128873,7 +129333,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "жэщджанэ",
-    "rootId": null
+    "rootId": "R-ZHESHCH_2",
+    "rootIds": [
+      "R-ZHESHCH_2"
+    ]
   },
   {
     "id": "WF-ZHESHCHYKU",
@@ -128892,7 +129355,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "жэщыку",
-    "rootId": null
+    "rootId": "R-ZHESHCH_2",
+    "rootIds": [
+      "R-ZHESHCH_2"
+    ]
   },
   {
     "id": "WF-ZHESHCH_Y",
@@ -128968,7 +129434,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "заказыщӀ",
-    "rootId": null
+    "rootId": "R-SH1Y-VERB",
+    "rootIds": [
+      "R-SH1Y-VERB"
+    ]
   },
   {
     "id": "WF-ZAKONODATEL",
@@ -129006,7 +129475,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "закъуэпщ",
-    "rootId": null
+    "rootId": "R-ZAQUE",
+    "rootIds": [
+      "R-ZAQUE"
+    ]
   },
   {
     "id": "WF-ZAK_ELHYPLH",
@@ -129025,7 +129497,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "закӀэлъыплъ",
-    "rootId": null
+    "rootId": "R-PLH",
+    "rootIds": [
+      "R-PLH"
+    ]
   },
   {
     "id": "WF-ZALYMYGHENSH",
@@ -129044,7 +129519,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "залымыгъэншэ",
-    "rootId": null
+    "rootId": "R-ZALYM",
+    "rootIds": [
+      "R-ZALYM"
+    ]
   },
   {
     "id": "WF-ZAPAD",
@@ -129139,7 +129617,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зауапӀэ",
-    "rootId": null
+    "rootId": "R-ZAU",
+    "rootIds": [
+      "R-ZAU"
+    ]
   },
   {
     "id": "WF-ZACHYOT",
@@ -129196,7 +129677,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "здагъэувыр",
-    "rootId": null
+    "rootId": "R-UV",
+    "rootIds": [
+      "R-UV"
+    ]
   },
   {
     "id": "WF-ZEGHEK_UE",
@@ -129215,7 +129699,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зегъэкӀуэныгъэ",
-    "rootId": null
+    "rootId": "R-KWA",
+    "rootIds": [
+      "R-KWA"
+    ]
   },
   {
     "id": "WF-ZEGHELHEFYN",
@@ -129234,7 +129721,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зегъэлъэфын",
-    "rootId": null
+    "rootId": "R-LHEF",
+    "rootIds": [
+      "R-LHEF"
+    ]
   },
   {
     "id": "WF-ZEGHESE",
@@ -129253,7 +129743,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зегъэсэныгъэ",
-    "rootId": null
+    "rootId": "R-ESE",
+    "rootIds": [
+      "R-ESE"
+    ]
   },
   {
     "id": "WF-ZEGHESHCH_YP",
@@ -129272,7 +129765,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зегъэщӀыпӀэ",
-    "rootId": null
+    "rootId": "R-SHCH1YP1E",
+    "rootIds": [
+      "R-SHCH1YP1E"
+    ]
   },
   {
     "id": "WF-ZEZYGHEUZH",
@@ -129291,7 +129787,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зезыгъэужь",
-    "rootId": null
+    "rootId": "R-UZH",
+    "rootIds": [
+      "R-UZH"
+    ]
   },
   {
     "id": "WF-ZEK_UEU",
@@ -129310,7 +129809,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зекӀуэу",
-    "rootId": null
+    "rootId": "R-KWA",
+    "rootIds": [
+      "R-KWA"
+    ]
   },
   {
     "id": "WF-ZELHAFEN",
@@ -129329,7 +129831,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зелъафэн",
-    "rootId": null
+    "rootId": "R-LHEF",
+    "rootIds": [
+      "R-LHEF"
+    ]
   },
   {
     "id": "WF-ZEMSNARYAD",
@@ -129367,7 +129872,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зесэжа",
-    "rootId": null
+    "rootId": "R-ESE",
+    "rootIds": [
+      "R-ESE"
+    ]
   },
   {
     "id": "WF-ZETS_EPLHEN",
@@ -129424,7 +129932,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "ззщӀэплъэн",
-    "rootId": null
+    "rootId": "R-PLHY_HEAT",
+    "rootIds": [
+      "R-PLHY_HEAT"
+    ]
   },
   {
     "id": "WF-ZIMYKHUEZHU",
@@ -129443,7 +129954,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зимыхъуэжу",
-    "rootId": null
+    "rootId": "R-KHUEZH",
+    "rootIds": [
+      "R-KHUEZH"
+    ]
   },
   {
     "id": "WF-ZIKHUEZHY",
@@ -129462,7 +129976,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зихъуэжыныгъэ",
-    "rootId": null
+    "rootId": "R-KHUEZH",
+    "rootIds": [
+      "R-KHUEZH"
+    ]
   },
   {
     "id": "WF-ZNAT",
@@ -129519,7 +130036,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зозыгъэгъэпсэху",
-    "rootId": null
+    "rootId": "R-PSEXU",
+    "rootIds": [
+      "R-PSEXU"
+    ]
   },
   {
     "id": "WF-ZRAGHEKUEANSHER",
@@ -129597,7 +130117,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зыбгырыдза",
-    "rootId": null
+    "rootId": "R-DZY",
+    "rootIds": [
+      "R-DZY"
+    ]
   },
   {
     "id": "WF-ZYBLELHETYN",
@@ -129616,7 +130139,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зыблэлъэтын",
-    "rootId": null
+    "rootId": "R-LHET",
+    "rootIds": [
+      "R-LHET"
+    ]
   },
   {
     "id": "WF-ZYBLEXUEPYK",
@@ -129673,7 +130199,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зыгъэкӀуатэ",
-    "rootId": null
+    "rootId": "R-KUET",
+    "rootIds": [
+      "R-KUET"
+    ]
   },
   {
     "id": "WF-ZYGHELHAGHUGHUEIN",
@@ -129712,7 +130241,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зыгъэпӀэжьэжьэн",
-    "rootId": null
+    "rootId": "R-P1EZHEZH",
+    "rootIds": [
+      "R-P1EZHEZH"
+    ]
   },
   {
     "id": "WF-ZYGHEFYN",
@@ -129750,7 +130282,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зыгъэщӀэгъуа",
-    "rootId": null
+    "rootId": "R-SHCHEGHU",
+    "rootIds": [
+      "R-SHCHEGHU"
+    ]
   },
   {
     "id": "WF-ZYZEDZEN",
@@ -129769,7 +130304,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зызедзэн",
-    "rootId": null
+    "rootId": "R-DZY",
+    "rootIds": [
+      "R-DZY"
+    ]
   },
   {
     "id": "WF-ZYZUBGHU",
@@ -129788,7 +130326,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зызубгъуа",
-    "rootId": null
+    "rootId": "R-UBGHU",
+    "rootIds": [
+      "R-UBGHU"
+    ]
   },
   {
     "id": "WF-ZYZUZEDYZH",
@@ -129807,7 +130348,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зызузэдыж",
-    "rootId": null
+    "rootId": "R-UZED",
+    "rootIds": [
+      "R-UZED"
+    ]
   },
   {
     "id": "WF-ZYZYGHENSHCH",
@@ -129826,7 +130370,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зызыгъэнщӀа",
-    "rootId": null
+    "rootId": "R-NSHCH",
+    "rootIds": [
+      "R-NSHCH"
+    ]
   },
   {
     "id": "WF-ZYZYUBGHU",
@@ -129866,7 +130413,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зызыужь",
-    "rootId": null
+    "rootId": "R-UZH",
+    "rootIds": [
+      "R-UZH"
+    ]
   },
   {
     "id": "WF-ZYZYKHUEK_YN",
@@ -129885,7 +130435,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зызыхъуэкӀын",
-    "rootId": null
+    "rootId": "R-KHUEK",
+    "rootIds": [
+      "R-KHUEK"
+    ]
   },
   {
     "id": "WF-ZYZESHCH_EUZHE",
@@ -129904,7 +130457,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зызэщӀэужьэныгъэ",
-    "rootId": null
+    "rootId": "R-UZH",
+    "rootIds": [
+      "R-UZH"
+    ]
   },
   {
     "id": "WF-ZYKEYZERYSHCHYKHUZHYR",
@@ -129942,7 +130498,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зыкъытрегъэдзэн",
-    "rootId": null
+    "rootId": "R-DZY",
+    "rootIds": [
+      "R-DZY"
+    ]
   },
   {
     "id": "WF-ZYKEYXUE_ETYN",
@@ -129961,7 +130520,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зыкъыхуэӀэтын",
-    "rootId": null
+    "rootId": "R-ET",
+    "rootIds": [
+      "R-ET"
+    ]
   },
   {
     "id": "WF-ZYKEYSHCHYGHELHEGHUEN",
@@ -129999,7 +130561,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зыкъыщӀегъэдзын",
-    "rootId": null
+    "rootId": "R-DZY",
+    "rootIds": [
+      "R-DZY"
+    ]
   },
   {
     "id": "WF-ZYKEYSHCH_EGHEMBRYUN",
@@ -130018,7 +130583,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зыкъыщӀэгъэмбрыун",
-    "rootId": null
+    "rootId": "R-MBRYU",
+    "rootIds": [
+      "R-MBRYU"
+    ]
   },
   {
     "id": "WF-ZYKEEZYGHESH",
@@ -130056,7 +130624,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зыкъэлъыхъуэн",
-    "rootId": null
+    "rootId": "R-LHYKHU",
+    "rootIds": [
+      "R-LHYKHU"
+    ]
   },
   {
     "id": "WF-ZYKEEPSHCHYN",
@@ -130094,7 +130665,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зыкъэщтэн",
-    "rootId": null
+    "rootId": "R-SHCHTE",
+    "rootIds": [
+      "R-SHCHTE"
+    ]
   },
   {
     "id": "WF-ZYK_UETS_YLHHEN",
@@ -130113,7 +130687,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зыкӀуэцӀылъхьэн",
-    "rootId": null
+    "rootId": "R-LHH",
+    "rootIds": [
+      "R-LHH"
+    ]
   },
   {
     "id": "WF-ZYK_UETS_YXYN",
@@ -130132,7 +130709,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зыкӀуэцӀыхын",
-    "rootId": null
+    "rootId": "R-KIU",
+    "rootIds": [
+      "R-KIU"
+    ]
   },
   {
     "id": "WF-ZYK_ELHIDZYN",
@@ -130151,7 +130731,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зыкӀэлъидзын",
-    "rootId": null
+    "rootId": "R-DZ",
+    "rootIds": [
+      "R-DZ"
+    ]
   },
   {
     "id": "WF-ZYK_ELHYK_UEU",
@@ -130170,7 +130753,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зыкӀэлъыкӀуэу",
-    "rootId": null
+    "rootId": "R-KWA",
+    "rootIds": [
+      "R-KWA"
+    ]
   },
   {
     "id": "WF-ZYK_ERIDZ",
@@ -130189,7 +130775,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зыкӀэридза",
-    "rootId": null
+    "rootId": "R-DZ",
+    "rootIds": [
+      "R-DZ"
+    ]
   },
   {
     "id": "WF-ZYK_ERYKUEZE",
@@ -130208,7 +130797,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зыкӀэрыкъузэныгъэ",
-    "rootId": null
+    "rootId": "R-QUZ",
+    "rootIds": [
+      "R-QUZ"
+    ]
   },
   {
     "id": "WF-ZYL_EZHY",
@@ -130227,7 +130819,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зылӀэжыныгъэ",
-    "rootId": null
+    "rootId": "R-L1E",
+    "rootIds": [
+      "R-L1E"
+    ]
   },
   {
     "id": "WF-ZYMYGHEPEZH",
@@ -130246,7 +130841,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зымыгъэпэжа",
-    "rootId": null
+    "rootId": "R-PEZH",
+    "rootIds": [
+      "R-PEZH"
+    ]
   },
   {
     "id": "WF-ZYPKEYRYLHHEN",
@@ -130265,7 +130863,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зыпкъырылъхьэн",
-    "rootId": null
+    "rootId": "R-LHH",
+    "rootIds": [
+      "R-LHH"
+    ]
   },
   {
     "id": "WF-ZYPSHCH_EXEDZEN",
@@ -130284,7 +130885,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зыпщӀэхэдзэн",
-    "rootId": null
+    "rootId": "R-DZ",
+    "rootIds": [
+      "R-DZ"
+    ]
   },
   {
     "id": "WF-ZYPYRYK_M",
@@ -130322,7 +130926,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зыпыщӀэныгъэ",
-    "rootId": null
+    "rootId": "R-SH1Y",
+    "rootIds": [
+      "R-SH1Y"
+    ]
   },
   {
     "id": "WF-ZYPEPLH",
@@ -130341,7 +130948,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зыпэплъэ",
-    "rootId": null
+    "rootId": "R-PLHE",
+    "rootIds": [
+      "R-PLHE"
+    ]
   },
   {
     "id": "WF-ZYRI_ZYMI",
@@ -130400,7 +131010,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зытегъэуӀэфӀэжын",
-    "rootId": null
+    "rootId": "R-EF",
+    "rootIds": [
+      "R-EF"
+    ]
   },
   {
     "id": "WF-ZYTEZYGHEUVY",
@@ -130419,7 +131032,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зытезыгъэувыӀэ",
-    "rootId": null
+    "rootId": "R-UVY",
+    "rootIds": [
+      "R-UVY"
+    ]
   },
   {
     "id": "WF-ZYTEK_U",
@@ -130438,7 +131054,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зытекӀуа",
-    "rootId": null
+    "rootId": "R-KWA",
+    "rootIds": [
+      "R-KWA"
+    ]
   },
   {
     "id": "WF-ZYTEMYLEZHYH",
@@ -130457,7 +131076,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зытемылэжьыхьа",
-    "rootId": null
+    "rootId": "R-LEZH",
+    "rootIds": [
+      "R-LEZH"
+    ]
   },
   {
     "id": "WF-ZYTEPSELHYHYNUR",
@@ -130476,7 +131098,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зытепсэлъыхьынур",
-    "rootId": null
+    "rootId": "R-PSEL",
+    "rootIds": [
+      "R-PSEL"
+    ]
   },
   {
     "id": "WF-ZYUNESHCH_YN",
@@ -130552,7 +131177,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зыфӀэгъэкӀын",
-    "rootId": null
+    "rootId": "R-KYN",
+    "rootIds": [
+      "R-KYN"
+    ]
   },
   {
     "id": "WF-ZYF_EGHEUVEZHYN",
@@ -130571,7 +131199,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зыфӀэгъэувэжын",
-    "rootId": null
+    "rootId": "R-UV",
+    "rootIds": [
+      "R-UV"
+    ]
   },
   {
     "id": "WF-ZYF_EGHESHCH_EGHUEN",
@@ -130611,7 +131242,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зыфӀэтхъын",
-    "rootId": null
+    "rootId": "R-TX_2",
+    "rootIds": [
+      "R-TX_2"
+    ]
   },
   {
     "id": "WF-ZYX",
@@ -130676,7 +131310,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зыхуаутӀыпща",
-    "rootId": null
+    "rootId": "R-UTYPSHCH",
+    "rootIds": [
+      "R-UTYPSHCH"
+    ]
   },
   {
     "id": "WF-ZYXUEMYDZH",
@@ -130752,7 +131389,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зыхуэгъэшэкӀын",
-    "rootId": null
+    "rootId": "R-SHEK1",
+    "rootIds": [
+      "R-SHEK1"
+    ]
   },
   {
     "id": "WF-ZYXUEGHESHCHKHY",
@@ -130771,7 +131411,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зыхуэгъэщхъыныгъэ",
-    "rootId": null
+    "rootId": "R-SHCHKH",
+    "rootIds": [
+      "R-SHCHKH"
+    ]
   },
   {
     "id": "WF-ZYXUEMYSHCH",
@@ -130790,7 +131433,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зыхуэмыщӀэ",
-    "rootId": null
+    "rootId": "R-SH1E",
+    "rootIds": [
+      "R-SH1E"
+    ]
   },
   {
     "id": "WF-ZYXUESAK",
@@ -130849,7 +131495,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зыхуэхьэсын",
-    "rootId": null
+    "rootId": "R-XES",
+    "rootIds": [
+      "R-XES"
+    ]
   },
   {
     "id": "WF-ZYXEGHEZERYH",
@@ -130868,7 +131517,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зыхэгъэзэрыхьа",
-    "rootId": null
+    "rootId": "R-ZERYH",
+    "rootIds": [
+      "R-ZERYH"
+    ]
   },
   {
     "id": "WF-ZYXEGHEUVEN",
@@ -130887,7 +131539,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зыхэгъэувэн",
-    "rootId": null
+    "rootId": "R-UV",
+    "rootIds": [
+      "R-UV"
+    ]
   },
   {
     "id": "WF-ZYXEZYLHH",
@@ -130927,7 +131582,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зыхэлъын",
-    "rootId": null
+    "rootId": "R-LHE",
+    "rootIds": [
+      "R-LHE"
+    ]
   },
   {
     "id": "WF-ZYXEPSHCH_U",
@@ -130946,7 +131604,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зыхэпщӀу",
-    "rootId": null
+    "rootId": "R-PSHCHI",
+    "rootIds": [
+      "R-PSHCHI"
+    ]
   },
   {
     "id": "WF-ZYTS_AL",
@@ -130965,7 +131626,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зыцӀалэ",
-    "rootId": null
+    "rootId": "R-TS1ALE",
+    "rootIds": [
+      "R-TS1ALE"
+    ]
   },
   {
     "id": "WF-ZYSHCHYDZEI",
@@ -131003,7 +131667,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зыщысхьын",
-    "rootId": null
+    "rootId": "R-SX",
+    "rootIds": [
+      "R-SX"
+    ]
   },
   {
     "id": "WF-ZYUSHCHYHAN",
@@ -131022,7 +131689,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зыӀушӀыхьан",
-    "rootId": null
+    "rootId": "R-SH1Y-VERB",
+    "rootIds": [
+      "R-SH1Y-VERB"
+    ]
   },
   {
     "id": "WF-ZYUSHCHYHEN",
@@ -131041,7 +131711,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зыӀущӀыхьэн",
-    "rootId": null
+    "rootId": "R-SHCHYH",
+    "rootIds": [
+      "R-SHCHYH"
+    ]
   },
   {
     "id": "WF-ZYUYSHCHYHYN",
@@ -131176,7 +131849,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зыӀэрыгъэхьэжын",
-    "rootId": null
+    "rootId": "R-H",
+    "rootIds": [
+      "R-H"
+    ]
   },
   {
     "id": "WF-ZY_ETYGHUEY",
@@ -131195,7 +131871,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зыӀэтыгъуей",
-    "rootId": null
+    "rootId": "R-ET",
+    "rootIds": [
+      "R-ET"
+    ]
   },
   {
     "id": "WF-ZY_ESHCH_EGHEK_UEDEN",
@@ -131214,7 +131893,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зыӀэщӀэгъэкӀуэдэн",
-    "rootId": null
+    "rootId": "R-KUED",
+    "rootIds": [
+      "R-KUED"
+    ]
   },
   {
     "id": "WF-ZPY_UDZYN",
@@ -131233,7 +131915,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зьпыӀудзын",
-    "rootId": null
+    "rootId": "R-DZY",
+    "rootIds": [
+      "R-DZY"
+    ]
   },
   {
     "id": "WF-ZEBGRYK_YZHY",
@@ -131252,7 +131937,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зэбгрыкӀыжыныгъэ",
-    "rootId": null
+    "rootId": "R-KYN",
+    "rootIds": [
+      "R-KYN"
+    ]
   },
   {
     "id": "WF-ZEBGRYSHCHESHCHYN",
@@ -131271,7 +131959,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зэбгрыщэщын",
-    "rootId": null
+    "rootId": "R-SHCHESHCH",
+    "rootIds": [
+      "R-SHCHESHCH"
+    ]
   },
   {
     "id": "WF-ZEBGYRYGHEK_YN",
@@ -131290,7 +131981,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зэбгырыгъэкӀын",
-    "rootId": null
+    "rootId": "R-KYN",
+    "rootIds": [
+      "R-KYN"
+    ]
   },
   {
     "id": "WF-ZEBGYRYZHYN",
@@ -131309,7 +132003,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зэбгырыжын",
-    "rootId": null
+    "rootId": "R-ZHE",
+    "rootIds": [
+      "R-ZHE"
+    ]
   },
   {
     "id": "WF-ZEBGYRYK_YN",
@@ -131330,7 +132027,11 @@
       "corpusFrequency": 0
     },
     "rootForm": "зэбгырыкӀын",
-    "rootId": null
+    "rootId": "R-KUET",
+    "rootIds": [
+      "R-KUET",
+      "R-KYN"
+    ]
   },
   {
     "id": "WF-ZEBGYRYLHELHYN",
@@ -131349,7 +132050,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зэбгырылъэлъын",
-    "rootId": null
+    "rootId": "R-LHELHE",
+    "rootIds": [
+      "R-LHELHE"
+    ]
   },
   {
     "id": "WF-ZEBGYRYLHETYK_YZHYN",
@@ -131368,7 +132072,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зэбгырылъэтыкӀыжын",
-    "rootId": null
+    "rootId": "R-LHET",
+    "rootIds": [
+      "R-LHET"
+    ]
   },
   {
     "id": "WF-ZEBGYRYLHEFYN",
@@ -131387,7 +132094,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зэбгырылъэфын",
-    "rootId": null
+    "rootId": "R-LHEF",
+    "rootIds": [
+      "R-LHEF"
+    ]
   },
   {
     "id": "WF-ZEBGYRYTKHUN",
@@ -131406,7 +132116,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зэбгырытхъун",
-    "rootId": null
+    "rootId": "R-TKHU",
+    "rootIds": [
+      "R-TKHU"
+    ]
   },
   {
     "id": "WF-ZEBGYRYT_ET_YN",
@@ -131463,7 +132176,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зэблэдзауэ",
-    "rootId": null
+    "rootId": "R-DZY",
+    "rootIds": [
+      "R-DZY"
+    ]
   },
   {
     "id": "WF-ZEBLEK_YP",
@@ -131482,7 +132198,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зэблэкӀыпӀэ",
-    "rootId": null
+    "rootId": "R-K",
+    "rootIds": [
+      "R-K"
+    ]
   },
   {
     "id": "WF-ZEBYDZESHEGHU",
@@ -131520,7 +132239,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зэбын-зэунэ",
-    "rootId": null
+    "rootId": "R-BYN",
+    "rootIds": [
+      "R-BYN"
+    ]
   },
   {
     "id": "WF-ZEGURYMY",
@@ -131539,7 +132261,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зэгурымыӀуэ",
-    "rootId": null
+    "rootId": "R-IWO",
+    "rootIds": [
+      "R-IWO"
+    ]
   },
   {
     "id": "WF-ZEGUH",
@@ -131558,7 +132283,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зэгухьныгъэ",
-    "rootId": null
+    "rootId": "R-GU",
+    "rootIds": [
+      "R-GU"
+    ]
   },
   {
     "id": "WF-ZEGUEGHU",
@@ -131615,7 +132343,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зэгуэдапӀ",
-    "rootId": null
+    "rootId": "R-P1E",
+    "rootIds": [
+      "R-P1E"
+    ]
   },
   {
     "id": "WF-ZEGUEP",
@@ -131636,7 +132367,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зэгуэпа",
-    "rootId": null
+    "rootId": "R-GU",
+    "rootIds": [
+      "R-GU"
+    ]
   },
   {
     "id": "WF-ZEGHAPSHCH",
@@ -131674,7 +132408,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зэгъэгъуэтыныгъэ",
-    "rootId": null
+    "rootId": "R-GHUETYN",
+    "rootIds": [
+      "R-GHUETYN"
+    ]
   },
   {
     "id": "WF-ZEGHEDZEK_A",
@@ -131695,7 +132432,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зэгъэдзэкӀауэ",
-    "rootId": null
+    "rootId": "R-ZEGH",
+    "rootIds": [
+      "R-ZEGH"
+    ]
   },
   {
     "id": "WF-ZEGHEZEXUEZHYP_ENSH",
@@ -131714,7 +132454,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зэгъэзэхуэжыпӀэншэ",
-    "rootId": null
+    "rootId": "R-ZEXU",
+    "rootIds": [
+      "R-ZEXU"
+    ]
   },
   {
     "id": "WF-ZEGHELH",
@@ -131752,7 +132495,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зэгъэпскӀыпӀэ",
-    "rootId": null
+    "rootId": "R-PSK",
+    "rootIds": [
+      "R-PSK"
+    ]
   },
   {
     "id": "WF-ZEDASHCHTEU",
@@ -131771,7 +132517,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зэдащтэу",
-    "rootId": null
+    "rootId": "R-SHTE",
+    "rootIds": [
+      "R-SHTE"
+    ]
   },
   {
     "id": "WF-ZEDZEK_AK",
@@ -131792,7 +132541,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зэдзэкӀар",
-    "rootId": null
+    "rootId": "R-ZEDZEK1",
+    "rootIds": [
+      "R-ZEDZEK1"
+    ]
   },
   {
     "id": "WF-ZEDYKEESHEGHU",
@@ -131811,7 +132563,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зэдыкъэшэгъу",
-    "rootId": null
+    "rootId": "R-GHWALH",
+    "rootIds": [
+      "R-GHWALH"
+    ]
   },
   {
     "id": "WF-ZEDEAREZYN",
@@ -131830,7 +132585,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зэдэарэзын",
-    "rootId": null
+    "rootId": "R-AREZY_2",
+    "rootIds": [
+      "R-AREZY_2"
+    ]
   },
   {
     "id": "WF-ZEDE_UEZH",
@@ -131849,7 +132607,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зэдэӀуэж",
-    "rootId": null
+    "rootId": "R-IWO",
+    "rootIds": [
+      "R-IWO"
+    ]
   },
   {
     "id": "WF-ZEZHBEXEUVEN",
@@ -131868,7 +132629,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зэжбэхэувэн",
-    "rootId": null
+    "rootId": "R-UV",
+    "rootIds": [
+      "R-UV"
+    ]
   },
   {
     "id": "WF-ZEZHEXEUE",
@@ -131887,7 +132651,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зэжьэхэуэныгъэ",
-    "rootId": null
+    "rootId": "R-YEUE",
+    "rootIds": [
+      "R-YEUE"
+    ]
   },
   {
     "id": "WF-ZEZYDZEK",
@@ -131906,7 +132673,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зэзыдзэкӀ",
-    "rootId": null
+    "rootId": "R-ZEDZEK1",
+    "rootIds": [
+      "R-ZEDZEK1"
+    ]
   },
   {
     "id": "WF-ZEZEGHYU",
@@ -131925,7 +132695,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зэзэгъыу",
-    "rootId": null
+    "rootId": "R-ZEGH",
+    "rootIds": [
+      "R-ZEGH"
+    ]
   },
   {
     "id": "WF-ZEZEUE",
@@ -131944,7 +132717,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зэзэуэныгъэ",
-    "rootId": null
+    "rootId": "R-ZEU",
+    "rootIds": [
+      "R-ZEU"
+    ]
   },
   {
     "id": "WF-ZEZESHCH_YK",
@@ -131963,7 +132739,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зэзэщӀыкӀа",
-    "rootId": null
+    "rootId": "R-SHCHYK",
+    "rootIds": [
+      "R-SHCHYK"
+    ]
   },
   {
     "id": "WF-ZEK_UZHY",
@@ -132002,7 +132781,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зэкӀуэцӀылъхьа",
-    "rootId": null
+    "rootId": "R-KIU",
+    "rootIds": [
+      "R-KIU"
+    ]
   },
   {
     "id": "WF-ZEK_UETS_YN",
@@ -132021,7 +132803,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зэкӀуэцӀына",
-    "rootId": null
+    "rootId": "R-KIU",
+    "rootIds": [
+      "R-KIU"
+    ]
   },
   {
     "id": "WF-ZEK_UETS_YPX",
@@ -132040,7 +132825,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зэкӀуэцӀыпха",
-    "rootId": null
+    "rootId": "R-KIU",
+    "rootIds": [
+      "R-KIU"
+    ]
   },
   {
     "id": "WF-ZEK_UETS_YSHYH",
@@ -132059,7 +132847,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зэкӀуэцӀышыхьа",
-    "rootId": null
+    "rootId": "R-KIU",
+    "rootIds": [
+      "R-KIU"
+    ]
   },
   {
     "id": "WF-ZEK_ELHYPYT",
@@ -132078,7 +132869,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зэкӀэлъыпыт",
-    "rootId": null
+    "rootId": "R-PYT",
+    "rootIds": [
+      "R-PYT"
+    ]
   },
   {
     "id": "WF-ZEK_ERIGHESHCH_EN",
@@ -132135,7 +132929,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зэлъыӀухакӀуэ",
-    "rootId": null
+    "rootId": "R-X",
+    "rootIds": [
+      "R-X"
+    ]
   },
   {
     "id": "WF-ZEMYBLEZH",
@@ -132173,7 +132970,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зэмыгупсысауэ",
-    "rootId": null
+    "rootId": "R-GU",
+    "rootIds": [
+      "R-GU"
+    ]
   },
   {
     "id": "WF-ZEMYK_U",
@@ -132192,7 +132992,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зэмыкӀу",
-    "rootId": null
+    "rootId": "R-KWA",
+    "rootIds": [
+      "R-KWA"
+    ]
   },
   {
     "id": "WF-ZEMYSHCHHYU",
@@ -132230,7 +133033,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зэпкърылэл",
-    "rootId": null
+    "rootId": "R-PQH",
+    "rootIds": [
+      "R-PQH"
+    ]
   },
   {
     "id": "WF-ZEPKERYXU",
@@ -132251,7 +133057,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зэпкърыха",
-    "rootId": null
+    "rootId": "R-PQH",
+    "rootIds": [
+      "R-PQH"
+    ]
   },
   {
     "id": "WF-ZEPKERYSHCHESHCH",
@@ -132270,7 +133079,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зэпкърыщэщ",
-    "rootId": null
+    "rootId": "R-PQH",
+    "rootIds": [
+      "R-PQH"
+    ]
   },
   {
     "id": "WF-ZEPKEYRYLHHEN",
@@ -132289,7 +133101,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зэпкъырылъхьэн",
-    "rootId": null
+    "rootId": "R-LHH",
+    "rootIds": [
+      "R-LHH"
+    ]
   },
   {
     "id": "WF-ZEPKEYRYLHELHYN",
@@ -132308,7 +133123,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зэпкъырылъэлъын",
-    "rootId": null
+    "rootId": "R-LHELHE",
+    "rootIds": [
+      "R-LHELHE"
+    ]
   },
   {
     "id": "WF-ZEPKEYRYUDYN",
@@ -132327,7 +133145,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зэпкъырыудын",
-    "rootId": null
+    "rootId": "R-UDYN",
+    "rootIds": [
+      "R-UDYN"
+    ]
   },
   {
     "id": "WF-ZEPYLHEF",
@@ -132346,7 +133167,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зэпылъэфа",
-    "rootId": null
+    "rootId": "R-LHEF",
+    "rootIds": [
+      "R-LHEF"
+    ]
   },
   {
     "id": "WF-ZEPYLHESHCH_YHYN",
@@ -132365,7 +133189,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зэпылъэщӀыхьын",
-    "rootId": null
+    "rootId": "R-LHESHCH",
+    "rootIds": [
+      "R-LHESHCH"
+    ]
   },
   {
     "id": "WF-ZEPYMU",
@@ -132387,7 +133214,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зэпыму",
-    "rootId": null
+    "rootId": "R-U",
+    "rootIds": [
+      "R-U"
+    ]
   },
   {
     "id": "WF-ZEPYRYDZ",
@@ -132406,7 +133236,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зэпырыдз",
-    "rootId": null
+    "rootId": "R-DZY",
+    "rootIds": [
+      "R-DZY"
+    ]
   },
   {
     "id": "WF-ZEPYRYLHYN",
@@ -132446,7 +133279,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зэпыуда",
-    "rootId": null
+    "rootId": "R-UD",
+    "rootIds": [
+      "R-UD"
+    ]
   },
   {
     "id": "WF-ZEPEDZYZH",
@@ -132465,7 +133301,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зэпэдзыж",
-    "rootId": null
+    "rootId": "R-DZY",
+    "rootIds": [
+      "R-DZY"
+    ]
   },
   {
     "id": "WF-ZEPELHYTA",
@@ -132484,7 +133323,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зэпэлъытауэ",
-    "rootId": null
+    "rootId": "R-LHYT",
+    "rootIds": [
+      "R-LHYT"
+    ]
   },
   {
     "id": "WF-ZEPEUBYD",
@@ -132503,7 +133345,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зэпэубыдэ",
-    "rootId": null
+    "rootId": "R-UBYDYN",
+    "rootIds": [
+      "R-UBYDYN"
+    ]
   },
   {
     "id": "WF-ZEPESHECHE",
@@ -132522,7 +133367,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зэпэшэчэныгъэ",
-    "rootId": null
+    "rootId": "R-SHECH",
+    "rootIds": [
+      "R-SHECH"
+    ]
   },
   {
     "id": "WF-ZEPESHCH_ETY",
@@ -132541,7 +133389,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зэпэщӀэтыныгъэ",
-    "rootId": null
+    "rootId": "R-T",
+    "rootIds": [
+      "R-T"
+    ]
   },
   {
     "id": "WF-ZEPESHCH_ESHCH",
@@ -132579,7 +133430,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зэпӀэзэрытыныгъэ",
-    "rootId": null
+    "rootId": "R-T",
+    "rootIds": [
+      "R-T"
+    ]
   },
   {
     "id": "WF-ZERABGYZH",
@@ -132598,7 +133452,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зэрабгыж",
-    "rootId": null
+    "rootId": "R-BGE",
+    "rootIds": [
+      "R-BGE"
+    ]
   },
   {
     "id": "WF-ZERAGHESHCH_ERASHCH",
@@ -132617,7 +133474,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зэрагъэщӀэращӀэ",
-    "rootId": null
+    "rootId": "R-SH1E",
+    "rootIds": [
+      "R-SH1E"
+    ]
   },
   {
     "id": "WF-ZERANSHU",
@@ -132636,7 +133496,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зэраншууэ",
-    "rootId": null
+    "rootId": "R-ZERAN",
+    "rootIds": [
+      "R-ZERAN"
+    ]
   },
   {
     "id": "WF-ZERAUXYL",
@@ -132676,7 +133539,11 @@
       "corpusFrequency": 0
     },
     "rootForm": "зэрыдзапӀэ",
-    "rootId": null
+    "rootId": "R-DZ",
+    "rootIds": [
+      "R-DZ",
+      "R-DZE"
+    ]
   },
   {
     "id": "WF-ZERYDEXUEIN",
@@ -132733,7 +133600,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зэрызагъэщӀэращӀэ",
-    "rootId": null
+    "rootId": "R-SH1E",
+    "rootIds": [
+      "R-SH1E"
+    ]
   },
   {
     "id": "WF-ZERYZAKHUMEZH",
@@ -132752,7 +133622,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зэрызахъумэж",
-    "rootId": null
+    "rootId": "R-KHUMEN",
+    "rootIds": [
+      "R-KHUMEN"
+    ]
   },
   {
     "id": "WF-ZERYZIKHUEZH",
@@ -132771,7 +133644,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зэрызихъуэж",
-    "rootId": null
+    "rootId": "R-KHUEZH",
+    "rootIds": [
+      "R-KHUEZH"
+    ]
   },
   {
     "id": "WF-ZERYZYK_ELHYK_UER",
@@ -132790,7 +133666,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зэрызыкӀэлъыкӀуэр",
-    "rootId": null
+    "rootId": "R-KWA",
+    "rootIds": [
+      "R-KWA"
+    ]
   },
   {
     "id": "WF-ZERYZYXIXYR",
@@ -132809,7 +133688,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зэрызыхихыр",
-    "rootId": null
+    "rootId": "R-KHY",
+    "rootIds": [
+      "R-KHY"
+    ]
   },
   {
     "id": "WF-ZERYZYXISHCH_ER",
@@ -132849,7 +133731,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зэрызыхэлъ",
-    "rootId": null
+    "rootId": "R-LHE",
+    "rootIds": [
+      "R-LHE"
+    ]
   },
   {
     "id": "WF-ZERYZEGURY_U",
@@ -132868,7 +133753,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зэрызэгурыӀуа",
-    "rootId": null
+    "rootId": "R-IWO",
+    "rootIds": [
+      "R-IWO"
+    ]
   },
   {
     "id": "WF-ZERYZEK_ELHYK_UER",
@@ -132887,7 +133775,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зэрызэкӀэлъыкӀуэр",
-    "rootId": null
+    "rootId": "R-KWA",
+    "rootIds": [
+      "R-KWA"
+    ]
   },
   {
     "id": "WF-ZERYZEPYK",
@@ -132927,7 +133818,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зэрызэхуэдэр",
-    "rootId": null
+    "rootId": "R-D",
+    "rootIds": [
+      "R-D"
+    ]
   },
   {
     "id": "WF-ZERYZESHCHH",
@@ -132946,7 +133840,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зэрызэщхь",
-    "rootId": null
+    "rootId": "R-SHCHH",
+    "rootIds": [
+      "R-SHCHH"
+    ]
   },
   {
     "id": "WF-ZERYZE_UASHCH",
@@ -133003,7 +133900,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зэрымызахуэр",
-    "rootId": null
+    "rootId": "R-ZAXW",
+    "rootIds": [
+      "R-ZAXW"
+    ]
   },
   {
     "id": "WF-ZERYTYP",
@@ -133041,7 +133941,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зэрыфӀэфӀу",
-    "rootId": null
+    "rootId": "R-FIY",
+    "rootIds": [
+      "R-FIY"
+    ]
   },
   {
     "id": "WF-ZERYXUAGHEFASHCHEMK",
@@ -133119,7 +134022,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зэсэжа",
-    "rootId": null
+    "rootId": "R-ESE",
+    "rootIds": [
+      "R-ESE"
+    ]
   },
   {
     "id": "WF-ZETEGHUVEN",
@@ -133176,7 +134082,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зэтегъэуӀэфӀэжын",
-    "rootId": null
+    "rootId": "R-EF",
+    "rootIds": [
+      "R-EF"
+    ]
   },
   {
     "id": "WF-ZETEDYTEN",
@@ -133195,7 +134104,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зэтедытэн",
-    "rootId": null
+    "rootId": "R-D",
+    "rootIds": [
+      "R-D"
+    ]
   },
   {
     "id": "WF-ZETEKUETE",
@@ -133214,7 +134126,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зэтекъутэныгъэ",
-    "rootId": null
+    "rootId": "R-QHUT",
+    "rootIds": [
+      "R-QHUT"
+    ]
   },
   {
     "id": "WF-ZETEL_E",
@@ -133233,7 +134148,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зэтелӀэныгъэ",
-    "rootId": null
+    "rootId": "R-L1E",
+    "rootIds": [
+      "R-L1E"
+    ]
   },
   {
     "id": "WF-ZETEMYTYP",
@@ -133271,7 +134189,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зэтепӀа",
-    "rootId": null
+    "rootId": "R-P1E",
+    "rootIds": [
+      "R-P1E"
+    ]
   },
   {
     "id": "WF-ZETEUVY_EP",
@@ -133290,7 +134211,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зэтеувыӀэпӀэ",
-    "rootId": null
+    "rootId": "R-UVY",
+    "rootIds": [
+      "R-UVY"
+    ]
   },
   {
     "id": "WF-ZETEUVEZHY",
@@ -133309,7 +134233,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зэтеувэжыныгъэ",
-    "rootId": null
+    "rootId": "R-UV",
+    "rootIds": [
+      "R-UV"
+    ]
   },
   {
     "id": "WF-ZETEUK_E",
@@ -133328,7 +134255,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зэтеукӀэныгъэ",
-    "rootId": null
+    "rootId": "R-UK",
+    "rootIds": [
+      "R-UK"
+    ]
   },
   {
     "id": "WF-ZETEU_EF_EZHYN",
@@ -133347,7 +134277,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зэтеуӀэфӀэжын",
-    "rootId": null
+    "rootId": "R-EF",
+    "rootIds": [
+      "R-EF"
+    ]
   },
   {
     "id": "WF-ZEFEGHEK_YN",
@@ -133385,7 +134318,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зэфэдафэгъу",
-    "rootId": null
+    "rootId": "R-FEN",
+    "rootIds": [
+      "R-FEN"
+    ]
   },
   {
     "id": "WF-ZEFEHYSYN",
@@ -133404,7 +134340,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зэфэхьысын",
-    "rootId": null
+    "rootId": "R-H",
+    "rootIds": [
+      "R-H"
+    ]
   },
   {
     "id": "WF-ZEF_EGHUVEN",
@@ -133423,7 +134362,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зэфӀэгъувэн",
-    "rootId": null
+    "rootId": "R-GHUV",
+    "rootIds": [
+      "R-GHUV"
+    ]
   },
   {
     "id": "WF-ZEF_EGHEK_Y",
@@ -133442,7 +134384,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зэфӀэгъэкӀыныгъэ",
-    "rootId": null
+    "rootId": "R-KYN",
+    "rootIds": [
+      "R-KYN"
+    ]
   },
   {
     "id": "WF-ZEF_EGHESHCHHEN",
@@ -133480,7 +134425,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зэфӀэжын",
-    "rootId": null
+    "rootId": "R-ZHE",
+    "rootIds": [
+      "R-ZHE"
+    ]
   },
   {
     "id": "WF-ZEF_EK_YSHX",
@@ -133499,7 +134447,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зэфӀэкӀышхуэ",
-    "rootId": null
+    "rootId": "R-SHXUE",
+    "rootIds": [
+      "R-SHXUE"
+    ]
   },
   {
     "id": "WF-ZEF_E",
@@ -133539,7 +134490,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зэфӀэтхъа",
-    "rootId": null
+    "rootId": "R-TX_2",
+    "rootIds": [
+      "R-TX_2"
+    ]
   },
   {
     "id": "WF-ZEF_ESHYN",
@@ -133653,7 +134607,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зэхуэтхэныгъэ",
-    "rootId": null
+    "rootId": "R-TX",
+    "rootIds": [
+      "R-TX"
+    ]
   },
   {
     "id": "WF-ZEHUEHYSYN",
@@ -133672,7 +134629,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зэхуэхьысын",
-    "rootId": null
+    "rootId": "R-ZEXU",
+    "rootIds": [
+      "R-ZEXU"
+    ]
   },
   {
     "id": "WF-ZEXUESHE",
@@ -133691,7 +134651,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зэхуэшэныгъэ",
-    "rootId": null
+    "rootId": "R-SHE2",
+    "rootIds": [
+      "R-SHE2"
+    ]
   },
   {
     "id": "WF-ZEXUESHESY",
@@ -133710,7 +134673,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зэхуэшэсыныгъэ",
-    "rootId": null
+    "rootId": "R-ZEXU",
+    "rootIds": [
+      "R-ZEXU"
+    ]
   },
   {
     "id": "WF-ZEKHUAZH",
@@ -133767,7 +134733,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зэхъуэкӀыныгъэшхуэ",
-    "rootId": null
+    "rootId": "R-KHUEK",
+    "rootIds": [
+      "R-KHUEK"
+    ]
   },
   {
     "id": "WF-ZEXYHE",
@@ -133805,7 +134774,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зэхьэзэхуэныгъэ",
-    "rootId": null
+    "rootId": "R-ZEXU",
+    "rootIds": [
+      "R-ZEXU"
+    ]
   },
   {
     "id": "WF-ZEXEGHYHEN",
@@ -133826,7 +134798,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зэхэгъыхьэн",
-    "rootId": null
+    "rootId": "R-H",
+    "rootIds": [
+      "R-H"
+    ]
   },
   {
     "id": "WF-ZEXEGHEV",
@@ -133845,7 +134820,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зэхэгъэва",
-    "rootId": null
+    "rootId": "R-V",
+    "rootIds": [
+      "R-V"
+    ]
   },
   {
     "id": "WF-ZEXEGHEZH",
@@ -133883,7 +134861,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зэхэгъэкӀа",
-    "rootId": null
+    "rootId": "R-KYN",
+    "rootIds": [
+      "R-KYN"
+    ]
   },
   {
     "id": "WF-ZEXEGHEK_YFYN",
@@ -133902,7 +134883,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зэхэгъэкӀыфын",
-    "rootId": null
+    "rootId": "R-KYN",
+    "rootIds": [
+      "R-KYN"
+    ]
   },
   {
     "id": "WF-ZEXEGHESHCHESHCHA",
@@ -133921,7 +134905,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зэхэгъэщэщауэ",
-    "rootId": null
+    "rootId": "R-SHCHESHCH",
+    "rootIds": [
+      "R-SHCHESHCH"
+    ]
   },
   {
     "id": "WF-ZEXEDZ",
@@ -133940,7 +134927,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зэхэдза",
-    "rootId": null
+    "rootId": "R-DZY",
+    "rootIds": [
+      "R-DZY"
+    ]
   },
   {
     "id": "WF-ZEXELHE",
@@ -133959,7 +134949,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зэхэлхьэныгъэ",
-    "rootId": null
+    "rootId": "R-LHH",
+    "rootIds": [
+      "R-LHH"
+    ]
   },
   {
     "id": "WF-ZEXEMYSHCH_YK_YGH",
@@ -133978,7 +134971,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зэхэмыщӀыкӀыгъуэ",
-    "rootId": null
+    "rootId": "R-SHCHYK",
+    "rootIds": [
+      "R-SHCHYK"
+    ]
   },
   {
     "id": "WF-ZEXEP_YK_YN",
@@ -134016,7 +135012,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зэхэублэныгъэ",
-    "rootId": null
+    "rootId": "R-UBL",
+    "rootIds": [
+      "R-UBL"
+    ]
   },
   {
     "id": "WF-ZEXEUDYNSHCH_EN",
@@ -134073,7 +135072,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зэхэуӀухьын",
-    "rootId": null
+    "rootId": "R-UU",
+    "rootIds": [
+      "R-UU"
+    ]
   },
   {
     "id": "WF-ZEXEXY",
@@ -134168,7 +135170,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зэщхьыбгъу",
-    "rootId": null
+    "rootId": "R-BGHW",
+    "rootIds": [
+      "R-BGHW"
+    ]
   },
   {
     "id": "WF-ZESHCHHY",
@@ -134187,7 +135192,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зэщхьыгъэ",
-    "rootId": null
+    "rootId": "R-SHCHH",
+    "rootIds": [
+      "R-SHCHH"
+    ]
   },
   {
     "id": "WF-ZESHCHYKHUE",
@@ -134225,7 +135233,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зэщӀиӀыгъэ",
-    "rootId": null
+    "rootId": "R-YGH",
+    "rootIds": [
+      "R-YGH"
+    ]
   },
   {
     "id": "WF-ZESHCH_YGHUU",
@@ -134244,7 +135255,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зэщӀыгъуу",
-    "rootId": null
+    "rootId": "R-SH1Y-VERB",
+    "rootIds": [
+      "R-SH1Y-VERB"
+    ]
   },
   {
     "id": "WF-ZESHCH_EV",
@@ -134265,7 +135279,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зэщӀэвэ",
-    "rootId": null
+    "rootId": "R-ZESHCH",
+    "rootIds": [
+      "R-ZESHCH"
+    ]
   },
   {
     "id": "WF-ZESHCH_EKUEA",
@@ -134288,7 +135305,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зэщӀэкъуауэ",
-    "rootId": null
+    "rootId": "R-ZESHCH",
+    "rootIds": [
+      "R-ZESHCH"
+    ]
   },
   {
     "id": "WF-ZESHCH_ELH",
@@ -134307,7 +135327,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зэщӀэлъ",
-    "rootId": null
+    "rootId": "R-LHE",
+    "rootIds": [
+      "R-LHE"
+    ]
   },
   {
     "id": "WF-ZESHCH_EPLHA",
@@ -134326,7 +135349,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зэщӀэплъауэ",
-    "rootId": null
+    "rootId": "R-PLHY_HEAT",
+    "rootIds": [
+      "R-PLHY_HEAT"
+    ]
   },
   {
     "id": "WF-ZESHCH_EPSHCH_YPSHCH",
@@ -134345,7 +135371,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зэщӀэпщӀыпщӀэ",
-    "rootId": null
+    "rootId": "R-PSHCHYPSHCH",
+    "rootIds": [
+      "R-PSHCHYPSHCH"
+    ]
   },
   {
     "id": "WF-ZESHCH_ESKEYSKE",
@@ -134364,7 +135393,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зэщӀэскъыскъэ",
-    "rootId": null
+    "rootId": "R-SQHYSQH",
+    "rootIds": [
+      "R-SQHYSQH"
+    ]
   },
   {
     "id": "WF-ZESHCH_ET_EP_YK",
@@ -134402,7 +135434,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зэщӀэузэда",
-    "rootId": null
+    "rootId": "R-UZED",
+    "rootIds": [
+      "R-UZED"
+    ]
   },
   {
     "id": "WF-ZESHCH_EUT_EREZ",
@@ -134421,7 +135456,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зэщӀэутӀэрэза",
-    "rootId": null
+    "rootId": "R-UTEREZ",
+    "rootIds": [
+      "R-UTEREZ"
+    ]
   },
   {
     "id": "WF-ZESHCH_EUF",
@@ -134440,7 +135478,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зэщӀэуфа",
-    "rootId": null
+    "rootId": "R-UF",
+    "rootIds": [
+      "R-UF"
+    ]
   },
   {
     "id": "WF-ZESHCH_ESHTHEN",
@@ -134480,7 +135521,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зэщӀэщӀа",
-    "rootId": null
+    "rootId": "R-ZESHCH",
+    "rootIds": [
+      "R-ZESHCH"
+    ]
   },
   {
     "id": "WF-ZEEKEYLEGHUU",
@@ -134556,7 +135600,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зэӀузэпэщыныгъэ",
-    "rootId": null
+    "rootId": "R-PESHCH",
+    "rootIds": [
+      "R-PESHCH"
+    ]
   },
   {
     "id": "WF-ZE_UPEF_EGHU",
@@ -134594,7 +135641,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зэӀыгъыхьэн",
-    "rootId": null
+    "rootId": "R-YGH",
+    "rootIds": [
+      "R-YGH"
+    ]
   },
   {
     "id": "WF-ZE_YK_Y",
@@ -134613,7 +135663,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зэӀыкӀыныгъэ",
-    "rootId": null
+    "rootId": "R-K",
+    "rootIds": [
+      "R-K"
+    ]
   },
   {
     "id": "WF-ZE_YPSHCHHEN",
@@ -134670,7 +135723,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "ибгъумкӀэ",
-    "rootId": null
+    "rootId": "R-BGHW",
+    "rootIds": [
+      "R-BGHW"
+    ]
   },
   {
     "id": "WF-IBZAP",
@@ -134765,7 +135821,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "игъэзэгъэзэн",
-    "rootId": null
+    "rootId": "R-ZEGH",
+    "rootIds": [
+      "R-ZEGH"
+    ]
   },
   {
     "id": "WF-IGHEP_ESHCH_ASHCH",
@@ -134937,7 +135996,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "изэрыгуэныгъэ",
-    "rootId": null
+    "rootId": "R-ZERYGW",
+    "rootIds": [
+      "R-ZERYGW"
+    ]
   },
   {
     "id": "WF-IK_UETY",
@@ -134956,7 +136018,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "икӀуэтыныгъэ",
-    "rootId": null
+    "rootId": "R-KUET",
+    "rootIds": [
+      "R-KUET"
+    ]
   },
   {
     "id": "WF-IK_UETS_YM",
@@ -135033,7 +136098,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "илъэдакъэщыкӀын",
-    "rootId": null
+    "rootId": "R-LHEDEQH",
+    "rootIds": [
+      "R-LHEDEQH"
+    ]
   },
   {
     "id": "WF-ILHESYK_YN",
@@ -135052,7 +136120,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "илъэсыкӀын",
-    "rootId": null
+    "rootId": "R-LHESYN",
+    "rootIds": [
+      "R-LHESYN"
+    ]
   },
   {
     "id": "WF-IMPERATIVNU",
@@ -135109,7 +136180,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "имыкӀуэтыж",
-    "rootId": null
+    "rootId": "R-KUET",
+    "rootIds": [
+      "R-KUET"
+    ]
   },
   {
     "id": "WF-IMYSHCH_EXXEU",
@@ -135128,7 +136202,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "имыщӀэххэу",
-    "rootId": null
+    "rootId": "R-SHCH1EX",
+    "rootIds": [
+      "R-SHCH1EX"
+    ]
   },
   {
     "id": "WF-IMEYL",
@@ -135782,7 +136859,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "ипщэ-кхъухьэпӀэ",
-    "rootId": null
+    "rootId": "R-KKHUXY",
+    "rootIds": [
+      "R-KKHUXY"
+    ]
   },
   {
     "id": "WF-IRAGHERSYK",
@@ -135822,7 +136902,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "иридзэн",
-    "rootId": null
+    "rootId": "R-DZY",
+    "rootIds": [
+      "R-DZY"
+    ]
   },
   {
     "id": "WF-IRIZHEU",
@@ -135864,7 +136947,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "ирикъу",
-    "rootId": null
+    "rootId": "R-QHU",
+    "rootIds": [
+      "R-QHU"
+    ]
   },
   {
     "id": "WF-IRILAZHER",
@@ -135980,7 +137066,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "иупщӀапӀэ",
-    "rootId": null
+    "rootId": "R-UPSHCH",
+    "rootIds": [
+      "R-UPSHCH"
+    ]
   },
   {
     "id": "WF-IUEZHY",
@@ -135999,7 +137088,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "иуэжыныгъэ",
-    "rootId": null
+    "rootId": "R-U",
+    "rootIds": [
+      "R-U"
+    ]
   },
   {
     "id": "WF-IFYSHCHYK_YN",
@@ -136037,7 +137129,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "ифыщӀыкӀын",
-    "rootId": null
+    "rootId": "R-FYSHCH",
+    "rootIds": [
+      "R-FYSHCH"
+    ]
   },
   {
     "id": "WF-IF_ESHCHYPSU",
@@ -136056,7 +137151,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "ифӀэщыпсу",
-    "rootId": null
+    "rootId": "R-FIE",
+    "rootIds": [
+      "R-FIE"
+    ]
   },
   {
     "id": "WF-IKHUREYAGHYU",
@@ -136077,7 +137175,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "ихъуреягъыу",
-    "rootId": null
+    "rootId": "R-KHURYEY",
+    "rootIds": [
+      "R-KHURYEY"
+    ]
   },
   {
     "id": "WF-ISHCHKHERE_KHUHEP",
@@ -136096,7 +137197,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "ищхъэрэ-кхъухьэпӀэ",
-    "rootId": null
+    "rootId": "R-KKHUXY",
+    "rootIds": [
+      "R-KKHUXY"
+    ]
   },
   {
     "id": "WF-ISHCH_AGHK",
@@ -136115,7 +137219,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "ищӀагъкӀэ",
-    "rootId": null
+    "rootId": "R-SH1Y",
+    "rootIds": [
+      "R-SH1Y"
+    ]
   },
   {
     "id": "WF-I_USHCH_YK_YN",
@@ -136134,7 +137241,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "иӀущӀыкӀын",
-    "rootId": null
+    "rootId": "R-SHCHYK",
+    "rootIds": [
+      "R-SHCHYK"
+    ]
   },
   {
     "id": "WF-YO_YO",
@@ -137951,7 +139061,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "культхьэпшыпхэр",
-    "rootId": null
+    "rootId": "R-HHEPSHYP",
+    "rootIds": [
+      "R-HHEPSHYP"
+    ]
   },
   {
     "id": "WF-KUMBYZH",
@@ -137970,7 +139083,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "кумбыжь",
-    "rootId": null
+    "rootId": "R-KUMB",
+    "rootIds": [
+      "R-KUMB"
+    ]
   },
   {
     "id": "WF-KUMBYSHX",
@@ -137989,7 +139105,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "кумбышхуэ",
-    "rootId": null
+    "rootId": "R-SHXUE",
+    "rootIds": [
+      "R-SHXUE"
+    ]
   },
   {
     "id": "WF-KUPOL",
@@ -138226,7 +139345,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "кхъуафэжьеищӀ",
-    "rootId": null
+    "rootId": "R-SH1Y-VERB",
+    "rootIds": [
+      "R-SH1Y-VERB"
+    ]
   },
   {
     "id": "WF-KHUAFESHCHY",
@@ -138245,7 +139367,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "кхъуафэщы",
-    "rootId": null
+    "rootId": "R-KQHU",
+    "rootIds": [
+      "R-KQHU"
+    ]
   },
   {
     "id": "WF-KHUEIPS",
@@ -138264,7 +139389,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "кхъуеипс",
-    "rootId": null
+    "rootId": "R-KQHUYEY",
+    "rootIds": [
+      "R-KQHUYEY"
+    ]
   },
   {
     "id": "WF-KHUEYK_AD",
@@ -138283,7 +139411,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "кхъуейкӀадэ",
-    "rootId": null
+    "rootId": "R-KQHUYEY",
+    "rootIds": [
+      "R-KQHUYEY"
+    ]
   },
   {
     "id": "WF-KHY1",
@@ -138294,15 +139425,19 @@
     "notes": "karisik govde ailesi - batch 21",
     "_source": "mixed-batch21-2026-safe",
     "lexemeIds": [
-      "L-KHY1E"
+      "L-KHY1E",
+      "L-KHY-E"
     ],
     "productivity": {
       "lemmaCount": 1,
       "totalLexemes": 1,
       "corpusFrequency": 0
     },
-    "rootForm": "кхъыІэ",
-    "rootId": null
+    "rootForm": "кхъыӀэ",
+    "rootId": "R-KHY1E",
+    "rootIds": [
+      "R-KHY1E"
+    ]
   },
   {
     "id": "WF-KHESEY",
@@ -138340,7 +139475,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "къабзэрытхэ",
-    "rootId": null
+    "rootId": "R-TX",
+    "rootIds": [
+      "R-TX"
+    ]
   },
   {
     "id": "WF-KEAGHUET",
@@ -138397,7 +139535,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "къагъэсэбэпа",
-    "rootId": null
+    "rootId": "R-SEB",
+    "rootIds": [
+      "R-SEB"
+    ]
   },
   {
     "id": "WF-KEAGHEU_EBZH",
@@ -138416,7 +139557,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "къагъэуӀэбжьа",
-    "rootId": null
+    "rootId": "R-1EBZH",
+    "rootIds": [
+      "R-1EBZH"
+    ]
   },
   {
     "id": "WF-KEAZMAKEYLH",
@@ -138454,7 +139598,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "къазыл",
-    "rootId": null
+    "rootId": "R-LI",
+    "rootIds": [
+      "R-LI"
+    ]
   },
   {
     "id": "WF-KEAYGHE",
@@ -138473,7 +139620,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "къайгъэныгъэ",
-    "rootId": null
+    "rootId": "R-QAYGH",
+    "rootIds": [
+      "R-QAYGH"
+    ]
   },
   {
     "id": "WF-KEAMYXUT",
@@ -138530,7 +139680,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "къаугъэншагъэ",
-    "rootId": null
+    "rootId": "R-QHAUGH",
+    "rootIds": [
+      "R-QHAUGH"
+    ]
   },
   {
     "id": "WF-KEAFAP",
@@ -138549,7 +139702,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "къафапӀэ",
-    "rootId": null
+    "rootId": "R-QAFE",
+    "rootIds": [
+      "R-QAFE"
+    ]
   },
   {
     "id": "WF-KEAKHUREIH",
@@ -138568,7 +139724,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "къахъуреихьа",
-    "rootId": null
+    "rootId": "R-KHURYEY",
+    "rootIds": [
+      "R-KHURYEY"
+    ]
   },
   {
     "id": "WF-KEEBENEBEN",
@@ -138606,7 +139765,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "къегъэблэгъэныгъэ",
-    "rootId": null
+    "rootId": "R-BLEGH",
+    "rootIds": [
+      "R-BLEGH"
+    ]
   },
   {
     "id": "WF-KEEGHEHELHEK_YN",
@@ -138625,7 +139787,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "къегъэхьэлъэкӀын",
-    "rootId": null
+    "rootId": "R-XEL",
+    "rootIds": [
+      "R-XEL"
+    ]
   },
   {
     "id": "WF-KEEZYGHELYU",
@@ -138663,7 +139828,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "къезышэкӀ",
-    "rootId": null
+    "rootId": "R-SHEK1",
+    "rootIds": [
+      "R-SHEK1"
+    ]
   },
   {
     "id": "WF-KEEZEGHUU",
@@ -138682,7 +139850,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "къезэгъуу",
-    "rootId": null
+    "rootId": "R-ZEGH",
+    "rootIds": [
+      "R-ZEGH"
+    ]
   },
   {
     "id": "WF-KEEK_EREKHUEK_YGH",
@@ -138739,7 +139910,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "къелъапӀэ",
-    "rootId": null
+    "rootId": "R-LHE",
+    "rootIds": [
+      "R-LHE"
+    ]
   },
   {
     "id": "WF-KEEMYKHUL_EN",
@@ -138781,7 +139955,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "къеплъыныгъэ",
-    "rootId": null
+    "rootId": "R-PLHE",
+    "rootIds": [
+      "R-PLHE"
+    ]
   },
   {
     "id": "WF-KEEPS",
@@ -138952,7 +140129,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "къикъуэлъыкӀыныгъэ",
-    "rootId": null
+    "rootId": "R-QHUELH",
+    "rootIds": [
+      "R-QHUELH"
+    ]
   },
   {
     "id": "WF-KEIK_Y",
@@ -138971,7 +140151,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "къикӀыныгъэ",
-    "rootId": null
+    "rootId": "R-QHIK",
+    "rootIds": [
+      "R-QHIK"
+    ]
   },
   {
     "id": "WF-KEIMYK_UETY",
@@ -138990,7 +140173,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "къимыкӀуэтыныгъэ",
-    "rootId": null
+    "rootId": "R-KUET",
+    "rootIds": [
+      "R-KUET"
+    ]
   },
   {
     "id": "WF-KEIMYNE_A",
@@ -139028,7 +140214,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "къиплъыкӀын",
-    "rootId": null
+    "rootId": "R-PLH",
+    "rootIds": [
+      "R-PLH"
+    ]
   },
   {
     "id": "WF-KEIT_YK",
@@ -139126,7 +140315,11 @@
       "corpusFrequency": 0
     },
     "rootForm": "къыщынэмыщӀа",
-    "rootId": null
+    "rootId": "R-NE",
+    "rootIds": [
+      "R-NE",
+      "R-NEMYSHCH"
+    ]
   },
   {
     "id": "WF-KEISHCHYR",
@@ -139183,7 +140376,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "кърамыгъэблэгъа",
-    "rootId": null
+    "rootId": "R-BLEGH",
+    "rootIds": [
+      "R-BLEGH"
+    ]
   },
   {
     "id": "WF-KERAMYDZH",
@@ -139221,7 +140417,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "къригъэдзэн",
-    "rootId": null
+    "rootId": "R-DZY",
+    "rootIds": [
+      "R-DZY"
+    ]
   },
   {
     "id": "WF-KERIK_U",
@@ -139240,7 +140439,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "кърикӀуа",
-    "rootId": null
+    "rootId": "R-KWA",
+    "rootIds": [
+      "R-KWA"
+    ]
   },
   {
     "id": "WF-KERYMSHCHOKEAL",
@@ -139316,7 +140518,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "къуажэцӀэ",
-    "rootId": null
+    "rootId": "R-TS1E",
+    "rootIds": [
+      "R-TS1E"
+    ]
   },
   {
     "id": "WF-KUEAMPYR",
@@ -139419,7 +140624,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "къулыкъущӀэн",
-    "rootId": null
+    "rootId": "R-QHULYQHU",
+    "rootIds": [
+      "R-QHULYQHU"
+    ]
   },
   {
     "id": "WF-KUENDETEY",
@@ -139457,7 +140665,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "къупщхьэбэ",
-    "rootId": null
+    "rootId": "R-QWEPSHCHHH",
+    "rootIds": [
+      "R-QWEPSHCHHH"
+    ]
   },
   {
     "id": "WF-KUERAMBEY",
@@ -139535,7 +140746,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "къутэгъуей",
-    "rootId": null
+    "rootId": "R-QHUT",
+    "rootIds": [
+      "R-QHUT"
+    ]
   },
   {
     "id": "WF-KUETEZHY",
@@ -139554,7 +140768,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "къутэжыныгъэ",
-    "rootId": null
+    "rootId": "R-QHUT",
+    "rootIds": [
+      "R-QHUT"
+    ]
   },
   {
     "id": "WF-KEX",
@@ -139649,7 +140866,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "къыгуэлъэщӀыкӀын",
-    "rootId": null
+    "rootId": "R-LHESHCH",
+    "rootIds": [
+      "R-LHESHCH"
+    ]
   },
   {
     "id": "WF-KEYGUEP_EN",
@@ -139687,7 +140907,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "къыгуэщӀыкӀахуэ",
-    "rootId": null
+    "rootId": "R-SH1Y",
+    "rootIds": [
+      "R-SH1Y"
+    ]
   },
   {
     "id": "WF-KEYGHEGHEHEN",
@@ -139782,7 +141005,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "къыдэхуа",
-    "rootId": null
+    "rootId": "R-XHW",
+    "rootIds": [
+      "R-XHW"
+    ]
   },
   {
     "id": "WF-KEYZHEDEKUEE",
@@ -139801,7 +141027,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "къыжьэдэкъуэныгъэ",
-    "rootId": null
+    "rootId": "R-QHUEN",
+    "rootIds": [
+      "R-QHUEN"
+    ]
   },
   {
     "id": "WF-KEYZYGURY",
@@ -139822,7 +141051,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "къызыгурыӀуэ",
-    "rootId": null
+    "rootId": "R-IWO",
+    "rootIds": [
+      "R-IWO"
+    ]
   },
   {
     "id": "WF-KEYZYGHEPESHCHYN",
@@ -139841,7 +141073,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "къызыгъэпэщын",
-    "rootId": null
+    "rootId": "R-PESHCH",
+    "rootIds": [
+      "R-PESHCH"
+    ]
   },
   {
     "id": "WF-KEYZYPXUEMYGHEZEZHYN",
@@ -139879,7 +141114,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "къызытехъукӀа",
-    "rootId": null
+    "rootId": "R-XU_2",
+    "rootIds": [
+      "R-XU_2"
+    ]
   },
   {
     "id": "WF-KEYZYF_EGHESHCH_Y",
@@ -139900,7 +141138,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "къызыфӀумыгъэщӀыфын",
-    "rootId": null
+    "rootId": "R-SH1Y-VERB",
+    "rootIds": [
+      "R-SH1Y-VERB"
+    ]
   },
   {
     "id": "WF-KEYZYXUET",
@@ -139938,7 +141179,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "къызыӀэрыхьэ",
-    "rootId": null
+    "rootId": "R-H",
+    "rootIds": [
+      "R-H"
+    ]
   },
   {
     "id": "WF-KEYZEDEZH",
@@ -139957,7 +141201,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "къызэдэжэ",
-    "rootId": null
+    "rootId": "R-ZHE",
+    "rootIds": [
+      "R-ZHE"
+    ]
   },
   {
     "id": "WF-KEYZERALHYTEMK",
@@ -139976,7 +141223,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "къызэралъытэмкӀэ",
-    "rootId": null
+    "rootId": "R-LHYT",
+    "rootIds": [
+      "R-LHYT"
+    ]
   },
   {
     "id": "WF-KEYZERA_ET",
@@ -139995,7 +141245,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "къызэраӀэт",
-    "rootId": null
+    "rootId": "R-ET",
+    "rootIds": [
+      "R-ET"
+    ]
   },
   {
     "id": "WF-KEYZERYDEK",
@@ -140052,7 +141305,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "къызэрыщыхъуар",
-    "rootId": null
+    "rootId": "R-XU_2",
+    "rootIds": [
+      "R-XU_2"
+    ]
   },
   {
     "id": "WF-KEYZERY_ETY",
@@ -140071,7 +141327,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "къызэрыӀэтыныгъэ",
-    "rootId": null
+    "rootId": "R-ET",
+    "rootIds": [
+      "R-ET"
+    ]
   },
   {
     "id": "WF-KEYZETEUVY_E",
@@ -140090,7 +141349,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "къызэтеувыӀэныгъэ",
-    "rootId": null
+    "rootId": "R-UVY",
+    "rootIds": [
+      "R-UVY"
+    ]
   },
   {
     "id": "WF-KEYZETRIHE",
@@ -140109,7 +141371,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "къызэтрихьэныгъэ",
-    "rootId": null
+    "rootId": "R-KHIN",
+    "rootIds": [
+      "R-KHIN"
+    ]
   },
   {
     "id": "WF-KEYZEF_EGHEUVZHYN",
@@ -140128,7 +141393,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "къызэфӀэгъэувжын",
-    "rootId": null
+    "rootId": "R-UV",
+    "rootIds": [
+      "R-UV"
+    ]
   },
   {
     "id": "WF-KEYZEF_EGHESHCH_Y",
@@ -140147,7 +141415,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "къызэфӀэгъэщӀыныгъэ",
-    "rootId": null
+    "rootId": "R-SH1Y-VERB",
+    "rootIds": [
+      "R-SH1Y-VERB"
+    ]
   },
   {
     "id": "WF-KEYZEXUIGHESHCH",
@@ -140166,7 +141437,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "къызэхуигъэщӀа",
-    "rootId": null
+    "rootId": "R-SH1Y-VERB",
+    "rootIds": [
+      "R-SH1Y-VERB"
+    ]
   },
   {
     "id": "WF-KEYZEXUESAGHASHCH",
@@ -140186,7 +141460,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "къызэхуэсагъэжь",
-    "rootId": null
+    "rootId": "R-S",
+    "rootIds": [
+      "R-S"
+    ]
   },
   {
     "id": "WF-KEYZEXEPLHYHAK",
@@ -140205,7 +141482,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "къызэхэплъыхьакӀуэ",
-    "rootId": null
+    "rootId": "R-KWA",
+    "rootIds": [
+      "R-KWA"
+    ]
   },
   {
     "id": "WF-KEYZESHCH_EV",
@@ -140224,7 +141504,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "къызэщӀэва",
-    "rootId": null
+    "rootId": "R-VEN",
+    "rootIds": [
+      "R-VEN"
+    ]
   },
   {
     "id": "WF-KEYZESHCH_EGHEPLHEGHUEY",
@@ -140286,7 +141569,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "къызэщӀэугъуаен",
-    "rootId": null
+    "rootId": "R-UGHUYEY",
+    "rootIds": [
+      "R-UGHUYEY"
+    ]
   },
   {
     "id": "WF-KEYZE_UX",
@@ -140305,7 +141591,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "къызэӀуха",
-    "rootId": null
+    "rootId": "R-X",
+    "rootIds": [
+      "R-X"
+    ]
   },
   {
     "id": "WF-KEYMYZ",
@@ -140343,7 +141632,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "къыпеуэ",
-    "rootId": null
+    "rootId": "R-U",
+    "rootIds": [
+      "R-U"
+    ]
   },
   {
     "id": "WF-KEYPK_ERYPSHCH",
@@ -140383,7 +141675,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "къыпхуэгузавэ",
-    "rootId": null
+    "rootId": "R-GU",
+    "rootIds": [
+      "R-GU"
+    ]
   },
   {
     "id": "WF-KEYPXUEMYGHEDE_U",
@@ -140402,7 +141697,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "къыпхуэмыгъэдэӀуа",
-    "rootId": null
+    "rootId": "R-IWO",
+    "rootIds": [
+      "R-IWO"
+    ]
   },
   {
     "id": "WF-KEYPXYRYSHYN",
@@ -140421,7 +141719,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "къыпхырышын",
-    "rootId": null
+    "rootId": "R-SHE2",
+    "rootIds": [
+      "R-SHE2"
+    ]
   },
   {
     "id": "WF-KEYPSHCHYKHUN",
@@ -140440,7 +141741,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "къыпщыхъун",
-    "rootId": null
+    "rootId": "R-XU_2",
+    "rootIds": [
+      "R-XU_2"
+    ]
   },
   {
     "id": "WF-KEYPYDYHESHXYK",
@@ -140459,7 +141763,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "къыпыдыхьэшхыкӀ",
-    "rootId": null
+    "rootId": "R-DYHESHX",
+    "rootIds": [
+      "R-DYHESHX"
+    ]
   },
   {
     "id": "WF-KEYPYZYSHCH",
@@ -140518,7 +141825,11 @@
       "corpusFrequency": 0
     },
     "rootForm": "къыпыщӀыкӀыпӀэ",
-    "rootId": null
+    "rootId": "R-SH1Y",
+    "rootIds": [
+      "R-SH1Y",
+      "R-SHCHYK"
+    ]
   },
   {
     "id": "WF-KEYP_ERYHEN",
@@ -140537,7 +141848,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "къыпӀэрыхьэн",
-    "rootId": null
+    "rootId": "R-H",
+    "rootIds": [
+      "R-H"
+    ]
   },
   {
     "id": "WF-KEYREGHESHYN",
@@ -140575,7 +141889,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "къыригъэдзэн",
-    "rootId": null
+    "rootId": "R-DZY",
+    "rootIds": [
+      "R-DZY"
+    ]
   },
   {
     "id": "WF-KEYRIK_UAR",
@@ -140594,7 +141911,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "къырикӀуар",
-    "rootId": null
+    "rootId": "R-KWA",
+    "rootIds": [
+      "R-KWA"
+    ]
   },
   {
     "id": "WF-KEYRIUBYDEU",
@@ -140613,7 +141933,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "къыриубыдэу",
-    "rootId": null
+    "rootId": "R-UBYDYN",
+    "rootIds": [
+      "R-UBYDYN"
+    ]
   },
   {
     "id": "WF-KEYTEGHEZEZH",
@@ -140651,7 +141974,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "къытетхыкӀыжа",
-    "rootId": null
+    "rootId": "R-TX",
+    "rootIds": [
+      "R-TX"
+    ]
   },
   {
     "id": "WF-KEYF_ELELYN",
@@ -140670,7 +141996,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "къыфӀэлэлын",
-    "rootId": null
+    "rootId": "R-LEL",
+    "rootIds": [
+      "R-LEL"
+    ]
   },
   {
     "id": "WF-KEYF_EUBYDYN",
@@ -140689,7 +142018,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "къыфӀэубыдын",
-    "rootId": null
+    "rootId": "R-UBYDYN",
+    "rootIds": [
+      "R-UBYDYN"
+    ]
   },
   {
     "id": "WF-KEYXALHH",
@@ -140708,7 +142040,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "къыхалъхьа",
-    "rootId": null
+    "rootId": "R-LHH",
+    "rootIds": [
+      "R-LHH"
+    ]
   },
   {
     "id": "WF-KEYXASHCHYPYK",
@@ -140765,7 +142100,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "къыхуэзэныгъэ",
-    "rootId": null
+    "rootId": "R-KHUEZE",
+    "rootIds": [
+      "R-KHUEZE"
+    ]
   },
   {
     "id": "WF-KEYXUEK_UEU",
@@ -140784,7 +142122,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "къыхуэкӀуэу",
-    "rootId": null
+    "rootId": "R-KWA",
+    "rootIds": [
+      "R-KWA"
+    ]
   },
   {
     "id": "WF-KEYXUEMYGHESU",
@@ -140843,7 +142184,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "къыхэтхыкӀ",
-    "rootId": null
+    "rootId": "R-TX",
+    "rootIds": [
+      "R-TX"
+    ]
   },
   {
     "id": "WF-KEYXE",
@@ -140957,7 +142301,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "къыщӀэкӀуэу",
-    "rootId": null
+    "rootId": "R-KWA",
+    "rootIds": [
+      "R-KWA"
+    ]
   },
   {
     "id": "WF-KEY_UZHYN",
@@ -140995,7 +142342,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "къыӀулъадэ",
-    "rootId": null
+    "rootId": "R-LAD",
+    "rootIds": [
+      "R-LAD"
+    ]
   },
   {
     "id": "WF-KEY_URYSHCHESHCHU",
@@ -141055,7 +142405,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "къэбцӀацӀэ",
-    "rootId": null
+    "rootId": "R-QHEB",
+    "rootIds": [
+      "R-QHEB"
+    ]
   },
   {
     "id": "WF-KEEBYRSEY",
@@ -141114,7 +142467,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "къэбэрдейшхуэ",
-    "rootId": null
+    "rootId": "R-SHXUE",
+    "rootIds": [
+      "R-SHXUE"
+    ]
   },
   {
     "id": "WF-KEEGUBZHYREY",
@@ -141152,7 +142508,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "къэгувэныгъэ",
-    "rootId": null
+    "rootId": "R-GUV",
+    "rootIds": [
+      "R-GUV"
+    ]
   },
   {
     "id": "WF-KEEGUSHXUE",
@@ -141171,7 +142530,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "къэгушхуэныгъэ",
-    "rootId": null
+    "rootId": "R-GUSHXU",
+    "rootIds": [
+      "R-GUSHXU"
+    ]
   },
   {
     "id": "WF-KEEGHABL",
@@ -141228,7 +142590,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "къэгъэдэӀуэныгъэ",
-    "rootId": null
+    "rootId": "R-IWO",
+    "rootIds": [
+      "R-IWO"
+    ]
   },
   {
     "id": "WF-KEEGHELHEGHUAK",
@@ -141266,7 +142631,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "къэгъэлыдыныгъэ",
-    "rootId": null
+    "rootId": "R-LYD",
+    "rootIds": [
+      "R-LYD"
+    ]
   },
   {
     "id": "WF-KEEGHENEZHYN",
@@ -141304,7 +142672,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "къэгъэнэхуауэ",
-    "rootId": null
+    "rootId": "R-NEXU",
+    "rootIds": [
+      "R-NEXU"
+    ]
   },
   {
     "id": "WF-KEEGHENE_UE",
@@ -141323,7 +142694,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "къэгъэнэӀуэныгъэ",
-    "rootId": null
+    "rootId": "R-NEU",
+    "rootIds": [
+      "R-NEU"
+    ]
   },
   {
     "id": "WF-KEEGHEPTS_EGHUEY",
@@ -141342,7 +142716,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "къэгъэпцӀэгъуей",
-    "rootId": null
+    "rootId": "R-GHEPTS",
+    "rootIds": [
+      "R-GHEPTS"
+    ]
   },
   {
     "id": "WF-KEEGHESEBY",
@@ -141380,7 +142757,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "къэгъэсэбэпкӀэрэ",
-    "rootId": null
+    "rootId": "R-SEB",
+    "rootIds": [
+      "R-SEB"
+    ]
   },
   {
     "id": "WF-KEEGHETEREFEREN",
@@ -141437,7 +142817,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "къэгъэуфӀеин",
-    "rootId": null
+    "rootId": "R-FYEY",
+    "rootIds": [
+      "R-FYEY"
+    ]
   },
   {
     "id": "WF-KEEGHEKHERDZHEN",
@@ -141475,7 +142858,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "къэгъэша",
-    "rootId": null
+    "rootId": "R-SH",
+    "rootIds": [
+      "R-SH"
+    ]
   },
   {
     "id": "WF-KEEGHESHYGHUEY",
@@ -141496,7 +142882,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "къэгъэшыгъуей",
-    "rootId": null
+    "rootId": "R-SHY",
+    "rootIds": [
+      "R-SHY"
+    ]
   },
   {
     "id": "WF-KEEGHESHCHTEGHUEY",
@@ -141517,7 +142906,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "къэгъэщтэгъуей",
-    "rootId": null
+    "rootId": "R-SHCHTE",
+    "rootIds": [
+      "R-SHCHTE"
+    ]
   },
   {
     "id": "WF-KEEGHESHCH_ERESHCH_EZH",
@@ -141536,7 +142928,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "къэгъэщӀэрэщӀэж",
-    "rootId": null
+    "rootId": "R-SHCHERESHCH",
+    "rootIds": [
+      "R-SHCHERESHCH"
+    ]
   },
   {
     "id": "WF-KEEGHE_URYSHCH_EGHUEY",
@@ -141555,7 +142950,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "къэгъэӀурыщӀэгъуей",
-    "rootId": null
+    "rootId": "R-URYSHCH",
+    "rootIds": [
+      "R-URYSHCH"
+    ]
   },
   {
     "id": "WF-KEEDEHEXYN",
@@ -141631,7 +143029,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "къэзыгъэпӀейтей",
-    "rootId": null
+    "rootId": "R-PYEYTYEY",
+    "rootIds": [
+      "R-PYEYTYEY"
+    ]
   },
   {
     "id": "WF-KEEZYLHETYH",
@@ -141650,7 +143051,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "къэзылъэтыхь",
-    "rootId": null
+    "rootId": "R-LHET",
+    "rootIds": [
+      "R-LHET"
+    ]
   },
   {
     "id": "WF-KEEZYMYSH",
@@ -141688,7 +143092,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "къэзыӀуатэр",
-    "rootId": null
+    "rootId": "R-1UAT",
+    "rootIds": [
+      "R-1UAT"
+    ]
   },
   {
     "id": "WF-KEEZERAPSHCHYT",
@@ -141768,7 +143175,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "къэлщытакӀуэ",
-    "rootId": null
+    "rootId": "R-KWA",
+    "rootIds": [
+      "R-KWA"
+    ]
   },
   {
     "id": "WF-KEELHAP_E_KBD",
@@ -141787,7 +143197,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "къэлъапӀэ",
-    "rootId": null
+    "rootId": "R-LHE",
+    "rootIds": [
+      "R-LHE"
+    ]
   },
   {
     "id": "WF-KEELHEZHYHYN",
@@ -141825,7 +143238,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "къэлъэтэсын",
-    "rootId": null
+    "rootId": "R-LHET",
+    "rootIds": [
+      "R-LHET"
+    ]
   },
   {
     "id": "WF-KEELYBA",
@@ -141867,7 +143283,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "къэлыбыгъуей",
-    "rootId": null
+    "rootId": "R-LYB",
+    "rootIds": [
+      "R-LYB"
+    ]
   },
   {
     "id": "WF-KEEMAX",
@@ -141905,7 +143324,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "къэмыгъэхъуныгъэ",
-    "rootId": null
+    "rootId": "R-XUN",
+    "rootIds": [
+      "R-XUN"
+    ]
   },
   {
     "id": "WF-KEEMYLENDZHE",
@@ -141924,7 +143346,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "къэмылэнджэныгъэ",
-    "rootId": null
+    "rootId": "R-LENJ",
+    "rootIds": [
+      "R-LENJ"
+    ]
   },
   {
     "id": "WF-KEEMYT_ESKHEZHU",
@@ -141962,7 +143387,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "къэндзэгу",
-    "rootId": null
+    "rootId": "R-QANDZEGU",
+    "rootIds": [
+      "R-QANDZEGU"
+    ]
   },
   {
     "id": "WF-KEEPLHYSHCH",
@@ -141981,7 +143409,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "къэплъыща",
-    "rootId": null
+    "rootId": "R-PLHY_HEAT",
+    "rootIds": [
+      "R-PLHY_HEAT"
+    ]
   },
   {
     "id": "WF-KEEPSEUZHY",
@@ -142000,7 +143431,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "къэпсэужыныгъэ",
-    "rootId": null
+    "rootId": "R-PSEU",
+    "rootIds": [
+      "R-PSEU"
+    ]
   },
   {
     "id": "WF-KEEREDA",
@@ -142078,7 +143512,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "къэтхъуагъащӀэ",
-    "rootId": null
+    "rootId": "R-SH1E",
+    "rootIds": [
+      "R-SH1E"
+    ]
   },
   {
     "id": "WF-KEETEMAK",
@@ -142119,7 +143556,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "къэумысыныгъэ",
-    "rootId": null
+    "rootId": "R-UMYS",
+    "rootIds": [
+      "R-UMYS"
+    ]
   },
   {
     "id": "WF-KEEUF_EIN",
@@ -142138,7 +143578,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "къэуфӀеин",
-    "rootId": null
+    "rootId": "R-FYEY",
+    "rootIds": [
+      "R-FYEY"
+    ]
   },
   {
     "id": "WF-KEEU_EBZH",
@@ -142157,7 +143600,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "къэуӀэбжьа",
-    "rootId": null
+    "rootId": "R-1EBZH",
+    "rootIds": [
+      "R-1EBZH"
+    ]
   },
   {
     "id": "WF-KEEFEREY",
@@ -142233,7 +143679,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "къэхъуагъащӀэ",
-    "rootId": null
+    "rootId": "R-SH1E",
+    "rootIds": [
+      "R-SH1E"
+    ]
   },
   {
     "id": "WF-KEEKHUNSHCH_E",
@@ -142252,7 +143701,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "къэхъунщӀэныгъэ",
-    "rootId": null
+    "rootId": "R-KHUNSHCH",
+    "rootIds": [
+      "R-KHUNSHCH"
+    ]
   },
   {
     "id": "WF-KEECHAP",
@@ -142292,7 +143744,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "къэшыгъуей",
-    "rootId": null
+    "rootId": "R-QHESH",
+    "rootIds": [
+      "R-QHESH"
+    ]
   },
   {
     "id": "WF-KEESHCHTEGHUEY",
@@ -142313,7 +143768,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "къэщтэгъуей",
-    "rootId": null
+    "rootId": "R-SHCHTE",
+    "rootIds": [
+      "R-SHCHTE"
+    ]
   },
   {
     "id": "WF-KEESHCH_ERESHCH_EZH",
@@ -142332,7 +143790,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "къэщӀэрэщӀэжа",
-    "rootId": null
+    "rootId": "R-SH1E",
+    "rootIds": [
+      "R-SH1E"
+    ]
   },
   {
     "id": "WF-KEEYAK",
@@ -142370,7 +143831,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "къэӀуэтэж",
-    "rootId": null
+    "rootId": "R-UET",
+    "rootIds": [
+      "R-UET"
+    ]
   },
   {
     "id": "WF-KEE_ETY",
@@ -142389,7 +143853,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "къэӀэтыныгъэ",
-    "rootId": null
+    "rootId": "R-ET",
+    "rootIds": [
+      "R-ET"
+    ]
   },
   {
     "id": "WF-KYS_KYS_KYS",
@@ -142507,7 +143974,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "кӀапсэрышэ",
-    "rootId": null
+    "rootId": "R-KAPSE",
+    "rootIds": [
+      "R-KAPSE"
+    ]
   },
   {
     "id": "WF-K_AP_I",
@@ -142583,7 +144053,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "кӀатэ-лъатэу",
-    "rootId": null
+    "rootId": "R-LHET",
+    "rootIds": [
+      "R-LHET"
+    ]
   },
   {
     "id": "WF-K_EIBL",
@@ -142602,7 +144075,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "кӀеиблэ",
-    "rootId": null
+    "rootId": "R-BLE",
+    "rootIds": [
+      "R-BLE"
+    ]
   },
   {
     "id": "WF-K_EYPEY",
@@ -142659,7 +144135,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "кӀуапӀэ-жапӀэншэу",
-    "rootId": null
+    "rootId": "R-KWA",
+    "rootIds": [
+      "R-KWA"
+    ]
   },
   {
     "id": "WF-K_UAS",
@@ -142754,7 +144233,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "кӀыргъыу",
-    "rootId": null
+    "rootId": "R-KYRG",
+    "rootIds": [
+      "R-KYRG"
+    ]
   },
   {
     "id": "WF-K_YSAP",
@@ -142773,7 +144255,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "кӀысапӀэ",
-    "rootId": null
+    "rootId": "R-KYS",
+    "rootIds": [
+      "R-KYS"
+    ]
   },
   {
     "id": "WF-K_YF",
@@ -142831,7 +144316,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "кӀэзызыныгъэ",
-    "rootId": null
+    "rootId": "R-KEZYZ",
+    "rootIds": [
+      "R-KEZYZ"
+    ]
   },
   {
     "id": "WF-K_EKUAK",
@@ -142926,7 +144414,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "кӀэнгъуэлъыпӀэ",
-    "rootId": null
+    "rootId": "R-GUEL_2",
+    "rootIds": [
+      "R-GUEL_2"
+    ]
   },
   {
     "id": "WF-K_ENTS_YGHU",
@@ -143021,7 +144512,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "кӀэрыщӀа",
-    "rootId": null
+    "rootId": "R-SH1Y",
+    "rootIds": [
+      "R-SH1Y"
+    ]
   },
   {
     "id": "WF-K_ET_IY",
@@ -143411,7 +144905,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "лъабжэ",
-    "rootId": null
+    "rootId": "R-LHABZHE",
+    "rootIds": [
+      "R-LHABZHE"
+    ]
   },
   {
     "id": "WF-LHAKUEERYGHAZHETES",
@@ -143430,7 +144927,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "лъакъуэрыгъажэтес",
-    "rootId": null
+    "rootId": "R-LHE",
+    "rootIds": [
+      "R-LHE"
+    ]
   },
   {
     "id": "WF-LHAPEK1ESHCH1",
@@ -143451,7 +144951,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "лъапэкІэщІ",
-    "rootId": null
+    "rootId": "R-LHAPE",
+    "rootIds": [
+      "R-LHAPE"
+    ]
   },
   {
     "id": "WF-LHAP1ASHCH",
@@ -143470,7 +144973,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "лъапІащэ",
-    "rootId": null
+    "rootId": "R-LHAP1E",
+    "rootIds": [
+      "R-LHAP1E"
+    ]
   },
   {
     "id": "WF-LHASHCHHEVAKE",
@@ -143489,7 +144995,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "лъащхьэвакъэ",
-    "rootId": null
+    "rootId": "R-VAKE",
+    "rootIds": [
+      "R-VAKE"
+    ]
   },
   {
     "id": "WF-LHEYVAKE",
@@ -143508,7 +145017,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "лъейвакъэ",
-    "rootId": null
+    "rootId": "R-VAKE",
+    "rootIds": [
+      "R-VAKE"
+    ]
   },
   {
     "id": "WF-LHEYZAD",
@@ -143586,7 +145098,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "лъхуалъэр",
-    "rootId": null
+    "rootId": "R-LHXU",
+    "rootIds": [
+      "R-LHXU"
+    ]
   },
   {
     "id": "WF-LHXUESHCH",
@@ -143605,7 +145120,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "лъхуэщӀа",
-    "rootId": null
+    "rootId": "R-LHXU",
+    "rootIds": [
+      "R-LHXU"
+    ]
   },
   {
     "id": "WF-LHKHUMB",
@@ -143643,7 +145161,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "лъызыгъэхъу",
-    "rootId": null
+    "rootId": "R-LY",
+    "rootIds": [
+      "R-LY"
+    ]
   },
   {
     "id": "WF-LHYNTXUE",
@@ -143666,7 +145187,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "лъынтхуэхэр",
-    "rootId": null
+    "rootId": "R-LHYNTXUE",
+    "rootIds": [
+      "R-LHYNTXUE"
+    ]
   },
   {
     "id": "WF-LHYTAK",
@@ -143685,7 +145209,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "лъытакӀуэ",
-    "rootId": null
+    "rootId": "R-LHYT",
+    "rootIds": [
+      "R-LHYT"
+    ]
   },
   {
     "id": "WF-LYDY",
@@ -143704,7 +145231,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "лыдыныгъэ",
-    "rootId": null
+    "rootId": "R-LYD",
+    "rootIds": [
+      "R-LYD"
+    ]
   },
   {
     "id": "WF-LYZH",
@@ -143743,7 +145273,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "лыупщӀатэ",
-    "rootId": null
+    "rootId": "R-UPSHCH",
+    "rootIds": [
+      "R-UPSHCH"
+    ]
   },
   {
     "id": "WF-LYXEK_YU",
@@ -143800,7 +145333,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "лэчлъэс",
-    "rootId": null
+    "rootId": "R-LHESYN",
+    "rootIds": [
+      "R-LHESYN"
+    ]
   },
   {
     "id": "WF-LYUSTR",
@@ -143838,7 +145374,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "лӀагъащӀэ",
-    "rootId": null
+    "rootId": "R-SH1E",
+    "rootIds": [
+      "R-SH1E"
+    ]
   },
   {
     "id": "WF-L_EUZHGHEF",
@@ -143857,7 +145396,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "лӀэужьгъэфӀ",
-    "rootId": null
+    "rootId": "R-FIY",
+    "rootIds": [
+      "R-FIY"
+    ]
   },
   {
     "id": "WF-MAVZOLEY",
@@ -144066,7 +145608,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "макъытх",
-    "rootId": null
+    "rootId": "R-TX",
+    "rootIds": [
+      "R-TX"
+    ]
   },
   {
     "id": "WF-MAKEYSHCH",
@@ -144085,7 +145630,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "макъыщӀэ",
-    "rootId": null
+    "rootId": "R-MAQH",
+    "rootIds": [
+      "R-MAQH"
+    ]
   },
   {
     "id": "WF-MALYARI",
@@ -144256,7 +145804,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "мастэӀуданалъэ",
-    "rootId": null
+    "rootId": "R-MAST",
+    "rootIds": [
+      "R-MAST"
+    ]
   },
   {
     "id": "WF-MASSHTAB",
@@ -144351,7 +145902,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "матэидзэ",
-    "rootId": null
+    "rootId": "R-DZY",
+    "rootIds": [
+      "R-DZY"
+    ]
   },
   {
     "id": "WF-MATETX",
@@ -144370,7 +145924,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "матэтх",
-    "rootId": null
+    "rootId": "R-TX",
+    "rootIds": [
+      "R-TX"
+    ]
   },
   {
     "id": "WF-MAFFIN",
@@ -144408,7 +145965,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "махъшэбз",
-    "rootId": null
+    "rootId": "R-MAKHSH",
+    "rootIds": [
+      "R-MAKHSH"
+    ]
   },
   {
     "id": "WF-MAKHSHEDZHEDU",
@@ -144427,7 +145987,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "махъшэджэду",
-    "rootId": null
+    "rootId": "R-MAKHSH",
+    "rootIds": [
+      "R-MAKHSH"
+    ]
   },
   {
     "id": "WF-MAKHSHETS",
@@ -144446,7 +146009,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "махъшэц",
-    "rootId": null
+    "rootId": "R-MAKHSH",
+    "rootIds": [
+      "R-MAKHSH"
+    ]
   },
   {
     "id": "WF-MATSYXU",
@@ -144484,7 +146050,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "машинэгъэлажьэ",
-    "rootId": null
+    "rootId": "R-LEZH",
+    "rootIds": [
+      "R-LEZH"
+    ]
   },
   {
     "id": "WF-MASHINESHCH_Y",
@@ -144503,7 +146072,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "машинэщӀыныгъэ",
-    "rootId": null
+    "rootId": "R-SH1Y-VERB",
+    "rootIds": [
+      "R-SH1Y-VERB"
+    ]
   },
   {
     "id": "WF-MASHCHASHCHHETET",
@@ -144541,7 +146113,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "мащӀи-куэда(и)",
-    "rootId": null
+    "rootId": "R-MASHCH",
+    "rootIds": [
+      "R-MASHCH"
+    ]
   },
   {
     "id": "WF-MEDIK",
@@ -144838,7 +146413,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "минералыпс",
-    "rootId": null
+    "rootId": "R-PSY",
+    "rootIds": [
+      "R-PSY"
+    ]
   },
   {
     "id": "WF-MINERAL",
@@ -144876,7 +146454,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "минибл",
-    "rootId": null
+    "rootId": "R-MIN",
+    "rootIds": [
+      "R-MIN"
+    ]
   },
   {
     "id": "WF-MINIT",
@@ -144895,7 +146476,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "минитӀ",
-    "rootId": null
+    "rootId": "R-MIN",
+    "rootIds": [
+      "R-MIN"
+    ]
   },
   {
     "id": "WF-MINIX",
@@ -144914,7 +146498,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "миних",
-    "rootId": null
+    "rootId": "R-MIN",
+    "rootIds": [
+      "R-MIN"
+    ]
   },
   {
     "id": "WF-MINISHCH",
@@ -144933,7 +146520,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "минищэ",
-    "rootId": null
+    "rootId": "R-MIN",
+    "rootIds": [
+      "R-MIN"
+    ]
   },
   {
     "id": "WF-MINUS",
@@ -145466,7 +147056,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "мыаразыныгъэ",
-    "rootId": null
+    "rootId": "R-AREZY_2",
+    "rootIds": [
+      "R-AREZY_2"
+    ]
   },
   {
     "id": "WF-MYGUF_EGHUEU",
@@ -145504,7 +147097,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "мыгъэзэщӀэныгъэ",
-    "rootId": null
+    "rootId": "R-ZESHCH",
+    "rootIds": [
+      "R-ZESHCH"
+    ]
   },
   {
     "id": "WF-MYGHEF",
@@ -145542,7 +147138,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "мыгъэхьэзыра",
-    "rootId": null
+    "rootId": "R-XEZYR",
+    "rootIds": [
+      "R-XEZYR"
+    ]
   },
   {
     "id": "WF-MYGHESHCH_EGHUENYNSH",
@@ -145561,7 +147160,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "мыгъэщӀэгъуэныншэ",
-    "rootId": null
+    "rootId": "R-SHCHEGHU",
+    "rootIds": [
+      "R-SHCHEGHU"
+    ]
   },
   {
     "id": "WF-MYZHYZHERYPLH",
@@ -145580,7 +147182,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "мыжыжьэрыплъэ",
-    "rootId": null
+    "rootId": "R-ZHYZH",
+    "rootIds": [
+      "R-ZHYZH"
+    ]
   },
   {
     "id": "WF-MYZE_MYT",
@@ -145637,7 +147242,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "мыкъабзэлъабзагъэ",
-    "rootId": null
+    "rootId": "R-QHABZ",
+    "rootIds": [
+      "R-QHABZ"
+    ]
   },
   {
     "id": "WF-MYKUEABEBZHAB",
@@ -145675,7 +147283,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "мылажьэф",
-    "rootId": null
+    "rootId": "R-LAZH",
+    "rootIds": [
+      "R-LAZH"
+    ]
   },
   {
     "id": "WF-MYLHAP",
@@ -145694,7 +147305,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "мылъапӀэ",
-    "rootId": null
+    "rootId": "R-LHAP1E",
+    "rootIds": [
+      "R-LHAP1E"
+    ]
   },
   {
     "id": "WF-MYLHA",
@@ -145732,7 +147346,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "мылъкуфӀ",
-    "rootId": null
+    "rootId": "R-FIY",
+    "rootIds": [
+      "R-FIY"
+    ]
   },
   {
     "id": "WF-MYLEZHEZH",
@@ -145751,7 +147368,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "мылэжьэж",
-    "rootId": null
+    "rootId": "R-LEZH",
+    "rootIds": [
+      "R-LEZH"
+    ]
   },
   {
     "id": "WF-MYLEZHEF",
@@ -145770,7 +147390,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "мылэжьэф",
-    "rootId": null
+    "rootId": "R-LEZH",
+    "rootIds": [
+      "R-LEZH"
+    ]
   },
   {
     "id": "WF-MYNEKHYSHCHH",
@@ -145789,7 +147412,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "мынэхъыщхьэ",
-    "rootId": null
+    "rootId": "R-SHHYE",
+    "rootIds": [
+      "R-SHHYE"
+    ]
   },
   {
     "id": "WF-MYNE_UAS",
@@ -145827,7 +147453,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "мыпсэуж",
-    "rootId": null
+    "rootId": "R-PSE",
+    "rootIds": [
+      "R-PSE"
+    ]
   },
   {
     "id": "WF-MYSTYKHU",
@@ -145865,7 +147494,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "мытыншыгъэ",
-    "rootId": null
+    "rootId": "R-TYNSH",
+    "rootIds": [
+      "R-TYNSH"
+    ]
   },
   {
     "id": "WF-MYUESHCHKHU",
@@ -145884,7 +147516,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "мыуэщхъу",
-    "rootId": null
+    "rootId": "R-UESHCHKH_MISS",
+    "rootIds": [
+      "R-UESHCHKH_MISS"
+    ]
   },
   {
     "id": "WF-MYKHEIZH",
@@ -145903,7 +147538,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "мыхъеиж",
-    "rootId": null
+    "rootId": "R-KHYEY",
+    "rootIds": [
+      "R-KHYEY"
+    ]
   },
   {
     "id": "WF-MYCHYOT",
@@ -146017,7 +147655,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "мышынэж",
-    "rootId": null
+    "rootId": "R-SHYN_2",
+    "rootIds": [
+      "R-SHYN_2"
+    ]
   },
   {
     "id": "WF-MYSHECHYPKH",
@@ -146036,7 +147677,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "мышэчыпхъэ",
-    "rootId": null
+    "rootId": "R-SHECH",
+    "rootIds": [
+      "R-SHECH"
+    ]
   },
   {
     "id": "WF-MYSHCHXYSH",
@@ -146150,7 +147794,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "мэлыбз",
-    "rootId": null
+    "rootId": "R-MEL_2",
+    "rootIds": [
+      "R-MEL_2"
+    ]
   },
   {
     "id": "WF-MELYKHUEPY",
@@ -146169,7 +147816,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "мэлыхъуэпыӀэ",
-    "rootId": null
+    "rootId": "R-MEL_2",
+    "rootIds": [
+      "R-MEL_2"
+    ]
   },
   {
     "id": "WF-MESIL",
@@ -146207,7 +147857,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "мэхуэку",
-    "rootId": null
+    "rootId": "R-MAKHUE",
+    "rootIds": [
+      "R-MAKHUE"
+    ]
   },
   {
     "id": "WF-NABGH",
@@ -146302,7 +147955,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "накӀуэпакӀуэ",
-    "rootId": null
+    "rootId": "R-KWA",
+    "rootIds": [
+      "R-KWA"
+    ]
   },
   {
     "id": "WF-NALTEPLH",
@@ -146321,7 +147977,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "налтеплъэ",
-    "rootId": null
+    "rootId": "R-PLHE",
+    "rootIds": [
+      "R-PLHE"
+    ]
   },
   {
     "id": "WF-NANESHX",
@@ -146340,7 +147999,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "нанэшхуэ",
-    "rootId": null
+    "rootId": "R-SHXUE",
+    "rootIds": [
+      "R-SHXUE"
+    ]
   },
   {
     "id": "WF-NAPRYAZHE",
@@ -146378,7 +148040,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "напэтехыгъуэ",
-    "rootId": null
+    "rootId": "R-NAPE",
+    "rootIds": [
+      "R-NAPE"
+    ]
   },
   {
     "id": "WF-NARECHI",
@@ -146456,7 +148121,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "нартыхуфо",
-    "rootId": null
+    "rootId": "R-NART_2",
+    "rootIds": [
+      "R-NART_2"
+    ]
   },
   {
     "id": "WF-NARTSISS",
@@ -146688,7 +148356,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "нурыншагъэ",
-    "rootId": null
+    "rootId": "R-NUR",
+    "rootIds": [
+      "R-NUR"
+    ]
   },
   {
     "id": "WF-NYBZ",
@@ -146726,7 +148397,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "нывэкъащхъуэ",
-    "rootId": null
+    "rootId": "R-SCHKHWA",
+    "rootIds": [
+      "R-SCHKHWA"
+    ]
   },
   {
     "id": "WF-NYVEK_ESHCHKH",
@@ -147440,7 +149114,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "пагэныгъэ",
-    "rootId": null
+    "rootId": "R-PAG",
+    "rootIds": [
+      "R-PAG"
+    ]
   },
   {
     "id": "WF-PAYSHCHIK",
@@ -147687,7 +149364,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "папцӀапӀэ",
-    "rootId": null
+    "rootId": "R-PE",
+    "rootIds": [
+      "R-PE"
+    ]
   },
   {
     "id": "WF-PARADIGM",
@@ -148017,7 +149697,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "пащӀэншэ",
-    "rootId": null
+    "rootId": "R-PASHCHE",
+    "rootIds": [
+      "R-PASHCHE"
+    ]
   },
   {
     "id": "WF-PAYOK",
@@ -148321,7 +150004,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "пкъырыхьэн",
-    "rootId": null
+    "rootId": "R-PQH",
+    "rootIds": [
+      "R-PQH"
+    ]
   },
   {
     "id": "WF-PKEYSHCHAB",
@@ -148340,7 +150026,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "пкъыщабэ",
-    "rootId": null
+    "rootId": "R-PQH",
+    "rootIds": [
+      "R-PQH"
+    ]
   },
   {
     "id": "WF-PK_EN_LHEN",
@@ -148359,7 +150048,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "пкӀэн-лъэн",
-    "rootId": null
+    "rootId": "R-PKE",
+    "rootIds": [
+      "R-PKE"
+    ]
   },
   {
     "id": "WF-PK_ENYCH",
@@ -148573,7 +150265,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "плӀэрыдзэ",
-    "rootId": null
+    "rootId": "R-DZY",
+    "rootIds": [
+      "R-DZY"
+    ]
   },
   {
     "id": "WF-POGRANICH",
@@ -149234,7 +150929,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "птулъкӀапщэ",
-    "rootId": null
+    "rootId": "R-PSHCH",
+    "rootIds": [
+      "R-PSHCH"
+    ]
   },
   {
     "id": "WF-PUDING",
@@ -149310,7 +151008,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "пхрыхуныгъэ",
-    "rootId": null
+    "rootId": "R-XHW",
+    "rootIds": [
+      "R-XHW"
+    ]
   },
   {
     "id": "WF-PXUZEMYGHEPESHCHYN",
@@ -149329,7 +151030,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "пхузэмыгъэпэщын",
-    "rootId": null
+    "rootId": "R-PESHCH",
+    "rootIds": [
+      "R-PESHCH"
+    ]
   },
   {
     "id": "WF-PXURYLHXU",
@@ -149348,7 +151052,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "пхурылъху",
-    "rootId": null
+    "rootId": "R-LHXU",
+    "rootIds": [
+      "R-LHXU"
+    ]
   },
   {
     "id": "WF-PXUEGHEZESHCH_EN",
@@ -149367,7 +151074,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "пхуэгъэзэщӀэн",
-    "rootId": null
+    "rootId": "R-ZESHCH",
+    "rootIds": [
+      "R-ZESHCH"
+    ]
   },
   {
     "id": "WF-PXUEMYGHEZEK_UEZHYN",
@@ -149386,7 +151096,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "пхуэмыгъэзэкӀуэжын",
-    "rootId": null
+    "rootId": "R-KWA",
+    "rootIds": [
+      "R-KWA"
+    ]
   },
   {
     "id": "WF-PXUEMYGHEKHEY",
@@ -149405,7 +151118,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "пхуэмыгъэхъей",
-    "rootId": null
+    "rootId": "R-KHYEY",
+    "rootIds": [
+      "R-KHYEY"
+    ]
   },
   {
     "id": "WF-PXUEMYSHECH",
@@ -149424,7 +151140,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "пхуэмышэч",
-    "rootId": null
+    "rootId": "R-SHECH",
+    "rootIds": [
+      "R-SHECH"
+    ]
   },
   {
     "id": "WF-PKHYF",
@@ -149443,7 +151162,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "пхъыфӀэ",
-    "rootId": null
+    "rootId": "R-FIY",
+    "rootIds": [
+      "R-FIY"
+    ]
   },
   {
     "id": "WF-PXYK_YP_ENSH",
@@ -149462,7 +151184,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "пхыкӀыпӀэншэ",
-    "rootId": null
+    "rootId": "R-K",
+    "rootIds": [
+      "R-K"
+    ]
   },
   {
     "id": "WF-PXYPLHYK_YP",
@@ -149481,7 +151206,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "пхыплъыкӀыпӀэ",
-    "rootId": null
+    "rootId": "R-PLHE",
+    "rootIds": [
+      "R-PLHE"
+    ]
   },
   {
     "id": "WF-PXYPSHCHYP_ENSH",
@@ -149519,7 +151247,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "пхырывыкӀын",
-    "rootId": null
+    "rootId": "R-V",
+    "rootIds": [
+      "R-V"
+    ]
   },
   {
     "id": "WF-PXYRYPSHCHYP",
@@ -149538,7 +151269,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "пхырыпщыпӀэ",
-    "rootId": null
+    "rootId": "R-P1E",
+    "rootIds": [
+      "R-P1E"
+    ]
   },
   {
     "id": "WF-PXYRYT_YK_YN",
@@ -149614,7 +151348,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "пхыудыпӀэ",
-    "rootId": null
+    "rootId": "R-UD",
+    "rootIds": [
+      "R-UD"
+    ]
   },
   {
     "id": "WF-PXYX",
@@ -149633,7 +151370,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "пхыха",
-    "rootId": null
+    "rootId": "R-X",
+    "rootIds": [
+      "R-X"
+    ]
   },
   {
     "id": "WF-PXYSHCHYN",
@@ -149671,7 +151411,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "пшахъуэплъ",
-    "rootId": null
+    "rootId": "R-PSHAKHUE",
+    "rootIds": [
+      "R-PSHAKHUE"
+    ]
   },
   {
     "id": "WF-PSHENSH",
@@ -149690,7 +151433,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "пшэншэ",
-    "rootId": null
+    "rootId": "R-PSH",
+    "rootIds": [
+      "R-PSH"
+    ]
   },
   {
     "id": "WF-PSHEXULH",
@@ -149728,7 +151474,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "пшэхъуащхьэ",
-    "rootId": null
+    "rootId": "R-PSHAKHUE",
+    "rootIds": [
+      "R-PSHAKHUE"
+    ]
   },
   {
     "id": "WF-PSHE_ERAM",
@@ -149787,7 +151536,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "пщампӀэзэфӀэт",
-    "rootId": null
+    "rootId": "R-PSHCHAMPE",
+    "rootIds": [
+      "R-PSHCHAMPE"
+    ]
   },
   {
     "id": "WF-PSHCHAF1ALH",
@@ -149808,7 +151560,11 @@
       "corpusFrequency": 0
     },
     "rootForm": "пщафІалъэ",
-    "rootId": null
+    "rootId": "R-PSHCHAF",
+    "rootIds": [
+      "R-PSHCHAF",
+      "R-PSHCHEF"
+    ]
   },
   {
     "id": "WF-PSHCHTYRYSHCH",
@@ -149846,7 +151602,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "пщхьэмыпэж",
-    "rootId": null
+    "rootId": "R-PSHCHH",
+    "rootIds": [
+      "R-PSHCHH"
+    ]
   },
   {
     "id": "WF-PSHCHHEP",
@@ -149865,7 +151624,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "пщхьэпагъэ",
-    "rootId": null
+    "rootId": "R-PSHCHH",
+    "rootIds": [
+      "R-PSHCHH"
+    ]
   },
   {
     "id": "WF-PSHCHEGHUM",
@@ -149884,7 +151646,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "пщэгъум",
-    "rootId": null
+    "rootId": "R-PSHCH",
+    "rootIds": [
+      "R-PSHCH"
+    ]
   },
   {
     "id": "WF-PSHCHEKUEANSH",
@@ -149903,7 +151668,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "пщэкъуаншэ",
-    "rootId": null
+    "rootId": "R-PSHCH",
+    "rootIds": [
+      "R-PSHCH"
+    ]
   },
   {
     "id": "WF-PSHCHEK_YH",
@@ -149922,7 +151690,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "пщэкӀыхь",
-    "rootId": null
+    "rootId": "R-PSHCH",
+    "rootIds": [
+      "R-PSHCH"
+    ]
   },
   {
     "id": "WF-PSHCHEPSYGH",
@@ -149941,7 +151712,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "пщэпсыгъуэ",
-    "rootId": null
+    "rootId": "R-PSHCH",
+    "rootIds": [
+      "R-PSHCH"
+    ]
   },
   {
     "id": "WF-PSHCHEPX",
@@ -149960,7 +151734,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "пщэпх",
-    "rootId": null
+    "rootId": "R-PSHCH",
+    "rootIds": [
+      "R-PSHCH"
+    ]
   },
   {
     "id": "WF-PSHCHEF1AP1",
@@ -149979,7 +151756,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "пщэфІапІэ",
-    "rootId": null
+    "rootId": "R-PSHCHEF",
+    "rootIds": [
+      "R-PSHCHEF"
+    ]
   },
   {
     "id": "WF-PSHCHEKHUZHEY",
@@ -149998,7 +151778,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "пщэхъужьей",
-    "rootId": null
+    "rootId": "R-PSHCH",
+    "rootIds": [
+      "R-PSHCH"
+    ]
   },
   {
     "id": "WF-PSHCHE1UPX",
@@ -150018,7 +151801,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "пщэІупхэ",
-    "rootId": null
+    "rootId": "R-PSHCH",
+    "rootIds": [
+      "R-PSHCH"
+    ]
   },
   {
     "id": "WF-PSHCHE_USH",
@@ -150037,7 +151823,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "пщэӀушэ",
-    "rootId": null
+    "rootId": "R-PSHCH",
+    "rootIds": [
+      "R-PSHCH"
+    ]
   },
   {
     "id": "WF-PSHCH1AMP1",
@@ -150077,7 +151866,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "пщІаналъэ",
-    "rootId": null
+    "rootId": "R-NUM-10",
+    "rootIds": [
+      "R-NUM-10"
+    ]
   },
   {
     "id": "WF-PSHCH1Y",
@@ -150096,7 +151888,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "пщІы",
-    "rootId": null
+    "rootId": "R-NUM-10",
+    "rootIds": [
+      "R-NUM-10"
+    ]
   },
   {
     "id": "WF-PSHCH1ENT1AP1",
@@ -150115,7 +151910,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "пщІэнтІапІэ",
-    "rootId": null
+    "rootId": "R-PSHCHENT",
+    "rootIds": [
+      "R-PSHCHENT"
+    ]
   },
   {
     "id": "WF-PSHCH1ENSHE",
@@ -150157,7 +151955,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "пщІэтелъхьэ",
-    "rootId": null
+    "rootId": "R-PSHCHI",
+    "rootIds": [
+      "R-PSHCHI"
+    ]
   },
   {
     "id": "WF-PSHCH1ETEPSHCH1",
@@ -150176,7 +151977,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "пщІэтепщІэ",
-    "rootId": null
+    "rootId": "R-PSHCHI",
+    "rootIds": [
+      "R-PSHCHI"
+    ]
   },
   {
     "id": "WF-PSHCH_ANT_EDES",
@@ -150239,7 +152043,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "пщӀылӀ",
-    "rootId": null
+    "rootId": "R-PSHCHY",
+    "rootIds": [
+      "R-PSHCHY"
+    ]
   },
   {
     "id": "WF-PYGHEZH",
@@ -150296,7 +152103,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "пыдыхьэшхыкӀыу",
-    "rootId": null
+    "rootId": "R-DYHESHX",
+    "rootIds": [
+      "R-DYHESHX"
+    ]
   },
   {
     "id": "WF-PYZHKEETS",
@@ -150391,7 +152201,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "пытхэныгъэ",
-    "rootId": null
+    "rootId": "R-TX",
+    "rootIds": [
+      "R-TX"
+    ]
   },
   {
     "id": "WF-PYTYP",
@@ -150429,7 +152242,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "пыупсыкӀ",
-    "rootId": null
+    "rootId": "R-UPS",
+    "rootIds": [
+      "R-UPS"
+    ]
   },
   {
     "id": "WF-PYUPSHCH",
@@ -150448,7 +152264,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "пыупщӀа",
-    "rootId": null
+    "rootId": "R-UPSHCH",
+    "rootIds": [
+      "R-UPSHCH"
+    ]
   },
   {
     "id": "WF-PYUXYK_YN",
@@ -150486,7 +152305,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "пышӀэн",
-    "rootId": null
+    "rootId": "R-SH1Y-VERB",
+    "rootIds": [
+      "R-SH1Y-VERB"
+    ]
   },
   {
     "id": "WF-PYSHCH_AP",
@@ -150562,7 +152384,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "пыӀэщхъуэ",
-    "rootId": null
+    "rootId": "R-SCHKHWA",
+    "rootIds": [
+      "R-SCHKHWA"
+    ]
   },
   {
     "id": "WF-PY_ESHCHYGU",
@@ -150695,7 +152520,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "пӀащӀэрыщӀэ",
-    "rootId": null
+    "rootId": "R-P1ASHCH1",
+    "rootIds": [
+      "R-P1ASHCH1"
+    ]
   },
   {
     "id": "WF-P_ASHCH_ETKHYTKHEU",
@@ -150714,7 +152542,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "пӀащӀэтхъытхъэу",
-    "rootId": null
+    "rootId": "R-P1ASHCH1",
+    "rootIds": [
+      "R-P1ASHCH1"
+    ]
   },
   {
     "id": "WF-P_EYTEY",
@@ -151271,7 +153102,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "сабафэ",
-    "rootId": null
+    "rootId": "R-SAB_2",
+    "rootIds": [
+      "R-SAB_2"
+    ]
   },
   {
     "id": "WF-SABYRSHCH_AGHEY",
@@ -151290,7 +153124,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "сабырщӀагъей",
-    "rootId": null
+    "rootId": "R-SABYR",
+    "rootIds": [
+      "R-SABYR"
+    ]
   },
   {
     "id": "WF-SABYRYBZ",
@@ -151309,7 +153146,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "сабырыбзэ",
-    "rootId": null
+    "rootId": "R-SABYR",
+    "rootIds": [
+      "R-SABYR"
+    ]
   },
   {
     "id": "WF-SABELHEF",
@@ -151328,7 +153168,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "сабэлъэф",
-    "rootId": null
+    "rootId": "R-LHEF",
+    "rootIds": [
+      "R-LHEF"
+    ]
   },
   {
     "id": "WF-SAZH",
@@ -151387,7 +153230,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "сакъыныгъэншэ",
-    "rootId": null
+    "rootId": "R-SAQH",
+    "rootIds": [
+      "R-SAQH"
+    ]
   },
   {
     "id": "WF-SALAM",
@@ -152353,7 +154199,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "сомдэджэр",
-    "rootId": null
+    "rootId": "R-SONDEJER",
+    "rootIds": [
+      "R-SONDEJER"
+    ]
   },
   {
     "id": "WF-SOSTRECH_KBD",
@@ -152391,7 +154240,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "соукӀытэ",
-    "rootId": null
+    "rootId": "R-UK1YTE",
+    "rootIds": [
+      "R-UK1YTE"
+    ]
   },
   {
     "id": "WF-SOTSZEHEZEX",
@@ -152930,7 +154782,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "стӀолыщхьэ",
-    "rootId": null
+    "rootId": "R-SHHYE",
+    "rootIds": [
+      "R-SHHYE"
+    ]
   },
   {
     "id": "WF-SUBEKTIV",
@@ -153006,7 +154861,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "сфӀэфӀу",
-    "rootId": null
+    "rootId": "R-FIY",
+    "rootIds": [
+      "R-FIY"
+    ]
   },
   {
     "id": "WF-SXEMATICH",
@@ -153425,7 +155283,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "таурыхъыжь",
-    "rootId": null
+    "rootId": "R-TAURYKH",
+    "rootIds": [
+      "R-TAURYKH"
+    ]
   },
   {
     "id": "WF-TAKHTEBEN",
@@ -153463,7 +155324,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "творческэу",
-    "rootId": null
+    "rootId": "R-TVORCHYESK",
+    "rootIds": [
+      "R-TVORCHYESK"
+    ]
   },
   {
     "id": "WF-TEATRAL",
@@ -153501,7 +155365,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "тегузэвыхь",
-    "rootId": null
+    "rootId": "R-GWZEV",
+    "rootIds": [
+      "R-GWZEV"
+    ]
   },
   {
     "id": "WF-TEGUPSYSYK",
@@ -153522,7 +155389,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "тегупсысыкӀ",
-    "rootId": null
+    "rootId": "R-GU",
+    "rootIds": [
+      "R-GU"
+    ]
   },
   {
     "id": "WF-TEGHASHCHH",
@@ -153560,7 +155430,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "тегъувапӀэ",
-    "rootId": null
+    "rootId": "R-GHUV",
+    "rootIds": [
+      "R-GHUV"
+    ]
   },
   {
     "id": "WF-TEGHEGUSHXUE",
@@ -153579,7 +155452,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "тегъэгушхуэныгъэ",
-    "rootId": null
+    "rootId": "R-GUSHXU",
+    "rootIds": [
+      "R-GUSHXU"
+    ]
   },
   {
     "id": "WF-TEGHEK_UEDE",
@@ -153598,7 +155474,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "тегъэкӀуэдэныгъэ",
-    "rootId": null
+    "rootId": "R-KUED",
+    "rootIds": [
+      "R-KUED"
+    ]
   },
   {
     "id": "WF-TEGHEK_YZHYN",
@@ -153617,7 +155496,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "тегъэкӀыжын",
-    "rootId": null
+    "rootId": "R-KYN",
+    "rootIds": [
+      "R-KYN"
+    ]
   },
   {
     "id": "WF-TEGHEHEGHUEY",
@@ -153636,7 +155518,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "тегъэхьэгъуей",
-    "rootId": null
+    "rootId": "R-H",
+    "rootIds": [
+      "R-H"
+    ]
   },
   {
     "id": "WF-TEGHECHYNYHA",
@@ -153674,7 +155559,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "тедзакӀуэ",
-    "rootId": null
+    "rootId": "R-DZY",
+    "rootIds": [
+      "R-DZY"
+    ]
   },
   {
     "id": "WF-TEDYZH",
@@ -153731,7 +155619,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "текӀуадэ",
-    "rootId": null
+    "rootId": "R-KUED",
+    "rootIds": [
+      "R-KUED"
+    ]
   },
   {
     "id": "WF-TEK_UENYGHEZEH",
@@ -153750,7 +155641,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "текӀуэныгъэзехьэ",
-    "rootId": null
+    "rootId": "R-KWA",
+    "rootIds": [
+      "R-KWA"
+    ]
   },
   {
     "id": "WF-TELEPEREDACH",
@@ -153807,7 +155701,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "телъыджащэ",
-    "rootId": null
+    "rootId": "R-TYELHYJ",
+    "rootIds": [
+      "R-TYELHYJ"
+    ]
   },
   {
     "id": "WF-TELHEFA",
@@ -153847,7 +155744,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "телӀыкӀа",
-    "rootId": null
+    "rootId": "R-L1E",
+    "rootIds": [
+      "R-L1E"
+    ]
   },
   {
     "id": "WF-TEMA",
@@ -153885,7 +155785,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "темыгушхуэу",
-    "rootId": null
+    "rootId": "R-GUSHXU",
+    "rootIds": [
+      "R-GUSHXU"
+    ]
   },
   {
     "id": "WF-TEMYGHEXUEN",
@@ -153980,7 +155883,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "теплъэтх",
-    "rootId": null
+    "rootId": "R-PLHE",
+    "rootIds": [
+      "R-PLHE"
+    ]
   },
   {
     "id": "WF-TEPSHCHYHYF",
@@ -153999,7 +155905,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "тепщыхьыф",
-    "rootId": null
+    "rootId": "R-PSHCHYX",
+    "rootIds": [
+      "R-PSHCHYX"
+    ]
   },
   {
     "id": "WF-TEPSHCHECHYSHX",
@@ -154018,7 +155927,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "тепщэчышхуэ",
-    "rootId": null
+    "rootId": "R-SHXUE",
+    "rootIds": [
+      "R-SHXUE"
+    ]
   },
   {
     "id": "WF-TEPYHE",
@@ -154037,7 +155949,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "тепыхьэныгъэ",
-    "rootId": null
+    "rootId": "R-PYH",
+    "rootIds": [
+      "R-PYH"
+    ]
   },
   {
     "id": "WF-TERAPI",
@@ -154132,7 +156047,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "тетхыхьауэ",
-    "rootId": null
+    "rootId": "R-TX",
+    "rootIds": [
+      "R-TX"
+    ]
   },
   {
     "id": "WF-TEUK_URIYAN",
@@ -154708,7 +156626,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "тутынгъэкӀ",
-    "rootId": null
+    "rootId": "R-TUTYN",
+    "rootIds": [
+      "R-TUTYN"
+    ]
   },
   {
     "id": "WF-TXUSHCH1",
@@ -154727,7 +156648,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "тхущІ",
-    "rootId": null
+    "rootId": "R-TXU",
+    "rootIds": [
+      "R-TXU"
+    ]
   },
   {
     "id": "WF-TKHUEY",
@@ -154765,7 +156689,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "тхъытх",
-    "rootId": null
+    "rootId": "R-TX",
+    "rootIds": [
+      "R-TX"
+    ]
   },
   {
     "id": "WF-TXYGHEDYZ",
@@ -154784,7 +156711,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "ТХЫГЪЭДЫЗЭ",
-    "rootId": null
+    "rootId": "R-TX",
+    "rootIds": [
+      "R-TX"
+    ]
   },
   {
     "id": "WF-TXYGHESHCH",
@@ -154803,7 +156733,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "ТХЫГЪЭЩ",
-    "rootId": null
+    "rootId": "R-TX",
+    "rootIds": [
+      "R-TX"
+    ]
   },
   {
     "id": "WF-TXYDEDZH",
@@ -154822,7 +156755,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "тхыдэдж",
-    "rootId": null
+    "rootId": "R-TX",
+    "rootIds": [
+      "R-TX"
+    ]
   },
   {
     "id": "WF-TXYKUEPSHCHH",
@@ -154841,7 +156777,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "тхыкъупщхьэ",
-    "rootId": null
+    "rootId": "R-QWEPSHCHHH",
+    "rootIds": [
+      "R-QWEPSHCHHH"
+    ]
   },
   {
     "id": "WF-TXYKEETS",
@@ -154900,7 +156839,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "ТХЫПХЪЭ-КІЫПХЪЭ",
-    "rootId": null
+    "rootId": "R-TX",
+    "rootIds": [
+      "R-TX"
+    ]
   },
   {
     "id": "WF-TXYFETEDZ",
@@ -154932,7 +156874,8 @@
     "_source": "mixed-batch42-2026-safe",
     "lexemeIds": [
       "L-TXYTS1",
-      "L-TXYTS1EK1E"
+      "L-TXYTS1EK1E",
+      "L-TKHYTS1EL"
     ],
     "productivity": {
       "lemmaCount": 2,
@@ -154940,7 +156883,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "ТХЫЦІ",
-    "rootId": null
+    "rootId": "R-TXYTS1",
+    "rootIds": [
+      "R-TXYTS1"
+    ]
   },
   {
     "id": "WF-TXY1UPSHCH1",
@@ -154997,7 +156943,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "тхэныгъэ",
-    "rootId": null
+    "rootId": "R-TX",
+    "rootIds": [
+      "R-TX"
+    ]
   },
   {
     "id": "WF-TXEPK",
@@ -155016,7 +156965,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "ТХЭПКЪ",
-    "rootId": null
+    "rootId": "R-TX",
+    "rootIds": [
+      "R-TX"
+    ]
   },
   {
     "id": "WF-TYPSHYP",
@@ -155111,7 +157063,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "тэджыныгъэ",
-    "rootId": null
+    "rootId": "R-TEJ",
+    "rootIds": [
+      "R-TEJ"
+    ]
   },
   {
     "id": "WF-TEMAK",
@@ -155221,7 +157176,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "тӀамыгъуэ",
-    "rootId": null
+    "rootId": "R-TAM",
+    "rootIds": [
+      "R-TAM"
+    ]
   },
   {
     "id": "WF-T_AMYPLH",
@@ -155259,7 +157217,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "тӀурытӀылъху",
-    "rootId": null
+    "rootId": "R-T1U",
+    "rootIds": [
+      "R-T1U"
+    ]
   },
   {
     "id": "WF-T_E",
@@ -155335,7 +157296,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "уасэныкъуэ",
-    "rootId": null
+    "rootId": "R-NYK",
+    "rootIds": [
+      "R-NYK"
+    ]
   },
   {
     "id": "WF-UAH",
@@ -155394,7 +157358,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "убзыхужын",
-    "rootId": null
+    "rootId": "R-UBZYXU",
+    "rootIds": [
+      "R-UBZYXU"
+    ]
   },
   {
     "id": "WF-UBORSHCHITS",
@@ -155451,7 +157418,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "угуэшыжын",
-    "rootId": null
+    "rootId": "R-GUESHYN",
+    "rootIds": [
+      "R-GUESHYN"
+    ]
   },
   {
     "id": "WF-UGHUEIN",
@@ -155489,7 +157459,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "угъэкӀыжын",
-    "rootId": null
+    "rootId": "R-K",
+    "rootIds": [
+      "R-K"
+    ]
   },
   {
     "id": "WF-UDAV",
@@ -155565,7 +157538,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "уезыгъэш",
-    "rootId": null
+    "rootId": "R-ESH",
+    "rootIds": [
+      "R-ESH"
+    ]
   },
   {
     "id": "WF-UZBEK",
@@ -155642,7 +157618,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "уззекӀуэ",
-    "rootId": null
+    "rootId": "R-KWA",
+    "rootIds": [
+      "R-KWA"
+    ]
   },
   {
     "id": "WF-UZK_YH",
@@ -155680,7 +157659,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "узхуэӀэзэ",
-    "rootId": null
+    "rootId": "R-EZ",
+    "rootIds": [
+      "R-EZ"
+    ]
   },
   {
     "id": "WF-UZEDYZHYN",
@@ -155701,7 +157683,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "узэдыжын",
-    "rootId": null
+    "rootId": "R-UZED",
+    "rootIds": [
+      "R-UZED"
+    ]
   },
   {
     "id": "WF-UZELEZHYR",
@@ -155741,7 +157726,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "узэригугъа",
-    "rootId": null
+    "rootId": "R-GUG",
+    "rootIds": [
+      "R-GUG"
+    ]
   },
   {
     "id": "WF-UZERIMYGHEPLHYU",
@@ -155760,7 +157748,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "узэримыгъэплъыу",
-    "rootId": null
+    "rootId": "R-PLHE",
+    "rootIds": [
+      "R-PLHE"
+    ]
   },
   {
     "id": "WF-UZES",
@@ -155819,7 +157810,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "узэщӀыныгъэ",
-    "rootId": null
+    "rootId": "R-UZESHCH",
+    "rootIds": [
+      "R-UZESHCH"
+    ]
   },
   {
     "id": "WF-UZ_EY",
@@ -155914,7 +157908,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "укъэзмыгъэпэж",
-    "rootId": null
+    "rootId": "R-PEZH",
+    "rootIds": [
+      "R-PEZH"
+    ]
   },
   {
     "id": "WF-UKEEZYGHEU_EBZH",
@@ -155933,7 +157930,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "укъэзыгъэуӀэбжь",
-    "rootId": null
+    "rootId": "R-1EBZH",
+    "rootIds": [
+      "R-1EBZH"
+    ]
   },
   {
     "id": "WF-ULTIMATUM",
@@ -155971,7 +157971,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "умылъагъу",
-    "rootId": null
+    "rootId": "R-LA_1",
+    "rootIds": [
+      "R-LA_1"
+    ]
   },
   {
     "id": "WF-UMYSHCH_EXEU",
@@ -155990,7 +157993,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "умыщӀэхэу",
-    "rootId": null
+    "rootId": "R-SHCH1EX",
+    "rootIds": [
+      "R-SHCH1EX"
+    ]
   },
   {
     "id": "WF-UNAGHASHCH",
@@ -156009,7 +158015,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "унагъащӀэ",
-    "rootId": null
+    "rootId": "R-SH1E",
+    "rootIds": [
+      "R-SH1E"
+    ]
   },
   {
     "id": "WF-UPRAZHNENI",
@@ -156071,7 +158080,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "упсэу-апщи",
-    "rootId": null
+    "rootId": "R-PSE",
+    "rootIds": [
+      "R-PSE"
+    ]
   },
   {
     "id": "WF-UPSHCH_ALH",
@@ -156090,7 +158102,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "упщӀалъэ",
-    "rootId": null
+    "rootId": "R-UPSHCH",
+    "rootIds": [
+      "R-UPSHCH"
+    ]
   },
   {
     "id": "WF-UPSHCH_EPY",
@@ -156109,7 +158124,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "упщӀэпыӀэ",
-    "rootId": null
+    "rootId": "R-UPSHCH1E",
+    "rootIds": [
+      "R-UPSHCH1E"
+    ]
   },
   {
     "id": "WF-URAVNE",
@@ -156242,7 +158260,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "уткӀэрэпщ",
-    "rootId": null
+    "rootId": "R-UTK1EREPTS",
+    "rootIds": [
+      "R-UTK1EREPTS"
+    ]
   },
   {
     "id": "WF-UT_YPSHCHY",
@@ -156261,7 +158282,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "утӀыпщыныгъэ",
-    "rootId": null
+    "rootId": "R-UTYPSHCH",
+    "rootIds": [
+      "R-UTYPSHCH"
+    ]
   },
   {
     "id": "WF-UF_EY",
@@ -156337,7 +158361,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "ухыпӀэ",
-    "rootId": null
+    "rootId": "R-UX",
+    "rootIds": [
+      "R-UX"
+    ]
   },
   {
     "id": "WF-UHEHEY",
@@ -156432,7 +158459,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "ущэбыныгъэ",
-    "rootId": null
+    "rootId": "R-USHCHEB",
+    "rootIds": [
+      "R-USHCHEB"
+    ]
   },
   {
     "id": "WF-USHCHEXU",
@@ -156472,7 +158502,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "уэгумкӀэ",
-    "rootId": null
+    "rootId": "R-UEGU",
+    "rootIds": [
+      "R-UEGU"
+    ]
   },
   {
     "id": "WF-UEGIY",
@@ -156534,7 +158567,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "уэрамдэт",
-    "rootId": null
+    "rootId": "R-UERAM",
+    "rootIds": [
+      "R-UERAM"
+    ]
   },
   {
     "id": "WF-UERDZHAK",
@@ -156629,7 +158665,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "уӀа",
-    "rootId": null
+    "rootId": "R-U1",
+    "rootIds": [
+      "R-U1"
+    ]
   },
   {
     "id": "WF-U_EGHEGYN",
@@ -156781,7 +158820,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "факӀуэ",
-    "rootId": null
+    "rootId": "R-KWA",
+    "rootIds": [
+      "R-KWA"
+    ]
   },
   {
     "id": "WF-FALANG",
@@ -156992,7 +159034,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "фейдэлъыхъуэ",
-    "rootId": null
+    "rootId": "R-LHYKHU",
+    "rootIds": [
+      "R-LHYKHU"
+    ]
   },
   {
     "id": "WF-FENOMENAL",
@@ -157127,7 +159172,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "финал-ныкъуэ",
-    "rootId": null
+    "rootId": "R-NYK",
+    "rootIds": [
+      "R-NYK"
+    ]
   },
   {
     "id": "WF-FINAR",
@@ -157452,7 +159500,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "форыпщ",
-    "rootId": null
+    "rootId": "R-FO",
+    "rootIds": [
+      "R-FO"
+    ]
   },
   {
     "id": "WF-FOTOGRAFI",
@@ -157490,7 +159541,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "фоцӀынэ",
-    "rootId": null
+    "rootId": "R-FO",
+    "rootIds": [
+      "R-FO"
+    ]
   },
   {
     "id": "WF-FRAZEOLOGI",
@@ -157604,7 +159658,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "фэгубжыгъ",
-    "rootId": null
+    "rootId": "R-GUBZH",
+    "rootIds": [
+      "R-GUBZH"
+    ]
   },
   {
     "id": "WF-FEGUSAGH",
@@ -157794,7 +159851,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "фэӀуадзэ",
-    "rootId": null
+    "rootId": "R-DZY",
+    "rootIds": [
+      "R-DZY"
+    ]
   },
   {
     "id": "WF-F1AMYSHCH1",
@@ -157832,7 +159892,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "фІанэжан",
-    "rootId": null
+    "rootId": "R-FAN",
+    "rootIds": [
+      "R-FAN"
+    ]
   },
   {
     "id": "WF-F1ANEZHEY",
@@ -157851,7 +159914,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "фІанэжьей",
-    "rootId": null
+    "rootId": "R-FAN",
+    "rootIds": [
+      "R-FAN"
+    ]
   },
   {
     "id": "WF-F1ANEZETET",
@@ -157870,7 +159936,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "фІанэзэтет",
-    "rootId": null
+    "rootId": "R-FAN",
+    "rootIds": [
+      "R-FAN"
+    ]
   },
   {
     "id": "WF-F1EIGH",
@@ -157931,7 +160000,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "фІырыплъэ",
-    "rootId": null
+    "rootId": "R-PLHE",
+    "rootIds": [
+      "R-PLHE"
+    ]
   },
   {
     "id": "WF-F1YXUEK1",
@@ -157950,7 +160022,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "фІыхуэкІуэ",
-    "rootId": null
+    "rootId": "R-KWA",
+    "rootIds": [
+      "R-KWA"
+    ]
   },
   {
     "id": "WF-F1YSHCH1EMYSHCH1",
@@ -157969,7 +160044,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "фІыщІэмыщІэ",
-    "rootId": null
+    "rootId": "R-FIY",
+    "rootIds": [
+      "R-FIY"
+    ]
   },
   {
     "id": "WF-F1YSHCH1EXUET",
@@ -158028,7 +160106,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "фІэгъэжыпІэ",
-    "rootId": null
+    "rootId": "R-P1E",
+    "rootIds": [
+      "R-P1E"
+    ]
   },
   {
     "id": "WF-F1EGHENEN",
@@ -158066,7 +160147,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "фІэгъэщІэгъуэн",
-    "rootId": null
+    "rootId": "R-SHCHEGHUE",
+    "rootIds": [
+      "R-SHCHEGHUE"
+    ]
   },
   {
     "id": "WF-F1EDZAP1",
@@ -158108,7 +160192,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "фІэкІыпІэншэ",
-    "rootId": null
+    "rootId": "R-KYN",
+    "rootIds": [
+      "R-KYN"
+    ]
   },
   {
     "id": "WF-F1EL1YK1",
@@ -158153,7 +160240,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "фІэмыфІхуэгъэкІуатэ",
-    "rootId": null
+    "rootId": "R-FIY",
+    "rootIds": [
+      "R-FIY"
+    ]
   },
   {
     "id": "WF-F1ENAP1",
@@ -158191,7 +160281,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "фІэупщІын",
-    "rootId": null
+    "rootId": "R-UPSHCH",
+    "rootIds": [
+      "R-UPSHCH"
+    ]
   },
   {
     "id": "WF-F1EF1YU",
@@ -158210,7 +160303,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "фІэфІыу",
-    "rootId": null
+    "rootId": "R-FIY",
+    "rootIds": [
+      "R-FIY"
+    ]
   },
   {
     "id": "WF-F1EKHUS",
@@ -158229,7 +160325,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "фІэхъус",
-    "rootId": null
+    "rootId": "R-KHUS",
+    "rootIds": [
+      "R-KHUS"
+    ]
   },
   {
     "id": "WF-F1ESHCHKUEANSH",
@@ -158248,7 +160347,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "фІэщкъуаншэ",
-    "rootId": null
+    "rootId": "R-FIE",
+    "rootIds": [
+      "R-FIE"
+    ]
   },
   {
     "id": "WF-F1ESHCHNYGHEKUEANSH",
@@ -158267,7 +160369,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "фІэщныгъэкъуаншэ",
-    "rootId": null
+    "rootId": "R-FIE",
+    "rootIds": [
+      "R-FIE"
+    ]
   },
   {
     "id": "WF-F1ESHCHNYGHEPXENZH",
@@ -158325,7 +160430,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "фӀамыщӀыщхъуэ",
-    "rootId": null
+    "rootId": "R-SCHKHWA",
+    "rootIds": [
+      "R-SCHKHWA"
+    ]
   },
   {
     "id": "WF-F_EYALH",
@@ -158401,7 +160509,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "фӀэгъэӀуэхун",
-    "rootId": null
+    "rootId": "R-1UEKHU",
+    "rootIds": [
+      "R-1UEKHU"
+    ]
   },
   {
     "id": "WF-F_EDZ",
@@ -158420,7 +160531,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "фӀэдза",
-    "rootId": null
+    "rootId": "R-DZY",
+    "rootIds": [
+      "R-DZY"
+    ]
   },
   {
     "id": "WF-F_EMYF_U",
@@ -158441,7 +160555,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "фӀэмыфӀу",
-    "rootId": null
+    "rootId": "R-FIY",
+    "rootIds": [
+      "R-FIY"
+    ]
   },
   {
     "id": "WF-F_E_URYSH",
@@ -158673,7 +160790,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "химӀэщэ",
-    "rootId": null
+    "rootId": "R-IESHCH",
+    "rootIds": [
+      "R-IESHCH"
+    ]
   },
   {
     "id": "WF-XIP_XOP",
@@ -159017,7 +161137,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "хуепэзэзэхын",
-    "rootId": null
+    "rootId": "R-PEZEZ",
+    "rootIds": [
+      "R-PEZEZ"
+    ]
   },
   {
     "id": "WF-XUE",
@@ -159055,7 +161178,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "хужыӀын",
-    "rootId": null
+    "rootId": "R-ZHYI",
+    "rootIds": [
+      "R-ZHYI"
+    ]
   },
   {
     "id": "WF-XUZYF_EK_YN",
@@ -159114,7 +161240,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "хузэфӀэмыкӀын",
-    "rootId": null
+    "rootId": "R-KYN",
+    "rootIds": [
+      "R-KYN"
+    ]
   },
   {
     "id": "WF-XUZESHCH_ELHYK_YN",
@@ -159133,7 +161262,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "хузэщӀэлъыкӀын",
-    "rootId": null
+    "rootId": "R-LHE",
+    "rootIds": [
+      "R-LHE"
+    ]
   },
   {
     "id": "WF-XULIGAN",
@@ -159209,7 +161341,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "хупыщӀыхьын",
-    "rootId": null
+    "rootId": "R-SHCH",
+    "rootIds": [
+      "R-SHCH"
+    ]
   },
   {
     "id": "WF-XURAZ",
@@ -159266,7 +161401,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "хущытхъун",
-    "rootId": null
+    "rootId": "R-SHCHYTKHU",
+    "rootIds": [
+      "R-SHCHYTKHU"
+    ]
   },
   {
     "id": "WF-XUSHCHYTYK_EF",
@@ -159285,7 +161423,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "хущытыкӀэфӀ",
-    "rootId": null
+    "rootId": "R-FIY",
+    "rootIds": [
+      "R-FIY"
+    ]
   },
   {
     "id": "WF-HUEGUBZH",
@@ -159304,7 +161445,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "хуэгубжьа",
-    "rootId": null
+    "rootId": "R-GUBZH",
+    "rootIds": [
+      "R-GUBZH"
+    ]
   },
   {
     "id": "WF-HUEGUS",
@@ -159323,7 +161467,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "хуэгуса",
-    "rootId": null
+    "rootId": "R-GUS",
+    "rootIds": [
+      "R-GUS"
+    ]
   },
   {
     "id": "WF-KHALIF",
@@ -159380,7 +161527,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "ХЪАРДЖЭГУ",
-    "rootId": null
+    "rootId": "R-DZHE_1",
+    "rootIds": [
+      "R-DZHE_1"
+    ]
   },
   {
     "id": "WF-KHARZYNASHCH",
@@ -159399,7 +161549,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "хъарзынащэ",
-    "rootId": null
+    "rootId": "R-KHARZYN",
+    "rootIds": [
+      "R-KHARZYN"
+    ]
   },
   {
     "id": "WF-KHARYZH",
@@ -159456,7 +161609,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "хъеигъуей",
-    "rootId": null
+    "rootId": "R-KHYEY",
+    "rootIds": [
+      "R-KHYEY"
+    ]
   },
   {
     "id": "WF-KHEIDZH",
@@ -159475,7 +161631,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "хъеиджэ",
-    "rootId": null
+    "rootId": "R-KHYEY",
+    "rootIds": [
+      "R-KHYEY"
+    ]
   },
   {
     "id": "WF-KHISHCH",
@@ -159515,7 +161674,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "хъу/бзы",
-    "rootId": null
+    "rootId": "R-XU_2",
+    "rootIds": [
+      "R-XU_2"
+    ]
   },
   {
     "id": "WF-KHUAPSASH",
@@ -159553,7 +161715,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "хъуапсэрбжэн",
-    "rootId": null
+    "rootId": "R-BZHEN",
+    "rootIds": [
+      "R-BZHEN"
+    ]
   },
   {
     "id": "WF-KHUBZXUESHCH1",
@@ -159610,7 +161775,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "хъужагъащӀэ",
-    "rootId": null
+    "rootId": "R-SH1E",
+    "rootIds": [
+      "R-SH1E"
+    ]
   },
   {
     "id": "WF-KHUZHRYPX",
@@ -159667,7 +161835,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "хъунщІакІуэ",
-    "rootId": null
+    "rootId": "R-KHUNSHCH",
+    "rootIds": [
+      "R-KHUNSHCH"
+    ]
   },
   {
     "id": "WF-KHUNSHCH_EPSYNSHCH_EET",
@@ -159686,7 +161857,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "хъунщӀэпсынщӀэет",
-    "rootId": null
+    "rootId": "R-KHUNSHCH",
+    "rootIds": [
+      "R-KHUNSHCH"
+    ]
   },
   {
     "id": "WF-KHUNYF",
@@ -159706,7 +161880,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "хъуныфэ",
-    "rootId": null
+    "rootId": "R-XUN",
+    "rootIds": [
+      "R-XUN"
+    ]
   },
   {
     "id": "WF-KHUPKHAPSHCH1",
@@ -159878,7 +162055,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "хъуфынщ",
-    "rootId": null
+    "rootId": "R-XUN",
+    "rootIds": [
+      "R-XUN"
+    ]
   },
   {
     "id": "WF-KHUSHYSH",
@@ -159954,7 +162134,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "хъуэщэныпІэ",
-    "rootId": null
+    "rootId": "R-P1E",
+    "rootIds": [
+      "R-P1E"
+    ]
   },
   {
     "id": "WF-KHUESHCH1YN",
@@ -160030,7 +162213,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "хъымастэ",
-    "rootId": null
+    "rootId": "R-MAST",
+    "rootIds": [
+      "R-MAST"
+    ]
   },
   {
     "id": "WF-KHYRKHYN",
@@ -160207,7 +162393,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "хыблыгу",
-    "rootId": null
+    "rootId": "R-KHY",
+    "rootIds": [
+      "R-KHY"
+    ]
   },
   {
     "id": "WF-XYVYBZ",
@@ -160264,7 +162453,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "хыдзэлӀ",
-    "rootId": null
+    "rootId": "R-DZE",
+    "rootIds": [
+      "R-DZE"
+    ]
   },
   {
     "id": "WF-XYL",
@@ -160283,7 +162475,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "хылӀ",
-    "rootId": null
+    "rootId": "R-KHY",
+    "rootIds": [
+      "R-KHY"
+    ]
   },
   {
     "id": "WF-XYRYX",
@@ -160302,7 +162497,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "хырых",
-    "rootId": null
+    "rootId": "R-NUM-6",
+    "rootIds": [
+      "R-NUM-6"
+    ]
   },
   {
     "id": "WF-XYTET",
@@ -160321,7 +162519,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "хытет",
-    "rootId": null
+    "rootId": "R-KHY",
+    "rootIds": [
+      "R-KHY"
+    ]
   },
   {
     "id": "WF-XYT_YGHU",
@@ -160378,7 +162579,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "хыфӀадзэжа",
-    "rootId": null
+    "rootId": "R-DZY",
+    "rootIds": [
+      "R-DZY"
+    ]
   },
   {
     "id": "WF-XYHAGHASHCH",
@@ -160397,7 +162601,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "хыхьагъащӀэ",
-    "rootId": null
+    "rootId": "R-SH1E",
+    "rootIds": [
+      "R-SH1E"
+    ]
   },
   {
     "id": "WF-XYHEP_ENSH",
@@ -160437,7 +162644,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "хыхьэхэкӀышхуэ",
-    "rootId": null
+    "rootId": "R-SHXUE",
+    "rootIds": [
+      "R-SHXUE"
+    ]
   },
   {
     "id": "WF-XY_UP",
@@ -160456,7 +162666,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "хыӀупэ",
-    "rootId": null
+    "rootId": "R-KHY",
+    "rootIds": [
+      "R-KHY"
+    ]
   },
   {
     "id": "WF-HAOLIY",
@@ -160514,7 +162727,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "хэгъуащхьэ",
-    "rootId": null
+    "rootId": "R-SHCHH",
+    "rootIds": [
+      "R-SHCHH"
+    ]
   },
   {
     "id": "WF-XEGHYHEN",
@@ -160535,7 +162751,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "хэгъыхьэн",
-    "rootId": null
+    "rootId": "R-H",
+    "rootIds": [
+      "R-H"
+    ]
   },
   {
     "id": "WF-XEGHEZYH",
@@ -160562,7 +162781,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "хэгъэзыхьа",
-    "rootId": null
+    "rootId": "R-ZYHH",
+    "rootIds": [
+      "R-ZYHH"
+    ]
   },
   {
     "id": "WF-XEGHEMBYN",
@@ -160619,7 +162841,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "хэгъэткӀухьын",
-    "rootId": null
+    "rootId": "R-TKU",
+    "rootIds": [
+      "R-TKU"
+    ]
   },
   {
     "id": "WF-XEGHESHESHCHEI",
@@ -160657,7 +162882,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "хэдыкӀакӀуэ",
-    "rootId": null
+    "rootId": "R-KWA",
+    "rootIds": [
+      "R-KWA"
+    ]
   },
   {
     "id": "WF-XED",
@@ -160716,7 +162944,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "хэзымыщӀыкӀ",
-    "rootId": null
+    "rootId": "R-SHCHYK",
+    "rootIds": [
+      "R-SHCHYK"
+    ]
   },
   {
     "id": "WF-XEZYSH",
@@ -160754,7 +162985,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "хэкӀуэдыкӀыншэ",
-    "rootId": null
+    "rootId": "R-KUED",
+    "rootIds": [
+      "R-KUED"
+    ]
   },
   {
     "id": "WF-XELELYHYN",
@@ -160906,7 +163140,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "хэша",
-    "rootId": null
+    "rootId": "R-SH",
+    "rootIds": [
+      "R-SH"
+    ]
   },
   {
     "id": "WF-XESHCH_AP_ENSHAG",
@@ -160944,7 +163181,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "хэщӀыныгъэшхуэ",
-    "rootId": null
+    "rootId": "R-SH1Y",
+    "rootIds": [
+      "R-SH1Y"
+    ]
   },
   {
     "id": "WF-XE_EZYHYN",
@@ -161210,7 +163450,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "цыхэу",
-    "rootId": null
+    "rootId": "R-TSY",
+    "rootIds": [
+      "R-TSY"
+    ]
   },
   {
     "id": "WF-TS_ANTKHUERYGH",
@@ -161229,7 +163472,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "цӀантхъуэрыгъуэ",
-    "rootId": null
+    "rootId": "R-TS1ANTKHUE",
+    "rootIds": [
+      "R-TS1ANTKHUE"
+    ]
   },
   {
     "id": "WF-TS_YRGHYM",
@@ -161267,7 +163513,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "цӀэнтхъуэрилэ",
-    "rootId": null
+    "rootId": "R-TS1ANTKHUE",
+    "rootIds": [
+      "R-TS1ANTKHUE"
+    ]
   },
   {
     "id": "WF-TS_EPSAK",
@@ -161305,7 +163554,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "ЦӀэрыӀуэныгъэ",
-    "rootId": null
+    "rootId": "R-TS1E",
+    "rootIds": [
+      "R-TS1E"
+    ]
   },
   {
     "id": "WF-TS_EF_ESHCHDZHA",
@@ -161476,7 +163728,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "чынутӀтхьэмпэ",
-    "rootId": null
+    "rootId": "R-TKHEMPE",
+    "rootIds": [
+      "R-TKHEMPE"
+    ]
   },
   {
     "id": "WF-CHYRZHYNK_EDEDZ",
@@ -161495,7 +163750,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "чыржынкӀэдэдзэ",
-    "rootId": null
+    "rootId": "R-DZY",
+    "rootIds": [
+      "R-DZY"
+    ]
   },
   {
     "id": "WF-CHYRISTEN",
@@ -161592,7 +163850,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "чэзууншэ",
-    "rootId": null
+    "rootId": "R-CHEZU",
+    "rootIds": [
+      "R-CHEZU"
+    ]
   },
   {
     "id": "WF-CHEMY",
@@ -161611,7 +163872,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "чэмыныгъэ",
-    "rootId": null
+    "rootId": "R-CHEM",
+    "rootIds": [
+      "R-CHEM"
+    ]
   },
   {
     "id": "WF-CHERCHENEY",
@@ -161649,7 +163913,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "чэщанэуапӀэ",
-    "rootId": null
+    "rootId": "R-YEUE",
+    "rootIds": [
+      "R-YEUE"
+    ]
   },
   {
     "id": "WF-CHEGHEON",
@@ -162012,7 +164279,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "шкӀэл",
-    "rootId": null
+    "rootId": "R-SHK",
+    "rootIds": [
+      "R-SHK"
+    ]
   },
   {
     "id": "WF-SHK_E_UPS",
@@ -162356,7 +164626,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "шхынгъэткӀу",
-    "rootId": null
+    "rootId": "R-SHKH",
+    "rootIds": [
+      "R-SHKH"
+    ]
   },
   {
     "id": "WF-SHXYNXELHHE",
@@ -162375,7 +164648,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "шхынхэлъхьэхэр",
-    "rootId": null
+    "rootId": "R-LHH",
+    "rootIds": [
+      "R-LHH"
+    ]
   },
   {
     "id": "WF-SHXYNTEPKH",
@@ -162432,7 +164708,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "шхэреигъэ",
-    "rootId": null
+    "rootId": "R-SHKH",
+    "rootIds": [
+      "R-SHKH"
+    ]
   },
   {
     "id": "WF-SHYPKQENYGH",
@@ -162451,7 +164730,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "шъыпкъэныгъ",
-    "rootId": null
+    "rootId": "R-SHCHYPKQE",
+    "rootIds": [
+      "R-SHCHYPKQE"
+    ]
   },
   {
     "id": "WF-SHYBZHIILH",
@@ -162471,7 +164753,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "шыбжиилъэ",
-    "rootId": null
+    "rootId": "R-SHYBZHIY",
+    "rootIds": [
+      "R-SHYBZHIY"
+    ]
   },
   {
     "id": "WF-SHYBYLYK",
@@ -162509,7 +164794,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "шыдуанэ",
-    "rootId": null
+    "rootId": "R-SHY",
+    "rootIds": [
+      "R-SHY"
+    ]
   },
   {
     "id": "WF-SHYDYBZH",
@@ -162549,7 +164837,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "шызэблэхъу",
-    "rootId": null
+    "rootId": "R-SHY",
+    "rootIds": [
+      "R-SHY"
+    ]
   },
   {
     "id": "WF-SHYZEKUEEGU",
@@ -162568,7 +164859,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "шызэкъуэгу",
-    "rootId": null
+    "rootId": "R-SHY",
+    "rootIds": [
+      "R-SHY"
+    ]
   },
   {
     "id": "WF-SHYLHEMAK",
@@ -162587,7 +164881,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "шылъэмакъ",
-    "rootId": null
+    "rootId": "R-SHY",
+    "rootIds": [
+      "R-SHY"
+    ]
   },
   {
     "id": "WF-SHYNEGHUAF",
@@ -162606,7 +164903,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "шынэгъуафӀэ",
-    "rootId": null
+    "rootId": "R-SHYN_2",
+    "rootIds": [
+      "R-SHYN_2"
+    ]
   },
   {
     "id": "WF-SHYRYBYR",
@@ -162644,7 +164944,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "шыфӀэдзапӀэ",
-    "rootId": null
+    "rootId": "R-SHY",
+    "rootIds": [
+      "R-SHY"
+    ]
   },
   {
     "id": "WF-SHYTS",
@@ -162663,7 +164966,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "шыц",
-    "rootId": null
+    "rootId": "R-SHY",
+    "rootIds": [
+      "R-SHY"
+    ]
   },
   {
     "id": "WF-SHYSHCHHEDYH",
@@ -162701,7 +165007,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "шыщхьэегъ",
-    "rootId": null
+    "rootId": "R-SHY",
+    "rootIds": [
+      "R-SHY"
+    ]
   },
   {
     "id": "WF-SHY_UMP_EUBYD",
@@ -162720,7 +165029,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "шыӀумпӀэубыд",
-    "rootId": null
+    "rootId": "R-SHY",
+    "rootIds": [
+      "R-SHY"
+    ]
   },
   {
     "id": "WF-SHY_US",
@@ -162777,7 +165089,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "шыӀэныгъэншагъэ",
-    "rootId": null
+    "rootId": "R-SHY1",
+    "rootIds": [
+      "R-SHY1"
+    ]
   },
   {
     "id": "WF-SHEDGUARTS",
@@ -162796,7 +165111,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "шэдгуарцэ",
-    "rootId": null
+    "rootId": "R-UARTSE",
+    "rootIds": [
+      "R-UARTSE"
+    ]
   },
   {
     "id": "WF-SHEDZHAGHUENEUZH",
@@ -162967,7 +165285,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "шэмэджрауэ",
-    "rootId": null
+    "rootId": "R-SHEMEJ",
+    "rootIds": [
+      "R-SHEMEJ"
+    ]
   },
   {
     "id": "WF-SHEPSYPS",
@@ -163064,7 +165385,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "шэчыгъуафӀэ",
-    "rootId": null
+    "rootId": "R-SHECH",
+    "rootIds": [
+      "R-SHECH"
+    ]
   },
   {
     "id": "WF-SHECHYNSH",
@@ -163102,7 +165426,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "шэщӀыгъуэ",
-    "rootId": null
+    "rootId": "R-SHESHCH",
+    "rootIds": [
+      "R-SHESHCH"
+    ]
   },
   {
     "id": "WF-SHCHAK_UEN",
@@ -163129,7 +165456,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "щакӀуэн",
-    "rootId": null
+    "rootId": "R-SHCHEKU",
+    "rootIds": [
+      "R-SHCHEKU"
+    ]
   },
   {
     "id": "WF-SHCHALH",
@@ -163186,7 +165516,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "щеӀэзэ",
-    "rootId": null
+    "rootId": "R-EZ",
+    "rootIds": [
+      "R-EZ"
+    ]
   },
   {
     "id": "WF-SHCHIDZYN",
@@ -163205,7 +165538,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "щидзын",
-    "rootId": null
+    "rootId": "R-DZY",
+    "rootIds": [
+      "R-DZY"
+    ]
   },
   {
     "id": "WF-SHCHREMY",
@@ -163245,7 +165581,11 @@
       "corpusFrequency": 0
     },
     "rootForm": "щтыгъуей",
-    "rootId": null
+    "rootId": "R-SHCHT",
+    "rootIds": [
+      "R-SHCHT",
+      "R-SHCHTE"
+    ]
   },
   {
     "id": "WF-SHCHSHCHSHCH",
@@ -163283,7 +165623,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "щыблэшэ",
-    "rootId": null
+    "rootId": "R-BLE",
+    "rootIds": [
+      "R-BLE"
+    ]
   },
   {
     "id": "WF-SHCHYLHXUNSH",
@@ -163302,7 +165645,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "щылъхуншагъэ",
-    "rootId": null
+    "rootId": "R-LHXU",
+    "rootIds": [
+      "R-LHXU"
+    ]
   },
   {
     "id": "WF-SHCHYMYGHUEZASHCH",
@@ -163321,7 +165667,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "щымыгъуэзащэ",
-    "rootId": null
+    "rootId": "R-GHUAZ",
+    "rootIds": [
+      "R-GHUAZ"
+    ]
   },
   {
     "id": "WF-SHCHYMYZ",
@@ -163359,7 +165708,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "щымысхьын",
-    "rootId": null
+    "rootId": "R-SX",
+    "rootIds": [
+      "R-SX"
+    ]
   },
   {
     "id": "WF-SHCHYMYT_A",
@@ -163397,7 +165749,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "щымыуэфӀ",
-    "rootId": null
+    "rootId": "R-UEF",
+    "rootIds": [
+      "R-UEF"
+    ]
   },
   {
     "id": "WF-SHCHYMYSHCH",
@@ -163456,7 +165811,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "щынэж",
-    "rootId": null
+    "rootId": "R-SHCH",
+    "rootIds": [
+      "R-SHCH"
+    ]
   },
   {
     "id": "WF-SHCHYPKQE",
@@ -163538,7 +165896,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "щысыпӀэ",
-    "rootId": null
+    "rootId": "R-S",
+    "rootIds": [
+      "R-S"
+    ]
   },
   {
     "id": "WF-SHCHYSY_UEN",
@@ -163595,7 +165956,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "щыхъумэныгъэ",
-    "rootId": null
+    "rootId": "R-KHUMEN",
+    "rootIds": [
+      "R-KHUMEN"
+    ]
   },
   {
     "id": "WF-SHCHYSHX",
@@ -163614,7 +165978,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "щышхэ",
-    "rootId": null
+    "rootId": "R-SHKH",
+    "rootIds": [
+      "R-SHKH"
+    ]
   },
   {
     "id": "WF-SHCHYSHCH_AGHENSH",
@@ -163654,7 +166021,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "щыӀащ",
-    "rootId": null
+    "rootId": "R-SHCHY1E",
+    "rootIds": [
+      "R-SHCHY1E"
+    ]
   },
   {
     "id": "WF-SHCHEDAG",
@@ -163730,7 +166100,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "щэныгъэншагъэ",
-    "rootId": null
+    "rootId": "R-SHCHEN",
+    "rootIds": [
+      "R-SHCHEN"
+    ]
   },
   {
     "id": "WF-SHCHESHCHEZHYN",
@@ -163749,7 +166122,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "щэщэжын",
-    "rootId": null
+    "rootId": "R-SHCHESHCH",
+    "rootIds": [
+      "R-SHCHESHCH"
+    ]
   },
   {
     "id": "WF-SHCH_AGHASHCH",
@@ -163768,7 +166144,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "щӀагъащӀэ",
-    "rootId": null
+    "rootId": "R-SH1E",
+    "rootIds": [
+      "R-SH1E"
+    ]
   },
   {
     "id": "WF-SHCH_AMYSHCHKEIY",
@@ -163806,7 +166185,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "щӀилъэфэн",
-    "rootId": null
+    "rootId": "R-LHEF",
+    "rootIds": [
+      "R-LHEF"
+    ]
   },
   {
     "id": "WF-SHCH_EGHEQUEN",
@@ -163844,7 +166226,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "щӀэгъэмбырыуэн",
-    "rootId": null
+    "rootId": "R-MBRYU",
+    "rootIds": [
+      "R-MBRYU"
+    ]
   },
   {
     "id": "WF-EY_KBD",
@@ -164058,7 +166443,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "электропхъэх",
-    "rootId": null
+    "rootId": "R-PKHA",
+    "rootIds": [
+      "R-PKHA"
+    ]
   },
   {
     "id": "WF-ELEKTROUEZDY",
@@ -164077,7 +166465,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "электроуэздыгъэ",
-    "rootId": null
+    "rootId": "R-UEZ",
+    "rootIds": [
+      "R-UEZ"
+    ]
   },
   {
     "id": "WF-ELEKTROHEKU",
@@ -164385,7 +166776,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "ягъэтӀыса",
-    "rootId": null
+    "rootId": "R-T1YS",
+    "rootIds": [
+      "R-T1YS"
+    ]
   },
   {
     "id": "WF-YAGHEUK_YT",
@@ -164404,7 +166798,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "ягъэукӀыта",
-    "rootId": null
+    "rootId": "R-UKYT",
+    "rootIds": [
+      "R-UKYT"
+    ]
   },
   {
     "id": "WF-YAMYKHUM",
@@ -164425,7 +166822,11 @@
       "corpusFrequency": 0
     },
     "rootForm": "ямыхъума",
-    "rootId": null
+    "rootId": "R-KHUEZH",
+    "rootIds": [
+      "R-KHUEZH",
+      "R-KHUMEN"
+    ]
   },
   {
     "id": "WF-YAMYTS_YXU",
@@ -164444,7 +166845,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "ямыцӀыху",
-    "rootId": null
+    "rootId": "R-TSYXU",
+    "rootIds": [
+      "R-TSYXU"
+    ]
   },
   {
     "id": "WF-YAMYSH",
@@ -164522,7 +166926,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "ятхын",
-    "rootId": null
+    "rootId": "R-TX",
+    "rootIds": [
+      "R-TX"
+    ]
   },
   {
     "id": "WF-YAT_AGHUALH",
@@ -164541,7 +166948,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "ятӀагъуалъэ",
-    "rootId": null
+    "rootId": "R-YAT",
+    "rootIds": [
+      "R-YAT"
+    ]
   },
   {
     "id": "WF-YAUGUESH",
@@ -164560,7 +166970,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "яугуэш",
-    "rootId": null
+    "rootId": "R-GUESH",
+    "rootIds": [
+      "R-GUESH"
+    ]
   },
   {
     "id": "WF-YAXUEMYUBYD",
@@ -164579,7 +166992,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "яхуэмыубыд",
-    "rootId": null
+    "rootId": "R-UBYDYN",
+    "rootIds": [
+      "R-UBYDYN"
+    ]
   },
   {
     "id": "WF-YAKHUNSHCH_EN",
@@ -164598,7 +167014,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "яхъунщӀэн",
-    "rootId": null
+    "rootId": "R-KHUNSHCH",
+    "rootIds": [
+      "R-KHUNSHCH"
+    ]
   },
   {
     "id": "WF-YAXETYN",
@@ -164636,7 +167055,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "ящӀэкъым",
-    "rootId": null
+    "rootId": "R-SH1E",
+    "rootIds": [
+      "R-SH1E"
+    ]
   },
   {
     "id": "WF-YA_YGH",
@@ -164693,7 +167115,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "ӀуащхьэдэкӀ",
-    "rootId": null
+    "rootId": "R-SHHYE",
+    "rootIds": [
+      "R-SHHYE"
+    ]
   },
   {
     "id": "WF-UVYP_E_KBD",
@@ -164712,7 +167137,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "ӀувыпӀэ",
-    "rootId": null
+    "rootId": "R-ӀUV",
+    "rootIds": [
+      "R-ӀUV"
+    ]
   },
   {
     "id": "WF-UGHEGHU",
@@ -164750,7 +167178,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "ӀугъэкӀуэтыӀуауэ",
-    "rootId": null
+    "rootId": "R-KUET",
+    "rootIds": [
+      "R-KUET"
+    ]
   },
   {
     "id": "WF-UZHE_KBD",
@@ -164807,7 +167238,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "Ӏулъхьа",
-    "rootId": null
+    "rootId": "R-LHH",
+    "rootIds": [
+      "R-LHH"
+    ]
   },
   {
     "id": "WF-UMAXUEN",
@@ -164826,7 +167260,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "Ӏумахуэн",
-    "rootId": null
+    "rootId": "R-MAKHUE",
+    "rootIds": [
+      "R-MAKHUE"
+    ]
   },
   {
     "id": "WF-UMPEMYNSH",
@@ -164883,7 +167320,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "Ӏупабгъуэ",
-    "rootId": null
+    "rootId": "R-BGHW",
+    "rootIds": [
+      "R-BGHW"
+    ]
   },
   {
     "id": "WF-UPAZH",
@@ -164941,7 +167381,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "Ӏупсбзаджэ",
-    "rootId": null
+    "rootId": "R-BZAJ",
+    "rootIds": [
+      "R-BZAJ"
+    ]
   },
   {
     "id": "WF-UPSYV",
@@ -164960,7 +167403,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "Ӏупсывэ",
-    "rootId": null
+    "rootId": "R-PSY",
+    "rootIds": [
+      "R-PSY"
+    ]
   },
   {
     "id": "WF-UPSHCH_AK_ET_EY",
@@ -164998,7 +167444,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "Ӏупэдыкъуакъуэ",
-    "rootId": null
+    "rootId": "R-DYKUEAKUEE",
+    "rootIds": [
+      "R-DYKUEAKUEE"
+    ]
   },
   {
     "id": "WF-UPEPSHCH",
@@ -165055,7 +167504,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "ӀууапӀэ",
-    "rootId": null
+    "rootId": "R-YEUE",
+    "rootIds": [
+      "R-YEUE"
+    ]
   },
   {
     "id": "WF-UUFEN",
@@ -165093,7 +167545,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "Ӏуха",
-    "rootId": null
+    "rootId": "R-X",
+    "rootIds": [
+      "R-X"
+    ]
   },
   {
     "id": "WF-UCH",
@@ -165133,7 +167588,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "Ӏуэтыгъуей",
-    "rootId": null
+    "rootId": "R-UET",
+    "rootIds": [
+      "R-UET"
+    ]
   },
   {
     "id": "WF-YHELEY",
@@ -165173,7 +167631,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "Ӏыхьэмыгуэш",
-    "rootId": null
+    "rootId": "R-YH",
+    "rootIds": [
+      "R-YH"
+    ]
   },
   {
     "id": "WF-ABDZ",
@@ -165287,7 +167748,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "алэжьын",
-    "rootId": null
+    "rootId": "R-LEZH",
+    "rootIds": [
+      "R-LEZH"
+    ]
   },
   {
     "id": "WF-APSHCH",
@@ -165325,7 +167789,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "атакъэ",
-    "rootId": null
+    "rootId": "R-ADAQH",
+    "rootIds": [
+      "R-ADAQH"
+    ]
   },
   {
     "id": "WF-AUKY",
@@ -165344,7 +167811,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "аукӀы",
-    "rootId": null
+    "rootId": "R-UK",
+    "rootIds": [
+      "R-UK"
+    ]
   },
   {
     "id": "WF-ASHXY",
@@ -165382,7 +167852,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "ащӀы",
-    "rootId": null
+    "rootId": "R-SH1Y",
+    "rootIds": [
+      "R-SH1Y"
+    ]
   },
   {
     "id": "WF-BADZH",
@@ -165458,7 +167931,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "бгэрей",
-    "rootId": null
+    "rootId": "R-BGE",
+    "rootIds": [
+      "R-BGE"
+    ]
   },
   {
     "id": "WF-BELYDZH",
@@ -165496,7 +167972,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "гъуазэпсыхьын",
-    "rootId": null
+    "rootId": "R-GHWALH",
+    "rootIds": [
+      "R-GHWALH"
+    ]
   },
   {
     "id": "WF-GHUAP",
@@ -165555,7 +168034,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "гъубдж",
-    "rootId": null
+    "rootId": "R-GHUBZH",
+    "rootIds": [
+      "R-GHUBZH"
+    ]
   },
   {
     "id": "WF-GHUI",
@@ -165574,7 +168056,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "гъуи",
-    "rootId": null
+    "rootId": "R-GHWALH",
+    "rootIds": [
+      "R-GHWALH"
+    ]
   },
   {
     "id": "WF-GHUK",
@@ -165595,7 +168080,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "гъукӀагъэ",
-    "rootId": null
+    "rootId": "R-GHUK",
+    "rootIds": [
+      "R-GHUK"
+    ]
   },
   {
     "id": "WF-GHUMTYMY",
@@ -165679,7 +168167,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "гъунэнчъ",
-    "rootId": null
+    "rootId": "R-GHUN",
+    "rootIds": [
+      "R-GHUN"
+    ]
   },
   {
     "id": "WF-GHUPCH",
@@ -165736,7 +168227,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "дакӀо",
-    "rootId": null
+    "rootId": "R-DEN",
+    "rootIds": [
+      "R-DEN"
+    ]
   },
   {
     "id": "WF-DVD_DISK",
@@ -165774,7 +168268,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "деплъы",
-    "rootId": null
+    "rootId": "R-PLHE",
+    "rootIds": [
+      "R-PLHE"
+    ]
   },
   {
     "id": "WF-DZHERMEPEZH",
@@ -165964,7 +168461,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "есыхы",
-    "rootId": null
+    "rootId": "R-SY",
+    "rootIds": [
+      "R-SY"
+    ]
   },
   {
     "id": "WF-EHEKY",
@@ -165983,7 +168483,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "ехьэкӀы",
-    "rootId": null
+    "rootId": "R-H",
+    "rootIds": [
+      "R-H"
+    ]
   },
   {
     "id": "WF-ZHAKO",
@@ -166002,7 +168505,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "жако",
-    "rootId": null
+    "rootId": "R-ZE",
+    "rootIds": [
+      "R-ZE"
+    ]
   },
   {
     "id": "WF-ZHYLAN",
@@ -166059,7 +168565,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "жьэдэкӀэ",
-    "rootId": null
+    "rootId": "R-ZE",
+    "rootIds": [
+      "R-ZE"
+    ]
   },
   {
     "id": "WF-ZONTYK",
@@ -166135,7 +168644,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зэпрвыкӀын",
-    "rootId": null
+    "rootId": "R-V",
+    "rootIds": [
+      "R-V"
+    ]
   },
   {
     "id": "WF-ZEPYRYKY",
@@ -166154,7 +168666,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зэпырыкӀы",
-    "rootId": null
+    "rootId": "R-KYN",
+    "rootIds": [
+      "R-KYN"
+    ]
   },
   {
     "id": "WF-ZESHCHYQU_ZEMALHKH",
@@ -166268,7 +168783,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "къилъэдэн",
-    "rootId": null
+    "rootId": "R-LHED",
+    "rootIds": [
+      "R-LHED"
+    ]
   },
   {
     "id": "WF-QEGHETSEBEPYN",
@@ -166382,7 +168900,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "пыупсыкӀы",
-    "rootId": null
+    "rootId": "R-UPS",
+    "rootIds": [
+      "R-UPS"
+    ]
   },
   {
     "id": "WF-SABYRYZHYN",
@@ -166401,7 +168922,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "сабырыжын",
-    "rootId": null
+    "rootId": "R-SABYR",
+    "rootIds": [
+      "R-SABYR"
+    ]
   },
   {
     "id": "WF-TEMAQKYHAGH",
@@ -166439,7 +168963,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "унапчъ",
-    "rootId": null
+    "rootId": "R-BZHE",
+    "rootIds": [
+      "R-BZHE"
+    ]
   },
   {
     "id": "WF-UERE_SHCHYR",
@@ -166458,7 +168985,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "уэрэ-щӀырэ",
-    "rootId": null
+    "rootId": "R-SH1Y",
+    "rootIds": [
+      "R-SH1Y"
+    ]
   },
   {
     "id": "WF-FORUM",
@@ -166553,7 +169083,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "хэжьышӀэн",
-    "rootId": null
+    "rootId": "R-ZHYSHCH",
+    "rootIds": [
+      "R-ZHYSHCH"
+    ]
   },
   {
     "id": "WF-XEZERYXYN",
@@ -166650,7 +169183,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "щагухь",
-    "rootId": null
+    "rootId": "R-HAE",
+    "rootIds": [
+      "R-HAE"
+    ]
   },
   {
     "id": "WF-SHCHYRYQU",
@@ -166669,7 +169205,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "щырыкъу",
-    "rootId": null
+    "rootId": "R-SHYRYQHU",
+    "rootIds": [
+      "R-SHYRYQHU"
+    ]
   },
   {
     "id": "WF-SHCHEIN",
@@ -166707,7 +169246,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "янэ-ятэ",
-    "rootId": null
+    "rootId": "R-ANE",
+    "rootIds": [
+      "R-ANE"
+    ]
   },
   {
     "id": "WF-YAPER",
@@ -169594,7 +172136,8 @@
     "notes": "хъурмыж koku ailesi.",
     "_source": "roots.json",
     "lexemeIds": [
-      "L-KHURMYZH"
+      "L-KHURMYZH",
+      "L-HAKUNOV-PLANT-017"
     ],
     "productivity": {
       "totalLexemes": 1,
@@ -172674,8 +175217,11 @@
       "totalLexemes": 2,
       "corpusFrequency": 0
     },
-    "rootForm": "",
-    "rootId": null
+    "rootForm": "гъын",
+    "rootId": "R-GY",
+    "rootIds": [
+      "R-GY"
+    ]
   },
   {
     "id": "WF-DU-1",
@@ -174893,5 +177439,89 @@
     "conceptIds": [],
     "rootForm": "къущ",
     "rootId": "R-QUSH"
+  },
+  {
+    "id": "WF-R-XURKH",
+    "_source": "notebooklm-curation-2026",
+    "lexemeIds": [
+      "L-KHURKHYN",
+      "L-WIKT-KBD-31006"
+    ],
+    "productivity": {
+      "totalLexemes": 2,
+      "corpusFrequency": 0
+    },
+    "rootIds": [
+      "R-XURKH"
+    ],
+    "conceptIds": [
+      "GRUNT"
+    ],
+    "rootForm": "хъурхъ",
+    "rootId": "R-XURKH"
+  },
+  {
+    "id": "WF-R-GHEGHUN",
+    "_source": "notebooklm-curation-2026",
+    "lexemeIds": [
+      "L-KHUEGEGU",
+      "L-KYPKHUAGEGUN",
+      "L-KBDNEW-40945"
+    ],
+    "productivity": {
+      "totalLexemes": 3,
+      "corpusFrequency": 0
+    },
+    "rootIds": [
+      "R-GHEGHUN"
+    ],
+    "conceptIds": [
+      "JOY",
+      "MILK",
+      "TO_BE_FORGIVEN"
+    ],
+    "rootForm": "гъэгъу",
+    "rootId": "R-GHEGHUN"
+  },
+  {
+    "id": "WF-R-UZHYX",
+    "_source": "notebooklm-curation-2026",
+    "lexemeIds": [
+      "L-WIKT-KBD-31094",
+      "L-WIKT-KBD-33510"
+    ],
+    "productivity": {
+      "totalLexemes": 2,
+      "corpusFrequency": 0
+    },
+    "rootIds": [
+      "R-UZHYX"
+    ],
+    "conceptIds": [
+      "EXTINGUISH",
+      "WITHER"
+    ],
+    "rootForm": "ужьых",
+    "rootId": "R-UZHYX"
+  },
+  {
+    "id": "WF-R-ZECHIY",
+    "_source": "notebooklm-curation-2026",
+    "lexemeIds": [
+      "L-KBDNEW-40890",
+      "L-ZECHIY"
+    ],
+    "productivity": {
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootIds": [
+      "R-ZECHIY"
+    ],
+    "conceptIds": [
+      "JOY"
+    ],
+    "rootForm": "зэчий",
+    "rootId": "R-ZECHIY"
   }
 ]
