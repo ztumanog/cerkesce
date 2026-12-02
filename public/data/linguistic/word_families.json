@@ -11808,7 +11808,8 @@
       "L-WIKT-KBD-33260",
       "L-APAZHEV-P4-031",
       "L-APAZHEV-G9-11",
-      "L-AUTO-01388"
+      "L-AUTO-01388",
+      "L-KHEK1YKH"
     ],
     "productivity": {
       "totalLexemes": 22,
@@ -11887,7 +11888,8 @@
       "L-BZHEDYGUKALE",
       "L-BYGURKALE",
       "L-GUMKALE",
-      "L-TERCHKALE"
+      "L-TERCHKALE",
+      "L-TEMYRKALE"
     ],
     "productivity": {
       "totalLexemes": 13,
@@ -29970,7 +29972,8 @@
       "L-SHCHYGASHCHKHE",
       "L-WIKT-KBD-35089",
       "L-KUSHCHKHEDEK1",
-      "L-KUSHCHKHEDEK1YN"
+      "L-KUSHCHKHEDEK1YN",
+      "L-WIKT-KBD-29196"
     ],
     "productivity": {
       "totalLexemes": 38,
@@ -33926,7 +33929,8 @@
       "L-UEZDYGHEK-E",
       "L-UEZDYGHEKU",
       "L-UEZDYGHESHCH-EZH",
-      "L-SHEKHUUEZDYGALE"
+      "L-SHEKHUUEZDYGALE",
+      "L-TERMODYSHCHEUEZDYGE"
     ],
     "productivity": {
       "totalLexemes": 6,
@@ -62691,7 +62695,9 @@
       "L-WIKT-KBD-34506",
       "L-XUSHCH-EUK-YTYHYZHYN",
       "L-ZESHCHYUK-YTEN",
-      "L-ZYGHEUK-YTEXYN"
+      "L-ZYGHEUK-YTEXYN",
+      "L-MUK1YTE",
+      "L-UZYSHYUK1YTEN"
     ],
     "notes": "AHLAKSIZLIK ailesi (укӀыт).",
     "productivity": {
@@ -99775,7 +99781,8 @@
       "L-WIKT-KBD-37213",
       "L-WIKT-KBD-37404",
       "L-WIKT-KBD-28627",
-      "L-WIKT-KBD-30981"
+      "L-WIKT-KBD-30981",
+      "L-UAP1YT1YN"
     ],
     "productivity": {
       "lexemeCount": 1,
@@ -177715,5 +177722,46 @@
     ],
     "rootForm": "фэдж",
     "rootId": "R-FEDZH"
+  },
+  {
+    "id": "WF-R-TS1YKHUN",
+    "_source": "notebooklm-curation-2026",
+    "lexemeIds": [
+      "L-PTS1YKHUN",
+      "L-UKATS1YKHUN"
+    ],
+    "productivity": {
+      "totalLexemes": 2,
+      "corpusFrequency": 0
+    },
+    "rootIds": [
+      "R-TS1YKHUN"
+    ],
+    "conceptIds": [
+      "TO_BE_KNOWN",
+      "TO_RECOGNISE"
+    ],
+    "rootForm": "цӀыху",
+    "rootId": "R-TS1YKHUN"
+  },
+  {
+    "id": "WF-R-GHYRGH",
+    "_source": "notebooklm-curation-2026",
+    "lexemeIds": [
+      "L-APAZHEV-P1-012",
+      "L-APAZHEV-P1-013"
+    ],
+    "productivity": {
+      "totalLexemes": 2,
+      "corpusFrequency": 0
+    },
+    "rootIds": [
+      "R-GHYRGH"
+    ],
+    "conceptIds": [
+      "SOUND"
+    ],
+    "rootForm": "гъыр",
+    "rootId": "R-GHYRGH"
   }
 ]
