@@ -2803,7 +2803,8 @@
       "L-KHEKHYGUE-37909",
       "L-APAZHEV-YON-001",
       "L-ZEBGEDEK1A",
-      "L-KHEKHYGUE-38011"
+      "L-KHEKHYGUE-38011",
+      "L-WIKT-KBD-34863"
     ],
     "productivity": {
       "totalLexemes": 107,
@@ -9736,7 +9737,8 @@
       "L-WIKT-KBD-34526",
       "L-WIKT-KBD-35165",
       "L-SHESHENYGU",
-      "L-WIKT-KBD-28814"
+      "L-WIKT-KBD-28814",
+      "L-WIKT-KBD-34852"
     ],
     "productivity": {
       "totalLexemes": 654,
@@ -10178,7 +10180,10 @@
       "L-APAZHEV-G12-23",
       "L-APAZHEV-G12-25",
       "L-HAKUNOV-PLANT-213",
-      "L-WIKT-KBD-30640"
+      "L-WIKT-KBD-30640",
+      "L-ZYGEKHEK1EUPSYN",
+      "L-KHEK1EUPSYGE",
+      "L-KHEK1E1UPSYN"
     ],
     "productivity": {
       "totalLexemes": 301,
@@ -22092,7 +22097,8 @@
       "L-PESHCH1NAT1E",
       "L-KHEKHYGUE-37669",
       "L-PESHCH1RU",
-      "L-KYPESHYT"
+      "L-KYPESHYT",
+      "L-WIKT-KBD-29454"
     ],
     "productivity": {
       "totalLexemes": 607,
@@ -60897,7 +60903,8 @@
       "L-WIKT-KBD-28944",
       "L-ABAZE-P7-008",
       "L-WIKT-KBD-35843",
-      "L-EDZHAK1UESHCHKHUE"
+      "L-EDZHAK1UESHCHKHUE",
+      "L-WIKT-KBD-32441"
     ],
     "notes": "изучить что-л ailesi (дж).",
     "productivity": {
@@ -62635,7 +62642,9 @@
       "L-ZHEDEPLHYHYN",
       "L-K1ELYPL",
       "L-KHEPLYKHYZHYN",
-      "L-PLAK1UEPSHCH"
+      "L-PLAK1UEPSHCH",
+      "L-UZYK1UETSYRYPL",
+      "L-ZELI1E-ZELIPLE"
     ],
     "notes": "Bakmak ailesi (плъ).",
     "productivity": {
@@ -65611,7 +65620,8 @@
       "L-WIKT-KBD-37269",
       "L-XEPSEN",
       "L-PEPS",
-      "L-LERYPSYLE"
+      "L-LERYPSYLE",
+      "L-MYSHKHUPS"
     ],
     "notes": "ışıldamak ailesi (пс).",
     "productivity": {
@@ -177906,5 +177916,25 @@
     ],
     "rootForm": "къупэщыпэ",
     "rootId": "R-QUPESHCHYP"
+  },
+  {
+    "id": "WF-R-XYZH",
+    "_source": "notebooklm-curation-2026",
+    "lexemeIds": [
+      "L-WIKT-KBD-32637",
+      "L-WIKT-KBD-32636"
+    ],
+    "productivity": {
+      "totalLexemes": 2,
+      "corpusFrequency": 0
+    },
+    "rootIds": [
+      "R-XYZH"
+    ],
+    "conceptIds": [
+      "WITHER_OVERIPE"
+    ],
+    "rootForm": "хыжь",
+    "rootId": "R-XYZH"
   }
 ]
