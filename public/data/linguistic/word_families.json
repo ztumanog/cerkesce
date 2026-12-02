@@ -633,8 +633,6 @@
       "L-KBD-00960",
       "L-KBD-00998",
       "L-KBD-00999",
-      "L-KBD-01083",
-      "L-KBD-01084",
       "L-KBD-01085",
       "L-KBD-01086",
       "L-KBD-01087",
@@ -709,7 +707,6 @@
       "L-KBD-04673",
       "L-KBD-04674",
       "L-KBD-04678",
-      "L-KBD-04679",
       "L-KBD-04683",
       "L-KBD-04704",
       "L-KBD-04726",
@@ -14023,7 +14020,6 @@
       "L-APAZHEV-G14-12",
       "L-APAZHEV-G14-15",
       "L-APAZHEV-G14-16",
-      "L-APAZHEV-XAB-01",
       "L-APAZHEV-XAB-11",
       "L-APAZHEV-XAB-17",
       "L-APAZHEV-XAB-38",
@@ -16977,7 +16973,6 @@
       "L-WIKT-KBD-30505",
       "L-WIKT-KBD-30508",
       "L-WIKT-KBD-30601",
-      "L-WIKT-KBD-30602",
       "L-WIKT-KBD-30603",
       "L-WIKT-KBD-30733",
       "L-WIKT-KBD-30761",
@@ -25983,7 +25978,6 @@
       "L-EXTRA-00010",
       "L-KBD-05193",
       "L-KBD-05194",
-      "L-KBD-05195",
       "L-KBD-05199",
       "L-KBD-05200",
       "L-KBD-05203",
@@ -26496,7 +26490,6 @@
       "L-WIKT-KBD-33159",
       "L-WIKT-KBD-33160",
       "L-WIKT-KBD-33282",
-      "L-WIKT-KBD-33333",
       "L-WIKT-KBD-33350",
       "L-WIKT-KBD-33351",
       "L-WIKT-KBD-33354",
@@ -33880,7 +33873,14 @@
       "L-ZI-UETYHYN",
       "L-WIKT-KBD-34875",
       "L-YA1UETEZH",
-      "L-WIKT-KBD-33267"
+      "L-WIKT-KBD-33267",
+      "L-UETEZH",
+      "L-KBD-01084",
+      "L-KBD-04241",
+      "L-KBD-02383",
+      "L-KBD-02384",
+      "L-WIKT-KBD-33333",
+      "L-WIKT-KBD-30602"
     ],
     "productivity": {
       "lemmaCount": 9,
@@ -35030,7 +35030,6 @@
     "lexemeIds": [
       "L-YEDZHEN",
       "L-1UEGHUE",
-      "L-1UE",
       "L-YEDZHE",
       "L-TXAK1UE",
       "L-USAK1UE",
@@ -35064,7 +35063,6 @@
       "L-EGHEZYGHEK-E",
       "L-EGHEZYP-E",
       "L-EGHEZASHCH-E",
-      "L-UETEZH",
       "L-EGHE-UN",
       "L-VERIFIED-00115",
       "L-VERIFIED-00960",
@@ -36672,8 +36670,6 @@
       "L-KBD-02368",
       "L-KBD-02371",
       "L-KBD-02374",
-      "L-KBD-02383",
-      "L-KBD-02384",
       "L-KBD-02386",
       "L-KBD-02388",
       "L-KBD-02391",
@@ -39320,7 +39316,6 @@
       "L-GUEXUN",
       "L-GUESHEN",
       "L-GUASHCH-ERYPSEU",
-      "L-MYNA-UE",
       "L-NYBELYTS",
       "L-SHCHTE-ESHCHTABLAGHE",
       "L-MYMAZENSHE",
@@ -44078,7 +44073,6 @@
     "conceptId": "ACTION",
     "description": "къэ- öneki",
     "lexemeIds": [
-      "L-KBD-03124",
       "L-KBD-03126",
       "L-KBD-03127",
       "L-KBD-03129",
@@ -44170,8 +44164,6 @@
       "L-KBD-04235",
       "L-KBD-04236",
       "L-KBD-04239",
-      "L-KBD-04240",
-      "L-KBD-04241",
       "L-KBD-04242",
       "L-KBD-04244",
       "L-KBD-04245",
@@ -45318,7 +45310,6 @@
       "L-KBD-00101",
       "L-KBD-01500",
       "L-KEYDE-UN",
-      "L-NA-UE-KBD",
       "L-NA-UEU",
       "L-UDANE-2",
       "L-UK-EY-SHCH-YK-EY",
@@ -45389,7 +45380,10 @@
       "L-ZEGURAGE1UEN",
       "L-UAGE1URYSHCH1EN",
       "L-ZYGE1URYSHCH1EZHYP1E",
-      "L-ZYGURYGA1UE"
+      "L-ZYGURYGA1UE",
+      "L-1UEPSHYN",
+      "L-WIKT-KBD-33117",
+      "L-1UE"
     ],
     "conceptIds": [
       "ALET",
@@ -51380,7 +51374,9 @@
       "L-ZETENEN",
       "L-ZIGHENEN",
       "L-APAZHEV-P1-068",
-      "L-NAKHUU"
+      "L-NAKHUU",
+      "L-NA-UE-KBD",
+      "L-MYNA-UE"
     ],
     "notes": "KİLİTLENMEK ailesi (н).",
     "productivity": {
@@ -52291,7 +52287,8 @@
       "L-APAZHEV-G14-10",
       "L-KYPYGETK1UN",
       "L-WIKT-KBD-30985",
-      "L-TK1UEPSYLE"
+      "L-TK1UEPSYLE",
+      "L-T1K1UEPS"
     ],
     "notes": "DAMLAMAK ailesi (ткӀу).",
     "productivity": {
@@ -65927,7 +65924,13 @@
       "L-ZI-UENT-YHYN",
       "L-ZY-UENT-EN",
       "L-APAZHEV-P4-018",
-      "L-APAZHEV-XAB-04"
+      "L-APAZHEV-XAB-04",
+      "L-KBD-01083",
+      "L-KBD-03124",
+      "L-KBD-04240",
+      "L-KBD-04679",
+      "L-KBD-05195",
+      "L-APAZHEV-XAB-01"
     ],
     "notes": "VIDALAMAK ailesi (ӀуэнтӀ).",
     "productivity": {
