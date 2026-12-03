@@ -25506,7 +25506,9 @@
         "L-KYPSHCHYGUGYN",
         "L-XUPYSHCH-YHYN",
         "L-SHCHYNEZH",
-        "L-ESHCHESHCH-ANE"
+        "L-ESHCHESHCH-ANE",
+        "L-SHCHYSHCH-AGHENSHAGHE",
+        "L-SHCHYUENYGHENSHE"
       ],
       "conceptIds": [
         "ABOUT",
@@ -26232,7 +26234,9 @@
       "L-KYPSHCHYGUGYN",
       "L-XUPYSHCH-YHYN",
       "L-SHCHYNEZH",
-      "L-ESHCHESHCH-ANE"
+      "L-ESHCHESHCH-ANE",
+      "L-SHCHYSHCH-AGHENSHAGHE",
+      "L-SHCHYUENYGHENSHE"
     ]
   },
   {
@@ -56377,7 +56381,9 @@
       "L-UXA",
       "L-ZE1UKHA",
       "L-ZELHY-UXAK-UE",
-      "L-PXYXA"
+      "L-PXYXA",
+      "L-ZEXEXYNYGHE",
+      "L-KEIXYNYGHE"
     ],
     "productivity": {
       "lexemeCount": 51,
@@ -56437,7 +56443,9 @@
         "L-AUTO-01138",
         "L-AUTO-01139",
         "L-AUTO-01144",
-        "L-PXYXA"
+        "L-PXYXA",
+        "L-ZEXEXYNYGHE",
+        "L-KEIXYNYGHE"
       ]
     }
   },
@@ -62734,7 +62742,8 @@
       "L-KYKHEMYK1YZHYF",
       "L-UGHEK-YZHYN",
       "L-UZGEUK1YTE",
-      "L-YA1ESHCH1EK1YN"
+      "L-YA1ESHCH1EK1YN",
+      "L-K-AGHEPSHAGHE"
     ],
     "productivity": {
       "lexemeCount": 114,
@@ -62853,7 +62862,8 @@
         "L-KYKHEMYK1YZHYF",
         "L-UGHEK-YZHYN",
         "L-UZGEUK1YTE",
-        "L-YA1ESHCH1EK1YN"
+        "L-YA1ESHCH1EK1YN",
+        "L-K-AGHEPSHAGHE"
       ]
     }
   },
@@ -166637,6 +166647,75 @@
     },
     "lexemeIds": [
       "L-ZEPYRYLHYN"
+    ]
+  },
+  {
+    "id": "R-KHELH",
+    "form": "хъэлъ",
+    "ipa": "χɐɬ",
+    "primaryMeaning": "yük, ağırlık, kitle",
+    "secondaryMeanings": [
+      "груз, масса",
+      "load, weight, mass"
+    ],
+    "semanticDomains": [
+      "Fizik",
+      "Ölçü"
+    ],
+    "dialectVariants": {
+      "ady": "хъэлъ",
+      "kbd": "хъэлъ"
+    },
+    "productivity": {
+      "lemmaCount": 2,
+      "corpusFrequency": 0,
+      "compoundCount": 0
+    },
+    "notes": "Yük/ağırlık/kitle kökü (L-KHELHAGHE ve L-AUTO-01630 birleştirildi).",
+    "_source": "notebooklm-curation-2026",
+    "wordFamily": {
+      "id": "WF-KHELH",
+      "lexemeIds": [
+        "L-KHELHAGHE",
+        "L-AUTO-01630"
+      ]
+    },
+    "lexemeIds": [
+      "L-KHELHAGHE",
+      "L-AUTO-01630"
+    ]
+  },
+  {
+    "id": "R-TKHUEY",
+    "form": "тхъуэягъэ",
+    "ipa": "tχʷɐjaʁɐ",
+    "primaryMeaning": "küf, küflenme",
+    "secondaryMeanings": [
+      "плесень",
+      "mold, mustiness"
+    ],
+    "semanticDomains": [
+      "Doğa",
+      "Beslenme"
+    ],
+    "dialectVariants": {
+      "kbd": "тхъуэягъэ"
+    },
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0,
+      "compoundCount": 0
+    },
+    "notes": "Küflenme/küf kökü (tereyağı anlamındaki R-TKHU'dan ayrı).",
+    "_source": "notebooklm-curation-2026",
+    "wordFamily": {
+      "id": "WF-TKHUEY",
+      "lexemeIds": [
+        "L-TKHUEYAGHE"
+      ]
+    },
+    "lexemeIds": [
+      "L-TKHUEYAGHE"
     ]
   }
 ]

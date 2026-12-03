@@ -52051,15 +52051,18 @@
   {
     "id": "WF-KHELH",
     "kind": "root-family",
-    "rootIds": [],
-    "rootCount": 0,
-    "lexemeCount": 1,
+    "rootIds": [
+      "R-KHELH"
+    ],
+    "rootCount": 1,
+    "lexemeCount": 2,
     "corpusFrequency": 0,
     "dialects": {
       "KBD": 1
     },
     "lexemeIds": [
-      "L-KHELHAGHE"
+      "L-KHELHAGHE",
+      "L-AUTO-01630"
     ]
   },
   {
@@ -52067,14 +52070,12 @@
     "kind": "root-family",
     "rootIds": [],
     "rootCount": 0,
-    "lexemeCount": 1,
+    "lexemeCount": 0,
     "corpusFrequency": 0,
     "dialects": {
       "COMMON": 1
     },
-    "lexemeIds": [
-      "L-AUTO-01630"
-    ]
+    "lexemeIds": []
   },
   {
     "id": "WF-KHEMUT",
@@ -121289,8 +121290,10 @@
   {
     "id": "WF-TKHUEY",
     "kind": "root-family",
-    "rootIds": [],
-    "rootCount": 0,
+    "rootIds": [
+      "R-TKHUEY"
+    ],
+    "rootCount": 1,
     "lexemeCount": 1,
     "corpusFrequency": 0,
     "dialects": {

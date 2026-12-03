@@ -156827,7 +156827,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "тхъуэягъэ",
-    "rootId": null
+    "rootId": "R-TKHUEY",
+    "rootIds": [
+      "R-TKHUEY"
+    ]
   },
   {
     "id": "WF-TKHYTX",
@@ -162481,15 +162484,19 @@
     "notes": "karisik govde ailesi",
     "_source": "mixed-batch-2026-safe",
     "lexemeIds": [
-      "L-KHELHAGHE"
+      "L-KHELHAGHE",
+      "L-AUTO-01630"
     ],
     "productivity": {
-      "lemmaCount": 1,
-      "totalLexemes": 1,
+      "lemmaCount": 2,
+      "totalLexemes": 2,
       "corpusFrequency": 0
     },
-    "rootForm": "хъэлъагъэ",
-    "rootId": null
+    "rootForm": "хъэлъ",
+    "rootId": "R-KHELH",
+    "rootIds": [
+      "R-KHELH"
+    ]
   },
   {
     "id": "WF-KHENTSEGU",
@@ -169237,9 +169244,7 @@
     "morphemeIds": [],
     "notes": "auto govde ailesi - formdan uretildi",
     "_source": "auto-batch-2026-safe",
-    "lexemeIds": [
-      "L-AUTO-01630"
-    ],
+    "lexemeIds": [],
     "productivity": {
       "lemmaCount": 1,
       "totalLexemes": 1,
