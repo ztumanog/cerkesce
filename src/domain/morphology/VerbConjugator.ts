@@ -1,8 +1,8 @@
 /**
- * VerbConjugator - Kural tabanli fiil cekimi
- * MORPH-RULE-001: блэгъэжын + лъэӀуэн tablolarindan cikarildi
- * Fiil = YON + SAHIS + OLUMSUZLUK + GOVDE + ZAMAN
- * GOVDE zaten kok ile biter, son ekler kok harfini tekrarlamaz
+ * VerbConjugator v2 - Tam slot tabanli fiil cekimi
+ * MORPH-RULE-002: Wikipedia Circassian morphology slot template -12..+7
+ * Fiil = [-12..-1] + [0 ROOT] + [+1..+7]
+ * Ornek: къэмыкӀуэжыфынутэмэ = къэ- + мы- + кӀуэ + -ж + -ф + -ну + -тэ + -мэ
  */
 export interface VerbSpec {
   infinitive: string;
@@ -32,6 +32,7 @@ export interface ConjugationTable {
   interrogative: Record<string, Record<Person, string>>;
   conditional: Record<string, Record<Person, string>>;
 }
+// ---- v1: iki fiilden cikan kural (geriye uyumlu) ----
 export function generateConjugation(spec: VerbSpec): ConjugationTable {
   const dir = spec.directional || '';
   const caus = spec.causative || '';
@@ -46,7 +47,6 @@ export function generateConjugation(spec: VerbSpec): ConjugationTable {
     if (neg && p === 'абы') return dir + 'и' + negStr + govde;
     if (neg && p === 'сэ') return dir + m + negStr + govde;
     if (!neg && p === 'абыхэм' && dir) return dir.slice(0, -1) + 'а' + govde;
-    // 3sg: блэ + и = бли (yon unlusü düser)
     if (!neg && p === 'абы' && dir) return dir.slice(0, -1) + 'и' + govde;
     return dir + m + govde;
   };
@@ -55,7 +55,6 @@ export function generateConjugation(spec: VerbSpec): ConjugationTable {
     for (const p of PERSONS) out[p] = fn(p);
     return out;
   };
-  // Perfekt govdesi: GOVDE + а (ы/э -> а), ж silinmez
   const pastStem = (p: Person, neg = false): string => stemFor(p, neg) + 'а';
   return {
     infinitive,
@@ -112,4 +111,68 @@ export const BLEGHEZHYN_SPEC: VerbSpec = {
 export const LHEUEN_SPEC: VerbSpec = {
   infinitive: 'лъэӀуэн', directional: 'лъэ', causative: '', root: 'Ӏу', thematic: 'э',
   meaningTr: 'istemek, dilemek',
+};
+// ---- v2: tam slot sablonu -12..+7 ----
+export const SLOT_ORDER = [-12, -11, -10, -9, -8, -7, -6, -5, -4, -3, -2, -1, 0, 1, 2, 3, 4, 5, 6, 7];
+export type SlotMap = Partial<Record<number, string>>;
+export interface VerbSpecV2 {
+  infinitive: string;
+  slots: SlotMap; // 0 = kok, digerleri ekler. Or: { '-11': 'къэ-', '-2': 'мы-', '0': 'кӀуэ', '1': '-ж' }
+  meaningTr?: string;
+  dialect?: 'KBD' | 'ADY';
+}
+// Slotlari sirali birlestir: -12..+7, bos slot atlanir, '-' temizlenir
+export function buildFromSlots(slots: SlotMap): string {
+  const VOWELS = ['а', 'э', 'ы', 'и', 'о', 'у', 'ө', 'е'];
+  let out = '';
+  for (const s of SLOT_ORDER) {
+    const v = slots[s];
+    if (!v) continue;
+    let clean = v.replace(/^-/, '').replace(/-$/, '');
+    if (out && clean) {
+      const last = out[out.length - 1];
+      const first = clean[0];
+      const lastIsVowel = VOWELS.includes(last);
+      const firstIsVowel = VOWELS.includes(first);
+      if (!lastIsVowel && !firstIsVowel) out += 'ы';
+    }
+    out += clean;
+  }
+  return out;
+}
+// ADY <-> KBD cevirisi icin src/lib/dialectConverter.ts kullanilir, burada tekrar tanimlanmaz
+// Tek kaynak: src/lib/dialectConverter.ts - burada sadece yonlendirme
+// Not: lehce cevirisi burada yapilmaz, cagiran yer src/lib/dialectConverter.ts kullanir
+// v2: bir kok + slot setinden zaman/kip uretimi
+// +3 tense + +7 mood degisir, on ekler sabit kalir
+export function generateConjugationV2(spec: VerbSpecV2): Record<string, string> {
+  const base = { ...spec.slots };
+  const prefixPart = buildFromSlots({ ...base, 0: '', 1: '', 2: '', 3: '', 4: '', 5: '', 6: '', 7: '' });
+  const root = base[0] || '';
+  const rep = base[1] || '';
+  const pot = base[2] || '';
+  const rootPerfect = root.replace(/[эы]$/, 'а');
+  const mk = (tense: string, mood: string, usePerfectRoot = false): string => {
+    const r = usePerfectRoot ? rootPerfect : root;
+    if (tense === '' && mood.startsWith('м')) return prefixPart + r + rep + pot + mood;
+    return prefixPart + r + rep + pot + tense + mood;
+  };
+  return {
+    infinitive: prefixPart + root + rep + pot + 'н',
+    present: mk('', 'р'),
+    perfect: mk('', 'щ', true),
+    imperfect: mk('э', 'рт'),
+    future_indefinite: mk('э', 'нщ'),
+    future_definite: mk('э', 'нущ'),
+    conditional: mk('', 'мэ'),
+    concessive: mk('', 'ми'),
+    interrogative: mk('', 'а'),
+    negative_present: mk('э', 'ркъым'),
+  };
+}
+// Makaledeki zincir testi
+export const CHAIN_TEST: VerbSpecV2 = {
+  infinitive: 'къэмыкӀуэжыфынутэмэ',
+  slots: { '-11': 'къэ-', '-2': 'мы-', '0': 'кӀуэ', '1': 'ж', '2': 'ф', '3': 'ну', '4': 'тэ', '7': 'мэ' },
+  meaningTr: 'eger geri donememis olsaydi',
 };
