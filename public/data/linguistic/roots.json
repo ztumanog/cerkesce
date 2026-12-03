@@ -19133,7 +19133,6 @@
         "L-ZYKEIXYN",
         "L-ZEPXYN",
         "L-ZETETKHYN",
-        "L-XYV",
         "L-SHXYDEREY",
         "L-ZEXYHEN",
         "L-KEETEKEOXYN",
@@ -19747,7 +19746,6 @@
       "L-ZYKEIXYN",
       "L-ZEPXYN",
       "L-ZETETKHYN",
-      "L-XYV",
       "L-SHXYDEREY",
       "L-ZEXYHEN",
       "L-KEETEKEOXYN",
@@ -101352,7 +101350,8 @@
       "L-ZHEMBYDZGHEGHU",
       "L-WIKT-KBD-30172",
       "L-AUTO-00022",
-      "L-KHEKHYGUE-37934"
+      "L-KHEKHYGUE-37934",
+      "L-ZEBYDZESHEGHU"
     ],
     "productivity": {
       "lexemeCount": 2,
@@ -101367,7 +101366,8 @@
         "L-BYDZYPE",
         "L-AUTO-00022",
         "L-WIKT-KBD-30172",
-        "L-KHEKHYGUE-37934"
+        "L-KHEKHYGUE-37934",
+        "L-ZEBYDZESHEGHU"
       ]
     }
   },
@@ -105372,7 +105372,8 @@
       "L-DAKHEDYDE",
       "L-GHEDEXALH",
       "L-DAXAP-E",
-      "L-XUUMYGHEDEXEN"
+      "L-XUUMYGHEDEXEN",
+      "L-DAXEK-EY"
     ],
     "productivity": {
       "lexemeCount": 3,
@@ -105391,7 +105392,8 @@
         "L-DAKHEDYDE",
         "L-GHEDEXALH",
         "L-DAXAP-E",
-        "L-XUUMYGHEDEXEN"
+        "L-XUUMYGHEDEXEN",
+        "L-DAXEK-EY"
       ]
     }
   },
@@ -115396,7 +115398,8 @@
       "L-WIKT-KBD-35668",
       "L-ZEPYUFU",
       "L-ZESHCH-EUFA",
-      "L-APAZHEV-YON-006"
+      "L-APAZHEV-YON-006",
+      "L-UUFEN"
     ],
     "productivity": {
       "lexemeCount": 5,
@@ -115421,7 +115424,8 @@
         "L-WIKT-KBD-35668",
         "L-ZEPYUFU",
         "L-ZESHCH-EUFA",
-        "L-APAZHEV-YON-006"
+        "L-APAZHEV-YON-006",
+        "L-UUFEN"
       ]
     }
   },
@@ -119848,7 +119852,8 @@
       "L-AUTO-01379",
       "L-AUTO-01463",
       "L-WIKT-KBD-31813",
-      "L-IK1UN"
+      "L-IK1UN",
+      "L-GHEIK-ENYGHE"
     ],
     "productivity": {
       "lexemeCount": 1,
@@ -119866,7 +119871,8 @@
         "L-AUTO-01463",
         "L-WIKT-KBD-31809",
         "L-WIKT-KBD-31813",
-        "L-IK1UN"
+        "L-IK1UN",
+        "L-GHEIK-ENYGHE"
       ]
     }
   },
@@ -141709,7 +141715,10 @@
       "PLANT"
     ],
     "lexemeIds": [
-      "L-XYVBANE"
+      "L-XYVBANE",
+      "L-XYVYBZ",
+      "L-XYVYSHE",
+      "L-XYV"
     ],
     "productivity": {
       "lexemeCount": 1,
@@ -152012,7 +152021,8 @@
       "lexemeIds": [
         "L-WIKT-KBD-29446",
         "L-WIKT-KBD-34851",
-        "L-MYARAZYNYGHE"
+        "L-MYARAZYNYGHE",
+        "L-ARAZYNYGHE"
       ]
     },
     "lexemeIds": [
@@ -152025,7 +152035,8 @@
       "L-WIKT-KBD-32625",
       "L-WIKT-KBD-29446",
       "L-WIKT-KBD-34851",
-      "L-MYARAZYNYGHE"
+      "L-MYARAZYNYGHE",
+      "L-ARAZYNYGHE"
     ]
   },
   {
@@ -153739,7 +153750,8 @@
     "wordFamily": {
       "id": "WF-GHWEM",
       "lexemeIds": [
-        "L-KEGUMYN"
+        "L-KEGUMYN",
+        "L-GHUMY-UE"
       ]
     },
     "lexemeIds": [
@@ -153748,7 +153760,8 @@
       "L-EGHUMLHEGHUM",
       "L-SHCHHEGHUM",
       "L-PKHEGUM",
-      "L-KEGUMYN"
+      "L-KEGUMYN",
+      "L-GHUMY-UE"
     ]
   },
   {
@@ -165948,6 +165961,682 @@
     },
     "lexemeIds": [
       "L-GHAKHE"
+    ]
+  },
+  {
+    "id": "R-GHEKHAX",
+    "form": "гъэхъахуэ",
+    "ipa": "ʁɐχaxwɐ",
+    "primaryMeaning": "puan, sayı",
+    "secondaryMeanings": [
+      "очко, балл",
+      "point, score"
+    ],
+    "semanticDomains": [
+      "Matematik",
+      "Ölçü"
+    ],
+    "dialectVariants": {
+      "ady": "гъэхъахуэ",
+      "kbd": "гъэхъахуэ"
+    },
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0,
+      "compoundCount": 0
+    },
+    "notes": "Sayı/puan gövdesi.",
+    "_source": "notebooklm-curation-2026",
+    "wordFamily": {
+      "id": "WF-GHEKHAX",
+      "lexemeIds": [
+        "L-GHEKHAXUE"
+      ]
+    },
+    "lexemeIds": [
+      "L-GHEKHAXUE"
+    ]
+  },
+  {
+    "id": "R-GHURYZHEK1A",
+    "form": "гъурыжьэкӀанэ",
+    "ipa": "ʁʷrǝʑɐkʼanɐ",
+    "primaryMeaning": "tuğla",
+    "secondaryMeanings": [
+      "кирпич",
+      "brick"
+    ],
+    "semanticDomains": [
+      "Mimari",
+      "Zanaat"
+    ],
+    "dialectVariants": {
+      "ady": "гъурыжьэкІанэ",
+      "kbd": "гъурыжьэкІанэ"
+    },
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0,
+      "compoundCount": 0
+    },
+    "notes": "Kuru ocak parçası / tuğla (гъур + жьэ + кӀанэ).",
+    "_source": "notebooklm-curation-2026",
+    "wordFamily": {
+      "id": "WF-GHURYZHEK1A",
+      "lexemeIds": [
+        "L-GHURYZHEK1ANE"
+      ]
+    },
+    "lexemeIds": [
+      "L-GHURYZHEK1ANE"
+    ]
+  },
+  {
+    "id": "R-KHARYZH",
+    "form": "хъарыжьэ",
+    "ipa": "χarǝʑɐ",
+    "primaryMeaning": "ızgara",
+    "secondaryMeanings": [
+      "решётка для жарки",
+      "grill"
+    ],
+    "semanticDomains": [
+      "Mutfak",
+      "Eşya"
+    ],
+    "dialectVariants": {
+      "ady": "хъарыжьэ",
+      "kbd": "хъарыжьэ"
+    },
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0,
+      "compoundCount": 0
+    },
+    "notes": "Tel/ağ ocak ızgarası (хъар + жьэ).",
+    "_source": "notebooklm-curation-2026",
+    "wordFamily": {
+      "id": "WF-KHARYZH",
+      "lexemeIds": [
+        "L-KHARYZHE"
+      ]
+    },
+    "lexemeIds": [
+      "L-KHARYZHE"
+    ]
+  },
+  {
+    "id": "R-LHXABZHE",
+    "form": "лъхабжьэуэ",
+    "ipa": "ɬxabʑɐwɐ",
+    "primaryMeaning": "ana, temel, başlıca",
+    "secondaryMeanings": [
+      "основной, фундаментальный",
+      "foundational, main"
+    ],
+    "semanticDomains": [
+      "Sıfat",
+      "Soyut"
+    ],
+    "dialectVariants": {
+      "ady": "лъхабжьэуэ",
+      "kbd": "лъхабжьэуэ"
+    },
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0,
+      "compoundCount": 0
+    },
+    "notes": "Temel/ana niteleme kökü (Adıgece).",
+    "_source": "notebooklm-curation-2026",
+    "wordFamily": {
+      "id": "WF-LHXABZHE",
+      "lexemeIds": [
+        "L-LHXABZHEUE"
+      ]
+    },
+    "lexemeIds": [
+      "L-LHXABZHEUE"
+    ]
+  },
+  {
+    "id": "R-KHUPKHAPSHCH1",
+    "form": "хъупхъапщӀэ",
+    "ipa": "χʷpχapɕʼɐ",
+    "primaryMeaning": "prim, ödül",
+    "secondaryMeanings": [
+      "премия",
+      "bonus, premium"
+    ],
+    "semanticDomains": [
+      "Toplum",
+      "Ekonomi"
+    ],
+    "dialectVariants": {
+      "ady": "хъупхъапшъІэ",
+      "kbd": "хъупхъапщІэ"
+    },
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0,
+      "compoundCount": 0
+    },
+    "notes": "Layık ödül/prim (хъупхъэ + пщӀэ).",
+    "_source": "notebooklm-curation-2026",
+    "wordFamily": {
+      "id": "WF-KHUPKHAPSHCH1",
+      "lexemeIds": [
+        "L-KHUPKHAPSHCH1E"
+      ]
+    },
+    "lexemeIds": [
+      "L-KHUPKHAPSHCH1E"
+    ]
+  },
+  {
+    "id": "R-KHURYSHCH1",
+    "form": "хъурыщӀэ",
+    "ipa": "χʷrǝɕʼɐ",
+    "primaryMeaning": "akçe, madeni para",
+    "secondaryMeanings": [
+      "деньги, монета",
+      "coin, money"
+    ],
+    "semanticDomains": [
+      "Ekonomi",
+      "Tarih"
+    ],
+    "dialectVariants": {
+      "ady": "хъурышъІэ",
+      "kbd": "хъурыщІэ"
+    },
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0,
+      "compoundCount": 0
+    },
+    "notes": "Madeni para / akçe (хъур + щӀэ).",
+    "_source": "notebooklm-curation-2026",
+    "wordFamily": {
+      "id": "WF-KHURYSHCH1",
+      "lexemeIds": [
+        "L-KHURYSHCH1E"
+      ]
+    },
+    "lexemeIds": [
+      "L-KHURYSHCH1E"
+    ]
+  },
+  {
+    "id": "R-SHEZHY",
+    "form": "шэжыгъэ",
+    "ipa": "ʃɐʒǝʁɐ",
+    "primaryMeaning": "polen, çiçek tozu",
+    "secondaryMeanings": [
+      "пыльца",
+      "pollen"
+    ],
+    "semanticDomains": [
+      "Bitkiler",
+      "Doğa"
+    ],
+    "dialectVariants": {
+      "ady": "шэжыгъэ",
+      "kbd": "шэжыгъэ"
+    },
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0,
+      "compoundCount": 0
+    },
+    "notes": "Çiçek tozu / polen.",
+    "_source": "notebooklm-curation-2026",
+    "wordFamily": {
+      "id": "WF-SHEZHY",
+      "lexemeIds": [
+        "L-SHEZHYGHE"
+      ]
+    },
+    "lexemeIds": [
+      "L-SHEZHYGHE"
+    ]
+  },
+  {
+    "id": "R-K-EKUAK",
+    "form": "кӀэкуакуэ",
+    "ipa": "kʼɐkʷakʷɐ",
+    "primaryMeaning": "şiddetli titreme, ürperti",
+    "secondaryMeanings": [
+      "сильная дрожь",
+      "violent shiver"
+    ],
+    "semanticDomains": [
+      "Sağlık",
+      "Duygu"
+    ],
+    "dialectVariants": {
+      "ady": "кӀэкуакуэ",
+      "kbd": "кӀэкуакуэ"
+    },
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0,
+      "compoundCount": 0
+    },
+    "notes": "Ürperme, şiddetli titreme.",
+    "_source": "notebooklm-curation-2026",
+    "wordFamily": {
+      "id": "WF-K_EKUAK",
+      "lexemeIds": [
+        "L-K-EKUAKUE"
+      ]
+    },
+    "lexemeIds": [
+      "L-K-EKUAKUE"
+    ]
+  },
+  {
+    "id": "R-ARKHUEZH",
+    "form": "архъуэжь",
+    "ipa": "arχʷɐʑ",
+    "primaryMeaning": "boa yılanı",
+    "secondaryMeanings": [
+      "удав",
+      "boa constrictor"
+    ],
+    "semanticDomains": [
+      "Hayvanlar"
+    ],
+    "dialectVariants": {
+      "ady": "архъожъ",
+      "kbd": "архъуэжь"
+    },
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0,
+      "compoundCount": 0
+    },
+    "notes": "Büyük yılan / boa türü.",
+    "_source": "notebooklm-curation-2026",
+    "wordFamily": {
+      "id": "WF-ARKHUEZH",
+      "lexemeIds": [
+        "L-ARKHUEZH"
+      ]
+    },
+    "lexemeIds": [
+      "L-ARKHUEZH"
+    ]
+  },
+  {
+    "id": "R-GHEZHB",
+    "form": "гъэжьбэ",
+    "ipa": "ʁɐʑbɐ",
+    "primaryMeaning": "destan, epik şarkı",
+    "secondaryMeanings": [
+      "эпос",
+      "epic song"
+    ],
+    "semanticDomains": [
+      "Edebiyat",
+      "Kültür"
+    ],
+    "dialectVariants": {
+      "ady": "гъэжъбэ",
+      "kbd": "гъэжьбэ"
+    },
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0,
+      "compoundCount": 0
+    },
+    "notes": "Epik anlatı / destan (Nart destanı terimi).",
+    "_source": "notebooklm-curation-2026",
+    "wordFamily": {
+      "id": "WF-GHEZHB",
+      "lexemeIds": [
+        "L-GHEZHBE"
+      ]
+    },
+    "lexemeIds": [
+      "L-GHEZHBE"
+    ]
+  },
+  {
+    "id": "R-KHENTSEGU",
+    "form": "хъэнцэгу",
+    "ipa": "χɐntsɐgʷ",
+    "primaryMeaning": "tümsek, tepecik; karınca yuvası",
+    "secondaryMeanings": [
+      "кочка; муравейник",
+      "mound, anthill"
+    ],
+    "semanticDomains": [
+      "Doğa",
+      "Yer"
+    ],
+    "dialectVariants": {
+      "ady": "хъэнцэгу",
+      "kbd": "хъэнцэгу"
+    },
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0,
+      "compoundCount": 0
+    },
+    "notes": "Toprak tümsek / karınca yuvası.",
+    "_source": "notebooklm-curation-2026",
+    "wordFamily": {
+      "id": "WF-KHENTSEGU",
+      "lexemeIds": [
+        "L-KHENTSEGU"
+      ]
+    },
+    "lexemeIds": [
+      "L-KHENTSEGU"
+    ]
+  },
+  {
+    "id": "R-ZEKHUAZH",
+    "form": "зэхъуажэ",
+    "ipa": "zɐχʷaʒɐ",
+    "primaryMeaning": "kur, takas, değişim",
+    "secondaryMeanings": [
+      "обмен",
+      "exchange"
+    ],
+    "semanticDomains": [
+      "Ekonomi"
+    ],
+    "dialectVariants": {
+      "ady": "зэхъуажэ",
+      "kbd": "зэхъуажэ"
+    },
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0,
+      "compoundCount": 0
+    },
+    "notes": "Değişim / takas / döviz kuru.",
+    "_source": "notebooklm-curation-2026",
+    "wordFamily": {
+      "id": "WF-ZEKHUAZH",
+      "lexemeIds": [
+        "L-ZEKHUAZHE"
+      ]
+    },
+    "lexemeIds": [
+      "L-ZEKHUAZHE"
+    ]
+  },
+  {
+    "id": "R-MYSHCH-ALH",
+    "form": "мыщӀалъэ",
+    "ipa": "mǝɕʼaɬɐ",
+    "primaryMeaning": "yüzük taşı yuvası",
+    "secondaryMeanings": [
+      "оправа камня (в кольце)",
+      "bezel, gem setting"
+    ],
+    "semanticDomains": [
+      "Zanaat",
+      "Takı"
+    ],
+    "dialectVariants": {
+      "ady": "мычӀалъэ",
+      "kbd": "мыщӀалъэ"
+    },
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0,
+      "compoundCount": 0
+    },
+    "notes": "Mücevher/yüzük taşı yerleştirme yuvası.",
+    "_source": "notebooklm-curation-2026",
+    "wordFamily": {
+      "id": "WF-MYSHCH_ALH",
+      "lexemeIds": [
+        "L-MYSHCH-ALHE"
+      ]
+    },
+    "lexemeIds": [
+      "L-MYSHCH-ALHE"
+    ]
+  },
+  {
+    "id": "R-GHEK-YREKHUEN",
+    "form": "гъэкӀырэхъуэн",
+    "ipa": "ʁɐkʼǝrɐχʷɐn",
+    "primaryMeaning": "çalkalamak, çevirmek, şakımak",
+    "secondaryMeanings": [
+      "трясти, вращать; болтать",
+      "to shake, turn"
+    ],
+    "semanticDomains": [
+      "Eylem"
+    ],
+    "dialectVariants": {
+      "ady": "гъэкӀырэхъон",
+      "kbd": "гъэкӀырэхъуэн"
+    },
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0,
+      "compoundCount": 0
+    },
+    "notes": "Sallamak/çevirmek/şakımak fiil gövdesi.",
+    "_source": "notebooklm-curation-2026",
+    "wordFamily": {
+      "id": "WF-GHEK_YREKHUEN",
+      "lexemeIds": [
+        "L-GHEK-YREKHUEN"
+      ]
+    },
+    "lexemeIds": [
+      "L-GHEK-YREKHUEN"
+    ]
+  },
+  {
+    "id": "R-GHELHKHUTYN",
+    "form": "гъэлъхъутын",
+    "ipa": "ʁɐɬχʷtǝn",
+    "primaryMeaning": "ağlatmak, gözyaşı döktürmek",
+    "secondaryMeanings": [
+      "заставлять плакать",
+      "make weep, shed tears"
+    ],
+    "semanticDomains": [
+      "Duygu",
+      "Eylem"
+    ],
+    "dialectVariants": {
+      "ady": "гъэлъхъутын",
+      "kbd": "гъэлъхъутын"
+    },
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0,
+      "compoundCount": 0
+    },
+    "notes": "Ağlatmak, yaş döktürmek.",
+    "_source": "notebooklm-curation-2026",
+    "wordFamily": {
+      "id": "WF-GHELHKHUTYN",
+      "lexemeIds": [
+        "L-GHELHKHUTYN"
+      ]
+    },
+    "lexemeIds": [
+      "L-GHELHKHUTYN"
+    ]
+  },
+  {
+    "id": "R-GHUABL",
+    "form": "гъуаблэ",
+    "ipa": "ʁʷablɐ",
+    "primaryMeaning": "taze peynir (olgunlaşmamış)",
+    "secondaryMeanings": [
+      "молодой (невыдержанный) сыр",
+      "fresh unripe cheese"
+    ],
+    "semanticDomains": [
+      "Beslenme",
+      "Mutfak"
+    ],
+    "dialectVariants": {
+      "ady": "гъуаблэ",
+      "kbd": "гъуаблэ"
+    },
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0,
+      "compoundCount": 0
+    },
+    "notes": "Henüz olgunlaşmamış taze peynir.",
+    "_source": "notebooklm-curation-2026",
+    "wordFamily": {
+      "id": "WF-GHUABL",
+      "lexemeIds": [
+        "L-GHUABLE"
+      ]
+    },
+    "lexemeIds": [
+      "L-GHUABLE"
+    ]
+  },
+  {
+    "id": "R-PSAGHE",
+    "form": "псагъэ",
+    "ipa": "psaʁɐ",
+    "primaryMeaning": "nişan, işaret",
+    "secondaryMeanings": [
+      "метка, знак",
+      "mark, sign"
+    ],
+    "semanticDomains": [
+      "Nesne",
+      "Kültür"
+    ],
+    "dialectVariants": {
+      "ady": "псагъэ",
+      "kbd": "псагъэ"
+    },
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0,
+      "compoundCount": 0
+    },
+    "notes": "İşaret, nişan.",
+    "_source": "notebooklm-curation-2026",
+    "wordFamily": {
+      "id": "WF-PSAGHE",
+      "lexemeIds": [
+        "L-PSAGHE"
+      ]
+    },
+    "lexemeIds": [
+      "L-PSAGHE"
+    ]
+  },
+  {
+    "id": "R-SHCHALH",
+    "form": "щалъэ",
+    "ipa": "ɕaɬɐ",
+    "primaryMeaning": "kova",
+    "secondaryMeanings": [
+      "ведро",
+      "bucket, pail"
+    ],
+    "semanticDomains": [
+      "Eşya",
+      "Mutfak"
+    ],
+    "dialectVariants": {
+      "ady": "шъалъэ",
+      "kbd": "щалъэ"
+    },
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0,
+      "compoundCount": 0
+    },
+    "notes": "Kemer/bakraç kovası.",
+    "_source": "notebooklm-curation-2026",
+    "wordFamily": {
+      "id": "WF-SHCHALH",
+      "lexemeIds": [
+        "L-SHCHALHE"
+      ]
+    },
+    "lexemeIds": [
+      "L-SHCHALHE"
+    ]
+  },
+  {
+    "id": "R-ZEXESHEPSEN",
+    "form": "зэхэшэпсэн",
+    "ipa": "zɐxɐʃɐpsɐn",
+    "primaryMeaning": "birleşmek, kaynaşmak",
+    "secondaryMeanings": [
+      "слиться",
+      "merge"
+    ],
+    "semanticDomains": [
+      "Eylem"
+    ],
+    "dialectVariants": {
+      "ady": "зэхэшэпсэн",
+      "kbd": "зэхэшэпсэн"
+    },
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0,
+      "compoundCount": 0
+    },
+    "notes": "Birleşmek, eriyip kaynaşmak.",
+    "_source": "notebooklm-curation-2026",
+    "wordFamily": {
+      "id": "WF-ZEXESHEPSEN",
+      "lexemeIds": [
+        "L-ZEXESHEPSEN"
+      ]
+    },
+    "lexemeIds": [
+      "L-ZEXESHEPSEN"
+    ]
+  },
+  {
+    "id": "R-ZEPYRYLHYN",
+    "form": "зэпырылъын",
+    "ipa": "zɐpǝrǝɬǝn",
+    "primaryMeaning": "üstünden atlamak, aşmak",
+    "secondaryMeanings": [
+      "перепрыгнуть, перешагнуть",
+      "jump over, step across"
+    ],
+    "semanticDomains": [
+      "Eylem",
+      "Hareket"
+    ],
+    "dialectVariants": {
+      "ady": "зэпырылъын",
+      "kbd": "зэпырылъын"
+    },
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0,
+      "compoundCount": 0
+    },
+    "notes": "Bir engelin üstünden aşmak.",
+    "_source": "notebooklm-curation-2026",
+    "wordFamily": {
+      "id": "WF-ZEPYRYLHYN",
+      "lexemeIds": [
+        "L-ZEPYRYLHYN"
+      ]
+    },
+    "lexemeIds": [
+      "L-ZEPYRYLHYN"
     ]
   }
 ]
