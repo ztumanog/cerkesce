@@ -15703,7 +15703,10 @@
         "L-WIKT-KBD-33520",
         "L-ZERAGHESHCH-ERASHCH-E",
         "L-ZERYZAGHESHCH-ERASHCH-E",
-        "L-SHCH1EKHEGUE"
+        "L-SHCH1EKHEGUE",
+        "L-SHCH1ENYPKHE",
+        "L-SHCH1ENSHCHAPKHE",
+        "L-SHCH1ENPEK1UE"
       ],
       "conceptIds": [
         "ABOUT",
@@ -16278,7 +16281,10 @@
       "L-WIKT-KBD-33520",
       "L-ZERAGHESHCH-ERASHCH-E",
       "L-ZERYZAGHESHCH-ERASHCH-E",
-      "L-SHCH1EKHEGUE"
+      "L-SHCH1EKHEGUE",
+      "L-SHCH1ENYPKHE",
+      "L-SHCH1ENSHCHAPKHE",
+      "L-SHCH1ENPEK1UE"
     ]
   },
   {
@@ -27698,7 +27704,8 @@
       "lexemeIds": [
         "L-PSHCHASHE",
         "L-PSHCHASHCHEDES",
-        "L-WIKT-KBD-30265"
+        "L-WIKT-KBD-30265",
+        "L-KHUTEPSHCHEGHUE"
       ]
     },
     "lexemeIds": [
@@ -27798,7 +27805,8 @@
       "L-PSHCHEDEPKHUE",
       "L-PSHCHEDYKEYUXUE",
       "L-PSHCHEDYKEYTS",
-      "L-AUTO-00963"
+      "L-AUTO-00963",
+      "L-KHUTEPSHCHEGHUE"
     ],
     "translations": {
       "tr": "kız, genç kız",
@@ -147842,7 +147850,8 @@
         "L-KEYZERYSHCHYKHUAR",
         "L-KEYZYTEKHUK-A",
         "L-YAGEKHUF",
-        "L-EREKHU"
+        "L-EREKHU",
+        "L-KHUBZXUESHCH1"
       ]
     },
     "lexemeIds": [
@@ -148118,7 +148127,8 @@
       "L-KEYZERYSHCHYKHUAR",
       "L-KEYZYTEKHUK-A",
       "L-YAGEKHUF",
-      "L-EREKHU"
+      "L-EREKHU",
+      "L-KHUBZXUESHCH1"
     ]
   },
   {
@@ -166757,6 +166767,607 @@
     },
     "lexemeIds": [
       "L-APAZHEV-P3-049"
+    ]
+  },
+  {
+    "id": "R-TXY-UNE",
+    "form": "тхыӀунэ",
+    "ipa": "txǝʔʷnɐ",
+    "primaryMeaning": "kuyruk sokumu, sağrı kemiği",
+    "secondaryMeanings": [
+      "крестец",
+      "sacrum, lower back"
+    ],
+    "semanticDomains": [
+      "Anatomi"
+    ],
+    "dialectVariants": {
+      "ady": "тхыӀунэ",
+      "kbd": "тхыӀунэ"
+    },
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0,
+      "compoundCount": 0
+    },
+    "notes": "Kuyruk sokumu / sağrı (тхы + Ӏунэ).",
+    "_source": "notebooklm-curation-2026",
+    "wordFamily": {
+      "id": "WF-TXY_U",
+      "lexemeIds": [
+        "L-TXY-UNE"
+      ]
+    },
+    "lexemeIds": [
+      "L-TXY-UNE"
+    ]
+  },
+  {
+    "id": "R-TXYKEETS",
+    "form": "тхыкъэц",
+    "ipa": "txǝqɐts",
+    "primaryMeaning": "perki, testere balığı",
+    "secondaryMeanings": [
+      "ёрш, окунь",
+      "ruff"
+    ],
+    "semanticDomains": [
+      "Hayvanlar",
+      "Doğa"
+    ],
+    "dialectVariants": {
+      "ady": "тхыкъэц",
+      "kbd": "тхыкъэц"
+    },
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0,
+      "compoundCount": 0
+    },
+    "notes": "Balık adı (тхы + къэц 'sırt dikenli').",
+    "_source": "notebooklm-curation-2026",
+    "wordFamily": {
+      "id": "WF-TXYKEETS",
+      "lexemeIds": [
+        "L-TXYKEETS"
+      ]
+    },
+    "lexemeIds": [
+      "L-TXYKEETS"
+    ]
+  },
+  {
+    "id": "R-TXYFETEDZ",
+    "form": "тхыфэтедзэ",
+    "ipa": "txǝfɐtedzɐ",
+    "primaryMeaning": "tuş, klavye tuşu",
+    "secondaryMeanings": [
+      "клавиша",
+      "key (keyboard)"
+    ],
+    "semanticDomains": [
+      "Teknoloji",
+      "Nesne"
+    ],
+    "dialectVariants": {
+      "ady": "тхыфэтедзэ",
+      "kbd": "тхыфэтедзэ"
+    },
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0,
+      "compoundCount": 0
+    },
+    "notes": "Yazı/klavye tuşu (тхы + фэ + тедзэ).",
+    "_source": "notebooklm-curation-2026",
+    "wordFamily": {
+      "id": "WF-TXYFETEDZ",
+      "lexemeIds": [
+        "L-TXYFETEDZE"
+      ]
+    },
+    "lexemeIds": [
+      "L-TXYFETEDZE"
+    ]
+  },
+  {
+    "id": "R-SHCH1ESHCHEY",
+    "form": "щӀэщей",
+    "ipa": "ɕʔaɕjej",
+    "primaryMeaning": "üvezağacı",
+    "secondaryMeanings": [
+      "рябина",
+      "mountain ash, rowan"
+    ],
+    "semanticDomains": [
+      "Bitkiler"
+    ],
+    "dialectVariants": {
+      "kbd": "щӀэщей"
+    },
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0,
+      "compoundCount": 0
+    },
+    "notes": "Üvez ağacı (бот. рябина).",
+    "_source": "notebooklm-curation-2026",
+    "wordFamily": {
+      "id": "WF-R-SHCH1ESHCHEY",
+      "lexemeIds": [
+        "L-SHCH1ESHCHEY"
+      ]
+    },
+    "lexemeIds": [
+      "L-SHCH1ESHCHEY"
+    ]
+  },
+  {
+    "id": "R-SHCH1ENDER",
+    "form": "щӀэндэр",
+    "ipa": "ɕʔandar",
+    "primaryMeaning": "eski tip yay (silah)",
+    "secondaryMeanings": [
+      "род старинного лука",
+      "ancient bow type"
+    ],
+    "semanticDomains": [
+      "Tarih",
+      "Aletler"
+    ],
+    "dialectVariants": {
+      "kbd": "щӀэндэр"
+    },
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0,
+      "compoundCount": 0
+    },
+    "notes": "Tarihi silah/yay adı.",
+    "_source": "notebooklm-curation-2026",
+    "wordFamily": {
+      "id": "WF-R-SHCH1ENDER",
+      "lexemeIds": [
+        "L-SHCH1ENDER"
+      ]
+    },
+    "lexemeIds": [
+      "L-SHCH1ENDER"
+    ]
+  },
+  {
+    "id": "R-GHELGHEZH",
+    "form": "гъэлгъэжь",
+    "ipa": "ʁɐlʁɐʑ",
+    "primaryMeaning": "kuraklık, kuru sıcak rüzgâr",
+    "secondaryMeanings": [
+      "суховей, засуха",
+      "drought, dry hot wind"
+    ],
+    "semanticDomains": [
+      "Doğa",
+      "Hava"
+    ],
+    "dialectVariants": {
+      "ady": "гъэлгъэжъ",
+      "kbd": "гъэлгъэжь"
+    },
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0,
+      "compoundCount": 0
+    },
+    "notes": "Kuraklık / sıcak kuru rüzgâr (суховей).",
+    "_source": "notebooklm-curation-2026",
+    "wordFamily": {
+      "id": "WF-GHELGHEZH",
+      "lexemeIds": [
+        "L-GHELGHEZH"
+      ]
+    },
+    "lexemeIds": [
+      "L-GHELGHEZH"
+    ]
+  },
+  {
+    "id": "R-GHELHEP-E",
+    "form": "гъэлъэпӀэныгъэ",
+    "ipa": "ʁɐɬɐpʼɐnǝʁɐ",
+    "primaryMeaning": "tembellik, aylaklık",
+    "secondaryMeanings": [
+      "праздность, лень",
+      "indolence, idleness"
+    ],
+    "semanticDomains": [
+      "Duygu",
+      "Toplum"
+    ],
+    "dialectVariants": {
+      "ady": "гъэлъэпӀэныгъэ",
+      "kbd": "гъэлъэпӀэныгъэ"
+    },
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0,
+      "compoundCount": 0
+    },
+    "notes": "Aylaklık / boş durma hâli.",
+    "_source": "notebooklm-curation-2026",
+    "wordFamily": {
+      "id": "WF-GHELHEP_E",
+      "lexemeIds": [
+        "L-GHELHEP-ENYGHE"
+      ]
+    },
+    "lexemeIds": [
+      "L-GHELHEP-ENYGHE"
+    ]
+  },
+  {
+    "id": "R-GHETYSHEN",
+    "form": "гъэтысхьэн",
+    "ipa": "ʁɐtǝsħɐn",
+    "primaryMeaning": "tohumluk soğan",
+    "secondaryMeanings": [
+      "семенной лук",
+      "seed onion"
+    ],
+    "semanticDomains": [
+      "Tarım",
+      "Bitkiler"
+    ],
+    "dialectVariants": {
+      "ady": "гъэтысхьэн",
+      "kbd": "гъэтысхьэн"
+    },
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0,
+      "compoundCount": 0
+    },
+    "notes": "Tohumluk olarak ayrılan soğan.",
+    "_source": "notebooklm-curation-2026",
+    "wordFamily": {
+      "id": "WF-GHETYSHEN",
+      "lexemeIds": [
+        "L-GHETYSHEN"
+      ]
+    },
+    "lexemeIds": [
+      "L-GHETYSHEN"
+    ]
+  },
+  {
+    "id": "R-KHUZHRYPX",
+    "form": "хъужрыпхэ",
+    "ipa": "χʷʒrǝpxɐ",
+    "primaryMeaning": "pansuman, sargı",
+    "secondaryMeanings": [
+      "повязка, бинт",
+      "bandage, dressing"
+    ],
+    "semanticDomains": [
+      "Sağlık"
+    ],
+    "dialectVariants": {
+      "ady": "хъужрыпхэ",
+      "kbd": "хъужрыпхэ"
+    },
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0,
+      "compoundCount": 0
+    },
+    "notes": "Yara sargısı / pansuman (хъуж + ры- + пхэ).",
+    "_source": "notebooklm-curation-2026",
+    "wordFamily": {
+      "id": "WF-KHUZHRYPX",
+      "lexemeIds": [
+        "L-KHUZHRYPXE"
+      ]
+    },
+    "lexemeIds": [
+      "L-KHUZHRYPXE"
+    ]
+  },
+  {
+    "id": "R-KHUSHYSH",
+    "form": "хъушышэ",
+    "ipa": "χʷʃǝʃɐ",
+    "primaryMeaning": "kişneme",
+    "secondaryMeanings": [
+      "ржание",
+      "neigh"
+    ],
+    "semanticDomains": [
+      "Hayvanlar",
+      "Ses"
+    ],
+    "dialectVariants": {
+      "ady": "хъушышэ",
+      "kbd": "хъушышэ"
+    },
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0,
+      "compoundCount": 0
+    },
+    "notes": "At kişnemesi.",
+    "_source": "notebooklm-curation-2026",
+    "wordFamily": {
+      "id": "WF-KHUSHYSH",
+      "lexemeIds": [
+        "L-KHUSHYSHE"
+      ]
+    },
+    "lexemeIds": [
+      "L-KHUSHYSHE"
+    ]
+  },
+  {
+    "id": "R-KHUEGHU",
+    "form": "хъуэгъу",
+    "ipa": "χʷɐʁʷ",
+    "primaryMeaning": "çoban arkadaşı, sürü ortağı",
+    "secondaryMeanings": [
+      "напарник пастуха",
+      "shepherd's partner"
+    ],
+    "semanticDomains": [
+      "Hayvancılık",
+      "Toplum"
+    ],
+    "dialectVariants": {
+      "ady": "хъогъу",
+      "kbd": "хъуэгъу"
+    },
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0,
+      "compoundCount": 0
+    },
+    "notes": "Sürü gütmede çoban ortağı.",
+    "_source": "notebooklm-curation-2026",
+    "wordFamily": {
+      "id": "WF-KHUEGHU",
+      "lexemeIds": [
+        "L-KHUEGHU"
+      ]
+    },
+    "lexemeIds": [
+      "L-KHUEGHU"
+    ]
+  },
+  {
+    "id": "R-KHURBYSHCH",
+    "form": "хъурбыщ",
+    "ipa": "χʷrbǝɕ",
+    "primaryMeaning": "kırmızı kumaş türü",
+    "secondaryMeanings": [
+      "вид красной ткани",
+      "red cloth type"
+    ],
+    "semanticDomains": [
+      "Giyim",
+      "Zanaat"
+    ],
+    "dialectVariants": {
+      "ady": "хъурбышъ",
+      "kbd": "хъурбыщ"
+    },
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0,
+      "compoundCount": 0
+    },
+    "notes": "Kumaş adı (щэкӀ плъыжьыбзэ).",
+    "_source": "notebooklm-curation-2026",
+    "wordFamily": {
+      "id": "WF-KHURBYSHCH",
+      "lexemeIds": [
+        "L-KHURBYSHCH"
+      ]
+    },
+    "lexemeIds": [
+      "L-KHURBYSHCH"
+    ]
+  },
+  {
+    "id": "R-KHURZEPSHCHEKHU",
+    "form": "хъурзэпщэхъу",
+    "ipa": "χʷrzɐpɕɐχʷ",
+    "primaryMeaning": "çapa zinciri",
+    "secondaryMeanings": [
+      "якорная цепь",
+      "anchor chain"
+    ],
+    "semanticDomains": [
+      "Denizcilik",
+      "Aletler"
+    ],
+    "dialectVariants": {
+      "ady": "хъурзэпшъэхъу",
+      "kbd": "хъурзэпщэхъу"
+    },
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0,
+      "compoundCount": 0
+    },
+    "notes": "Gemi çapa zinciri.",
+    "_source": "notebooklm-curation-2026",
+    "wordFamily": {
+      "id": "WF-KHURZEPSHCHEKHU",
+      "lexemeIds": [
+        "L-KHURZEPSHCHEKHU"
+      ]
+    },
+    "lexemeIds": [
+      "L-KHURZEPSHCHEKHU"
+    ]
+  },
+  {
+    "id": "R-KHUNK-ERIKHUN",
+    "form": "хъункӀэри-хъун",
+    "ipa": "χʷnkʼɐri-χʷn",
+    "primaryMeaning": "belki, muhtemelen",
+    "secondaryMeanings": [
+      "возможно, пожалуй",
+      "perhaps, maybe"
+    ],
+    "semanticDomains": [
+      "Soyut"
+    ],
+    "dialectVariants": {
+      "ady": "хъункӀэри-хъун",
+      "kbd": "хъункӀэри-хъун"
+    },
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0,
+      "compoundCount": 0
+    },
+    "notes": "İhtimal bildiren kalıplaşmış ifade.",
+    "_source": "notebooklm-curation-2026",
+    "wordFamily": {
+      "id": "WF-KHUNK_ERI_KHUN",
+      "lexemeIds": [
+        "L-KHUNK-ERI-KHUN"
+      ]
+    },
+    "lexemeIds": [
+      "L-KHUNK-ERI-KHUN"
+    ]
+  },
+  {
+    "id": "R-KHUMBYL",
+    "form": "хъумбыл",
+    "ipa": "χʷmbəl",
+    "primaryMeaning": "şerbetçiotu kozalağı",
+    "secondaryMeanings": [
+      "шишка хмеля",
+      "hop cone"
+    ],
+    "semanticDomains": [
+      "Bitkiler"
+    ],
+    "dialectVariants": {
+      "kbd": "хъумбыл"
+    },
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0,
+      "compoundCount": 0
+    },
+    "notes": "Şerbetçiotu kozalağı.",
+    "_source": "notebooklm-curation-2026",
+    "wordFamily": {
+      "id": "WF-R-KHUMBYL",
+      "lexemeIds": [
+        "L-KHUMBYL"
+      ]
+    },
+    "lexemeIds": [
+      "L-KHUMBYL"
+    ]
+  },
+  {
+    "id": "R-KHURASHE",
+    "form": "хъурашэ",
+    "ipa": "χʷraːʃa",
+    "primaryMeaning": "Çerkes çember dansı (huraşe)",
+    "secondaryMeanings": [
+      "хураше (круговой танец)",
+      "Circassian round dance"
+    ],
+    "semanticDomains": [
+      "Kültür",
+      "Sanat"
+    ],
+    "dialectVariants": {
+      "kbd": "хъурашэ"
+    },
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0,
+      "compoundCount": 0
+    },
+    "notes": "Geleneksel Çerkes çember dansı.",
+    "_source": "notebooklm-curation-2026",
+    "wordFamily": {
+      "id": "WF-R-KHURASHE",
+      "lexemeIds": [
+        "L-KHURASHE"
+      ]
+    },
+    "lexemeIds": [
+      "L-KHURASHE"
+    ]
+  },
+  {
+    "id": "R-KHUASKUE",
+    "form": "хъуаскуэ",
+    "ipa": "ˈχʷɑ:skʷɐ",
+    "primaryMeaning": "kül",
+    "secondaryMeanings": [
+      "пепел",
+      "ash"
+    ],
+    "semanticDomains": [
+      "Doğa",
+      "Madde"
+    ],
+    "dialectVariants": {
+      "kbd": "хъуаскуэ"
+    },
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0,
+      "compoundCount": 0
+    },
+    "notes": "Kül.",
+    "_source": "notebooklm-curation-2026",
+    "wordFamily": {
+      "id": "WF-R-KHUASKUE",
+      "lexemeIds": [
+        "L-WIKT-KBD-29962"
+      ]
+    },
+    "lexemeIds": [
+      "L-WIKT-KBD-29962"
+    ]
+  },
+  {
+    "id": "R-KHUPYN",
+    "form": "хъупын",
+    "ipa": "χʷǝˈpǝn",
+    "primaryMeaning": "yalamak, diliyle içmek",
+    "secondaryMeanings": [
+      "лакать",
+      "lap, drink with tongue"
+    ],
+    "semanticDomains": [
+      "Eylem",
+      "Hayvanlar"
+    ],
+    "dialectVariants": {
+      "kbd": "хъупын"
+    },
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0,
+      "compoundCount": 0
+    },
+    "notes": "Kedi/köpek gibi diliyle yalayarak içmek.",
+    "_source": "notebooklm-curation-2026",
+    "wordFamily": {
+      "id": "WF-R-KHUPYN",
+      "lexemeIds": [
+        "L-WIKT-KBD-32628"
+      ]
+    },
+    "lexemeIds": [
+      "L-WIKT-KBD-32628"
     ]
   }
 ]

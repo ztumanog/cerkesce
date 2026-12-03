@@ -26365,7 +26365,10 @@
       "L-WIKT-KBD-36060",
       "L-USHCH1A",
       "L-WIKT-KBD-33520",
-      "L-SHCH1EKHEGUE"
+      "L-SHCH1EKHEGUE",
+      "L-SHCH1ENYPKHE",
+      "L-SHCH1ENSHCHAPKHE",
+      "L-SHCH1ENPEK1UE"
     ],
     "productivity": {
       "totalLexemes": 407,
@@ -125325,7 +125328,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "гъэлгъэжь",
-    "rootId": null
+    "rootId": "R-GHELGHEZH",
+    "rootIds": [
+      "R-GHELGHEZH"
+    ]
   },
   {
     "id": "WF-GHELHKHUTYN",
@@ -125366,7 +125372,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "гъэлъэпӀэныгъэ",
-    "rootId": null
+    "rootId": "R-GHELHEP-E",
+    "rootIds": [
+      "R-GHELHEP-E"
+    ]
   },
   {
     "id": "WF-GHELHESHCHY",
@@ -125593,7 +125602,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "гъэтысхьэн",
-    "rootId": null
+    "rootId": "R-GHETYSHEN",
+    "rootIds": [
+      "R-GHETYSHEN"
+    ]
   },
   {
     "id": "WF-GHET_YLHYGHEU",
@@ -156962,7 +156974,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "тхыкъэц",
-    "rootId": null
+    "rootId": "R-TXYKEETS",
+    "rootIds": [
+      "R-TXYKEETS"
+    ]
   },
   {
     "id": "WF-TXYP",
@@ -157024,7 +157039,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "тхыфэтедзэ",
-    "rootId": null
+    "rootId": "R-TXYFETEDZ",
+    "rootIds": [
+      "R-TXYFETEDZ"
+    ]
   },
   {
     "id": "WF-TXYTS1",
@@ -157087,7 +157105,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "тхыӀунэ",
-    "rootId": null
+    "rootId": "R-TXY-UNE",
+    "rootIds": [
+      "R-TXY-UNE"
+    ]
   },
   {
     "id": "WF-TXE",
@@ -161970,7 +161991,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "хъужрыпхэ",
-    "rootId": null
+    "rootId": "R-KHUZHRYPX",
+    "rootIds": [
+      "R-KHUZHRYPX"
+    ]
   },
   {
     "id": "WF-KHUNK_ERI_KHUN",
@@ -161989,7 +162013,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "хъункӀэри-хъун",
-    "rootId": null
+    "rootId": "R-KHUNK-ERIKHUN",
+    "rootIds": [
+      "R-KHUNK-ERIKHUN"
+    ]
   },
   {
     "id": "WF-KHUNSHCH1AK1",
@@ -162097,7 +162124,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "хъурбыщ",
-    "rootId": null
+    "rootId": "R-KHURBYSHCH",
+    "rootIds": [
+      "R-KHURBYSHCH"
+    ]
   },
   {
     "id": "WF-KHUREN",
@@ -162136,7 +162166,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "хъурзэпщэхъу",
-    "rootId": null
+    "rootId": "R-KHURZEPSHCHEKHU",
+    "rootIds": [
+      "R-KHURZEPSHCHEKHU"
+    ]
   },
   {
     "id": "WF-KHURKHYN",
@@ -162256,7 +162289,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "хъушышэ",
-    "rootId": null
+    "rootId": "R-KHUSHYSH",
+    "rootIds": [
+      "R-KHUSHYSH"
+    ]
   },
   {
     "id": "WF-KHUEGHU",
@@ -162275,7 +162311,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "хъуэгъу",
-    "rootId": null
+    "rootId": "R-KHUEGHU",
+    "rootIds": [
+      "R-KHUEGHU"
+    ]
   },
   {
     "id": "WF-KHUEPSAP1",
@@ -178168,5 +178207,119 @@
     ],
     "rootForm": "быргуэ-быргуэ",
     "rootId": "R-BYRGUE"
+  },
+  {
+    "id": "WF-R-SHCH1ESHCHEY",
+    "_source": "notebooklm-curation-2026",
+    "lexemeIds": [
+      "L-SHCH1ESHCHEY"
+    ],
+    "productivity": {
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootIds": [
+      "R-SHCH1ESHCHEY"
+    ],
+    "conceptIds": [
+      "MOUNTAIN_ASH"
+    ],
+    "rootForm": "щӀэщей",
+    "rootId": "R-SHCH1ESHCHEY"
+  },
+  {
+    "id": "WF-R-SHCH1ENDER",
+    "_source": "notebooklm-curation-2026",
+    "lexemeIds": [
+      "L-SHCH1ENDER"
+    ],
+    "productivity": {
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootIds": [
+      "R-SHCH1ENDER"
+    ],
+    "conceptIds": [
+      "SHABZE_OF_OLD_BOW"
+    ],
+    "rootForm": "щӀэндэр",
+    "rootId": "R-SHCH1ENDER"
+  },
+  {
+    "id": "WF-R-KHUMBYL",
+    "_source": "notebooklm-curation-2026",
+    "lexemeIds": [
+      "L-KHUMBYL"
+    ],
+    "productivity": {
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootIds": [
+      "R-KHUMBYL"
+    ],
+    "conceptIds": [
+      "HOP_CONE"
+    ],
+    "rootForm": "хъумбыл",
+    "rootId": "R-KHUMBYL"
+  },
+  {
+    "id": "WF-R-KHURASHE",
+    "_source": "notebooklm-curation-2026",
+    "lexemeIds": [
+      "L-KHURASHE"
+    ],
+    "productivity": {
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootIds": [
+      "R-KHURASHE"
+    ],
+    "conceptIds": [
+      "CIRCASSIAN_DANCES"
+    ],
+    "rootForm": "хъурашэ",
+    "rootId": "R-KHURASHE"
+  },
+  {
+    "id": "WF-R-KHUASKUE",
+    "_source": "notebooklm-curation-2026",
+    "lexemeIds": [
+      "L-WIKT-KBD-29962"
+    ],
+    "productivity": {
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootIds": [
+      "R-KHUASKUE"
+    ],
+    "conceptIds": [
+      "ASH"
+    ],
+    "rootForm": "хъуаскуэ",
+    "rootId": "R-KHUASKUE"
+  },
+  {
+    "id": "WF-R-KHUPYN",
+    "_source": "notebooklm-curation-2026",
+    "lexemeIds": [
+      "L-WIKT-KBD-32628"
+    ],
+    "productivity": {
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootIds": [
+      "R-KHUPYN"
+    ],
+    "conceptIds": [
+      "LAP"
+    ],
+    "rootForm": "хъупын",
+    "rootId": "R-KHUPYN"
   }
 ]
