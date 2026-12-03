@@ -197,9 +197,68 @@ export class MorphologyAnalyzer {
       }
     } catch {}
 
-    // 3. FIIL - mevcut yol, DEGISTIRILMEDI
+    // MORPH-GHUEY: -гъуей son eki onceligi (-гъуафӀэ zitti)
+    // гъэсэгъуей -> гъэсэ- + -гъуей, щӀэгъуей -> щӀэ- + -гъуей
+    {
+      const GHUEY_SUFFIX = 'гъуей';
+      if (input.endsWith(GHUEY_SUFFIX) && input.length > GHUEY_SUFFIX.length + 1) {
+        const baseStem = input.slice(0, -GHUEY_SUFFIX.length);
+        const infinitiveGuess = baseStem + 'н';
+        const baseVerbEntry = this.safeFindEntry(infinitiveGuess) || this.safeFindEntry(baseStem);
+        if (baseVerbEntry?.pos?.toLowerCase() === 'verb') {
+          const wholeEntry = this.safeFindEntry(input);
+          const dictEntry = wholeEntry || baseVerbEntry;
+          const morphemes: MorphemeDetail[] = [
+            { morpheme: baseStem, type: 'root', meaningTr: baseVerbEntry?.meaningTr, glossTr: 'Fiil govdesi: ' + infinitiveGuess },
+            { morpheme: GHUEY_SUFFIX, type: 'derivation', glossTr: 'Zor -e zor / -mesi zor (-гъуей)' },
+          ];
+          const counts = this.calculateCounts(morphemes);
+          const extra = this.enrichWithLemmaAndRoot(input, baseStem, dictEntry);
+          return {
+            input: rawInput, word: rawInput,
+            root: baseStem, lemma: extra.lemma,
+            rootId: extra.rootId, rootType: extra.rootType,
+            source: 'noun', dictionaryEntry: dictEntry, confidence: 0.95,
+            morphemes, ...counts,
+          };
+        }
+      }
+    }
+
+    // MORPH-GHUAF: -гъуафӀэ son eki onceligi
+    // гъэсэгъуафӀэ -> гъэсэ- + -гъуафӀэ, гъэ- govdenin icinden koparilmaz.
+    // щӀэгъуафӀэ -> щӀэ- + -гъуафӀэ, еджэгъуафӀэ -> еджэ- + -гъуафӀэ
+    // Kural: once son eki kopar, kalan + н bir fiilse (гъэсэ + н = гъэсэн), o govdedir.
+    {
+      const GHUAF_SUFFIX = 'гъуафӀэ';
+      if (input.endsWith(GHUAF_SUFFIX) && input.length > GHUAF_SUFFIX.length + 1) {
+        const baseStem = input.slice(0, -GHUAF_SUFFIX.length);
+        const infinitiveGuess = baseStem + 'н';
+        const baseVerbEntry = this.safeFindEntry(infinitiveGuess) || this.safeFindEntry(baseStem);
+        const baseIsVerb = baseVerbEntry?.pos?.toLowerCase() === 'verb';
+        if (baseIsVerb) {
+          const wholeEntry = this.safeFindEntry(input);
+          const dictEntry = wholeEntry || baseVerbEntry;
+          const morphemes: MorphemeDetail[] = [
+            { morpheme: baseStem, type: 'root', meaningTr: baseVerbEntry?.meaningTr, glossTr: 'Fiil govdesi: ' + infinitiveGuess },
+            { morpheme: GHUAF_SUFFIX, type: 'derivation', glossTr: 'Kolay -e bilir / -e musait (-гъуафӀэ)' },
+          ];
+          const counts = this.calculateCounts(morphemes);
+          const extra = this.enrichWithLemmaAndRoot(input, baseStem, dictEntry);
+          return {
+            input: rawInput, word: rawInput,
+            root: baseStem, lemma: extra.lemma,
+            rootId: extra.rootId, rootType: extra.rootType,
+            source: 'noun', dictionaryEntry: dictEntry, confidence: 0.95,
+            morphemes, ...counts,
+          };
+        }
+      }
+    }
+
+    // 3. FIIL - Wiki (-12..+7) + Arkadiev (2020) guncelli yol
     const prefixRes = this.verbPrefixDecompiler.parse(input);
-    const verbSuffRes = this.verbSuffixDecompiler.parse(prefixRes.stem);
+    const verbSuffRes = this.verbSuffixDecompiler.parse(prefixRes.stem, (prefixRes.prefixes?.length ?? 0) > 0);
     const fullDictEntry = this.safeFindEntry(input);
     const isKnownVerbInDict = fullDictEntry?.pos?.toLowerCase() === 'verb';
     const isVerbCandidate =

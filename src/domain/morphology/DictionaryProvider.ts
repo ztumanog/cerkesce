@@ -173,7 +173,7 @@ export class DictionaryProvider {
       const canonicalPos = normalizePartOfSpeech(item.partOfSpeech);
       const entry: DictionaryEntry = {
         lemma: item.form,
-        root: item.form,
+        root: (item as any).root || item.form,
         pos: canonicalPos,
         meaningTr,
         dialect: (item as any).dialect || (item as any).dialects?.[0],
