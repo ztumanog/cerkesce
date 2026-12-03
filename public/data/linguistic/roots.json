@@ -30802,7 +30802,8 @@
         "L-ZHE1E",
         "L-WIKT-KBD-31305",
         "L-ZYKHUZHA1ER",
-        "L-KHUZHA1ER"
+        "L-KHUZHA1ER",
+        "L-ZERYZHA1E"
       ]
     },
     "lexemeIds": [
@@ -30838,7 +30839,8 @@
       "L-ZHE1E",
       "L-WIKT-KBD-31305",
       "L-ZYKHUZHA1ER",
-      "L-KHUZHA1ER"
+      "L-KHUZHA1ER",
+      "L-ZERYZHA1E"
     ]
   },
   {
@@ -37980,7 +37982,8 @@
         "L-WIKT-KBD-30640",
         "L-ZYGEKHEK1EUPSYN",
         "L-KHEK1EUPSYGE",
-        "L-KHEK1E1UPSYN"
+        "L-KHEK1E1UPSYN",
+        "L-WIKT-KBD-29578"
       ],
       "id": "WF-HAE"
     },
@@ -38290,7 +38293,8 @@
       "L-WIKT-KBD-30640",
       "L-ZYGEKHEK1EUPSYN",
       "L-KHEK1EUPSYGE",
-      "L-KHEK1E1UPSYN"
+      "L-KHEK1E1UPSYN",
+      "L-WIKT-KBD-29578"
     ],
     "productivity": {
       "lemmaCount": 265
@@ -75718,7 +75722,8 @@
       "L-KHEKHYGUE-38009",
       "L-DEPK1EY",
       "L-PK-EN-LHEN",
-      "L-URAGEPK1EN"
+      "L-URAGEPK1EN",
+      "L-KHEPK1EN"
     ],
     "productivity": {
       "lexemeCount": 2,
@@ -75770,7 +75775,8 @@
         "L-KHEKHYGUE-38009",
         "L-DEPK1EY",
         "L-PK-EN-LHEN",
-        "L-URAGEPK1EN"
+        "L-URAGEPK1EN",
+        "L-KHEPK1EN"
       ]
     }
   },
@@ -78842,7 +78848,8 @@
       "L-VERIFIED-00018",
       "L-IRIMYKUEZHYN",
       "L-IRIMYKUENYGHE",
-      "L-KHUSHCH1EKUA"
+      "L-KHUSHCH1EKUA",
+      "L-WIKT-KBD-34862"
     ],
     "productivity": {
       "lexemeCount": 12,
@@ -78878,7 +78885,8 @@
         "L-VERIFIED-00018",
         "L-IRIMYKUEZHYN",
         "L-IRIMYKUENYGHE",
-        "L-KHUSHCH1EKUA"
+        "L-KHUSHCH1EKUA",
+        "L-WIKT-KBD-34862"
       ]
     }
   },
@@ -92936,7 +92944,8 @@
       "L-ZIPSHCHEDEL",
       "L-K1ERYGEPSHCH1A",
       "L-PTULHK-APSHCHE",
-      "L-PSHCHEKHA"
+      "L-PSHCHEKHA",
+      "L-ZEGHAPSHCHE"
     ],
     "productivity": {
       "lexemeCount": 62,
@@ -93027,7 +93036,8 @@
         "L-ZIPSHCHEDEL",
         "L-K1ERYGEPSHCH1A",
         "L-PTULHK-APSHCHE",
-        "L-PSHCHEKHA"
+        "L-PSHCHEKHA",
+        "L-ZEGHAPSHCHE"
       ]
     }
   },
@@ -147174,7 +147184,8 @@
       "L-KBDNEW-40896",
       "L-KBDNEW-40922",
       "L-AUTO-00187",
-      "L-BOTANIK-KBD-28002"
+      "L-BOTANIK-KBD-28002",
+      "L-ZEFEGHEK-YN"
     ],
     "productivity": {
       "lexemeCount": 1,
@@ -147247,7 +147258,8 @@
         "L-KBDNEW-40896",
         "L-KBDNEW-40922",
         "L-AUTO-00187",
-        "L-BOTANIK-KBD-28002"
+        "L-BOTANIK-KBD-28002",
+        "L-ZEFEGHEK-YN"
       ]
     }
   },
@@ -148341,7 +148353,8 @@
         "L-ZEF-ETKHA",
         "L-ZYF-ETKHYN",
         "L-URATKHEN",
-        "L-KEETKHYXA"
+        "L-KEETKHYXA",
+        "L-ZE-YTKHA"
       ]
     },
     "lexemeIds": [
@@ -148461,7 +148474,8 @@
       "L-ZEF-ETKHA",
       "L-ZYF-ETKHYN",
       "L-URATKHEN",
-      "L-KEETKHYXA"
+      "L-KEETKHYXA",
+      "L-ZE-YTKHA"
     ]
   },
   {
@@ -151502,7 +151516,8 @@
         "L-WIKT-KBD-36616",
         "L-ZEKHUEKHESAK1UE",
         "L-ZEKHUEKHES",
-        "L-ZEKHUEGEKHESYN"
+        "L-ZEKHUEGEKHESYN",
+        "L-ZEKHUZKHESA"
       ]
     },
     "lexemeIds": [
@@ -151516,7 +151531,8 @@
       "L-HESEPE",
       "L-WIKT-KBD-36616",
       "L-ZEKHUEKHESAK1UE",
-      "L-ZEKHUEKHES"
+      "L-ZEKHUEKHES",
+      "L-ZEKHUZKHESA"
     ]
   },
   {
@@ -167368,6 +167384,498 @@
     },
     "lexemeIds": [
       "L-WIKT-KBD-32628"
+    ]
+  },
+  {
+    "id": "R-KHEK1ULASH",
+    "form": "хьэкӀулаш",
+    "ipa": "ħakʔwlaːʃ",
+    "primaryMeaning": "hakulaş (geleneksel Çerkes un helvası)",
+    "secondaryMeanings": [
+      "хакулаш (мучная халва)",
+      "hakulash (Circassian halva)"
+    ],
+    "semanticDomains": [
+      "Beslenme",
+      "Kültür"
+    ],
+    "dialectVariants": {
+      "kbd": "хьэкӀулаш"
+    },
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0,
+      "compoundCount": 0
+    },
+    "notes": "Geleneksel Çerkes un helvası.",
+    "_source": "notebooklm-curation-2026",
+    "wordFamily": {
+      "id": "WF-R-KHEK1ULASH",
+      "lexemeIds": [
+        "L-KHEK1ULASH"
+      ]
+    },
+    "lexemeIds": [
+      "L-KHEK1ULASH"
+    ]
+  },
+  {
+    "id": "R-KHETIYAK1UE",
+    "form": "хьэтиякӀуэ",
+    "ipa": "ħatijakʔwa",
+    "primaryMeaning": "hatiyakue (düğün ve eğlence sunucusu)",
+    "secondaryMeanings": [
+      "распорядитель вечера, ведущий",
+      "master of ceremonies"
+    ],
+    "semanticDomains": [
+      "Kültür",
+      "Toplum"
+    ],
+    "dialectVariants": {
+      "kbd": "хьэтиякӀуэ"
+    },
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0,
+      "compoundCount": 0
+    },
+    "notes": "Geleneksel Çerkes tören/düğün yöneticisi.",
+    "_source": "notebooklm-curation-2026",
+    "wordFamily": {
+      "id": "WF-R-KHETIYAK1UE",
+      "lexemeIds": [
+        "L-KHETIYAK1UE"
+      ]
+    },
+    "lexemeIds": [
+      "L-KHETIYAK1UE"
+    ]
+  },
+  {
+    "id": "R-KHEBECHYR",
+    "form": "хьэбэчыр",
+    "ipa": "ħabatʃər",
+    "primaryMeaning": "tarihi Çerkes at ırkı (habeçır)",
+    "secondaryMeanings": [
+      "историческая черкесская порода лошадей",
+      "historical Circassian horse breed"
+    ],
+    "semanticDomains": [
+      "Hayvancılık",
+      "Tarih"
+    ],
+    "dialectVariants": {
+      "kbd": "хьэбэчыр"
+    },
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0,
+      "compoundCount": 0
+    },
+    "notes": "Tarihi Çerkes at ırkı.",
+    "_source": "notebooklm-curation-2026",
+    "wordFamily": {
+      "id": "WF-R-KHEBECHYR",
+      "lexemeIds": [
+        "L-KHEBECHYR"
+      ]
+    },
+    "lexemeIds": [
+      "L-KHEBECHYR"
+    ]
+  },
+  {
+    "id": "R-KHEREMOT1",
+    "form": "хьэрэмотӀ",
+    "ipa": "ħaramotʔ",
+    "primaryMeaning": "Adige erik çeşidi",
+    "secondaryMeanings": [
+      "адыгский сорт сливы",
+      "Adyghe plum variety"
+    ],
+    "semanticDomains": [
+      "Bitkiler",
+      "Beslenme"
+    ],
+    "dialectVariants": {
+      "kbd": "хьэрэмотӀ"
+    },
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0,
+      "compoundCount": 0
+    },
+    "notes": "Özgün Adige erik çeşidi.",
+    "_source": "notebooklm-curation-2026",
+    "wordFamily": {
+      "id": "WF-R-KHEREMOT1",
+      "lexemeIds": [
+        "L-KHEREMOT1"
+      ]
+    },
+    "lexemeIds": [
+      "L-KHEREMOT1"
+    ]
+  },
+  {
+    "id": "R-KHESHT",
+    "form": "хьэшт",
+    "ipa": "ħaʃt",
+    "primaryMeaning": "haşt (geleneksel Çerkes dansı)",
+    "secondaryMeanings": [
+      "хашт (черкесский танец)",
+      "Circassian hasht dance"
+    ],
+    "semanticDomains": [
+      "Sanat",
+      "Kültür"
+    ],
+    "dialectVariants": {
+      "kbd": "хьэшт"
+    },
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0,
+      "compoundCount": 0
+    },
+    "notes": "Geleneksel Çerkes dansı.",
+    "_source": "notebooklm-curation-2026",
+    "wordFamily": {
+      "id": "WF-R-KHESHT",
+      "lexemeIds": [
+        "L-KHESHT"
+      ]
+    },
+    "lexemeIds": [
+      "L-KHESHT"
+    ]
+  },
+  {
+    "id": "R-KHETUUE",
+    "form": "хьэтууэ",
+    "ipa": "ħatwwa",
+    "primaryMeaning": "hatuey (geleneksel Çerkes dansı)",
+    "secondaryMeanings": [
+      "хатуэй (черкесский танец)",
+      "Circassian khatuey dance"
+    ],
+    "semanticDomains": [
+      "Sanat",
+      "Kültür"
+    ],
+    "dialectVariants": {
+      "kbd": "хьэтууэ"
+    },
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0,
+      "compoundCount": 0
+    },
+    "notes": "Geleneksel Çerkes dansı.",
+    "_source": "notebooklm-curation-2026",
+    "wordFamily": {
+      "id": "WF-R-KHETUUE",
+      "lexemeIds": [
+        "L-KHETUUE"
+      ]
+    },
+    "lexemeIds": [
+      "L-KHETUUE"
+    ]
+  },
+  {
+    "id": "R-KHEDZHAKE",
+    "form": "хьэджакъэ",
+    "ipa": "ħadʒaːqa",
+    "primaryMeaning": "çoprabalığı",
+    "secondaryMeanings": [
+      "рыба-вьюн",
+      "loach"
+    ],
+    "semanticDomains": [
+      "Hayvanlar"
+    ],
+    "dialectVariants": {
+      "kbd": "хьэджакъэ"
+    },
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0,
+      "compoundCount": 0
+    },
+    "notes": "Tatlısu balığı (вьюн).",
+    "_source": "notebooklm-curation-2026",
+    "wordFamily": {
+      "id": "WF-R-KHEDZHAKE",
+      "lexemeIds": [
+        "L-KHEDZHAKE"
+      ]
+    },
+    "lexemeIds": [
+      "L-KHEDZHAKE"
+    ]
+  },
+  {
+    "id": "R-KHELMEDZEN",
+    "form": "хьэлмэдзэн",
+    "ipa": "ħalmad͡zan",
+    "primaryMeaning": "el tırmığı",
+    "secondaryMeanings": [
+      "грабли (ручные)",
+      "hand rake"
+    ],
+    "semanticDomains": [
+      "Tarım",
+      "Aletler"
+    ],
+    "dialectVariants": {
+      "kbd": "хьэлмэдзэн"
+    },
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0,
+      "compoundCount": 0
+    },
+    "notes": "El tırmığı.",
+    "_source": "notebooklm-curation-2026",
+    "wordFamily": {
+      "id": "WF-R-KHELMEDZEN",
+      "lexemeIds": [
+        "L-WIKT-KBD-29027"
+      ]
+    },
+    "lexemeIds": [
+      "L-WIKT-KBD-29027"
+    ]
+  },
+  {
+    "id": "R-KHE1UEY",
+    "form": "хьэӀуей",
+    "ipa": "ħɐ'ʔʷe:j",
+    "primaryMeaning": "sarı açelya, sarı orman gülü",
+    "secondaryMeanings": [
+      "азалия жёлтая",
+      "yellow azalea"
+    ],
+    "semanticDomains": [
+      "Bitkiler"
+    ],
+    "dialectVariants": {
+      "kbd": "хьэӀуей"
+    },
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0,
+      "compoundCount": 0
+    },
+    "notes": "Sarı açelya (bot.).",
+    "_source": "notebooklm-curation-2026",
+    "wordFamily": {
+      "id": "WF-R-KHE1UEY",
+      "lexemeIds": [
+        "L-WIKT-KBD-29580"
+      ]
+    },
+    "lexemeIds": [
+      "L-WIKT-KBD-29580"
+    ]
+  },
+  {
+    "id": "R-KHENDEREXUASHE",
+    "form": "хьэндэрэхуашэ",
+    "ipa": "ħɐndɐrɐ'xʷɑ:ʂɐ",
+    "primaryMeaning": "bataklık biberiyesi",
+    "secondaryMeanings": [
+      "подбел",
+      "bog-rosemary"
+    ],
+    "semanticDomains": [
+      "Bitkiler"
+    ],
+    "dialectVariants": {
+      "kbd": "хьэндэрэхуашэ"
+    },
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0,
+      "compoundCount": 0
+    },
+    "notes": "Bataklık biberiyesi (Andromeda polifolia).",
+    "_source": "notebooklm-curation-2026",
+    "wordFamily": {
+      "id": "WF-R-KHENDEREXUASHE",
+      "lexemeIds": [
+        "L-WIKT-KBD-29986"
+      ]
+    },
+    "lexemeIds": [
+      "L-WIKT-KBD-29986"
+    ]
+  },
+  {
+    "id": "R-KHESHKURIY",
+    "form": "хьэшкурий",
+    "ipa": "ħaʃkʷrij",
+    "primaryMeaning": "hortum, kasırga, anafor",
+    "secondaryMeanings": [
+      "вихрь, смерч, водоворот",
+      "whirlwind, tornado, whirlpool"
+    ],
+    "semanticDomains": [
+      "Doğa"
+    ],
+    "dialectVariants": {
+      "kbd": "хьэшкурий"
+    },
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0,
+      "compoundCount": 0
+    },
+    "notes": "Rüzgâr veya su girdabı / hortum.",
+    "_source": "notebooklm-curation-2026",
+    "wordFamily": {
+      "id": "WF-R-KHESHKURIY",
+      "lexemeIds": [
+        "L-KHESHKURIY"
+      ]
+    },
+    "lexemeIds": [
+      "L-KHESHKURIY"
+    ]
+  },
+  {
+    "id": "R-ZEGUEGHEZH",
+    "form": "зэгуэгъэжа",
+    "ipa": "zɐgʷɐʁɐʒa",
+    "primaryMeaning": "kesme yeri, yarık",
+    "secondaryMeanings": [
+      "разрез",
+      "cut, slit"
+    ],
+    "semanticDomains": [
+      "Nesne",
+      "Eylem"
+    ],
+    "dialectVariants": {
+      "ady": "зэгогъэжа",
+      "kbd": "зэгуэгъэжа"
+    },
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0,
+      "compoundCount": 0
+    },
+    "notes": "Kesilmiş/yarılmış yer.",
+    "_source": "notebooklm-curation-2026",
+    "wordFamily": {
+      "id": "WF-ZEGUEGHEZH",
+      "lexemeIds": [
+        "L-ZEGUEGHEZHA"
+      ]
+    },
+    "lexemeIds": [
+      "L-ZEGUEGHEZHA"
+    ]
+  },
+  {
+    "id": "R-ZETEDZ_2",
+    "form": "зэтэдза",
+    "ipa": "zatadzaː",
+    "primaryMeaning": "pil, akü",
+    "secondaryMeanings": [
+      "аккумулятор",
+      "battery"
+    ],
+    "semanticDomains": [
+      "Teknoloji"
+    ],
+    "dialectVariants": {
+      "kbd": "зэтэдза"
+    },
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0,
+      "compoundCount": 0
+    },
+    "notes": "Elektrik/akü birimi.",
+    "_source": "notebooklm-curation-2026",
+    "wordFamily": {
+      "id": "WF-R-ZETEDZ_2",
+      "lexemeIds": [
+        "L-ZETEDZA_2"
+      ]
+    },
+    "lexemeIds": [
+      "L-ZETEDZA_2"
+    ]
+  },
+  {
+    "id": "R-ZECHIIF",
+    "form": "зэчиифӀэ",
+    "ipa": "zɐtʃiifʼɐ",
+    "primaryMeaning": "yetenekli, kabiliyetli",
+    "secondaryMeanings": [
+      "талантливый",
+      "talented"
+    ],
+    "semanticDomains": [
+      "Sıfat",
+      "İnsan"
+    ],
+    "dialectVariants": {
+      "ady": "зэчиишӀо",
+      "kbd": "зэчиифӀэ"
+    },
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0,
+      "compoundCount": 0
+    },
+    "notes": "Kabiliyetli, yetenekli.",
+    "_source": "notebooklm-curation-2026",
+    "wordFamily": {
+      "id": "WF-ZECHIIF",
+      "lexemeIds": [
+        "L-ZECHIIF-E"
+      ]
+    },
+    "lexemeIds": [
+      "L-ZECHIIF-E"
+    ]
+  },
+  {
+    "id": "R-ZEPYRYL",
+    "form": "зэпырылъ",
+    "ipa": "zapərəɬ",
+    "primaryMeaning": "ortak ilgi konusu",
+    "secondaryMeanings": [
+      "что вызывает общий интерес",
+      "something of general interest"
+    ],
+    "semanticDomains": [
+      "Toplum",
+      "Soyut"
+    ],
+    "dialectVariants": {
+      "kbd": "зэпырылъ"
+    },
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0,
+      "compoundCount": 0
+    },
+    "notes": "Herkesin ilgisini çeken ortak konu.",
+    "_source": "notebooklm-curation-2026",
+    "wordFamily": {
+      "id": "WF-R-ZEPYRYL",
+      "lexemeIds": [
+        "L-ZEPYRYL"
+      ]
+    },
+    "lexemeIds": [
+      "L-ZEPYRYL"
     ]
   }
 ]

@@ -10175,7 +10175,8 @@
       "L-WIKT-KBD-30640",
       "L-ZYGEKHEK1EUPSYN",
       "L-KHEK1EUPSYGE",
-      "L-KHEK1E1UPSYN"
+      "L-KHEK1E1UPSYN",
+      "L-WIKT-KBD-29578"
     ],
     "productivity": {
       "totalLexemes": 301,
@@ -37817,7 +37818,8 @@
       "L-ZHE1E",
       "L-WIKT-KBD-31305",
       "L-ZYKHUZHA1ER",
-      "L-KHUZHA1ER"
+      "L-KHUZHA1ER",
+      "L-ZERYZHA1E"
     ],
     "productivity": {
       "totalLexemes": 28,
@@ -52666,7 +52668,8 @@
       "L-APAZHEV-G7-04",
       "L-APAZHEV-XAB-08",
       "L-DEPK1EY",
-      "L-URAGEPK1EN"
+      "L-URAGEPK1EN",
+      "L-KHEPK1EN"
     ],
     "notes": "Keçe ailesi (пкӀэ).",
     "productivity": {
@@ -66966,7 +66969,8 @@
       "L-ZHEXEGHEKUEEN",
       "L-SHKHEKUENYGE",
       "L-KBDNEW-40999",
-      "L-KHUSHCH1EKUA"
+      "L-KHUSHCH1EKUA",
+      "L-WIKT-KBD-34862"
     ],
     "notes": "быть достаточным для кого-чего-л ailesi (къу).",
     "productivity": {
@@ -132466,7 +132470,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зэгуэгъэжа",
-    "rootId": null
+    "rootId": "R-ZEGUEGHEZH",
+    "rootIds": [
+      "R-ZEGUEGHEZH"
+    ]
   },
   {
     "id": "WF-ZEGUEDAP",
@@ -135302,7 +135309,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "зэчиифӀэ",
-    "rootId": null
+    "rootId": "R-ZECHIIF",
+    "rootIds": [
+      "R-ZECHIIF"
+    ]
   },
   {
     "id": "WF-ZESHCHHYBGHU",
@@ -174186,7 +174196,8 @@
       "L-WIKT-KBD-36616",
       "L-ZEKHUEKHES",
       "L-ZEKHUEKHESAK1UE",
-      "L-ZEKHUEGEKHESYN"
+      "L-ZEKHUEGEKHESYN",
+      "L-ZEKHUZKHESA"
     ]
   },
   {
@@ -178321,5 +178332,252 @@
     ],
     "rootForm": "хъупын",
     "rootId": "R-KHUPYN"
+  },
+  {
+    "id": "WF-R-KHEK1ULASH",
+    "_source": "notebooklm-curation-2026",
+    "lexemeIds": [
+      "L-KHEK1ULASH"
+    ],
+    "productivity": {
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootIds": [
+      "R-KHEK1ULASH"
+    ],
+    "conceptIds": [
+      "HAKULASH_TRADITIONAL_CIRCASSIAN"
+    ],
+    "rootForm": "хьэкӀулаш",
+    "rootId": "R-KHEK1ULASH"
+  },
+  {
+    "id": "WF-R-KHETIYAK1UE",
+    "_source": "notebooklm-curation-2026",
+    "lexemeIds": [
+      "L-KHETIYAK1UE"
+    ],
+    "productivity": {
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootIds": [
+      "R-KHETIYAK1UE"
+    ],
+    "conceptIds": [
+      "LEADING"
+    ],
+    "rootForm": "хьэтиякӀуэ",
+    "rootId": "R-KHETIYAK1UE"
+  },
+  {
+    "id": "WF-R-KHEBECHYR",
+    "_source": "notebooklm-curation-2026",
+    "lexemeIds": [
+      "L-KHEBECHYR"
+    ],
+    "productivity": {
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootIds": [
+      "R-KHEBECHYR"
+    ],
+    "conceptIds": [
+      "CAUCASIAN_WAR"
+    ],
+    "rootForm": "хьэбэчыр",
+    "rootId": "R-KHEBECHYR"
+  },
+  {
+    "id": "WF-R-KHEREMOT1",
+    "_source": "notebooklm-curation-2026",
+    "lexemeIds": [
+      "L-KHEREMOT1"
+    ],
+    "productivity": {
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootIds": [
+      "R-KHEREMOT1"
+    ],
+    "conceptIds": [
+      "ADYGHE_VARIETY_OF_PLUM"
+    ],
+    "rootForm": "хьэрэмотӀ",
+    "rootId": "R-KHEREMOT1"
+  },
+  {
+    "id": "WF-R-KHESHT",
+    "_source": "notebooklm-curation-2026",
+    "lexemeIds": [
+      "L-KHESHT"
+    ],
+    "productivity": {
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootIds": [
+      "R-KHESHT"
+    ],
+    "conceptIds": [
+      "CIRCASSIAN_DANCES"
+    ],
+    "rootForm": "хьэшт",
+    "rootId": "R-KHESHT"
+  },
+  {
+    "id": "WF-R-KHETUUE",
+    "_source": "notebooklm-curation-2026",
+    "lexemeIds": [
+      "L-KHETUUE"
+    ],
+    "productivity": {
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootIds": [
+      "R-KHETUUE"
+    ],
+    "conceptIds": [
+      "CIRCASSIAN_DANCES"
+    ],
+    "rootForm": "хьэтууэ",
+    "rootId": "R-KHETUUE"
+  },
+  {
+    "id": "WF-R-KHEDZHAKE",
+    "_source": "notebooklm-curation-2026",
+    "lexemeIds": [
+      "L-KHEDZHAKE"
+    ],
+    "productivity": {
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootIds": [
+      "R-KHEDZHAKE"
+    ],
+    "conceptIds": [
+      "LOACH"
+    ],
+    "rootForm": "хьэджакъэ",
+    "rootId": "R-KHEDZHAKE"
+  },
+  {
+    "id": "WF-R-KHELMEDZEN",
+    "_source": "notebooklm-curation-2026",
+    "lexemeIds": [
+      "L-WIKT-KBD-29027"
+    ],
+    "productivity": {
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootIds": [
+      "R-KHELMEDZEN"
+    ],
+    "conceptIds": [
+      "RAKE"
+    ],
+    "rootForm": "хьэлмэдзэн",
+    "rootId": "R-KHELMEDZEN"
+  },
+  {
+    "id": "WF-R-KHE1UEY",
+    "_source": "notebooklm-curation-2026",
+    "lexemeIds": [
+      "L-WIKT-KBD-29580"
+    ],
+    "productivity": {
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootIds": [
+      "R-KHE1UEY"
+    ],
+    "conceptIds": [
+      "YELLOW_AZALEA"
+    ],
+    "rootForm": "хьэӀуей",
+    "rootId": "R-KHE1UEY"
+  },
+  {
+    "id": "WF-R-KHENDEREXUASHE",
+    "_source": "notebooklm-curation-2026",
+    "lexemeIds": [
+      "L-WIKT-KBD-29986"
+    ],
+    "productivity": {
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootIds": [
+      "R-KHENDEREXUASHE"
+    ],
+    "conceptIds": [
+      "BOG_ROSEMARY"
+    ],
+    "rootForm": "хьэндэрэхуашэ",
+    "rootId": "R-KHENDEREXUASHE"
+  },
+  {
+    "id": "WF-R-KHESHKURIY",
+    "_source": "notebooklm-curation-2026",
+    "lexemeIds": [
+      "L-KHESHKURIY"
+    ],
+    "productivity": {
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootIds": [
+      "R-KHESHKURIY"
+    ],
+    "conceptIds": [
+      "BURA_AN"
+    ],
+    "rootForm": "хьэшкурий",
+    "rootId": "R-KHESHKURIY"
+  },
+  {
+    "id": "WF-R-ZETEDZ_2",
+    "_source": "notebooklm-curation-2026",
+    "lexemeIds": [
+      "L-ZETEDZA_2"
+    ],
+    "productivity": {
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootIds": [
+      "R-ZETEDZ_2"
+    ],
+    "conceptIds": [
+      "BATTERY"
+    ],
+    "rootForm": "зэтэдза",
+    "rootId": "R-ZETEDZ_2"
+  },
+  {
+    "id": "WF-R-ZEPYRYL",
+    "_source": "notebooklm-curation-2026",
+    "lexemeIds": [
+      "L-ZEPYRYL"
+    ],
+    "productivity": {
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootIds": [
+      "R-ZEPYRYL"
+    ],
+    "conceptIds": [
+      "JAPAN_IS_OF_GENERAL_INTEREST"
+    ],
+    "rootForm": "зэпырылъ",
+    "rootId": "R-ZEPYRYL"
   }
 ]
