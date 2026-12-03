@@ -227,7 +227,7 @@
       "R-ӀEXHWE"
     ],
     "rootCount": 188,
-    "lexemeCount": 570,
+    "lexemeCount": 568,
     "corpusFrequency": 8766,
     "dialects": {
       "COMMON": 72,
@@ -282,7 +282,6 @@
       "L-AUTO-00392",
       "L-AUTO-00394",
       "L-AUTO-00395",
-      "L-AUTO-00396",
       "L-AUTO-00626",
       "L-AUTO-01124",
       "L-AUTO-01263",
@@ -701,7 +700,6 @@
       "L-KBD-02015",
       "L-KBD-02016",
       "L-KBD-02315",
-      "L-KBD-02612",
       "L-KBD-02613",
       "L-KBD-03551",
       "L-KBD-03604",
@@ -68997,18 +68995,22 @@
   },
   {
     "id": "WF-LOAN-QURAN",
-    "kind": "root-family",
-    "rootIds": [
-      "R-KUE"
-    ],
-    "rootCount": 1,
-    "lexemeCount": 1,
+    "kind": "loan-family",
+    "rootIds": [],
+    "rootCount": 0,
+    "lexemeCount": 6,
     "corpusFrequency": 13,
     "dialects": {
-      "ADY": 1
+      "KBD": 5,
+      "COMMON": 1
     },
     "lexemeIds": [
-      "L-KUER-AN"
+      "L-KUER-AN",
+      "L-KBD-02612",
+      "L-KBD-02613",
+      "L-AUTO-00396",
+      "L-WIKT-KBD-30285",
+      "L-WIKT-KBD-30449"
     ]
   },
   {

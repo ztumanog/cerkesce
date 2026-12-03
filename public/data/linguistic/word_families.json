@@ -259,7 +259,6 @@
       "L-AUTO-00392",
       "L-AUTO-00394",
       "L-AUTO-00395",
-      "L-AUTO-00396",
       "L-AUTO-00626",
       "L-AUTO-01124",
       "L-AUTO-01263",
@@ -678,7 +677,6 @@
       "L-KBD-02015",
       "L-KBD-02016",
       "L-KBD-02315",
-      "L-KBD-02612",
       "L-KBD-02613",
       "L-KBD-03551",
       "L-KBD-03604",
@@ -41768,16 +41766,21 @@
   {
     "id": "WF-LOAN-QURAN",
     "lexemeIds": [
-      "L-KUER-AN"
+      "L-KUER-AN",
+      "L-KBD-02612",
+      "L-KBD-02613",
+      "L-AUTO-00396",
+      "L-WIKT-KBD-30285",
+      "L-WIKT-KBD-30449"
     ],
-    "notes": "Kuran. Arapca ḳur'ān odunc.",
+    "notes": "Kur'an ve Kur'an ile ilgili terimler. Arapca alinti (القرآن / Qur'an).",
     "_source": "faz4-diger-2-qw",
     "productivity": {
-      "totalLexemes": 1,
+      "totalLexemes": 6,
       "corpusFrequency": 13
     },
     "conceptIds": [
-      "WHO"
+      "QURAN"
     ],
     "rootForm": "къурӀан",
     "rootId": null
