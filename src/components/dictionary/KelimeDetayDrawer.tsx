@@ -10,6 +10,7 @@ import {
 } from '@radix-ui/themes';
 import type { DialectFilterValue } from '@/components/dictionary/DialectFilter';
 import type { LanguageFilterValue } from '@/components/dictionary/LanguageFilter';
+import { getEtymologyMeta } from '@/components/dictionary/EtymologyFilter';
 import type { DictionaryEntry, SourceContent, SourceSection } from '@/types/dictionary';
 import { normalizeDrawerContent } from '@/lib/normalizers/drawerContent';
 import PaylasimGorseliModal from '@/components/dictionary/PaylasimGorseliModal';
@@ -234,14 +235,6 @@ function loadWordFamilyMap(): Promise<WordFamilyRecord> {
   });
   return cachedFamilyPromise;
 }
-
-const ETYM_LABELS: Record<string, { label: string; color: 'jade' | 'plum' | 'sky' | 'amber' }> = {
-  native: { label: 'Öz Çerkesçe', color: 'jade' },
-  loanword: { label: 'Alıntı', color: 'plum' },
-  loan_compound: { label: 'Alıntı', color: 'plum' },
-  proper_noun: { label: 'Özel İsim', color: 'sky' },
-  affix: { label: 'Ek', color: 'amber' },
-};
 
 function SectionHead({ icon, children, extra }: { icon: React.ReactNode; children: React.ReactNode; extra?: React.ReactNode }) {
   return (
@@ -619,16 +612,14 @@ const variantDisplay = resolveDialectVariantDisplay({
             {seciliKelime.ipa && (
               <Badge size="1" color="cyan" variant="soft" highContrast className="font-mono">[{seciliKelime.ipa}]</Badge>
             )}
-            {seciliKelime.etymologyType && ETYM_LABELS[String(seciliKelime.etymologyType).toLowerCase()] && (
-              <Badge
-                size="1"
-                color={ETYM_LABELS[String(seciliKelime.etymologyType).toLowerCase()].color}
-                variant="soft"
-                highContrast
-              >
-                {ETYM_LABELS[String(seciliKelime.etymologyType).toLowerCase()].label}
-              </Badge>
-            )}
+            {(() => {
+              const etymBadge = getEtymologyMeta(seciliKelime.etymologyType);
+              return etymBadge ? (
+                <Badge size="1" color={etymBadge.color} variant="soft" highContrast>
+                  {etymBadge.label}
+                </Badge>
+              ) : null;
+            })()}
             {seciliKelime.corpusFrequency ? (
               <Badge size="1" color="amber" variant="soft" highContrast>{seciliKelime.corpusFrequency} kullanım</Badge>
             ) : null}

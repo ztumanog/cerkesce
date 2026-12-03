@@ -25,6 +25,7 @@ import {
 } from '@/components/dictionary/LanguageFilter';
 import {
   type EtymologyFilterValue,
+  normalizeEtymologyCategory,
 } from '@/components/dictionary/EtymologyFilter';
 import FilterDropdown from '@/components/dictionary/FilterDropdown';
 import AramaGecmisi from '@/components/dictionary/AramaGecmisi';
@@ -246,8 +247,7 @@ export default function SozlukEkrani() {
       }
 
       if (etymologyFilter !== 'ALL') {
-        const rawEtym = (kelime.etymologyType || '').toLowerCase();
-        const canonicalEtym = rawEtym === 'loan_compound' ? 'loanword' : rawEtym;
+        const canonicalEtym = normalizeEtymologyCategory(kelime.etymologyType);
         if (canonicalEtym !== etymologyFilter) return false;
       }
 
@@ -268,17 +268,15 @@ export default function SozlukEkrani() {
     const counts: Record<EtymologyFilterValue, number> = {
       ALL: sonuclar.length,
       native: 0,
+      borrowed: 0,
       loanword: 0,
       proper_noun: 0,
       affix: 0,
     };
 
     sonuclar.forEach((kelime) => {
-      const k = (kelime.etymologyType || '').toLowerCase();
-      if (k === 'native') counts.native++;
-      else if (k === 'loanword' || k === 'loan_compound') counts.loanword++;
-      else if (k === 'proper_noun') counts.proper_noun++;
-      else if (k === 'affix') counts.affix++;
+      const cat = normalizeEtymologyCategory(kelime.etymologyType);
+      if (cat) counts[cat]++;
     });
 
     return counts;

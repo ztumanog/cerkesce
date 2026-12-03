@@ -22,7 +22,22 @@ export type CanonicalPartOfSpeech =
   | 'phrase'
   | 'unknown';
 
-export type EtymologyType = 'native' | 'loanword' | 'proper_noun' | 'hybrid' | 'unknown';
+export type EtymologyType =
+  | 'native'
+  | 'derived'
+  | 'compound'
+  | 'borrowed'
+  | 'loanword'
+  | 'loan_compound'
+  | 'proper_noun'
+  | 'hybrid'
+  | 'affix'
+  | 'unknown';
+
+/**
+ * Tarihsel ödünçleme entegrasyon katmanı (ADR-GOV-017).
+ */
+export type IntegrationPeriod = 'pre_diaspora' | 'post_diaspora_regional' | 'uncertain';
 
 /**
  * Çerkesçe fiil yapısındaki 5 ardışık biçimbirim bölgesi (slot şablonu).

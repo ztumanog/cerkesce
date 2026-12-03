@@ -5,6 +5,7 @@ import { ChevronRight, Star, BookOpen, Tag, Sprout, GitBranch } from 'lucide-rea
 import Link from 'next/link';
 import { Card, Flex, Box, Text, Heading, Badge, IconButton } from '@radix-ui/themes';
 import { KaynakItem } from '@/types/dictionary';
+import { getEtymologyMeta } from '@/components/dictionary/EtymologyFilter';
 import { resolveDialectVariantDisplay } from '@/lib/linguistic/dialectVariantsHelper';
 
 const POS_TR: Record<string, string> = {
@@ -146,18 +147,6 @@ const formatKaynakDetayi = (kaynakItem: unknown): string => {
   return 'Bilinmeyen Kaynak';
 };
 
-const getEtimolojiRozeti = (
-  etym?: string | null
-): { label: string; color: 'jade' | 'plum' | 'sky' | 'amber' } | null => {
-  if (!etym) return null;
-  const k = etym.toLowerCase();
-  if (k === 'native') return { label: 'Öz Çerkesçe', color: 'jade' };
-  if (k === 'loanword' || k === 'loan_compound') return { label: 'Alıntı', color: 'plum' };
-  if (k === 'proper_noun') return { label: 'Özel İsim', color: 'sky' };
-  if (k === 'affix') return { label: 'Ek', color: 'amber' };
-  return null;
-};
-
 const getFrekansRozeti = (freq?: number): { label: string; color: 'amber' | 'orange' | 'indigo' } | null => {
   if (!freq || freq < 50) return null;
   if (freq >= 1000) return { label: 'Çekirdek Kelime', color: 'amber' };
@@ -177,7 +166,7 @@ export const KelimeKarti: React.FC<KelimeKartiProps> = ({
   const kaynaklar = data.kaynaklar || [];
   const ilkKaynak = kaynaklar[0];
   const frekansRozeti = getFrekansRozeti(data.corpusFrequency);
-  const etimolojiRozeti = getEtimolojiRozeti(data.etymologyType);
+  const etimolojiRozeti = getEtymologyMeta(data.etymologyType);
   const dialectDisplay = resolveDialectVariantDisplay({
     form: data.kelime || data.form,
     dialect: data.dialect || data.lehce,

@@ -2,7 +2,38 @@
 
 import React from 'react';
 
-export type EtymologyFilterValue = 'ALL' | 'native' | 'loanword' | 'proper_noun' | 'affix';
+export type EtymologyFilterValue = 'ALL' | 'native' | 'borrowed' | 'loanword' | 'proper_noun' | 'affix';
+
+export type EtymologyBadgeColor = 'jade' | 'plum' | 'sky' | 'amber' | 'orange';
+
+export interface EtymologyDisplayMeta {
+  filterCategory: Exclude<EtymologyFilterValue, 'ALL'>;
+  label: string;
+  color: EtymologyBadgeColor;
+}
+
+const ETYMOLOGY_META: Record<string, EtymologyDisplayMeta> = {
+  native: { filterCategory: 'native', label: 'Öz Çerkesçe', color: 'jade' },
+  derived: { filterCategory: 'native', label: 'Öz Çerkesçe', color: 'jade' },
+  compound: { filterCategory: 'native', label: 'Öz Çerkesçe', color: 'jade' },
+  borrowed: { filterCategory: 'borrowed', label: 'Tarihsel Ödünç', color: 'orange' },
+  loanword: { filterCategory: 'loanword', label: 'Alıntı', color: 'plum' },
+  loan_compound: { filterCategory: 'loanword', label: 'Alıntı', color: 'plum' },
+  proper_noun: { filterCategory: 'proper_noun', label: 'Özel İsim', color: 'sky' },
+  affix: { filterCategory: 'affix', label: 'Ek', color: 'amber' },
+};
+
+/** Normalizes raw `etymologyType` values onto canonical filter buckets (ADR-GOV-017). */
+export function normalizeEtymologyCategory(etym?: string | null): Exclude<EtymologyFilterValue, 'ALL'> | null {
+  if (!etym) return null;
+  return ETYMOLOGY_META[etym.trim().toLowerCase()]?.filterCategory ?? null;
+}
+
+/** Resolves Turkish badge label and color for an `etymologyType` value (ADR-GOV-017). */
+export function getEtymologyMeta(etym?: string | null): EtymologyDisplayMeta | null {
+  if (!etym) return null;
+  return ETYMOLOGY_META[etym.trim().toLowerCase()] ?? null;
+}
 
 export interface EtymologyFilterProps {
   value: EtymologyFilterValue;
@@ -14,6 +45,7 @@ export function EtymologyFilter({ value, onChange, counts }: EtymologyFilterProp
   const options: Array<{ id: EtymologyFilterValue; label: string }> = [
     { id: 'ALL', label: 'Tümü' },
     { id: 'native', label: 'Öz Çerkesçe' },
+    { id: 'borrowed', label: 'Tarihsel Ödünç' },
     { id: 'loanword', label: 'Alıntı' },
     { id: 'proper_noun', label: 'Özel İsim' },
     { id: 'affix', label: 'Ek' },

@@ -99,7 +99,8 @@ for (const x of lexemes) {
 
   if (!rid && rids.length === 0) {
     rootEmpty += 1;
-    if (x.etymologyType !== 'loanword') {
+    // ADR-GOV-017: loanword, borrowed ve loan_compound yerli kok kuyruguna girmez
+    if (x.etymologyType !== 'loanword' && x.etymologyType !== 'borrowed' && x.etymologyType !== 'loan_compound') {
       rootEmptyNative += 1;
     }
   }

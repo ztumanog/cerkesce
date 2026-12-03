@@ -13,6 +13,7 @@ import {
   CanonicalPartOfSpeech,
   CircassianDialect,
   EtymologyType,
+  IntegrationPeriod,
   VerbTransitivity,
   normalizePartOfSpeech,
 } from '../grammar';
@@ -82,6 +83,15 @@ export interface Lexeme {
 
   /** Etimolojik köken sınıfı */
   etymologyType?: EtymologyType;
+
+  /** Tarihsel ödünçleme entegrasyon katmanı (ADR-GOV-017) */
+  integrationPeriod?: IntegrationPeriod;
+
+  /** Etimolojik kaynak dil (ADR-0007 sourceLanguage ile çakışmaz) */
+  donorLanguage?: string;
+
+  /** Kontrollü anlamsal alan etiketi */
+  semanticDomain?: string;
 
   /** Doğrudan bağlı kök kimlikleri */
   rootIds?: string[];
