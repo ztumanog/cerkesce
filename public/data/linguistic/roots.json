@@ -158717,7 +158717,16 @@
     "conceptId": "TWITE",
     "wordFamilyId": "WF-Kus",
     "source": "Dil Kurasyonu / L-K-YRYK",
-    "note": "Dil Kurasyonu Kaydet ile otomatik senkron."
+    "note": "Dil Kurasyonu Kaydet ile otomatik senkron.",
+    "lexemeIds": [
+      "L-K-YRYK"
+    ],
+    "wordFamily": {
+      "id": "WF-Kus",
+      "lexemeIds": [
+        "L-K-YRYK"
+      ]
+    }
   },
   {
     "id": "R-DYGHE",
@@ -158935,7 +158944,19 @@
       "kabardian": "мурад"
     },
     "notes": "NotebookLM root_adaylari-v2.csv üzerinden eklendi (Arapça alıntı kökü).",
-    "lexemeIds": []
+    "lexemeIds": [
+      "L-MURAD",
+      "L-MURADYNSHEU",
+      "L-MURADYNSHE"
+    ],
+    "wordFamily": {
+      "id": "WF-LOAN-GOAL",
+      "lexemeIds": [
+        "L-MURAD",
+        "L-MURADYNSHEU",
+        "L-MURADYNSHE"
+      ]
+    }
   },
   {
     "id": "R-PSTEW",
@@ -159923,6 +159944,17 @@
       "tr": "çürümek",
       "en": "to rot, to decay",
       "ru": "гнить"
+    },
+    "lexemeIds": [
+      "L-WIKT-KBD-30998",
+      "L-APAZHEV-G3-05"
+    ],
+    "wordFamily": {
+      "id": "WF-FYKH",
+      "lexemeIds": [
+        "L-WIKT-KBD-30998",
+        "L-APAZHEV-G3-05"
+      ]
     }
   },
   {
@@ -159933,6 +159965,15 @@
       "tr": "yayılıp yatmak",
       "en": "to sprawl, to flop down",
       "ru": "развалиться"
+    },
+    "lexemeIds": [
+      "L-APAZHEV-G3-07"
+    ],
+    "wordFamily": {
+      "id": "WF-UUTS1",
+      "lexemeIds": [
+        "L-APAZHEV-G3-07"
+      ]
     }
   },
   {
@@ -159943,6 +159984,15 @@
       "tr": "silmek, kurulanmak",
       "en": "to wipe dry",
       "ru": "вытереться"
+    },
+    "lexemeIds": [
+      "L-APAZHEV-G3-09"
+    ],
+    "wordFamily": {
+      "id": "WF-PYL1E",
+      "lexemeIds": [
+        "L-APAZHEV-G3-09"
+      ]
     }
   },
   {
@@ -159953,8 +160003,16 @@
     "semanticDomains": [],
     "source": "faz4-i6-fix",
     "wordFamily": {
-      "id": "WF-SHCHY"
-    }
+      "id": "WF-SHCHY",
+      "lexemeIds": [
+        "L-SHCHY",
+        "L-SHCHYRYSHCH"
+      ]
+    },
+    "lexemeIds": [
+      "L-SHCHY",
+      "L-SHCHYRYSHCH"
+    ]
   },
   {
     "id": "R-LOAN-STEEL",
@@ -159964,8 +160022,14 @@
     "semanticDomains": [],
     "source": "faz4-i6-fix",
     "wordFamily": {
-      "id": "WF-LOAN-STEEL"
-    }
+      "id": "WF-LOAN-STEEL",
+      "lexemeIds": [
+        "L-CHCHYR-ADY"
+      ]
+    },
+    "lexemeIds": [
+      "L-CHCHYR-ADY"
+    ]
   },
   {
     "id": "R-LOAN-GOAL",
@@ -159975,8 +160039,14 @@
     "semanticDomains": [],
     "source": "faz4-i6-fix",
     "wordFamily": {
-      "id": "WF-LOAN-GOAL"
-    }
+      "id": "WF-LOAN-GOAL",
+      "lexemeIds": [
+        "L-MURADYF"
+      ]
+    },
+    "lexemeIds": [
+      "L-MURADYF"
+    ]
   },
   {
     "id": "R-LOAN-DELEGATION",
@@ -159986,8 +160056,14 @@
     "semanticDomains": [],
     "source": "faz4-i6-fix",
     "wordFamily": {
-      "id": "WF-LOAN-DELEGATION"
-    }
+      "id": "WF-LOAN-DELEGATION",
+      "lexemeIds": [
+        "L-KBD-00879"
+      ]
+    },
+    "lexemeIds": [
+      "L-KBD-00879"
+    ]
   },
   {
     "id": "R-LOAN-HONOR",
@@ -159997,8 +160073,14 @@
     "semanticDomains": [],
     "source": "faz4-i6-fix",
     "wordFamily": {
-      "id": "WF-LOAN-HONOR"
-    }
+      "id": "WF-LOAN-HONOR",
+      "lexemeIds": [
+        "L-NAMYS"
+      ]
+    },
+    "lexemeIds": [
+      "L-NAMYS"
+    ]
   },
   {
     "id": "R-NUM-7",
@@ -160008,8 +160090,14 @@
     "semanticDomains": [],
     "source": "faz4-i6-fix",
     "wordFamily": {
-      "id": "WF-NUM-7"
-    }
+      "id": "WF-NUM-7",
+      "lexemeIds": [
+        "L-BLY"
+      ]
+    },
+    "lexemeIds": [
+      "L-BLY"
+    ]
   },
   {
     "id": "R-ETHNONYM-CIRCASSIAN",
@@ -160019,8 +160107,14 @@
     "semanticDomains": [],
     "source": "faz4-i6-fix",
     "wordFamily": {
-      "id": "WF-ETHNONYM-CIRCASSIAN"
-    }
+      "id": "WF-ETHNONYM-CIRCASSIAN",
+      "lexemeIds": [
+        "L-SHERDJES"
+      ]
+    },
+    "lexemeIds": [
+      "L-SHERDJES"
+    ]
   },
   {
     "id": "R-ZAQUE",
@@ -160030,8 +160124,18 @@
     "semanticDomains": [],
     "source": "faz4-i6-fix",
     "wordFamily": {
-      "id": "WF-ZAQUE"
-    }
+      "id": "WF-ZAQUE",
+      "lexemeIds": [
+        "L-ZAKUEE",
+        "L-YAZAKEOU",
+        "L-ZAKUEEPSHCH"
+      ]
+    },
+    "lexemeIds": [
+      "L-ZAKUEE",
+      "L-YAZAKEOU",
+      "L-ZAKUEEPSHCH"
+    ]
   },
   {
     "id": "R-T1YS",
@@ -160684,12 +160788,18 @@
     "notes": "Yansıma/ifade fiil ve isim kökü.",
     "_source": "notebooklm-curation-2026",
     "wordFamily": {
-      "id": "WF-ZHGHYZHGH",
+      "id": "WF-ZHGEY",
       "lexemeIds": [
+        "L-ZHGHEY",
+        "L-ZHGHYRU",
         "L-ZHGHYZHGH",
         "L-KBD-00741",
         "L-KBD-01374",
-        "L-ZHGHYZHGHYZHGH"
+        "L-KBD-01375",
+        "L-ZHGHEIP1E",
+        "L-K-ESHCHKH",
+        "L-ZHGHYDZ",
+        "L-ZHGHYRYB"
       ]
     },
     "lexemeIds": [
@@ -161412,7 +161522,7 @@
     "notes": "NotebookLM: хэгъэзыхьын ('zorlamak') koku; зых ('egmek/bicmek') kokunden fonetik ayri (/ħ/ vs /x/).",
     "_source": "notebooklm-curation-2026",
     "wordFamily": {
-      "id": "WF-ZYHH",
+      "id": "WF-XEGHEZYH",
       "lexemeIds": [
         "L-XEZYGHEZYHYN",
         "L-XEGHEZYHYNSHEU",
@@ -161726,19 +161836,43 @@
     "notes": "NotebookLM: isinma/kor olma koku ('bakmak' плъэ kokunden ayri es sesli).",
     "_source": "notebooklm-curation-2026",
     "wordFamily": {
-      "id": "WF-PLHY_HEAT",
+      "id": "WF-PLHYZH",
       "lexemeIds": [
+        "L-PLHYZH",
+        "L-PLHYZHY",
         "L-GHEPLHYNYGHE",
-        "L-KEEPLHYSHCHA",
-        "L-ZESHCH-EPLHAUE",
-        "L-ZZSHCH-EPLHEN"
+        "L-PLHYZHYFE",
+        "L-PLHYZH-F-YTS-AFE",
+        "L-VERIFIED-01042",
+        "L-VERIFIED-01053",
+        "L-VERIFIED-01308",
+        "L-VERIFIED-02022",
+        "L-P-YSHCH-EN",
+        "L-PYZHYK-YN",
+        "L-TEZHYHYN",
+        "L-KEEP-YSHCH-EN",
+        "L-ZYPLHYHAK-UE",
+        "L-TEDIEN",
+        "L-KEEPLHAP-E",
+        "L-PLHYZYN",
+        "L-PYZHYHYN",
+        "L-XEDIEN",
+        "L-ZYPLHYHYP-E",
+        "L-PLHYRSTYR",
+        "L-XEPLHYHYNYGHE",
+        "L-EPLHYGHUE",
+        "L-EPLHYGHE",
+        "L-KEYXEPLHYK-YN",
+        "L-KEEPLHYHYNYGHE",
+        "L-PLHYFETS-E",
+        "L-PLHYFEBE"
       ]
     },
     "lexemeIds": [
       "L-GHEPLHYNYGHE",
-      "L-KEEPLHYSHCHA",
+      "L-ZZSHCH-EPLHEN",
       "L-ZESHCH-EPLHAUE",
-      "L-ZZSHCH-EPLHEN"
+      "L-KEEPLHYSHCHA"
     ]
   },
   {
@@ -162534,17 +162668,15 @@
     "notes": "Klasik Kabardeyce sözlük (cerkes_aliy.pdf s.10) ve AIG 2006: бгэ (beddua), бгэрей (söven/bedduacı), зэрабгыж (адыг. бгэ + -ж).",
     "_source": "notebooklm-curation-2026",
     "wordFamily": {
-      "id": "WF-R-BGE",
+      "id": "WF-BGE",
       "lexemeIds": [
-        "L-BGE",
-        "L-AUTO-00428",
-        "L-ZERABGYZH"
+        "L-BGE"
       ]
     },
     "lexemeIds": [
+      "L-ZERABGYZH",
       "L-BGE",
-      "L-AUTO-00428",
-      "L-ZERABGYZH"
+      "L-AUTO-00428"
     ]
   },
   {
@@ -163201,7 +163333,7 @@
     "notes": "Amaltus MORF onaylı kök morfem: къуаргъ (ворон, ворона; ses yansıması kökenli).",
     "_source": "notebooklm-curation-2026",
     "wordFamily": {
-      "id": "WF-R-KUEARGH",
+      "id": "WF-KUARG",
       "lexemeIds": [
         "L-KUEARGH"
       ]
@@ -163235,7 +163367,7 @@
     "notes": "Amaltus MORF onaylı kök morfem: къунтх (удочка / olta; bk. бдзэкъунтх).",
     "_source": "notebooklm-curation-2026",
     "wordFamily": {
-      "id": "WF-R-KUNTKH",
+      "id": "WF-QUNTH",
       "lexemeIds": [
         "L-VERIFIED-02224"
       ]
@@ -163736,17 +163868,15 @@
     "notes": "Temel isim kökü ve bileşikleri: махъшэбз (dişi deve), махъшэц (deve tüyü), махъшэджэду (leopar).",
     "_source": "notebooklm-curation-2026",
     "wordFamily": {
-      "id": "WF-R-MAKHSH",
+      "id": "WF-MAKHSHEBZ",
       "lexemeIds": [
-        "L-MAKHSHEBZ",
-        "L-MAKHSHETS",
-        "L-MAKHSHEDZHEDU"
+        "L-MAKHSHEBZ"
       ]
     },
     "lexemeIds": [
+      "L-MAKHSHEDZHEDU",
       "L-MAKHSHEBZ",
-      "L-MAKHSHETS",
-      "L-MAKHSHEDZHEDU"
+      "L-MAKHSHETS"
     ]
   },
   {
@@ -165361,10 +165491,9 @@
     "notes": "Boğaz/gırtlak adı ve türevi (кьурмакъейсыдж 'âdem elması').",
     "_source": "notebooklm-curation-2026",
     "wordFamily": {
-      "id": "WF-R-KURMAK",
+      "id": "WF-QW-MAQUEY",
       "lexemeIds": [
-        "L-KBD-02618",
-        "L-KURMAKEEYSYDZH"
+        "L-KBD-02618"
       ]
     },
     "lexemeIds": [

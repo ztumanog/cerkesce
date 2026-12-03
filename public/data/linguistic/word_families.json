@@ -20534,27 +20534,6 @@
     "rootId": "R-BZH"
   },
   {
-    "id": "WF-OAK_TREE",
-    "rootIds": [
-      "R-CHYGAY"
-    ],
-    "conceptIds": [
-      "OAK_TREE"
-    ],
-    "morphemeIds": [],
-    "notes": "Otomatik onarıldı (lexemes.json referansı)",
-    "_source": "word_families.json",
-    "lexemeIds": [
-      "L-CHYGEY"
-    ],
-    "productivity": {
-      "totalLexemes": 1,
-      "corpusFrequency": 6
-    },
-    "rootForm": "чъыгай",
-    "rootId": "R-CHYGAY"
-  },
-  {
     "id": "WF-OD",
     "rootIds": [
       "R-OD"
@@ -122533,23 +122512,6 @@
     "rootId": null
   },
   {
-    "id": "WF-BATAT",
-    "conceptIds": [
-      "YAM"
-    ],
-    "morphemeIds": [],
-    "notes": "karisik govde ailesi",
-    "_source": "mixed-batch-2026-safe",
-    "lexemeIds": [],
-    "productivity": {
-      "lemmaCount": 1,
-      "totalLexemes": 1,
-      "corpusFrequency": 0
-    },
-    "rootForm": "батат",
-    "rootId": null
-  },
-  {
     "id": "WF-BAUEN",
     "conceptIds": [
       "ATTRACT_NOTICE",
@@ -139292,25 +139254,6 @@
     "rootId": null
   },
   {
-    "id": "WF-KHAP1",
-    "conceptIds": [
-      "MEZARLIK_KABRISTAN"
-    ],
-    "morphemeIds": [],
-    "notes": "karisik govde ailesi - batch 21",
-    "_source": "mixed-batch21-2026-safe",
-    "lexemeIds": [
-      "L-KHAP1E"
-    ],
-    "productivity": {
-      "lemmaCount": 1,
-      "totalLexemes": 1,
-      "corpusFrequency": 0
-    },
-    "rootForm": "кхъапІэ",
-    "rootId": null
-  },
-  {
     "id": "WF-KHUAK_EPYK",
     "conceptIds": [
       "CONIFEROUS"
@@ -153192,23 +153135,6 @@
     "rootId": null
   },
   {
-    "id": "WF-SAKEAT",
-    "conceptIds": [
-      "DEFECT"
-    ],
-    "morphemeIds": [],
-    "notes": "karisik govde ailesi",
-    "_source": "mixed-batch-2026-safe",
-    "lexemeIds": [],
-    "productivity": {
-      "lemmaCount": 1,
-      "totalLexemes": 1,
-      "corpusFrequency": 0
-    },
-    "rootForm": "сакъат",
-    "rootId": null
-  },
-  {
     "id": "WF-SAKEYNYGHENSH",
     "conceptIds": [
       "CARELESS",
@@ -163671,23 +163597,6 @@
     "rootId": null
   },
   {
-    "id": "WF-CHEMPIONAT",
-    "conceptIds": [
-      "CHAMPIONSHIP"
-    ],
-    "morphemeIds": [],
-    "notes": "karisik govde ailesi - batch 50",
-    "_source": "mixed-batch50-2026-safe",
-    "lexemeIds": [],
-    "productivity": {
-      "lemmaCount": 1,
-      "totalLexemes": 1,
-      "corpusFrequency": 0
-    },
-    "rootForm": "чемпионат",
-    "rootId": null
-  },
-  {
     "id": "WF-CHIPS",
     "conceptIds": [
       "POTATO_CHIP"
@@ -169081,23 +168990,6 @@
       "corpusFrequency": 0
     },
     "rootForm": "хишӀэн",
-    "rootId": null
-  },
-  {
-    "id": "WF-KHELHAGH",
-    "conceptIds": [
-      "MASS"
-    ],
-    "morphemeIds": [],
-    "notes": "auto govde ailesi - formdan uretildi",
-    "_source": "auto-batch-2026-safe",
-    "lexemeIds": [],
-    "productivity": {
-      "lemmaCount": 1,
-      "totalLexemes": 1,
-      "corpusFrequency": 0
-    },
-    "rootForm": "хъэлъагъ",
     "rootId": null
   },
   {
@@ -175292,7 +175184,8 @@
     "id": "WF-FYKH",
     "rootId": "R-FYKH",
     "lexemeIds": [
-      "L-APAZHEV-G3-05"
+      "L-APAZHEV-G3-05",
+      "L-WIKT-KBD-30998"
     ]
   },
   {
@@ -175478,30 +175371,6 @@
     ],
     "rootForm": "лӀэ",
     "rootId": "R-L1E"
-  },
-  {
-    "id": "WF-ZHGHYZHGH",
-    "_source": "notebooklm-curation-2026",
-    "lexemeIds": [
-      "L-ZHGHYZHGH",
-      "L-KBD-00741",
-      "L-KBD-01374",
-      "L-ZHGHYZHGHYZHGH"
-    ],
-    "productivity": {
-      "totalLexemes": 4,
-      "corpusFrequency": 12
-    },
-    "rootIds": [
-      "R-ZHGHYZHGH"
-    ],
-    "conceptIds": [
-      "ONOMATOPOEIA",
-      "SMALL",
-      "YEAR"
-    ],
-    "rootForm": "жьгъыжьгъ",
-    "rootId": "R-ZHGHYZHGH"
   },
   {
     "id": "WF-ULEU",
@@ -175874,33 +175743,6 @@
     "rootId": "R-KHUZ"
   },
   {
-    "id": "WF-ZYHH",
-    "_source": "notebooklm-curation-2026",
-    "lexemeIds": [
-      "L-XEZYGHEZYHYN",
-      "L-XEGHEZYHYNSHEU",
-      "L-XEGHEZYHYNSHE",
-      "L-XEGHEZYHA",
-      "L-XEGHEZYHYNYGHE"
-    ],
-    "productivity": {
-      "totalLexemes": 5,
-      "corpusFrequency": 0
-    },
-    "rootIds": [
-      "R-ZYHH"
-    ],
-    "conceptIds": [
-      "ACT_COERCING",
-      "A_GUY_WITHOUT_COERCION",
-      "FORCED",
-      "VOLUNTARY",
-      "YEAR"
-    ],
-    "rootForm": "зыхь",
-    "rootId": "R-ZYHH"
-  },
-  {
     "id": "WF-KUESHCH1",
     "_source": "notebooklm-curation-2026",
     "lexemeIds": [
@@ -176032,27 +175874,6 @@
     ],
     "rootForm": "хуэзэ",
     "rootId": "R-KHUEZE"
-  },
-  {
-    "id": "WF-PLHY_HEAT",
-    "_source": "notebooklm-curation-2026",
-    "lexemeIds": [
-      "L-GHEPLHYNYGHE",
-      "L-KEEPLHYSHCHA"
-    ],
-    "productivity": {
-      "totalLexemes": 2,
-      "corpusFrequency": 11
-    },
-    "rootIds": [
-      "R-PLHY_HEAT"
-    ],
-    "conceptIds": [
-      "OVERHEATED",
-      "YEAR"
-    ],
-    "rootForm": "плъы",
-    "rootId": "R-PLHY_HEAT"
   },
   {
     "id": "WF-DYRKY",
@@ -176429,29 +176250,6 @@
     "rootId": "R-HETIY"
   },
   {
-    "id": "WF-R-BGE",
-    "_source": "notebooklm-curation-2026",
-    "lexemeIds": [
-      "L-BGE",
-      "L-AUTO-00428",
-      "L-ZERABGYZH"
-    ],
-    "productivity": {
-      "totalLexemes": 3,
-      "corpusFrequency": 0
-    },
-    "rootIds": [
-      "R-BGE"
-    ],
-    "conceptIds": [
-      "CURSE",
-      "LOVING_OFTEN_UTTER_CURSES",
-      "PERSON"
-    ],
-    "rootForm": "бгэ",
-    "rootId": "R-BGE"
-  },
-  {
     "id": "WF-R-NUM-6",
     "_source": "notebooklm-curation-2026",
     "lexemeIds": [
@@ -176821,44 +176619,6 @@
     "rootId": "R-UEKHU"
   },
   {
-    "id": "WF-R-KUEARGH",
-    "_source": "notebooklm-curation-2026",
-    "lexemeIds": [
-      "L-KUEARGH"
-    ],
-    "productivity": {
-      "totalLexemes": 1,
-      "corpusFrequency": 16
-    },
-    "rootIds": [
-      "R-KUEARGH"
-    ],
-    "conceptIds": [
-      "CROW"
-    ],
-    "rootForm": "къуаргъ",
-    "rootId": "R-KUEARGH"
-  },
-  {
-    "id": "WF-R-KUNTKH",
-    "_source": "notebooklm-curation-2026",
-    "lexemeIds": [
-      "L-VERIFIED-02224"
-    ],
-    "productivity": {
-      "totalLexemes": 1,
-      "corpusFrequency": 5
-    },
-    "rootIds": [
-      "R-KUNTKH"
-    ],
-    "conceptIds": [
-      "STURGEON"
-    ],
-    "rootForm": "къунтх",
-    "rootId": "R-KUNTKH"
-  },
-  {
     "id": "WF-R-KUEENTKH",
     "_source": "notebooklm-curation-2026",
     "lexemeIds": [
@@ -177127,29 +176887,6 @@
     ],
     "rootForm": "тхынтх",
     "rootId": "R-TKHINTKH"
-  },
-  {
-    "id": "WF-R-MAKHSH",
-    "_source": "notebooklm-curation-2026",
-    "lexemeIds": [
-      "L-MAKHSHEBZ",
-      "L-MAKHSHETS",
-      "L-MAKHSHEDZHEDU"
-    ],
-    "productivity": {
-      "totalLexemes": 3,
-      "corpusFrequency": 0
-    },
-    "rootIds": [
-      "R-MAKHSH"
-    ],
-    "conceptIds": [
-      "CAMELS_HAIR",
-      "FEMALE_CAMEL",
-      "LEOPARD"
-    ],
-    "rootForm": "махъшэ",
-    "rootId": "R-MAKHSH"
   },
   {
     "id": "WF-R-RIT1",
@@ -177936,27 +177673,6 @@
     ],
     "rootForm": "хъэрж",
     "rootId": "R-KHERZH"
-  },
-  {
-    "id": "WF-R-KURMAK",
-    "_source": "notebooklm-curation-2026",
-    "lexemeIds": [
-      "L-KBD-02618",
-      "L-KURMAKEEYSYDZH"
-    ],
-    "productivity": {
-      "totalLexemes": 2,
-      "corpusFrequency": 0
-    },
-    "rootIds": [
-      "R-KURMAK"
-    ],
-    "conceptIds": [
-      "APPLE",
-      "BODY_PART"
-    ],
-    "rootForm": "къурмакъей",
-    "rootId": "R-KURMAK"
   },
   {
     "id": "WF-R-CHET-FOLD",
