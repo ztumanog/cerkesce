@@ -302,6 +302,27 @@ export class MorphologyAnalyzer {
       }
     }
 
+    // MORPH-GHENYGHE: -гъэныгъэ soyut isim kapisi
+    {
+      const GHENYGHE_SUFFIX = 'гъэныгъэ';
+      if (input.endsWith(GHENYGHE_SUFFIX) && input.length > GHENYGHE_SUFFIX.length + 1) {
+        const baseStem = input.slice(0, -GHENYGHE_SUFFIX.length);
+        const infinitiveGuess = baseStem + 'н';
+        const baseVerbEntry = this.safeFindEntry(infinitiveGuess) || this.safeFindEntry(baseStem);
+        if (baseVerbEntry?.pos?.toLowerCase() === 'verb') {
+          const wholeEntry = this.safeFindEntry(input);
+          const dictEntry = wholeEntry || baseVerbEntry;
+          const morphemes = [
+            { morpheme: baseStem, type: 'root', meaningTr: baseVerbEntry?.meaningTr, glossTr: 'Fiil govdesi: ' + infinitiveGuess },
+            { morpheme: GHENYGHE_SUFFIX, type: 'derivation', glossTr: 'Soyut isim / eylem adi (-гъэныгъэ)' },
+          ];
+          const counts = this.calculateCounts(morphemes);
+          const extra = this.enrichWithLemmaAndRoot(input, baseStem, dictEntry);
+          return { input: rawInput, word: rawInput, root: baseStem, lemma: extra.lemma, rootId: extra.rootId, rootType: extra.rootType, source: 'noun', dictionaryEntry: dictEntry, confidence: 0.95, morphemes, ...counts };
+        }
+      }
+    }
+
     // 3. FIIL - Wiki (-12..+7) + Arkadiev (2020) guncelli yol
     const prefixRes = this.verbPrefixDecompiler.parse(input);
     const verbSuffRes = this.verbSuffixDecompiler.parse(prefixRes.stem, (prefixRes.prefixes?.length ?? 0) > 0);
