@@ -256,6 +256,52 @@ export class MorphologyAnalyzer {
       }
     }
 
+    // MORPH-TSE: -цӀэ bilesik isim kapisi
+    // фӀэщӀыгъэцӀэ -> фӀэ- + щӀы- + -гъэ + цӀэ
+    // ӀэщӀыгъэцӀэ -> Ӏэ- + щӀы- + -гъэ + цӀэ
+    // FIIL yolundan ONCE: ф- kisi oneki diye koparilmasin, цӀэ yutulmasin.
+    {
+      const TSE_SUFFIX = 'цӀэ';
+      if (input.endsWith(TSE_SUFFIX) && input.length > TSE_SUFFIX.length + 4) {
+        const base = input.slice(0, -TSE_SUFFIX.length); // фӀэщӀыгъэ / ӀэщӀыгъэ
+        if (base.endsWith('гъэ') && base.length >= 5) {
+          const wholeEntry = this.safeFindEntry(input);
+          const dictEntry = wholeEntry || this.safeFindEntry(base);
+          // Ic cozumleme: фӀэ- / Ӏэ- + щӀы- + -гъэ
+          let inner: MorphemeDetail[] = [];
+          if (base.startsWith('фӀэщӀы')) {
+            inner = [
+              { morpheme: 'фӀэ', type: 'prefix', glossTr: 'Deger bicme / adlandirma (фӀэ-)' },
+              { morpheme: 'щӀы', type: 'root', glossTr: 'Yapmak / olusturmak (щӀын)' },
+              { morpheme: 'гъэ', type: 'derivation', glossTr: 'Soyut isim / adlandirma (-гъэ)' },
+            ];
+          } else if (base.startsWith('ӀэщӀы')) {
+            inner = [
+              { morpheme: 'Ӏэ', type: 'root', glossTr: 'El (Ӏэ)' },
+              { morpheme: 'щӀы', type: 'root', glossTr: 'Yapmak / uretmek (щӀын)' },
+              { morpheme: 'гъэ', type: 'derivation', glossTr: 'Soyut isim / zanaat (-гъэ)' },
+            ];
+          } else {
+            // Genel: X-гъэ + цӀэ -> X-гъэ govde + цӀэ bilesen
+            inner = [{ morpheme: base, type: 'root', meaningTr: dictEntry?.meaningTr }];
+          }
+          const morphemes: MorphemeDetail[] = [
+            ...inner,
+            { morpheme: TSE_SUFFIX, type: 'root', glossTr: 'Isim / ad (цӀэ)' },
+          ];
+          const counts = this.calculateCounts(morphemes);
+          const extra = this.enrichWithLemmaAndRoot(input, base, dictEntry);
+          return {
+            input: rawInput, word: rawInput,
+            root: base, lemma: extra.lemma,
+            rootId: extra.rootId, rootType: extra.rootType,
+            source: 'compound', dictionaryEntry: dictEntry, confidence: 0.95,
+            morphemes, ...counts,
+          };
+        }
+      }
+    }
+
     // 3. FIIL - Wiki (-12..+7) + Arkadiev (2020) guncelli yol
     const prefixRes = this.verbPrefixDecompiler.parse(input);
     const verbSuffRes = this.verbSuffixDecompiler.parse(prefixRes.stem, (prefixRes.prefixes?.length ?? 0) > 0);
