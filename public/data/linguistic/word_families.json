@@ -17462,7 +17462,8 @@
       "L-LHYKUEEN",
       "L-WIKT-KBD-35475",
       "L-APAZHEV-G8-19",
-      "L-APAZHEV-G10-14"
+      "L-APAZHEV-G10-14",
+      "L-LYSHCH1ENYGE"
     ],
     "productivity": {
       "totalLexemes": 26,
@@ -23757,7 +23758,8 @@
       "L-KHEKHYGUE-37952",
       "L-APAZHEV-G10-02",
       "L-PSHCHYSHCHKHUE",
-      "L-PSHCHYZEKHUES"
+      "L-PSHCHYZEKHUES",
+      "L-UPSHCHYNYFYN"
     ],
     "productivity": {
       "totalLexemes": 115,
@@ -54576,7 +54578,8 @@
       "L-ZEXEDYZHEN",
       "L-ZEXUEDIT",
       "L-KBDNEW-40905",
-      "L-MYPKHUEDU"
+      "L-MYPKHUEDU",
+      "L-KHEDEFYN"
     ],
     "notes": "Üzerine dikmek, ilintelmek ailesi (д).",
     "productivity": {
@@ -178146,5 +178149,24 @@
     ],
     "rootForm": "тхыӀупщӀэ",
     "rootId": "R-TXY-UPSHCH"
+  },
+  {
+    "id": "WF-R-BYRGUE",
+    "_source": "notebooklm-curation-2026",
+    "lexemeIds": [
+      "L-APAZHEV-P3-049"
+    ],
+    "productivity": {
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootIds": [
+      "R-BYRGUE"
+    ],
+    "conceptIds": [
+      "FARMING"
+    ],
+    "rootForm": "быргуэ-быргуэ",
+    "rootId": "R-BYRGUE"
   }
 ]

@@ -30960,7 +30960,8 @@
         "L-KHEKHYGUE-37952",
         "L-PSHCHYSHCHKHUE",
         "L-PSHCH-YL",
-        "L-PSHCHYZEKHUES"
+        "L-PSHCHYZEKHUES",
+        "L-UPSHCHYNYFYN"
       ]
     },
     "lexemeIds": [
@@ -31088,7 +31089,8 @@
       "L-KHEKHYGUE-37952",
       "L-PSHCHYSHCHKHUE",
       "L-PSHCH-YL",
-      "L-PSHCHYZEKHUES"
+      "L-PSHCHYZEKHUES",
+      "L-UPSHCHYNYFYN"
     ]
   },
   {
@@ -35327,7 +35329,8 @@
         "L-MYLYD",
         "L-LHYKUEEN",
         "L-WIKT-KBD-35475",
-        "L-LHYZYGHEKHU"
+        "L-LHYZYGHEKHU",
+        "L-LYSHCH1ENYGE"
       ]
     },
     "lexemeIds": [
@@ -35355,7 +35358,8 @@
       "L-LHYKUEEN",
       "L-LYGHEZHA",
       "L-WIKT-KBD-35475",
-      "L-LHYZYGHEKHU"
+      "L-LHYZYGHEKHU",
+      "L-LYSHCH1ENYGE"
     ]
   },
   {
@@ -54902,7 +54906,8 @@
       "L-ZERYZEXUEMYDE",
       "L-KBDNEW-40905",
       "L-ZETEDYTEN",
-      "L-MYPKHUEDU"
+      "L-MYPKHUEDU",
+      "L-KHEDEFYN"
     ],
     "productivity": {
       "lexemeCount": 33,
@@ -54944,7 +54949,8 @@
         "L-ZERYZEXUEMYDE",
         "L-KBDNEW-40905",
         "L-ZETEDYTEN",
-        "L-MYPKHUEDU"
+        "L-MYPKHUEDU",
+        "L-KHEDEFYN"
       ]
     }
   },
@@ -56383,7 +56389,8 @@
       "L-ZELHY-UXAK-UE",
       "L-PXYXA",
       "L-ZEXEXYNYGHE",
-      "L-KEIXYNYGHE"
+      "L-KEIXYNYGHE",
+      "L-ZEBGYRYXYN"
     ],
     "productivity": {
       "lexemeCount": 51,
@@ -56445,7 +56452,8 @@
         "L-AUTO-01144",
         "L-PXYXA",
         "L-ZEXEXYNYGHE",
-        "L-KEIXYNYGHE"
+        "L-KEIXYNYGHE",
+        "L-ZEBGYRYXYN"
       ]
     }
   },
@@ -166716,6 +166724,39 @@
     },
     "lexemeIds": [
       "L-TKHUEYAGHE"
+    ]
+  },
+  {
+    "id": "R-BYRGUE",
+    "form": "быргуэ-быргуэ",
+    "ipa": "bǝrgʷɐˈbǝrgʷɐ",
+    "primaryMeaning": "harman dövme taşı/silindiri; bir tür tırmık",
+    "secondaryMeanings": [
+      "каток для молотьбы; разновидность бороны",
+      "threshing roller stone; harrow"
+    ],
+    "semanticDomains": [
+      "Tarım",
+      "Aletler"
+    ],
+    "dialectVariants": {
+      "kbd": "быргуэ-быргуэ"
+    },
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0,
+      "compoundCount": 0
+    },
+    "notes": "Arkaik tarım aleti adı (top-top ses ünlemi быргу-быргу'dan ayrıdır).",
+    "_source": "notebooklm-curation-2026",
+    "wordFamily": {
+      "id": "WF-R-BYRGUE",
+      "lexemeIds": [
+        "L-APAZHEV-P3-049"
+      ]
+    },
+    "lexemeIds": [
+      "L-APAZHEV-P3-049"
     ]
   }
 ]
