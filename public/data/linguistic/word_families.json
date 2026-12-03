@@ -17722,7 +17722,9 @@
       "L-ABAZE-P4-009",
       "L-ABAZE-P4-016",
       "L-MESHCH1EN",
-      "L-YAGEMESHCH1A"
+      "L-YAGEMESHCH1A",
+      "L-ZYMASHCH-E",
+      "L-ZYMASHCH-EK-E"
     ],
     "productivity": {
       "totalLexemes": 8,
@@ -19520,7 +19522,6 @@
       "L-KHARZYNEN",
       "L-KHARZYNESHCH",
       "L-KHARZYNEU",
-      "L-KHATE",
       "L-KHUENEN",
       "L-KHYBEY",
       "L-KHYDAN",
@@ -39466,7 +39467,11 @@
       "L-APAZHEV-P3-038",
       "L-APAZHEV-P3-040",
       "L-VERIFIED-02249",
-      "L-NEZHES"
+      "L-NEZHES",
+      "L-BATAT",
+      "L-CHEMPIONAT",
+      "L-WIKT-KBD-30328",
+      "L-SAKEAT"
     ],
     "productivity": {
       "totalLexemes": 403,
@@ -50843,7 +50848,8 @@
       "L-T-EK-URE",
       "L-T-EK-U-T-EK-U",
       "L-WIKT-KBD-31218",
-      "L-KBDNEW-40983"
+      "L-KBDNEW-40983",
+      "L-ZYT-EK-U"
     ],
     "notes": "az ailesi (тӀэкӀу).",
     "productivity": {
@@ -54261,10 +54267,7 @@
       "L-ZYGUERK-E",
       "L-ZYK-I",
       "L-ZYKEEGHEZEK-YN",
-      "L-ZYMASHCH-E",
-      "L-ZYMASHCH-EK-E",
       "L-ZYSHCH-YP-E",
-      "L-ZYT-EK-U",
       "L-ZYT-OSHCH-YRYPSHCH",
       "L-ZYT-USHCH",
       "L-ZYUIK",
@@ -69065,8 +69068,7 @@
     ],
     "morphemeIds": [],
     "lexemeIds": [
-      "L-AT",
-      "L-WIKT-KBD-30328"
+      "L-AT"
     ],
     "notes": "rehavet ailesi (ат).",
     "productivity": {
@@ -122538,9 +122540,7 @@
     "morphemeIds": [],
     "notes": "karisik govde ailesi",
     "_source": "mixed-batch-2026-safe",
-    "lexemeIds": [
-      "L-BATAT"
-    ],
+    "lexemeIds": [],
     "productivity": {
       "lemmaCount": 1,
       "totalLexemes": 1,
@@ -153199,9 +153199,7 @@
     "morphemeIds": [],
     "notes": "karisik govde ailesi",
     "_source": "mixed-batch-2026-safe",
-    "lexemeIds": [
-      "L-SAKEAT"
-    ],
+    "lexemeIds": [],
     "productivity": {
       "lemmaCount": 1,
       "totalLexemes": 1,
@@ -161600,7 +161598,8 @@
     "notes": "karisik govde ailesi - batch 48",
     "_source": "mixed-batch48-2026-safe",
     "lexemeIds": [
-      "L-KHAT"
+      "L-KHAT",
+      "L-KHATE"
     ],
     "productivity": {
       "lemmaCount": 1,
@@ -161608,7 +161607,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "хъат",
-    "rootId": null
+    "rootId": "R-KHAT",
+    "rootIds": [
+      "R-KHAT"
+    ]
   },
   {
     "id": "WF-KHEIGHUEY",
@@ -163676,9 +163678,7 @@
     "morphemeIds": [],
     "notes": "karisik govde ailesi - batch 50",
     "_source": "mixed-batch50-2026-safe",
-    "lexemeIds": [
-      "L-CHEMPIONAT"
-    ],
+    "lexemeIds": [],
     "productivity": {
       "lemmaCount": 1,
       "totalLexemes": 1,

@@ -3650,7 +3650,6 @@
       "L-TEBENEN",
       "L-NEPENCH",
       "L-NEBGYRISHCH",
-      "L-KHATE",
       "L-XEGHENEN",
       "L-EYANE",
       "L-AVTOBUS",
@@ -28360,7 +28359,9 @@
         "L-MASHCH-E-MASHCH-EURE",
         "L-WIKT-KBD-29478",
         "L-MASHCH1EDYDE",
-        "L-KHEKHYGUE-37980"
+        "L-KHEKHYGUE-37980",
+        "L-ZYMASHCH-E",
+        "L-ZYMASHCH-EK-E"
       ]
     },
     "lexemeIds": [
@@ -28376,9 +28377,7 @@
       "L-GHEMASHCH-EN",
       "L-EMASHCH-ELHEMASHCH-E",
       "L-ESHCH-EMASHCH-E",
-      "L-ZYMASHCH-E",
       "L-GUMASHCH-AGHE",
-      "L-ZYMASHCH-EK-E",
       "L-MASHCH-U",
       "L-MASHCH-AGHE",
       "L-WIKT-KBD-29478",
@@ -28397,7 +28396,9 @@
       "L-ABAZE-P4-009",
       "L-ABAZE-P4-016",
       "L-MESHCH1EN",
-      "L-YAGEMESHCH1A"
+      "L-YAGEMESHCH1A",
+      "L-ZYMASHCH-E",
+      "L-ZYMASHCH-EK-E"
     ],
     "translations": {
       "tr": "az, küçük",
@@ -53743,10 +53744,8 @@
       "L-EGHEZYP-ENSHE",
       "L-ZYT-USHCH",
       "L-ZEGHEZEK-YN",
-      "L-ZYT-EK-U",
       "L-ZEGHEZYN",
       "L-ZYGHE",
-      "L-ZYMASHCH-E",
       "L-ZERYZEGUEN",
       "L-ZERYZEDZEN",
       "L-XUEGHEZYXYN",
@@ -53756,7 +53755,6 @@
       "L-ZYKEEGHEZEK-YN",
       "L-ZYDEGHEZEN",
       "L-ZYUIK",
-      "L-ZYMASHCH-EK-E",
       "L-ZYT-OSHCH-YRYPSHCH",
       "L-KEYDEGHEZEZHYN",
       "L-KEYDEGHEZEIN",
@@ -53932,9 +53930,7 @@
         "L-EGHEZYP-ENSHE",
         "L-ZYT-USHCH",
         "L-ZEGHEZEK-YN",
-        "L-ZYT-EK-U",
         "L-ZEGHEZYN",
-        "L-ZYMASHCH-E",
         "L-ZERYZEGUEN",
         "L-ZERYZEDZEN",
         "L-XUEGHEZYXYN",
@@ -53943,7 +53939,6 @@
         "L-ZYKEEGHEZEK-YN",
         "L-ZYDEGHEZEN",
         "L-ZYUIK",
-        "L-ZYMASHCH-EK-E",
         "L-ZYT-OSHCH-YRYPSHCH",
         "L-KEYGUEGHEZYN",
         "L-KEYDEGHEZEZHYN",
@@ -73262,11 +73257,11 @@
       "L-KBD-00562",
       "L-KBD-04214",
       "L-KBD-04215",
-      "L-ZYT-EK-U",
       "L-AUTO-00636",
       "L-T-EK-U-T-EK-UU",
       "L-WIKT-KBD-31218",
-      "L-KBDNEW-40983"
+      "L-KBDNEW-40983",
+      "L-ZYT-EK-U"
     ],
     "productivity": {
       "lexemeCount": 8,
@@ -73286,7 +73281,8 @@
         "L-T-EK-URE",
         "L-T-EK-U-T-EK-U",
         "L-WIKT-KBD-31218",
-        "L-KBDNEW-40983"
+        "L-KBDNEW-40983",
+        "L-ZYT-EK-U"
       ]
     }
   },
@@ -76965,8 +76961,7 @@
       "SAMPIYON"
     ],
     "lexemeIds": [
-      "L-VERIFIED-00266",
-      "L-CHEMPIONAT"
+      "L-VERIFIED-00266"
     ],
     "productivity": {
       "lexemeCount": 1,
@@ -80666,7 +80661,6 @@
       "L-AUTO-00832",
       "L-AUTO-00833",
       "L-AUTO-00841",
-      "L-KHAT",
       "L-TYKH",
       "L-SHCH1YKH",
       "L-WIKT-KBD-31267",
@@ -104714,12 +104708,7 @@
     ],
     "lexemeIds": [
       "L-AT",
-      "L-KHAT",
-      "L-SAKEAT",
-      "L-BATAT",
-      "L-CHEMPIONAT",
-      "L-ADRESAT",
-      "L-WIKT-KBD-30328"
+      "L-ADRESAT"
     ],
     "productivity": {
       "lexemeCount": 1,
@@ -104730,8 +104719,7 @@
     "wordFamily": {
       "id": "WF-AT",
       "lexemeIds": [
-        "L-AT",
-        "L-WIKT-KBD-30328"
+        "L-AT"
       ]
     }
   },
@@ -106420,7 +106408,6 @@
       "L-KBD-04748",
       "L-XUESAKEYU-RE",
       "L-XUESAKEYPEU-RE",
-      "L-SAKEAT",
       "L-WIKT-KBD-33695",
       "L-ZYKHUESAKYREY",
       "L-FYSAK"
@@ -124094,8 +124081,7 @@
       "COMMISSAR"
     ],
     "lexemeIds": [
-      "L-VOENKOM",
-      "L-WIKT-KBD-30328"
+      "L-VOENKOM"
     ],
     "productivity": {
       "lexemeCount": 1,
@@ -136099,8 +136085,11 @@
     "id": "R-GHUPTS",
     "form": "гъупцӀ",
     "ipa": "",
-    "primaryMeaning": "BİRAZ, KISMEN",
-    "secondaryMeanings": [],
+    "primaryMeaning": "yüzeyi hafifçe kurumak, kabuk tutmak, sertleşmek",
+    "secondaryMeanings": [
+      "hafifçe kurumak",
+      "sertleşmek"
+    ],
     "semanticDomains": [
       "NEPEREH_CH_DRY"
     ],
@@ -136118,7 +136107,8 @@
       "lexemeIds": [
         "L-TEGHUPTS-YK-YN"
       ]
-    }
+    },
+    "notes": "Faz 2 Adım 56: A_LITTLE kavramından kalma 'BİRAZ, KISMEN' başlığı düzeltildi."
   },
   {
     "id": "R-LYPSHCH",
@@ -143271,8 +143261,7 @@
     "lexemeIds": [
       "L-AUTO-00421",
       "L-BATE",
-      "L-GHEBATE",
-      "L-BATAT"
+      "L-GHEBATE"
     ],
     "productivity": {
       "lexemeCount": 1,
@@ -167830,6 +167819,41 @@
       "L-SHSHEZHYE-ADY",
       "L-SEDZE",
       "L-EDAKEESE"
+    ]
+  },
+  {
+    "id": "R-KHAT",
+    "form": "хъат",
+    "ipa": "χat",
+    "primaryMeaning": "değer, önem, ciddiyet / (esk.) zerre, azıcık",
+    "secondaryMeanings": [
+      "önem, kıymet",
+      "kırıntı, ufak şey (esk.)"
+    ],
+    "semanticDomains": [
+      "abstract",
+      "quantity"
+    ],
+    "dialectVariants": {
+      "kbd": "хъат"
+    },
+    "productivity": {
+      "lemmaCount": 0,
+      "corpusFrequency": 0,
+      "compoundCount": 0
+    },
+    "notes": "Faz 2 Adım 56: Wiktionary ([хъат] + -э) ve Amcad Camuha (obs. trifle) verisiyle R-AT / R-NE kovalarından ayrıştırıldı.",
+    "_source": "notebooklm-curation-2026",
+    "wordFamily": {
+      "id": "WF-KHAT",
+      "lexemeIds": [
+        "L-KHAT",
+        "L-KHATE"
+      ]
+    },
+    "lexemeIds": [
+      "L-KHAT",
+      "L-KHATE"
     ]
   }
 ]

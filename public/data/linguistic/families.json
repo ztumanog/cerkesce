@@ -6651,14 +6651,13 @@
       "R-VOYENKOM"
     ],
     "rootCount": 2,
-    "lexemeCount": 2,
+    "lexemeCount": 1,
     "corpusFrequency": 0,
     "dialects": {
       "KBD": 2
     },
     "lexemeIds": [
-      "L-AT",
-      "L-WIKT-KBD-30328"
+      "L-AT"
     ]
   },
   {
@@ -9147,14 +9146,12 @@
       "R-BAT"
     ],
     "rootCount": 2,
-    "lexemeCount": 1,
+    "lexemeCount": 0,
     "corpusFrequency": 0,
     "dialects": {
       "KBD": 1
     },
-    "lexemeIds": [
-      "L-BATAT"
-    ]
+    "lexemeIds": []
   },
   {
     "id": "WF-BATKH",
@@ -12640,7 +12637,7 @@
       "R-ZERYGW"
     ],
     "rootCount": 52,
-    "lexemeCount": 421,
+    "lexemeCount": 425,
     "corpusFrequency": 5374,
     "dialects": {
       "COMMON": 108,
@@ -13068,7 +13065,11 @@
       "L-APAZHEV-P3-038",
       "L-APAZHEV-P3-040",
       "L-VERIFIED-02249",
-      "L-NEZHES"
+      "L-NEZHES",
+      "L-BATAT",
+      "L-CHEMPIONAT",
+      "L-WIKT-KBD-30328",
+      "L-SAKEAT"
     ]
   },
   {
@@ -16778,14 +16779,12 @@
       "R-CHYEMPION"
     ],
     "rootCount": 2,
-    "lexemeCount": 1,
+    "lexemeCount": 0,
     "corpusFrequency": 0,
     "dialects": {
       "KBD": 1
     },
-    "lexemeIds": [
-      "L-CHEMPIONAT"
-    ]
+    "lexemeIds": []
   },
   {
     "id": "WF-CHEMY",
@@ -51816,16 +51815,18 @@
     "kind": "root-family",
     "rootIds": [
       "R-AT",
-      "R-KH"
+      "R-KH",
+      "R-KHAT"
     ],
-    "rootCount": 2,
-    "lexemeCount": 1,
+    "rootCount": 3,
+    "lexemeCount": 2,
     "corpusFrequency": 0,
     "dialects": {
       "KBD": 1
     },
     "lexemeIds": [
-      "L-KHAT"
+      "L-KHAT",
+      "L-KHATE"
     ]
   },
   {
@@ -71155,7 +71156,7 @@
       "R-MASHCH"
     ],
     "rootCount": 1,
-    "lexemeCount": 23,
+    "lexemeCount": 25,
     "corpusFrequency": 66,
     "dialects": {
       "COMMON": 1,
@@ -71185,7 +71186,9 @@
       "L-ABAZE-P4-009",
       "L-ABAZE-P4-016",
       "L-MESHCH1EN",
-      "L-YAGEMESHCH1A"
+      "L-YAGEMESHCH1A",
+      "L-ZYMASHCH-E",
+      "L-ZYMASHCH-EK-E"
     ]
   },
   {
@@ -77905,7 +77908,7 @@
       "R-ӀEMYSHCHӀ"
     ],
     "rootCount": 146,
-    "lexemeCount": 463,
+    "lexemeCount": 462,
     "corpusFrequency": 8001,
     "dialects": {
       "KBD": 355,
@@ -78166,7 +78169,6 @@
       "L-KHARZYNEN",
       "L-KHARZYNESHCH",
       "L-KHARZYNEU",
-      "L-KHATE",
       "L-KHUENEN",
       "L-KHYBEY",
       "L-KHYDAN",
@@ -100127,14 +100129,12 @@
       "R-SAQH"
     ],
     "rootCount": 2,
-    "lexemeCount": 1,
+    "lexemeCount": 0,
     "corpusFrequency": 0,
     "dialects": {
       "KBD": 1
     },
-    "lexemeIds": [
-      "L-SAKEAT"
-    ]
+    "lexemeIds": []
   },
   {
     "id": "WF-SAKEYNYGHENSH",
@@ -118540,7 +118540,7 @@
       "R-TEKU"
     ],
     "rootCount": 1,
-    "lexemeCount": 10,
+    "lexemeCount": 11,
     "corpusFrequency": 396,
     "dialects": {
       "COMMON": 3,
@@ -118556,7 +118556,8 @@
       "L-T-EK-URE",
       "L-WIKT-KBD-31218",
       "L-ZYT-EK-UK-E",
-      "L-KBDNEW-40983"
+      "L-KBDNEW-40983",
+      "L-ZYT-EK-U"
     ]
   },
   {
@@ -141895,7 +141896,7 @@
       "R-Z"
     ],
     "rootCount": 35,
-    "lexemeCount": 100,
+    "lexemeCount": 97,
     "corpusFrequency": 37,
     "dialects": {
       "COMMON": 9,
@@ -141990,10 +141991,7 @@
       "L-ZYGUERK-E",
       "L-ZYK-I",
       "L-ZYKEEGHEZEK-YN",
-      "L-ZYMASHCH-E",
-      "L-ZYMASHCH-EK-E",
       "L-ZYSHCH-YP-E",
-      "L-ZYT-EK-U",
       "L-ZYT-OSHCH-YRYPSHCH",
       "L-ZYT-USHCH",
       "L-ZYUIK",
