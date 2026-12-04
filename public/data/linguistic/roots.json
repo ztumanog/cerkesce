@@ -4620,7 +4620,7 @@
       "kabardian": "псы"
     },
     "productivity": {
-      "lemmaCount": 298,
+      "lemmaCount": 299,
       "corpusFrequency": 12349,
       "adyFreq": 2420,
       "kbdFreq": 3906
@@ -4838,6 +4838,7 @@
         "L-ENISEY",
         "L-IND",
         "L-KONGO",
+        "L-KEEPS",
         "L-MISSISIPI",
         "L-OB",
         "L-PSYGHEKEABZE",
@@ -5200,6 +5201,7 @@
       "L-ENISEY",
       "L-IND",
       "L-KONGO",
+      "L-KEEPS",
       "L-MISSISIPI",
       "L-OB",
       "L-PSYGHEKEABZE",
@@ -11724,7 +11726,7 @@
       "kabardian": "пӀэ"
     },
     "productivity": {
-      "lemmaCount": 101,
+      "lemmaCount": 102,
       "corpusFrequency": 510,
       "compoundCount": 40,
       "adyFreq": 353,
@@ -11775,6 +11777,7 @@
         "L-ZEGUEDAP",
         "L-P-EIGHESHCH",
         "L-P-EREP-EREN",
+        "L-KEYGUEP-EN",
         "L-KEERENDASHCHPYUPSYK",
         "L-P-ESHCH-A",
         "L-ZETEP-A",
@@ -11936,6 +11939,7 @@
       "L-ZEGUEDAP",
       "L-P-EIGHESHCH",
       "L-P-EREP-EREN",
+      "L-KEYGUEP-EN",
       "L-KEERENDASHCHPYUPSYK",
       "L-P-ESHCH-A",
       "L-ZETEP-A",
@@ -20462,7 +20466,7 @@
       "kabardian": "кхъуэ"
     },
     "productivity": {
-      "lemmaCount": 32,
+      "lemmaCount": 33,
       "dictionarySources": 5,
       "corpusFrequency": 89,
       "adyFreq": 1118,
@@ -20515,6 +20519,7 @@
         "L-KHUEDZE",
         "L-KHUESHCH",
         "L-KHUEKHU-KBD",
+        "L-KEXUEBZ",
         "L-AMU",
         "L-KHUEAMU",
         "L-KHUEBANE",
@@ -20573,6 +20578,7 @@
       "L-KHUEDZE",
       "L-KHUESHCH",
       "L-KHUEKHU-KBD",
+      "L-KEXUEBZ",
       "L-AMU",
       "L-KHUEAMU",
       "L-KHUEBANE",
@@ -25314,7 +25320,7 @@
       "kabardian": "щы"
     },
     "productivity": {
-      "lemmaCount": 454,
+      "lemmaCount": 455,
       "corpusFrequency": 10017
     },
     "notes": "C-11.4: uc koku.",
@@ -25726,6 +25732,7 @@
         "L-SHCHESHCH-ANE",
         "L-ESHCHESHCH-ANE",
         "L-ZEGHESHCH-YN",
+        "L-KEYZERYXESHCH",
         "L-KEYZESHCH-EKUEEZHYN",
         "L-SHCHY-ENK-E",
         "L-ZYKEEGHESHCH-EN",
@@ -26427,6 +26434,7 @@
       "L-SHCHESHCH-ANE",
       "L-ESHCHESHCH-ANE",
       "L-ZEGHESHCH-YN",
+      "L-KEYZERYXESHCH",
       "L-KEYZESHCH-EKUEEZHYN",
       "L-SHCHY-ENK-E",
       "L-ZYKEEGHESHCH-EN",
@@ -26951,7 +26959,7 @@
     "primaryMeaning": "iyi, güzel (фӀы)",
     "productivity": {
       "corpusFrequency": 2102,
-      "lemmaCount": 130
+      "lemmaCount": 131
     },
     "wordFamily": {
       "id": "WF-FIY",
@@ -26994,6 +27002,7 @@
         "L-F-YSHCH-E",
         "L-F-EMYF-YNYGHE",
         "L-F-EF-YNYGHE",
+        "L-ZYGHEFYN",
         "L-F-YSHCHEU",
         "L-GUASHCH-AF-E",
         "L-KEYXEFIIK-YN",
@@ -27127,6 +27136,7 @@
       "L-F-YSHCH-E",
       "L-F-EMYF-YNYGHE",
       "L-F-EF-YNYGHE",
+      "L-ZYGHEFYN",
       "L-F-YSHCHEU",
       "L-GUASHCH-AF-E",
       "L-KEYXEFIIK-YN",
@@ -52598,6 +52608,7 @@
       "L-PYSHCHTYK-YN",
       "L-ISHCHTHEN",
       "L-ZESHCH-ESHCHTEN",
+      "L-KEYXESHCHTYK-YNSHE",
       "L-DEGHESHCHTYN",
       "L-XESHCHTYK-YN",
       "L-KEYXESHCHT",
@@ -52680,7 +52691,7 @@
     "productivity": {
       "lexemeCount": 103,
       "conceptCount": 62,
-      "lemmaCount": 103,
+      "lemmaCount": 104,
       "corpusFrequency": 270
     },
     "_source": "lexemes-sync-2026",
@@ -52712,6 +52723,7 @@
         "L-PYSHCHTYK-YN",
         "L-ISHCHTHEN",
         "L-ZESHCH-ESHCHTEN",
+        "L-KEYXESHCHTYK-YNSHE",
         "L-DEGHESHCHTYN",
         "L-XESHCHTYK-YN",
         "L-KEYXESHCHT",
@@ -71420,6 +71432,7 @@
       "L-F-EGHENEN",
       "L-UNEN-KBD",
       "L-NAT-EKEEB",
+      "L-KEIMYNE-AUE",
       "L-XUZESHCH-ENEN",
       "L-KEYZESHCH-ENEZHYN",
       "L-KEYZESHCH-ENEN",
@@ -71549,7 +71562,7 @@
     "productivity": {
       "lexemeCount": 230,
       "conceptCount": 137,
-      "lemmaCount": 230,
+      "lemmaCount": 231,
       "corpusFrequency": 2137
     },
     "_source": "lexemes-sync-2026",
@@ -71661,6 +71674,7 @@
         "L-F-EGHENEN",
         "L-UNEN-KBD",
         "L-NAT-EKEEB",
+        "L-KEIMYNE-AUE",
         "L-XUZESHCH-ENEN",
         "L-KEYZESHCH-ENEZHYN",
         "L-KEYZESHCH-ENEN",
@@ -81193,6 +81207,7 @@
       "L-WIKT-KBD-35994",
       "L-WIKT-KBD-36614",
       "L-WIKT-KBD-36771",
+      "L-IKUKHA",
       "L-KASHCHA",
       "L-KUTE",
       "L-SHKHEKUENYGE",
@@ -81205,7 +81220,7 @@
     "productivity": {
       "lexemeCount": 125,
       "conceptCount": 106,
-      "lemmaCount": 125,
+      "lemmaCount": 126,
       "corpusFrequency": 226
     },
     "_source": "lexemes-sync-2026",
@@ -81329,6 +81344,7 @@
         "L-WIKT-KBD-35994",
         "L-WIKT-KBD-36614",
         "L-WIKT-KBD-36771",
+        "L-IKUKHA",
         "L-KASHCHA",
         "L-KUTE",
         "L-SHKHEKUENYGE",
@@ -82137,6 +82153,7 @@
       "L-ULHHE-YX",
       "L-ERYLHHEN",
       "L-SHCH-ELHHEP-E",
+      "L-ZHINTTELHHE",
       "L-ZYBGHURYLHHEN",
       "L-ZYZEF-ELHHEN",
       "L-ZEPYLHHEN",
@@ -82232,7 +82249,7 @@
     "productivity": {
       "lexemeCount": 136,
       "conceptCount": 78,
-      "lemmaCount": 136,
+      "lemmaCount": 137,
       "corpusFrequency": 550
     },
     "_source": "lexemes-sync-2026",
@@ -82284,6 +82301,7 @@
         "L-ULHHE-YX",
         "L-ERYLHHEN",
         "L-SHCH-ELHHEP-E",
+        "L-ZHINTTELHHE",
         "L-ZYBGHURYLHHEN",
         "L-ZYZEF-ELHHEN",
         "L-ZEPYLHHEN",
@@ -96106,6 +96124,7 @@
       "L-F-IPSHCHHEN",
       "L-XEGHEPSHCH-EN",
       "L-XEPSHCH-YK-YU",
+      "L-EGHEPSHCHA",
       "L-K-ELHYPSHCHYN",
       "L-ZEGHAPSHCHE",
       "L-ZEGHEPSHCH-YN",
@@ -96196,7 +96215,7 @@
     "productivity": {
       "lexemeCount": 181,
       "conceptCount": 115,
-      "lemmaCount": 181,
+      "lemmaCount": 182,
       "corpusFrequency": 613
     },
     "_source": "lexemes-sync-2026",
@@ -96298,6 +96317,7 @@
         "L-F-IPSHCHHEN",
         "L-XEGHEPSHCH-EN",
         "L-XEPSHCH-YK-YU",
+        "L-EGHEPSHCHA",
         "L-K-ELHYPSHCHYN",
         "L-ZEGHAPSHCHE",
         "L-ZEGHEPSHCH-YN",
@@ -111414,6 +111434,7 @@
       "L-URYT-ET-YN",
       "L-F-ET-ETEN",
       "L-PXYT-ET-YN",
+      "L-KEIT-ET",
       "L-T-ET-EN",
       "L-AUTO-00790",
       "L-AUTO-01032",
@@ -111463,7 +111484,7 @@
     "productivity": {
       "lexemeCount": 73,
       "conceptCount": 45,
-      "lemmaCount": 73,
+      "lemmaCount": 74,
       "corpusFrequency": 244
     },
     "_source": "lexemes-sync-2026",
@@ -111498,6 +111519,7 @@
         "L-URYT-ET-YN",
         "L-F-ET-ETEN",
         "L-PXYT-ET-YN",
+        "L-KEIT-ET",
         "L-T-ET-EN",
         "L-AUTO-00790",
         "L-AUTO-01032",
@@ -112470,6 +112492,7 @@
       "L-KUEATSE",
       "L-KUEATSESHCH-EZH",
       "L-KUEATSEXES",
+      "L-KUEATSEKEALE",
       "L-KUEATSE-CHYTSE",
       "L-KUATSECHYTSALE",
       "L-KUATSECHYTSE"
@@ -112477,7 +112500,7 @@
     "productivity": {
       "lexemeCount": 6,
       "conceptCount": 6,
-      "lemmaCount": 6,
+      "lemmaCount": 7,
       "corpusFrequency": 13
     },
     "_source": "lexemes-sync-2026",
@@ -112487,6 +112510,7 @@
         "L-KUEATSE",
         "L-KUEATSESHCH-EZH",
         "L-KUEATSEXES",
+        "L-KUEATSEKEALE",
         "L-KUEATSE-CHYTSE",
         "L-KUATSECHYTSALE",
         "L-KUATSECHYTSE"
@@ -117484,6 +117508,7 @@
       "L-UZIZHEGHUENU",
       "L-ZHEGHURMA-UU",
       "L-ZHEGHURNAU",
+      "L-FEZHEGHUEH",
       "L-ZHEGHU-ADY",
       "L-WIKT-KBD-28102",
       "L-WIKT-KBD-31035",
@@ -117494,7 +117519,7 @@
     "productivity": {
       "lexemeCount": 10,
       "conceptCount": 10,
-      "lemmaCount": 10,
+      "lemmaCount": 11,
       "corpusFrequency": 22
     },
     "_source": "lexemes-sync-2026",
@@ -117505,6 +117530,7 @@
         "L-UZIZHEGHUENU",
         "L-ZHEGHURMA-UU",
         "L-ZHEGHURNAU",
+        "L-FEZHEGHUEH",
         "L-ZHEGHU-ADY",
         "L-WIKT-KBD-28102",
         "L-WIKT-KBD-31035",
@@ -121312,6 +121338,7 @@
       "L-PYHEK-UE",
       "L-KEYXUEPYHEN",
       "L-TEPYHENYGHE",
+      "L-PYK-PYHE",
       "L-AUTO-00968",
       "L-WIKT-KBD-31070",
       "L-WIKT-KBD-33628",
@@ -121321,7 +121348,7 @@
     "productivity": {
       "lexemeCount": 12,
       "conceptCount": 7,
-      "lemmaCount": 12,
+      "lemmaCount": 13,
       "corpusFrequency": 0
     },
     "_source": "lexemes-sync-2026",
@@ -121335,6 +121362,7 @@
         "L-PYHEK-UE",
         "L-KEYXUEPYHEN",
         "L-TEPYHENYGHE",
+        "L-PYK-PYHE",
         "L-AUTO-00968",
         "L-WIKT-KBD-31070",
         "L-WIKT-KBD-33628",
@@ -192492,6 +192520,96 @@
       "primaryMeaning": "yansıma (отражение)",
       "lexemeIds": [
         "L-KEISHCHYR"
+      ]
+    }
+  },
+  {
+    "id": "R-GHYRBZHER",
+    "form": "гъырбжэр",
+    "primaryMeaning": "ağlak, sızlanan, mızmız kimse",
+    "ipa": "/ʁǝrbʒɐr/",
+    "lexemeIds": [
+      "L-GHYRBZHER"
+    ],
+    "source": "curation-paket2b",
+    "wordFamily": {
+      "id": "WF-GHYRBZHER",
+      "rootForm": "гъырбжэр",
+      "primaryMeaning": "ağlak, sızlanan, mızmız kimse",
+      "lexemeIds": [
+        "L-GHYRBZHER"
+      ]
+    }
+  },
+  {
+    "id": "R-ZISEN",
+    "form": "зисэн",
+    "primaryMeaning": "şaha kalkmak (at); dikelmek",
+    "ipa": "/zisɐn/",
+    "lexemeIds": [
+      "L-ZISEN"
+    ],
+    "source": "curation-paket2b",
+    "wordFamily": {
+      "id": "WF-ZISEN",
+      "rootForm": "зисэн",
+      "primaryMeaning": "şaha kalkmak (at); dikelmek",
+      "lexemeIds": [
+        "L-ZISEN"
+      ]
+    }
+  },
+  {
+    "id": "R-ZEK1ERYS",
+    "form": "зэкӀэрыс",
+    "primaryMeaning": "zakaris (ballı Çerkes tatlısı)",
+    "ipa": "/zɐkʼɐrǝs/",
+    "lexemeIds": [
+      "L-ZEK-ERYS"
+    ],
+    "source": "curation-paket2b",
+    "wordFamily": {
+      "id": "WF-ZEK1ERYS",
+      "rootForm": "зэкӀэрыс",
+      "primaryMeaning": "zakaris (ballı Çerkes tatlısı)",
+      "lexemeIds": [
+        "L-ZEK-ERYS"
+      ]
+    }
+  },
+  {
+    "id": "R-ZE1YPSHCHHEN",
+    "form": "зэӀыпщхьэн",
+    "primaryMeaning": "küçülmek, çekmek, büzülmek",
+    "ipa": "/zɐʔǝpɕħɐn/",
+    "lexemeIds": [
+      "L-ZE-YPSHCHHEN"
+    ],
+    "source": "curation-paket2b",
+    "wordFamily": {
+      "id": "WF-ZE1YPSHCHHEN",
+      "rootForm": "зэӀыпщхьэн",
+      "primaryMeaning": "küçülmek, çekmek, büzülmek",
+      "lexemeIds": [
+        "L-ZE-YPSHCHHEN"
+      ]
+    }
+  },
+  {
+    "id": "R-KEEPSHCHEK",
+    "form": "къепщэкӀын",
+    "primaryMeaning": "etrafında sürünmek; çevresini ölçmek",
+    "ipa": "/qepɕɐkʼǝn/",
+    "lexemeIds": [
+      "L-KEEPSHCHEK-YN"
+    ],
+    "source": "curation-paket2b",
+    "wordFamily": {
+      "id": "WF-KEEPSHCHEK",
+      "rootForm": "къепщэкӀын",
+      "primaryMeaning": "etrafında sürünmek; çevresini ölçmek",
+      "lexemeIds": [
+        "L-KEEPSHCHEK-YN"
       ]
     }
   }
