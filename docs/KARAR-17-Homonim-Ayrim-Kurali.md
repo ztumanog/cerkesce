@@ -48,6 +48,8 @@ KARAR yalnız ayırım ilkesini belirler, kayıt formatını tanımlamaz.
 | лъэпкъ | III | biyoloji tür (bitki/hayvan лӀэужьыгъуэ) | (belirlenecek) | КъэкӀыгъэхэмрэ псэущхьэхэмрэ яӀэ лӀэужьыгъуэхэр. |
 | лъэпкъ | IV | dilbilgisi partikülü | (belirlenecek) | ЩымыӀэныгъэр щӀэзыгъэхуабжьэ частицэ. |
 | кӀэщӀ | — | kadın giysisi (цей теплъэ) | (belirlenecek) | Цей теплъэ зиӀэ, кӀагуэ хьисэпу цейм и пӀэкӀэ е щӀымахуэм джэдыгу щӀагъым щӀэлъу цӀыхухъухэм зэрахьэ щыгъын. |
+| дуней | — | pekiştirme partikülü | (belirlenecek) | Зыгуэр нэхъ хэкъузауэ щыжаӀэкӀэ къагъэсэбэп частицэщ. |
+| щхьэпс | — | akılsız/hafif kişi nitesi | (belirlenecek) | Акъыл, гупсысэ зэтет зимыӀэ, псынщӀэ. |
 
 ## Geriye Dönük Uyum
 
