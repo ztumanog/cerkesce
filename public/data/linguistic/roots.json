@@ -142850,34 +142850,6 @@
     }
   },
   {
-    "id": "R-TRAGYEDIY",
-    "form": "трагедий",
-    "ipa": "",
-    "primaryMeaning": "FACIA",
-    "secondaryMeanings": [],
-    "semanticDomains": [
-      "TRAGEDY"
-    ],
-    "lexemeIds": [
-      "L-TRAGEDIE",
-      "L-TRAGICHESKE"
-    ],
-    "productivity": {
-      "lexemeCount": 2,
-      "conceptCount": 2,
-      "lemmaCount": 2,
-      "corpusFrequency": 0
-    },
-    "_source": "lexemes-sync-2026",
-    "wordFamily": {
-      "id": "WF-TRAGYEDIY",
-      "lexemeIds": [
-        "L-TRAGEDIE",
-        "L-TRAGICHESKE"
-      ]
-    }
-  },
-  {
     "id": "R-TRIBUNAL",
     "form": "трибунал",
     "ipa": "",
@@ -182049,5 +182021,19 @@
       "lemmaCount": 1,
       "corpusFrequency": 0
     }
+  },
+  {
+    "id": "R-LOAN-RUS",
+    "form": "",
+    "ipa": "",
+    "primaryMeaning": "Rusca / uluslararasi alinti (grup kok)",
+    "secondaryMeanings": [],
+    "semanticDomains": [],
+    "source": "loan-group-roots",
+    "wordFamily": null,
+    "lexemeIds": [
+      "L-TRAGEDIE",
+      "L-TRAGICHESKE"
+    ]
   }
 ]
