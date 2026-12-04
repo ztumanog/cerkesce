@@ -1,16 +1,16 @@
 # Çerkesçe Sözlük Veritabanı — Baş Mimara Detaylı Durum & Denetim Raporu
 
-**Tarih:** 2026-12-04 05:43 (P0–P3, T1, `R-BORROWED-AR` & Adım 70–74 Tamamlandı)  
-**Canlı `HEAD`:** `f87be66` + `T1` (`+2.572` `post_diaspora_regional/ru`) paketi  
-**Veri Tabanı Durumu:** `public/data/linguistic/*.json` (P0–P3 + `T1` + `Adım 70–74` uygulandı; P4 `822` yerli kuyruk devam ediyor)  
+**Tarih:** 2026-12-04 05:49 (P0–P3, T1, `R-BORROWED-AR` & Adım 70–75 Tamamlandı)  
+**Canlı `HEAD`:** `28f045e` + Adım 75 paketi  
+**Veri Tabanı Durumu:** `public/data/linguistic/*.json` (P0–P3 + `T1` + `Adım 70–75` uygulandı; P4 `798` yerli kuyruk devam ediyor)  
 
 ---
 
 ## 1. Doğrulama ve Test Özeti (Canlı Ölçüm — 2026-12-04)
 
-| Komut / Kontrol | İlk Denetim (01:44) | **T1 & Adım 74 Sonrası (05:43)** | Kapsam & Notlar |
+| Komut / Kontrol | İlk Denetim (01:44) | **Adım 75 Sonrası (05:49)** | Kapsam & Notlar |
 |---|---|---|---|
-| `npm run validate:data` | `15 / 15 PASS` | **21 / 21 PASS** | `41.846` lexeme · `4.214` kök (`%92,31`) · `7.519` WF/family (`Bos rootId native: 822`, `post_diaspora_regional/ru: 2.652`, `0` senkron sapması) |
+| `npm run validate:data` | `15 / 15 PASS` | **21 / 21 PASS** | `41.846` lexeme · `4.226` kök (`%92,37`) · `7.526` WF/family (`Bos rootId native: 798`, `post_diaspora_regional/ru: 2.659`, `0` senkron sapması) |
 | `npm run test:cert` | `92 / 92 PASS` | **92 / 92 PASS** | `22 / 22` sertifika test dosyası |
 | `npm test` | `1116 / 1117` (1 FAIL) | **1120 / 1120 PASS** | `198 / 198` dosya PASS (`RootExtractor.ts` boş `root.form` koruması + regresyon testi dâhil) |
 
@@ -102,4 +102,4 @@ Canlı veri tabanı çapraz tutarlılık taraması (`scratch/mimar_denetim_live.
 1. **[TAMAMLANDI — P0/P1] Çift Yönlü Senkron & Regresyon Onarımı:** `1.501` kökte `roots.lexemeIds` ↔ `lexemes.rootId` sapması (`1.617` set / `1.230` `wordFamily`), `WF-LOAN-ARABIC` / `WF-BORROWING` / `WF-ALPHABET` sahipliği (`16` kayıt), `4` boş `conceptId` ve `R-TSYKHU.form` (`"цӀых"` → `"цӀыху"` ile `MorphologyApi.test.ts` PASS) temizlendi; `scripts/validate-linguistic.mjs` **21/21** kontrolle kilitlendi.
 2. **[TAMAMLANDI — P2] `38 borrowed_candidate` + `32` Köksüz `borrowed` (`ADR-ROOTS-007`):** `+23` `R-LOAN-*` kökü ile tüm `borrowed` kayıtlar (%100) köke bağlandı; `10` `"din"` alt-dizesi sahte pozitifi ayrıştırıldı.
 3. **[TAMAMLANDI — P3] `164 gray_zone` Taraması:** `+49` `R-LOAN-*` kökü, `80` `pre_diaspora` bağlama ve `77` modern Rusça (`post_diaspora_regional` / `ru`) etiketi yazıldı (`1119/1119` ana + `92/92` cert = **1211/1211 PASS**).
-4. **[DEVAM EDİYOR — P4] Yerli Boş `rootId` & Eski `L-*` Gloss Onarımı (`Adım 70–74` + `T1` Tamam → `822` Kaldı):** `Adım 70–74` ile `+146` yeni kök / `171` bağ ve `T1` ile `+2.572` `post_diaspora_regional/ru` (toplam `2.652`) işlendi; `Grup 8–9` (`211–270`) taraması [grup_08_arastirma.md](file:///d:/projeler/Cerkesce/scratch/grup_08_arastirma.md) + [grup_09_arastirma.md](file:///d:/projeler/Cerkesce/scratch/grup_09_arastirma.md) tamamlandı (`Adım 75` önizlemeye hazır).
+4. **[DEVAM EDİYOR — P4] Yerli Boş `rootId` & Eski `L-*` Gloss Onarımı (`Adım 70–75` + `T1` Tamam → `798` Kaldı):** `Adım 70–75` ile `+158` yeni kök / `197` bağ (`R-LOAN-RUS` ve `R-BORROWED-AR` grup kökleri dâhil) ve `T1` ile `+2.572` `post_diaspora_regional/ru` işlendi; kalan `798` yerli kuyrukta sıradaki dilim **Grup 9–10** taramasına hazır.
