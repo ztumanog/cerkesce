@@ -52,6 +52,18 @@ KARAR yalnız ayırım ilkesini belirler, kayıt formatını tanımlamaz.
 | щхьэпс | — | akılsız/hafif kişi nitesi | (belirlenecek) | Акъыл, гупсысэ зэтет зимыӀэ, псынщӀэ. |
 | къуэ | II | овраг/уэх (derin çukur) | (belirlenecek) | Куууэ псым диха щӀыналъэ, уэх. |
 | къуэ- | — | fiil öneki (arkasında olma/arkasına hareket/arkasından çıkma) | (belirlenecek) | Зыгуэрым и къуагъым щыӀэныгъэ/кӀуэныгъэ/къыкъуэкӀыныгъэ къегъэлъагъуэ. |
+| дауэ | II | tartışma, anlaşmazlık / dedikodu | (belirlenecek) | Зыгуэр зэпаубыдауэ зэныкъуэкныгъэ, зэпсэлъэныгъэ. / Тхьэусыхафэ. |
+| щыгъуэ | — | «o zamanda» (zaman anlamı) | TIME (kayıt etiketi) | А зэманым. |
+| шыр | — | бабыщ balığının çıkardığı ses | (belirlenecek) | Бабыщ зэрыӀуагъэщтыкӀ, абы зэрыхуилъ макъ. |
+| щыщ | — | ses sözcüğü (шых/пыsı akışı sesi) | (belirlenecek) | Шыхэм я кӀий макъ. / Псы ежэхым ищӀ макъ. |
+| хуей | II | orman açıklığı (мэзыкум ağaçsız yer) | (belirlenecek) | Мэзыкум жыг зэрымыту иӀэ щӀы нэщӀ. |
+
+### Concept Düzeltme Notları (Batch 29 tespitleri)
+
+Yazım yapıldı ancak kayıt concept etiketleri tutarsız — GOV düzeltmesi önerilir:
+- **L-FAE** (фае): `FOR` → beyaz bez/iç çamaşırı tanımlarıyla uyumsuz; `WHITE?` olmalı
+- **L-DAUE** (дауэ): `MORNING` → «nasıl» kaydı; `HOW?` olmalı
+- **L-SHCHYGHUE** (щыгъуэ): `TIME` → «matem» kaydı; `MOURNING?` olmalı (zaman anlamı kuyrukta)
 
 ### HOLD — L-KHUN-3 (хъун): kimlik çözümü GOV kararı bekler
 
