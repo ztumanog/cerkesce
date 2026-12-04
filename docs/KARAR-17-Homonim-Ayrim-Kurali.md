@@ -75,6 +75,12 @@ KARAR yalnız ayırım ilkesini belirler, kayıt formatını tanımlamaz.
 `PLANT_KINGDOM → MEASURE` (мера/ölçü), къалэн `CITY → DUTY/TASK`
 (обязанность, задание — etiket къалэ/şehir ile karışmış).
 
+**Batch 34 ekleri:** кuyruğa дамыгъэ (gümüş/нагъыщэ, tanım 3) ve уасэ
+(калым, tanım 2 — resmi sözlük de устар. olarak ayrı işaretlemiş);
+concept notu хъумэ `SPARE → IF/CONDITIONAL` (послелог «если», kaynak teyitli).
+зэуэ (3 zarf tanımı), пэжщ («правda/doğrusu» edatı), лъытэныгъэ (RESPECT, II.
+anlam) kaynak teyitli yazıldı.
+
 **Concept notlarına Batch 32 ekleri:** теплъэ `WAIT → APPEARANCE?` (tanım: görünüş/yüz),
 къабзэ `BOS → CLEAN?` (etiket boş placeholder; tanımlar temiz/güzel/iyi).
 мо (THAT) kullanıcı kaynak teyitli: gösterme zamiri «тот/та/то».
