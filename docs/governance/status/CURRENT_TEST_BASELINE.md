@@ -19,9 +19,9 @@
 | FAIL | 0 |
 
 **Komutlar:** `npm test` (**1119/1119 PASS**) + `npm run test:cert` (**92/92 PASS**) + `npm run validate:data` (**21/21 PASS**)
-**Tarih:** 2026-12-04 03:04 (`41.846` lexeme, `4.129` root, `7.482` WF/family; `Bos rootId native: 928`)
+**Tarih:** 2026-12-04 03:27 (`41.846` lexeme, `4.148` root, `7.492` WF/family; `Bos rootId native: 902`)
 
-> **Not (2026-12-04 P0–P3 & Adım 70–71 Sonrası):** P0–P1 veri/morfoloji onarımı sonrası P2, P3 (`164 gray_zone`), P4 **Adım 70** (`+25` yerli kök) ve **Adım 71** (`+33` yeni kök · `36` bağ) uygulandı (`0` köksüz `borrowed`, `0` senkron sapması). `npm test` + `npm run test:cert` = **1211/1211 PASS**.
+> **Not (2026-12-04 P0–P3 & Adım 70–72 Sonrası):** P0–P1 veri/morfoloji onarımı sonrası P2, P3 (`164 gray_zone`) ve P4 **Adım 70–72** (`+77` yeni kök · `91` bağ) uygulandı (`0` köksüz `borrowed`, `0` senkron sapması). `npm test` + `npm run test:cert` = **1211/1211 PASS**.
 
 ---
 
@@ -62,7 +62,7 @@
 | **2026-11-25 (MULTILINGUAL-RETIRE-001)** | **1072 (+92 cert)** | **−27 ana / −1 cert** | MultilingualExplorer alt sistemi tam emeklilik: 10 kod dosyası (~380 satır) + 11 test dosyası (28 test). Üretim tüketicisi sıfırdı; canlı servis kapsamı kaybı yok (GraphTraversal/Assembler/ConceptId/DTO testleri bağımsız duruyor). Dialect.ts ve DialectTypes.ts KORU kararı. Kod referansı ripgrep ile sıfır doğrulandı, tsc+build PASS |
 | **2026-11-26 (Gunun-Kelimesi-001)** | **1080 (+92 cert)** | **+8 ana** | Günün Kelimesi yeniden yapılandırıldı: build-time havuz (SSOT senses.examples + Abaze İbrahim, 292 KB), örnekli aday önceliklendirme, çevirili iki katmanlı örnek gösterimi; GK-001..008 testleri |
 | **2026-11-27 .. 2026-12-01 (ADR-GOV-016, Alfabe Rehberi & Kürasyon)** | **1102 (+92 cert)** | **+22 ana** | ADR-GOV-016 v1–v3 (`reportGovernance.test.ts`, `/admin/ceviri-denetimi`), `dialectConverter` (`щ/ш`, Palochka, Latin koruması), kompakt `lexemes.json` kürasyon yazım testleri (`bulk-route.test.ts`, `valueObjects.test.ts`), Çerkes Alfabeleri ve Sesletim Rehberi (`/sozluk/alfabe`, `AlphabetGuide.test.ts`) ve `41.899` kayıt veri/çeviri temizliği (`validate:data` 15/15 PASS) |
-| **2026-12-02 .. 2026-12-04 (ADR-GOV-017, ROOTS-007, P0–P3 & Adım 70–71)** | **1119 (+92 cert)** | **+17 ana (0 FAIL)** | P0–P1 veri/morfoloji onarımı + P2/P3 (`78 R-LOAN-*` kökü, `0` köksüz `borrowed`) + **Adım 70–71** (`+58` yeni kök · `65` bağ) + `21/21 validate:data` + `DialectConverter.huvaj.test.ts` (+2) (`41.846` lexeme · `4.129` kök · `7.482` WF/family · `Bos rootId native: 928`) |
+| **2026-12-02 .. 2026-12-04 (ADR-GOV-017, ROOTS-007, P0–P3 & Adım 70–72)** | **1119 (+92 cert)** | **+17 ana (0 FAIL)** | P0–P1 veri/morfoloji onarımı + P2/P3 (`79 R-LOAN-*` kökü, `0` köksüz `borrowed`) + **Adım 70–72** (`+77` yeni kök · `91` bağ) + `21/21 validate:data` + `DialectConverter.huvaj.test.ts` (+2) (`41.846` lexeme · `4.148` kök · `7.492` WF/family · `Bos rootId native: 902`) |
 
 > **Not (2026-12-04):** Ana suit `npm test` (vitest run), sertifika suiti `npm run test:cert`
 > (vitest.cert.config.ts) ayrı çalışır. Toplam = 1119 + 92 = 1211/1211 PASS.

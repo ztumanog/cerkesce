@@ -161,11 +161,11 @@ analytics/services/* grubu arşiv adayı (KARAR-14).
 
 | Ölçüt / Bileşen | Güncel Değer / Durum |
 |---|---|
-| **Veri Büyüklüğü (`validate:data`)** | `41.846` lexeme · `4.129` kök · `7.482` family/WF (**21/21 PASS**, `0` mükerrer ID, `0` kırık ref, `0` çift yönlü senkron sapması) |
+| **Veri Büyüklüğü (`validate:data`)** | `41.846` lexeme · `4.148` kök · `7.492` family/WF (**21/21 PASS**, `0` mükerrer ID, `0` kırık ref, `0` çift yönlü senkron sapması) |
 | **Lehçe Dağılımı** | `KBD`: `30.878` · `COMMON`: `7.440` · `ADY`: `3.528` (`dialectVariants` dolu: `28.133`) |
-| **Kapsama (`rootId` / `WF` / `conceptId`)** | `rootId` dolu: `38.522` (**%92,06**) · `wordFamilyId` dolu: `40.772` · `conceptId` dolu: `41.846` (**%100 / 0 boş**) |
-| **Açık Veri Alanları (`validate:data`)** | `WF boş: 1.074` (limit `<= 3.246`) · `rootId boş (ham): 3.324` (limit `<= 7.070`) · `rootId boş (native/non-loan): 928` (limit `<= 5.061`) · `R-LOAN-*` kök/üye: `78` / `115` (`0` köksüz `borrowed`) |
-| **Kalan Mimar Öncelik Kuyruğu** | P0–P3 & Adım 70–71 **KAPANDI**; sıradaki **P4 (`928` kalan yerli kuyruk / Adım 72)** |
+| **Kapsama (`rootId` / `WF` / `conceptId`)** | `rootId` dolu: `38.548` (**%92,12**) · `wordFamilyId` dolu: `40.786` · `conceptId` dolu: `41.846` (**%100 / 0 boş**) |
+| **Açık Veri Alanları (`validate:data`)** | `WF boş: 1.060` (limit `<= 3.246`) · `rootId boş (ham): 3.298` (limit `<= 7.070`) · `rootId boş (native/non-loan): 902` (limit `<= 5.061`) · `R-LOAN-*` kök/üye: `79` / `117` (`0` köksüz `borrowed`) |
+| **Kalan Mimar Öncelik Kuyruğu** | P0–P3 & Adım 70–72 **KAPANDI**; sıradaki **P4 (`902` kalan yerli kuyruk / Adım 73)** |
 
 > Detaylı oturum, anomali ve mimar brifingi: `docs/governance/reports/MIMAR_DURUM_RAPORU_2026-12-04.md` (önceki: `PROJE_DURUM_VE_TEMIZLIK_OZETI_2026-12-01.md`)
 

@@ -82851,11 +82851,13 @@
     "semanticDomains": [
       "DRUNKARD"
     ],
-    "lexemeIds": [],
+    "lexemeIds": [
+      "L-EFAP1ETES"
+    ],
     "productivity": {
-      "lexemeCount": 0,
+      "lexemeCount": 1,
       "conceptCount": 0,
-      "lemmaCount": 0,
+      "lemmaCount": 1,
       "corpusFrequency": 0
     },
     "_source": "lexemes-sync-2026"
@@ -107185,6 +107187,7 @@
       "L-KEEGHEUF-EIN",
       "L-KEEUF-EIN",
       "L-F-EYAGHE",
+      "L-F-EYALHE",
       "L-EF-EY-LHEF-EY",
       "L-WIKT-KBD-31102",
       "L-PSYF1EY",
@@ -107192,9 +107195,9 @@
       "L-SH1OY-ADY"
     ],
     "productivity": {
-      "lexemeCount": 9,
+      "lexemeCount": 10,
       "conceptCount": 6,
-      "lemmaCount": 9,
+      "lemmaCount": 10,
       "corpusFrequency": 0
     },
     "_source": "lexemes-sync-2026",
@@ -107205,6 +107208,7 @@
         "L-KEEGHEUF-EIN",
         "L-KEEUF-EIN",
         "L-F-EYAGHE",
+        "L-F-EYALHE",
         "L-EF-EY-LHEF-EY",
         "L-WIKT-KBD-31102",
         "L-PSYF1EY",
@@ -127809,19 +127813,21 @@
       "STUDENT"
     ],
     "lexemeIds": [
-      "L-ASPIRANT"
+      "L-ASPIRANT",
+      "L-ASPIRANTURESHCH-ES"
     ],
     "productivity": {
-      "lexemeCount": 1,
+      "lexemeCount": 2,
       "conceptCount": 1,
-      "lemmaCount": 1,
+      "lemmaCount": 2,
       "corpusFrequency": 0
     },
     "_source": "lexemes-sync-2026",
     "wordFamily": {
       "id": "WF-ASPIRANT",
       "lexemeIds": [
-        "L-ASPIRANT"
+        "L-ASPIRANT",
+        "L-ASPIRANTURESHCH-ES"
       ]
     }
   },
@@ -159508,7 +159514,7 @@
       "kabardian": "дау"
     },
     "productivity": {
-      "lemmaCount": 7,
+      "lemmaCount": 8,
       "corpusFrequency": 0,
       "compoundCount": 0
     },
@@ -159521,6 +159527,7 @@
         "L-DAUNSHE",
         "L-DAUNSHEN",
         "L-DAUNSHAGE",
+        "L-DAUEREMI",
         "L-TEDA",
         "L-KHEKHYGUE-37884"
       ]
@@ -159531,6 +159538,7 @@
       "L-DAUNSHE",
       "L-DAUNSHEN",
       "L-DAUNSHAGE",
+      "L-DAUEREMI",
       "L-TEDA",
       "L-KHEKHYGUE-37884"
     ]
@@ -179021,17 +179029,19 @@
         "L-CHYRBYSH",
         "L-CHYRBYSHCH",
         "L-CHYRBYSHGHEZH",
-        "L-CHYRBYSHKUEPKHE"
+        "L-CHYRBYSHKUEPKHE",
+        "L-CHYRBYSHGEZHA"
       ]
     },
     "lexemeIds": [
       "L-CHYRBYSH",
       "L-CHYRBYSHCH",
       "L-CHYRBYSHGHEZH",
-      "L-CHYRBYSHKUEPKHE"
+      "L-CHYRBYSHKUEPKHE",
+      "L-CHYRBYSHGEZHA"
     ],
     "productivity": {
-      "lemmaCount": 4,
+      "lemmaCount": 5,
       "corpusFrequency": 0
     }
   },
@@ -180765,14 +180775,16 @@
     "wordFamily": {
       "id": "WF-EMYLYDZH",
       "lexemeIds": [
-        "L-EMYLYDZHU"
+        "L-EMYLYDZHU",
+        "L-EMYLYDZHYGE"
       ]
     },
     "lexemeIds": [
-      "L-EMYLYDZHU"
+      "L-EMYLYDZHU",
+      "L-EMYLYDZHYGE"
     ],
     "productivity": {
-      "lemmaCount": 1,
+      "lemmaCount": 2,
       "corpusFrequency": 0
     }
   },
@@ -181593,6 +181605,445 @@
     },
     "lexemeIds": [
       "L-WIKT-KBD-28211"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-ZESHCHERYUE",
+    "form": "зэщӀэрыуэ",
+    "ipa": "zɐɕʼɐrəwɐ",
+    "primaryMeaning": "yeniden canlanmak, hareketlenmek",
+    "secondaryMeanings": [],
+    "semanticDomains": [],
+    "notes": "Faz 2 Adım 72: 18.Kbd-Ru&En + 1.Ady-Ady_AP",
+    "source": "faz2_adim72_grup3_4-2026",
+    "wordFamily": {
+      "id": "WF-ZESHCHERYUE",
+      "lexemeIds": [
+        "L-WIKT-KBD-36628"
+      ]
+    },
+    "lexemeIds": [
+      "L-WIKT-KBD-36628"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-KHEBERDEY",
+    "form": "къэбэрдей",
+    "ipa": "qʹɐbɐrdej",
+    "primaryMeaning": "Kabardey (tarihsel boy/bölge)",
+    "secondaryMeanings": [],
+    "semanticDomains": [],
+    "notes": "Faz 2 Adım 72: Wiktionary KBD (yerli etnonim)",
+    "source": "faz2_adim72_grup3_4-2026",
+    "wordFamily": {
+      "id": "WF-KHEBERDEY",
+      "lexemeIds": [
+        "L-WIKT-KBD-37488"
+      ]
+    },
+    "lexemeIds": [
+      "L-WIKT-KBD-37488"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-CHESYRGHEY",
+    "form": "чэсыргъей",
+    "ipa": "tɕɐsərʁej",
+    "primaryMeaning": "basma kumaş, pazen (ситец)",
+    "secondaryMeanings": [],
+    "semanticDomains": [],
+    "notes": "Faz 2 Adım 72: 2-li aile (чэсыргъей + чэсыргъеящэ)",
+    "source": "faz2_adim72_grup3_4-2026",
+    "wordFamily": {
+      "id": "WF-CHESYRGHEY",
+      "lexemeIds": [
+        "L-CHESYRGEY_2",
+        "L-CHESYRGEYASHCHE"
+      ]
+    },
+    "lexemeIds": [
+      "L-CHESYRGEY_2",
+      "L-CHESYRGEYASHCHE"
+    ],
+    "productivity": {
+      "lemmaCount": 2,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-CHYZE",
+    "form": "чызэ",
+    "ipa": "tɕəzɐ",
+    "primaryMeaning": "azot (kimya)",
+    "secondaryMeanings": [],
+    "semanticDomains": [],
+    "notes": "Faz 2 Adım 72: 6.Ady-Rus_Sherdjes",
+    "source": "faz2_adim72_grup3_4-2026",
+    "wordFamily": {
+      "id": "WF-CHYZE",
+      "lexemeIds": [
+        "L-CHYZE"
+      ]
+    },
+    "lexemeIds": [
+      "L-CHYZE"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-DET",
+    "form": "дэт",
+    "ipa": "dɐt",
+    "primaryMeaning": "arasında duran, içinde bulunan",
+    "secondaryMeanings": [],
+    "semanticDomains": [],
+    "notes": "Faz 2 Adım 72: 17.Amjad + 5.Qarden + 30.ThreeVolumes",
+    "source": "faz2_adim72_grup3_4-2026",
+    "wordFamily": {
+      "id": "WF-DET",
+      "lexemeIds": [
+        "L-DET"
+      ]
+    },
+    "lexemeIds": [
+      "L-DET"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-DEXUZH",
+    "form": "дехужь",
+    "ipa": "dejxʷəʑ",
+    "primaryMeaning": "birlikte sürmek, kovalamak",
+    "secondaryMeanings": [],
+    "semanticDomains": [],
+    "notes": "Faz 2 Adım 72: 17.Amjad + 5.Qarden",
+    "source": "faz2_adim72_grup3_4-2026",
+    "wordFamily": {
+      "id": "WF-DEXUZH",
+      "lexemeIds": [
+        "L-DEXUZHEN"
+      ]
+    },
+    "lexemeIds": [
+      "L-DEXUZHEN"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-DZAKEEGHUE",
+    "form": "дзакъэгъуэ",
+    "ipa": "dzaqʹɐʁʷɐ",
+    "primaryMeaning": "soğuk et dilimleri, şarküteri (нарезка)",
+    "secondaryMeanings": [],
+    "semanticDomains": [],
+    "notes": "Faz 2 Adım 72: 14-20 Jonty + Ziwar",
+    "source": "faz2_adim72_grup3_4-2026",
+    "wordFamily": {
+      "id": "WF-DZAKEEGHUE",
+      "lexemeIds": [
+        "L-DZAKEEGHUEXER"
+      ]
+    },
+    "lexemeIds": [
+      "L-DZAKEEGHUEXER"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-DZHYRYNDZHYXU",
+    "form": "джырынджыху",
+    "ipa": "dʒərəndʒəxʷ",
+    "primaryMeaning": "parlak kumaş türü",
+    "secondaryMeanings": [],
+    "semanticDomains": [],
+    "notes": "Faz 2 Adım 72: 6.Ady-Rus_Sherdjes",
+    "source": "faz2_adim72_grup3_4-2026",
+    "wordFamily": {
+      "id": "WF-DZHYRYNDZHYXU",
+      "lexemeIds": [
+        "L-DZHYRYNDZHYXU"
+      ]
+    },
+    "lexemeIds": [
+      "L-DZHYRYNDZHYXU"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-EBZHYN",
+    "form": "ебжын",
+    "ipa": "jebʒən",
+    "primaryMeaning": "efsunlamak, büyülemek, okumak",
+    "secondaryMeanings": [],
+    "semanticDomains": [],
+    "notes": "Faz 2 Adım 72: 17.Amjad + 5.Qarden",
+    "source": "faz2_adim72_grup3_4-2026",
+    "wordFamily": {
+      "id": "WF-EBZHYN",
+      "lexemeIds": [
+        "L-EBZHYNYGHE"
+      ]
+    },
+    "lexemeIds": [
+      "L-EBZHYNYGHE"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-EGEDRIIN",
+    "form": "егъэдырын",
+    "ipa": "jeʁɐdərən",
+    "primaryMeaning": "yutturmak",
+    "secondaryMeanings": [],
+    "semanticDomains": [],
+    "notes": "Faz 2 Adım 72: 8.Ady-Tur_Huvaj (егъэдырын/егъэдриин)",
+    "source": "faz2_adim72_grup3_4-2026",
+    "wordFamily": {
+      "id": "WF-EGEDRIIN",
+      "lexemeIds": [
+        "L-EGEDRIIN"
+      ]
+    },
+    "lexemeIds": [
+      "L-EGEDRIIN"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-EYAN",
+    "form": "еи",
+    "ipa": "jej",
+    "primaryMeaning": "badana etmek, sıvamak",
+    "secondaryMeanings": [],
+    "semanticDomains": [],
+    "notes": "Faz 2 Adım 72: Wiktionary KBD (побелённый)",
+    "source": "faz2_adim72_grup3_4-2026",
+    "wordFamily": {
+      "id": "WF-EYAN",
+      "lexemeIds": [
+        "L-EIA"
+      ]
+    },
+    "lexemeIds": [
+      "L-EIA"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-EKUF",
+    "form": "екъуф",
+    "ipa": "jeqʹʷəf",
+    "primaryMeaning": "çekmek, sıkmak",
+    "secondaryMeanings": [],
+    "semanticDomains": [],
+    "notes": "Faz 2 Adım 72: KBD (тянет, сжимает)",
+    "source": "faz2_adim72_grup3_4-2026",
+    "wordFamily": {
+      "id": "WF-EKUF",
+      "lexemeIds": [
+        "L-EKUFYN"
+      ]
+    },
+    "lexemeIds": [
+      "L-EKUFYN"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-SHCH1ER",
+    "form": "щӀэр",
+    "ipa": "ɕʼɐr",
+    "primaryMeaning": "bilgili, malümatlı (знающий)",
+    "secondaryMeanings": [],
+    "semanticDomains": [],
+    "notes": "Faz 2 Adım 72: KBD (знающий, сведущий)",
+    "source": "faz2_adim72_grup3_4-2026",
+    "wordFamily": {
+      "id": "WF-SHCH1ER",
+      "lexemeIds": [
+        "L-ESHCH1ER"
+      ]
+    },
+    "lexemeIds": [
+      "L-ESHCH1ER"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-EY-INTERJ",
+    "form": "эй",
+    "ipa": "ej",
+    "primaryMeaning": "hey!, ey! (ünlem)",
+    "secondaryMeanings": [],
+    "semanticDomains": [],
+    "notes": "Faz 2 Adım 72: 13-21 Jonty + 24.UAG (8 sözlük)",
+    "source": "faz2_adim72_grup3_4-2026",
+    "wordFamily": {
+      "id": "WF-EY-INTERJ",
+      "lexemeIds": [
+        "L-EY-KBD"
+      ]
+    },
+    "lexemeIds": [
+      "L-EY-KBD"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-EZHEKH",
+    "form": "ежэх",
+    "ipa": "jeʒɐx",
+    "primaryMeaning": "akan, akışkan",
+    "secondaryMeanings": [],
+    "semanticDomains": [],
+    "notes": "Faz 2 Adım 72: COMMON (текучий)",
+    "source": "faz2_adim72_grup3_4-2026",
+    "wordFamily": {
+      "id": "WF-EZHEKH",
+      "lexemeIds": [
+        "L-EZHEKH"
+      ]
+    },
+    "lexemeIds": [
+      "L-EZHEKH"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-F1EGHEUE",
+    "form": "фӀэгъэу",
+    "ipa": "fʼɐʁɐw",
+    "primaryMeaning": "dizmek, saplamak (насаживать)",
+    "secondaryMeanings": [],
+    "semanticDomains": [],
+    "notes": "Faz 2 Adım 72: 14-20 Jonty + Ziwar (5 sözlük)",
+    "source": "faz2_adim72_grup3_4-2026",
+    "wordFamily": {
+      "id": "WF-F1EGHEUE",
+      "lexemeIds": [
+        "L-F-EGHEUEN"
+      ]
+    },
+    "lexemeIds": [
+      "L-F-EGHEUEN"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-F1EGEZHYN",
+    "form": "фӀегъэж",
+    "ipa": "fʼejʁɐʒ",
+    "primaryMeaning": "kestirmek, kısaltmak",
+    "secondaryMeanings": [],
+    "semanticDomains": [],
+    "notes": "Faz 2 Adım 72: KBD (подрезать, укоротить)",
+    "source": "faz2_adim72_grup3_4-2026",
+    "wordFamily": {
+      "id": "WF-F1EGEZHYN",
+      "lexemeIds": [
+        "L-F1EGEZHYN"
+      ]
+    },
+    "lexemeIds": [
+      "L-F1EGEZHYN"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-DISRET",
+    "form": "дисрэт",
+    "ipa": "disrɐt",
+    "primaryMeaning": "dur!, sessiz ol! (межд.)",
+    "secondaryMeanings": [],
+    "semanticDomains": [],
+    "notes": "Faz 2 Adım 72: 17.Amjad + 5.Qarden",
+    "source": "faz2_adim72_grup3_4-2026",
+    "wordFamily": {
+      "id": "WF-DISRET",
+      "lexemeIds": [
+        "L-DISRET"
+      ]
+    },
+    "lexemeIds": [
+      "L-DISRET"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-LOAN-BATYRBAK",
+    "form": "бэтырбакъ",
+    "primaryMeaning": "Sigara tabakasi, portsigar (odunc)",
+    "ipa": null,
+    "semanticDomains": [],
+    "etymologyType": "borrowed",
+    "donorLanguage": "trk",
+    "source": "faz2_adim72_grup3_4-2026",
+    "wordFamily": {
+      "id": "WF-BETYRBAKE",
+      "lexemeIds": [
+        "L-BETYRBAKE"
+      ]
+    },
+    "lexemeIds": [
+      "L-BETYRBAKE"
     ],
     "productivity": {
       "lemmaCount": 1,

@@ -1,16 +1,16 @@
 # Çerkesçe Sözlük Veritabanı — Baş Mimara Detaylı Durum & Denetim Raporu
 
-**Tarih:** 2026-12-04 03:04 (P0–P3 & Adım 70–71 Tamamlandı)  
-**Canlı `HEAD`:** `a8cb9d2` + Adım 71 paketi  
-**Veri Tabanı Durumu:** `public/data/linguistic/*.json` (P0–P3 + `Adım 70–71` uygulandı; P4 `928` yerli kuyruk devam ediyor)  
+**Tarih:** 2026-12-04 03:27 (P0–P3 & Adım 70–72 Tamamlandı)  
+**Canlı `HEAD`:** `96c1255` + Adım 72 paketi  
+**Veri Tabanı Durumu:** `public/data/linguistic/*.json` (P0–P3 + `Adım 70–72` uygulandı; P4 `902` yerli kuyruk devam ediyor)  
 
 ---
 
 ## 1. Doğrulama ve Test Özeti (Canlı Ölçüm — 2026-12-04)
 
-| Komut / Kontrol | İlk Denetim (01:44) | **Adım 71 Sonrası (03:04)** | Kapsam & Notlar |
+| Komut / Kontrol | İlk Denetim (01:44) | **Adım 72 Sonrası (03:27)** | Kapsam & Notlar |
 |---|---|---|---|
-| `npm run validate:data` | `15 / 15 PASS` | **21 / 21 PASS** | `41.846` lexeme · `4.129` kök (`%92,06`) · `7.482` WF/family (`Bos rootId native: 928`, `0` senkron sapması) |
+| `npm run validate:data` | `15 / 15 PASS` | **21 / 21 PASS** | `41.846` lexeme · `4.148` kök (`%92,12`) · `7.492` WF/family (`Bos rootId native: 902`, `0` senkron sapması) |
 | `npm run test:cert` | `92 / 92 PASS` | **92 / 92 PASS** | `22 / 22` sertifika test dosyası |
 | `npm test` | `1116 / 1117` (1 FAIL) | **1119 / 1119 PASS** | `198 / 198` dosya PASS |
 

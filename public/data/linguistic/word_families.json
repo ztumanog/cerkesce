@@ -4916,14 +4916,16 @@
       "L-CHYRBYSH",
       "L-CHYRBYSHCH",
       "L-CHYRBYSHGHEZH",
-      "L-CHYRBYSHKUEPKHE"
+      "L-CHYRBYSHKUEPKHE",
+      "L-CHYRBYSHGEZHA"
     ],
     "productivity": {
-      "totalLexemes": 4,
+      "totalLexemes": 5,
       "corpusFrequency": 54
     },
     "conceptIds": [
       "BRICK",
+      "KHORASSAN",
       "SUNDAY"
     ],
     "rootForm": "чырб",
@@ -123653,25 +123655,6 @@
     ]
   },
   {
-    "id": "WF-BETYRBAK",
-    "conceptIds": [
-      "CIGARETTCASE"
-    ],
-    "morphemeIds": [],
-    "notes": "native govde ailesi - batch 5",
-    "_source": "native-batch5-2026-safe",
-    "lexemeIds": [
-      "L-BETYRBAKE"
-    ],
-    "productivity": {
-      "lemmaCount": 1,
-      "totalLexemes": 1,
-      "corpusFrequency": 0
-    },
-    "rootForm": "бэтырбакъ",
-    "rootId": null
-  },
-  {
     "id": "WF-VAGONZEXU",
     "conceptIds": [
       "TRAMDRIVER"
@@ -126467,25 +126450,6 @@
     "rootId": null
   },
   {
-    "id": "WF-DEXUZHEN",
-    "conceptIds": [
-      "GO"
-    ],
-    "morphemeIds": [],
-    "notes": "native govde ailesi - batch 7",
-    "_source": "native-batch7-2026-safe",
-    "lexemeIds": [
-      "L-DEXUZHEN"
-    ],
-    "productivity": {
-      "lemmaCount": 1,
-      "totalLexemes": 1,
-      "corpusFrequency": 0
-    },
-    "rootForm": "дехужьэн",
-    "rootId": null
-  },
-  {
     "id": "WF-DEHEZHEN",
     "conceptIds": [
       "CARRY"
@@ -126705,7 +126669,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "джырынджыху",
-    "rootId": null
+    "rootId": "R-DZHYRYNDZHYXU",
+    "rootIds": [
+      "R-DZHYRYNDZHYXU"
+    ]
   },
   {
     "id": "WF-DZHEREZRYZH",
@@ -126762,7 +126729,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "дзакъэгъуэхэр",
-    "rootId": null
+    "rootId": "R-DZAKEEGHUE",
+    "rootIds": [
+      "R-DZAKEEGHUE"
+    ]
   },
   {
     "id": "WF-DZAXU",
@@ -127206,7 +127176,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "дисрэт",
-    "rootId": null
+    "rootId": "R-DISRET",
+    "rootIds": [
+      "R-DISRET"
+    ]
   },
   {
     "id": "WF-DOKUMENTAL",
@@ -127503,25 +127476,6 @@
     "rootIds": [
       "R-SHEX"
     ]
-  },
-  {
-    "id": "WF-EBZHY",
-    "conceptIds": [
-      "NEPEREH_CH_ZAGOVARIVAT"
-    ],
-    "morphemeIds": [],
-    "notes": "karisik govde ailesi",
-    "_source": "mixed-batch-2026-safe",
-    "lexemeIds": [
-      "L-EBZHYNYGHE"
-    ],
-    "productivity": {
-      "lemmaCount": 1,
-      "totalLexemes": 1,
-      "corpusFrequency": 0
-    },
-    "rootForm": "ебжыныгъэ",
-    "rootId": null
   },
   {
     "id": "WF-EBII",
@@ -160548,25 +160502,6 @@
     "rootId": null
   },
   {
-    "id": "WF-F_EGHEUEN",
-    "conceptIds": [
-      "SKEWER"
-    ],
-    "morphemeIds": [],
-    "notes": "karisik govde ailesi - batch 46",
-    "_source": "mixed-batch46-2026-safe",
-    "lexemeIds": [
-      "L-F-EGHEUEN"
-    ],
-    "productivity": {
-      "lemmaCount": 1,
-      "totalLexemes": 1,
-      "corpusFrequency": 0
-    },
-    "rootForm": "фӀэгъэуэн",
-    "rootId": null
-  },
-  {
     "id": "WF-F_EGHE_UEXUN",
     "conceptIds": [
       "VERB"
@@ -163740,25 +163675,6 @@
     "rootId": null
   },
   {
-    "id": "WF-CHYZ",
-    "conceptIds": [
-      "NITROGEN"
-    ],
-    "morphemeIds": [],
-    "notes": "karisik govde ailesi - batch 50",
-    "_source": "mixed-batch50-2026-safe",
-    "lexemeIds": [
-      "L-CHYZE"
-    ],
-    "productivity": {
-      "lemmaCount": 1,
-      "totalLexemes": 1,
-      "corpusFrequency": 0
-    },
-    "rootForm": "чызэ",
-    "rootId": null
-  },
-  {
     "id": "WF-CHYMAT",
     "conceptIds": [
       "MADE_FROM_PLIANT_TWIGS"
@@ -166260,25 +166176,6 @@
     "rootIds": [
       "R-MBRYU"
     ]
-  },
-  {
-    "id": "WF-EY_KBD",
-    "conceptIds": [
-      "HEY"
-    ],
-    "morphemeIds": [],
-    "notes": "karisik govde ailesi",
-    "_source": "mixed-batch-2026-safe",
-    "lexemeIds": [
-      "L-EY-KBD"
-    ],
-    "productivity": {
-      "lemmaCount": 1,
-      "totalLexemes": 1,
-      "corpusFrequency": 0
-    },
-    "rootForm": "эй",
-    "rootId": null
   },
   {
     "id": "WF-EKVIVALENT",
@@ -172448,8 +172345,22 @@
       "L-DAUNSHE",
       "L-DAUNSHEN",
       "L-DAUNSHAGE",
+      "L-DAUEREMI",
       "L-TEDA",
       "L-KHEKHYGUE-37884"
+    ],
+    "rootIds": [
+      "R-DAU_2"
+    ],
+    "conceptIds": [
+      "ALET",
+      "ANYWAY",
+      "DOWN",
+      "MAMA",
+      "OPENLY",
+      "PEACEFUL",
+      "PEACEFULNESS",
+      "TO_BECOME_DESERTED_OR_DESOLATE"
     ]
   },
   {
@@ -181902,15 +181813,17 @@
       "R-EMYLYDZH"
     ],
     "conceptIds": [
+      "STATE",
       "WILD"
     ],
     "morphemeIds": [],
     "notes": "емылыдж = hırçın / vahşi / başıbozuk",
     "lexemeIds": [
-      "L-EMYLYDZHU"
+      "L-EMYLYDZHU",
+      "L-EMYLYDZHYGE"
     ],
     "productivity": {
-      "totalLexemes": 1,
+      "totalLexemes": 2,
       "corpusFrequency": 0
     },
     "rootForm": "емылыдж",
@@ -182587,5 +182500,343 @@
     },
     "rootForm": "шамбул",
     "rootId": "R-LOAN-SHAMBUL"
+  },
+  {
+    "id": "WF-ZESHCHERYUE",
+    "_source": "faz2_adim72_grup3_4-2026",
+    "rootIds": [
+      "R-ZESHCHERYUE"
+    ],
+    "conceptIds": [
+      "COME_ALIVE_AGAIN"
+    ],
+    "morphemeIds": [],
+    "notes": "зэщӀэрыуэ = yeniden canlanmak, hareketlenmek",
+    "lexemeIds": [
+      "L-WIKT-KBD-36628"
+    ],
+    "productivity": {
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "зэщӀэрыуэ",
+    "rootId": "R-ZESHCHERYUE"
+  },
+  {
+    "id": "WF-KHEBERDEY",
+    "_source": "faz2_adim72_grup3_4-2026",
+    "rootIds": [
+      "R-KHEBERDEY"
+    ],
+    "conceptIds": [
+      "WOMAN"
+    ],
+    "morphemeIds": [],
+    "notes": "къэбэрдей = Kabardey (tarihsel boy/bölge)",
+    "lexemeIds": [
+      "L-WIKT-KBD-37488"
+    ],
+    "productivity": {
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "къэбэрдей",
+    "rootId": "R-KHEBERDEY"
+  },
+  {
+    "id": "WF-CHESYRGHEY",
+    "_source": "faz2_adim72_grup3_4-2026",
+    "rootIds": [
+      "R-CHESYRGHEY"
+    ],
+    "conceptIds": [
+      "ACT_OF_STAND_ONING",
+      "CALICO_MAKER"
+    ],
+    "morphemeIds": [],
+    "notes": "чэсыргъей = basma kumaş, pazen (ситец)",
+    "lexemeIds": [
+      "L-CHESYRGEY_2",
+      "L-CHESYRGEYASHCHE"
+    ],
+    "productivity": {
+      "totalLexemes": 2,
+      "corpusFrequency": 0
+    },
+    "rootForm": "чэсыргъей",
+    "rootId": "R-CHESYRGHEY"
+  },
+  {
+    "id": "WF-CHYZE",
+    "_source": "faz2_adim72_grup3_4-2026",
+    "rootIds": [
+      "R-CHYZE"
+    ],
+    "conceptIds": [
+      "NITROGEN"
+    ],
+    "morphemeIds": [],
+    "notes": "чызэ = azot (kimya)",
+    "lexemeIds": [
+      "L-CHYZE"
+    ],
+    "productivity": {
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "чызэ",
+    "rootId": "R-CHYZE"
+  },
+  {
+    "id": "WF-DET",
+    "_source": "faz2_adim72_grup3_4-2026",
+    "rootIds": [
+      "R-DET"
+    ],
+    "conceptIds": [
+      "STANDING_BETWEEN"
+    ],
+    "morphemeIds": [],
+    "notes": "дэт = arasında duran, içinde bulunan",
+    "lexemeIds": [
+      "L-DET"
+    ],
+    "productivity": {
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "дэт",
+    "rootId": "R-DET"
+  },
+  {
+    "id": "WF-DEXUZH",
+    "_source": "faz2_adim72_grup3_4-2026",
+    "rootIds": [
+      "R-DEXUZH"
+    ],
+    "conceptIds": [
+      "GO"
+    ],
+    "morphemeIds": [],
+    "notes": "дехужь = birlikte sürmek, kovalamak",
+    "lexemeIds": [
+      "L-DEXUZHEN"
+    ],
+    "productivity": {
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "дехужь",
+    "rootId": "R-DEXUZH"
+  },
+  {
+    "id": "WF-EBZHYN",
+    "_source": "faz2_adim72_grup3_4-2026",
+    "rootIds": [
+      "R-EBZHYN"
+    ],
+    "conceptIds": [
+      "CHARM"
+    ],
+    "morphemeIds": [],
+    "notes": "ебжын = efsunlamak, büyülemek, okumak",
+    "lexemeIds": [
+      "L-EBZHYNYGHE"
+    ],
+    "productivity": {
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "ебжын",
+    "rootId": "R-EBZHYN"
+  },
+  {
+    "id": "WF-EGEDRIIN",
+    "_source": "faz2_adim72_grup3_4-2026",
+    "rootIds": [
+      "R-EGEDRIIN"
+    ],
+    "conceptIds": [
+      "TO_MAKE_SWALLOW"
+    ],
+    "morphemeIds": [],
+    "notes": "егъэдырын = yutturmak",
+    "lexemeIds": [
+      "L-EGEDRIIN"
+    ],
+    "productivity": {
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "егъэдырын",
+    "rootId": "R-EGEDRIIN"
+  },
+  {
+    "id": "WF-EYAN",
+    "_source": "faz2_adim72_grup3_4-2026",
+    "rootIds": [
+      "R-EYAN"
+    ],
+    "conceptIds": [
+      "WHITEWASHED"
+    ],
+    "morphemeIds": [],
+    "notes": "еи = badana etmek, sıvamak",
+    "lexemeIds": [
+      "L-EIA"
+    ],
+    "productivity": {
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "еи",
+    "rootId": "R-EYAN"
+  },
+  {
+    "id": "WF-EKUF",
+    "_source": "faz2_adim72_grup3_4-2026",
+    "rootIds": [
+      "R-EKUF"
+    ],
+    "conceptIds": [
+      "PULLS"
+    ],
+    "morphemeIds": [],
+    "notes": "екъуф = çekmek, sıkmak",
+    "lexemeIds": [
+      "L-EKUFYN"
+    ],
+    "productivity": {
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "екъуф",
+    "rootId": "R-EKUF"
+  },
+  {
+    "id": "WF-SHCH1ER",
+    "_source": "faz2_adim72_grup3_4-2026",
+    "rootIds": [
+      "R-SHCH1ER"
+    ],
+    "conceptIds": [
+      "KNOWLEDGEABLE"
+    ],
+    "morphemeIds": [],
+    "notes": "щӀэр = bilgili, malümatlı (знающий)",
+    "lexemeIds": [
+      "L-ESHCH1ER"
+    ],
+    "productivity": {
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "щӀэр",
+    "rootId": "R-SHCH1ER"
+  },
+  {
+    "id": "WF-EY-INTERJ",
+    "_source": "faz2_adim72_grup3_4-2026",
+    "rootIds": [
+      "R-EY-INTERJ"
+    ],
+    "conceptIds": [
+      "HEY"
+    ],
+    "morphemeIds": [],
+    "notes": "эй = hey!, ey! (ünlem)",
+    "lexemeIds": [
+      "L-EY-KBD"
+    ],
+    "productivity": {
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "эй",
+    "rootId": "R-EY-INTERJ"
+  },
+  {
+    "id": "WF-EZHEKH",
+    "_source": "faz2_adim72_grup3_4-2026",
+    "rootIds": [
+      "R-EZHEKH"
+    ],
+    "conceptIds": [
+      "FLOWING"
+    ],
+    "morphemeIds": [],
+    "notes": "ежэх = akan, akışkan",
+    "lexemeIds": [
+      "L-EZHEKH"
+    ],
+    "productivity": {
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "ежэх",
+    "rootId": "R-EZHEKH"
+  },
+  {
+    "id": "WF-F1EGHEUE",
+    "_source": "faz2_adim72_grup3_4-2026",
+    "rootIds": [
+      "R-F1EGHEUE"
+    ],
+    "conceptIds": [
+      "SKEWER"
+    ],
+    "morphemeIds": [],
+    "notes": "фӀэгъэу = dizmek, saplamak (насаживать)",
+    "lexemeIds": [
+      "L-F-EGHEUEN"
+    ],
+    "productivity": {
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "фӀэгъэу",
+    "rootId": "R-F1EGHEUE"
+  },
+  {
+    "id": "WF-F1EGEZHYN",
+    "_source": "faz2_adim72_grup3_4-2026",
+    "rootIds": [
+      "R-F1EGEZHYN"
+    ],
+    "conceptIds": [
+      "HAVE_CUT_OR_TRIMMED"
+    ],
+    "morphemeIds": [],
+    "notes": "фӀегъэж = kestirmek, kısaltmak",
+    "lexemeIds": [
+      "L-F1EGEZHYN"
+    ],
+    "productivity": {
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "фӀегъэж",
+    "rootId": "R-F1EGEZHYN"
+  },
+  {
+    "id": "WF-BETYRBAKE",
+    "_source": "faz2_adim72_grup3_4-2026",
+    "rootIds": [
+      "R-LOAN-BATYRBAK"
+    ],
+    "conceptIds": [
+      "CIGARETTCASE"
+    ],
+    "morphemeIds": [],
+    "notes": "бэтырбакъ = Sigara tabakasi, portsigar (odunc)",
+    "lexemeIds": [
+      "L-BETYRBAKE"
+    ],
+    "productivity": {
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "бэтырбакъ",
+    "rootId": "R-LOAN-BATYRBAK"
   }
 ]
