@@ -65,3 +65,22 @@ Mevcut veriyi bir gecede topluca dönüştürmek yerine kademeli geçiş uygulan
 1. **Faz 1 — Yeni Kayıt Standardı:** Yeni eklenen / kürate edilen `loanword` ve `borrowed` kayıtlar `R-LOAN-*` alır; `loanword = root boş` alışkanlığı büyütülmez.
 2. **Faz 2 — Envanter & Raporlama:** Mevcut `rootId` boş `loanword` kayıtları ayrı yönetişim raporunda izlenir.
 3. **Faz 3 — Tematik / Köken Gruplaması:** Aynı kökten veya aynı alandan gelen alıntılar gruplanır (ör. dinî terimler: *Kur'an*, *İmam*, *Hilafet*, *Müezzin* vb.).
+
+---
+
+## 5. Uygulama Evrimi ve Canlı Envanter (2026-12-04, P2–P3, T1 & Adım 70–80 Sonrası)
+
+Faz 2 Adım 70–80 yürütmesi sırasında tekil alıntılar için yapay kelime-başı kök patlamasını önlemek amacıyla üç rafine kural devreye alındı:
+
+1. **Donör Grup Kökleri (`source: "loan-group-roots"`, `form: ""`):**
+   - `R-BORROWED-AR` (`pre_diaspora / ar`, `12` üye) — sürgün öncesi Arapça tarihsel/kültürel alıntılar (*курӀэн, мэдрисэ, Ӏустаз, салам, шихь, уэгьий, зейтун*).
+   - `R-BORROWED-TUR` (`pre_diaspora / tr`, `2` üye) — sürgün öncesi Türkçe kültürel alıntılar (*пастырма, бадражан*).
+   - `R-LOAN-RUS` (`post_diaspora_regional / ru`, `18` üye) — sürgün sonrası Rusça / uluslararası teknik-idari alıntılar (*литр, мыштыку, трагическэ, пуро, реву, синема, сивоскӀэ, сыргъуч, царец, вагонзехуэ, зеплин, жури* vb.).
+   - [RootExtractor.ts](file:///d:/projeler/Cerkesce/src/domain/morphology/RootExtractor.ts) boş/tanımsız `root.form` için koruma (`!root.form` eşleşmeme kuralı) ve regresyon testi ile güvenceye alındı.
+2. **Üç Katmanlı Ayrışma:** Aynı donör grup kökü (`rootId`) altında farklı etimolojik aileler mutlaka **ayrı `wordFamilyId`** (`WF-BORROWED-QURAN`, `WF-BORROWED-MADRASAH`, `WF-BORROWED-USTADH`, `WF-BORROWED-SALAM`, `WF-BORROWED-SHAYKH`, `WF-LOAN-SINEMA` vb.) ve **ayrı `conceptId`** ile tutulur; yalnız morfolojik/etimolojik olarak aynı gövdeden türeyen ikililer aynı `WF-*` altında toplanır.
+3. **Canlı Envanter Özeti (`Adım 80` sonrası):**
+   - Toplam `lexeme`: **`41.839`** (`DUP-6` + `L-SHE-FAT-ADY → L-SHE` birleşmesi sonrası)
+   - Toplam `root`: **`4.350`** (`38.810` / **`%92,76`** `rootId` kapsama)
+   - `families.json` / `word_families.json`: **`7.594`** (`0` senkron sapması)
+   - `borrowed`: **`112`** (**`0` köksüz `borrowed`**) · `loanword`: **`5.991`** · `loan_compound`: **`31`**
+   - Kalan `native/None` boş `rootId`: **`635`** (tek kelimelik KBD/COMMON ilk tarama turu `#1–397` tamamlandı)

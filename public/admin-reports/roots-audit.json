@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-04T03:13:56.225Z",
-  "rootIdMissing": 3155,
-  "rootIdsMissing": 3155,
+  "generatedAt": "2026-12-04T06:14:21.630Z",
+  "rootIdMissing": 3029,
+  "rootIdsMissing": 3029,
   "rootIdMissingWhenRootIdsPresent": 0,
   "rootIdMismatch": 0,
   "brokenRootRefs": 0,
@@ -19,7 +19,6 @@
     "L-DOKUMENT",
     "L-DOKTOR",
     "L-DOKLAD",
-    "L-YAZYRER",
     "L-ZHURNAL",
     "L-ZAKON",
     "L-ZAKAZ",
@@ -44,10 +43,8 @@
     "L-KEEXUHA",
     "L-PREMIE",
     "L-KEEZYMYSHA",
-    "L-YAMYSHA",
     "L-FILTR",
     "L-KAZNACHEYSTVO",
-    "L-U-EGHEGYN",
     "L-XORVAT",
     "L-MUZYKANT",
     "L-BAMPER",
@@ -64,6 +61,9 @@
     "L-PAKET",
     "L-INDUSTRIE",
     "L-SAP",
-    "L-REKOMENDATSEXER"
+    "L-REKOMENDATSEXER",
+    "L-XRUSTAL",
+    "L-TS-EPSAKUE",
+    "L-SHCHYOTKE"
   ]
 }

@@ -5915,7 +5915,9 @@
     "literalMeaning": "ШэжэурыпӀ псэущхьэр лъхуа нэужь, къилъхуам и шхыныгъуэу и бгъэм, и шхуэлым къыщӀэкӀ ткӀуаткӀуэ хужь пӀащӀэр.",
     "conceptIds": [
       "MILK",
+      "CARTRIDGE",
       "BULLET",
+      "ARROW",
       "FAT"
     ],
     "dialectVariants": {
@@ -5943,51 +5945,63 @@
     "partOfSpeech": "noun",
     "senses": [
       {
-        "senseId": 1,
+        "senseId": "L-SHE-S1",
         "gloss": "milk",
         "tr": "süt",
         "ru": "молоко",
-        "ar": "حليب",
         "en": "milk",
+        "ar": "حليب",
         "conceptId": "MILK",
         "conceptIds": [
           "MILK"
         ]
       },
       {
-        "senseId": 1,
-        "gloss": "milk",
+        "senseId": "L-SHE-S2",
+        "gloss": "cartridge",
         "tr": "fişek, kartuş",
         "ru": "патрон",
-        "ar": "",
         "en": "cartridge",
+        "ar": "خرطوشة",
         "conceptId": "CARTRIDGE",
         "conceptIds": [
           "CARTRIDGE"
         ]
       },
       {
-        "senseId": 1,
-        "gloss": "milk",
+        "senseId": "L-SHE-S3",
+        "gloss": "bullet",
         "tr": "kurşun, mermi, top mermisi",
         "ru": "пуля, снаряд",
+        "en": "bullet",
         "ar": "رصاصة",
-        "en": "bullet, shell",
         "conceptId": "BULLET",
         "conceptIds": [
           "BULLET"
         ]
       },
       {
-        "senseId": 1,
-        "gloss": "milk",
+        "senseId": "L-SHE-S4",
+        "gloss": "arrow",
         "tr": "ok (yay oku)",
         "ru": "стрела",
-        "ar": "",
         "en": "arrow",
+        "ar": "سهم",
         "conceptId": "ARROW",
         "conceptIds": [
           "ARROW"
+        ]
+      },
+      {
+        "senseId": "L-SHE-S5",
+        "gloss": "fat, grease",
+        "tr": "yağ, iç yağı",
+        "ru": "жир, сало",
+        "en": "fat, grease",
+        "ar": "دهن، شحم",
+        "conceptId": "FAT",
+        "conceptIds": [
+          "FAT"
         ]
       }
     ],
@@ -6019,7 +6033,7 @@
     "root": "шэ",
     "etymologyType": "native",
     "dialect": "KBD",
-    "meaning": "süt",
+    "meaning": "süt; fişek, kartuş; kurşun, mermi; ok; yağ, iç yağı",
     "rootId": "R-SHE2",
     "concept": "MILK",
     "conceptId": "MILK",
@@ -42469,7 +42483,9 @@
     "taxonomyFamily": "Doğa & Hayvan",
     "conceptIds": [
       "EAGLE",
-      "CHEST"
+      "CHEST",
+      "BREAST",
+      "BARREN"
     ],
     "audioUrl": "https://upload.wikimedia.org/wikipedia/commons/9/91/%D0%91277%D0%B1%D0%B3%D1%8A%D1%8D.ogg",
     "dictionaryEvidence": [
@@ -42478,7 +42494,7 @@
     "root": "бгъэ",
     "etymologyType": "native",
     "status": "VERIFIED",
-    "meaning": "kartal",
+    "meaning": "kartal; göğüs; meme; kısır, zayıf",
     "rootId": "R-BGH",
     "dialect": "COMMON",
     "dialectVariants": {
@@ -42490,10 +42506,52 @@
     "pos": "noun",
     "senses": [
       {
+        "senseId": "L-BGHE-S1",
+        "gloss": "eagle",
         "tr": "kartal",
-        "en": "eagle",
         "ru": "орёл",
-        "ar": "I \\tالصَدر، صدر الإنسان والحيوان II \\tالعُقاب (من الجوارح) III \\tالفرس العقيم"
+        "en": "eagle",
+        "ar": "عقاب",
+        "conceptId": "EAGLE",
+        "conceptIds": [
+          "EAGLE"
+        ]
+      },
+      {
+        "senseId": "L-BGHE-S2",
+        "gloss": "chest; garment chest",
+        "tr": "göğüs; giysinin göğüs kısmı",
+        "ru": "грудь; передняя часть одежды",
+        "en": "chest; garment chest",
+        "ar": "صدر؛ صدر الثوب",
+        "conceptId": "CHEST",
+        "conceptIds": [
+          "CHEST"
+        ]
+      },
+      {
+        "senseId": "L-BGHE-S3",
+        "gloss": "breast",
+        "tr": "meme",
+        "ru": "грудь (молочная железа)",
+        "en": "breast",
+        "ar": "ثدي",
+        "conceptId": "BREAST",
+        "conceptIds": [
+          "BREAST"
+        ]
+      },
+      {
+        "senseId": "L-BGHE-S4",
+        "gloss": "barren, weak, deficient",
+        "tr": "kısır, verimsiz; zayıf, eksik",
+        "ru": "яловый, бесплодный; слабый, недостаток",
+        "en": "barren, sterile; weak, deficient",
+        "ar": "عاقر؛ ضعيف",
+        "conceptId": "BARREN",
+        "conceptIds": [
+          "BARREN"
+        ]
       }
     ],
     "synonyms": [
@@ -65276,7 +65334,7 @@
   {
     "id": "L-FAE",
     "form": "фае",
-    "literalMeaning": "гу",
+    "literalMeaning": "Плъыфэ гурымыхь зиӀэ (щэкӀ). ЩэкӀ фае.",
     "partOfSpeech": "adj",
     "corpusFrequency": 627,
     "dialectVariants": {
@@ -65302,7 +65360,7 @@
     "root": "ф",
     "wordFamilyId": "WF-F",
     "etymologyType": "loanword",
-    "meaning": "beyaz",
+    "meaning": "Плъыфэ гурымыхь зиӀэ (щэкӀ). ЩэкӀ фае.; Мыкъабзэ, уфӀея (щыгъын).",
     "rootId": "R-YE",
     "dialect": "COMMON",
     "legacyIds": [
@@ -65329,12 +65387,24 @@
     "tr": "beyaz",
     "en": "pale, faded (for example, about fabric), dirty, soiled (about sth)",
     "ru": "гу",
-    "ar": "قماش حريري"
+    "ar": "قماش حريري",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Плъыфэ гурымыхь зиӀэ (щэкӀ). ЩэкӀ фае.",
+        "source": "Apaşev 2008"
+      },
+      {
+        "n": 2,
+        "kbd": "Мыкъабзэ, уфӀея (щыгъын).",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-NEUZH",
     "form": "нэужь",
-    "literalMeaning": "после чего-л",
+    "literalMeaning": "Зыгуэрым къыпыхъуэ, къыкӀэлъыкӀуэ.",
     "partOfSpeech": "adp",
     "corpusFrequency": 624,
     "dialectVariants": {
@@ -65371,7 +65441,7 @@
     ],
     "root": "нэ",
     "etymologyType": "native",
-    "meaning": "sonra, ardından",
+    "meaning": "Зыгуэрым къыпыхъуэ, къыкӀэлъыкӀуэ.; Зы Ӏуэхугъуэм и ужькӀэ адрей Ӏуэхугъуэр къызэрыхъур къигъэлъагъуэу союз мыхьэнэ иӀэу къокӀуэ.",
     "dialect": "COMMON",
     "dialectNote": "Kbd kaynakli",
     "frequency": 624,
@@ -65404,12 +65474,24 @@
     "tr": "sonra, ardından",
     "en": "after sth",
     "ru": "после чего-л",
-    "ar": "بَعْد، فيما بعد"
+    "ar": "بَعْد، فيما بعد",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Зыгуэрым къыпыхъуэ, къыкӀэлъыкӀуэ.",
+        "source": "Apaşev 2008"
+      },
+      {
+        "n": 2,
+        "kbd": "Зы Ӏуэхугъуэм и ужькӀэ адрей Ӏуэхугъуэр къызэрыхъур къигъэлъагъуэу союз мыхьэнэ иӀэу къокӀуэ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-ARASHCH",
     "form": "аращ",
-    "literalMeaning": "odur",
+    "literalMeaning": "Абы и щхьэусыгъуэкӀэт.",
     "partOfSpeech": "adv",
     "corpusFrequency": 614,
     "dialectVariants": {
@@ -65442,7 +65524,7 @@
       "*Дзыхь хуэсщӀырт лӀыми аращ щӀыжесӀар."
     ],
     "etymologyType": "native",
-    "meaning": "odur",
+    "meaning": "Абы и щхьэусыгъуэкӀэт.",
     "rootId": "R-A",
     "root": "а",
     "rootForm": "а",
@@ -65472,7 +65554,14 @@
     "en": "therefore, for that reason, thus, so",
     "ru": "поэтому, по этой причине",
     "ar": "هو ذاك، لذلك، هكذا",
-    "ady": "арары"
+    "ady": "арары",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Абы и щхьэусыгъуэкӀэт.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-LHESHEU",
@@ -65665,7 +65754,7 @@
   {
     "id": "L-UNAFE",
     "form": "унафэ",
-    "literalMeaning": "karar, emir",
+    "literalMeaning": "Ӏуэхугъуэ гуэрым и гъэзэщӀакӀуэ хъунумрэ гъэзэщӀэн зэрыхуеймрэ къэзыӀуатэ.",
     "partOfSpeech": "noun",
     "corpusFrequency": 600,
     "dialectVariants": {
@@ -65703,7 +65792,7 @@
     },
     "root": "унаф",
     "etymologyType": "native",
-    "meaning": "karar, emir, buyruk, talimat, yönetmelik",
+    "meaning": "Ӏуэхугъуэ гуэрым и гъэзэщӀакӀуэ хъунумрэ гъэзэщӀэн зэрыхуеймрэ къэзыӀуатэ.",
     "rootId": "R-FE",
     "dialect": "COMMON",
     "legacyIds": [
@@ -65725,12 +65814,19 @@
     "en": "order, command; resolution, decree, decision",
     "ru": "приказание, распоряжение; постановление, решение",
     "ar": "اتجاهات",
-    "ady": "унашъу"
+    "ady": "унашъу",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Ӏуэхугъуэ гуэрым и гъэзэщӀакӀуэ хъунумрэ гъэзэщӀэн зэрыхуеймрэ къэзыӀуатэ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-ARATI",
     "form": "арати",
-    "literalMeaning": "итак, таким образом",
+    "literalMeaning": "Сытми, жыпӀэнуракъэ, апхуэдэу щыхъум.",
     "partOfSpeech": "interj",
     "corpusFrequency": 597,
     "dialectVariants": {
@@ -65760,7 +65856,7 @@
     },
     "audioUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ac/%D0%90251%D0%B0%D1%80%D0%B0%D1%82%D0%B8.ogg",
     "etymologyType": "native",
-    "meaning": "odur",
+    "meaning": "Сытми, жыпӀэнуракъэ, апхуэдэу щыхъум.",
     "rootId": "R-A",
     "root": "а",
     "rootForm": "а",
@@ -65782,7 +65878,14 @@
     "tr": "odur",
     "en": "thus, therefore, in that way (manner, fashion); for that reason, consequently, hence, so; afterall",
     "ru": "итак, таким образом",
-    "ar": "إذن، وبالتالي، هكذا"
+    "ar": "إذن، وبالتالي، هكذا",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Сытми, жыпӀэнуракъэ, апхуэдэу щыхъум.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-DYDEU",
@@ -65880,12 +65983,12 @@
     },
     "root": "сыт",
     "etymologyType": "native",
-    "meaning": "çünkü",
+    "meaning": "Сыт хуэдэу, сыт хуэдизу.",
     "dialect": "KBD",
     "dialectNote": "Kbd kaynakli",
     "frequency": 593,
     "wordFamilyId": "WF-SYT",
-    "literalMeaning": "ne kadar da",
+    "literalMeaning": "Сыт хуэдэу, сыт хуэдизу.",
     "rootId": "R-SYT",
     "legacyIds": [
       "L-CORPUS-00051"
@@ -65905,7 +66008,14 @@
     "en": "what a! such (a)! so! how!",
     "ru": "до того, до чего же, какой",
     "ar": "يا له من، كم، ما أشد",
-    "rootForm": "сыт"
+    "rootForm": "сыт",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Сыт хуэдэу, сыт хуэдизу.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-DZHASHCHYGHUM",
@@ -66029,7 +66139,7 @@
   {
     "id": "L-DAUE",
     "form": "дауэ",
-    "literalMeaning": "NASIL",
+    "literalMeaning": "Сыт хуэдэ щӀыкӀэу.",
     "partOfSpeech": "adv",
     "corpusFrequency": 566,
     "dialectVariants": {
@@ -66072,7 +66182,7 @@
     "literalMeaningSource": "translations.tr (yuksek)",
     "root": "пщэд",
     "etymologyType": "native",
-    "meaning": "nasıl",
+    "meaning": "Сыт хуэдэ щӀыкӀэу.",
     "rootId": "R-PSHCHA",
     "dialect": "COMMON",
     "legacyIds": [
@@ -66097,7 +66207,14 @@
     "en": "how",
     "ru": "как",
     "ar": "كيف",
-    "ady": "дао"
+    "ady": "дао",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Сыт хуэдэ щӀыкӀэу.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-ZIUSHAN",
@@ -66276,7 +66393,7 @@
   {
     "id": "L-KHYBAR",
     "form": "хъыбар",
-    "literalMeaning": "весть, известие, сообщение",
+    "literalMeaning": "Къэхъуа, щыӀа гуэрым теухуауэ жаӀэр, къаӀуатэр. Хъыбар гъэщӀэ-гъуэн.",
     "partOfSpeech": "noun",
     "corpusFrequency": 556,
     "dialectVariants": {
@@ -66304,7 +66421,7 @@
     "root": "хъыбар",
     "wordFamilyId": "WF-KHY_2",
     "etymologyType": "native",
-    "meaning": "haber",
+    "meaning": "Къэхъуа, щыӀа гуэрым теухуауэ жаӀэр, къаӀуатэр. Хъыбар гъэщӀэ-гъуэн.; КупщӀэншэ, мыхьэнэншэ.",
     "rootId": "R-KHY_2",
     "dialect": "COMMON",
     "legacyIds": [
@@ -66325,7 +66442,19 @@
     "en": "news, story, message; rumor, idle talk; news, news, message; hearing",
     "ru": "весть, известие, сообщение; слух",
     "ar": "قصة; سرد; حكاية",
-    "ady": "къэбар"
+    "ady": "къэбар",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Къэхъуа, щыӀа гуэрым теухуауэ жаӀэр, къаӀуатэр. Хъыбар гъэщӀэ-гъуэн.",
+        "source": "Apaşev 2008"
+      },
+      {
+        "n": 2,
+        "kbd": "КупщӀэншэ, мыхьэнэншэ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-SHCHYSHCH",
@@ -66634,7 +66763,7 @@
   {
     "id": "L-DENE",
     "form": "дэнэ",
-    "literalMeaning": "куда, где, откуда",
+    "literalMeaning": "Сыт хуэдэ щӀыпӀэ?.",
     "partOfSpeech": "adv",
     "corpusFrequency": 510,
     "dialectVariants": {
@@ -66666,7 +66795,7 @@
     },
     "root": "нэ",
     "etymologyType": "native",
-    "meaning": "tape",
+    "meaning": "Сыт хуэдэ щӀыпӀэ?.; Уступительнэ наклоненэм ит глаголым и гъусэу уступительнэ конструкцэхэр къегъэхъу.",
     "dialect": "KBD",
     "dialectNote": "Kbd kaynakli",
     "kesisen": "KOK_DISI",
@@ -66689,7 +66818,19 @@
     "tr": "tape",
     "en": "where at, where to, where from",
     "ru": "куда, где, откуда",
-    "ar": "أينما"
+    "ar": "أينما",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Сыт хуэдэ щӀыпӀэ?.",
+        "source": "Apaşev 2008"
+      },
+      {
+        "n": 2,
+        "kbd": "Уступительнэ наклоненэм ит глаголым и гъусэу уступительнэ конструкцэхэр къегъэхъу.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-ADEM",
@@ -66789,7 +66930,7 @@
     },
     "audioUrl": "https://upload.wikimedia.org/wikipedia/commons/6/63/%D0%90254%D0%B0%D1%80%D0%B0%D1%89%D0%B8.ogg",
     "etymologyType": "native",
-    "meaning": "odur",
+    "meaning": "Сытми, жыпӀэнуракъэ, апхуэдэу щыхъум.",
     "rootId": "R-A",
     "root": "а",
     "rootForm": "а",
@@ -66816,12 +66957,20 @@
     "tr": "odur",
     "en": "so, thus, therefore, hence, consequently",
     "ru": "итак, таким образом; следовательно",
-    "ar": "وبالتالي، إذن، لذلك"
+    "ar": "وبالتالي، إذن، لذلك",
+    "literalMeaning": "Сытми, жыпӀэнуракъэ, апхуэдэу щыхъум.",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Сытми, жыпӀэнуракъэ, апхуэдэу щыхъум.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-ZIUSHEN",
     "form": "зиусхьэн",
-    "literalMeaning": "устар. господин, повелитель",
+    "literalMeaning": "Зи щӀыхьыр лъагэ (ижькӀэ тепщэхэм, гъэпщылӀакӀуэхэм хужаӀэу щытащ).",
     "corpusFrequency": 489,
     "dialectVariants": {
       "adyghe": "зиусхьэн",
@@ -66852,7 +67001,7 @@
     ],
     "root": "анэш",
     "etymologyType": "native",
-    "meaning": "efendi, Rab",
+    "meaning": "Зи щӀыхьыр лъагэ (ижькӀэ тепщэхэм, гъэпщылӀакӀуэхэм хужаӀэу щытащ).; ПщӀэ, щӀыхь зэрыхуащӀыр къиӀуатэу, цӀыхухъум зэрызыхуагъазэ псалъэщ.",
     "rootId": "R-ANA",
     "partOfSpeech": "noun",
     "dialect": "COMMON",
@@ -66877,7 +67026,19 @@
     "en": "sir, mister (a polite form of address)",
     "ru": "устар. господин, повелитель",
     "ar": "نبيل",
-    "ady": "зиусхьан"
+    "ady": "зиусхьан",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Зи щӀыхьыр лъагэ (ижькӀэ тепщэхэм, гъэпщылӀакӀуэхэм хужаӀэу щытащ).",
+        "source": "Apaşev 2008"
+      },
+      {
+        "n": 2,
+        "kbd": "ПщӀэ, щӀыхь зэрыхуащӀыр къиӀуатэу, цӀыхухъум зэрызыхуагъазэ псалъэщ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-IGU",
@@ -66947,7 +67108,7 @@
   {
     "id": "L-KEES",
     "form": "къэс",
-    "literalMeaning": "каждый",
+    "literalMeaning": "\"Дэтхэнэ\", \"дэтхэнэри\" мыхьэнэ зиӀэ псалъэ.",
     "partOfSpeech": "adp",
     "corpusFrequency": 453,
     "dialectVariants": {
@@ -66982,7 +67143,7 @@
     "ipa": "/qʹɐs/",
     "root": "хъум",
     "etymologyType": "native",
-    "meaning": "her ne",
+    "meaning": "\"Дэтхэнэ\", \"дэтхэнэри\" мыхьэнэ зиӀэ псалъэ.; \"Нэс, нэсыху\" мыхьэнэ зиӀэ псалъэ.",
     "rootId": "R-S",
     "dialect": "COMMON",
     "legacyIds": [
@@ -67006,7 +67167,19 @@
     "tr": "her ne",
     "en": "each, every, to (indicating the limit, border or extent of sth)",
     "ru": "каждый",
-    "ar": "كلما"
+    "ar": "كلما",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "\"Дэтхэнэ\", \"дэтхэнэри\" мыхьэнэ зиӀэ псалъэ.",
+        "source": "Apaşev 2008"
+      },
+      {
+        "n": 2,
+        "kbd": "\"Нэс, нэсыху\" мыхьэнэ зиӀэ псалъэ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-ARYTI",
@@ -67135,7 +67308,7 @@
   {
     "id": "L-DIN",
     "form": "дин",
-    "literalMeaning": "ARŞIBIŞOP",
+    "literalMeaning": "Тхьэ щыӀэу зылъытэхэм я дуней еплъыкӀэхэр, фӀэщ хъуныгъэ яхэлъыр.",
     "corpusFrequency": 427,
     "dialectVariants": {
       "adyghe": "дин",
@@ -67170,7 +67343,7 @@
     "literalMeaningSource": "translations.tr (yuksek)",
     "root": "ин",
     "etymologyType": "native",
-    "meaning": "din, inanç",
+    "meaning": "Тхьэ щыӀэу зылъытэхэм я дуней еплъыкӀэхэр, фӀэщ хъуныгъэ яхэлъыр.",
     "rootId": "R-IN",
     "partOfSpeech": "noun",
     "dialect": "COMMON",
@@ -67194,12 +67367,19 @@
     "tr": "din, inanç",
     "en": "religion, faith",
     "ru": "религия, вера",
-    "ar": "الدِين، الديانة"
+    "ar": "الدِين، الديانة",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Тхьэ щыӀэу зылъытэхэм я дуней еплъыкӀэхэр, фӀэщ хъуныгъэ яхэлъыр.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-SHCHYGHUE",
     "form": "щыгъуэ",
-    "literalMeaning": "MATEM",
+    "literalMeaning": "ЛӀам щхьэкӀэ е тхьэмыщкӀагъэшхуэ къэхъуам щхьэкӀэ нэщхъеягъуэ щыӀэр.",
     "partOfSpeech": "noun",
     "corpusFrequency": 421,
     "dialectVariants": {
@@ -67231,7 +67411,7 @@
     "root": "щы",
     "wordFamilyId": "WF-SHCH",
     "etymologyType": "native",
-    "meaning": "matem",
+    "meaning": "ЛӀам щхьэкӀэ е тхьэмыщкӀагъэшхуэ къэхъуам щхьэкӀэ нэщхъеягъуэ щыӀэр.",
     "rootId": "R-SHCH",
     "dialect": "COMMON",
     "legacyIds": [
@@ -67252,12 +67432,19 @@
     "en": "mourning, grief",
     "ru": "траур, горе",
     "ar": "حداد، حزن، مأتم",
-    "ady": "шъыгъо"
+    "ady": "шъыгъо",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "ЛӀам щхьэкӀэ е тхьэмыщкӀагъэшхуэ къэхъуам щхьэкӀэ нэщхъеягъуэ щыӀэр.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-TXYGHE",
     "form": "тхыгъэ",
-    "literalMeaning": "бл. уахъ.",
+    "literalMeaning": "ЩытхэкӀэ къагъэсэбэп хьэрф, нагъыщэ н.",
     "partOfSpeech": "noun",
     "corpusFrequency": 416,
     "dialectVariants": {
@@ -67290,7 +67477,7 @@
     },
     "root": "тхьэ",
     "etymologyType": "native",
-    "meaning": "yazılı",
+    "meaning": "ЩытхэкӀэ къагъэсэбэп хьэрф, нагъыщэ н.; Зыгуэрым и ӀэдакъэщӀэкӀ произведенэ; лэжьыгъэ.",
     "rootId": "R-TX",
     "dialect": "COMMON",
     "legacyIds": [
@@ -67310,7 +67497,19 @@
     "tr": "yazılı",
     "en": "writing, literary work; composition; text",
     "ru": "бл.",
-    "ar": "مكتوب (رسالة)/ مخطوط"
+    "ar": "مكتوب (رسالة)/ مخطوط",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "ЩытхэкӀэ къагъэсэбэп хьэрф, нагъыщэ н.",
+        "source": "Apaşev 2008"
+      },
+      {
+        "n": 2,
+        "kbd": "Зыгуэрым и ӀэдакъэщӀэкӀ произведенэ; лэжьыгъэ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-EPXA",
@@ -67444,7 +67643,7 @@
   {
     "id": "L-SHYR",
     "form": "шыр",
-    "literalMeaning": "сталь Щылыч",
+    "literalMeaning": "И анэм ипӀ псэущхьэ (хьэкӀэкхъуэкӀэ ныбжьыщӀэ), джэдкъазхэм (джэдыр хэмыту), къуалэбзухэм я бын; щӀэжьей.",
     "partOfSpeech": "noun",
     "corpusFrequency": 392,
     "dialectVariants": {
@@ -67479,7 +67678,7 @@
     },
     "root": "шы",
     "etymologyType": "native",
-    "meaning": "TIRIS",
+    "meaning": "И анэм ипӀ псэущхьэ (хьэкӀэкхъуэкӀэ ныбжьыщӀэ), джэдкъазхэм (джэдыр хэмыту), къуалэбзухэм я бын; щӀэжьей.",
     "rootId": "R-SHY",
     "dialect": "COMMON",
     "legacyIds": [
@@ -67504,7 +67703,14 @@
     "en": "a baby animal or bird; cub; pup, chick, etc",
     "ru": "сталь Щылыч",
     "ar": "فولاذ، صلب",
-    "ady": "щыры"
+    "ady": "щыры",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "И анэм ипӀ псэущхьэ (хьэкӀэкхъуэкӀэ ныбжьыщӀэ), джэдкъазхэм (джэдыр хэмыту), къуалэбзухэм я бын; щӀэжьей.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-SHCHYHET",
@@ -67537,7 +67743,7 @@
     "root": "щы",
     "wordFamilyId": "WF-SHCH",
     "etymologyType": "native",
-    "meaning": "kanıt",
+    "meaning": "Ӏуэхугъуэ гуэрым и къекӀуэкӀыкӀа и пэжагъым щыгъуазэ, зылъэгъуа цӀыху.; Зэрыпэжыр уэзыгъэлъагъу, уи фӀэщ зыщӀ гуэр.; Ӏуэхум щымыгъуазэу щыхьэту зызыгъэлъагъуэ, пцӀы гуэрым щыхьэту теувэ.; Зыгуэрым щыхьэт техъуэ, зэрыпэжыр наӀуэ пщызыщӀ тхылъ.",
     "rootId": "R-SHCH",
     "dialect": "COMMON",
     "legacyIds": [
@@ -67564,7 +67770,30 @@
     "en": "witness, evidence, a proof",
     "ru": "свидетель, свидетельство, доказательство",
     "ar": "إثبات",
-    "ady": "шыхьат"
+    "ady": "шыхьат",
+    "literalMeaning": "Ӏуэхугъуэ гуэрым и къекӀуэкӀыкӀа и пэжагъым щыгъуазэ, зылъэгъуа цӀыху.",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Ӏуэхугъуэ гуэрым и къекӀуэкӀыкӀа и пэжагъым щыгъуазэ, зылъэгъуа цӀыху.",
+        "source": "Apaşev 2008"
+      },
+      {
+        "n": 2,
+        "kbd": "Зэрыпэжыр уэзыгъэлъагъу, уи фӀэщ зыщӀ гуэр.",
+        "source": "Apaşev 2008"
+      },
+      {
+        "n": 3,
+        "kbd": "Ӏуэхум щымыгъуазэу щыхьэту зызыгъэлъагъуэ, пцӀы гуэрым щыхьэту теувэ.",
+        "source": "Apaşev 2008"
+      },
+      {
+        "n": 4,
+        "kbd": "Зыгуэрым щыхьэт техъуэ, зэрыпэжыр наӀуэ пщызыщӀ тхылъ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-YASHCHYSHCH",
@@ -104718,28 +104947,76 @@
     },
     "root": "шы",
     "etymologyType": "native",
-    "meaning": "ocak 2",
+    "meaning": "ipek; ipek kumaş; orta; Ocak ayı",
     "rootId": "R-SHY",
     "dialect": "COMMON",
     "legacyIds": [
       "L-CORPUS-00765"
     ],
     "concept": "DEER",
-    "conceptId": "DEER",
+    "conceptId": "SILK",
     "pos": "noun",
     "senses": [
       {
-        "tr": "ocak 2",
-        "en": "silk (a substance excreted by the silkworm), silk (fabric)",
-        "ru": "шёлк",
-        "ar": "حرير"
+        "senseId": "L-SHYLE-S1",
+        "gloss": "silk (substance)",
+        "tr": "ipek (madde)",
+        "ru": "шёлк (вещество)",
+        "en": "silk (substance)",
+        "ar": "حرير (مادة)",
+        "conceptId": "SILK",
+        "conceptIds": [
+          "SILK"
+        ]
+      },
+      {
+        "senseId": "L-SHYLE-S2",
+        "gloss": "silk (fabric)",
+        "tr": "ipek (kumaş)",
+        "ru": "шёлк (ткань)",
+        "en": "silk (fabric)",
+        "ar": "حرير (قماش)",
+        "conceptId": "SILK_FABRIC",
+        "conceptIds": [
+          "SILK_FABRIC"
+        ]
+      },
+      {
+        "senseId": "L-SHYLE-S3",
+        "gloss": "middle",
+        "tr": "orta; yazın/kışın ortası",
+        "ru": "середина",
+        "en": "middle",
+        "ar": "وسط",
+        "conceptId": "MIDDLE",
+        "conceptIds": [
+          "MIDDLE"
+        ]
+      },
+      {
+        "senseId": "L-SHYLE-S4",
+        "gloss": "January",
+        "tr": "Ocak ayı",
+        "ru": "январь",
+        "en": "January",
+        "ar": "يناير",
+        "conceptId": "JANUARY",
+        "conceptIds": [
+          "JANUARY"
+        ]
       }
     ],
     "tr": "ocak 2",
     "en": "silk (a substance excreted by the silkworm), silk (fabric)",
     "ru": "шёлк",
     "ar": "حرير",
-    "ady": "щылэ"
+    "ady": "щылэ",
+    "conceptIds": [
+      "SILK",
+      "SILK_FABRIC",
+      "MIDDLE",
+      "JANUARY"
+    ]
   },
   {
     "id": "L-ZHEU",
@@ -887964,7 +888241,10 @@
     "en": "frivolous",
     "ru": "неосновательный",
     "ar": "طائش، غير رصين، متقلّب",
-    "rootIds": []
+    "rootIds": [
+      "R-ZETEMYTYPE"
+    ],
+    "rootId": "R-ZETEMYTYPE"
   },
   {
     "id": "L-MEKUET",
@@ -986627,7 +986907,10 @@
     "en": "stir",
     "ru": "шаркать",
     "ar": "يُقلب",
-    "rootIds": []
+    "rootIds": [
+      "R-ZY1YSHCH1EN"
+    ],
+    "rootId": "R-ZY1YSHCH1EN"
   },
   {
     "id": "L-ZY-ESHCH-ELHHEN",
@@ -1007431,7 +1007714,10 @@
     "en": "to raise, bring up, educate",
     "ru": "воспитать кого-л",
     "ar": "ربّى، نشّأ وهذّب",
-    "rootIds": []
+    "rootIds": [
+      "R-ZEXEP1YK1YN"
+    ],
+    "rootId": "R-ZEXEP1YK1YN"
   },
   {
     "id": "L-SHCH-Y-EMYL",
@@ -1041594,7 +1041880,7 @@
     "legacyIds": [
       "KAV-ЗЫХУЗЫФӀЭКӀ"
     ],
-    "wordFamilyId": "WF-ZYXUZYF_EK",
+    "wordFamilyId": "WF-XUZYF_EK_YN",
     "dialectVariants": {
       "adyghe": "зыфзышӀокӀ",
       "kabardian": "зыхузыфӀэкӀ"
@@ -1041618,7 +1041904,10 @@
     "en": "able",
     "ru": "способный",
     "ar": "يقدر",
-    "rootIds": []
+    "rootIds": [
+      "R-XUZYF1EK1YN"
+    ],
+    "rootId": "R-XUZYF1EK1YN"
   },
   {
     "id": "L-ZYXUZEF-EK",
@@ -1181042,7 +1181331,10 @@
     "en": "linen cloth",
     "ru": "льняное полотно",
     "ar": "قماش الكتان",
-    "rootIds": []
+    "rootIds": [
+      "R-ZHUNYGU"
+    ],
+    "rootId": "R-ZHUNYGU"
   },
   {
     "id": "L-SHABYR",
@@ -1183246,7 +1183538,10 @@
     "en": "fear, apprehension",
     "ru": "опасение",
     "ar": "خشية / توجّس / خوف",
-    "rootIds": []
+    "rootIds": [
+      "R-ZYSHCHYDZEINYGHE"
+    ],
+    "rootId": "R-ZYSHCHYDZEINYGHE"
   },
   {
     "id": "L-SHYNDYRKHUOUSHCHHE",
@@ -1222861,7 +1223156,10 @@
     "en": "self-esteem",
     "ru": "самооценка",
     "ar": "احترام الذّات",
-    "rootIds": []
+    "rootIds": [
+      "R-ZYKEYZERYSHCHYKHUZHYR"
+    ],
+    "rootId": "R-ZYKEYZERYSHCHYKHUZHYR"
   },
   {
     "id": "L-ZYKEYZESHCH-EUZHEN",
@@ -1223139,7 +1223437,10 @@
     "en": "winding",
     "ru": "петляющий",
     "ar": "متعرّج / ملتوٍ",
-    "rootIds": []
+    "rootIds": [
+      "R-ZYKEEZYGHESH"
+    ],
+    "rootId": "R-ZYKEEZYGHESH"
   },
   {
     "id": "L-ZYKEELHYKHUEN",
@@ -1223361,7 +1223662,10 @@
     "en": "across",
     "ru": "через",
     "ar": "على جانب",
-    "rootIds": []
+    "rootIds": [
+      "R-ZYPYRYK1ME"
+    ],
+    "rootId": "R-ZYPYRYK1ME"
   },
   {
     "id": "L-ZYPEPLHE",
@@ -1223959,7 +1224263,10 @@
     "en": "erode",
     "ru": "разрушать",
     "ar": "تآكل / تعرية / تقويض",
-    "rootIds": []
+    "rootIds": [
+      "R-ZYF1ISHEN"
+    ],
+    "rootId": "R-ZYF1ISHEN"
   },
   {
     "id": "L-ZYF-EMY-UEXU",
@@ -1225183,7 +1225490,10 @@
     "en": "stretch",
     "ru": "растягиваться",
     "ar": "يتمدد",
-    "rootIds": []
+    "rootIds": [
+      "R-ZY1YSHYN"
+    ],
+    "rootId": "R-ZY1YSHYN"
   },
   {
     "id": "L-ZEBGRYK-YZHYNYGHE",
@@ -1228818,7 +1229128,10 @@
     "en": "sensitivity",
     "ru": "чувствительность",
     "ar": "حساسية",
-    "rootIds": []
+    "rootIds": [
+      "R-ZERYZYXISHCH1ER"
+    ],
+    "rootId": "R-ZERYZYXISHCH1ER"
   },
   {
     "id": "L-ZERYZYXUAGHEHEZYR",
@@ -1228962,7 +1229275,10 @@
     "en": "loom, appear dimly",
     "ru": "маячить",
     "ar": "يلوح في الأفق / يتراءى",
-    "rootIds": []
+    "rootIds": [
+      "R-ZERYZE1UASHCHE"
+    ],
+    "rootId": "R-ZERYZE1UASHCHE"
   },
   {
     "id": "L-ZERAUXYL-A",
@@ -1231060,7 +1231376,10 @@
     "en": "merger",
     "ru": "слияние",
     "ar": "اندماج",
-    "rootIds": []
+    "rootIds": [
+      "R-ZEXYHENYGHE"
+    ],
+    "rootId": "R-ZEXYHENYGHE"
   },
   {
     "id": "L-ZEXEGHYHENYGHE",
@@ -1231573,7 +1231892,10 @@
     "en": "shabby",
     "ru": "потрёпанный",
     "ar": "رثّ / مهترئ / بالٍ",
-    "rootIds": []
+    "rootIds": [
+      "R-ZEXEUFERETSA"
+    ],
+    "rootId": "R-ZEXEUFERETSA"
   },
   {
     "id": "L-ZECHIIF-E",
@@ -1250908,7 +1251230,10 @@
     "en": "verb Definitions: 1. measure",
     "ru": "измеряться",
     "ar": "قياس / يُقاس",
-    "rootIds": []
+    "rootIds": [
+      "R-ZYKEEPSHCHYN"
+    ],
+    "rootId": "R-ZYKEEPSHCHYN"
   },
   {
     "id": "L-GOSUDARSTVENNE",
@@ -1284158,7 +1284483,10 @@
     "en": "adjective Definitions: 1. painful",
     "ru": "больно",
     "ar": "مؤلم",
-    "rootIds": []
+    "rootIds": [
+      "R-ZEXISHCH1EU"
+    ],
+    "rootId": "R-ZEXISHCH1EU"
   },
   {
     "id": "L-UZYTEMYK-YN",
@@ -1301969,7 +1302297,10 @@
     "en": "reportedly",
     "ru": "как сообщается",
     "ar": "بحسب التقارير",
-    "rootIds": []
+    "rootIds": [
+      "R-ZERYZHAAMK1E"
+    ],
+    "rootId": "R-ZERYZHAAMK1E"
   },
   {
     "id": "L-ZEXEGHEVA",
@@ -1384592,7 +1384923,10 @@
     "en": "homogeneous, uniform, identical",
     "ru": "одинаковые; однородные; одноцветные",
     "ar": "متجانس / موحّد اللون / متطابق",
-    "rootIds": []
+    "rootIds": [
+      "R-ZYFE_ZYLE"
+    ],
+    "rootId": "R-ZYFE_ZYLE"
   },
   {
     "id": "L-ZERYH-ZERIY",
@@ -1500338,7 +1500672,7 @@
     "source": "Wiktionary (KBD)",
     "ipa": "/gʷǝ'ʂǝʔɐ/",
     "concept": "HUMOUR",
-    "conceptId": "HUMOUR",
+    "conceptId": "JOKE",
     "examples": [
       "И гушыIэ – акъылщ",
       "Бэрокъуэхэ я унагъуэм гушыӀэмрэ дыхьэшхымрэ сытым щыгъуи щымащӀэу дунейр ирахьэкӀырт."
@@ -1500346,16 +1500680,35 @@
     "pos": "noun",
     "senses": [
       {
-        "en": "joke; humour",
-        "ru": "шутка; юмор",
-        "ar": "نكتة / دعابة"
+        "senseId": "L-WIKT-KBD-28335-S1",
+        "gloss": "joke",
+        "tr": "şaka",
+        "ru": "шутка",
+        "en": "joke",
+        "ar": "مزحة",
+        "conceptId": "JOKE",
+        "conceptIds": [
+          "JOKE"
+        ]
+      },
+      {
+        "senseId": "L-WIKT-KBD-28335-S2",
+        "gloss": "humour",
+        "tr": "mizah",
+        "ru": "юмор",
+        "en": "humour",
+        "ar": "فكاهة",
+        "conceptId": "HUMOUR",
+        "conceptIds": [
+          "HUMOUR"
+        ]
       }
     ],
     "sources": [
       "Wiktionary (2023)",
       "Gutova L.A. (derleme, Rusca ceviri, giris ve yorumlar), «АДЫГЭ ПСАЛЪЭЖЬХЭМРЭ ПСАЛЪЭ ШЭРЫУЭХЭМРЭ» (Adige Atasozleri ve Deyimler), Nalchik: IGI KBNC RAN. Amaltus.com uzerinden egitim amacli alintilanmistir."
     ],
-    "meaning": "mizah",
+    "meaning": "şaka; mizah",
     "rootIds": [
       "R-GWSHYӀ"
     ],
@@ -1500365,7 +1500718,11 @@
     "en": "joke; humour",
     "ru": "шутка; юмор",
     "ar": "نكتة / دعابة",
-    "ady": "сэмэркъэу"
+    "ady": "сэмэркъэу",
+    "conceptIds": [
+      "JOKE",
+      "HUMOUR"
+    ]
   },
   {
     "id": "L-WIKT-KBD-28336",
@@ -1891812,7 +1892169,14 @@
     "en": "juror",
     "ru": "присяжный",
     "ar": "مُحَلّف",
-    "rootIds": []
+    "rootIds": [
+      "R-LOAN-RUS"
+    ],
+    "rootId": "R-LOAN-RUS",
+    "etymologyType": "loanword",
+    "integrationPeriod": "post_diaspora_regional",
+    "donorLanguage": "ru",
+    "wordFamilyId": "WF-LOAN-ZHURI"
   },
   {
     "form": "журтыбзэ",
@@ -1892548,7 +1892912,12 @@
     "tr": "kılavuz, rehber",
     "en": "guide, escort, sb who shows the way",
     "ru": "поводырь",
-    "rootIds": []
+    "rootIds": [
+      "R-ZESHE"
+    ],
+    "rootId": "R-ZESHE",
+    "etymologyType": "native",
+    "wordFamilyId": "WF-ZESHE"
   },
   {
     "form": "земыкӀуэн",
@@ -1892618,8 +1892987,13 @@
     "tr": "idareci, yönetici, sevk eden",
     "en": "administrator, manager, leader",
     "ru": "администратор",
-    "rootIds": [],
-    "ady": "зещ"
+    "rootIds": [
+      "R-ZESHE"
+    ],
+    "ady": "зещ",
+    "rootId": "R-ZESHE",
+    "etymologyType": "native",
+    "wordFamilyId": "WF-ZESHE"
   },
   {
     "form": "зигъэӀэ",
@@ -1893159,7 +1893533,12 @@
     "tr": "menzil",
     "en": "range",
     "ru": "диапазон",
-    "rootIds": []
+    "rootIds": [
+      "R-ZYDYNES"
+    ],
+    "rootId": "R-ZYDYNES",
+    "etymologyType": "native",
+    "wordFamilyId": "WF-ZYDYNES"
   },
   {
     "form": "зыжьын",
@@ -1893225,7 +1893604,12 @@
     "tr": "vız",
     "en": "buzz",
     "ru": "гудеть",
-    "rootIds": []
+    "rootIds": [
+      "R-ZYZ"
+    ],
+    "rootId": "R-ZYZ",
+    "etymologyType": "native",
+    "wordFamilyId": "WF-ZYZ"
   },
   {
     "form": "зызмыщӀэж",
@@ -1893362,7 +1893746,12 @@
     "tr": "ıskarta, kullanılmaz hale gelmiş, elden çıkarılmış",
     "en": "discarded, scrap, obsolete",
     "ru": "выброшенный, непригодный, утиль",
-    "rootIds": []
+    "rootIds": [
+      "R-ZYRAMYKHEZH"
+    ],
+    "rootId": "R-ZYRAMYKHEZH",
+    "etymologyType": "native",
+    "wordFamilyId": "WF-ZYRAMYKHEZH"
   },
   {
     "form": "зытедзэ",
@@ -1895316,7 +1895705,14 @@
     "tr": "zeytin",
     "en": "zeytin; zeyti̇n",
     "ru": "олива, маслина",
-    "rootIds": []
+    "rootIds": [
+      "R-BORROWED-AR"
+    ],
+    "rootId": "R-BORROWED-AR",
+    "etymologyType": "borrowed",
+    "integrationPeriod": "pre_diaspora",
+    "donorLanguage": "ar",
+    "wordFamilyId": "WF-BORROWED-ZEYTUN"
   },
   {
     "form": "зеплин",
@@ -1895660,7 +1896056,12 @@
     "tr": "hevesli",
     "en": "enthusiastic",
     "ru": "любознательный, увлечённый",
-    "rootIds": []
+    "rootIds": [
+      "R-ZISHCH1ESHCHYGUE"
+    ],
+    "rootId": "R-ZISHCH1ESHCHYGUE",
+    "etymologyType": "native",
+    "wordFamilyId": "WF-ZISHCH1ESHCHYGUE"
   },
   {
     "form": "зукӀыжын",
@@ -1896187,7 +1896588,12 @@
     "tr": "cimrileşmek",
     "en": "to become hoarder",
     "ru": "стать скупым, жадным",
-    "rootIds": []
+    "rootIds": [
+      "R-ZYGEKHAYNAT1EN"
+    ],
+    "rootId": "R-ZYGEKHAYNAT1EN",
+    "etymologyType": "native",
+    "wordFamilyId": "WF-ZYGEKHAYNAT1EN"
   },
   {
     "form": "зыгъэхьэкӀэупсын",
@@ -1896857,7 +1897263,12 @@
     "tr": "afi, ihtişam",
     "en": "magnificence, splendour, grandeur, glory, brilliance, respendence",
     "ru": "великолепие",
-    "rootIds": []
+    "rootIds": [
+      "R-ZYKIKH"
+    ],
+    "rootId": "R-ZYKIKH",
+    "etymologyType": "native",
+    "wordFamilyId": "WF-ZYKIKH"
   },
   {
     "form": "зыкъуом",
@@ -1897617,7 +1898028,12 @@
     "tr": "mütevazi",
     "en": "modest",
     "ru": "скромный, не хвастливый",
-    "rootIds": []
+    "rootIds": [
+      "R-SHCHYTKHU"
+    ],
+    "rootId": "R-SHCHYTKHU",
+    "etymologyType": "native",
+    "wordFamilyId": "WF-R-SHCHYTKHU"
   },
   {
     "form": "зыщыхъуэ",
@@ -1898674,8 +1899090,13 @@
     "tr": "hakem, arabulucu",
     "en": "referee, arbitrator",
     "ru": "рефери",
-    "rootIds": [],
-    "ady": "зэзгъэкӏужь"
+    "rootIds": [
+      "R-ZEZGEK1UZH"
+    ],
+    "ady": "зэзгъэкӏужь",
+    "rootId": "R-ZEZGEK1UZH",
+    "etymologyType": "native",
+    "wordFamilyId": "WF-ZEZGEK1UZH"
   },
   {
     "form": "зэкӀэрыщӀа",
@@ -1902824,7 +1903245,12 @@
     "tr": "saldırmazlık",
     "en": "non-aggression",
     "ru": "ненападение, перемирие",
-    "rootIds": []
+    "rootIds": [
+      "R-ZETEMYUEZHYN"
+    ],
+    "rootId": "R-ZETEMYUEZHYN",
+    "etymologyType": "native",
+    "wordFamilyId": "WF-ZETEMYUEZHYN"
   },
   {
     "form": "зэтемыхьэ",
@@ -1903814,7 +1904240,12 @@
     "tr": "benzerler, birbirine benzeyenler",
     "en": "similar ones, look-alikes",
     "ru": "похожие, схожие друг с другом",
-    "rootIds": []
+    "rootIds": [
+      "R-SHCHH"
+    ],
+    "rootId": "R-SHCHH",
+    "etymologyType": "native",
+    "wordFamilyId": "WF-SHCHH"
   },
   {
     "form": "зэщӀэубыдэ",
@@ -1968427,7 +1968858,12 @@
     "tr": "hiç, zerre kadar (pekiştirme edatı)",
     "en": "not at all, in the least (particle)",
     "ru": "частица ничуть",
-    "rootIds": []
+    "rootIds": [
+      "R-ZHUN"
+    ],
+    "rootId": "R-ZHUN",
+    "etymologyType": "native",
+    "wordFamilyId": "WF-ZHUN"
   },
   {
     "id": "L-TYRKU",
@@ -2020674,45 +2021110,6 @@
     "ar": "عائلة الأم، بيت الأم؛ أقارب الأم؛ خال (أخ الأم)"
   },
   {
-    "id": "L-SHE-FAT-ADY",
-    "form": "шэ",
-    "dialect": "ADY",
-    "pos": "noun",
-    "partOfSpeech": "noun",
-    "meaning": "yağ, iç yağı; kurşun",
-    "translations": {
-      "tr": "yağ, iç yağı; kurşun",
-      "en": "fat, grease, tallow; bullet",
-      "ru": "жир, сало; пуля"
-    },
-    "senses": [
-      {
-        "tr": "yağ, iç yağı; kurşun",
-        "en": "fat, grease, tallow; bullet",
-        "ru": "жир, сало; пуля"
-      }
-    ],
-    "conceptId": "FAT",
-    "rootId": "R-SHE2",
-    "rootIds": [
-      "R-SHE2"
-    ],
-    "wordFamilyId": "WF-SHE2",
-    "etymologyType": "native",
-    "isLemma": false,
-    "source": "Adyghe core lexicon (Batı Çerkesçesi)",
-    "note": "KBD шэ (süt) ile sesteş; ayrı ADY kaydı.",
-    "dialectNote": "ADY lehçe kaydı, ana madde değil. Form шэ (KBD formu) + dialect ADY çelişkisi not edildi; yağ anlamı -> L-SHHE (щэ), kurşun/mermi anlamı -> L-SHE (шэ, R-SHE2 ikincil). KBD esas kuralı. Baş Mimar onayı 2026-11-28.",
-    "mergedInto": "L-SHE",
-    "lemmaStatus": "non-lemma",
-    "ipa": "/ʃɐ/",
-    "ipaSource": "form-derived",
-    "tr": "yağ, iç yağı; kurşun",
-    "en": "fat, grease, tallow; bullet",
-    "ru": "жир, сало; пуля",
-    "ady": "щэ"
-  },
-  {
     "id": "L-KMOKSY-BIRD-001",
     "form": "цӀыжьдадэкӀэкӀыхь",
     "dialect": "KBD",
@@ -2028861,14 +2029258,18 @@
       }
     ],
     "source": "APAZHEV-44 (Apazhev-Kokov 2008: жагъын 2. прил.)",
-    "wordFamilyId": "",
+    "wordFamilyId": "WF-ZHAGHYN_ADJ",
     "conceptId": "STUBBORN",
     "ipa": "/ᶎɐ'ʁǝn/",
     "tr": "huysuz, hırçın (at)",
     "en": "ill-tempered, skittish (of a horse)",
     "ru": "норовистый (о лошади)",
     "ar": "حرون، شرس (عن الحصان)",
-    "rootIds": []
+    "rootIds": [
+      "R-ZHAGHYN"
+    ],
+    "rootId": "R-ZHAGHYN",
+    "etymologyType": "native"
   },
   {
     "id": "L-UEY-INTERJ",

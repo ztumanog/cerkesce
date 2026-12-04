@@ -17201,7 +17201,7 @@
       "kabardian": "шэ"
     },
     "productivity": {
-      "lemmaCount": 447,
+      "lemmaCount": 446,
       "dictionarySources": 18,
       "corpusFrequency": 13292,
       "adyFreq": 816,
@@ -17660,7 +17660,6 @@
         "L-PIRAMID",
         "L-SHEEUAP1E",
         "L-SHESHENKHEM",
-        "L-SHE-FAT-ADY",
         "L-HAKUNOV-PLANT-011",
         "L-HAKUNOV-PLANT-037",
         "L-APAZHEV-P1-039",
@@ -18119,7 +18118,6 @@
       "L-PIRAMID",
       "L-SHEEUAP1E",
       "L-SHESHENKHEM",
-      "L-SHE-FAT-ADY",
       "L-HAKUNOV-PLANT-011",
       "L-HAKUNOV-PLANT-037",
       "L-APAZHEV-P1-039",
@@ -29446,7 +29444,7 @@
     "primaryMeaning": "akıl (акъыл) — LOAN_ARABIC",
     "productivity": {
       "corpusFrequency": 645,
-      "lemmaCount": 22
+      "lemmaCount": 23
     },
     "wordFamily": {
       "id": "WF-AK",
@@ -29467,6 +29465,7 @@
         "L-AKEYLYF-EU",
         "L-AKEYLYF-AGHE",
         "L-ZYGHEAKEYLYF-EN",
+        "L-ZEEKEYLEGHUU",
         "L-AUTO-00111",
         "L-AUTO-01286",
         "L-WIKT-KBD-28021",
@@ -29493,6 +29492,7 @@
       "L-AKEYLYF-EU",
       "L-AKEYLYF-AGHE",
       "L-ZYGHEAKEYLYF-EN",
+      "L-ZEEKEYLEGHUU",
       "L-AUTO-00111",
       "L-AUTO-01286",
       "L-WIKT-KBD-28021",
@@ -31221,7 +31221,7 @@
     "primaryMeaning": "lamba, gaz lambası",
     "productivity": {
       "corpusFrequency": 102,
-      "lemmaCount": 15
+      "lemmaCount": 16
     },
     "wordFamily": {
       "id": "WF-UEZ",
@@ -31236,6 +31236,7 @@
         "L-UEZDYGHEF-ELH",
         "L-ELEKTROUEZDYGHE",
         "L-TERMODYSHCHEUEZDYGE",
+        "L-UEZ",
         "L-UEZDYGEZHAUE",
         "L-UEZDYGENSHE",
         "L-SHEKHUUEZDYGALE",
@@ -31254,6 +31255,7 @@
       "L-UEZDYGHEF-ELH",
       "L-ELEKTROUEZDYGHE",
       "L-TERMODYSHCHEUEZDYGE",
+      "L-UEZ",
       "L-UEZDYGEZHAUE",
       "L-UEZDYGENSHE",
       "L-SHEKHUUEZDYGALE",
@@ -97446,12 +97448,13 @@
     ],
     "lexemeIds": [
       "L-VERIFIED-00834",
-      "L-TYKUENTES"
+      "L-TYKUENTES",
+      "L-TUKANYSHKHUE"
     ],
     "productivity": {
-      "lexemeCount": 2,
+      "lexemeCount": 3,
       "conceptCount": 2,
-      "lemmaCount": 2,
+      "lemmaCount": 3,
       "corpusFrequency": 6
     },
     "_source": "lexemes-sync-2026",
@@ -97459,7 +97462,8 @@
       "id": "WF-TYKUEN",
       "lexemeIds": [
         "L-VERIFIED-00834",
-        "L-TYKUENTES"
+        "L-TYKUENTES",
+        "L-TUKANYSHKHUE"
       ]
     }
   },
@@ -100623,6 +100627,7 @@
       "L-SHCHHETEX",
       "L-SHCHHEXUEMYGHUE",
       "L-SHCHHEXUEPSALHE",
+      "L-ZEMYSHCHHYU",
       "L-ESHCHHEKUEANSHE",
       "L-ESHCHHETET",
       "L-GUAUESHCHHEUEN",
@@ -100688,6 +100693,7 @@
       "L-WIKT-KBD-32898",
       "L-ZYGESHCHKHEPEN",
       "L-ZEGESHCHKHEPEN",
+      "L-ZESHCHKHKHE",
       "L-MYSHCHKHEKHUIT",
       "L-MYSHCHKHEKHUITYNYGE",
       "L-SHCHKHEKHYNAGE",
@@ -100708,9 +100714,9 @@
       "L-SHSHHAP-ADY"
     ],
     "productivity": {
-      "lexemeCount": 313,
+      "lexemeCount": 315,
       "conceptCount": 192,
-      "lemmaCount": 313,
+      "lemmaCount": 315,
       "corpusFrequency": 3192
     },
     "_source": "lexemes-sync-2026",
@@ -100947,6 +100953,7 @@
         "L-SHCHHETEX",
         "L-SHCHHEXUEMYGHUE",
         "L-SHCHHEXUEPSALHE",
+        "L-ZEMYSHCHHYU",
         "L-ESHCHHEKUEANSHE",
         "L-ESHCHHETET",
         "L-GUAUESHCHHEUEN",
@@ -101012,6 +101019,7 @@
         "L-WIKT-KBD-32898",
         "L-ZYGESHCHKHEPEN",
         "L-ZEGESHCHKHEPEN",
+        "L-ZESHCHKHKHE",
         "L-MYSHCHKHEKHUIT",
         "L-MYSHCHKHEKHUITYNYGE",
         "L-SHCHKHEKHYNAGE",
@@ -105042,15 +105050,16 @@
       "L-KBD-01831",
       "L-ZERANYNSHE",
       "L-ZERANSHUUE",
+      "L-ZARAN",
       "L-WIKT-KBD-29058",
       "L-WIKT-KBD-29059",
       "L-WIKT-KBD-29060",
       "L-WIKT-KBD-30206"
     ],
     "productivity": {
-      "lexemeCount": 11,
+      "lexemeCount": 12,
       "conceptCount": 5,
-      "lemmaCount": 11,
+      "lemmaCount": 12,
       "corpusFrequency": 268
     },
     "_source": "lexemes-sync-2026",
@@ -105064,6 +105073,7 @@
         "L-KBD-01831",
         "L-ZERANYNSHE",
         "L-ZERANSHUUE",
+        "L-ZARAN",
         "L-WIKT-KBD-29058",
         "L-WIKT-KBD-29059",
         "L-WIKT-KBD-29060",
@@ -106623,13 +106633,14 @@
       "L-WIKT-KBD-34618",
       "L-WIKT-KBD-34655",
       "L-WIKT-KBD-37418",
+      "L-ULEIN",
       "L-ULEY",
       "L-ULIYAFE"
     ],
     "productivity": {
-      "lexemeCount": 15,
+      "lexemeCount": 16,
       "conceptCount": 7,
-      "lemmaCount": 15,
+      "lemmaCount": 16,
       "corpusFrequency": 0
     },
     "_source": "lexemes-sync-2026",
@@ -106649,6 +106660,7 @@
         "L-WIKT-KBD-34618",
         "L-WIKT-KBD-34655",
         "L-WIKT-KBD-37418",
+        "L-ULEIN",
         "L-ULEY",
         "L-ULIYAFE"
       ]
@@ -126653,6 +126665,7 @@
       "L-ESHCH-EUXEN",
       "L-KEY-ESHCH-EUXEN",
       "L-ZYUXYZHYN",
+      "L-ZERAUXYL-A",
       "L-UXYP-E",
       "L-AUTO-00804",
       "L-AUTO-01340",
@@ -126681,9 +126694,9 @@
       "L-KBDNEW-40990"
     ],
     "productivity": {
-      "lexemeCount": 38,
+      "lexemeCount": 39,
       "conceptCount": 30,
-      "lemmaCount": 38,
+      "lemmaCount": 39,
       "corpusFrequency": 247
     },
     "_source": "lexemes-sync-2026",
@@ -126702,6 +126715,7 @@
         "L-ESHCH-EUXEN",
         "L-KEY-ESHCH-EUXEN",
         "L-ZYUXYZHYN",
+        "L-ZERAUXYL-A",
         "L-UXYP-E",
         "L-AUTO-00804",
         "L-AUTO-01340",
@@ -170840,7 +170854,7 @@
       "ady": "щытхъу"
     },
     "productivity": {
-      "lemmaCount": 7,
+      "lemmaCount": 8,
       "corpusFrequency": 0,
       "compoundCount": 0
     },
@@ -170852,6 +170866,7 @@
         "L-XUSHCHYTKHUN",
         "L-WIKT-KBD-31137",
         "L-ZYSHYTKHUN",
+        "L-ZYSHCHYMYTKHUZH",
         "L-ZESHCHYTKHUN",
         "L-KYPSHCHYTKHUN",
         "L-SHYTKHUN",
@@ -170862,6 +170877,7 @@
       "L-XUSHCHYTKHUN",
       "L-WIKT-KBD-31137",
       "L-ZYSHYTKHUN",
+      "L-ZYSHCHYMYTKHUZH",
       "L-ZESHCHYTKHUN",
       "L-KYPSHCHYTKHUN",
       "L-SHYTKHUN",
@@ -171037,7 +171053,7 @@
       "ady": "щыкӀей"
     },
     "productivity": {
-      "lemmaCount": 3,
+      "lemmaCount": 4,
       "corpusFrequency": 0,
       "compoundCount": 0
     },
@@ -171046,12 +171062,14 @@
     "wordFamily": {
       "id": "WF-R-SHCHYK1EY",
       "lexemeIds": [
+        "L-UAGYSHCHYK1EIN",
         "L-SHCHYK1EIGE",
         "L-SHCHYK1EIN",
         "L-SHCHYK1EY"
       ]
     },
     "lexemeIds": [
+      "L-UAGYSHCHYK1EIN",
       "L-SHCHYK1EIGE",
       "L-SHCHYK1EIN",
       "L-SHCHYK1EY"
@@ -177928,7 +177946,7 @@
       "kbd": "удэфэ"
     },
     "productivity": {
-      "lemmaCount": 2,
+      "lemmaCount": 3,
       "corpusFrequency": 0,
       "compoundCount": 0
     },
@@ -177938,12 +177956,14 @@
       "id": "WF-UDEFE",
       "lexemeIds": [
         "L-WIKT-KBD-32822",
-        "L-WIKT-KBD-34504"
+        "L-WIKT-KBD-34504",
+        "L-UDEFADYDE"
       ]
     },
     "lexemeIds": [
       "L-WIKT-KBD-32822",
-      "L-WIKT-KBD-34504"
+      "L-WIKT-KBD-34504",
+      "L-UDEFADYDE"
     ]
   },
   {
@@ -181733,14 +181753,16 @@
     "wordFamily": {
       "id": "WF-EGEDRIIN",
       "lexemeIds": [
-        "L-EGEDRIIN"
+        "L-EGEDRIIN",
+        "L-UADRIIN"
       ]
     },
     "lexemeIds": [
-      "L-EGEDRIIN"
+      "L-EGEDRIIN",
+      "L-UADRIIN"
     ],
     "productivity": {
-      "lemmaCount": 1,
+      "lemmaCount": 2,
       "corpusFrequency": 0
     }
   },
@@ -181967,7 +181989,10 @@
       "L-SYRGHUCH",
       "L-TRAGICHESKE",
       "L-SIVOSK-E",
+      "L-VAGONZEXUE",
       "L-MYCHYOTNE",
+      "L-ZHURI",
+      "L-ZEPLIN",
       "L-LITRIPSHCH1",
       "L-LITRE",
       "L-MIL",
@@ -183082,15 +183107,17 @@
       "L-KBD-02613",
       "L-MYDRISE",
       "L-SALAM",
+      "L-UEGIY",
       "L-AUTO-00396",
       "L-WIKT-KBD-28152",
       "L-WIKT-KBD-29591",
       "L-WIKT-KBD-30285",
+      "L-ZEYTUN",
       "L-SHIKH",
       "L-SHIKHYGE"
     ],
     "productivity": {
-      "lemmaCount": 10,
+      "lemmaCount": 12,
       "corpusFrequency": 0
     }
   },
@@ -184586,10 +184613,11 @@
     "source": "faz2_adim76_grup9_10-2026",
     "wordFamily": null,
     "lexemeIds": [
+      "L-WIKI-00003",
       "L-PASTYRMA"
     ],
     "productivity": {
-      "lemmaCount": 1,
+      "lemmaCount": 2,
       "corpusFrequency": 0
     }
   },
@@ -185025,6 +185053,1969 @@
     },
     "lexemeIds": [
       "L-TSAGE"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-TSYSS",
+    "form": "цысс",
+    "ipa": "",
+    "primaryMeaning": "tıs, ş-ş (yansıma ses)",
+    "secondaryMeanings": [],
+    "semanticDomains": [
+      "sound"
+    ],
+    "notes": "Faz 2 Adım 78 (Grup 11, #304): yansıma sözcük.",
+    "source": "faz2_adim78_grup11_12-2026",
+    "wordFamily": {
+      "id": "WF-TSYSS",
+      "lexemeIds": [
+        "L-TSYSS"
+      ]
+    },
+    "lexemeIds": [
+      "L-TSYSS"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-TYPSHYP1E",
+    "form": "тыпшыпӀэ",
+    "ipa": "",
+    "primaryMeaning": "rahatlık, konfor, huzur (уют)",
+    "secondaryMeanings": [],
+    "semanticDomains": [
+      "state",
+      "home"
+    ],
+    "notes": "Faz 2 Adım 78 (Grup 11, #307): 5 KBD sözlüğü (Jonty v1/v2, Ziwar) ile doğrulandı.",
+    "source": "faz2_adim78_grup11_12-2026",
+    "wordFamily": {
+      "id": "WF-TYPSHYP",
+      "lexemeIds": [
+        "L-TYPSHYP-E"
+      ]
+    },
+    "lexemeIds": [
+      "L-TYPSHYP-E"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-U1EGHEGYN",
+    "form": "уӀэгъэгын",
+    "ipa": "",
+    "primaryMeaning": "semizotu, damkoruğu (Portulaca oleracea / очиток)",
+    "secondaryMeanings": [],
+    "semanticDomains": [
+      "botany"
+    ],
+    "notes": "Faz 2 Adım 78 (Grup 11, #308): 3 KBD sözlüğü (Amjad, Qarden, Sherdjes) ile doğrulandı (lexeme POS=verb etiketli, bot. bitki adı).",
+    "source": "faz2_adim78_grup11_12-2026",
+    "wordFamily": {
+      "id": "WF-U_EGHEGYN",
+      "lexemeIds": [
+        "L-U-EGHEGYN"
+      ]
+    },
+    "lexemeIds": [
+      "L-U-EGHEGYN"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-UDZHEFA",
+    "form": "уджэфа",
+    "ipa": "",
+    "primaryMeaning": "çıplaklaştırılmış, aşınmış, düzleşmiş",
+    "secondaryMeanings": [],
+    "semanticDomains": [
+      "state"
+    ],
+    "notes": "Faz 2 Adım 78 (Grup 11, #314): 2 KBD sözlüğü (Amjad, Qarden) ile doğrulandı.",
+    "source": "faz2_adim78_grup11_12-2026",
+    "wordFamily": {
+      "id": "WF-UDZHEF",
+      "lexemeIds": [
+        "L-UDZHEFA"
+      ]
+    },
+    "lexemeIds": [
+      "L-UDZHEFA"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-UEP1",
+    "form": "уэпӀ",
+    "ipa": "",
+    "primaryMeaning": "hop! (ani hareket ünlemi)",
+    "secondaryMeanings": [],
+    "semanticDomains": [
+      "exclamation",
+      "motion"
+    ],
+    "notes": "Faz 2 Adım 78 (Grup 11, #317): KBD ünlem.",
+    "source": "faz2_adim78_grup11_12-2026",
+    "wordFamily": {
+      "id": "WF-UEP1",
+      "lexemeIds": [
+        "L-UEP1"
+      ]
+    },
+    "lexemeIds": [
+      "L-UEP1"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-UETERYP1E",
+    "form": "уэтэрыпӀэ",
+    "ipa": "",
+    "primaryMeaning": "oba, kamping, yayla/konak yeri",
+    "secondaryMeanings": [],
+    "semanticDomains": [
+      "place",
+      "pastoral"
+    ],
+    "notes": "Faz 2 Adım 78 (Grup 11, #321): Amjad (see уэтэр) ile doğrulandı.",
+    "source": "faz2_adim78_grup11_12-2026",
+    "wordFamily": {
+      "id": "WF-UETERYP1E",
+      "lexemeIds": [
+        "L-UETERYP1E"
+      ]
+    },
+    "lexemeIds": [
+      "L-UETERYP1E"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-1UISHCH1EN",
+    "form": "ӀуищӀэн",
+    "ipa": "",
+    "primaryMeaning": "örülmek, ağ bağlamak (örümcek ağı vb.)",
+    "secondaryMeanings": [],
+    "semanticDomains": [
+      "action",
+      "nature"
+    ],
+    "notes": "Faz 2 Adım 78 (Grup 11, #326): AP + 18.Kbd-Ru&En ile doğrulandı.",
+    "source": "faz2_adim78_grup11_12-2026",
+    "wordFamily": {
+      "id": "WF-UISHCH_EN",
+      "lexemeIds": [
+        "L-UISHCH-EN"
+      ]
+    },
+    "lexemeIds": [
+      "L-UISHCH-EN"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-UKH_TRAPEZE",
+    "form": "ухъ",
+    "ipa": "",
+    "primaryMeaning": "trapez, yamuk (трапеция)",
+    "secondaryMeanings": [],
+    "semanticDomains": [
+      "geometry",
+      "shape"
+    ],
+    "notes": "Faz 2 Adım 78 (Grup 11, #327): Sherdjes sözlüğü ile doğrulandı.",
+    "source": "faz2_adim78_grup11_12-2026",
+    "wordFamily": {
+      "id": "WF-UKH",
+      "lexemeIds": [
+        "L-UKH"
+      ]
+    },
+    "lexemeIds": [
+      "L-UKH"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-UKHAGEK1YZHYN",
+    "form": "ухагъэкӀыжын",
+    "ipa": "",
+    "primaryMeaning": "çıkarılmak, ihraç edilmek",
+    "secondaryMeanings": [],
+    "semanticDomains": [
+      "action"
+    ],
+    "notes": "Faz 2 Adım 78 (Grup 11, #328): KBD eylem.",
+    "source": "faz2_adim78_grup11_12-2026",
+    "wordFamily": {
+      "id": "WF-UKHAGEK1YZHYN",
+      "lexemeIds": [
+        "L-UKHAGEK1YZHYN"
+      ]
+    },
+    "lexemeIds": [
+      "L-UKHAGEK1YZHYN"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-UKYRAGELYN",
+    "form": "укъырагъэлын",
+    "ipa": "",
+    "primaryMeaning": "kurtarılmak, esirgenmek",
+    "secondaryMeanings": [],
+    "semanticDomains": [
+      "action"
+    ],
+    "notes": "Faz 2 Adım 78 (Grup 11, #329): KBD eylem.",
+    "source": "faz2_adim78_grup11_12-2026",
+    "wordFamily": {
+      "id": "WF-UKYRAGELYN",
+      "lexemeIds": [
+        "L-UKYRAGELYN"
+      ]
+    },
+    "lexemeIds": [
+      "L-UKYRAGELYN"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-UNZH",
+    "form": "унжь",
+    "ipa": "",
+    "primaryMeaning": "köhne, yıpranmış, eski",
+    "secondaryMeanings": [],
+    "semanticDomains": [
+      "state"
+    ],
+    "notes": "Faz 2 Adım 78 (Grup 12, #331): KBD sıfat.",
+    "source": "faz2_adim78_grup11_12-2026",
+    "wordFamily": {
+      "id": "WF-UNZH",
+      "lexemeIds": [
+        "L-UNZH"
+      ]
+    },
+    "lexemeIds": [
+      "L-UNZH"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-UPEPSHCH",
+    "form": "Ӏупэпщ",
+    "ipa": "",
+    "primaryMeaning": "kalın dudaklı",
+    "secondaryMeanings": [],
+    "semanticDomains": [
+      "body"
+    ],
+    "notes": "Faz 2 Adım 78 (Grup 12, #333): 2 KBD (Amjad, Qarden) + 2 ADY (Tharkaho, 3-Toma) ile doğrulandı.",
+    "source": "faz2_adim78_grup11_12-2026",
+    "wordFamily": {
+      "id": "WF-UPEPSHCH",
+      "lexemeIds": [
+        "L-UPEPSHCH"
+      ]
+    },
+    "lexemeIds": [
+      "L-UPEPSHCH"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-1UPSHCH1AK1ET1EY",
+    "form": "ӀупщӀакӀэтӀей",
+    "ipa": "",
+    "primaryMeaning": "koca dudaklı / dudak (губастый разг.)",
+    "secondaryMeanings": [],
+    "semanticDomains": [
+      "body"
+    ],
+    "notes": "Faz 2 Adım 78 (Grup 12, #335): Qarden sözlüğü ile doğrulandı.",
+    "source": "faz2_adim78_grup11_12-2026",
+    "wordFamily": {
+      "id": "WF-UPSHCH_AK_ET_EY",
+      "lexemeIds": [
+        "L-UPSHCH-AK-ET-EY"
+      ]
+    },
+    "lexemeIds": [
+      "L-UPSHCH-AK-ET-EY"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-USHCH1ELU",
+    "form": "ущӀэлъу",
+    "ipa": "",
+    "primaryMeaning": "yatılı öğrenci, pansiyoner",
+    "secondaryMeanings": [],
+    "semanticDomains": [
+      "education",
+      "person"
+    ],
+    "notes": "Faz 2 Adım 78 (Grup 12, #337): KBD ad/belirteç.",
+    "source": "faz2_adim78_grup11_12-2026",
+    "wordFamily": {
+      "id": "WF-USHCH1ELU",
+      "lexemeIds": [
+        "L-USHCH1ELU"
+      ]
+    },
+    "lexemeIds": [
+      "L-USHCH1ELU"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-USHCHIYAUE",
+    "form": "ущияуэ",
+    "ipa": "",
+    "primaryMeaning": "etkileyici biçimde, heybetle",
+    "secondaryMeanings": [],
+    "semanticDomains": [
+      "manner"
+    ],
+    "notes": "Faz 2 Adım 78 (Grup 12, #338): 5 KBD sözlüğü (Jonty v1/v2, Ziwar) ile doğrulandı.",
+    "source": "faz2_adim78_grup11_12-2026",
+    "wordFamily": {
+      "id": "WF-USHCHIYA",
+      "lexemeIds": [
+        "L-USHCHIYAUE"
+      ]
+    },
+    "lexemeIds": [
+      "L-USHCHIYAUE"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-UTEZYGHEU",
+    "form": "утезыгъэу",
+    "ipa": "",
+    "primaryMeaning": "eğlenceli, oyalayıcı",
+    "secondaryMeanings": [],
+    "semanticDomains": [
+      "emotion",
+      "state"
+    ],
+    "notes": "Faz 2 Adım 78 (Grup 12, #339): 5 KBD sözlüğü (Jonty v1/v2, Ziwar) ile doğrulandı.",
+    "source": "faz2_adim78_grup11_12-2026",
+    "wordFamily": {
+      "id": "WF-UTEZYGHEU",
+      "lexemeIds": [
+        "L-UTEZYGHEU"
+      ]
+    },
+    "lexemeIds": [
+      "L-UTEZYGHEU"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-UZEPK1EN",
+    "form": "узэпкӀэн",
+    "ipa": "",
+    "primaryMeaning": "mani, tutku, saplantı",
+    "secondaryMeanings": [],
+    "semanticDomains": [
+      "emotion",
+      "cognition"
+    ],
+    "notes": "Faz 2 Adım 78 (Grup 12, #341): KBD isim.",
+    "source": "faz2_adim78_grup11_12-2026",
+    "wordFamily": {
+      "id": "WF-UZEPK1EN",
+      "lexemeIds": [
+        "L-UZEPK1EN"
+      ]
+    },
+    "lexemeIds": [
+      "L-UZEPK1EN"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-UZEPYZYSHE",
+    "form": "узэпызышэ",
+    "ipa": "",
+    "primaryMeaning": "sürükleyici, ilgi çekici",
+    "secondaryMeanings": [],
+    "semanticDomains": [
+      "cognition",
+      "state"
+    ],
+    "notes": "Faz 2 Adım 78 (Grup 12, #342): KBD sıfat.",
+    "source": "faz2_adim78_grup11_12-2026",
+    "wordFamily": {
+      "id": "WF-UZEPYZYSHE",
+      "lexemeIds": [
+        "L-UZEPYZYSHE"
+      ]
+    },
+    "lexemeIds": [
+      "L-UZEPYZYSHE"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-UZERAGEGUGA",
+    "form": "узэрагъэгъугъа",
+    "ipa": "",
+    "primaryMeaning": "mevcut, erişilebilir (доступный)",
+    "secondaryMeanings": [],
+    "semanticDomains": [
+      "state"
+    ],
+    "notes": "Faz 2 Adım 78 (Grup 12, #343): KBD sıfat.",
+    "source": "faz2_adim78_grup11_12-2026",
+    "wordFamily": {
+      "id": "WF-UZERAGEGUGA",
+      "lexemeIds": [
+        "L-UZERAGEGUGA"
+      ]
+    },
+    "lexemeIds": [
+      "L-UZERAGEGUGA"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-UZRAGESHCH1EN",
+    "form": "узрагъэщӀэн",
+    "ipa": "",
+    "primaryMeaning": "öğrenilmek, bilinir kılınmak",
+    "secondaryMeanings": [],
+    "semanticDomains": [
+      "cognition",
+      "action"
+    ],
+    "notes": "Faz 2 Adım 78 (Grup 12, #344): KBD eylem.",
+    "source": "faz2_adim78_grup11_12-2026",
+    "wordFamily": {
+      "id": "WF-UZRAGESHCH1EN",
+      "lexemeIds": [
+        "L-UZRAGESHCH1EN"
+      ]
+    },
+    "lexemeIds": [
+      "L-UZRAGESHCH1EN"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-UZY1EPISHEN",
+    "form": "узыӀэпишэн",
+    "ipa": "",
+    "primaryMeaning": "büyülemek, kendine çekmek / sürükleyici, büyüleyici",
+    "secondaryMeanings": [],
+    "semanticDomains": [
+      "emotion",
+      "cognition"
+    ],
+    "notes": "Faz 2 Adım 78 (Grup 12, #345-346): узыӀэпызышэ (5 KBD) + узыӀэпишэн (2 üye).",
+    "source": "faz2_adim78_grup11_12-2026",
+    "wordFamily": {
+      "id": "WF-UZY1EPISHEN",
+      "lexemeIds": [
+        "L-UZY1EPYZYSHE",
+        "L-UZY1EPISHEN"
+      ]
+    },
+    "lexemeIds": [
+      "L-UZY1EPYZYSHE",
+      "L-UZY1EPISHEN"
+    ],
+    "productivity": {
+      "lemmaCount": 2,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-UZYGEGUASHCHE",
+    "form": "узыгъэгъуащэ",
+    "ipa": "",
+    "primaryMeaning": "şaşırtıcı, hayret verici",
+    "secondaryMeanings": [],
+    "semanticDomains": [
+      "emotion",
+      "state"
+    ],
+    "notes": "Faz 2 Adım 78 (Grup 12, #348): KBD sıfat.",
+    "source": "faz2_adim78_grup11_12-2026",
+    "wordFamily": {
+      "id": "WF-UZYGEGUASHCHE",
+      "lexemeIds": [
+        "L-UZYGEGUASHCHE"
+      ]
+    },
+    "lexemeIds": [
+      "L-UZYGEGUASHCHE"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-UZYKHAPSHCHEN",
+    "form": "узыхапщэн",
+    "ipa": "",
+    "primaryMeaning": "yoğrulmak (hamur)",
+    "secondaryMeanings": [],
+    "semanticDomains": [
+      "action",
+      "food"
+    ],
+    "notes": "Faz 2 Adım 78 (Grup 12, #349): KBD eylem.",
+    "source": "faz2_adim78_grup11_12-2026",
+    "wordFamily": {
+      "id": "WF-UZYKHAPSHCHEN",
+      "lexemeIds": [
+        "L-UZYKHAPSHCHEN"
+      ]
+    },
+    "lexemeIds": [
+      "L-UZYKHAPSHCHEN"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-UZYRAKHEN",
+    "form": "узырахьэн",
+    "ipa": "",
+    "primaryMeaning": "kullanılmak, uygulanmak",
+    "secondaryMeanings": [],
+    "semanticDomains": [
+      "action"
+    ],
+    "notes": "Faz 2 Adım 78 (Grup 12, #350): KBD eylem.",
+    "source": "faz2_adim78_grup11_12-2026",
+    "wordFamily": {
+      "id": "WF-UZYRAKHEN",
+      "lexemeIds": [
+        "L-UZYRAKHEN"
+      ]
+    },
+    "lexemeIds": [
+      "L-UZYRAKHEN"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-UZZHYNEMY1ES",
+    "form": "узжынэмыӀэс",
+    "ipa": "",
+    "primaryMeaning": "akıl almaz, kavranamaz (непостижимый)",
+    "secondaryMeanings": [],
+    "semanticDomains": [
+      "cognition"
+    ],
+    "notes": "Faz 2 Adım 78 (Grup 12, #351): 5 KBD sözlüğü (Jonty v1/v2, Ziwar) ile doğrulandı.",
+    "source": "faz2_adim78_grup11_12-2026",
+    "wordFamily": {
+      "id": "WF-UZZHYNEMY_ES",
+      "lexemeIds": [
+        "L-UZZHYNEMY-ES"
+      ]
+    },
+    "lexemeIds": [
+      "L-UZZHYNEMY-ES"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-VAUEL",
+    "form": "вауэлӀ",
+    "ipa": "",
+    "primaryMeaning": "öküz sürücüsü (çift sürerken)",
+    "secondaryMeanings": [],
+    "semanticDomains": [
+      "agriculture",
+      "person"
+    ],
+    "notes": "Faz 2 Adım 78 (Grup 12, #353): 2 KBD sözlüğü (Amjad, Qarden) ile doğrulandı.",
+    "source": "faz2_adim78_grup11_12-2026",
+    "wordFamily": {
+      "id": "WF-VAUEL",
+      "lexemeIds": [
+        "L-VAUEL"
+      ]
+    },
+    "lexemeIds": [
+      "L-VAUEL"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-VYNDYZH",
+    "form": "вындыжь",
+    "ipa": "",
+    "primaryMeaning": "ekinkargası (грач)",
+    "secondaryMeanings": [],
+    "semanticDomains": [
+      "animal",
+      "bird"
+    ],
+    "notes": "Faz 2 Adım 78 (Grup 12, #354): 2 KBD (Amjad, Qarden) + Huvaj ile doğrulandı.",
+    "source": "faz2_adim78_grup11_12-2026",
+    "wordFamily": {
+      "id": "WF-VYNDYZH",
+      "lexemeIds": [
+        "L-VYNDYZH"
+      ]
+    },
+    "lexemeIds": [
+      "L-VYNDYZH"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-XAGHESHCH1A",
+    "form": "хагъэщӀа",
+    "ipa": "",
+    "primaryMeaning": "etkilenmiş, hayran kalmış (поражённый)",
+    "secondaryMeanings": [],
+    "semanticDomains": [
+      "emotion"
+    ],
+    "notes": "Faz 2 Adım 78 (Grup 12, #357): 5 KBD sözlüğü (Jonty v1/v2, Ziwar) ile doğrulandı.",
+    "source": "faz2_adim78_grup11_12-2026",
+    "wordFamily": {
+      "id": "WF-XAGHESHCH",
+      "lexemeIds": [
+        "L-XAGHESHCH-A"
+      ]
+    },
+    "lexemeIds": [
+      "L-XAGHESHCH-A"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-XEMYSHCH1AUE",
+    "form": "хэмыщӀауэ",
+    "ipa": "",
+    "primaryMeaning": "eksiksiz, tamamen, kayıpsız",
+    "secondaryMeanings": [],
+    "semanticDomains": [
+      "quantity",
+      "manner"
+    ],
+    "notes": "Faz 2 Adım 78 (Grup 12, #359): 3 KBD (Amjad, Kbd-Ru&En, Qarden) + AP ile doğrulandı.",
+    "source": "faz2_adim78_grup11_12-2026",
+    "wordFamily": {
+      "id": "WF-XEMYSHCH_A",
+      "lexemeIds": [
+        "L-XEMYSHCH-AUE"
+      ]
+    },
+    "lexemeIds": [
+      "L-XEMYSHCH-AUE"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-XUE1E",
+    "form": "хуеӀэ",
+    "ipa": "",
+    "primaryMeaning": "hırslı, istekli, aday (претендент)",
+    "secondaryMeanings": [],
+    "semanticDomains": [
+      "state",
+      "person"
+    ],
+    "notes": "Faz 2 Adım 79 (Grup 11, #324): 5 KBD sözlüğü (Jonty v1/v2, Ziwar) ile doğrulandı.",
+    "source": "faz2_adim79_grup11_12-2026",
+    "wordFamily": {
+      "id": "WF-XUE",
+      "lexemeIds": [
+        "L-XUE-E"
+      ]
+    },
+    "lexemeIds": [
+      "L-XUE-E"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-XUZYF1EK1YN",
+    "form": "хузыфӀэкӀын",
+    "ipa": "",
+    "primaryMeaning": "gücü yetmek, parası yetmek (afford)",
+    "secondaryMeanings": [],
+    "semanticDomains": [
+      "action",
+      "economy"
+    ],
+    "notes": "Faz 2 Adım 79 (Grup 11, #327): 6 KBD sözlüğü (Jonty Ar/En/Ru/Tu) ile doğrulandı.",
+    "source": "faz2_adim79_grup11_12-2026",
+    "wordFamily": {
+      "id": "WF-XUZYF_EK_YN",
+      "lexemeIds": [
+        "L-ZYXUZYF-EK",
+        "L-XUZYF-EK-YN"
+      ]
+    },
+    "lexemeIds": [
+      "L-ZYXUZYF-EK",
+      "L-XUZYF-EK-YN"
+    ],
+    "productivity": {
+      "lemmaCount": 2,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-YAMYSHA",
+    "form": "ямыша",
+    "ipa": "",
+    "primaryMeaning": "bekâr, evlenmemiş (неженатый)",
+    "secondaryMeanings": [],
+    "semanticDomains": [
+      "family",
+      "state"
+    ],
+    "notes": "Faz 2 Adım 79 (Grup 11, #329): 5 KBD sözlüğü (Jonty v1/v2, Ziwar) ile doğrulandı.",
+    "source": "faz2_adim79_grup11_12-2026",
+    "wordFamily": {
+      "id": "WF-YAMYSHA",
+      "lexemeIds": [
+        "L-YAMYSHA"
+      ]
+    },
+    "lexemeIds": [
+      "L-YAMYSHA"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-YAPEREYUE",
+    "form": "япэрейуэ",
+    "ipa": "",
+    "primaryMeaning": "başlangıçta, ilk başta (initially)",
+    "secondaryMeanings": [],
+    "semanticDomains": [
+      "time",
+      "manner"
+    ],
+    "notes": "Faz 2 Adım 79 (Grup 11, #330): KBD zaman/sıra belirteci.",
+    "source": "faz2_adim79_grup11_12-2026",
+    "wordFamily": {
+      "id": "WF-YAPEREY",
+      "lexemeIds": [
+        "L-YAPEREYUE"
+      ]
+    },
+    "lexemeIds": [
+      "L-YAPEREYUE"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-YASEK1A",
+    "form": "ясекӀа",
+    "ipa": "",
+    "primaryMeaning": "hadım, iğdiş edilmiş",
+    "secondaryMeanings": [],
+    "semanticDomains": [
+      "person",
+      "state"
+    ],
+    "notes": "Faz 2 Adım 79 (Grup 12, #331): KBD isim.",
+    "source": "faz2_adim79_grup11_12-2026",
+    "wordFamily": {
+      "id": "WF-YASEK1A",
+      "lexemeIds": [
+        "L-YASEK1A"
+      ]
+    },
+    "lexemeIds": [
+      "L-YASEK1A"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-YAZYRER",
+    "form": "язырэр",
+    "ipa": "",
+    "primaryMeaning": "hangisi (который)",
+    "secondaryMeanings": [],
+    "semanticDomains": [
+      "grammar"
+    ],
+    "notes": "Faz 2 Adım 79 (Grup 12, #333): COMMON soru adılı; Ady-Ara sözlüğü ile doğrulandı.",
+    "source": "faz2_adim79_grup11_12-2026",
+    "wordFamily": {
+      "id": "WF-YAZYRER",
+      "lexemeIds": [
+        "L-YAZYRER"
+      ]
+    },
+    "lexemeIds": [
+      "L-YAZYRER"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-ZAGUERE",
+    "form": "загъуэрэ",
+    "ipa": "",
+    "primaryMeaning": "bazen, ara sıra, tesadüfi",
+    "secondaryMeanings": [],
+    "semanticDomains": [
+      "time",
+      "manner"
+    ],
+    "notes": "Faz 2 Adım 79 (Grup 12, #334): Amjad sözlüğü ile doğrulandı.",
+    "source": "faz2_adim79_grup11_12-2026",
+    "wordFamily": {
+      "id": "WF-ZAGUERE",
+      "lexemeIds": [
+        "L-ZAGUERE"
+      ]
+    },
+    "lexemeIds": [
+      "L-ZAGUERE"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-ZE1UPEF1EGHU",
+    "form": "зэӀупэфӀэгъу",
+    "ipa": "",
+    "primaryMeaning": "müttefik, kafadar, ortak",
+    "secondaryMeanings": [],
+    "semanticDomains": [
+      "social",
+      "person"
+    ],
+    "notes": "Faz 2 Adım 79 (Grup 12, #336): 2 KBD (Amjad, Qarden) + Huvaj ile doğrulandı.",
+    "source": "faz2_adim79_grup11_12-2026",
+    "wordFamily": {
+      "id": "WF-ZE_UPEF_EGHU",
+      "lexemeIds": [
+        "L-ZE-UPEF-EGHU"
+      ]
+    },
+    "lexemeIds": [
+      "L-ZE-UPEF-EGHU"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-ZEF1EZMYGESHCH1",
+    "form": "зэфӀэзмыгъэщӀ",
+    "ipa": "",
+    "primaryMeaning": "pervasız, kayıtsız, sorumsuz",
+    "secondaryMeanings": [],
+    "semanticDomains": [
+      "behavior",
+      "state"
+    ],
+    "notes": "Faz 2 Adım 79 (Grup 12, #342): KBD sıfat.",
+    "source": "faz2_adim79_grup11_12-2026",
+    "wordFamily": {
+      "id": "WF-ZEF1EZMYGESHCH1",
+      "lexemeIds": [
+        "L-ZEF1EZMYGESHCH1"
+      ]
+    },
+    "lexemeIds": [
+      "L-ZEF1EZMYGESHCH1"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-ZEGEUDEN",
+    "form": "зегъэудэн",
+    "ipa": "",
+    "primaryMeaning": "çalkalanmak, dalgalanmak",
+    "secondaryMeanings": [],
+    "semanticDomains": [
+      "motion",
+      "action"
+    ],
+    "notes": "Faz 2 Adım 79 (Grup 12, #343): KBD eylem.",
+    "source": "faz2_adim79_grup11_12-2026",
+    "wordFamily": {
+      "id": "WF-ZEGEUDEN",
+      "lexemeIds": [
+        "L-ZEGEUDEN"
+      ]
+    },
+    "lexemeIds": [
+      "L-ZEGEUDEN"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-ZEGHELHA",
+    "form": "зэгъэлъа",
+    "ipa": "",
+    "primaryMeaning": "büzgü, kıvrım (складка)",
+    "secondaryMeanings": [],
+    "semanticDomains": [
+      "textile",
+      "shape"
+    ],
+    "notes": "Faz 2 Adım 79 (Grup 12, #344): 5 KBD sözlüğü (Jonty v1/v2, Ziwar) ile doğrulandı.",
+    "source": "faz2_adim79_grup11_12-2026",
+    "wordFamily": {
+      "id": "WF-ZEGHELH",
+      "lexemeIds": [
+        "L-ZEGHELHA"
+      ]
+    },
+    "lexemeIds": [
+      "L-ZEGHELHA"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-ZEGUTS1EIN",
+    "form": "зэгуцӀеин",
+    "ipa": "",
+    "primaryMeaning": "inatlaşmak, diretmek",
+    "secondaryMeanings": [],
+    "semanticDomains": [
+      "behavior",
+      "action"
+    ],
+    "notes": "Faz 2 Adım 79 (Grup 12, #347): KBD eylem.",
+    "source": "faz2_adim79_grup11_12-2026",
+    "wordFamily": {
+      "id": "WF-ZEGUTS1EIN",
+      "lexemeIds": [
+        "L-ZEGUTS1EIN"
+      ]
+    },
+    "lexemeIds": [
+      "L-ZEGUTS1EIN"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-ZEK1ERIGHESHCH1EN",
+    "form": "зэкӀэригъэщӀэн",
+    "ipa": "",
+    "primaryMeaning": "yaslanmak, dayanmak (прислоняться)",
+    "secondaryMeanings": [],
+    "semanticDomains": [
+      "motion",
+      "action"
+    ],
+    "notes": "Faz 2 Adım 79 (Grup 12, #348): 5 KBD sözlüğü (Jonty v1/v2, Ziwar) ile doğrulandı.",
+    "source": "faz2_adim79_grup11_12-2026",
+    "wordFamily": {
+      "id": "WF-ZEK_ERIGHESHCH_EN",
+      "lexemeIds": [
+        "L-ZEK-ERIGHESHCH-EN"
+      ]
+    },
+    "lexemeIds": [
+      "L-ZEK-ERIGHESHCH-EN"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-ZEK1ERYSHXENYGHE",
+    "form": "зэкӀэрышхэныгъэ",
+    "ipa": "",
+    "primaryMeaning": "cilt, ciltleme (переплёт)",
+    "secondaryMeanings": [],
+    "semanticDomains": [
+      "craft",
+      "literature"
+    ],
+    "notes": "Faz 2 Adım 79 (Grup 12, #350): 5 KBD sözlüğü (Jonty v1/v2, Ziwar) ile doğrulandı.",
+    "source": "faz2_adim79_grup11_12-2026",
+    "wordFamily": {
+      "id": "WF-ZEK_ERYSHXE",
+      "lexemeIds": [
+        "L-ZEK-ERYSHXENYGHE"
+      ]
+    },
+    "lexemeIds": [
+      "L-ZEK-ERYSHXENYGHE"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-ZEKHUEGADE",
+    "form": "зэхуэгъадэ",
+    "ipa": "",
+    "primaryMeaning": "oran, nispet (соотношение)",
+    "secondaryMeanings": [],
+    "semanticDomains": [
+      "quantity",
+      "cognition"
+    ],
+    "notes": "Faz 2 Adım 79 (Grup 12, #351): KBD isim.",
+    "source": "faz2_adim79_grup11_12-2026",
+    "wordFamily": {
+      "id": "WF-ZEKHUEGADE",
+      "lexemeIds": [
+        "L-ZEKHUEGADE"
+      ]
+    },
+    "lexemeIds": [
+      "L-ZEKHUEGADE"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-ZEPESHCH1ESHCH1A",
+    "form": "зэпэщӀэщӀа",
+    "ipa": "",
+    "primaryMeaning": "koşum takımı (упряжка)",
+    "secondaryMeanings": [],
+    "semanticDomains": [
+      "equestrian",
+      "object"
+    ],
+    "notes": "Faz 2 Adım 79 (Grup 12, #354): 5 KBD sözlüğü (Jonty v1/v2, Ziwar) ile doğrulandı.",
+    "source": "faz2_adim79_grup11_12-2026",
+    "wordFamily": {
+      "id": "WF-ZEPESHCH_ESHCH",
+      "lexemeIds": [
+        "L-ZEPESHCH-ESHCH-A"
+      ]
+    },
+    "lexemeIds": [
+      "L-ZEPESHCH-ESHCH-A"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-ZERYDEXUEIN",
+    "form": "зэрыдэхуеин",
+    "ipa": "",
+    "primaryMeaning": "birlikte yukarı tırmanmak",
+    "secondaryMeanings": [],
+    "semanticDomains": [
+      "motion",
+      "action"
+    ],
+    "notes": "Faz 2 Adım 79 (Grup 12, #358): Qarden sözlüğü ile doğrulandı.",
+    "source": "faz2_adim79_grup11_12-2026",
+    "wordFamily": {
+      "id": "WF-ZERYDEXUEIN",
+      "lexemeIds": [
+        "L-ZERYDEXUEIN"
+      ]
+    },
+    "lexemeIds": [
+      "L-ZERYDEXUEIN"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-ZERYSHCHYMYTA",
+    "form": "зэрыщымыта",
+    "ipa": "",
+    "primaryMeaning": "olağan dışı, alışılmadık, nadir",
+    "secondaryMeanings": [],
+    "semanticDomains": [
+      "state"
+    ],
+    "notes": "Faz 2 Adım 79 (Grup 12, #360): 2 KBD sözlüğü (Amjad, Qarden) ile doğrulandı.",
+    "source": "faz2_adim79_grup11_12-2026",
+    "wordFamily": {
+      "id": "WF-ZERYSHCHYMYT",
+      "lexemeIds": [
+        "L-ZERYSHCHYMYTA"
+      ]
+    },
+    "lexemeIds": [
+      "L-ZERYSHCHYMYTA"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-ZERYZE1UASHCHE",
+    "form": "зэрызэӀуащэ",
+    "ipa": "",
+    "primaryMeaning": "belirmek, uzaktan görünmek (маячить)",
+    "secondaryMeanings": [],
+    "semanticDomains": [
+      "vision",
+      "state"
+    ],
+    "notes": "Faz 2 Adım 80 (Grup 12, #339): 5 KBD sözlüğü (Jonty v1/v2, Ziwar) ile doğrulandı.",
+    "source": "faz2_adim80_grup12_14-2026",
+    "wordFamily": {
+      "id": "WF-ZERYZE_UASHCH",
+      "lexemeIds": [
+        "L-ZERYZE-UASHCHE"
+      ]
+    },
+    "lexemeIds": [
+      "L-ZERYZE-UASHCHE"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-ZERYZHAAMK1E",
+    "form": "зэрыжаамкӀэ",
+    "ipa": "",
+    "primaryMeaning": "söylentiye göre, bildirildiğine göre (reportedly)",
+    "secondaryMeanings": [],
+    "semanticDomains": [
+      "communication",
+      "grammar"
+    ],
+    "notes": "Faz 2 Adım 80 (Grup 12, #341): 4 KBD sözlüğü (Jonty Ar/En/Ru/Tu) ile doğrulandı.",
+    "source": "faz2_adim80_grup12_14-2026",
+    "wordFamily": {
+      "id": "WF-ZERYZHAAMK",
+      "lexemeIds": [
+        "L-ZERYZHAAMK-E"
+      ]
+    },
+    "lexemeIds": [
+      "L-ZERYZHAAMK-E"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-ZERYZYXISHCH1ER",
+    "form": "зэрызыхищӀэр",
+    "ipa": "",
+    "primaryMeaning": "hassasiyet, duyarlılık (чувствительность)",
+    "secondaryMeanings": [],
+    "semanticDomains": [
+      "perception",
+      "emotion"
+    ],
+    "notes": "Faz 2 Adım 80 (Grup 12, #342): 6 KBD sözlüğü (Jonty Ar/En/Ru/Tu) ile doğrulandı.",
+    "source": "faz2_adim80_grup12_14-2026",
+    "wordFamily": {
+      "id": "WF-ZERYZYXISHCH_ER",
+      "lexemeIds": [
+        "L-ZERYZYXISHCH-ER"
+      ]
+    },
+    "lexemeIds": [
+      "L-ZERYZYXISHCH-ER"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-ZESHE",
+    "form": "зешэ",
+    "ipa": "",
+    "primaryMeaning": "idareci, yönetici; kılavuz, rehber (администратор / поводырь)",
+    "secondaryMeanings": [],
+    "semanticDomains": [
+      "leadership",
+      "person"
+    ],
+    "notes": "Faz 2 Adım 80 (Grup 12, #344 & #357): зешэ (Huvaj) + зезышэ (2 üye; süt kökü R-SHE2 ile karışmaması için ayrı kök).",
+    "source": "faz2_adim80_grup12_14-2026",
+    "wordFamily": {
+      "id": "WF-ZESHE",
+      "lexemeIds": [
+        "L-ZEZYSHE",
+        "L-ZESHE"
+      ]
+    },
+    "lexemeIds": [
+      "L-ZEZYSHE",
+      "L-ZESHE"
+    ],
+    "productivity": {
+      "lemmaCount": 2,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-ZETEMYTYPE",
+    "form": "зэтемытыпэ",
+    "ipa": "",
+    "primaryMeaning": "temelsiz, asılsız, havai",
+    "secondaryMeanings": [],
+    "semanticDomains": [
+      "character",
+      "state"
+    ],
+    "notes": "Faz 2 Adım 80 (Grup 12, #347): Sherdjes sözlüğü ile doğrulandı.",
+    "source": "faz2_adim80_grup12_14-2026",
+    "wordFamily": {
+      "id": "WF-ZETEMYTYP",
+      "lexemeIds": [
+        "L-ZETEMYTYPE"
+      ]
+    },
+    "lexemeIds": [
+      "L-ZETEMYTYPE"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-ZETEMYUEZHYN",
+    "form": "зэтемыуэжын",
+    "ipa": "",
+    "primaryMeaning": "saldırmazlık, ateşkes (ненападение, перемирие)",
+    "secondaryMeanings": [],
+    "semanticDomains": [
+      "social",
+      "peace"
+    ],
+    "notes": "Faz 2 Adım 80 (Grup 12, #348): KBD bileşik isim.",
+    "source": "faz2_adim80_grup12_14-2026",
+    "wordFamily": {
+      "id": "WF-ZETEMYUEZHYN",
+      "lexemeIds": [
+        "L-ZETEMYUEZHYN"
+      ]
+    },
+    "lexemeIds": [
+      "L-ZETEMYUEZHYN"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-ZEXEP1YK1YN",
+    "form": "зэхэпӀыкӀын",
+    "ipa": "",
+    "primaryMeaning": "büyütüp yetiştirmek, terbiye etmek",
+    "secondaryMeanings": [],
+    "semanticDomains": [
+      "family",
+      "action"
+    ],
+    "notes": "Faz 2 Adım 80 (Grup 12, #350): Qarden sözlüğü ile doğrulandı.",
+    "source": "faz2_adim80_grup12_14-2026",
+    "wordFamily": {
+      "id": "WF-ZEXEP_YK_YN",
+      "lexemeIds": [
+        "L-ZEXEP-YK-YN"
+      ]
+    },
+    "lexemeIds": [
+      "L-ZEXEP-YK-YN"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-ZEXEUFERETSA",
+    "form": "зэхэуфэрэца",
+    "ipa": "",
+    "primaryMeaning": "eskimiş, yıpranmış, perişan (потрёпанный)",
+    "secondaryMeanings": [],
+    "semanticDomains": [
+      "state"
+    ],
+    "notes": "Faz 2 Adım 80 (Grup 12, #352): 5 KBD sözlüğü (Jonty v1/v2, Ziwar) ile doğrulandı.",
+    "source": "faz2_adim80_grup12_14-2026",
+    "wordFamily": {
+      "id": "WF-ZEXEUFERETS",
+      "lexemeIds": [
+        "L-ZEXEUFERETSA"
+      ]
+    },
+    "lexemeIds": [
+      "L-ZEXEUFERETSA"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-ZEXISHCH1EU",
+    "form": "зэхищӀэу",
+    "ipa": "",
+    "primaryMeaning": "acılı, ağrılı, acı verici biçimde (больно)",
+    "secondaryMeanings": [],
+    "semanticDomains": [
+      "perception",
+      "health"
+    ],
+    "notes": "Faz 2 Adım 80 (Grup 12, #353): 3 KBD sözlüğü (Jonty v1 En/Ru, Ziwar) ile doğrulandı.",
+    "source": "faz2_adim80_grup12_14-2026",
+    "wordFamily": {
+      "id": "WF-ZEXISHCH_EU",
+      "lexemeIds": [
+        "L-ZEXISHCH-EU"
+      ]
+    },
+    "lexemeIds": [
+      "L-ZEXISHCH-EU"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-ZEXYHENYGHE",
+    "form": "зэхыхьэныгъэ",
+    "ipa": "",
+    "primaryMeaning": "birleşme, kaynaşma (слияние)",
+    "secondaryMeanings": [],
+    "semanticDomains": [
+      "social",
+      "action"
+    ],
+    "notes": "Faz 2 Adım 80 (Grup 12, #354): 6 KBD sözlüğü (Jonty Ar/En/Ru/Tu) ile doğrulandı.",
+    "source": "faz2_adim80_grup12_14-2026",
+    "wordFamily": {
+      "id": "WF-ZEXYHE",
+      "lexemeIds": [
+        "L-ZEXYHENYGHE"
+      ]
+    },
+    "lexemeIds": [
+      "L-ZEXYHENYGHE"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-ZEZGEK1UZH",
+    "form": "зэзгъэкӀуж",
+    "ipa": "",
+    "primaryMeaning": "hakem, arabulucu (рефери)",
+    "secondaryMeanings": [],
+    "semanticDomains": [
+      "law",
+      "person"
+    ],
+    "notes": "Faz 2 Adım 80 (Grup 12, #356): Huvaj sözlüğü ile doğrulandı.",
+    "source": "faz2_adim80_grup12_14-2026",
+    "wordFamily": {
+      "id": "WF-ZEZGEK1UZH",
+      "lexemeIds": [
+        "L-ZEZGEK1UZH"
+      ]
+    },
+    "lexemeIds": [
+      "L-ZEZGEK1UZH"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-ZHAGHYN",
+    "form": "жагъын",
+    "ipa": "",
+    "primaryMeaning": "huysuz, hırçın (at için — норовистый)",
+    "secondaryMeanings": [],
+    "semanticDomains": [
+      "animal",
+      "behavior"
+    ],
+    "notes": "Faz 2 Adım 80 (Grup 12, #358): COMMON sıfat; 4 KBD (Amjad, Kbd-Ru&En, Qarden, Sherdjes) + AP ile doğrulandı.",
+    "source": "faz2_adim80_grup12_14-2026",
+    "wordFamily": {
+      "id": "WF-ZHAGHYN_ADJ",
+      "lexemeIds": [
+        "L-ZHAGHYN-ADJ"
+      ]
+    },
+    "lexemeIds": [
+      "L-ZHAGHYN-ADJ"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-ZHUN",
+    "form": "жун",
+    "ipa": "",
+    "primaryMeaning": "hiç, zerre kadar (pekiştirme edatı)",
+    "secondaryMeanings": [],
+    "semanticDomains": [
+      "grammar"
+    ],
+    "notes": "Faz 2 Adım 80 (Grup 13, #364): 2 KBD (18.Kbd-Ru&En, Sherdjes) + AP ile doğrulandı.",
+    "source": "faz2_adim80_grup12_14-2026",
+    "wordFamily": {
+      "id": "WF-ZHUN",
+      "lexemeIds": [
+        "L-ZHUN"
+      ]
+    },
+    "lexemeIds": [
+      "L-ZHUN"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-ZHUNYGU",
+    "form": "жуныгу",
+    "ipa": "",
+    "primaryMeaning": "keten bezi (льняное полотно)",
+    "secondaryMeanings": [],
+    "semanticDomains": [
+      "textile",
+      "material"
+    ],
+    "notes": "Faz 2 Adım 80 (Grup 13, #365): 4 KBD sözlüğü (Jonty v1/v2 En/Ru) ile doğrulandı.",
+    "source": "faz2_adim80_grup12_14-2026",
+    "wordFamily": {
+      "id": "WF-ZHUNYGU",
+      "lexemeIds": [
+        "L-ZHUNYGU"
+      ]
+    },
+    "lexemeIds": [
+      "L-ZHUNYGU"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-ZISHCH1ESHCHYGUE",
+    "form": "зищӀэщыгъуэ",
+    "ipa": "",
+    "primaryMeaning": "hevesli, meraklı, ilgili",
+    "secondaryMeanings": [],
+    "semanticDomains": [
+      "emotion",
+      "cognition"
+    ],
+    "notes": "Faz 2 Adım 80 (Grup 13, #373): KBD sıfat.",
+    "source": "faz2_adim80_grup12_14-2026",
+    "wordFamily": {
+      "id": "WF-ZISHCH1ESHCHYGUE",
+      "lexemeIds": [
+        "L-ZISHCH1ESHCHYGUE"
+      ]
+    },
+    "lexemeIds": [
+      "L-ZISHCH1ESHCHYGUE"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-ZY1YSHCH1EN",
+    "form": "зыӀыщӀэн",
+    "ipa": "",
+    "primaryMeaning": "karıştırmak, sürümek (stir / шаркать)",
+    "secondaryMeanings": [],
+    "semanticDomains": [
+      "action",
+      "motion"
+    ],
+    "notes": "Faz 2 Adım 80 (Grup 13, #377): 4 KBD sözlüğü (Jonty Ar/En/Ru/Tu) ile doğrulandı.",
+    "source": "faz2_adim80_grup12_14-2026",
+    "wordFamily": {
+      "id": "WF-ZY_YSHCH_EN",
+      "lexemeIds": [
+        "L-ZY-YSHCH-EN"
+      ]
+    },
+    "lexemeIds": [
+      "L-ZY-YSHCH-EN"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-ZY1YSHYN",
+    "form": "зыӀышын",
+    "ipa": "",
+    "primaryMeaning": "esnemek, gerilmek (stretch / растягиваться)",
+    "secondaryMeanings": [],
+    "semanticDomains": [
+      "action",
+      "motion"
+    ],
+    "notes": "Faz 2 Adım 80 (Grup 13, #378): 5 KBD sözlüğü (Jonty Ar/En/Ru/Tu, Ziwar) ile doğrulandı.",
+    "source": "faz2_adim80_grup12_14-2026",
+    "wordFamily": {
+      "id": "WF-ZY_YSHYN",
+      "lexemeIds": [
+        "L-ZY-YSHYN"
+      ]
+    },
+    "lexemeIds": [
+      "L-ZY-YSHYN"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-ZYDYNES",
+    "form": "зыдынэс",
+    "ipa": "",
+    "primaryMeaning": "menzil, erim, aralık (диапазон)",
+    "secondaryMeanings": [],
+    "semanticDomains": [
+      "space",
+      "quantity"
+    ],
+    "notes": "Faz 2 Adım 80 (Grup 13, #379): KBD isim.",
+    "source": "faz2_adim80_grup12_14-2026",
+    "wordFamily": {
+      "id": "WF-ZYDYNES",
+      "lexemeIds": [
+        "L-ZYDYNES"
+      ]
+    },
+    "lexemeIds": [
+      "L-ZYDYNES"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-ZYF1ISHEN",
+    "form": "зыфӀисхьэн",
+    "ipa": "",
+    "primaryMeaning": "aşındırmak, yıpratmak (erode)",
+    "secondaryMeanings": [],
+    "semanticDomains": [
+      "action",
+      "state"
+    ],
+    "notes": "Faz 2 Adım 80 (Grup 13, #380): 5 KBD sözlüğü (Jonty v1/v2, Ziwar) ile doğrulandı.",
+    "source": "faz2_adim80_grup12_14-2026",
+    "wordFamily": {
+      "id": "WF-ZYF_ISHEN",
+      "lexemeIds": [
+        "L-ZYF-ISHEN"
+      ]
+    },
+    "lexemeIds": [
+      "L-ZYF-ISHEN"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-ZYFE_ZYLE",
+    "form": "зыфэ-зылэ",
+    "ipa": "",
+    "primaryMeaning": "tek tip, homojen, tek renkli, özdeş",
+    "secondaryMeanings": [],
+    "semanticDomains": [
+      "form",
+      "state"
+    ],
+    "notes": "Faz 2 Adım 80 (Grup 13, #381): 2 KBD sözlüğü (Amjad, Qarden) ile doğrulandı.",
+    "source": "faz2_adim80_grup12_14-2026",
+    "wordFamily": {
+      "id": "WF-ZYFE_ZYL",
+      "lexemeIds": [
+        "L-ZYFE-ZYLE"
+      ]
+    },
+    "lexemeIds": [
+      "L-ZYFE-ZYLE"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-ZYGEKHAYNAT1EN",
+    "form": "зыгъэхьайнатӀэн",
+    "ipa": "",
+    "primaryMeaning": "cimrileşmek, açgözlüleşmek",
+    "secondaryMeanings": [],
+    "semanticDomains": [
+      "behavior",
+      "action"
+    ],
+    "notes": "Faz 2 Adım 80 (Grup 13, #382): KBD eylem.",
+    "source": "faz2_adim80_grup12_14-2026",
+    "wordFamily": {
+      "id": "WF-ZYGEKHAYNAT1EN",
+      "lexemeIds": [
+        "L-ZYGEKHAYNAT1EN"
+      ]
+    },
+    "lexemeIds": [
+      "L-ZYGEKHAYNAT1EN"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-ZYKEEPSHCHYN",
+    "form": "зыкъэпщын",
+    "ipa": "",
+    "primaryMeaning": "ölçülmek (измеряться)",
+    "secondaryMeanings": [],
+    "semanticDomains": [
+      "action",
+      "quantity"
+    ],
+    "notes": "Faz 2 Adım 80 (Grup 13, #385): 3 KBD sözlüğü (Jonty v1 En/Ru, Ziwar) ile doğrulandı; sürünmek (къэпщын) ile homograf.",
+    "source": "faz2_adim80_grup12_14-2026",
+    "wordFamily": {
+      "id": "WF-ZYKEEPSHCHYN",
+      "lexemeIds": [
+        "L-ZYKEEPSHCHYN"
+      ]
+    },
+    "lexemeIds": [
+      "L-ZYKEEPSHCHYN"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-ZYKEEZYGHESH",
+    "form": "зыкъэзыгъэш",
+    "ipa": "",
+    "primaryMeaning": "kıvrımlı, dolambaçlı (winding / петляющий)",
+    "secondaryMeanings": [],
+    "semanticDomains": [
+      "shape",
+      "motion"
+    ],
+    "notes": "Faz 2 Adım 80 (Grup 13, #386): 2 KBD sözlüğü (Jonty v2 En/Ru) ile doğrulandı.",
+    "source": "faz2_adim80_grup12_14-2026",
+    "wordFamily": {
+      "id": "WF-ZYKEEZYGHESH",
+      "lexemeIds": [
+        "L-ZYKEEZYGHESH"
+      ]
+    },
+    "lexemeIds": [
+      "L-ZYKEEZYGHESH"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-ZYKEYZERYSHCHYKHUZHYR",
+    "form": "зыкъызэрыщыхъужыр",
+    "ipa": "",
+    "primaryMeaning": "özsaygı, özdeğerlendirme (самооценка)",
+    "secondaryMeanings": [],
+    "semanticDomains": [
+      "emotion",
+      "cognition"
+    ],
+    "notes": "Faz 2 Adım 80 (Grup 13, #387): 6 KBD sözlüğü (Jonty Ar/En/Ru/Tu) ile doğrulandı.",
+    "source": "faz2_adim80_grup12_14-2026",
+    "wordFamily": {
+      "id": "WF-ZYKEYZERYSHCHYKHUZHYR",
+      "lexemeIds": [
+        "L-ZYKEYZERYSHCHYKHUZHYR"
+      ]
+    },
+    "lexemeIds": [
+      "L-ZYKEYZERYSHCHYKHUZHYR"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-ZYKIKH",
+    "form": "зыкъих",
+    "ipa": "",
+    "primaryMeaning": "afi, ihtişam, görkem",
+    "secondaryMeanings": [],
+    "semanticDomains": [
+      "state",
+      "social"
+    ],
+    "notes": "Faz 2 Adım 80 (Grup 13, #388): KBD isim.",
+    "source": "faz2_adim80_grup12_14-2026",
+    "wordFamily": {
+      "id": "WF-ZYKIKH",
+      "lexemeIds": [
+        "L-ZYKIKH"
+      ]
+    },
+    "lexemeIds": [
+      "L-ZYKIKH"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-ZYPYRYK1ME",
+    "form": "зыпырыкӀмэ",
+    "ipa": "",
+    "primaryMeaning": "karşısında, ötesinde, boyunca (across / через)",
+    "secondaryMeanings": [],
+    "semanticDomains": [
+      "space",
+      "grammar"
+    ],
+    "notes": "Faz 2 Adım 80 (Grup 13, #390): 7 KBD sözlüğü (Jonty Ar/En/Ru/Tu, Ziwar) ile doğrulandı.",
+    "source": "faz2_adim80_grup12_14-2026",
+    "wordFamily": {
+      "id": "WF-ZYPYRYK_M",
+      "lexemeIds": [
+        "L-ZYPYRYK-ME"
+      ]
+    },
+    "lexemeIds": [
+      "L-ZYPYRYK-ME"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-ZYRAMYKHEZH",
+    "form": "зырамыхьэж",
+    "ipa": "",
+    "primaryMeaning": "ıskarta, hurda, elden çıkarılmış",
+    "secondaryMeanings": [],
+    "semanticDomains": [
+      "state",
+      "object"
+    ],
+    "notes": "Faz 2 Adım 80 (Grup 14, #391): Huvaj sözlüğü (зэрамыхьажь/зырамыхьэж = ISKARTA) ile doğrulandı.",
+    "source": "faz2_adim80_grup12_14-2026",
+    "wordFamily": {
+      "id": "WF-ZYRAMYKHEZH",
+      "lexemeIds": [
+        "L-ZYRAMYKHEZH"
+      ]
+    },
+    "lexemeIds": [
+      "L-ZYRAMYKHEZH"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-ZYSHCHYDZEINYGHE",
+    "form": "зыщыдзеиныгъэ",
+    "ipa": "",
+    "primaryMeaning": "korku, endişe, çekince (опасение)",
+    "secondaryMeanings": [],
+    "semanticDomains": [
+      "emotion"
+    ],
+    "notes": "Faz 2 Adım 80 (Grup 14, #393): 5 KBD sözlüğü (Jonty v1/v2, Ziwar) ile doğrulandı.",
+    "source": "faz2_adim80_grup12_14-2026",
+    "wordFamily": {
+      "id": "WF-ZYSHCHYDZEI",
+      "lexemeIds": [
+        "L-ZYSHCHYDZEINYGHE"
+      ]
+    },
+    "lexemeIds": [
+      "L-ZYSHCHYDZEINYGHE"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-ZYZ",
+    "form": "зыз",
+    "ipa": "",
+    "primaryMeaning": "vız, vızıldamak (yansıma ses)",
+    "secondaryMeanings": [],
+    "semanticDomains": [
+      "sound"
+    ],
+    "notes": "Faz 2 Adım 80 (Grup 14, #396): KBD yansıma sözcük.",
+    "source": "faz2_adim80_grup12_14-2026",
+    "wordFamily": {
+      "id": "WF-ZYZ",
+      "lexemeIds": [
+        "L-ZYZ"
+      ]
+    },
+    "lexemeIds": [
+      "L-ZYZ"
     ],
     "productivity": {
       "lemmaCount": 1,

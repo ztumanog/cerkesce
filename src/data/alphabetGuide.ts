@@ -2505,9 +2505,9 @@ export const WESTERN_ALPHABET: AlphabetLetter[] = [
         "audioUrl": null
       },
       {
-        "id": "L-SHE-FAT-ADY",
+        "id": "L-SHE",
         "form": "шэ",
-        "meaning": "yağ, iç yağı",
+        "meaning": "süt; yağ, iç yağı",
         "audioUrl": null
       }
     ]

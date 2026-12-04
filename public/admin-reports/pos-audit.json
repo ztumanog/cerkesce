@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-04T03:13:56.226Z",
+  "generatedAt": "2026-12-04T06:14:21.631Z",
   "posDistribution": {
-    "noun": 19232,
-    "verb": 15987,
-    "adj": 3123,
+    "noun": 19228,
+    "verb": 15985,
+    "adj": 3122,
     "num": 120,
     "part": 91,
     "pron": 75,
@@ -19,44 +19,15 @@
   "posEmpty": 0,
   "invalidPos": 0,
   "posMismatch": 0,
-  "formDuplicateGroups": 16,
-  "formDuplicateRecords": 34,
+  "formDuplicateGroups": 12,
+  "formDuplicateRecords": 25,
   "duplicateGroups": [
-    {
-      "form": "нэф",
-      "ids": [
-        "L-NE-BLIND",
-        "L-NE-BLIND-KBD"
-      ]
-    },
-    {
-      "form": "шэ",
-      "ids": [
-        "L-SHE",
-        "L-SHE-FAT-ADY"
-      ]
-    },
-    {
-      "form": "анэш",
-      "ids": [
-        "L-ANEKUESHH",
-        "L-ANESH-MATERNAL-KBD",
-        "L-ANESH"
-      ]
-    },
     {
       "form": "бгъуэ",
       "ids": [
         "L-BGHUE",
         "L-BGHUE-ADV",
         "L-BGHUE-RAM"
-      ]
-    },
-    {
-      "form": "зэхэшэн",
-      "ids": [
-        "L-ZEKHHESHAN",
-        "L-ZEXESHCHEN"
       ]
     },
     {
@@ -95,13 +66,6 @@
       ]
     },
     {
-      "form": "нэӀэ",
-      "ids": [
-        "L-NE-E",
-        "L-KBDNEW-40976"
-      ]
-    },
-    {
       "form": "ду",
       "ids": [
         "L-VERIFIED-00429",
@@ -134,6 +98,13 @@
       "ids": [
         "L-ATE-COMMON",
         "L-ATE-CONJ"
+      ]
+    },
+    {
+      "form": "анэш",
+      "ids": [
+        "L-ANESH-MATERNAL-KBD",
+        "L-ANESH"
       ]
     }
   ]

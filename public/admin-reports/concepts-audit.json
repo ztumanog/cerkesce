@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-04T03:13:56.225Z",
+  "generatedAt": "2026-12-04T06:14:21.630Z",
   "emptyConceptIds": 0,
-  "legacyConceptIdRecords": 37,
-  "legacyConceptIdValues": 88,
+  "legacyConceptIdRecords": 42,
+  "legacyConceptIdValues": 101,
   "conceptIdMismatch": 0,
-  "conceptFieldMismatch": 611,
-  "wfDanglingConceptRefs": 330,
-  "wfDanglingConceptValues": 357,
+  "conceptFieldMismatch": 612,
+  "wfDanglingConceptRefs": 328,
+  "wfDanglingConceptValues": 355,
   "emptyConceptSamples": [],
   "legacyRecordSamples": [
     {
@@ -117,7 +117,9 @@
       "conceptId": "MILK",
       "conceptIds": [
         "MILK",
+        "CARTRIDGE",
         "BULLET",
+        "ARROW",
         "FAT"
       ]
     },
@@ -207,11 +209,10 @@
     },
     {
       "id": "L-GUKHELH",
-      "conceptId": "HOPE",
+      "conceptId": "DREAM",
       "conceptIds": [
-        "HOPE",
-        "THOUGHT",
-        "PLAN"
+        "DREAM",
+        "LOVE"
       ]
     },
     {
@@ -224,11 +225,12 @@
     },
     {
       "id": "L-SHHE",
-      "conceptId": "HUNDRED",
+      "conceptId": "FAT",
       "conceptIds": [
-        "HUNDRED",
         "FAT",
-        "THREE_TIMES"
+        "THREE_TIMES",
+        "HUNDRED",
+        "QUESTION_PARTICLE"
       ]
     },
     {
@@ -252,7 +254,19 @@
       "conceptId": "EAGLE",
       "conceptIds": [
         "EAGLE",
-        "CHEST"
+        "CHEST",
+        "BREAST",
+        "BARREN"
+      ]
+    },
+    {
+      "id": "L-SHYLE",
+      "conceptId": "SILK",
+      "conceptIds": [
+        "SILK",
+        "SILK_FABRIC",
+        "MIDDLE",
+        "JANUARY"
       ]
     },
     {
@@ -261,6 +275,35 @@
       "conceptIds": [
         "SILK",
         "JANUARY"
+      ]
+    },
+    {
+      "id": "L-KBD-02613",
+      "conceptId": "QURAN",
+      "conceptIds": [
+        "QURAN"
+      ]
+    },
+    {
+      "id": "L-WIKT-KBD-28335",
+      "conceptId": "JOKE",
+      "conceptIds": [
+        "JOKE",
+        "HUMOUR"
+      ]
+    },
+    {
+      "id": "L-WIKT-KBD-30285",
+      "conceptId": "QURAN",
+      "conceptIds": [
+        "QURAN"
+      ]
+    },
+    {
+      "id": "L-WIKT-KBD-30449",
+      "conceptId": "QURAN",
+      "conceptIds": [
+        "QURAN"
       ]
     },
     {
