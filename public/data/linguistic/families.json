@@ -82623,21 +82623,19 @@
     "id": "WF-PART",
     "kind": "root-family",
     "rootIds": [
-      "R-BILYET",
-      "R-BYURO",
-      "R-PART",
-      "R-SYEZD"
+      "R-PART"
     ],
-    "rootCount": 4,
-    "lexemeCount": 5,
+    "rootCount": 1,
+    "lexemeCount": 6,
     "corpusFrequency": 23,
     "dialects": {
       "COMMON": 2,
-      "KBD": 3
+      "KBD": 4
     },
     "lexemeIds": [
       "L-PART",
       "L-VERIFIED-00942",
+      "L-PARTEGHU",
       "L-PARTBILET",
       "L-PARTBYURO",
       "L-PARTSEZD"
@@ -93241,8 +93239,10 @@
   {
     "id": "WF-PXYPSHCHYP_ENSH",
     "kind": "root-family",
-    "rootIds": [],
-    "rootCount": 0,
+    "rootIds": [
+      "R-PXYPSHCHYP_ENSHE"
+    ],
+    "rootCount": 1,
     "lexemeCount": 1,
     "corpusFrequency": 0,
     "dialects": {
@@ -93315,8 +93315,10 @@
   {
     "id": "WF-PXYRYXYP",
     "kind": "root-family",
-    "rootIds": [],
-    "rootCount": 0,
+    "rootIds": [
+      "R-PXYRYXYP_E"
+    ],
+    "rootCount": 1,
     "lexemeCount": 1,
     "corpusFrequency": 0,
     "dialects": {
@@ -93329,8 +93331,10 @@
   {
     "id": "WF-PXYSHCHYN",
     "kind": "root-family",
-    "rootIds": [],
-    "rootCount": 0,
+    "rootIds": [
+      "R-PXYSHCHYN"
+    ],
+    "rootCount": 1,
     "lexemeCount": 1,
     "corpusFrequency": 0,
     "dialects": {
@@ -93748,8 +93752,10 @@
   {
     "id": "WF-PYGHEZH",
     "kind": "root-family",
-    "rootIds": [],
-    "rootCount": 0,
+    "rootIds": [
+      "R-PYGHEZHA"
+    ],
+    "rootCount": 1,
     "lexemeCount": 1,
     "corpusFrequency": 0,
     "dialects": {
@@ -99864,20 +99870,6 @@
     ]
   },
   {
-    "id": "WF-SALAM",
-    "kind": "root-family",
-    "rootIds": [],
-    "rootCount": 0,
-    "lexemeCount": 1,
-    "corpusFrequency": 0,
-    "dialects": {
-      "KBD": 1
-    },
-    "lexemeIds": [
-      "L-SALAM"
-    ]
-  },
-  {
     "id": "WF-SALAT",
     "kind": "root-family",
     "rootIds": [
@@ -100031,8 +100023,10 @@
   {
     "id": "WF-SAMP_EIMYH",
     "kind": "root-family",
-    "rootIds": [],
-    "rootCount": 0,
+    "rootIds": [
+      "R-SAMP_EIMYHE"
+    ],
+    "rootCount": 1,
     "lexemeCount": 1,
     "corpusFrequency": 0,
     "dialects": {
@@ -100325,8 +100319,10 @@
   {
     "id": "WF-SAS",
     "kind": "root-family",
-    "rootIds": [],
-    "rootCount": 0,
+    "rootIds": [
+      "R-SAS"
+    ],
+    "rootCount": 1,
     "lexemeCount": 1,
     "corpusFrequency": 0,
     "dialects": {
@@ -104131,8 +104127,10 @@
   {
     "id": "WF-SHAKEAF",
     "kind": "root-family",
-    "rootIds": [],
-    "rootCount": 0,
+    "rootIds": [
+      "R-SHAKEAFE"
+    ],
+    "rootCount": 1,
     "lexemeCount": 1,
     "corpusFrequency": 0,
     "dialects": {
@@ -105495,20 +105493,6 @@
     ]
   },
   {
-    "id": "WF-SHCHEDAG",
-    "kind": "root-family",
-    "rootIds": [],
-    "rootCount": 0,
-    "lexemeCount": 1,
-    "corpusFrequency": 0,
-    "dialects": {
-      "KBD": 1
-    },
-    "lexemeIds": [
-      "L-SHCHEDAGE"
-    ]
-  },
-  {
     "id": "WF-SHCHEDZ",
     "kind": "root-family",
     "rootIds": [
@@ -106147,20 +106131,6 @@
       "L-SHYSHCHEKHU",
       "L-SHCHKHESHCHEKHU",
       "L-SHCHEKHUAP1ETET"
-    ]
-  },
-  {
-    "id": "WF-SHCHEZHER",
-    "kind": "root-family",
-    "rootIds": [],
-    "rootCount": 0,
-    "lexemeCount": 1,
-    "corpusFrequency": 0,
-    "dialects": {
-      "KBD": 1
-    },
-    "lexemeIds": [
-      "L-SHCHEZHER"
     ]
   },
   {
@@ -107790,115 +107760,26 @@
     "id": "WF-SHE",
     "kind": "umbrella",
     "rootIds": [
-      "R-1USHCH",
-      "R-B",
-      "R-BAZH",
-      "R-BEREZHYEY",
-      "R-BET",
-      "R-BGHW",
       "R-BYD",
-      "R-BYEDAQH",
-      "R-BZ",
-      "R-BZHAMIY",
-      "R-BZHE",
-      "R-CHEM",
-      "R-CHENJESHCH",
-      "R-D",
-      "R-DAK",
-      "R-DAX",
-      "R-DEU",
-      "R-DEX_2",
-      "R-DYEL",
-      "R-DYQH",
-      "R-DYSHCH",
-      "R-DZ",
-      "R-DZHAT",
       "R-EZ",
-      "R-FASHCH",
-      "R-GH",
-      "R-GHEGH",
-      "R-GHUET",
-      "R-GHWALH",
-      "R-GUEG",
-      "R-H",
-      "R-HELE",
       "R-IPSHCH",
-      "R-J",
-      "R-JERSH",
-      "R-K",
       "R-KHUE",
-      "R-KUED",
-      "R-KWA",
       "R-L",
       "R-LHAXH",
-      "R-LHE",
-      "R-LHYKHU",
-      "R-LHYT",
-      "R-LIY",
-      "R-MASHCH_2",
-      "R-N",
-      "R-NASHCH",
-      "R-NYBGHU",
-      "R-P1ASHCH",
-      "R-PKHU",
-      "R-PLH",
-      "R-PSHCH",
-      "R-PYH",
-      "R-QHAMYL",
-      "R-QHASHCHYQH",
       "R-QHUT",
-      "R-S",
-      "R-SAQH",
-      "R-SCHKHWA",
-      "R-SH",
-      "R-SH1Y",
-      "R-SHATE",
-      "R-SHCH",
       "R-SHCHEB",
-      "R-SHCHEK",
-      "R-SHCHEKHU",
-      "R-SHCHEN",
-      "R-SHCHESHCH",
-      "R-SHCHET",
-      "R-SHCHEU",
-      "R-SHCHEX",
-      "R-SHCHEXU",
       "R-SHCHH",
-      "R-SHCHT",
       "R-SHE",
-      "R-SHKH",
-      "R-SHYEYNYCH",
-      "R-SYRIN",
-      "R-TIY",
-      "R-TYLH",
-      "R-U",
-      "R-UBE",
-      "R-UGHUEN",
-      "R-USE",
-      "R-USHCH",
+      "R-SHE2",
       "R-USHCHEB",
-      "R-UT_2",
-      "R-UXU",
-      "R-UZED",
       "R-V",
-      "R-XEZH",
-      "R-XEZYR",
-      "R-XUAB",
-      "R-XUEB",
-      "R-XUED",
-      "R-XUEM",
-      "R-XUERZ",
-      "R-XU_2",
-      "R-YE",
-      "R-Z",
-      "R-ZHAN",
-      "R-ZHE"
+      "R-YE"
     ],
-    "rootCount": 103,
-    "lexemeCount": 312,
+    "rootCount": 14,
+    "lexemeCount": 313,
     "corpusFrequency": 8499,
     "dialects": {
-      "KBD": 117,
+      "KBD": 118,
       "COMMON": 151,
       "ADY": 44
     },
@@ -108195,6 +108076,7 @@
       "L-KEYXUEGHEZA",
       "L-SHEYBZHEMYSHX",
       "L-SHCHEDAGHE",
+      "L-SHCHEDAGE",
       "L-XULHES",
       "L-KEYXUEUBYN",
       "L-PSHCHATALHE",
@@ -141419,14 +141301,15 @@
       "R-YEZHE"
     ],
     "rootCount": 1,
-    "lexemeCount": 2,
+    "lexemeCount": 3,
     "corpusFrequency": 7,
     "dialects": {
       "ADY": 1,
-      "KBD": 1
+      "KBD": 2
     },
     "lexemeIds": [
       "L-VERIFIED-00710",
+      "L-SHCHEZHER",
       "L-WIKT-KBD-31586"
     ]
   },
@@ -159839,6 +159722,438 @@
     },
     "lexemeIds": [
       "L-MIL"
+    ]
+  },
+  {
+    "id": "WF-PERMENAK1UE",
+    "kind": "root-family",
+    "rootIds": [
+      "R-PERMENAK1UE"
+    ],
+    "rootCount": 1,
+    "lexemeCount": 1,
+    "corpusFrequency": 0,
+    "dialects": {
+      "KBD": 1
+    },
+    "lexemeIds": [
+      "L-PERMENAK1UE"
+    ]
+  },
+  {
+    "id": "WF-PK1ELEY1UL",
+    "kind": "root-family",
+    "rootIds": [
+      "R-PK1ELEY1UL"
+    ],
+    "rootCount": 1,
+    "lexemeCount": 1,
+    "corpusFrequency": 0,
+    "dialects": {
+      "KBD": 1
+    },
+    "lexemeIds": [
+      "L-PK1ELEY1UL"
+    ]
+  },
+  {
+    "id": "WF-PK1EURE",
+    "kind": "root-family",
+    "rootIds": [
+      "R-PK1EURE"
+    ],
+    "rootCount": 1,
+    "lexemeCount": 1,
+    "corpusFrequency": 0,
+    "dialects": {
+      "KBD": 1
+    },
+    "lexemeIds": [
+      "L-PK1EURE"
+    ]
+  },
+  {
+    "id": "WF-PKHYZUD",
+    "kind": "root-family",
+    "rootIds": [
+      "R-PKHYZUD"
+    ],
+    "rootCount": 1,
+    "lexemeCount": 1,
+    "corpusFrequency": 0,
+    "dialects": {
+      "KBD": 1
+    },
+    "lexemeIds": [
+      "L-PKHYZUD"
+    ]
+  },
+  {
+    "id": "WF-PLAGUFYN",
+    "kind": "root-family",
+    "rootIds": [
+      "R-PLAGUFYN"
+    ],
+    "rootCount": 1,
+    "lexemeCount": 1,
+    "corpusFrequency": 0,
+    "dialects": {
+      "KBD": 1
+    },
+    "lexemeIds": [
+      "L-PLAGUFYN"
+    ]
+  },
+  {
+    "id": "WF-PLYZ",
+    "kind": "root-family",
+    "rootIds": [
+      "R-PLYZ"
+    ],
+    "rootCount": 1,
+    "lexemeCount": 1,
+    "corpusFrequency": 0,
+    "dialects": {
+      "KBD": 1
+    },
+    "lexemeIds": [
+      "L-PLYZ"
+    ]
+  },
+  {
+    "id": "WF-PSEZH_2",
+    "kind": "root-family",
+    "rootIds": [
+      "R-PSEZH_2"
+    ],
+    "rootCount": 1,
+    "lexemeCount": 1,
+    "corpusFrequency": 0,
+    "dialects": {
+      "KBD": 1
+    },
+    "lexemeIds": [
+      "L-PSEZH_2"
+    ]
+  },
+  {
+    "id": "WF-PSHCH1ENSHCHE",
+    "kind": "root-family",
+    "rootIds": [
+      "R-PSHCH1ENSHCHE"
+    ],
+    "rootCount": 1,
+    "lexemeCount": 1,
+    "corpusFrequency": 0,
+    "dialects": {
+      "KBD": 1
+    },
+    "lexemeIds": [
+      "L-PSHCH1ENSHCHE"
+    ]
+  },
+  {
+    "id": "WF-PSHCH1IYALE",
+    "kind": "root-family",
+    "rootIds": [
+      "R-PSHCH1IYALE"
+    ],
+    "rootCount": 1,
+    "lexemeCount": 1,
+    "corpusFrequency": 0,
+    "dialects": {
+      "KBD": 1
+    },
+    "lexemeIds": [
+      "L-PSHCH1IYALE"
+    ]
+  },
+  {
+    "id": "WF-PSHCH1YPKHE",
+    "kind": "root-family",
+    "rootIds": [
+      "R-PSHCH1YPKHE"
+    ],
+    "rootCount": 1,
+    "lexemeCount": 1,
+    "corpusFrequency": 0,
+    "dialects": {
+      "KBD": 1
+    },
+    "lexemeIds": [
+      "L-PSHCH1YPKHE"
+    ]
+  },
+  {
+    "id": "WF-PSHCHERYKHYPSHCH",
+    "kind": "root-family",
+    "rootIds": [
+      "R-PSHCHERYKHYPSHCH"
+    ],
+    "rootCount": 1,
+    "lexemeCount": 1,
+    "corpusFrequency": 0,
+    "dialects": {
+      "KBD": 1
+    },
+    "lexemeIds": [
+      "L-PSHCHERYKHYPSHCH"
+    ]
+  },
+  {
+    "id": "WF-PSHY1E",
+    "kind": "root-family",
+    "rootIds": [
+      "R-PSHY1E"
+    ],
+    "rootCount": 1,
+    "lexemeCount": 1,
+    "corpusFrequency": 0,
+    "dialects": {
+      "KBD": 1
+    },
+    "lexemeIds": [
+      "L-PSHY1E"
+    ]
+  },
+  {
+    "id": "WF-SEMP1AL",
+    "kind": "root-family",
+    "rootIds": [
+      "R-SEMP1AL"
+    ],
+    "rootCount": 1,
+    "lexemeCount": 1,
+    "corpusFrequency": 0,
+    "dialects": {
+      "KBD": 1
+    },
+    "lexemeIds": [
+      "L-SEMP1AL"
+    ]
+  },
+  {
+    "id": "WF-SHCH1AMIY",
+    "kind": "root-family",
+    "rootIds": [
+      "R-SHCH1AMIY"
+    ],
+    "rootCount": 1,
+    "lexemeCount": 1,
+    "corpusFrequency": 0,
+    "dialects": {
+      "KBD": 1
+    },
+    "lexemeIds": [
+      "L-SHCH1AMIY"
+    ]
+  },
+  {
+    "id": "WF-SHCH1ASHCH1A",
+    "kind": "root-family",
+    "rootIds": [
+      "R-SHCH1ASHCH1A"
+    ],
+    "rootCount": 1,
+    "lexemeCount": 1,
+    "corpusFrequency": 0,
+    "dialects": {
+      "KBD": 1
+    },
+    "lexemeIds": [
+      "L-SHCH1ASHCH1A"
+    ]
+  },
+  {
+    "id": "WF-SHCH1EGUEZHYNYGE",
+    "kind": "root-family",
+    "rootIds": [
+      "R-SHCH1EGUEZHYNYGE"
+    ],
+    "rootCount": 1,
+    "lexemeCount": 1,
+    "corpusFrequency": 0,
+    "dialects": {
+      "KBD": 1
+    },
+    "lexemeIds": [
+      "L-SHCH1EGUEZHYNYGE"
+    ]
+  },
+  {
+    "id": "WF-SHCH1EIN",
+    "kind": "root-family",
+    "rootIds": [
+      "R-SHCH1EIN"
+    ],
+    "rootCount": 1,
+    "lexemeCount": 1,
+    "corpusFrequency": 0,
+    "dialects": {
+      "KBD": 1
+    },
+    "lexemeIds": [
+      "L-SHCH1EIN"
+    ]
+  },
+  {
+    "id": "WF-SHCH1EZYF",
+    "kind": "root-family",
+    "rootIds": [
+      "R-SHCH1EZYF"
+    ],
+    "rootCount": 1,
+    "lexemeCount": 1,
+    "corpusFrequency": 0,
+    "dialects": {
+      "KBD": 1
+    },
+    "lexemeIds": [
+      "L-SHCH1EZYF"
+    ]
+  },
+  {
+    "id": "WF-SHCHAGELA",
+    "kind": "root-family",
+    "rootIds": [
+      "R-SHCHAGELA"
+    ],
+    "rootCount": 1,
+    "lexemeCount": 1,
+    "corpusFrequency": 0,
+    "dialects": {
+      "KBD": 1
+    },
+    "lexemeIds": [
+      "L-SHCHAGELA"
+    ]
+  },
+  {
+    "id": "WF-SHCHAGUE",
+    "kind": "root-family",
+    "rootIds": [
+      "R-SHCHAGUE"
+    ],
+    "rootCount": 1,
+    "lexemeCount": 1,
+    "corpusFrequency": 0,
+    "dialects": {
+      "KBD": 1
+    },
+    "lexemeIds": [
+      "L-SHCHAGUE"
+    ]
+  },
+  {
+    "id": "WF-SHCHEDZHESHCHAGE",
+    "kind": "root-family",
+    "rootIds": [
+      "R-SHCHEDZHESHCHAGE"
+    ],
+    "rootCount": 1,
+    "lexemeCount": 1,
+    "corpusFrequency": 0,
+    "dialects": {
+      "KBD": 1
+    },
+    "lexemeIds": [
+      "L-SHCHEDZHESHCHAGE"
+    ]
+  },
+  {
+    "id": "WF-SHCHEUSYGUE",
+    "kind": "root-family",
+    "rootIds": [
+      "R-SHCHEUSYGUE"
+    ],
+    "rootCount": 1,
+    "lexemeCount": 1,
+    "corpusFrequency": 0,
+    "dialects": {
+      "KBD": 1
+    },
+    "lexemeIds": [
+      "L-SHCHEUSYGUE"
+    ]
+  },
+  {
+    "id": "WF-SHCHIE",
+    "kind": "root-family",
+    "rootIds": [
+      "R-SHCHIE"
+    ],
+    "rootCount": 1,
+    "lexemeCount": 1,
+    "corpusFrequency": 0,
+    "dialects": {
+      "KBD": 1
+    },
+    "lexemeIds": [
+      "L-SHCHIE"
+    ]
+  },
+  {
+    "id": "WF-BORROWED-SALAM",
+    "kind": "root-family",
+    "rootIds": [
+      "R-BORROWED-AR"
+    ],
+    "rootCount": 1,
+    "lexemeCount": 1,
+    "corpusFrequency": 0,
+    "dialects": {
+      "KBD": 1
+    },
+    "lexemeIds": [
+      "L-SALAM"
+    ]
+  },
+  {
+    "id": "WF-LOAN-PURO",
+    "kind": "loan-family",
+    "rootIds": [
+      "R-LOAN-RUS"
+    ],
+    "rootCount": 1,
+    "lexemeCount": 1,
+    "corpusFrequency": 0,
+    "dialects": {
+      "KBD": 1
+    },
+    "lexemeIds": [
+      "L-PURO"
+    ]
+  },
+  {
+    "id": "WF-LOAN-REVU",
+    "kind": "loan-family",
+    "rootIds": [
+      "R-LOAN-RUS"
+    ],
+    "rootCount": 1,
+    "lexemeCount": 1,
+    "corpusFrequency": 0,
+    "dialects": {
+      "KBD": 1
+    },
+    "lexemeIds": [
+      "L-REVU"
+    ]
+  },
+  {
+    "id": "WF-BORROWED-PASTYRMA",
+    "kind": "root-family",
+    "rootIds": [
+      "R-BORROWED-TUR"
+    ],
+    "rootCount": 1,
+    "lexemeCount": 1,
+    "corpusFrequency": 0,
+    "dialects": {
+      "KBD": 1
+    },
+    "lexemeIds": [
+      "L-PASTYRMA"
     ]
   }
 ]

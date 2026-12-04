@@ -16455,7 +16455,7 @@
       "kabardian": "щэ"
     },
     "productivity": {
-      "lemmaCount": 298,
+      "lemmaCount": 299,
       "dictionarySources": 12,
       "corpusFrequency": 8102,
       "adyFreq": 816,
@@ -16754,6 +16754,7 @@
         "L-KEYXUEGHEZA",
         "L-SHEYBZHEMYSHX",
         "L-SHCHEDAGHE",
+        "L-SHCHEDAGE",
         "L-KEYPYSHCHENYGHE",
         "L-XULHES",
         "L-KEYXUEUBYN",
@@ -17158,6 +17159,7 @@
       "L-KEYXUEGHEZA",
       "L-SHEYBZHEMYSHX",
       "L-SHCHEDAGHE",
+      "L-SHCHEDAGE",
       "L-KEYPYSHCHENYGHE",
       "L-XULHES",
       "L-KEYXUEUBYN",
@@ -61713,12 +61715,13 @@
       "L-FEZHEN",
       "L-EZHE",
       "L-VERIFIED-00710",
+      "L-SHCHEZHER",
       "L-WIKT-KBD-31586"
     ],
     "productivity": {
-      "lexemeCount": 4,
+      "lexemeCount": 5,
       "conceptCount": 3,
-      "lemmaCount": 4,
+      "lemmaCount": 5,
       "corpusFrequency": 54
     },
     "_source": "lexemes-sync-2026",
@@ -61728,6 +61731,7 @@
         "L-FEZHEN",
         "L-EZHE",
         "L-VERIFIED-00710",
+        "L-SHCHEZHER",
         "L-WIKT-KBD-31586"
       ]
     }
@@ -65262,15 +65266,16 @@
     "lexemeIds": [
       "L-PART",
       "L-VERIFIED-00942",
+      "L-PARTEGHU",
       "L-PARTBILET",
       "L-PARTBYURO",
       "L-PARTER",
       "L-PARTSEZD"
     ],
     "productivity": {
-      "lexemeCount": 6,
+      "lexemeCount": 7,
       "conceptCount": 6,
-      "lemmaCount": 6,
+      "lemmaCount": 7,
       "corpusFrequency": 23
     },
     "_source": "lexemes-sync-2026",
@@ -65279,6 +65284,7 @@
       "lexemeIds": [
         "L-PART",
         "L-VERIFIED-00942",
+        "L-PARTEGHU",
         "L-PARTBILET",
         "L-PARTBYURO",
         "L-PARTER",
@@ -181963,7 +181969,9 @@
       "L-LITRIPSHCH1",
       "L-LITRE",
       "L-MIL",
-      "L-LENS"
+      "L-LENS",
+      "L-PURO",
+      "L-REVU"
     ]
   },
   {
@@ -183070,13 +183078,14 @@
       "L-KBD-02612",
       "L-KBD-02613",
       "L-MYDRISE",
+      "L-SALAM",
       "L-AUTO-00396",
       "L-WIKT-KBD-28152",
       "L-WIKT-KBD-29591",
       "L-WIKT-KBD-30285"
     ],
     "productivity": {
-      "lemmaCount": 8,
+      "lemmaCount": 9,
       "corpusFrequency": 0
     }
   },
@@ -183864,6 +183873,715 @@
     },
     "lexemeIds": [
       "L-PAMTS-AGHE"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-PERMENAK1UE",
+    "form": "пэрмэнакӀуэ",
+    "ipa": "parmanakʔwa",
+    "primaryMeaning": "çıkarcı, menfaatçi",
+    "secondaryMeanings": [],
+    "semanticDomains": [],
+    "notes": "Faz 2 Adım 76: KBD (корыстолюбец, стяжатель)",
+    "source": "faz2_adim76_grup9_10-2026",
+    "wordFamily": {
+      "id": "WF-PERMENAK1UE",
+      "lexemeIds": [
+        "L-PERMENAK1UE"
+      ]
+    },
+    "lexemeIds": [
+      "L-PERMENAK1UE"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-PK1ELEY1UL",
+    "form": "пкӀэлъейӀулъ",
+    "ipa": "pkʔaɬjejʔʷɬ",
+    "primaryMeaning": "trabzan, merdiven korkuluğu",
+    "secondaryMeanings": [],
+    "semanticDomains": [],
+    "notes": "Faz 2 Adım 76: KBD (railing / перила)",
+    "source": "faz2_adim76_grup9_10-2026",
+    "wordFamily": {
+      "id": "WF-PK1ELEY1UL",
+      "lexemeIds": [
+        "L-PK1ELEY1UL"
+      ]
+    },
+    "lexemeIds": [
+      "L-PK1ELEY1UL"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-PK1EURE",
+    "form": "пкӀэурэ",
+    "ipa": "pkʔawra",
+    "primaryMeaning": "seksek (çocuk oyunu)",
+    "secondaryMeanings": [],
+    "semanticDomains": [],
+    "notes": "Faz 2 Adım 76: KBD (hopscotch / классики)",
+    "source": "faz2_adim76_grup9_10-2026",
+    "wordFamily": {
+      "id": "WF-PK1EURE",
+      "lexemeIds": [
+        "L-PK1EURE"
+      ]
+    },
+    "lexemeIds": [
+      "L-PK1EURE"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-PKHYZUD",
+    "form": "пхызуд",
+    "ipa": "pxəzʷd",
+    "primaryMeaning": "zımba, zımbalama aracı",
+    "secondaryMeanings": [],
+    "semanticDomains": [],
+    "notes": "Faz 2 Adım 76: 8.Huvaj (пхызуд / пхызыут ZIMBA)",
+    "source": "faz2_adim76_grup9_10-2026",
+    "wordFamily": {
+      "id": "WF-PKHYZUD",
+      "lexemeIds": [
+        "L-PKHYZUD"
+      ]
+    },
+    "lexemeIds": [
+      "L-PKHYZUD"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-PLAGUFYN",
+    "form": "плъагъуфын",
+    "ipa": "pɬaːʁʷfən",
+    "primaryMeaning": "taban, ayak tabanı, döşeme, zemin",
+    "secondaryMeanings": [],
+    "semanticDomains": [],
+    "notes": "Faz 2 Adım 76: KBD (подошва, пол)",
+    "source": "faz2_adim76_grup9_10-2026",
+    "wordFamily": {
+      "id": "WF-PLAGUFYN",
+      "lexemeIds": [
+        "L-PLAGUFYN"
+      ]
+    },
+    "lexemeIds": [
+      "L-PLAGUFYN"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-PLYZ",
+    "form": "плъыз",
+    "ipa": "pɬəz",
+    "primaryMeaning": "seğirme, sinirsel tik",
+    "secondaryMeanings": [],
+    "semanticDomains": [],
+    "notes": "Faz 2 Adım 76: KBD (twitch / нервный тик)",
+    "source": "faz2_adim76_grup9_10-2026",
+    "wordFamily": {
+      "id": "WF-PLYZ",
+      "lexemeIds": [
+        "L-PLYZ"
+      ]
+    },
+    "lexemeIds": [
+      "L-PLYZ"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-PSEZH_2",
+    "form": "псэж",
+    "ipa": "psaʒ",
+    "primaryMeaning": "kaltak, kötü kadın",
+    "secondaryMeanings": [],
+    "semanticDomains": [],
+    "notes": "Faz 2 Adım 76: KBD (bitch / скверная)",
+    "source": "faz2_adim76_grup9_10-2026",
+    "wordFamily": {
+      "id": "WF-PSEZH_2",
+      "lexemeIds": [
+        "L-PSEZH_2"
+      ]
+    },
+    "lexemeIds": [
+      "L-PSEZH_2"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-PSHCH1ENSHCHE",
+    "form": "пщӀэнщэ",
+    "ipa": "pɕʔanɕa",
+    "primaryMeaning": "hor, küçümseme, kırgınlık",
+    "secondaryMeanings": [],
+    "semanticDomains": [],
+    "notes": "Faz 2 Adım 76: KBD (обида / aversion)",
+    "source": "faz2_adim76_grup9_10-2026",
+    "wordFamily": {
+      "id": "WF-PSHCH1ENSHCHE",
+      "lexemeIds": [
+        "L-PSHCH1ENSHCHE"
+      ]
+    },
+    "lexemeIds": [
+      "L-PSHCH1ENSHCHE"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-PSHCH1IYALE",
+    "form": "пщӀиялъэ",
+    "ipa": "pɕʔijaːɬa",
+    "primaryMeaning": "çınarlık, çınar korusu",
+    "secondaryMeanings": [],
+    "semanticDomains": [],
+    "notes": "Faz 2 Adım 76: KBD (чинаровая роща, платанник)",
+    "source": "faz2_adim76_grup9_10-2026",
+    "wordFamily": {
+      "id": "WF-PSHCH1IYALE",
+      "lexemeIds": [
+        "L-PSHCH1IYALE"
+      ]
+    },
+    "lexemeIds": [
+      "L-PSHCH1IYALE"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-PSHCH1YPKHE",
+    "form": "пщӀыпхъэ",
+    "ipa": "pɕʔəpχa",
+    "primaryMeaning": "vacip, zorunlu, gerekli",
+    "secondaryMeanings": [],
+    "semanticDomains": [],
+    "notes": "Faz 2 Adım 76: KBD (обязательный, должный)",
+    "source": "faz2_adim76_grup9_10-2026",
+    "wordFamily": {
+      "id": "WF-PSHCH1YPKHE",
+      "lexemeIds": [
+        "L-PSHCH1YPKHE"
+      ]
+    },
+    "lexemeIds": [
+      "L-PSHCH1YPKHE"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-PSHCHERYKHYPSHCH",
+    "form": "пщэрыхьыпщ",
+    "ipa": "pɕarəħəpɕ",
+    "primaryMeaning": "çeşnici başı, baş aşçı",
+    "secondaryMeanings": [],
+    "semanticDomains": [],
+    "notes": "Faz 2 Adım 76: KBD (главный повар, стольник)",
+    "source": "faz2_adim76_grup9_10-2026",
+    "wordFamily": {
+      "id": "WF-PSHCHERYKHYPSHCH",
+      "lexemeIds": [
+        "L-PSHCHERYKHYPSHCH"
+      ]
+    },
+    "lexemeIds": [
+      "L-PSHCHERYKHYPSHCH"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-PSHY1E",
+    "form": "пшыӀэ",
+    "ipa": "pʃəʔa",
+    "primaryMeaning": "yayla evi, kulübe, çardak",
+    "secondaryMeanings": [],
+    "semanticDomains": [],
+    "notes": "Faz 2 Adım 76: KBD (шалаш, балаган)",
+    "source": "faz2_adim76_grup9_10-2026",
+    "wordFamily": {
+      "id": "WF-PSHY1E",
+      "lexemeIds": [
+        "L-PSHY1E"
+      ]
+    },
+    "lexemeIds": [
+      "L-PSHY1E"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-PXYPSHCHYP_ENSHE",
+    "form": "пхыпщыпӀэншэ",
+    "ipa": "pxǝpɕǝpʼɐnʃɐ",
+    "primaryMeaning": "geçit vermez, geçilmez",
+    "secondaryMeanings": [],
+    "semanticDomains": [],
+    "notes": "Faz 2 Adım 76: 17.Amjad + 5.Qarden (непроходимый)",
+    "source": "faz2_adim76_grup9_10-2026",
+    "wordFamily": {
+      "id": "WF-PXYPSHCHYP_ENSH",
+      "lexemeIds": [
+        "L-PXYPSHCHYP-ENSHE"
+      ]
+    },
+    "lexemeIds": [
+      "L-PXYPSHCHYP-ENSHE"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-PXYRYXYP_E",
+    "form": "пхырыхыпӀэ",
+    "ipa": "pxǝrǝxǝpʼɐ",
+    "primaryMeaning": "yarık, çatlak, delik",
+    "secondaryMeanings": [],
+    "semanticDomains": [],
+    "notes": "Faz 2 Adım 76: 14-20 Jonty + Ziwar (5 sözlük: chink / скважина)",
+    "source": "faz2_adim76_grup9_10-2026",
+    "wordFamily": {
+      "id": "WF-PXYRYXYP",
+      "lexemeIds": [
+        "L-PXYRYXYP-E"
+      ]
+    },
+    "lexemeIds": [
+      "L-PXYRYXYP-E"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-PXYSHCHYN",
+    "form": "пхыщын",
+    "ipa": "pxǝɕǝn",
+    "primaryMeaning": "saydam olmak, ışık geçirmek",
+    "secondaryMeanings": [],
+    "semanticDomains": [],
+    "notes": "Faz 2 Adım 76: 17.Amjad + 5.Qarden (просвечивать)",
+    "source": "faz2_adim76_grup9_10-2026",
+    "wordFamily": {
+      "id": "WF-PXYSHCHYN",
+      "lexemeIds": [
+        "L-PXYSHCHYN"
+      ]
+    },
+    "lexemeIds": [
+      "L-PXYSHCHYN"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-PYGHEZHA",
+    "form": "пыгъэжа",
+    "ipa": "pǝʁɐʒa",
+    "primaryMeaning": "kesit, bölüm",
+    "secondaryMeanings": [],
+    "semanticDomains": [],
+    "notes": "Faz 2 Adım 76: 7 KBD sözlüğü (section / сечение)",
+    "source": "faz2_adim76_grup9_10-2026",
+    "wordFamily": {
+      "id": "WF-PYGHEZH",
+      "lexemeIds": [
+        "L-PYGHEZHA"
+      ]
+    },
+    "lexemeIds": [
+      "L-PYGHEZHA"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-SAMP_EIMYHE",
+    "form": "сампӀэимыхьэ",
+    "ipa": "sampʼɐjmǝħɐ",
+    "primaryMeaning": "söz dinlemez, dik başlı (kınına girmeyen)",
+    "secondaryMeanings": [],
+    "semanticDomains": [],
+    "notes": "Faz 2 Adım 76: 3 KBD + 1 ADY sözlük (wayward / непослушный)",
+    "source": "faz2_adim76_grup9_10-2026",
+    "wordFamily": {
+      "id": "WF-SAMP_EIMYH",
+      "lexemeIds": [
+        "L-SAMP-EIMYHE"
+      ]
+    },
+    "lexemeIds": [
+      "L-SAMP-EIMYHE"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-SAS",
+    "form": "сас",
+    "ipa": "sas",
+    "primaryMeaning": "kaya tuzu",
+    "secondaryMeanings": [],
+    "semanticDomains": [],
+    "notes": "Faz 2 Adım 76: 2 KBD + 1 ADY sözlük (rock salt / каменная соль)",
+    "source": "faz2_adim76_grup9_10-2026",
+    "wordFamily": {
+      "id": "WF-SAS",
+      "lexemeIds": [
+        "L-SAS"
+      ]
+    },
+    "lexemeIds": [
+      "L-SAS"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-SEMP1AL",
+    "form": "сэмпӀал",
+    "ipa": "sampʔaːl",
+    "primaryMeaning": "çene, surat (argo)",
+    "secondaryMeanings": [],
+    "semanticDomains": [],
+    "notes": "Faz 2 Adım 76: 17.Amjad (slang face/mouth / физиономия)",
+    "source": "faz2_adim76_grup9_10-2026",
+    "wordFamily": {
+      "id": "WF-SEMP1AL",
+      "lexemeIds": [
+        "L-SEMP1AL"
+      ]
+    },
+    "lexemeIds": [
+      "L-SEMP1AL"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-SHAKEAFE",
+    "form": "шакъафэ",
+    "ipa": "ʃaqafɐ",
+    "primaryMeaning": "mor, eflatun",
+    "secondaryMeanings": [],
+    "semanticDomains": [],
+    "notes": "Faz 2 Adım 76: 6 KBD sözlüğü (purple / фиолетовый)",
+    "source": "faz2_adim76_grup9_10-2026",
+    "wordFamily": {
+      "id": "WF-SHAKEAF",
+      "lexemeIds": [
+        "L-SHAKEAFE"
+      ]
+    },
+    "lexemeIds": [
+      "L-SHAKEAFE"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-SHCH1AMIY",
+    "form": "щӀамий",
+    "ipa": "ɕʔaːmij",
+    "primaryMeaning": "sarmaşık",
+    "secondaryMeanings": [],
+    "semanticDomains": [],
+    "notes": "Faz 2 Adım 76: KBD (vine / плющ)",
+    "source": "faz2_adim76_grup9_10-2026",
+    "wordFamily": {
+      "id": "WF-SHCH1AMIY",
+      "lexemeIds": [
+        "L-SHCH1AMIY"
+      ]
+    },
+    "lexemeIds": [
+      "L-SHCH1AMIY"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-SHCH1ASHCH1A",
+    "form": "щӀащӀа",
+    "ipa": "ɕʔaːɕʔaː",
+    "primaryMeaning": "koşulmuş (at vb. arabaya)",
+    "secondaryMeanings": [],
+    "semanticDomains": [],
+    "notes": "Faz 2 Adım 76: 17.Amjad + 5.Qarden (harnessed / запряжённый)",
+    "source": "faz2_adim76_grup9_10-2026",
+    "wordFamily": {
+      "id": "WF-SHCH1ASHCH1A",
+      "lexemeIds": [
+        "L-SHCH1ASHCH1A"
+      ]
+    },
+    "lexemeIds": [
+      "L-SHCH1ASHCH1A"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-SHCH1EGUEZHYNYGE",
+    "form": "щӀегъуэжыныгъэ",
+    "ipa": "ɕʔjeʁʷaʒənəʁa",
+    "primaryMeaning": "pişmanlık, nedamet",
+    "secondaryMeanings": [],
+    "semanticDomains": [],
+    "notes": "Faz 2 Adım 76: KBD (regret / раскаяние)",
+    "source": "faz2_adim76_grup9_10-2026",
+    "wordFamily": {
+      "id": "WF-SHCH1EGUEZHYNYGE",
+      "lexemeIds": [
+        "L-SHCH1EGUEZHYNYGE"
+      ]
+    },
+    "lexemeIds": [
+      "L-SHCH1EGUEZHYNYGE"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-SHCH1EIN",
+    "form": "щӀеин",
+    "ipa": "ɕʔjein",
+    "primaryMeaning": "miras, kalıt",
+    "secondaryMeanings": [],
+    "semanticDomains": [],
+    "notes": "Faz 2 Adım 76: 8.Huvaj (inheritance / наследство)",
+    "source": "faz2_adim76_grup9_10-2026",
+    "wordFamily": {
+      "id": "WF-SHCH1EIN",
+      "lexemeIds": [
+        "L-SHCH1EIN"
+      ]
+    },
+    "lexemeIds": [
+      "L-SHCH1EIN"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-SHCH1EZYF",
+    "form": "щӀэзыф",
+    "ipa": "ɕʔazəf",
+    "primaryMeaning": "gürbüz, sağlam, dinç",
+    "secondaryMeanings": [],
+    "semanticDomains": [],
+    "notes": "Faz 2 Adım 76: KBD (sturdy, strong / крепкий)",
+    "source": "faz2_adim76_grup9_10-2026",
+    "wordFamily": {
+      "id": "WF-SHCH1EZYF",
+      "lexemeIds": [
+        "L-SHCH1EZYF"
+      ]
+    },
+    "lexemeIds": [
+      "L-SHCH1EZYF"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-SHCHAGELA",
+    "form": "щагъэлъа",
+    "ipa": "ɕaːʁaɬaː",
+    "primaryMeaning": "yıllanmış, eskimiş",
+    "secondaryMeanings": [],
+    "semanticDomains": [],
+    "notes": "Faz 2 Adım 76: KBD (выдержанный, состарившийся)",
+    "source": "faz2_adim76_grup9_10-2026",
+    "wordFamily": {
+      "id": "WF-SHCHAGELA",
+      "lexemeIds": [
+        "L-SHCHAGELA"
+      ]
+    },
+    "lexemeIds": [
+      "L-SHCHAGELA"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-SHCHAGUE",
+    "form": "щагъуэ",
+    "ipa": "ɕaːʁʷa",
+    "primaryMeaning": "kusur, eksiklik",
+    "secondaryMeanings": [],
+    "semanticDomains": [],
+    "notes": "Faz 2 Adım 76: KBD (shortcoming / недостаток, порок)",
+    "source": "faz2_adim76_grup9_10-2026",
+    "wordFamily": {
+      "id": "WF-SHCHAGUE",
+      "lexemeIds": [
+        "L-SHCHAGUE"
+      ]
+    },
+    "lexemeIds": [
+      "L-SHCHAGUE"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-SHCHEDZHESHCHAGE",
+    "form": "щэджэщагъэ",
+    "ipa": "ɕadʒaɕaːʁa",
+    "primaryMeaning": "atletizm, çeviklik",
+    "secondaryMeanings": [],
+    "semanticDomains": [],
+    "notes": "Faz 2 Adım 76: KBD (атлетизм, ловкость)",
+    "source": "faz2_adim76_grup9_10-2026",
+    "wordFamily": {
+      "id": "WF-SHCHEDZHESHCHAGE",
+      "lexemeIds": [
+        "L-SHCHEDZHESHCHAGE"
+      ]
+    },
+    "lexemeIds": [
+      "L-SHCHEDZHESHCHAGE"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-SHCHEUSYGUE",
+    "form": "щьэусыгъуэ",
+    "ipa": "ɕawsəʁʷa",
+    "primaryMeaning": "vesile, bahane, neden",
+    "secondaryMeanings": [],
+    "semanticDomains": [],
+    "notes": "Faz 2 Adım 76: KBD (occasion / повод, причина)",
+    "source": "faz2_adim76_grup9_10-2026",
+    "wordFamily": {
+      "id": "WF-SHCHEUSYGUE",
+      "lexemeIds": [
+        "L-SHCHEUSYGUE"
+      ]
+    },
+    "lexemeIds": [
+      "L-SHCHEUSYGUE"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-SHCHIE",
+    "form": "щие",
+    "ipa": "ɕija",
+    "primaryMeaning": "telkin, öğüt, nasihat",
+    "secondaryMeanings": [],
+    "semanticDomains": [],
+    "notes": "Faz 2 Adım 76: KBD (suggestion / внушение, наставление)",
+    "source": "faz2_adim76_grup9_10-2026",
+    "wordFamily": {
+      "id": "WF-SHCHIE",
+      "lexemeIds": [
+        "L-SHCHIE"
+      ]
+    },
+    "lexemeIds": [
+      "L-SHCHIE"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-BORROWED-TUR",
+    "form": "",
+    "primaryMeaning": "Türkçe tarihsel alıntı (sürgün öncesi grup kökü)",
+    "ipa": null,
+    "semanticDomains": [],
+    "etymologyType": "borrowed",
+    "integrationPeriod": "pre_diaspora",
+    "donorLanguage": "tr",
+    "source": "faz2_adim76_grup9_10-2026",
+    "wordFamily": null,
+    "lexemeIds": [
+      "L-PASTYRMA"
     ],
     "productivity": {
       "lemmaCount": 1,

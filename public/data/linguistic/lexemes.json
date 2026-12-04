@@ -838957,7 +838957,10 @@
     "en": "wayward, rebellious, disobedient",
     "ru": "непослушный",
     "ar": "متمرد، جامح، لا يطيع أمراً",
-    "rootIds": []
+    "rootIds": [
+      "R-SAMP_EIMYHE"
+    ],
+    "rootId": "R-SAMP_EIMYHE"
   },
   {
     "id": "L-UMPEM",
@@ -872736,7 +872739,10 @@
     "en": "rock salt",
     "ru": "каменная соль",
     "ar": "ملح صخريّ",
-    "rootIds": []
+    "rootIds": [
+      "R-SAS"
+    ],
+    "rootId": "R-SAS"
   },
   {
     "id": "L-SEDZE",
@@ -959912,7 +959918,10 @@
     "en": "1. to be transparent; to be translucent; to pass through (of light); 2. to be seen/visible through something",
     "ru": "просвечивать",
     "ar": "شفّ، نفذ الضوء من خلاله",
-    "rootIds": []
+    "rootIds": [
+      "R-PXYSHCHYN"
+    ],
+    "rootId": "R-PXYSHCHYN"
   },
   {
     "id": "L-KEYZERESHEK-YN",
@@ -989659,7 +989668,10 @@
     "en": "impassable, impenetrable",
     "ru": "непроходимый",
     "ar": "منيع، مغلق، لا يُنفذ منه",
-    "rootIds": []
+    "rootIds": [
+      "R-PXYPSHCHYP_ENSHE"
+    ],
+    "rootId": "R-PXYPSHCHYP_ENSHE"
   },
   {
     "id": "L-UZYLHEMY-ESYN",
@@ -990651,7 +990663,7 @@
     "legacyIds": [
       "KAV-ЩЕЖЬЭР"
     ],
-    "wordFamilyId": "WF-SHCHEZHER",
+    "wordFamilyId": "WF-YEZHE",
     "dialectVariants": {
       "adyghe": "шъежъэр",
       "kabardian": "щежьэр"
@@ -990674,7 +990686,10 @@
     "en": "departure",
     "ru": "отправление",
     "ar": "مغادرة",
-    "rootIds": []
+    "rootIds": [
+      "R-YEZHE"
+    ],
+    "rootId": "R-YEZHE"
   },
   {
     "id": "L-SHCHHEPYRYDZYN",
@@ -1154714,14 +1154729,14 @@
     },
     "ipa": "/salam/",
     "notes": "Kaynak: 19.Kbd-Ru-2-Jonty.json",
-    "etymologyType": "native",
+    "etymologyType": "borrowed",
     "conceptNorm": "ПРИВЕТ",
     "meaning": "merhaba",
     "dialect": "KBD",
     "legacyIds": [
       "KAV-САЛАМ"
     ],
-    "wordFamilyId": "WF-SALAM",
+    "wordFamilyId": "WF-BORROWED-SALAM",
     "dialectVariants": {
       "adyghe": "салам",
       "kabardian": "салам"
@@ -1154744,7 +1154759,12 @@
     "en": "hi",
     "ru": "привет",
     "ar": "مرحبا",
-    "rootIds": []
+    "rootIds": [
+      "R-BORROWED-AR"
+    ],
+    "rootId": "R-BORROWED-AR",
+    "integrationPeriod": "pre_diaspora",
+    "donorLanguage": "ar"
   },
   {
     "id": "L-ZATVOR",
@@ -1209510,7 +1209530,7 @@
     "notes": "Kaynak: 5.Ady-Rus_Qarden.json",
     "literalMeaning": "komşu",
     "literalMeaningSource": "ru->tr (KAVRAM_ etiketi) (orta)",
-    "etymologyType": "native",
+    "etymologyType": "loan_compound",
     "conceptNorm": "СОСЕД",
     "meaning": "neighbour, school desk fellow.",
     "dialect": "KBD",
@@ -1209539,7 +1209559,13 @@
     "en": "neighbour, school desk fellow",
     "ru": "сосед",
     "ar": "زميل المقعد الدراسي / جار",
-    "rootIds": []
+    "rootIds": [
+      "R-PART"
+    ],
+    "rootId": "R-PART",
+    "integrationPeriod": "post_diaspora_regional",
+    "donorLanguage": "ru",
+    "wordFamilyId": "WF-PART"
   },
   {
     "id": "L-GHUNEGHUAGHK-E",
@@ -1269090,7 +1269116,10 @@
     "en": "chink, crevice",
     "ru": "скважина",
     "ar": "ثقب / شقّ / فتحة ضيقة",
-    "rootIds": []
+    "rootIds": [
+      "R-PXYRYXYP_E"
+    ],
+    "rootId": "R-PXYRYXYP_E"
   },
   {
     "id": "L-PXYXA",
@@ -1269695,7 +1269724,10 @@
     "en": "section",
     "ru": "сечение",
     "ar": "مقطع / قسم / شريحة",
-    "rootIds": []
+    "rootIds": [
+      "R-PYGHEZHA"
+    ],
+    "rootId": "R-PYGHEZHA"
   },
   {
     "id": "L-PYDYHESHXYK-YU",
@@ -1292817,7 +1292849,10 @@
     "en": "purple",
     "ru": "фиолетовый",
     "ar": "أرجواني",
-    "rootIds": []
+    "rootIds": [
+      "R-SHAKEAFE"
+    ],
+    "rootId": "R-SHAKEAFE"
   },
   {
     "id": "L-TOBYLYGHU",
@@ -1297457,7 +1297492,7 @@
     "legacyIds": [
       "KAV-ЩЭДАГЬЭ"
     ],
-    "wordFamilyId": "WF-SHCHEDAG",
+    "wordFamilyId": "WF-SHE",
     "dialectVariants": {
       "adyghe": "шъэдагьэ",
       "kabardian": "щэдагьэ"
@@ -1297477,7 +1297512,10 @@
     "en": "lard",
     "ru": "смалец",
     "ar": "شحم الذيل / دهن مذاب",
-    "rootIds": []
+    "rootIds": [
+      "R-SHE"
+    ],
+    "rootId": "R-SHE"
   },
   {
     "id": "L-KULTURNE",
@@ -1921159,7 +1921197,12 @@
     "tr": "seksek",
     "en": "hopscotch",
     "ru": "классики (детская игра)",
-    "rootIds": []
+    "rootIds": [
+      "R-PK1EURE"
+    ],
+    "rootId": "R-PK1EURE",
+    "etymologyType": "native",
+    "wordFamilyId": "WF-PK1EURE"
   },
   {
     "form": "планер",
@@ -1924877,7 +1924920,14 @@
     "tr": "pastırma",
     "en": "bacon",
     "ru": "бастурма",
-    "rootIds": []
+    "rootIds": [
+      "R-BORROWED-TUR"
+    ],
+    "rootId": "R-BORROWED-TUR",
+    "etymologyType": "borrowed",
+    "integrationPeriod": "pre_diaspora",
+    "donorLanguage": "tr",
+    "wordFamilyId": "WF-BORROWED-PASTYRMA"
   },
   {
     "form": "паубыда",
@@ -1925220,7 +1925270,12 @@
     "tr": "trabzan",
     "en": "railing",
     "ru": "перила.",
-    "rootIds": []
+    "rootIds": [
+      "R-PK1ELEY1UL"
+    ],
+    "rootId": "R-PK1ELEY1UL",
+    "etymologyType": "native",
+    "wordFamilyId": "WF-PK1ELEY1UL"
   },
   {
     "form": "плъагъупцӀ",
@@ -1925289,7 +1925344,12 @@
     "tr": "taban, ayak tabanı, döşeme, zemin",
     "en": "sole (of foot), floor, bottom",
     "ru": "нижняя поверхность стопы человека или ноги животного, пол (в помещении), лощина; Подошва",
-    "rootIds": []
+    "rootIds": [
+      "R-PLAGUFYN"
+    ],
+    "rootId": "R-PLAGUFYN",
+    "etymologyType": "native",
+    "wordFamilyId": "WF-PLAGUFYN"
   },
   {
     "form": "плъакӀуэпщ",
@@ -1925351,7 +1925411,12 @@
     "tr": "seğirme",
     "en": "twitch",
     "ru": "нервный тик, подёргивание",
-    "rootIds": []
+    "rootIds": [
+      "R-PLYZ"
+    ],
+    "rootId": "R-PLYZ",
+    "etymologyType": "native",
+    "wordFamilyId": "WF-PLYZ"
   },
   {
     "form": "плъыракӀуэ",
@@ -1926296,7 +1926361,12 @@
     "tr": "kaltak",
     "en": "bitch",
     "ru": "подлая, скверная (о женщине)",
-    "rootIds": []
+    "rootIds": [
+      "R-PSEZH_2"
+    ],
+    "rootId": "R-PSEZH_2",
+    "etymologyType": "native",
+    "wordFamilyId": "WF-PSEZH_2"
   },
   {
     "form": "псэлъалъэщхуэ",
@@ -1926654,7 +1926724,14 @@
     "tr": "puro",
     "en": "cigar",
     "ru": "сигара",
-    "rootIds": []
+    "rootIds": [
+      "R-LOAN-RUS"
+    ],
+    "rootId": "R-LOAN-RUS",
+    "etymologyType": "loanword",
+    "integrationPeriod": "post_diaspora_regional",
+    "donorLanguage": "ru",
+    "wordFamilyId": "WF-LOAN-PURO"
   },
   {
     "form": "пухыкӀа",
@@ -1926973,8 +1927050,13 @@
     "tr": "zımba",
     "en": "stapler, punch",
     "ru": "степлер",
-    "rootIds": [],
-    "ady": "пхызыут"
+    "rootIds": [
+      "R-PKHYZUD"
+    ],
+    "ady": "пхызыут",
+    "rootId": "R-PKHYZUD",
+    "etymologyType": "native",
+    "wordFamilyId": "WF-PKHYZUD"
   },
   {
     "form": "пхыкӀ",
@@ -1928595,7 +1928677,12 @@
     "tr": "çene, surat (argo/kaba)",
     "en": "face, mouth (slang)",
     "ru": "лицо, физиономия",
-    "rootIds": []
+    "rootIds": [
+      "R-SEMP1AL"
+    ],
+    "rootId": "R-SEMP1AL",
+    "etymologyType": "native",
+    "wordFamilyId": "WF-SEMP1AL"
   },
   {
     "form": "сэщэ",
@@ -1930068,7 +1930155,12 @@
     "tr": "yayla evi, kulübe, çardak",
     "en": "summer hut, mountain cabin",
     "ru": "шалаш, балаган, летний домик на пастбище",
-    "rootIds": []
+    "rootIds": [
+      "R-PSHY1E"
+    ],
+    "rootId": "R-PSHY1E",
+    "etymologyType": "native",
+    "wordFamilyId": "WF-PSHY1E"
   },
   {
     "form": "пшэхъуалъэн",
@@ -1930321,7 +1930413,12 @@
     "tr": "çeşnici başı",
     "en": "head taster",
     "ru": "главный повар, стольник",
-    "rootIds": []
+    "rootIds": [
+      "R-PSHCHERYKHYPSHCH"
+    ],
+    "rootId": "R-PSHCHERYKHYPSHCH",
+    "etymologyType": "native",
+    "wordFamilyId": "WF-PSHCHERYKHYPSHCH"
   },
   {
     "form": "пщӀиялъэ",
@@ -1930348,7 +1930445,12 @@
     "tr": "çınarlık",
     "en": "Plena (tree) seeds-ness / Plena (tree) seeds place",
     "ru": "чинаровая роща, платанник",
-    "rootIds": []
+    "rootIds": [
+      "R-PSHCH1IYALE"
+    ],
+    "rootId": "R-PSHCH1IYALE",
+    "etymologyType": "native",
+    "wordFamilyId": "WF-PSHCH1IYALE"
   },
   {
     "form": "пщӀыпхъэ",
@@ -1930375,7 +1930477,12 @@
     "tr": "vacip",
     "en": "obligatory",
     "ru": "обязательный, должный",
-    "rootIds": []
+    "rootIds": [
+      "R-PSHCH1YPKHE"
+    ],
+    "rootId": "R-PSHCH1YPKHE",
+    "etymologyType": "native",
+    "wordFamilyId": "WF-PSHCH1YPKHE"
   },
   {
     "form": "пщӀэнщэ",
@@ -1930408,7 +1930515,12 @@
     "en": "dislike, ill feeling or aversion to sb or sth",
     "ru": "обида",
     "ar": "نفور، كراهية، كُرْه",
-    "rootIds": []
+    "rootIds": [
+      "R-PSHCH1ENSHCHE"
+    ],
+    "rootId": "R-PSHCH1ENSHCHE",
+    "etymologyType": "native",
+    "wordFamilyId": "WF-PSHCH1ENSHCHE"
   },
   {
     "form": "пыбзыгъэ",
@@ -1930862,7 +1930974,12 @@
     "tr": "çıkarcı",
     "en": "sordid",
     "ru": "корыстолюбец, стяжатель",
-    "rootIds": []
+    "rootIds": [
+      "R-PERMENAK1UE"
+    ],
+    "rootId": "R-PERMENAK1UE",
+    "etymologyType": "native",
+    "wordFamilyId": "WF-PERMENAK1UE"
   },
   {
     "form": "пэрмэныгъэ",
@@ -1931710,7 +1931827,14 @@
     "tr": "revü",
     "en": "revue",
     "ru": "ревю",
-    "rootIds": []
+    "rootIds": [
+      "R-LOAN-RUS"
+    ],
+    "rootId": "R-LOAN-RUS",
+    "etymologyType": "loanword",
+    "integrationPeriod": "post_diaspora_regional",
+    "donorLanguage": "ru",
+    "wordFamilyId": "WF-LOAN-REVU"
   },
   {
     "form": "режисор",
@@ -1947734,7 +1947858,12 @@
     "tr": "sarmaşık",
     "en": "vine, liana, creeper",
     "ru": "плющ",
-    "rootIds": []
+    "rootIds": [
+      "R-SHCH1AMIY"
+    ],
+    "rootId": "R-SHCH1AMIY",
+    "etymologyType": "native",
+    "wordFamilyId": "WF-SHCH1AMIY"
   },
   {
     "form": "щӀащӀа",
@@ -1947764,7 +1947893,12 @@
     "tr": "koşulmuş (at vb. arabaya)",
     "en": "harnessed",
     "ru": "запряжённый",
-    "rootIds": []
+    "rootIds": [
+      "R-SHCH1ASHCH1A"
+    ],
+    "rootId": "R-SHCH1ASHCH1A",
+    "etymologyType": "native",
+    "wordFamilyId": "WF-SHCH1ASHCH1A"
   },
   {
     "form": "щӀегъуэжа",
@@ -1947828,8 +1947962,13 @@
     "tr": "miras, kalıt",
     "en": "inheritance, heritage",
     "ru": "наследство, наследие",
-    "rootIds": [],
-    "ady": "кӏэны"
+    "rootIds": [
+      "R-SHCH1EIN"
+    ],
+    "ady": "кӏэны",
+    "rootId": "R-SHCH1EIN",
+    "etymologyType": "native",
+    "wordFamilyId": "WF-SHCH1EIN"
   },
   {
     "form": "щӀыбым",
@@ -1958178,7 +1958317,12 @@
     "en": "shortcoming, defect, disadvantage, flaw",
     "ru": "недостаток, изъян, порок",
     "ar": "نقص",
-    "rootIds": []
+    "rootIds": [
+      "R-SHCHAGUE"
+    ],
+    "rootId": "R-SHCHAGUE",
+    "etymologyType": "native",
+    "wordFamilyId": "WF-SHCHAGUE"
   },
   {
     "form": "щагъэлъа",
@@ -1958209,7 +1958353,12 @@
     "tr": "yıllanmak",
     "en": "grow old",
     "ru": "выдержанный, состарившийся",
-    "rootIds": []
+    "rootIds": [
+      "R-SHCHAGELA"
+    ],
+    "rootId": "R-SHCHAGELA",
+    "etymologyType": "native",
+    "wordFamilyId": "WF-SHCHAGELA"
   },
   {
     "form": "щапхъэджагъэ",
@@ -1958323,7 +1958472,12 @@
     "tr": "telkin",
     "en": "suggestion",
     "ru": "внушение, наставление",
-    "rootIds": []
+    "rootIds": [
+      "R-SHCHIE"
+    ],
+    "rootId": "R-SHCHIE",
+    "etymologyType": "native",
+    "wordFamilyId": "WF-SHCHIE"
   },
   {
     "form": "щкӀэпщэхъу",
@@ -1960509,7 +1960663,12 @@
     "tr": "vesile",
     "en": "occasion",
     "ru": "повод, причина, случай",
-    "rootIds": []
+    "rootIds": [
+      "R-SHCHEUSYGUE"
+    ],
+    "rootId": "R-SHCHEUSYGUE",
+    "etymologyType": "native",
+    "wordFamilyId": "WF-SHCHEUSYGUE"
   },
   {
     "form": "щэбабзэ",
@@ -1960695,7 +1960854,12 @@
     "tr": "atletizm",
     "en": "atletism",
     "ru": "атлетизм, ловкость",
-    "rootIds": []
+    "rootIds": [
+      "R-SHCHEDZHESHCHAGE"
+    ],
+    "rootId": "R-SHCHEDZHESHCHAGE",
+    "etymologyType": "native",
+    "wordFamilyId": "WF-SHCHEDZHESHCHAGE"
   },
   {
     "form": "щэжьей",
@@ -1961106,7 +1961270,12 @@
     "tr": "pişmanlık, nedamet",
     "en": "disappointment, regret, chagrin, trouble, unpleasantness",
     "ru": "раскаяние",
-    "rootIds": []
+    "rootIds": [
+      "R-SHCH1EGUEZHYNYGE"
+    ],
+    "rootId": "R-SHCH1EGUEZHYNYGE",
+    "etymologyType": "native",
+    "wordFamilyId": "WF-SHCH1EGUEZHYNYGE"
   },
   {
     "form": "щӀыгуфӀ",
@@ -1961812,7 +1961981,12 @@
     "tr": "gürbüz, sağlam, dinç",
     "en": "sturdy, strong, vigorous",
     "ru": "быть кряжистым, крепким, сильным",
-    "rootIds": []
+    "rootIds": [
+      "R-SHCH1EZYF"
+    ],
+    "rootId": "R-SHCH1EZYF",
+    "etymologyType": "native",
+    "wordFamilyId": "WF-SHCH1EZYF"
   },
   {
     "form": "щӀэлагъэ",

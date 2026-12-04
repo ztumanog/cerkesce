@@ -37,8 +37,8 @@ Kasim 2026'dan itibaren gelisme MVP modeliyle yurutuluyor (asagiya bakin).
 | **ADR-GOV-016 v1–v3 Yönetişim Merkezi** | TAMAMLANDI | Sağlık, kök, kavram, çeviri, POS ve lehçe denetimleri + `/admin/ceviri-denetimi` arayüzü |
 | **ADR-GOV-017 & ADR-ROOTS-007 Politika Hizalaması** | KABUL EDİLDİ | `borrowed` / `derived` / `compound` şema-UI-validator uyumu (`2026-12-03`) + sürdürülebilir `R-LOAN-*` vs yerli `rootId` ayrımı |
 | **Çerkes Alfabeleri ve Sesletim Rehberi (`/sozluk/alfabe`)** | TAMAMLANDI | Batı/Doğu Kiril, Evrensel Latin, 2015 Türkiye Çerkes Alfabesi ve IPA sesletim tablosu (`AlphabetGuide.test.ts`) |
-| **Faz 2 Kök/Etimoloji Kürasyonu (Adım 75 + P0–P3 & T1 Tamam)** | AKTİF | `41.846` lexeme · `4.226` kök (`%92,37` `rootId` kapsama · `R-BORROWED-AR` + `R-LOAN-RUS` grup kökleri dâhil) · `7.526` WF/family; kalan `native/None` boş `rootId`: `798` (`validate:data` **21/21 PASS**) |
-| **Veri Senkronu & Öncelik Kuyruğu (2026-12-04)** | P0–P3, T1 & Adım 70–75 KAPANDI | P0–P1 senkron (`0` sapma) + P2 (`borrowed` %100 köklü) + P3 (`164 gray_zone`) + **T1 (`+2.572` `post_diaspora_regional/ru`, toplam `2.659`)** + Adım 70–75 (`+158` kök · `197` bağ) tamamlandı; sırada **P4 (`798` yerli kuyruk)** (`MIMAR_DURUM_RAPORU_2026-12-04.md`) |
+| **Faz 2 Kök/Etimoloji Kürasyonu (Adım 76 + P0–P3 & T1 Tamam)** | AKTİF | `41.846` lexeme · `4.257` kök (`%92,46` `rootId` kapsama · `R-BORROWED-AR/TUR` + `R-LOAN-RUS` grup kökleri dâhil) · `7.550` WF/family; kalan `native/None` boş `rootId`: `761` (`validate:data` **21/21 PASS**) |
+| **Veri Senkronu & Öncelik Kuyruğu (2026-12-04)** | P0–P3, T1 & Adım 70–76 KAPANDI | P0–P1 senkron (`0` sapma) + P2 (`borrowed` %100 köklü) + P3 (`164 gray_zone`) + **T1 (`+2.572` `post_diaspora_regional/ru`, toplam `2.662`)** + Adım 70–76 (`+189` kök · `234` bağ) tamamlandı; sırada **P4 (`761` yerli kuyruk)** (`MIMAR_DURUM_RAPORU_2026-12-04.md`) |
 | **Güncel Test Tabanı** | DOĞRULANDI | Ana **1120/1120 PASS** + Cert **92/92 PASS** = **1212/1212** (`CURRENT_TEST_BASELINE.md`) |
 
 ## Ayri Arastirma Hatti (Faz Değil)

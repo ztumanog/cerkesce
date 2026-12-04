@@ -28294,23 +28294,25 @@
   {
     "id": "WF-SHE",
     "conceptIds": [
-      "ABOUT",
+      "ACTION",
       "ADD",
       "ANTONYM",
-      "APRON",
       "BACK",
       "BAD",
       "BARGAIN",
       "BEAR",
       "BEARER",
       "BEAUTY",
+      "BE_FORGIVEN",
       "BODY_PART",
       "BREAK",
+      "BREED",
       "CALCULATION",
       "CALM",
       "CATCH",
       "CEREAL",
       "CHARACTER",
+      "CHUREK_SEASONED_WITH_INTERNAL_FA",
       "CLOSE",
       "COLOR",
       "COMB",
@@ -28321,6 +28323,7 @@
       "CRUMBLE",
       "CRUSH",
       "CRY",
+      "CUCUMBER",
       "CUKUR",
       "DOGWOOD",
       "DOWN",
@@ -28330,7 +28333,9 @@
       "FALL",
       "FAST",
       "FEAR",
+      "FIFTY",
       "FLOWER",
+      "FOOD",
       "FOR",
       "FOX",
       "FURNITURE",
@@ -28338,32 +28343,40 @@
       "GATHER",
       "GELDING",
       "GOLD",
-      "GOOD",
       "GRAVE",
       "HOLE",
+      "HOPE",
+      "HUNDRED",
+      "ING",
+      "JOY",
       "KITCHEN",
       "LAME_CRIPPLED",
+      "LARD",
       "LARGE",
       "LAZY",
       "LEAD",
       "LEAD_AWAY",
       "LOOK",
+      "MANNER",
       "MARK",
+      "MEET",
       "MILK",
       "MILL",
-      "MOVE",
+      "MIX",
       "MUCH",
       "NEED",
-      "NEGLECT",
       "NOT",
-      "OAK_TREE",
       "ONCE",
       "ONE",
       "PLACE",
+      "PLANT",
+      "PLOUGH_BOIL",
+      "POUR_DOWNWARDS",
       "PREPARE",
       "PROFESSION",
       "PROTECT",
       "READY",
+      "RESELL_STH_FOR",
       "ROOM",
       "RUN",
       "SATURDAY",
@@ -28371,24 +28384,30 @@
       "SECRECY",
       "SELL",
       "SHARPEN",
+      "SLOW",
       "SOME",
       "SPACE",
       "STAMP",
       "STOCKY",
+      "STRETCH",
       "SURFACE",
       "TAKE",
+      "THIRTY",
       "THREE",
       "THROW",
+      "TRY_LOOK_IMPORTANT",
       "VALLEY",
       "VEGETABLES_JPT",
+      "VERSION",
       "VERY",
       "WATCH",
       "WEATHER",
+      "WEAVE",
       "WELL",
       "WHO",
       "WISELY",
       "WOMAN",
-      "YOUTH"
+      "YEAR"
     ],
     "morphemeIds": [],
     "notes": "Bos aile - sonra doldurulacak",
@@ -28686,6 +28705,7 @@
       "L-KEYXUEGHEZA",
       "L-SHEYBZHEMYSHX",
       "L-SHCHEDAGHE",
+      "L-SHCHEDAGE",
       "L-XULHES",
       "L-KEYXUEUBYN",
       "L-PSHCHATALHE",
@@ -28708,11 +28728,27 @@
       "L-APAZHEV-XAB-13"
     ],
     "productivity": {
-      "totalLexemes": 312,
+      "totalLexemes": 313,
       "corpusFrequency": 8499
     },
     "rootForm": "щэ",
-    "rootId": "R-SHE"
+    "rootId": "R-BYD",
+    "rootIds": [
+      "R-BYD",
+      "R-EZ",
+      "R-IPSHCH",
+      "R-KHUE",
+      "R-L",
+      "R-LHAXH",
+      "R-QHUT",
+      "R-SHCHEB",
+      "R-SHCHH",
+      "R-SHE",
+      "R-SHE2",
+      "R-USHCHEB",
+      "R-V",
+      "R-YE"
+    ]
   },
   {
     "id": "WF-SHE2",
@@ -47599,17 +47635,21 @@
     "lexemeIds": [
       "L-PART",
       "L-VERIFIED-00942",
+      "L-PARTEGHU",
       "L-PARTBILET",
       "L-PARTBYURO",
       "L-PARTSEZD"
     ],
     "notes": "parti̇ ailesi (парт).",
     "productivity": {
-      "totalLexemes": 5,
+      "totalLexemes": 6,
       "corpusFrequency": 23
     },
     "_source": "lexemes-sync-2026",
-    "rootForm": "парт"
+    "rootForm": "парт",
+    "rootIds": [
+      "R-PART"
+    ]
   },
   {
     "id": "WF-MUSLHYMEN",
@@ -53586,20 +53626,26 @@
     "id": "WF-YEZHE",
     "rootId": "R-YEZHE",
     "conceptIds": [
+      "DEPARTURE",
+      "RUN_BEHIND",
       "WAIT"
     ],
     "morphemeIds": [],
     "lexemeIds": [
       "L-VERIFIED-00710",
+      "L-SHCHEZHER",
       "L-WIKT-KBD-31586"
     ],
     "notes": "girişilmek ailesi (ежьэ).",
     "productivity": {
-      "totalLexemes": 2,
+      "totalLexemes": 3,
       "corpusFrequency": 7
     },
     "_source": "lexemes-sync-2026",
-    "rootForm": "ежьэ"
+    "rootForm": "ежьэ",
+    "rootIds": [
+      "R-YEZHE"
+    ]
   },
   {
     "id": "WF-SHCHAZ",
@@ -150856,7 +150902,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "пхыпщыпӀэншэ",
-    "rootId": null
+    "rootId": "R-PXYPSHCHYP_ENSHE",
+    "rootIds": [
+      "R-PXYPSHCHYP_ENSHE"
+    ]
   },
   {
     "id": "WF-PXYRYVYK_YN",
@@ -150957,7 +151006,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "пхырыхыпӀэ",
-    "rootId": null
+    "rootId": "R-PXYRYXYP_E",
+    "rootIds": [
+      "R-PXYRYXYP_E"
+    ]
   },
   {
     "id": "WF-PXYUDYP",
@@ -151020,7 +151072,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "пхыщын",
-    "rootId": null
+    "rootId": "R-PXYSHCHYN",
+    "rootIds": [
+      "R-PXYSHCHYN"
+    ]
   },
   {
     "id": "WF-PSHAKHUEPLH",
@@ -151693,7 +151748,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "пыгъэжа",
-    "rootId": null
+    "rootId": "R-PYGHEZHA",
+    "rootIds": [
+      "R-PYGHEZHA"
+    ]
   },
   {
     "id": "WF-PYGHELYK_YN",
@@ -152807,25 +152865,6 @@
     ]
   },
   {
-    "id": "WF-SALAM",
-    "conceptIds": [
-      "HI"
-    ],
-    "morphemeIds": [],
-    "notes": "karisik govde ailesi",
-    "_source": "mixed-batch-2026-safe",
-    "lexemeIds": [
-      "L-SALAM"
-    ],
-    "productivity": {
-      "lemmaCount": 1,
-      "totalLexemes": 1,
-      "corpusFrequency": 0
-    },
-    "rootForm": "салам",
-    "rootId": null
-  },
-  {
     "id": "WF-SALON",
     "conceptIds": [
       "SALON"
@@ -152956,7 +152995,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "сампӀэимыхьэ",
-    "rootId": null
+    "rootId": "R-SAMP_EIMYHE",
+    "rootIds": [
+      "R-SAMP_EIMYHE"
+    ]
   },
   {
     "id": "WF-SANATORIY",
@@ -153090,7 +153132,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "сас",
-    "rootId": null
+    "rootId": "R-SAS",
+    "rootIds": [
+      "R-SAS"
+    ]
   },
   {
     "id": "WF-SATUUSHCH",
@@ -163466,7 +163511,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "шакъафэ",
-    "rootId": null
+    "rootId": "R-SHAKEAFE",
+    "rootIds": [
+      "R-SHAKEAFE"
+    ]
   },
   {
     "id": "WF-SHAMPUN",
@@ -164979,25 +165027,6 @@
     ]
   },
   {
-    "id": "WF-SHCHEZHER",
-    "conceptIds": [
-      "DEPARTURE"
-    ],
-    "morphemeIds": [],
-    "notes": "karisik govde ailesi - batch 52",
-    "_source": "mixed-batch52-2026-safe",
-    "lexemeIds": [
-      "L-SHCHEZHER"
-    ],
-    "productivity": {
-      "lemmaCount": 1,
-      "totalLexemes": 1,
-      "corpusFrequency": 0
-    },
-    "rootForm": "щежьэр",
-    "rootId": null
-  },
-  {
     "id": "WF-SHCHE_EZ",
     "conceptIds": [
       "HEALING"
@@ -165501,25 +165530,6 @@
     "rootIds": [
       "R-SHCHY1E"
     ]
-  },
-  {
-    "id": "WF-SHCHEDAG",
-    "conceptIds": [
-      "LARD"
-    ],
-    "morphemeIds": [],
-    "notes": "karisik govde ailesi",
-    "_source": "mixed-batch-2026-safe",
-    "lexemeIds": [
-      "L-SHCHEDAGE"
-    ],
-    "productivity": {
-      "lemmaCount": 1,
-      "totalLexemes": 1,
-      "corpusFrequency": 0
-    },
-    "rootForm": "щэдагьэ",
-    "rootId": null
   },
   {
     "id": "WF-SHCHEDZHYBL",
@@ -183751,5 +183761,572 @@
     },
     "rootForm": "",
     "rootId": "R-LOAN-RUS"
+  },
+  {
+    "id": "WF-PERMENAK1UE",
+    "_source": "faz2_adim76_grup9_10-2026",
+    "rootIds": [
+      "R-PERMENAK1UE"
+    ],
+    "conceptIds": [
+      "SORDID"
+    ],
+    "morphemeIds": [],
+    "notes": "пэрмэнакӀуэ = çıkarcı, menfaatçi",
+    "lexemeIds": [
+      "L-PERMENAK1UE"
+    ],
+    "productivity": {
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "пэрмэнакӀуэ",
+    "rootId": "R-PERMENAK1UE"
+  },
+  {
+    "id": "WF-PK1ELEY1UL",
+    "_source": "faz2_adim76_grup9_10-2026",
+    "rootIds": [
+      "R-PK1ELEY1UL"
+    ],
+    "conceptIds": [
+      "RAILING"
+    ],
+    "morphemeIds": [],
+    "notes": "пкӀэлъейӀулъ = trabzan, merdiven korkuluğu",
+    "lexemeIds": [
+      "L-PK1ELEY1UL"
+    ],
+    "productivity": {
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "пкӀэлъейӀулъ",
+    "rootId": "R-PK1ELEY1UL"
+  },
+  {
+    "id": "WF-PK1EURE",
+    "_source": "faz2_adim76_grup9_10-2026",
+    "rootIds": [
+      "R-PK1EURE"
+    ],
+    "conceptIds": [
+      "HOPSCOTCH"
+    ],
+    "morphemeIds": [],
+    "notes": "пкӀэурэ = seksek (çocuk oyunu)",
+    "lexemeIds": [
+      "L-PK1EURE"
+    ],
+    "productivity": {
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "пкӀэурэ",
+    "rootId": "R-PK1EURE"
+  },
+  {
+    "id": "WF-PKHYZUD",
+    "_source": "faz2_adim76_grup9_10-2026",
+    "rootIds": [
+      "R-PKHYZUD"
+    ],
+    "conceptIds": [
+      "STAPLER"
+    ],
+    "morphemeIds": [],
+    "notes": "пхызуд = zımba, zımbalama aracı",
+    "lexemeIds": [
+      "L-PKHYZUD"
+    ],
+    "productivity": {
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "пхызуд",
+    "rootId": "R-PKHYZUD"
+  },
+  {
+    "id": "WF-PLAGUFYN",
+    "_source": "faz2_adim76_grup9_10-2026",
+    "rootIds": [
+      "R-PLAGUFYN"
+    ],
+    "conceptIds": [
+      "SOLE"
+    ],
+    "morphemeIds": [],
+    "notes": "плъагъуфын = taban, ayak tabanı, döşeme, zemin",
+    "lexemeIds": [
+      "L-PLAGUFYN"
+    ],
+    "productivity": {
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "плъагъуфын",
+    "rootId": "R-PLAGUFYN"
+  },
+  {
+    "id": "WF-PLYZ",
+    "_source": "faz2_adim76_grup9_10-2026",
+    "rootIds": [
+      "R-PLYZ"
+    ],
+    "conceptIds": [
+      "TWITCH"
+    ],
+    "morphemeIds": [],
+    "notes": "плъыз = seğirme, sinirsel tik",
+    "lexemeIds": [
+      "L-PLYZ"
+    ],
+    "productivity": {
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "плъыз",
+    "rootId": "R-PLYZ"
+  },
+  {
+    "id": "WF-PSEZH_2",
+    "_source": "faz2_adim76_grup9_10-2026",
+    "rootIds": [
+      "R-PSEZH_2"
+    ],
+    "conceptIds": [
+      "BITCH"
+    ],
+    "morphemeIds": [],
+    "notes": "псэж = kaltak, kötü kadın",
+    "lexemeIds": [
+      "L-PSEZH_2"
+    ],
+    "productivity": {
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "псэж",
+    "rootId": "R-PSEZH_2"
+  },
+  {
+    "id": "WF-PSHCH1ENSHCHE",
+    "_source": "faz2_adim76_grup9_10-2026",
+    "rootIds": [
+      "R-PSHCH1ENSHCHE"
+    ],
+    "conceptIds": [
+      "EMOTION"
+    ],
+    "morphemeIds": [],
+    "notes": "пщӀэнщэ = hor, küçümseme, kırgınlık",
+    "lexemeIds": [
+      "L-PSHCH1ENSHCHE"
+    ],
+    "productivity": {
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "пщӀэнщэ",
+    "rootId": "R-PSHCH1ENSHCHE"
+  },
+  {
+    "id": "WF-PSHCH1IYALE",
+    "_source": "faz2_adim76_grup9_10-2026",
+    "rootIds": [
+      "R-PSHCH1IYALE"
+    ],
+    "conceptIds": [
+      "PLENA_TREE_SEEDS_NESS"
+    ],
+    "morphemeIds": [],
+    "notes": "пщӀиялъэ = çınarlık, çınar korusu",
+    "lexemeIds": [
+      "L-PSHCH1IYALE"
+    ],
+    "productivity": {
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "пщӀиялъэ",
+    "rootId": "R-PSHCH1IYALE"
+  },
+  {
+    "id": "WF-PSHCH1YPKHE",
+    "_source": "faz2_adim76_grup9_10-2026",
+    "rootIds": [
+      "R-PSHCH1YPKHE"
+    ],
+    "conceptIds": [
+      "OBLIGATORY"
+    ],
+    "morphemeIds": [],
+    "notes": "пщӀыпхъэ = vacip, zorunlu, gerekli",
+    "lexemeIds": [
+      "L-PSHCH1YPKHE"
+    ],
+    "productivity": {
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "пщӀыпхъэ",
+    "rootId": "R-PSHCH1YPKHE"
+  },
+  {
+    "id": "WF-PSHCHERYKHYPSHCH",
+    "_source": "faz2_adim76_grup9_10-2026",
+    "rootIds": [
+      "R-PSHCHERYKHYPSHCH"
+    ],
+    "conceptIds": [
+      "HEAD_TASTER"
+    ],
+    "morphemeIds": [],
+    "notes": "пщэрыхьыпщ = çeşnici başı, baş aşçı",
+    "lexemeIds": [
+      "L-PSHCHERYKHYPSHCH"
+    ],
+    "productivity": {
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "пщэрыхьыпщ",
+    "rootId": "R-PSHCHERYKHYPSHCH"
+  },
+  {
+    "id": "WF-PSHY1E",
+    "_source": "faz2_adim76_grup9_10-2026",
+    "rootIds": [
+      "R-PSHY1E"
+    ],
+    "conceptIds": [
+      "YAYLAEVI"
+    ],
+    "morphemeIds": [],
+    "notes": "пшыӀэ = yayla evi, kulübe, çardak",
+    "lexemeIds": [
+      "L-PSHY1E"
+    ],
+    "productivity": {
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "пшыӀэ",
+    "rootId": "R-PSHY1E"
+  },
+  {
+    "id": "WF-SEMP1AL",
+    "_source": "faz2_adim76_grup9_10-2026",
+    "rootIds": [
+      "R-SEMP1AL"
+    ],
+    "conceptIds": [
+      "FACE"
+    ],
+    "morphemeIds": [],
+    "notes": "сэмпӀал = çene, surat (argo)",
+    "lexemeIds": [
+      "L-SEMP1AL"
+    ],
+    "productivity": {
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "сэмпӀал",
+    "rootId": "R-SEMP1AL"
+  },
+  {
+    "id": "WF-SHCH1AMIY",
+    "_source": "faz2_adim76_grup9_10-2026",
+    "rootIds": [
+      "R-SHCH1AMIY"
+    ],
+    "conceptIds": [
+      "TREE"
+    ],
+    "morphemeIds": [],
+    "notes": "щӀамий = sarmaşık",
+    "lexemeIds": [
+      "L-SHCH1AMIY"
+    ],
+    "productivity": {
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "щӀамий",
+    "rootId": "R-SHCH1AMIY"
+  },
+  {
+    "id": "WF-SHCH1ASHCH1A",
+    "_source": "faz2_adim76_grup9_10-2026",
+    "rootIds": [
+      "R-SHCH1ASHCH1A"
+    ],
+    "conceptIds": [
+      "HARNESSED"
+    ],
+    "morphemeIds": [],
+    "notes": "щӀащӀа = koşulmuş (at vb. arabaya)",
+    "lexemeIds": [
+      "L-SHCH1ASHCH1A"
+    ],
+    "productivity": {
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "щӀащӀа",
+    "rootId": "R-SHCH1ASHCH1A"
+  },
+  {
+    "id": "WF-SHCH1EGUEZHYNYGE",
+    "_source": "faz2_adim76_grup9_10-2026",
+    "rootIds": [
+      "R-SHCH1EGUEZHYNYGE"
+    ],
+    "conceptIds": [
+      "DISAPPOINTMENT"
+    ],
+    "morphemeIds": [],
+    "notes": "щӀегъуэжыныгъэ = pişmanlık, nedamet",
+    "lexemeIds": [
+      "L-SHCH1EGUEZHYNYGE"
+    ],
+    "productivity": {
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "щӀегъуэжыныгъэ",
+    "rootId": "R-SHCH1EGUEZHYNYGE"
+  },
+  {
+    "id": "WF-SHCH1EIN",
+    "_source": "faz2_adim76_grup9_10-2026",
+    "rootIds": [
+      "R-SHCH1EIN"
+    ],
+    "conceptIds": [
+      "INHERITANCE"
+    ],
+    "morphemeIds": [],
+    "notes": "щӀеин = miras, kalıt",
+    "lexemeIds": [
+      "L-SHCH1EIN"
+    ],
+    "productivity": {
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "щӀеин",
+    "rootId": "R-SHCH1EIN"
+  },
+  {
+    "id": "WF-SHCH1EZYF",
+    "_source": "faz2_adim76_grup9_10-2026",
+    "rootIds": [
+      "R-SHCH1EZYF"
+    ],
+    "conceptIds": [
+      "WITHDRAW"
+    ],
+    "morphemeIds": [],
+    "notes": "щӀэзыф = gürbüz, sağlam, dinç",
+    "lexemeIds": [
+      "L-SHCH1EZYF"
+    ],
+    "productivity": {
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "щӀэзыф",
+    "rootId": "R-SHCH1EZYF"
+  },
+  {
+    "id": "WF-SHCHAGELA",
+    "_source": "faz2_adim76_grup9_10-2026",
+    "rootIds": [
+      "R-SHCHAGELA"
+    ],
+    "conceptIds": [
+      "GROW_OLD"
+    ],
+    "morphemeIds": [],
+    "notes": "щагъэлъа = yıllanmış, eskimiş",
+    "lexemeIds": [
+      "L-SHCHAGELA"
+    ],
+    "productivity": {
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "щагъэлъа",
+    "rootId": "R-SHCHAGELA"
+  },
+  {
+    "id": "WF-SHCHAGUE",
+    "_source": "faz2_adim76_grup9_10-2026",
+    "rootIds": [
+      "R-SHCHAGUE"
+    ],
+    "conceptIds": [
+      "SHORTCOMING"
+    ],
+    "morphemeIds": [],
+    "notes": "щагъуэ = kusur, eksiklik",
+    "lexemeIds": [
+      "L-SHCHAGUE"
+    ],
+    "productivity": {
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "щагъуэ",
+    "rootId": "R-SHCHAGUE"
+  },
+  {
+    "id": "WF-SHCHEDZHESHCHAGE",
+    "_source": "faz2_adim76_grup9_10-2026",
+    "rootIds": [
+      "R-SHCHEDZHESHCHAGE"
+    ],
+    "conceptIds": [
+      "ATLETISM"
+    ],
+    "morphemeIds": [],
+    "notes": "щэджэщагъэ = atletizm, çeviklik",
+    "lexemeIds": [
+      "L-SHCHEDZHESHCHAGE"
+    ],
+    "productivity": {
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "щэджэщагъэ",
+    "rootId": "R-SHCHEDZHESHCHAGE"
+  },
+  {
+    "id": "WF-SHCHEUSYGUE",
+    "_source": "faz2_adim76_grup9_10-2026",
+    "rootIds": [
+      "R-SHCHEUSYGUE"
+    ],
+    "conceptIds": [
+      "OCCASION"
+    ],
+    "morphemeIds": [],
+    "notes": "щьэусыгъуэ = vesile, bahane, neden",
+    "lexemeIds": [
+      "L-SHCHEUSYGUE"
+    ],
+    "productivity": {
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "щьэусыгъуэ",
+    "rootId": "R-SHCHEUSYGUE"
+  },
+  {
+    "id": "WF-SHCHIE",
+    "_source": "faz2_adim76_grup9_10-2026",
+    "rootIds": [
+      "R-SHCHIE"
+    ],
+    "conceptIds": [
+      "SUGGESTION"
+    ],
+    "morphemeIds": [],
+    "notes": "щие = telkin, öğüt, nasihat",
+    "lexemeIds": [
+      "L-SHCHIE"
+    ],
+    "productivity": {
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "щие",
+    "rootId": "R-SHCHIE"
+  },
+  {
+    "id": "WF-BORROWED-SALAM",
+    "_source": "faz2_adim76_grup9_10-2026",
+    "rootIds": [
+      "R-BORROWED-AR"
+    ],
+    "conceptIds": [
+      "HI"
+    ],
+    "morphemeIds": [],
+    "notes": " = Arapça tarihsel alıntı (sürgün öncesi grup kökü)",
+    "lexemeIds": [
+      "L-SALAM"
+    ],
+    "productivity": {
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "",
+    "rootId": "R-BORROWED-AR"
+  },
+  {
+    "id": "WF-LOAN-PURO",
+    "_source": "faz2_adim76_grup9_10-2026",
+    "rootIds": [
+      "R-LOAN-RUS"
+    ],
+    "conceptIds": [
+      "CIGAR"
+    ],
+    "morphemeIds": [],
+    "notes": " = Rusca / uluslararasi alinti (grup kok)",
+    "lexemeIds": [
+      "L-PURO"
+    ],
+    "productivity": {
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "",
+    "rootId": "R-LOAN-RUS"
+  },
+  {
+    "id": "WF-LOAN-REVU",
+    "_source": "faz2_adim76_grup9_10-2026",
+    "rootIds": [
+      "R-LOAN-RUS"
+    ],
+    "conceptIds": [
+      "REVUE"
+    ],
+    "morphemeIds": [],
+    "notes": " = Rusca / uluslararasi alinti (grup kok)",
+    "lexemeIds": [
+      "L-REVU"
+    ],
+    "productivity": {
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "",
+    "rootId": "R-LOAN-RUS"
+  },
+  {
+    "id": "WF-BORROWED-PASTYRMA",
+    "_source": "faz2_adim76_grup9_10-2026",
+    "rootIds": [
+      "R-BORROWED-TUR"
+    ],
+    "conceptIds": [
+      "BACON"
+    ],
+    "morphemeIds": [],
+    "notes": " = Türkçe tarihsel alıntı (sürgün öncesi grup kökü)",
+    "lexemeIds": [
+      "L-PASTYRMA"
+    ],
+    "productivity": {
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "",
+    "rootId": "R-BORROWED-TUR"
   }
 ]
