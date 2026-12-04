@@ -60496,15 +60496,20 @@
   },
   {
     "id": "WF-PALH",
-    "rootId": "R-PALH",
+    "rootId": "R-LHE",
     "conceptIds": [
-      "ABOUT",
+      "BETROTHAL_VISIT",
+      "BILLY_GOAT",
+      "EXACT_TERM",
       "FROM_TIME_TO_TIME",
+      "INCAPABLE",
       "LONG",
       "MELODY",
       "MOMENT",
       "PERIODIC",
-      "SEA"
+      "TIMING",
+      "UNLIMITED",
+      "WELL"
     ],
     "morphemeIds": [],
     "lexemeIds": [
@@ -60515,6 +60520,8 @@
       "L-P-ALHEK-E",
       "L-P-ALHEK-ERE",
       "L-P-ALHEP-ALHEK-ERE",
+      "L-P-ALEXER",
+      "L-P-ALHASHCH-E",
       "L-WIKT-KBD-28406",
       "L-WIKT-KBD-30556",
       "L-WIKT-KBD-30557",
@@ -60523,11 +60530,16 @@
     ],
     "notes": "Süre, mühlet ailesi (пӀалъ).",
     "productivity": {
-      "totalLexemes": 12,
+      "totalLexemes": 14,
       "corpusFrequency": 183
     },
     "_source": "lexemes-sync-2026",
-    "rootForm": "пӀалъ"
+    "rootForm": "пӀалъ",
+    "rootIds": [
+      "R-LHE",
+      "R-P1ALE",
+      "R-PALH"
+    ]
   },
   {
     "id": "WF-PAST",
@@ -88865,15 +88877,20 @@
     ],
     "morphemeIds": [],
     "lexemeIds": [
-      "L-MILLIARD"
+      "L-MILLIARD",
+      "L-MELYAR",
+      "L-MELYARDER"
     ],
     "notes": "milyar ailesi (миллиард).",
     "productivity": {
-      "totalLexemes": 1,
+      "totalLexemes": 3,
       "corpusFrequency": 0
     },
     "_source": "lexemes-sync-2026",
-    "rootForm": "миллиард"
+    "rootForm": "миллиард",
+    "rootIds": [
+      "R-MILLIARD"
+    ]
   },
   {
     "id": "WF-MILLIARDYER",
@@ -109375,21 +109392,27 @@
   {
     "id": "WF-LITR",
     "conceptIds": [
+      "DEKALITER",
       "LITER"
     ],
     "morphemeIds": [],
     "notes": "alinti govde ailesi - batch 9",
     "_source": "loan-batch9-2026-safe",
     "lexemeIds": [
-      "L-LITR"
+      "L-LITR",
+      "L-LITRIPSHCH1",
+      "L-LITRE"
     ],
     "productivity": {
       "lemmaCount": 1,
-      "totalLexemes": 1,
+      "totalLexemes": 3,
       "corpusFrequency": 0
     },
     "rootForm": "литр",
-    "rootId": null
+    "rootId": "R-LOAN-RUS",
+    "rootIds": [
+      "R-LOAN-RUS"
+    ]
   },
   {
     "id": "WF-LIFT",
@@ -140340,11 +140363,12 @@
     "notes": "karisik govde ailesi",
     "_source": "mixed-batch-2026-safe",
     "lexemeIds": [
+      "L-MYKUEABEBZHABE",
       "L-KUEABE-BZHABE"
     ],
     "productivity": {
       "lemmaCount": 1,
-      "totalLexemes": 1,
+      "totalLexemes": 2,
       "corpusFrequency": 0
     },
     "rootForm": "къуабэ-бжьабэ",
@@ -143645,7 +143669,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "кыс-кыс-кыс",
-    "rootId": null
+    "rootId": "R-KYS_KYS_KYS",
+    "rootIds": [
+      "R-KYS_KYS_KYS"
+    ]
   },
   {
     "id": "WF-KABZIY",
@@ -144732,7 +144759,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "лъхъумб",
-    "rootId": null
+    "rootId": "R-LHKHUMB",
+    "rootIds": [
+      "R-LHKHUMB"
+    ]
   },
   {
     "id": "WF-LHYZYGHEKHU",
@@ -146844,25 +146874,6 @@
     ]
   },
   {
-    "id": "WF-MYKUEABEBZHAB",
-    "conceptIds": [
-      "THAT"
-    ],
-    "morphemeIds": [],
-    "notes": "karisik govde ailesi - batch 30",
-    "_source": "mixed-batch30-2026-safe",
-    "lexemeIds": [
-      "L-MYKUEABEBZHABE"
-    ],
-    "productivity": {
-      "lemmaCount": 1,
-      "totalLexemes": 1,
-      "corpusFrequency": 0
-    },
-    "rootForm": "мыкъуабэбжьабэ",
-    "rootId": null
-  },
-  {
     "id": "WF-MYLAZHEF",
     "conceptIds": [
       "DISABLED"
@@ -147156,7 +147167,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "мычётнэ",
-    "rootId": null
+    "rootId": "R-LOAN-RUS",
+    "rootIds": [
+      "R-LOAN-RUS"
+    ]
   },
   {
     "id": "WF-MYSHKEYSHXEM",
@@ -147194,7 +147208,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "мыштыку",
-    "rootId": null
+    "rootId": "R-LOAN-RUS",
+    "rootIds": [
+      "R-LOAN-RUS"
+    ]
   },
   {
     "id": "WF-MYSHXUP",
@@ -147516,7 +147533,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "наджэӀуджэ",
-    "rootId": null
+    "rootId": "R-NADZHE_1UDZHE",
+    "rootIds": [
+      "R-NADZHE_1UDZHE"
+    ]
   },
   {
     "id": "WF-NAK_U",
@@ -148852,7 +148872,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "памцӀагъэ",
-    "rootId": null
+    "rootId": "R-PAMTS1E",
+    "rootIds": [
+      "R-PAMTS1E"
+    ]
   },
   {
     "id": "WF-PAMYSHCH",
@@ -152030,44 +152053,6 @@
       "corpusFrequency": 0
     },
     "rootForm": "пӀакӀуэ",
-    "rootId": null
-  },
-  {
-    "id": "WF-P_ALHASHCH",
-    "conceptIds": [
-      "WELL"
-    ],
-    "morphemeIds": [],
-    "notes": "karisik govde ailesi - batch 36",
-    "_source": "mixed-batch36-2026-safe",
-    "lexemeIds": [
-      "L-P-ALHASHCH-E"
-    ],
-    "productivity": {
-      "lemmaCount": 1,
-      "totalLexemes": 1,
-      "corpusFrequency": 0
-    },
-    "rootForm": "пӀалъащӀэ",
-    "rootId": null
-  },
-  {
-    "id": "WF-P_ALE",
-    "conceptIds": [
-      "TIMING"
-    ],
-    "morphemeIds": [],
-    "notes": "karisik govde ailesi - batch 36",
-    "_source": "mixed-batch36-2026-safe",
-    "lexemeIds": [
-      "L-P-ALEXER"
-    ],
-    "productivity": {
-      "lemmaCount": 1,
-      "totalLexemes": 1,
-      "corpusFrequency": 0
-    },
-    "rootForm": "пӀалэхэр",
     "rootId": null
   },
   {
@@ -169641,21 +169626,29 @@
   },
   {
     "id": "WF-MYETR",
-    "conceptIds": [],
+    "conceptIds": [
+      "DEKAMETER",
+      "METER",
+      "ONE"
+    ],
     "morphemeIds": [],
     "notes": "метр koku ailesi.",
     "_source": "roots.json",
     "lexemeIds": [
       "L-METR",
+      "L-METRIPSHCH1",
       "L-METRE",
       "L-KHEKHYGUE-37743"
     ],
     "productivity": {
-      "totalLexemes": 3,
+      "totalLexemes": 4,
       "corpusFrequency": 31
     },
     "rootForm": "метр",
-    "rootId": "R-MYETR"
+    "rootId": "R-MYETR",
+    "rootIds": [
+      "R-MYETR"
+    ]
   },
   {
     "id": "WF-KUMB",
@@ -172327,7 +172320,16 @@
     "gloss": "",
     "lexemeIds": [
       "L-WIKT-KBD-29040",
-      "L-WIKT-KBD-30740"
+      "L-WIKT-KBD-30740",
+      "L-MYPKHUEDEURE"
+    ],
+    "rootIds": [
+      "R-XUED"
+    ],
+    "conceptIds": [
+      "SPITTING_IMAGE",
+      "THREEFOLD",
+      "THUS"
     ]
   },
   {
@@ -183539,5 +183541,215 @@
     },
     "rootForm": "къыпкъыс",
     "rootId": "R-KYPQHYS"
+  },
+  {
+    "id": "WF-LENTKHUIY",
+    "_source": "faz2_adim75_grup8_9-2026",
+    "rootIds": [
+      "R-LENTKHUIY"
+    ],
+    "conceptIds": [
+      "KILL"
+    ],
+    "morphemeIds": [],
+    "notes": "лъэнтхуий = kamçı, kırbaç",
+    "lexemeIds": [
+      "L-LENTKHUIY"
+    ],
+    "productivity": {
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "лъэнтхуий",
+    "rootId": "R-LENTKHUIY"
+  },
+  {
+    "id": "WF-LYGYN",
+    "_source": "faz2_adim75_grup8_9-2026",
+    "rootIds": [
+      "R-LYGYN"
+    ],
+    "conceptIds": [
+      "TO_PUT_ON_SHOES_OR_BOOTS"
+    ],
+    "morphemeIds": [],
+    "notes": "лъыгъын = ayakkabı giymek, ayağında taşıyıp eskitmek",
+    "lexemeIds": [
+      "L-LYGYN"
+    ],
+    "productivity": {
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "лъыгъын",
+    "rootId": "R-LYGYN"
+  },
+  {
+    "id": "WF-MEDAKHE",
+    "_source": "faz2_adim75_grup8_9-2026",
+    "rootIds": [
+      "R-MEDAKHE"
+    ],
+    "conceptIds": [
+      "PLANT"
+    ],
+    "morphemeIds": [],
+    "notes": "мэдахэ = müge çiçeği, inci çiçeği",
+    "lexemeIds": [
+      "L-MEDAKHE"
+    ],
+    "productivity": {
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "мэдахэ",
+    "rootId": "R-MEDAKHE"
+  },
+  {
+    "id": "WF-MEREK1UEPTS1ALE",
+    "_source": "faz2_adim75_grup8_9-2026",
+    "rootIds": [
+      "R-MEREK1UEPTS1ALE"
+    ],
+    "conceptIds": [
+      "WILD_STRAWBERRY_NESS"
+    ],
+    "morphemeIds": [],
+    "notes": "мэрэкӀуэпцӀалъэ = böğürtlenlik, çalılık meyvelik",
+    "lexemeIds": [
+      "L-MEREK1UEPTS1ALE"
+    ],
+    "productivity": {
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "мэрэкӀуэпцӀалъэ",
+    "rootId": "R-MEREK1UEPTS1ALE"
+  },
+  {
+    "id": "WF-NERYBGE",
+    "_source": "faz2_adim75_grup8_9-2026",
+    "rootIds": [
+      "R-NERYBGE"
+    ],
+    "conceptIds": [
+      "A_PERSON_A_UNIT_FOR_COUNTING_PEO"
+    ],
+    "morphemeIds": [],
+    "notes": "нэрыбгъэ = kişi, şahıs, fert (sayı birimi)",
+    "lexemeIds": [
+      "L-NERYBGE_2"
+    ],
+    "productivity": {
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "нэрыбгъэ",
+    "rootId": "R-NERYBGE"
+  },
+  {
+    "id": "WF-NT1E",
+    "_source": "faz2_adim75_grup8_9-2026",
+    "rootIds": [
+      "R-NT1E"
+    ],
+    "conceptIds": [
+      "PARTICLE"
+    ],
+    "morphemeIds": [],
+    "notes": "нтӀэ = evet, öyle",
+    "lexemeIds": [
+      "L-NT1E"
+    ],
+    "productivity": {
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "нтӀэ",
+    "rootId": "R-NT1E"
+  },
+  {
+    "id": "WF-P1AY",
+    "_source": "faz2_adim75_grup8_9-2026",
+    "rootIds": [
+      "R-P1AY"
+    ],
+    "conceptIds": [
+      "WOODEN_PEG_USED_IN_TIPCAT_GAME"
+    ],
+    "morphemeIds": [],
+    "notes": "пӀай = çelikçomak (oyun / değnek)",
+    "lexemeIds": [
+      "L-P1AY"
+    ],
+    "productivity": {
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "пӀай",
+    "rootId": "R-P1AY"
+  },
+  {
+    "id": "WF-P1ITO",
+    "_source": "faz2_adim75_grup8_9-2026",
+    "rootIds": [
+      "R-P1ITO"
+    ],
+    "conceptIds": [
+      "INSIGNIFICANCE_IN_SIZE_OR_DIMENS"
+    ],
+    "morphemeIds": [],
+    "notes": "пӀито = ufaklık, küçüklük, önemsizlik",
+    "lexemeIds": [
+      "L-P1ITO"
+    ],
+    "productivity": {
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "пӀито",
+    "rootId": "R-P1ITO"
+  },
+  {
+    "id": "WF-LOAN-LENS",
+    "_source": "faz2_adim75_grup8_9-2026",
+    "rootIds": [
+      "R-LOAN-RUS"
+    ],
+    "conceptIds": [
+      "ONE"
+    ],
+    "morphemeIds": [],
+    "notes": " = Rusca / uluslararasi alinti (grup kok)",
+    "lexemeIds": [
+      "L-LENS"
+    ],
+    "productivity": {
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "",
+    "rootId": "R-LOAN-RUS"
+  },
+  {
+    "id": "WF-LOAN-MIL",
+    "_source": "faz2_adim75_grup8_9-2026",
+    "rootIds": [
+      "R-LOAN-RUS"
+    ],
+    "conceptIds": [
+      "MILE"
+    ],
+    "morphemeIds": [],
+    "notes": " = Rusca / uluslararasi alinti (grup kok)",
+    "lexemeIds": [
+      "L-MIL"
+    ],
+    "productivity": {
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "",
+    "rootId": "R-LOAN-RUS"
   }
 ]

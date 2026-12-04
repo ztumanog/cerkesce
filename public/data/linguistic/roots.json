@@ -61492,13 +61492,14 @@
     ],
     "lexemeIds": [
       "L-METR",
+      "L-METRIPSHCH1",
       "L-METRE",
       "L-KHEKHYGUE-37743"
     ],
     "productivity": {
-      "lexemeCount": 3,
+      "lexemeCount": 4,
       "conceptCount": 2,
-      "lemmaCount": 3,
+      "lemmaCount": 4,
       "corpusFrequency": 31
     },
     "_source": "lexemes-sync-2026",
@@ -61506,6 +61507,7 @@
       "id": "WF-MYETR",
       "lexemeIds": [
         "L-METR",
+        "L-METRIPSHCH1",
         "L-METRE",
         "L-KHEKHYGUE-37743"
       ]
@@ -95244,14 +95246,16 @@
       "L-P-ALHEK-E",
       "L-P-ALHEK-ERE",
       "L-P-ALHEP-ALHEK-ERE",
+      "L-P-ALEXER",
+      "L-P-ALHASHCH-E",
       "L-WIKT-KBD-30556",
       "L-WIKT-KBD-30557",
       "L-PSEP1ALE"
     ],
     "productivity": {
-      "lexemeCount": 7,
+      "lexemeCount": 9,
       "conceptCount": 5,
-      "lemmaCount": 7,
+      "lemmaCount": 9,
       "corpusFrequency": 20
     },
     "_source": "lexemes-sync-2026",
@@ -95262,6 +95266,8 @@
         "L-P-ALHEK-E",
         "L-P-ALHEK-ERE",
         "L-P-ALHEP-ALHEK-ERE",
+        "L-P-ALEXER",
+        "L-P-ALHASHCH-E",
         "L-WIKT-KBD-30556",
         "L-WIKT-KBD-30557",
         "L-PSEP1ALE"
@@ -138460,19 +138466,23 @@
       "BILLION"
     ],
     "lexemeIds": [
-      "L-MILLIARD"
+      "L-MILLIARD",
+      "L-MELYAR",
+      "L-MELYARDER"
     ],
     "productivity": {
-      "lexemeCount": 1,
+      "lexemeCount": 3,
       "conceptCount": 1,
-      "lemmaCount": 1,
+      "lemmaCount": 3,
       "corpusFrequency": 0
     },
     "_source": "lexemes-sync-2026",
     "wordFamily": {
       "id": "WF-MILLIARD",
       "lexemeIds": [
-        "L-MILLIARD"
+        "L-MILLIARD",
+        "L-MELYAR",
+        "L-MELYARDER"
       ]
     }
   },
@@ -156927,7 +156937,7 @@
       "kabardian": "хуэд"
     },
     "productivity": {
-      "lemmaCount": 2,
+      "lemmaCount": 3,
       "corpusFrequency": 0,
       "compoundCount": 0
     },
@@ -156936,12 +156946,14 @@
       "id": "WF-XUED",
       "lexemeIds": [
         "L-WIKT-KBD-29040",
-        "L-WIKT-KBD-30740"
+        "L-WIKT-KBD-30740",
+        "L-MYPKHUEDEURE"
       ]
     },
     "lexemeIds": [
       "L-WIKT-KBD-29040",
-      "L-WIKT-KBD-30740"
+      "L-WIKT-KBD-30740",
+      "L-MYPKHUEDEURE"
     ]
   },
   {
@@ -181943,8 +181955,15 @@
     "source": "loan-group-roots",
     "wordFamily": null,
     "lexemeIds": [
+      "L-LITR",
+      "L-MYSHTYKU",
       "L-TRAGEDIE",
-      "L-TRAGICHESKE"
+      "L-TRAGICHESKE",
+      "L-MYCHYOTNE",
+      "L-LITRIPSHCH1",
+      "L-LITRE",
+      "L-MIL",
+      "L-LENS"
     ]
   },
   {
@@ -183376,14 +183395,16 @@
     "wordFamily": {
       "id": "WF-KUEABE_BZHAB",
       "lexemeIds": [
+        "L-MYKUEABEBZHABE",
         "L-KUEABE-BZHABE"
       ]
     },
     "lexemeIds": [
+      "L-MYKUEABEBZHABE",
       "L-KUEABE-BZHABE"
     ],
     "productivity": {
-      "lemmaCount": 1,
+      "lemmaCount": 2,
       "corpusFrequency": 0
     }
   },
@@ -183567,6 +183588,282 @@
     },
     "lexemeIds": [
       "L-KROLIKYBZ"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-KYS_KYS_KYS",
+    "form": "кыс-кыс-кыс",
+    "ipa": "kǝs-kǝs-kǝs",
+    "primaryMeaning": "pisi pisi (kedi çağırma ünlemi)",
+    "secondaryMeanings": [],
+    "semanticDomains": [],
+    "notes": "Faz 2 Adım 75: 14/19.Jonty (puss / киса)",
+    "source": "faz2_adim75_grup8_9-2026",
+    "wordFamily": {
+      "id": "WF-KYS_KYS_KYS",
+      "lexemeIds": [
+        "L-KYS-KYS-KYS"
+      ]
+    },
+    "lexemeIds": [
+      "L-KYS-KYS-KYS"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-LENTKHUIY",
+    "form": "лъэнтхуий",
+    "ipa": "ɬantxʷij",
+    "primaryMeaning": "kamçı, kırbaç",
+    "secondaryMeanings": [],
+    "semanticDomains": [],
+    "notes": "Faz 2 Adım 75: KBD (whip / Шым иреуэу шум зэрихьэр)",
+    "source": "faz2_adim75_grup8_9-2026",
+    "wordFamily": {
+      "id": "WF-LENTKHUIY",
+      "lexemeIds": [
+        "L-LENTKHUIY"
+      ]
+    },
+    "lexemeIds": [
+      "L-LENTKHUIY"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-LHKHUMB",
+    "form": "лъхъумб",
+    "ipa": "ɬχʷmb",
+    "primaryMeaning": "iyot, tentürdiyot",
+    "secondaryMeanings": [],
+    "semanticDomains": [],
+    "notes": "Faz 2 Adım 75: 6.Sherdjes (йод)",
+    "source": "faz2_adim75_grup8_9-2026",
+    "wordFamily": {
+      "id": "WF-LHKHUMB",
+      "lexemeIds": [
+        "L-LHKHUMB"
+      ]
+    },
+    "lexemeIds": [
+      "L-LHKHUMB"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-LYGYN",
+    "form": "лъыгъын",
+    "ipa": "ɬəʁən",
+    "primaryMeaning": "ayakkabı giymek, ayağında taşıyıp eskitmek",
+    "secondaryMeanings": [],
+    "semanticDomains": [],
+    "notes": "Faz 2 Adım 75: 5.Qarden (носить обувь на ногах; ağlamak гъын'dan ayrı)",
+    "source": "faz2_adim75_grup8_9-2026",
+    "wordFamily": {
+      "id": "WF-LYGYN",
+      "lexemeIds": [
+        "L-LYGYN"
+      ]
+    },
+    "lexemeIds": [
+      "L-LYGYN"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-MEDAKHE",
+    "form": "мэдахэ",
+    "ipa": "madaːxa",
+    "primaryMeaning": "müge çiçeği, inci çiçeği",
+    "secondaryMeanings": [],
+    "semanticDomains": [],
+    "notes": "Faz 2 Adım 75: KBD (lily of the valley / ландыш майский)",
+    "source": "faz2_adim75_grup8_9-2026",
+    "wordFamily": {
+      "id": "WF-MEDAKHE",
+      "lexemeIds": [
+        "L-MEDAKHE"
+      ]
+    },
+    "lexemeIds": [
+      "L-MEDAKHE"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-MEREK1UEPTS1ALE",
+    "form": "мэрэкӀуэпцӀалъэ",
+    "ipa": "marakʔwaptsʔaːɬa",
+    "primaryMeaning": "böğürtlenlik, çalılık meyvelik",
+    "secondaryMeanings": [],
+    "semanticDomains": [],
+    "notes": "Faz 2 Adım 75: KBD (ежевичник / wild berry place)",
+    "source": "faz2_adim75_grup8_9-2026",
+    "wordFamily": {
+      "id": "WF-MEREK1UEPTS1ALE",
+      "lexemeIds": [
+        "L-MEREK1UEPTS1ALE"
+      ]
+    },
+    "lexemeIds": [
+      "L-MEREK1UEPTS1ALE"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-NADZHE_1UDZHE",
+    "form": "наджэӀуджэ",
+    "ipa": "nadʒɐʔʷdʒɐ",
+    "primaryMeaning": "biçimsiz, ucube, çirkin",
+    "secondaryMeanings": [],
+    "semanticDomains": [],
+    "notes": "Faz 2 Adım 75: 17.Amjad + 5.Qarden + 6.Sherdjes (урод)",
+    "source": "faz2_adim75_grup8_9-2026",
+    "wordFamily": {
+      "id": "WF-NADZHE_UDZH",
+      "lexemeIds": [
+        "L-NADZHE-UDZHE"
+      ]
+    },
+    "lexemeIds": [
+      "L-NADZHE-UDZHE"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-NERYBGE",
+    "form": "нэрыбгъэ",
+    "ipa": "narəbʁa",
+    "primaryMeaning": "kişi, şahıs, fert (sayı birimi)",
+    "secondaryMeanings": [],
+    "semanticDomains": [],
+    "notes": "Faz 2 Adım 75: KBD (a person, душа, особа)",
+    "source": "faz2_adim75_grup8_9-2026",
+    "wordFamily": {
+      "id": "WF-NERYBGE",
+      "lexemeIds": [
+        "L-NERYBGE_2"
+      ]
+    },
+    "lexemeIds": [
+      "L-NERYBGE_2"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-NT1E",
+    "form": "нтӀэ",
+    "ipa": "ntʔa",
+    "primaryMeaning": "evet, öyle",
+    "secondaryMeanings": [],
+    "semanticDomains": [],
+    "notes": "Faz 2 Adım 75: 9 KBD + 2 ADY sözlük (да / yes)",
+    "source": "faz2_adim75_grup8_9-2026",
+    "wordFamily": {
+      "id": "WF-NT1E",
+      "lexemeIds": [
+        "L-NT1E"
+      ]
+    },
+    "lexemeIds": [
+      "L-NT1E"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-P1AY",
+    "form": "пӀай",
+    "ipa": "pʔaːj",
+    "primaryMeaning": "çelikçomak (oyun / değnek)",
+    "secondaryMeanings": [],
+    "semanticDomains": [],
+    "notes": "Faz 2 Adım 75: 5 ADY sözlük (чижик / tipcat game)",
+    "source": "faz2_adim75_grup8_9-2026",
+    "wordFamily": {
+      "id": "WF-P1AY",
+      "lexemeIds": [
+        "L-P1AY"
+      ]
+    },
+    "lexemeIds": [
+      "L-P1AY"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-P1ITO",
+    "form": "пӀито",
+    "ipa": "pʔito",
+    "primaryMeaning": "ufaklık, küçüklük, önemsizlik",
+    "secondaryMeanings": [],
+    "semanticDomains": [],
+    "notes": "Faz 2 Adım 75: KBD (мелочь, незначительность)",
+    "source": "faz2_adim75_grup8_9-2026",
+    "wordFamily": {
+      "id": "WF-P1ITO",
+      "lexemeIds": [
+        "L-P1ITO"
+      ]
+    },
+    "lexemeIds": [
+      "L-P1ITO"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-PAMTS1E",
+    "form": "памцӀэ",
+    "ipa": "pamtsʼa",
+    "primaryMeaning": "sivri, keskin uç",
+    "secondaryMeanings": [],
+    "semanticDomains": [],
+    "notes": "Faz 2 Adım 75: 5.Qarden (остриё — памцӀагъэ)",
+    "source": "faz2_adim75_grup8_9-2026",
+    "wordFamily": {
+      "id": "WF-PAMTS",
+      "lexemeIds": [
+        "L-PAMTS-AGHE"
+      ]
+    },
+    "lexemeIds": [
+      "L-PAMTS-AGHE"
     ],
     "productivity": {
       "lemmaCount": 1,

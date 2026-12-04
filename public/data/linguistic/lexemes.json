@@ -996994,7 +996994,7 @@
     "legacyIds": [
       "KAV-МЫКЪУАБЭБЖЬАБЭ"
     ],
-    "wordFamilyId": "WF-MYKUEABEBZHAB",
+    "wordFamilyId": "WF-KUEABE_BZHAB",
     "dialectVariants": {
       "adyghe": "мыкъуабэбжъабэ",
       "kabardian": "мыкъуабэбжьабэ"
@@ -997014,7 +997014,10 @@
     "en": "that lacks boughs/knots",
     "ru": "без сучьев",
     "ar": "أملس الجذع، بلا عقد ولا أغصان",
-    "rootIds": []
+    "rootIds": [
+      "R-QHUABE_BZHABE"
+    ],
+    "rootId": "R-QHUABE_BZHABE"
   },
   {
     "id": "L-MYLHXUA",
@@ -1096910,7 +1096913,10 @@
     "en": "iodine",
     "ru": "йод",
     "ar": "يود / صبغة اليود",
-    "rootIds": []
+    "rootIds": [
+      "R-LHKHUMB"
+    ],
+    "rootId": "R-LHKHUMB"
   },
   {
     "id": "L-K-APSERYK-UE",
@@ -1123800,9 +1123806,12 @@
     "en": "liter",
     "ru": "литр",
     "ar": "ليتر (مكيال)",
-    "rootIds": [],
+    "rootIds": [
+      "R-LOAN-RUS"
+    ],
     "integrationPeriod": "post_diaspora_regional",
-    "donorLanguage": "ru"
+    "donorLanguage": "ru",
+    "rootId": "R-LOAN-RUS"
   },
   {
     "id": "L-LOZUNG",
@@ -1128503,7 +1128512,10 @@
     "en": "sharp point, tip (of a needle or blade)",
     "ru": "остриё",
     "ar": "طرف حاد / سنّ الإبرة أو النصل",
-    "rootIds": []
+    "rootIds": [
+      "R-PAMTS1E"
+    ],
+    "rootId": "R-PAMTS1E"
   },
   {
     "id": "L-PAPTS-AP-E",
@@ -1132854,7 +1132866,7 @@
     "examples": [
       "*МыштыкукӀэ тутын ефэн."
     ],
-    "etymologyType": "native",
+    "etymologyType": "loanword",
     "conceptNorm": "МУНДШТУК",
     "meaning": "ağızlık",
     "dialect": "KBD",
@@ -1132883,7 +1132895,12 @@
     "en": "mouthpiece",
     "ru": "мундштук",
     "ar": "مبسم / فوهة الغليون أو الآلة",
-    "rootIds": []
+    "rootIds": [
+      "R-LOAN-RUS"
+    ],
+    "rootId": "R-LOAN-RUS",
+    "integrationPeriod": "post_diaspora_regional",
+    "donorLanguage": "ru"
   },
   {
     "id": "L-MYSHYUGHE",
@@ -1260580,7 +1260597,10 @@
     "en": "1. freak (of nature); lusus(naturae)jugly person; 2. attr misshapen, deformed; ugly",
     "ru": "урод",
     "ar": "مشوّه / قبيح / مسخ",
-    "rootIds": []
+    "rootIds": [
+      "R-NADZHE_1UDZHE"
+    ],
+    "rootId": "R-NADZHE_1UDZHE"
   },
   {
     "id": "L-NE-ULH",
@@ -1300576,7 +1300596,7 @@
     "legacyIds": [
       "KAV-ПӀАЛЭХЭР"
     ],
-    "wordFamilyId": "WF-P_ALE",
+    "wordFamilyId": "WF-PALH",
     "dialectVariants": {
       "adyghe": "пӀалэхэр",
       "kabardian": "пӀалэхэр"
@@ -1300596,7 +1300616,10 @@
     "en": "timing",
     "ru": "координация",
     "ar": "توقيت",
-    "rootIds": []
+    "rootIds": [
+      "R-PALH"
+    ],
+    "rootId": "R-PALH"
   },
   {
     "id": "L-ZEBGHURYLH",
@@ -1341419,7 +1341442,7 @@
     },
     "ipa": "/mǝtʃotnɐ/",
     "notes": "Kaynak: 5.Ady-Rus_Qarden.json",
-    "etymologyType": "native",
+    "etymologyType": "loan_compound",
     "conceptNorm": "QUALITY_ADJ",
     "meaning": "Sayı",
     "dialect": "KBD",
@@ -1341449,7 +1341472,12 @@
     "en": "odd; odd number",
     "ru": "нечётный",
     "ar": "فردي (عدد فردي)",
-    "rootIds": []
+    "rootIds": [
+      "R-LOAN-RUS"
+    ],
+    "rootId": "R-LOAN-RUS",
+    "integrationPeriod": "post_diaspora_regional",
+    "donorLanguage": "ru"
   },
   {
     "id": "L-MYSHXUP-E",
@@ -1345210,7 +1345238,7 @@
     "legacyIds": [
       "KAV-ПӀАЛЪАЩӀЭ"
     ],
-    "wordFamilyId": "WF-P_ALHASHCH",
+    "wordFamilyId": "WF-PALH",
     "dialectVariants": {
       "adyghe": "пӀалъачӀэ",
       "kabardian": "пӀалъащӀэ"
@@ -1345230,7 +1345258,10 @@
     "en": "well-know habit",
     "ru": "известная повадка",
     "ar": "عادة معروفة / طبع مألوف",
-    "rootIds": []
+    "rootIds": [
+      "R-PALH"
+    ],
+    "rootId": "R-PALH"
   },
   {
     "id": "L-P-ASTELHALHE",
@@ -1390770,8 +1390801,11 @@
     "en": "puss, kitty",
     "ru": "киса",
     "ar": "بسبس (نداء لمناداة القط)",
-    "rootIds": [],
-    "etymology": "Seslenme / kedi çağırma ünlemi (кис-кис)"
+    "rootIds": [
+      "R-KYS_KYS_KYS"
+    ],
+    "etymology": "Seslenme / kedi çağırma ünlemi (кис-кис)",
+    "rootId": "R-KYS_KYS_KYS"
   },
   {
     "id": "L-K-ATE-LHATEU",
@@ -1912121,7 +1912155,14 @@
     "tr": "dekalitre (on litre)",
     "en": "dekaliter",
     "ru": "декалитр",
-    "rootIds": []
+    "rootIds": [
+      "R-LOAN-RUS"
+    ],
+    "rootId": "R-LOAN-RUS",
+    "etymologyType": "loan_compound",
+    "integrationPeriod": "post_diaspora_regional",
+    "donorLanguage": "ru",
+    "wordFamilyId": "WF-LITR"
   },
   {
     "form": "литрэ",
@@ -1912152,9 +1912193,13 @@
     "en": "liter",
     "ru": "литр",
     "ar": "ليتر (مكيال)",
-    "rootIds": [],
+    "rootIds": [
+      "R-LOAN-RUS"
+    ],
     "integrationPeriod": "post_diaspora_regional",
-    "donorLanguage": "ru"
+    "donorLanguage": "ru",
+    "rootId": "R-LOAN-RUS",
+    "wordFamilyId": "WF-LITR"
   },
   {
     "form": "лъагъугъафӀэ",
@@ -1912329,7 +1912374,12 @@
     "tr": "ayakkabı giymek",
     "en": "To put on shoes or boots",
     "ru": "носить обувь на ногах",
-    "rootIds": []
+    "rootIds": [
+      "R-LYGYN"
+    ],
+    "rootId": "R-LYGYN",
+    "etymologyType": "native",
+    "wordFamilyId": "WF-LYGYN"
   },
   {
     "form": "лъэгагъ",
@@ -1913233,7 +1913283,14 @@
     "tr": "dekametre (on metre)",
     "en": "dekameter",
     "ru": "декаметр",
-    "rootIds": []
+    "rootIds": [
+      "R-MYETR"
+    ],
+    "rootId": "R-MYETR",
+    "etymologyType": "loan_compound",
+    "integrationPeriod": "post_diaspora_regional",
+    "donorLanguage": "ru",
+    "wordFamilyId": "WF-MYETR"
   },
   {
     "form": "метрэ",
@@ -1913337,7 +1913394,14 @@
     "en": "mile",
     "ru": "миля",
     "ar": "الميل (وحدة قياس المسافات)",
-    "rootIds": []
+    "rootIds": [
+      "R-LOAN-RUS"
+    ],
+    "rootId": "R-LOAN-RUS",
+    "etymologyType": "loanword",
+    "integrationPeriod": "post_diaspora_regional",
+    "donorLanguage": "ru",
+    "wordFamilyId": "WF-LOAN-MIL"
   },
   {
     "form": "мозаик",
@@ -1914810,7 +1914874,14 @@
     "en": "lens",
     "ru": "линза, лупа",
     "ar": "عدسة",
-    "rootIds": []
+    "rootIds": [
+      "R-LOAN-RUS"
+    ],
+    "rootId": "R-LOAN-RUS",
+    "etymologyType": "loanword",
+    "integrationPeriod": "post_diaspora_regional",
+    "donorLanguage": "ru",
+    "wordFamilyId": "WF-LOAN-LENS"
   },
   {
     "form": "лехь",
@@ -1915810,7 +1915881,12 @@
     "tr": "kamçı",
     "en": "whip",
     "ru": "Шым иреуэу шум зэрихьэр",
-    "rootIds": []
+    "rootIds": [
+      "R-LENTKHUIY"
+    ],
+    "rootId": "R-LENTKHUIY",
+    "etymologyType": "native",
+    "wordFamilyId": "WF-LENTKHUIY"
   },
   {
     "form": "лъэныкъуанэ",
@@ -1917608,7 +1917684,14 @@
     "en": "billion",
     "ru": "миллиард",
     "ar": "مليار",
-    "rootIds": []
+    "rootIds": [
+      "R-MILLIARD"
+    ],
+    "rootId": "R-MILLIARD",
+    "etymologyType": "loanword",
+    "integrationPeriod": "post_diaspora_regional",
+    "donorLanguage": "ru",
+    "wordFamilyId": "WF-MILLIARD"
   },
   {
     "form": "мелярдэр",
@@ -1917639,7 +1917722,14 @@
     "en": "billion",
     "ru": "миллиард",
     "ar": "مليار",
-    "rootIds": []
+    "rootIds": [
+      "R-MILLIARD"
+    ],
+    "rootId": "R-MILLIARD",
+    "etymologyType": "loanword",
+    "integrationPeriod": "post_diaspora_regional",
+    "donorLanguage": "ru",
+    "wordFamilyId": "WF-MILLIARD"
   },
   {
     "form": "мерсеризэ",
@@ -1919196,8 +1919286,13 @@
     "tr": "böylece, bu şekilde, böylelikle",
     "en": "thus, in this manner, thereby",
     "ru": "мырэущтэу",
-    "rootIds": [],
-    "ady": "мырэурэ"
+    "rootIds": [
+      "R-XUED"
+    ],
+    "ady": "мырэурэ",
+    "rootId": "R-XUED",
+    "etymologyType": "native",
+    "wordFamilyId": "WF-XUED"
   },
   {
     "form": "мыукӀытэн",
@@ -1919948,8 +1920043,13 @@
     "en": "particle",
     "ru": "да",
     "ar": "نعم",
-    "rootIds": [],
-    "ady": "ары"
+    "rootIds": [
+      "R-NT1E"
+    ],
+    "ady": "ары",
+    "rootId": "R-NT1E",
+    "etymologyType": "native",
+    "wordFamilyId": "WF-NT1E"
   },
   {
     "form": "ныбжьэгъуфӀ",
@@ -1922825,7 +1922925,12 @@
     "tr": "müge çiçeği, inci çiçeği",
     "en": "lily of the valley, lily of the valley",
     "ru": "ландыш майский",
-    "rootIds": []
+    "rootIds": [
+      "R-MEDAKHE"
+    ],
+    "rootId": "R-MEDAKHE",
+    "etymologyType": "native",
+    "wordFamilyId": "WF-MEDAKHE"
   },
   {
     "form": "мэзапщӀэ",
@@ -1923075,7 +1923180,12 @@
     "tr": "böğürtlenlik",
     "en": "wild strawberry-ness / wild strawberry place",
     "ru": "ежевичник",
-    "rootIds": []
+    "rootIds": [
+      "R-MEREK1UEPTS1ALE"
+    ],
+    "rootId": "R-MEREK1UEPTS1ALE",
+    "etymologyType": "native",
+    "wordFamilyId": "WF-MEREK1UEPTS1ALE"
   },
   {
     "form": "мэсхь",
@@ -1924158,7 +1924268,12 @@
     "en": "a person (a unit for counting people), daughter-in-law; in general, any woman in the family",
     "ru": "человек, душа, особа",
     "ar": "شخص",
-    "rootIds": []
+    "rootIds": [
+      "R-NERYBGE"
+    ],
+    "rootId": "R-NERYBGE",
+    "etymologyType": "native",
+    "wordFamilyId": "WF-NERYBGE"
   },
   {
     "form": "нэрыплъэшхуэ",
@@ -1927560,7 +1927675,12 @@
     "en": "wooden peg used in tipcat game",
     "ru": "ПӀАЙӀ / пӀай. Чижик (игра). СырапӀын. ДжэгукӀэ. КӀалэхэр пӀай ешӀэх.; ПӀАЙ2, -их / пӀай, -йхэр, -ймэ // -йхэм. Чижик (палочка для одноименной игры). Бэщ цӀыкӀу (джэгукӀэм пай).",
     "ar": "بئاي (لعبة العصا = بْرِيه) (تشليك)",
-    "rootIds": []
+    "rootIds": [
+      "R-P1AY"
+    ],
+    "rootId": "R-P1AY",
+    "etymologyType": "native",
+    "wordFamilyId": "WF-P1AY"
   },
   {
     "form": "пӀау",
@@ -1931280,7 +1931400,12 @@
     "tr": "ufaklık",
     "en": "insignificance in size or dimensions",
     "ru": "мелочь, незначительность",
-    "rootIds": []
+    "rootIds": [
+      "R-P1ITO"
+    ],
+    "rootId": "R-P1ITO",
+    "etymologyType": "native",
+    "wordFamilyId": "WF-P1ITO"
   },
   {
     "form": "пӀитӀо",
