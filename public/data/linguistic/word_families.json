@@ -9746,6 +9746,7 @@
       "L-KHUEGUNAGYN",
       "L-TSYGURYL",
       "L-GUUZKHER",
+      "L-SHCH1YGUR",
       "L-KHEKHYGUE-37557",
       "L-KHEKHYGUE-37688",
       "L-KHEKHYGUE-37811",
@@ -9766,7 +9767,7 @@
       "L-APAZHEV-G9-17"
     ],
     "productivity": {
-      "totalLexemes": 715,
+      "totalLexemes": 716,
       "corpusFrequency": 7692
     },
     "rootForm": "гу",
@@ -17512,11 +17513,12 @@
       "L-LHYKUEEN",
       "L-WIKT-KBD-35475",
       "L-LYSHCH1ENYGE",
+      "L-LYDEUEY",
       "L-APAZHEV-G8-19",
       "L-APAZHEV-G10-14"
     ],
     "productivity": {
-      "totalLexemes": 27,
+      "totalLexemes": 28,
       "corpusFrequency": 218
     },
     "conceptIds": [
@@ -30122,6 +30124,7 @@
       "L-PSHCHEDDZHYZHYSHKHE",
       "L-UAGESHKHEN",
       "L-SHKHYNYF1",
+      "L-SHCHKHEPS",
       "L-F1EZYSHKH",
       "L-KHEP1ETS1ESHKH",
       "L-KHESHKHYK1",
@@ -35367,7 +35370,6 @@
       "L-UNERYXHE-UNERYK1YU",
       "L-UNEBLYN",
       "L-UNESHHYB",
-      "L-GHUNEGHU",
       "L-UNESHCH1",
       "L-GHUNEGHUU",
       "L-DUNAIR",
@@ -35414,7 +35416,6 @@
       "L-KBD-03458",
       "L-KBD-03461",
       "L-ZYXEGHEZERYHYN",
-      "L-GHUNEGHUGHE",
       "L-UNEGUNESHCH",
       "L-ZIGHEBZEXEN",
       "L-EMYFEEMYSHXE",
@@ -58015,7 +58016,8 @@
     "morphemeIds": [],
     "lexemeIds": [
       "L-KBD-00936",
-      "L-KBD-00937"
+      "L-KBD-00937",
+      "L-TSEY_2"
     ],
     "notes": "zhy someone who works with smb. in supryaga ailesi (дзей).",
     "productivity": {
@@ -83879,6 +83881,8 @@
     ],
     "morphemeIds": [],
     "lexemeIds": [
+      "L-GHUNEGHU",
+      "L-GHUNEGHUGHE",
       "L-GHUNEGHURYPSHCH",
       "L-GHUNEGHU-ZHEREGHU",
       "L-WIKT-KBD-28818",
@@ -126818,8 +126822,11 @@
       "totalLexemes": 1,
       "corpusFrequency": 0
     },
-    "rootForm": "ДЖЫНЫПХЪЭ",
-    "rootId": null
+    "rootForm": "дж",
+    "rootId": "R-J",
+    "rootIds": [
+      "R-J"
+    ]
   },
   {
     "id": "WF-DZHYRYNDZHYXU",
@@ -161478,7 +161485,7 @@
   {
     "id": "WF-KHUDZH",
     "conceptIds": [
-      "KAZA"
+      "ACCIDENT"
     ],
     "morphemeIds": [],
     "notes": "karisik govde ailesi - batch 48",
@@ -161491,8 +161498,11 @@
       "totalLexemes": 1,
       "corpusFrequency": 0
     },
-    "rootForm": "ХЪУДЖЭ",
-    "rootId": null
+    "rootForm": "хъу",
+    "rootId": "R-XU_2",
+    "rootIds": [
+      "R-XU_2"
+    ]
   },
   {
     "id": "WF-KHUZHAGHASHCH",
@@ -167352,7 +167362,7 @@
   {
     "id": "WF-APSHCH",
     "conceptIds": [
-      "FATHER_IN_LAW"
+      "PARTICLE"
     ],
     "morphemeIds": [],
     "notes": "auto govde ailesi - formdan uretildi",
@@ -167366,7 +167376,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "апщ",
-    "rootId": null
+    "rootId": "R-APSHCH",
+    "rootIds": [
+      "R-APSHCH"
+    ]
   },
   {
     "id": "WF-ATAQ",
@@ -167603,7 +167616,7 @@
       "KNOCK"
     ],
     "morphemeIds": [],
-    "notes": "auto govde ailesi - formdan uretildi",
+    "notes": "Batı ADY yansıma kökü",
     "_source": "auto-batch-2026-safe",
     "lexemeIds": [
       "L-AUTO-00028"
@@ -167614,7 +167627,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "гъуаргу",
-    "rootId": null
+    "rootId": "R-GHUARGU",
+    "rootIds": [
+      "R-GHUARGU"
+    ]
   },
   {
     "id": "WF-GHUBDZH",
@@ -167700,8 +167716,11 @@
       "totalLexemes": 1,
       "corpusFrequency": 0
     },
-    "rootForm": "гъумтӀымыгъэ",
-    "rootId": null
+    "rootForm": "гъумэтӀым",
+    "rootId": "R-GHUMETYM",
+    "rootIds": [
+      "R-GHUMETYM"
+    ]
   },
   {
     "id": "WF-GHUMYGHU",
@@ -167719,8 +167738,11 @@
       "totalLexemes": 1,
       "corpusFrequency": 0
     },
-    "rootForm": "гъумыгъугъэ",
-    "rootId": null
+    "rootForm": "гъумыгъу",
+    "rootId": "R-GHUMYGHU",
+    "rootIds": [
+      "R-GHUMYGHU"
+    ]
   },
   {
     "id": "WF-GHUNDZH",
@@ -167774,10 +167796,10 @@
   {
     "id": "WF-GHUPCH",
     "conceptIds": [
-      "WINDOW"
+      "TOOL"
     ],
     "morphemeIds": [],
-    "notes": "auto govde ailesi - formdan uretildi",
+    "notes": "Batı ADY orak kökü",
     "_source": "auto-batch-2026-safe",
     "lexemeIds": [
       "L-AUTO-00041"
@@ -167788,7 +167810,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "гъупчъ",
-    "rootId": null
+    "rootId": "R-GHUPCH",
+    "rootIds": [
+      "R-GHUPCH"
+    ]
   },
   {
     "id": "WF-GHEHEBE",
@@ -169095,6 +169120,7 @@
       "L-WIKT-KBD-30496",
       "L-WIKT-KBD-30862",
       "L-LESHCHYN",
+      "L-PALEN",
       "L-P1ELE"
     ],
     "conceptIds": [
@@ -170392,10 +170418,11 @@
     "_source": "roots.json",
     "lexemeIds": [
       "L-ZY-UT",
+      "L-ZEPE1UT",
       "L-KHEKHYGUE-37858"
     ],
     "productivity": {
-      "totalLexemes": 2,
+      "totalLexemes": 3,
       "corpusFrequency": 32
     },
     "rootForm": "зыӀут",
@@ -184797,10 +184824,11 @@
     "morphemeIds": [],
     "notes": "цысс = tıs, ş-ş (yansıma ses)",
     "lexemeIds": [
+      "L-TSYS",
       "L-TSYSS"
     ],
     "productivity": {
-      "totalLexemes": 1,
+      "totalLexemes": 2,
       "corpusFrequency": 0
     },
     "rootForm": "цысс",
@@ -185563,5 +185591,93 @@
     },
     "rootForm": "зыз",
     "rootId": "R-ZYZ"
+  },
+  {
+    "id": "WF-SHTAMYLE",
+    "_source": "temkinli_ady8_2026-12-04",
+    "rootId": "R-SHTAMYLE",
+    "rootIds": [
+      "R-SHTAMYLE"
+    ],
+    "rootForm": "штамылэ",
+    "conceptIds": [
+      "FIRE"
+    ],
+    "morphemeIds": [],
+    "notes": "Batı ADY kav kökü",
+    "lexemeIds": [
+      "L-SHTAMYLE"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "WF-LYKU",
+    "_source": "temkinli_ady8_2026-12-04",
+    "rootId": "R-LYKU",
+    "rootIds": [
+      "R-LYKU"
+    ],
+    "rootForm": "лыкъу",
+    "conceptIds": [
+      "HOOK"
+    ],
+    "morphemeIds": [],
+    "notes": "Batı ADY kanca/çengel kökü",
+    "lexemeIds": [
+      "L-LYKU"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "WF-KURPEN",
+    "_source": "temkinli_ady7_2026-12-04",
+    "rootId": "R-KURPEN",
+    "rootIds": [
+      "R-KURPEN"
+    ],
+    "rootForm": "къурпэн",
+    "conceptIds": [
+      "SEASON"
+    ],
+    "morphemeIds": [],
+    "notes": "KBD nadir zaman/iklim terimi (Şerdjes Aliy)",
+    "lexemeIds": [
+      "L-KURPEN"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "WF-KURPEN-ADY",
+    "_source": "temkinli_ady7_2026-12-04",
+    "rootId": "R-KURPEN-ADY",
+    "rootIds": [
+      "R-KURPEN-ADY"
+    ],
+    "rootForm": "къурпэн",
+    "conceptIds": [
+      "EARTH"
+    ],
+    "morphemeIds": [],
+    "notes": "Batı ADY kuru toprak kesek kökü",
+    "lexemeIds": [
+      "L-KURPEN-ADY"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    }
   }
 ]

@@ -20,7 +20,7 @@
       "kabardian": "гу"
     },
     "productivity": {
-      "lemmaCount": 1235,
+      "lemmaCount": 1236,
       "corpusFrequency": 22422,
       "compoundCount": 22,
       "adyFreq": 5995,
@@ -1246,6 +1246,7 @@
         "L-DAMEGU",
         "L-KHUEGUNAGYN",
         "L-TSYGURYL",
+        "L-SHCH1YGUR",
         "L-KHEKHYGUE-37557",
         "L-KHEKHYGUE-37688",
         "L-KHEKHYGUE-37811",
@@ -2484,6 +2485,7 @@
       "L-DAMEGU",
       "L-KHUEGUNAGYN",
       "L-TSYGURYL",
+      "L-SHCH1YGUR",
       "L-KHEKHYGUE-37557",
       "L-KHEKHYGUE-37688",
       "L-KHEKHYGUE-37811",
@@ -7930,7 +7932,7 @@
       "kabardian": "лъэ"
     },
     "productivity": {
-      "lemmaCount": 1026,
+      "lemmaCount": 1027,
       "compoundCount": 5,
       "corpusFrequency": 15949,
       "adyFreq": 4531,
@@ -8937,6 +8939,7 @@
         "L-LEK1AMP1E",
         "L-LERYKHU",
         "L-LESHCH1YKHE",
+        "L-PALEN",
         "L-NEKHULESHCH",
         "L-P1ELE",
         "L-PELESHCH1YN",
@@ -10313,6 +10316,7 @@
       "L-LEK1AMP1E",
       "L-LERYKHU",
       "L-LESHCH1YKHE",
+      "L-PALEN",
       "L-NEKHULESHCH",
       "L-P1ELE",
       "L-PELESHCH1YN",
@@ -11427,7 +11431,7 @@
       "kabardian": "унэ"
     },
     "productivity": {
-      "lemmaCount": 112,
+      "lemmaCount": 111,
       "corpusFrequency": 1501,
       "compoundCount": 16,
       "adyFreq": 1548,
@@ -11456,7 +11460,6 @@
         "L-UNEDZHEN",
         "L-UNEBLYN",
         "L-UNESHHYB",
-        "L-GHUNEGHU",
         "L-UNESHCH1",
         "L-GHUNEGHUU",
         "L-DUNAIR",
@@ -11590,7 +11593,6 @@
       "L-UNEDZHEN",
       "L-UNEBLYN",
       "L-UNESHHYB",
-      "L-GHUNEGHU",
       "L-UNESHCH1",
       "L-GHUNEGHUU",
       "L-DUNAIR",
@@ -34981,7 +34983,7 @@
     "primaryMeaning": "kan (лъы) — DİKKAT: лы = et ayrı kök",
     "productivity": {
       "corpusFrequency": 65,
-      "lemmaCount": 13
+      "lemmaCount": 14
     },
     "wordFamily": {
       "id": "WF-LY",
@@ -34998,6 +35000,7 @@
         "L-LHYZYGHEKHU",
         "L-WIKT-KBD-35475",
         "L-LYSHCH1ENYGE",
+        "L-LYDEUEY",
         "L-APAZHEV-G10-14"
       ]
     },
@@ -35014,6 +35017,7 @@
       "L-LHYZYGHEKHU",
       "L-WIKT-KBD-35475",
       "L-LYSHCH1ENYGE",
+      "L-LYDEUEY",
       "L-APAZHEV-G10-14"
     ]
   },
@@ -51049,7 +51053,7 @@
       "0": "l",
       "1": "o",
       "2": "w",
-      "lemmaCount": 2,
+      "lemmaCount": 3,
       "corpusFrequency": 32
     },
     "notes": "Faz 15B",
@@ -51058,6 +51062,7 @@
     "created": "2026-11-03T21:24:27.393849",
     "lexemeIds": [
       "L-ZY-UT",
+      "L-ZEPE1UT",
       "L-KHEKHYGUE-37858"
     ]
   },
@@ -68475,6 +68480,7 @@
       "L-KBD-04982",
       "L-UDZHE-USHCHE",
       "L-DZHYLYN",
+      "L-DZHYNYPKHE",
       "L-EMYDZHA",
       "L-F-EDZHEN",
       "L-EDZHESHCH",
@@ -68551,9 +68557,9 @@
       "L-APAZHEV-P4-043"
     ],
     "productivity": {
-      "lexemeCount": 113,
+      "lexemeCount": 114,
       "conceptCount": 91,
-      "lemmaCount": 113,
+      "lemmaCount": 114,
       "corpusFrequency": 318
     },
     "_source": "lexemes-sync-2026",
@@ -68599,6 +68605,7 @@
         "L-KBD-04982",
         "L-UDZHE-USHCHE",
         "L-DZHYLYN",
+        "L-DZHYNYPKHE",
         "L-EMYDZHA",
         "L-F-EDZHEN",
         "L-EDZHESHCH",
@@ -89516,12 +89523,13 @@
     ],
     "lexemeIds": [
       "L-KBD-00936",
-      "L-KBD-00937"
+      "L-KBD-00937",
+      "L-TSEY_2"
     ],
     "productivity": {
-      "lexemeCount": 2,
+      "lexemeCount": 3,
       "conceptCount": 1,
-      "lemmaCount": 2,
+      "lemmaCount": 3,
       "corpusFrequency": 0
     },
     "_source": "lexemes-sync-2026",
@@ -89529,7 +89537,8 @@
       "id": "WF-DZYEY",
       "lexemeIds": [
         "L-KBD-00936",
-        "L-KBD-00937"
+        "L-KBD-00937",
+        "L-TSEY_2"
       ]
     }
   },
@@ -92535,7 +92544,6 @@
     "lexemeIds": [
       "L-NEBZHYTS",
       "L-TSY",
-      "L-TSEY",
       "L-C1E",
       "L-BZHEXUTS",
       "L-BZHETS",
@@ -92594,9 +92602,9 @@
       "L-APAZHEV-G13-09"
     ],
     "productivity": {
-      "lexemeCount": 59,
+      "lexemeCount": 58,
       "conceptCount": 44,
-      "lemmaCount": 59,
+      "lemmaCount": 58,
       "corpusFrequency": 7890
     },
     "_source": "lexemes-sync-2026",
@@ -92605,7 +92613,6 @@
       "lexemeIds": [
         "L-NEBZHYTS",
         "L-TSY",
-        "L-TSEY",
         "L-C1E",
         "L-BZHEXUTS",
         "L-BZHETS",
@@ -95438,6 +95445,7 @@
       "NEIGHBORS_AROUND"
     ],
     "lexemeIds": [
+      "L-GHUNEGHU",
       "L-NEGHUNE",
       "L-KBD-00653",
       "L-KBD-00654",
@@ -95460,15 +95468,16 @@
       "L-KHEKHYGUE-37779"
     ],
     "productivity": {
-      "lexemeCount": 20,
+      "lexemeCount": 21,
       "conceptCount": 18,
-      "lemmaCount": 20,
+      "lemmaCount": 21,
       "corpusFrequency": 12
     },
     "_source": "lexemes-sync-2026",
     "wordFamily": {
       "id": "WF-GHUN",
       "lexemeIds": [
+        "L-GHUNEGHU",
         "L-NEGHUNE",
         "L-KBD-00653",
         "L-KBD-00654",
@@ -102170,12 +102179,13 @@
       "L-GHUMET-YMEREY",
       "L-GHUMET-YME",
       "L-GHUMET-YMENYGHE",
+      "L-AUTO-00036",
       "L-WIKT-KBD-28946"
     ],
     "productivity": {
-      "lexemeCount": 5,
+      "lexemeCount": 6,
       "conceptCount": 3,
-      "lemmaCount": 5,
+      "lemmaCount": 6,
       "corpusFrequency": 14
     },
     "_source": "lexemes-sync-2026",
@@ -102186,6 +102196,7 @@
         "L-GHUMET-YMEREY",
         "L-GHUMET-YME",
         "L-GHUMET-YMENYGHE",
+        "L-AUTO-00036",
         "L-WIKT-KBD-28946"
       ]
     }
@@ -103894,13 +103905,14 @@
       "L-WIKT-KBD-37269",
       "L-MYSHKHUPS",
       "L-PSE1UKHU",
+      "L-SHCHKHEPS",
       "L-PSETENE",
       "L-LERYPSYLE"
     ],
     "productivity": {
-      "lexemeCount": 114,
+      "lexemeCount": 115,
       "conceptCount": 90,
-      "lemmaCount": 114,
+      "lemmaCount": 115,
       "corpusFrequency": 1236
     },
     "_source": "lexemes-sync-2026",
@@ -104019,6 +104031,7 @@
         "L-WIKT-KBD-37269",
         "L-MYSHKHUPS",
         "L-PSE1UKHU",
+        "L-SHCHKHEPS",
         "L-PSETENE",
         "L-LERYPSYLE"
       ]
@@ -155172,7 +155185,7 @@
       "kabardian": "хъу"
     },
     "productivity": {
-      "lemmaCount": 71,
+      "lemmaCount": 72,
       "corpusFrequency": 142,
       "compoundCount": 0
     },
@@ -155190,6 +155203,7 @@
         "L-KBD-04795",
         "L-KHU-BZYGHE",
         "L-KHUBZXUESHCH1",
+        "L-KHUDZHE",
         "L-KHUP1E",
         "L-PEKHU",
         "L-KEYZERYSHCHYKHUAR",
@@ -155264,6 +155278,7 @@
       "L-KBD-04795",
       "L-KHU-BZYGHE",
       "L-KHUBZXUESHCH1",
+      "L-KHUDZHE",
       "L-KHUP1E",
       "L-PEKHU",
       "L-KEYZERYSHCHYKHUAR",
@@ -159974,20 +159989,24 @@
     "id": "R-TSEY_2",
     "form": "цей",
     "ipa": "",
-    "primaryMeaning": "цей (legacy kök havuzundan terfi)",
-    "secondaryMeanings": [],
+    "primaryMeaning": "kaba dokuma yün kumaş (şayak); çerkeska",
+    "secondaryMeanings": [
+      "домотканое сукно",
+      "черкеска"
+    ],
     "semanticDomains": [],
     "dialectVariants": {
       "adyghe": "цей",
       "kabardian": "цей"
     },
     "productivity": {
-      "lemmaCount": 10,
+      "lemmaCount": 11,
       "corpusFrequency": 0,
       "compoundCount": 0
     },
-    "notes": "legacyRootForms havuzundan otomatik terfi (5 kelime kaydı).",
+    "notes": "KBD Wiktionary [ц] (цы = yün) + -ей; Apaşev 2008. L-TSEY ve 10 türev birleştirildi.",
     "lexemeIds": [
+      "L-TSEY",
       "L-KBD-04980",
       "L-KBD-05612",
       "L-TSEISHCHE",
@@ -185073,14 +185092,16 @@
     "wordFamily": {
       "id": "WF-TSYSS",
       "lexemeIds": [
+        "L-TSYS",
         "L-TSYSS"
       ]
     },
     "lexemeIds": [
+      "L-TSYS",
       "L-TSYSS"
     ],
     "productivity": {
-      "lemmaCount": 1,
+      "lemmaCount": 2,
       "corpusFrequency": 0
     }
   },
@@ -187021,5 +187042,267 @@
       "lemmaCount": 1,
       "corpusFrequency": 0
     }
+  },
+  {
+    "id": "R-GHUPCH",
+    "form": "гъупчъ",
+    "ipa": "/ʁʷəptʂ/",
+    "primaryMeaning": "orak",
+    "secondaryMeanings": [
+      "серп",
+      "sickle",
+      "منجل"
+    ],
+    "semanticDomains": [
+      "tools",
+      "agriculture"
+    ],
+    "dialectVariants": {
+      "ady": "гъупчъ",
+      "kbd": "гъубжэ"
+    },
+    "wordFamily": {
+      "id": "WF-GHUPCH",
+      "lexemeIds": [
+        "L-AUTO-00041"
+      ]
+    },
+    "lexemeIds": [
+      "L-AUTO-00041"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    },
+    "notes": "Batı ADY temel alet kökü (0.AIG, 2.Ara, 7.Tharkaho, 30.3Vol, 33.1960); KBD eşdeğeri гъубжэ.",
+    "_source": "temkinli_ady8_2026-12-04"
+  },
+  {
+    "id": "R-GHUARGU",
+    "form": "гъуаргу",
+    "ipa": "/ʁʷaːrɡʷ/",
+    "primaryMeaning": "tak tak, kapı vuruşu, gümbürtü (yansıma)",
+    "secondaryMeanings": [
+      "стук, шум",
+      "knock-knock"
+    ],
+    "semanticDomains": [
+      "sound"
+    ],
+    "dialectVariants": {
+      "ady": "гъуаргу"
+    },
+    "wordFamily": {
+      "id": "WF-GHUARGU",
+      "lexemeIds": [
+        "L-AUTO-00028"
+      ]
+    },
+    "lexemeIds": [
+      "L-AUTO-00028"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    },
+    "notes": "Batı ADY ses yansıması ünlemi (0.AIG, 2.Ara, 33.1960).",
+    "_source": "temkinli_ady8_2026-12-04"
+  },
+  {
+    "id": "R-SHTAMYLE",
+    "form": "штамылэ",
+    "ipa": "/ʃtaːməla/",
+    "primaryMeaning": "kav (çakmak taşıyla ateş yakmak için)",
+    "secondaryMeanings": [
+      "трут",
+      "tinder",
+      "صوفان"
+    ],
+    "semanticDomains": [
+      "fire",
+      "material"
+    ],
+    "dialectVariants": {
+      "ady": "штамылэ"
+    },
+    "wordFamily": {
+      "id": "WF-SHTAMYLE",
+      "lexemeIds": [
+        "L-SHTAMYLE"
+      ]
+    },
+    "lexemeIds": [
+      "L-SHTAMYLE"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    },
+    "notes": "Batı ADY temel isim kökü (2.Ara, 30.3Vol: трут).",
+    "_source": "temkinli_ady8_2026-12-04"
+  },
+  {
+    "id": "R-LYKU",
+    "form": "лыкъу",
+    "ipa": "/ləqʷ/",
+    "primaryMeaning": "kanca, çengel; kancalı sırık, gönder",
+    "secondaryMeanings": [
+      "крюк",
+      "багор",
+      "hook"
+    ],
+    "semanticDomains": [
+      "tools"
+    ],
+    "dialectVariants": {
+      "ady": "лыкъу",
+      "kbd": "енцӀ / лыкъу"
+    },
+    "wordFamily": {
+      "id": "WF-LYKU",
+      "lexemeIds": [
+        "L-LYKU"
+      ]
+    },
+    "lexemeIds": [
+      "L-LYKU"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    },
+    "notes": "Batı ADY temel alet kökü (0.AIG, 2.Ara, 7.Tharkaho, 8.Huvaj, 30.3Vol, 33.1960; 6.Sherdjes'te de geçer).",
+    "_source": "temkinli_ady8_2026-12-04"
+  },
+  {
+    "id": "R-APSHCH",
+    "form": "апщ",
+    "ipa": "/aːpɕ/",
+    "primaryMeaning": "saygı ve iyi dilek hitap parçacığı (апщ / KBD апщий)",
+    "secondaryMeanings": [
+      "вежливое обращение",
+      "частица пожелания"
+    ],
+    "semanticDomains": [
+      "culture",
+      "speech"
+    ],
+    "dialectVariants": {
+      "ady": "апщ / апщи",
+      "kbd": "апщий"
+    },
+    "wordFamily": {
+      "id": "WF-APSHCH",
+      "lexemeIds": [
+        "L-AUTO-00014"
+      ]
+    },
+    "lexemeIds": [
+      "L-AUTO-00014"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    },
+    "notes": "Batı ADY 0.AIG, 33.1960 ve Nart/Xabze korpusu (Бэхъу апщ!, Гъогу мафэ уежь апщ!); KBD eşdeğeri апщий.",
+    "_source": "temkinli_ady7_2026-12-04"
+  },
+  {
+    "id": "R-GHUMYGHU",
+    "form": "гъумыгъу",
+    "ipa": "/ʁʷəməʁʷ/",
+    "primaryMeaning": "homurdanmak, mırıldanmak",
+    "secondaryMeanings": [
+      "бурчать, ворчать",
+      "grumble, mutter"
+    ],
+    "semanticDomains": [
+      "speech",
+      "sound"
+    ],
+    "dialectVariants": {
+      "ady": "гъумыгъу(н)",
+      "kbd": "гъумэтӀымэн / хъущӀэн (anlamdaş)"
+    },
+    "wordFamily": {
+      "id": "WF-GHUMYGHU",
+      "lexemeIds": [
+        "L-AUTO-00037"
+      ]
+    },
+    "lexemeIds": [
+      "L-AUTO-00037"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    },
+    "notes": "Batı ADY ses yansıması fiil kökü (0.AIG, 33.1960: мэгъумыгъу / гъумыгъугъэ). KBD anlamdaşları гъумэтӀымэн, хъущӀэн.",
+    "_source": "temkinli_ady7_2026-12-04"
+  },
+  {
+    "id": "R-KURPEN",
+    "form": "къурпэн",
+    "ipa": "/qʷərpən/",
+    "primaryMeaning": "kışın en şiddetli soğuğu veya yazın en kızgın sıcağı (erbain/zemheri, «шылэ»)",
+    "secondaryMeanings": [
+      "периоды самой сильной стужи зимой и летнего зноя",
+      "aşırı sıcak-soğuk"
+    ],
+    "semanticDomains": [
+      "time",
+      "weather"
+    ],
+    "dialectVariants": {
+      "kbd": "къурпэн"
+    },
+    "wordFamily": {
+      "id": "WF-KURPEN",
+      "lexemeIds": [
+        "L-KURPEN"
+      ]
+    },
+    "lexemeIds": [
+      "L-KURPEN"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    },
+    "notes": "Şerdjes Aliy (6.Sherdjes) ve Abaze İbrahim Alhas nadir/kaybolmakta olan KBD söz varlığı kaydı.",
+    "_source": "temkinli_ady7_2026-12-04"
+  },
+  {
+    "id": "R-KURPEN-ADY",
+    "form": "къурпэн",
+    "ipa": "/qʷərpan/",
+    "primaryMeaning": "kuru toprak kesek, toprak topağı (Batı ADY)",
+    "secondaryMeanings": [
+      "сухой ком земли",
+      "dry clod of earth"
+    ],
+    "semanticDomains": [
+      "nature",
+      "earth"
+    ],
+    "dialectVariants": {
+      "ady": "къурпэн",
+      "kbd": "хьэупӀэ / ӀэшкӀэ (anlamdaş)"
+    },
+    "wordFamily": {
+      "id": "WF-KURPEN-ADY",
+      "lexemeIds": [
+        "L-KURPEN-ADY"
+      ]
+    },
+    "lexemeIds": [
+      "L-KURPEN-ADY"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    },
+    "notes": "Batı ADY 0.AIG ve 30.ThreeVolumes kaydı; Şerdjes Aliy KBD къурпэн (L-KURPEN) maddesinden ayrıdır.",
+    "_source": "temkinli_ady7_2026-12-04"
   }
 ]

@@ -16078,12 +16078,12 @@
       "tr": "Çerkeska (geleneksel Çerkes kaftanı)",
       "en": "Cherkesska (traditional Circassian coat)",
       "ru": "черкеска",
-      "ar": "صاحب، رفيق / قرين / اسم أحد فروع قبيلة الأبزاخ"
+      "ar": "المعطف الخارجي في الزي الشركسي"
     },
     "ipa": "/tsǝ/",
     "ipaSource": "root-derived",
     "root": "цы",
-    "etymologyType": "loanword",
+    "etymologyType": "native",
     "dialect": "ADY",
     "meaning": "Çerkeska (geleneksel Çerkes kaftanı)",
     "rootId": "R-TSY",
@@ -16095,13 +16095,13 @@
         "tr": "Çerkeska (geleneksel Çerkes kaftanı)",
         "en": "Cherkesska (traditional Circassian coat)",
         "ru": "черкеска",
-        "ar": "صاحب، رفيق / قرين / اسم أحد فروع قبيلة الأبزاخ"
+        "ar": "المعطف الخارجي في الزي الشركسي"
       }
     ],
     "tr": "Çerkeska (geleneksel Çerkes kaftanı)",
     "en": "Cherkesska (traditional Circassian coat)",
     "ru": "черкеска",
-    "ar": "صاحب، رفيق / قرين / اسم أحد فروع قبيلة الأبزاخ"
+    "ar": "المعطف الخارجي في الزي الشركسي"
   },
   {
     "id": "L-TSYZE",
@@ -16556,55 +16556,73 @@
       "adyghe": "цые",
       "kabardian": "цей"
     },
-    "notes": "C-11.2.1: cerkeska. 3 sozluk.",
+    "notes": "C-11.2.1: cerkeska / homespun cloth. KBD Wiktionary ([ц] + -ей), Apasev 2008, Kesoko (Bisho B.Ch.).",
     "partOfSpeech": "noun",
     "corpusFrequency": 35,
     "ipa": "/tse:j/",
     "examples": [
       "Дыщэ цей хуэпщI щхьэкIэ, пэ хуэпщIын",
-      "Куэдым къафӀощӀ Бекович- Черкасскэри зы къэрап гуэрым и лӀыкӀуэу, сыту жыпӀэмэ абы щыгъ адыгэ цейр.. Петербург куэдрэ щамылъагъу фащэт."
+      "Куэдым къафӀощӀ Бекович-Черкасскэри зы къэрал гуэрым и лӀыкӀуэу, сыту жыпӀэмэ абы щыгъ адыгэ цейр.. Петербург куэдрэ щамылъагъу фащэт. (Шортэн Аскэрбий)",
+      "Цей зэӀущэн; Цей кӀыхь егъэдын.",
+      "Цей гъэжэн (ткать сукно); Цей хъуэн (декатировать домотканое сукно).",
+      "{И} цеикӀэм къыдеджэрэзэкӀын (прислуживаться перед кем-л. кому-л. — yaltaklanmak).",
+      "Ӏэпкълъэпкъ гъэдахэт а щыгъыныр, И цеймкӀэ лъэпкъыр хэтми къащӀэрт. (КӀыщокъуэ Алим, «Дамыгъэ», 238)"
     ],
     "isLemma": true,
     "translations": {
-      "tr": "Çerkeska",
-      "en": "homespun cloth, broadcloth, Circassian coat",
-      "ru": "домотканое сукно, черкеска",
-      "ar": "المعطف الخارجي في الزي الشركسي"
+      "tr": "kaba dokuma yün kumaş (şayak); çerkeska",
+      "en": "homespun woolen cloth, broadcloth; Circassian coat (cherkesska)",
+      "ru": "домотканое сукно; черкеска",
+      "ar": "الجوخ المنسوج يدوياً؛ المعطف الخارجي في الزي الشركسي"
     },
     "rootIds": [
-      "R-TS",
-      "R-TSEY_2"
+      "R-TSEY_2",
+      "R-TSY"
     ],
     "wordFamilyId": "WF-TSEY",
     "derivation": {
       "rootIds": [
-        "R-TS",
-        "R-TSEY_2"
+        "R-TSEY_2",
+        "R-TSY"
       ],
-      "morphemeIds": [],
-      "rule": "root"
+      "morphemeIds": [
+        "-ей"
+      ],
+      "rule": "root",
+      "components": [
+        "ц/цы",
+        "-ей"
+      ]
     },
     "dictionaryEvidence": [
       "sukunov-1998"
     ],
-    "etymologyType": "loanword",
+    "etymologyType": "native",
     "rootForm": "цей",
     "dialect": "KBD",
-    "meaning": "Çerkeska",
+    "meaning": "kaba dokuma yün kumaş (şayak); çerkeska",
     "frequency": 35,
-    "rootId": "R-TS",
+    "rootId": "R-TSEY_2",
     "concept": "CHERKESKA",
     "conceptId": "CHERKESKA",
     "pos": "noun",
     "senses": [
       {
-        "tr": "Çerkeska",
+        "tr": "kaba dokuma yün kumaş, şayak",
+        "en": "homespun woolen cloth, broadcloth",
+        "ru": "домотканое сукно",
+        "ar": "الجوخ المنسوج يدوياً؛ القماش الصوفي الخشن"
+      },
+      {
+        "tr": "çerkeska (geleneksel Çerkes kaftanı)",
+        "en": "Circassian coat (cherkesska)",
+        "ru": "черкеска",
         "ar": "المعطف الخارجي في الزي الشركسي"
       }
     ],
     "literalMeaningSource": "translations.tr (yuksek)",
     "examplesSource": "1.Ady-Ady_AP.json (◊)",
-    "root": "ц",
+    "root": "цей",
     "legacyIds": [
       "CEFR-ELSANATLARI-ЦЕЙ"
     ],
@@ -16621,10 +16639,10 @@
       }
     ],
     "literalMeaningAdy": "Адыгэм зэӀуащэу щыта щэкӀ пхъашэ лӀэужьыгъуэ (цей, бащлыкъ с. ху. къыхащӀыкӀ).; Адыгэ фащэм щыщу щӀыӀутелъ щыгъыныгъуэ (къэпталым нэхърэ нэхъ кӀыхьщ, и бгъэм хьэзырхэр тедащ, и бгыр хуэӀузэу идыкӀащ).",
-    "tr": "Çerkeska",
-    "en": "homespun cloth, broadcloth, Circassian coat",
-    "ru": "домотканое сукно, черкеска",
-    "ar": "المعطف الخارجي في الزي الشركسي",
+    "tr": "kaba dokuma yün kumaş (şayak); çerkeska",
+    "en": "homespun woolen cloth, broadcloth; Circassian coat (cherkesska)",
+    "ru": "домотканое сукно; черкеска",
+    "ar": "الجوخ المنسوج يدوياً؛ المعطف الخارجي في الزي الشركسي",
     "ady": "цые"
   },
   {
@@ -41872,14 +41890,15 @@
     "partOfSpeech": "noun",
     "corpusFrequency": 275,
     "rootIds": [
-      "R-UNE",
       "R-GHUN"
     ],
-    "wordFamilyId": "WF-WNA",
+    "wordFamilyId": "WF-GHUN",
     "derivation": {
       "rule": "root",
       "components": [
-        "унэ"
+        "гъун",
+        "-э",
+        "-гъу"
       ]
     },
     "examples": [
@@ -41896,19 +41915,19 @@
     ],
     "isLemma": true,
     "translations": {
-      "tr": "komşu",
-      "en": "neighbour",
-      "ru": "сосед, соседка",
-      "ar": "الجار، المجاور، قريب"
+      "tr": "yakın (mesafe); komşu",
+      "en": "near, close; neighbour",
+      "ru": "близкий; сосед, соседка",
+      "ar": "قريب، مجاور؛ الجار"
     },
     "dictionaryEvidence": [
       "sukunov-1998"
     ],
-    "root": "унэг",
+    "root": "гъун",
     "etymologyType": "native",
     "status": "VERIFIED",
     "meaning": "Ппэмыжыжьэу щыс, щыпсэу.; Мыжыжьэ, благъэ.",
-    "rootId": "R-UNE",
+    "rootId": "R-GHUN",
     "dialect": "COMMON",
     "dialectVariants": {
       "adyghe": "гъунэгъу",
@@ -41919,16 +41938,22 @@
     "pos": "noun",
     "senses": [
       {
+        "tr": "yakın (mesafe); и гъунэгъу = aşağı yukarı, yaklaşık",
+        "en": "near, close, adjacent",
+        "ru": "близкий; около",
+        "ar": "قريب، مجاور"
+      },
+      {
         "tr": "komşu",
         "en": "neighbour",
         "ru": "сосед, соседка",
-        "ar": "الجار، المجاور، قريب"
+        "ar": "الجار، المجاور"
       }
     ],
-    "tr": "komşu",
-    "en": "neighbour",
-    "ru": "сосед, соседка",
-    "ar": "الجار، المجاور، قريب",
+    "tr": "yakın (mesafe); komşu",
+    "en": "near, close; neighbour",
+    "ru": "близкий; сосед, соседка",
+    "ar": "قريب، مجاور؛ الجار",
     "explanations": [
       {
         "n": 1,
@@ -61894,7 +61919,7 @@
     },
     "isLemma": true,
     "translations": {
-      "tr": "sefkatli",
+      "tr": "şefkatli, merhametli, yüreği acıyan",
       "en": "compassionate, merciful, sympathetic",
       "ru": "жалостливый, сострадательный",
       "ar": "رحيم، شفوق، عطوف"
@@ -61904,7 +61929,9 @@
     "rootForm": "гу",
     "audioUrl": "https://upload.wikimedia.org/wikipedia/commons/2/20/%D0%93%D1%83316%D0%B3%D1%83%D0%BC%D1%8B%D0%B3%D1%8A%D1%83%D1%8D.ogg",
     "examples": [
-      "*Нанэ гумыгъуэ."
+      "*Нанэ гумыгъуэ.",
+      "Нанэ гумыгъуэ. (Apaşev 2008)",
+      "Псом я тхьэмыщкӀагъэм, я гузэвэгъуэм щхьэкӀи зи гур уз; гу щабэ. (Apaşev 2008)"
     ],
     "root": "гу",
     "etymologyType": "native",
@@ -61922,7 +61949,7 @@
     "pos": "adj",
     "senses": [
       {
-        "tr": "sefkatli",
+        "tr": "şefkatli, merhametli, yüreği acıyan",
         "en": "compassionate, merciful, sympathetic",
         "ru": "жалостливый, сострадательный",
         "ar": "رحيم، شفوق، عطوف"
@@ -61931,7 +61958,7 @@
     "posConflict": "pos-noun-fallback+pos2-adj",
     "posConflictRule": "pos-noun-fallback+pos2-adj",
     "posConflictConfidence": "high",
-    "tr": "sefkatli",
+    "tr": "şefkatli, merhametli, yüreği acıyan",
     "en": "compassionate, merciful, sympathetic",
     "ru": "жалостливый, сострадательный",
     "ar": "رحيم، شفوق، عطوف",
@@ -62037,9 +62064,9 @@
     },
     "isLemma": true,
     "translations": {
-      "tr": "kalin ip",
-      "en": "frivolous, thoughtless, unthinking, careless, flippant",
-      "ru": "легкомысленный",
+      "tr": "hafifmeşrep, düşüncesiz, hoppa; ince bağlama ipi (çuval/ayakkabı bağı)",
+      "en": "frivolous, thoughtless, careless; tie cord, lace (for sack/shoe)",
+      "ru": "легкомысленный; шнурок для перевязки чего-л.",
       "ar": "فارغ الرأس، خفيف العقل/ شريط (حذاء مثلاً)"
     },
     "subConceptId": "HEAD_ROPE",
@@ -62065,18 +62092,24 @@
     "pos": "adj",
     "senses": [
       {
-        "tr": "kalin ip",
+        "tr": "hafifmeşrep, düşüncesiz, hoppa",
         "en": "frivolous, thoughtless, unthinking, careless, flippant",
         "ru": "легкомысленный",
-        "ar": "فارغ الرأس، خفيف العقل/ شريط (حذاء مثلاً)"
+        "ar": "فارغ الرأس، خفيف العقل"
+      },
+      {
+        "tr": "ince bağlama ipi, sicim (çuval/ayakkabı bağı vb.)",
+        "en": "lace, cord for tying sth",
+        "ru": "шнурок для перевязки чего-л.",
+        "ar": "شريط (حذاء مثلاً)"
       }
     ],
     "posConflict": "fallback-noun",
     "posConflictRule": "fallback-noun",
     "posConflictConfidence": "high",
-    "tr": "kalin ip",
-    "en": "frivolous, thoughtless, unthinking, careless, flippant",
-    "ru": "легкомысленный",
+    "tr": "hafifmeşrep, düşüncesiz, hoppa; ince bağlama ipi (çuval/ayakkabı bağı)",
+    "en": "frivolous, thoughtless, careless; tie cord, lace (for sack/shoe)",
+    "ru": "легкомысленный; шнурок для перевязки чего-л.",
     "ar": "فارغ الرأس، خفيف العقل/ شريط (حذاء مثلاً)",
     "ady": "шъхьапс",
     "explanations": [
@@ -67921,7 +67954,7 @@
   {
     "id": "L-KEARU",
     "form": "къару",
-    "literalMeaning": "сила, мощь",
+    "literalMeaning": "Лъэщагъ, бланагъэ.",
     "partOfSpeech": "noun",
     "corpusFrequency": 383,
     "dialectVariants": {
@@ -67958,7 +67991,7 @@
     "taxonomyFamily": "Düşünce & Soyut",
     "root": "къал",
     "etymologyType": "native",
-    "meaning": "derman",
+    "meaning": "Лъэщагъ, бланагъэ.",
     "rootId": "R-KA",
     "dialect": "COMMON",
     "legacyIds": [
@@ -67986,7 +68019,14 @@
     "en": "strength, power, force (physical), forces, army",
     "ru": "сила, мощь",
     "ar": "جهد",
-    "ady": "къарыу"
+    "ady": "къарыу",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Лъэщагъ, бланагъэ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-DED",
@@ -68055,7 +68095,7 @@
   {
     "id": "L-SHCHYTKHU",
     "form": "щытхъу",
-    "literalMeaning": "хвала, слава Дауш",
+    "literalMeaning": "Зыгуэрым лъапӀагъ ин иӀэу къэлъытэныгъэ. и цӀэ фӀыкӀэ иӀуэныгъэ.",
     "partOfSpeech": "noun",
     "corpusFrequency": 378,
     "dialectVariants": {
@@ -68087,7 +68127,7 @@
     "root": "щы",
     "wordFamilyId": "WF-SHCH",
     "etymologyType": "native",
-    "meaning": "övgü",
+    "meaning": "Зыгуэрым лъапӀагъ ин иӀэу къэлъытэныгъэ. и цӀэ фӀыкӀэ иӀуэныгъэ.",
     "rootId": "R-SHCH",
     "dialect": "COMMON",
     "legacyIds": [
@@ -68107,7 +68147,14 @@
     "tr": "övgü",
     "en": "praise, commendation, kudos",
     "ru": "хвала, слава Дауш",
-    "ar": "مديح، ثناء"
+    "ar": "مديح، ثناء",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Зыгуэрым лъапӀагъ ин иӀэу къэлъытэныгъэ. и цӀэ фӀыкӀэ иӀуэныгъэ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-KEIN",
@@ -68231,7 +68278,7 @@
   {
     "id": "L-MIS",
     "form": "мис",
-    "literalMeaning": "i̇şte",
+    "literalMeaning": "ЖызыӀэм пэгъунэгъу предмет гуэрхэр ирагъэлъагъуэ.",
     "partOfSpeech": "part",
     "corpusFrequency": 366,
     "dialectVariants": {
@@ -68262,7 +68309,7 @@
     },
     "literalMeaningSource": "translations.tr (yuksek)",
     "etymologyType": "native",
-    "meaning": "i̇şte",
+    "meaning": "ЖызыӀэм пэгъунэгъу предмет гуэрхэр ирагъэлъагъуэ.",
     "rootId": "R-MIS",
     "root": "мис",
     "rootForm": "мис",
@@ -68284,12 +68331,19 @@
     "tr": "i̇şte",
     "en": "here (is, are, was)! there (is, are, was)! that’s it",
     "ru": "вон, вот",
-    "ar": "ها هو، هناك"
+    "ar": "ها هو، هناك",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "ЖызыӀэм пэгъунэгъу предмет гуэрхэр ирагъэлъагъуэ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-BE-2",
     "form": "бэ",
-    "literalMeaning": "много,",
+    "literalMeaning": "ЦӀыхубэ, жылагъуэ.",
     "partOfSpeech": "noun",
     "corpusFrequency": 365,
     "dialectVariants": {
@@ -68325,7 +68379,7 @@
     "etymologyType": "native",
     "homonymGroupId": "HG-бэ",
     "homonymIndex": 2,
-    "meaning": "Oğul",
+    "meaning": "ЦӀыхубэ, жылагъуэ.",
     "rootId": "R-BE",
     "dialect": "COMMON",
     "legacyIds": [
@@ -68349,7 +68403,14 @@
     "tr": "Oğul",
     "en": "a large quantity, multitude, mass, the masses, the people, the populus, crowd, host",
     "ru": "много",
-    "ar": "كثير، جم غفير، حشد"
+    "ar": "كثير، جم غفير، حشد",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "ЦӀыхубэ, жылагъуэ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-ARGUERU",
@@ -68385,12 +68446,12 @@
     "audioUrl": "https://upload.wikimedia.org/wikipedia/commons/9/91/%D0%90264%D0%B0%D1%80%D0%B3%D1%83%D1%8D%D1%80%D1%83.ogg",
     "root": "гу",
     "etymologyType": "native",
-    "meaning": "düzeltmek",
+    "meaning": "Къытригъазэу, етӀуанэ-ещанэу, щӀэрыщӀэу.",
     "dialect": "KBD",
     "dialectNote": "Kbd kaynakli",
     "frequency": 362,
     "wordFamilyId": "WF-BORROWING",
-    "literalMeaning": "yine, tekrar, yeniden",
+    "literalMeaning": "Къытригъазэу, етӀуанэ-ещанэу, щӀэрыщӀэу.",
     "rootId": "R-GU",
     "legacyIds": [
       "L-CORPUS-00096"
@@ -68412,7 +68473,14 @@
     "tr": "düzeltmek",
     "en": "once again, anew, afresh",
     "ru": "нареч",
-    "ar": "مجدداً، مرة أخرى، من جديد"
+    "ar": "مجدداً، مرة أخرى، من جديد",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Къытригъазэу, етӀуанэ-ещанэу, щӀэрыщӀэу.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-TEUXUAUE",
@@ -68472,7 +68540,7 @@
   {
     "id": "L-PASHCHHE",
     "form": "пащхьэ",
-    "literalMeaning": "место, пространство перед кем-чем-л",
+    "literalMeaning": "Зыгуэрым и гупэ.",
     "partOfSpeech": "noun",
     "corpusFrequency": 355,
     "dialectVariants": {
@@ -68505,7 +68573,7 @@
     },
     "root": "щхьэ",
     "etymologyType": "native",
-    "meaning": "ön, huzur",
+    "meaning": "Зыгуэрым и гупэ.",
     "dialect": "KBD",
     "rootId": "R-SHCHH",
     "legacyIds": [
@@ -68525,7 +68593,14 @@
     "tr": "ön, huzur",
     "en": "the area or space before, in front of sb or sth",
     "ru": "место, пространство перед кем-чем-л",
-    "ar": "أمام، قدام، بحضرة"
+    "ar": "أمام، قدام، بحضرة",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Зыгуэрым и гупэ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-GUENYH",
@@ -68566,7 +68641,7 @@
     "audioUrl": "https://upload.wikimedia.org/wikipedia/commons/5/54/%D0%93%D1%83115%D0%B3%D1%83%D1%8D%D0%BD%D1%8B%D1%85%D1%8C.ogg",
     "root": "гу",
     "etymologyType": "native",
-    "meaning": "günah",
+    "meaning": "Дин хабзэм емызэгъыу ялэжь Ӏуэху.; ПсэкӀуэдщ, тхьэмыщкӀэщ.",
     "rootId": "R-GU",
     "dialect": "COMMON",
     "legacyIds": [
@@ -68589,7 +68664,20 @@
     "en": "sin",
     "ru": "грех",
     "ar": "خطيئة",
-    "ady": "гунахь"
+    "ady": "гунахь",
+    "literalMeaning": "Дин хабзэм емызэгъыу ялэжь Ӏуэху.",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Дин хабзэм емызэгъыу ялэжь Ӏуэху.",
+        "source": "Apaşev 2008"
+      },
+      {
+        "n": 2,
+        "kbd": "ПсэкӀуэдщ, тхьэмыщкӀэщ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-SHCHYT",
@@ -68906,7 +68994,7 @@
   {
     "id": "L-ADREY",
     "form": "адрей",
-    "literalMeaning": "BAŞKA",
+    "literalMeaning": "НэгъуэщӀ, армыра.",
     "partOfSpeech": "adj",
     "corpusFrequency": 334,
     "dialectVariants": {
@@ -68942,7 +69030,7 @@
     "literalMeaningSource": "translations.tr (yuksek)",
     "root": "Ӏэ",
     "etymologyType": "native",
-    "meaning": "başka",
+    "meaning": "НэгъуэщӀ, армыра.",
     "oldFamily": "WF-UNCLEAR",
     "wordFamilyId": "WF-PRONOUN-",
     "rootId": "R-1E",
@@ -68972,12 +69060,19 @@
     "en": "(the) other, others",
     "ru": "другой",
     "ar": "الآخر، الآخرون",
-    "ady": "адырэ"
+    "ady": "адырэ",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "НэгъуэщӀ, армыра.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-ETYN",
     "form": "етын",
-    "literalMeaning": "дать, вручить",
+    "literalMeaning": "Ӏэрыгъэхьэн, ӀэщӀэлъхьэн.",
     "corpusFrequency": 334,
     "dialectVariants": {
       "adyghe": "етын",
@@ -69014,7 +69109,7 @@
     ],
     "root": "жьы",
     "etymologyType": "native",
-    "meaning": "Vermek",
+    "meaning": "Ӏэрыгъэхьэн, ӀэщӀэлъхьэн.; Зыгуэр зыгуэркӀэ къызэгъэпэщын, зыгуэрым зыгуэр хузэфӀэгъэкӀын.; Зыгуэрым зыгуэркӀэ хуэупсэн, тыгъэ хуэщӀын.; Гъэбыдэн.; Зыгуэрым уасэ щӀэтын.",
     "rootId": "R-ZHY",
     "partOfSpeech": "verb",
     "dialect": "COMMON",
@@ -69035,7 +69130,34 @@
     "tr": "Vermek",
     "en": "give sb sth, present sb with sth, provide sb with sth, present, give, endow or award sth to sb., lock, close sth (for example, a lock), pay (a price)",
     "ru": "дать, вручить",
-    "ar": "يُعطي"
+    "ar": "يُعطي",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Ӏэрыгъэхьэн, ӀэщӀэлъхьэн.",
+        "source": "Apaşev 2008"
+      },
+      {
+        "n": 2,
+        "kbd": "Зыгуэр зыгуэркӀэ къызэгъэпэщын, зыгуэрым зыгуэр хузэфӀэгъэкӀын.",
+        "source": "Apaşev 2008"
+      },
+      {
+        "n": 3,
+        "kbd": "Зыгуэрым зыгуэркӀэ хуэупсэн, тыгъэ хуэщӀын.",
+        "source": "Apaşev 2008"
+      },
+      {
+        "n": 4,
+        "kbd": "Гъэбыдэн.",
+        "source": "Apaşev 2008"
+      },
+      {
+        "n": 5,
+        "kbd": "Зыгуэрым уасэ щӀэтын.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-ASHCHYGHUM",
@@ -69098,7 +69220,7 @@
   {
     "id": "L-DETXENE",
     "form": "дэтхэнэ",
-    "literalMeaning": "herhangi̇",
+    "literalMeaning": "ТӀу, е нэхъыбэ хъум щыщу зыхуейр, зи гугъу ящӀыр къащӀэну зэрыщӀэупщӀэ цӀэпапщӀэщ.",
     "partOfSpeech": "pron",
     "corpusFrequency": 328,
     "dialectVariants": {
@@ -69134,7 +69256,7 @@
     ],
     "root": "нэ",
     "etymologyType": "native",
-    "meaning": "herhangi̇",
+    "meaning": "ТӀу, е нэхъыбэ хъум щыщу зыхуейр, зи гугъу ящӀыр къащӀэну зэрыщӀэупщӀэ цӀэпапщӀэщ.",
     "dialect": "KBD",
     "dialectNote": "Kbd kaynakli",
     "frequency": 328,
@@ -69157,7 +69279,14 @@
     "tr": "herhangi̇",
     "en": "which, who, that; which exactly, who exactly",
     "ru": "который, какой именно",
-    "ar": "أي"
+    "ar": "أي",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "ТӀу, е нэхъыбэ хъум щыщу зыхуейр, зи гугъу ящӀыр къащӀэну зэрыщӀэупщӀэ цӀэпапщӀэщ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-NAHI",
@@ -69594,7 +69723,7 @@
   {
     "id": "L-ZEI",
     "form": "зэи",
-    "literalMeaning": "никогда / Зэгуэрми, зы зэмани",
+    "literalMeaning": "Зэгуэрми, зы зэмани.",
     "partOfSpeech": "adv",
     "corpusFrequency": 317,
     "dialectVariants": {
@@ -69622,7 +69751,7 @@
     },
     "root": "зеинш",
     "etymologyType": "native",
-    "meaning": "hiç",
+    "meaning": "Зэгуэрми, зы зэмани.",
     "dialect": "COMMON",
     "legacyIds": [
       "L-CORPUS-00118"
@@ -69648,7 +69777,14 @@
       "R-Z"
     ],
     "rootId": "R-EY_2",
-    "rootIdsSource": "wf-to-rootid"
+    "rootIdsSource": "wf-to-rootid",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Зэгуэрми, зы зэмани.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-IT",
@@ -69917,7 +70053,7 @@
     },
     "root": "пэ",
     "etymologyType": "native",
-    "meaning": "odur",
+    "meaning": "НэгъуэщӀ мыхъуу, а зэрыщытым хуэдэ дыдэу.",
     "rootId": "R-D",
     "dialect": "COMMON",
     "legacyIds": [
@@ -69943,12 +70079,20 @@
     "tr": "odur",
     "en": "thus, in this way, so, such, in this condition or state",
     "ru": "так, в таком состоянии",
-    "ar": "هكذا، بهذه الصورة"
+    "ar": "هكذا، بهذه الصورة",
+    "literalMeaning": "НэгъуэщӀ мыхъуу, а зэрыщытым хуэдэ дыдэу.",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "НэгъуэщӀ мыхъуу, а зэрыщытым хуэдэ дыдэу.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-GUP",
     "form": "гуп",
-    "literalMeaning": "лицо",
+    "literalMeaning": "Зыбжанэу зэщӀыгъу (цӀыху, Ӏэщ, джэдкъаз).",
     "partOfSpeech": "noun",
     "corpusFrequency": 290,
     "dialectVariants": {
@@ -69982,7 +70126,7 @@
     "rootForm": "гуп",
     "audioUrl": "https://upload.wikimedia.org/wikipedia/commons/d/df/%D0%93%D1%83333%D0%B3%D1%83%D0%BF.ogg",
     "etymologyType": "native",
-    "meaning": "grup, topluluk",
+    "meaning": "Зыбжанэу зэщӀыгъу (цӀыху, Ӏэщ, джэдкъаз).",
     "rootId": "R-GWP",
     "dialect": "COMMON",
     "legacyIds": [
@@ -70003,7 +70147,14 @@
     "en": "group, company, flock, herd",
     "ru": "лицо",
     "ar": "مجتمع",
-    "ady": "куп"
+    "ady": "куп",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Зыбжанэу зэщӀыгъу (цӀыху, Ӏэщ, джэдкъаз).",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-MAFE",
@@ -70380,7 +70531,7 @@
   {
     "id": "L-BYDE",
     "form": "быдэ",
-    "literalMeaning": "крепкий, твёрдый, прочный / Къутэгъуей, мыщабэ",
+    "literalMeaning": "Къутэгъуей, мыщабэ, зэпычыгъуей, зэфӀэтхъыгъуей.",
     "partOfSpeech": "adj",
     "corpusFrequency": 279,
     "dialectVariants": {
@@ -70417,7 +70568,7 @@
     ],
     "root": "дагъэ",
     "etymologyType": "native",
-    "meaning": "çetin",
+    "meaning": "Къутэгъуей, мыщабэ, зэпычыгъуей, зэфӀэтхъыгъуей.; Хьэл ткӀий зыхэлъ, къыпхуимыкӀуэтын; лъэщ.; Нэпсей, зи гумрэ зи псэмрэ хуимыт, къэзэр.",
     "rootId": "R-BYD",
     "dialect": "COMMON",
     "legacyIds": [
@@ -70445,7 +70596,24 @@
     "en": "strong, staunch, hard, stiff, firm, sturdy, robust, hardy, tough, enduring, stingy, miserly, niggardly, mean, greedy, tight-fisted",
     "ru": "крепкий, твёрдый, прочный / Къутэгъуей, мыщабэ",
     "ar": "صلب",
-    "ady": "пытэ"
+    "ady": "пытэ",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Къутэгъуей, мыщабэ, зэпычыгъуей, зэфӀэтхъыгъуей.",
+        "source": "Apaşev 2008"
+      },
+      {
+        "n": 2,
+        "kbd": "Хьэл ткӀий зыхэлъ, къыпхуимыкӀуэтын; лъэщ.",
+        "source": "Apaşev 2008"
+      },
+      {
+        "n": 3,
+        "kbd": "Нэпсей, зи гумрэ зи псэмрэ хуимыт, къэзэр.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-NES",
@@ -770129,47 +770297,60 @@
   },
   {
     "id": "L-DZHYNYPKHE",
-    "form": "ДЖЫНЫПХЪЭ",
+    "form": "джыныпхъэ",
     "partOfSpeech": "noun",
     "translations": {
-      "tr": "ders",
-      "en": "lesson",
-      "ru": "джыныпхъэ; еплъ >",
+      "tr": "ders (okunacak ders/konu)",
+      "en": "lesson, reading assignment",
+      "ru": "урок, учебное задание",
       "ar": "درس، مادّة دراسية"
     },
     "ipa": "/dʒǝnǝpχɐ/",
     "literalMeaning": "DERS",
     "literalMeaningSource": "translations.tr (yuksek)",
     "etymologyType": "native",
-    "meaning": "ders",
-    "dialect": "ADY",
+    "meaning": "ders (okunacak ders/konu)",
+    "dialect": "COMMON",
     "legacyIds": [
       "HUV6-ДЖЫНЫПХЪЭ"
     ],
     "wordFamilyId": "WF-DZHYNYPKH",
     "dialectVariants": {
-      "adyghe": "ДЖЫНЫПХЪЭ",
-      "kabardian": "ДЖЫНЫПХЪЭ"
+      "adyghe": "джыныпхъэ / еджэгъу",
+      "kabardian": "джыныпхъэ / еджэгъуэ"
     },
     "concept": "DERS",
     "conceptId": "DERS",
     "pos": "noun",
     "senses": [
       {
-        "tr": "ders",
-        "en": "lesson",
-        "ru": "джыныпхъэ; еплъ >",
+        "tr": "ders (okunacak ders/konu)",
+        "en": "lesson, reading assignment",
+        "ru": "урок, учебное задание",
         "ar": "درس، مادّة دراسية"
       }
     ],
     "posConflict": "fallback-noun",
     "posConflictRule": "fallback-noun",
     "posConflictConfidence": "high",
-    "tr": "ders",
-    "en": "lesson",
-    "ru": "джыныпхъэ; еплъ >",
+    "tr": "ders (okunacak ders/konu)",
+    "en": "lesson, reading assignment",
+    "ru": "урок, учебное задание",
     "ar": "درس، مادّة دراسية",
-    "rootIds": []
+    "rootIds": [
+      "R-J",
+      "R-PKHA"
+    ],
+    "rootId": "R-J",
+    "root": "дж",
+    "derivation": {
+      "rule": "compound",
+      "components": [
+        "джын",
+        "-пхъэ"
+      ]
+    },
+    "notes": "8.Huvaj (ДЖЫНЫПХЪЭ ortak madde -> еплъ <<ДЖЫН>>: DERS 1 okunacak ~). Kök: джын (R-J) + -пхъэ."
   },
   {
     "id": "L-DZHYP1E",
@@ -780211,47 +780392,52 @@
   },
   {
     "id": "L-KHUDZHE",
-    "form": "ХЪУДЖЭ",
+    "form": "хъуджэ",
     "partOfSpeech": "noun",
     "translations": {
-      "tr": "kaza",
+      "tr": "kaza, talihsiz olay",
       "en": "accident, mishap",
-      "ru": "хъуджэ; хъуе; хъуей",
+      "ru": "несчастный случай, происшествие, авария",
       "ar": "حادثة، قضاء وقدر"
     },
     "ipa": "/χʷdʒɐ/",
     "dialectVariants": {
-      "adyghe": "ХЪУДЖЭ",
-      "kabardian": "ХЪУДЖЭ"
+      "adyghe": "хъуджэ / хъуе",
+      "kabardian": "хъуджэ / хъуей"
     },
     "literalMeaning": "KAZA",
     "literalMeaningSource": "translations.tr (yuksek)",
     "etymologyType": "native",
-    "meaning": "kaza",
-    "dialect": "ADY",
+    "meaning": "kaza, talihsiz olay",
+    "dialect": "COMMON",
     "legacyIds": [
       "HUV6-ХЪУДЖЭ"
     ],
     "wordFamilyId": "WF-KHUDZH",
-    "concept": "KAZA",
-    "conceptId": "KAZA",
+    "concept": "ACCIDENT",
+    "conceptId": "ACCIDENT",
     "pos": "noun",
     "senses": [
       {
-        "tr": "kaza",
+        "tr": "kaza, talihsiz olay",
         "en": "accident, mishap",
-        "ru": "хъуджэ; хъуе; хъуей",
+        "ru": "несчастный случай, происшествие, авария",
         "ar": "حادثة، قضاء وقدر"
       }
     ],
     "posConflict": "fallback-noun",
     "posConflictRule": "fallback-noun",
     "posConflictConfidence": "high",
-    "tr": "kaza",
+    "tr": "kaza, talihsiz olay",
     "en": "accident, mishap",
-    "ru": "хъуджэ; хъуе; хъуей",
+    "ru": "несчастный случай, происшествие, авария",
     "ar": "حادثة، قضاء وقدر",
-    "rootIds": []
+    "rootIds": [
+      "R-XU_2"
+    ],
+    "rootId": "R-XU_2",
+    "root": "хъу",
+    "notes": "8.Huvaj (ХЪУДЖЭ ortak madde: хъуе [ADY] / хъуей [KBD] = KAZA). Kök: хъу (R-XU_2)."
   },
   {
     "id": "L-KHUEY-2",
@@ -848869,8 +849055,8 @@
     "partOfSpeech": "noun",
     "translations": {
       "ru": "соседство",
-      "tr": "yakınlık",
-      "en": "neighborhood",
+      "tr": "komşuluk; yakınlık",
+      "en": "neighbourhood, proximity, vicinity",
       "ar": "جوار، جيرة، قرب"
     },
     "ipa": "/ʁʷnɐʁʷʁɐ/",
@@ -848886,8 +849072,8 @@
     "examplesSource": "1.Ady-Ady_AP.json (◊)",
     "etymologyType": "native",
     "conceptNorm": "СОСЕДСТВО",
-    "meaning": "yakınlık",
-    "wordFamilyId": "WF-WNA",
+    "meaning": "komşuluk; yakınlık",
+    "wordFamilyId": "WF-GHUN",
     "rootId": "R-GHUN",
     "root": "гъун",
     "rootForm": "гъун",
@@ -848899,11 +849085,12 @@
       "adyghe": "гъунэгъугъэ",
       "kabardian": "гъунэгъугъэ"
     },
-    "concept": "DOOR",
-    "conceptId": "DOOR",
+    "concept": "NEIGHBORHOOD",
+    "conceptId": "NEIGHBORHOOD",
     "pos": "noun",
     "senses": [
       {
+        "tr": "komşuluk; yakınlık",
         "en": "the quality of being a neighbour, proximity, vicinity, neighbourship, adjacency",
         "ru": "соседство",
         "ar": "جوار، جيرة، قرب"
@@ -848912,8 +849099,8 @@
     "sources": [
       "Wiktionary (2023)"
     ],
-    "tr": "yakınlık",
-    "en": "neighborhood",
+    "tr": "komşuluk; yakınlık",
+    "en": "neighbourhood, proximity, vicinity",
     "ru": "соседство",
     "ar": "جوار، جيرة، قرب"
   },
@@ -1397223,50 +1397410,54 @@
   {
     "form": "апщ",
     "translations": {
-      "tr": "prens, bey",
-      "en": "aman aman",
-      "ru": "тхьауегъэпсэу; тызэдежь апщ!",
-      "ar": "أمير / سيّد / يا أخي (نداء)"
+      "tr": "nezaket ve iyi dilek hitap parçacığı (tek başına kullanılmaz; örn. Бэхъу апщ!)",
+      "en": "polite vocative and wish particle (used in greetings/blessings)",
+      "ru": "частица вежливого обращения к собеседнику и пожелания (изакъоу къаӀорэп)",
+      "ar": "أداة خطاب وتمنٍّ مهذّبة (تُستعمل في التحية والدعاء)"
     },
-    "notes": "[MANUEL] 200 kelimelik liste",
+    "notes": "Batı ADY 0.AIG, 33.1960 ve Nart/Xabze korpusu; KBD karşılığı апщий. Eski hatalı 'prens, bey' (пщы) ve FATHER_IN_LAW düzeltildi.",
     "etymologyType": "native",
     "id": "L-AUTO-00014",
     "status": "SYNTHETIC",
     "synthetic_reason": "L-AUTO otomatik uretim, sozlukte yok, concept yok, POS yok",
-    "meaning": "prens, bey",
+    "meaning": "nezaket ve iyi dilek hitap parçacığı (tek başına kullanılmaz; örn. Бэхъу апщ!)",
     "ipa": "/apɕ/",
     "dialect": "ADY",
-    "partOfSpeech": "noun",
+    "partOfSpeech": "part",
     "wordFamilyId": "WF-APSHCH",
     "dialectVariants": {
-      "adyghe": "апщ",
-      "kabardian": "апщ"
+      "adyghe": "апщ / апщи",
+      "kabardian": "апщий"
     },
-    "concept": "FATHER_IN_LAW",
-    "conceptId": "FATHER_IN_LAW",
+    "concept": "PARTICLE",
+    "conceptId": "PARTICLE",
     "examples": [
-      "Тхьауегъэпсэу, тызэдежь апщ!",
-      "Гухахъо ошх апщи!",
-      "Гъэбэжъу огъот апщ!",
-      "Гъогу мафэ уежь апщ!"
+      "Бэхъу апщ, чэмахъуа! (Нарт Шэбатныкъо)",
+      "Еблагъ, къыддэогъот апщ! (Цуякъо Юныс, 2021)",
+      "Гъогу мафэ уежь апщ! (ПакӀокъо Тэтэршъао / Адыгэ ӀорӀуатэхэр)",
+      "Тхьауегъэпсэу, тызэдежь апщ! (0.AIG, 33.1960)"
     ],
-    "pos": "noun",
+    "pos": "part",
     "senses": [
       {
-        "tr": "prens, bey",
-        "en": "aman aman",
-        "ru": "тхьауегъэпсэу; тызэдежь апщ!",
-        "ar": "أمير / سيّد / يا أخي (نداء)"
+        "tr": "nezaket ve iyi dilek hitap parçacığı (tek başına kullanılmaz; örn. Бэхъу апщ!)",
+        "en": "polite vocative and wish particle (used in greetings/blessings)",
+        "ru": "частица вежливого обращения к собеседнику и пожелания (изакъоу къаӀорэп)",
+        "ar": "أداة خطاب وتمنٍّ مهذّبة (تُستعمل في التحية والدعاء)"
       }
     ],
     "posConflict": "pos-noun-fallback+morfoloji",
     "posConflictRule": "pos-noun-fallback+morfoloji",
     "posConflictConfidence": "medium",
-    "tr": "prens, bey",
-    "en": "aman aman",
-    "ru": "тхьауегъэпсэу; тызэдежь апщ!",
-    "ar": "أمير / سيّد / يا أخي (نداء)",
-    "rootIds": []
+    "tr": "nezaket ve iyi dilek hitap parçacığı (tek başına kullanılmaz; örn. Бэхъу апщ!)",
+    "en": "polite vocative and wish particle (used in greetings/blessings)",
+    "ru": "частица вежливого обращения к собеседнику и пожелания (изакъоу къаӀорэп)",
+    "ar": "أداة خطاب وتمنٍّ مهذّبة (تُستعمل في التحية والدعاء)",
+    "rootIds": [
+      "R-APSHCH"
+    ],
+    "rootId": "R-APSHCH",
+    "root": "апщ"
   },
   {
     "form": "ащӀы",
@@ -1397787,20 +1397978,20 @@
   {
     "form": "гъуаргу",
     "translations": {
-      "tr": "tak tak (kapı sesi)",
-      "ar": "صوت طلقة نارية/ صوت صفق الباب وخلافه",
-      "ru": "шум; межд.",
-      "en": "knock-knock"
+      "tr": "tak tak (kapı vuruşu, patırtı sesi)",
+      "en": "knock-knock, bang, thud (sound of door/shot)",
+      "ru": "межд. стук, шум",
+      "ar": "صوت طلقة نارية/ صوت صفق الباب وخلافه"
     },
-    "notes": "[SOZLUK] gъu analizi",
+    "notes": "Batı ADY yansıma ünlemi (0.AIG, 2.Ara, 33.1960: межд.).",
     "etymologyType": "native",
     "id": "L-AUTO-00028",
     "status": "SYNTHETIC",
     "synthetic_reason": "L-AUTO otomatik uretim, sozlukte yok, concept yok, POS yok",
-    "meaning": "tak tak (kapı sesi)",
+    "meaning": "tak tak (kapı vuruşu, patırtı sesi)",
     "ipa": "/ʁʷargʷ/",
     "dialect": "ADY",
-    "partOfSpeech": "noun",
+    "partOfSpeech": "interj",
     "wordFamilyId": "WF-GHUARGU",
     "dialectVariants": {
       "adyghe": "гъуаргу",
@@ -1397809,28 +1398000,30 @@
     "concept": "KNOCK",
     "conceptId": "KNOCK",
     "examples": [
-      "Анэм и джанэр пхъум и гъуапэщ",
-      "Анэм и гъуапэр пхъум и джанэщ",
-      "Унапчъэр гъуаргу ыӀоу фишӀыжьыгъ",
-      "Пчъэ гъуаргу макъэ къэӀугъ"
+      "Унапчъэр гъуаргу ыӀоу фишӀыжьыгъ.",
+      "Пчъэ гъуаргу макъэ къэӀугъ."
     ],
-    "pos": "noun",
+    "pos": "interj",
     "senses": [
       {
-        "tr": "tak tak (kapı sesi)",
-        "en": "knock-knock",
-        "ru": "шум; межд.",
+        "tr": "tak tak (kapı vuruşu, patırtı sesi)",
+        "en": "knock-knock, bang, thud (sound of door/shot)",
+        "ru": "межд. стук, шум",
         "ar": "صوت طلقة نارية/ صوت صفق الباب وخلافه"
       }
     ],
     "posConflict": "pos-noun-fallback+morfoloji",
     "posConflictRule": "pos-noun-fallback+morfoloji",
     "posConflictConfidence": "medium",
-    "tr": "tak tak (kapı sesi)",
-    "en": "knock-knock",
-    "ru": "шум; межд.",
+    "tr": "tak tak (kapı vuruşu, patırtı sesi)",
+    "en": "knock-knock, bang, thud (sound of door/shot)",
+    "ru": "межд. стук, шум",
     "ar": "صوت طلقة نارية/ صوت صفق الباب وخلافه",
-    "rootIds": []
+    "rootIds": [
+      "R-GHUARGU"
+    ],
+    "rootId": "R-GHUARGU",
+    "root": "гъуаргу"
   },
   {
     "form": "гъубдж",
@@ -1398166,51 +1398359,55 @@
   {
     "form": "гъумтӀымыгъэ",
     "translations": {
-      "tr": "homurdanma",
-      "ru": "лъым. еплъ >",
-      "en": "grumbling, muttering",
+      "tr": "homurdanma; homurdandı",
+      "en": "grumbling, muttering (past form of гъумтӀымын)",
+      "ru": "ворчание, брюзжание (прош. от гъумтӀымын)",
       "ar": "تذمّر / همهمة"
     },
-    "notes": "[SOZLUK] gъu analizi",
+    "notes": "0.AIG ((мэгъумтӀымы) лъым.): Batı geçmiş zaman formu; KBD kökteşi гъумэтӀымэн / гъумэтӀымэ (R-GHUMETYM).",
     "etymologyType": "native",
     "id": "L-AUTO-00036",
     "status": "SYNTHETIC",
     "synthetic_reason": "L-AUTO otomatik uretim, sozlukte yok, concept yok, POS yok",
-    "meaning": "homurdanma",
+    "meaning": "homurdanma; homurdandı",
     "ipa": "/ʁʷmtʼǝmǝʁɐ/",
     "dialect": "ADY",
     "partOfSpeech": "noun",
     "wordFamilyId": "WF-GHUMTYMY",
     "dialectVariants": {
-      "adyghe": "гъумтӀымыгъэ",
-      "kabardian": "гъумтӀымыгъэ"
+      "adyghe": "гъумтӀымыгъэ (мэгъумтӀымы)",
+      "kabardian": "гъумэтӀымэ / гъумэтӀымэн"
     },
     "concept": "GRUMBLE",
     "conceptId": "GRUMBLE",
     "pos": "noun",
     "senses": [
       {
-        "tr": "homurdanma",
-        "en": "grumbling, muttering",
-        "ru": "лъым. еплъ >",
+        "tr": "homurdanma; homurdandı",
+        "en": "grumbling, muttering (past form of гъумтӀымын)",
+        "ru": "ворчание, брюзжание (прош. от гъумтӀымын)",
         "ar": "تذمّر / همهمة"
       }
     ],
-    "tr": "homurdanma",
-    "en": "grumbling, muttering",
-    "ru": "лъым. еплъ >",
+    "tr": "homurdanma; homurdandı",
+    "en": "grumbling, muttering (past form of гъумтӀымын)",
+    "ru": "ворчание, брюзжание (прош. от гъумтӀымын)",
     "ar": "تذمّر / همهمة",
-    "rootIds": []
+    "rootIds": [
+      "R-GHUMETYM"
+    ],
+    "rootId": "R-GHUMETYM",
+    "root": "гъумэтӀым"
   },
   {
     "form": "гъумыгъугъэ",
     "translations": {
       "tr": "homurdandı",
-      "ru": "лъым. бурчал; ыӀорэр ыжэ къыдэмыкӀыпэу зыгорэ къыӀуагъ; унэм ихьэжьыгъ; гъумыгъугъэ лъым. бурчал",
+      "ru": "бурчал, ворчал (прош. от гъумыгъун); ыӀорэр ыжэ къыдэмыкӀыпэу зыгорэ къыӀуагъ",
       "en": "grumbled, muttered",
       "ar": "تذمّر / تمتم بغضب"
     },
-    "notes": "[SOZLUK] gъu analizi",
+    "notes": "0.AIG, 33.1960 ((мэгъумыгъу) лъым.): Batı fiilinin geçmiş zamanı. KBD гумыгъуэ (L-GUMYGHUE, merhametli) ile farklı sözcüktür.",
     "etymologyType": "native",
     "id": "L-AUTO-00037",
     "status": "SYNTHETIC",
@@ -1398221,8 +1398418,8 @@
     "partOfSpeech": "noun",
     "wordFamilyId": "WF-GHUMYGHU",
     "dialectVariants": {
-      "adyghe": "гъумыгъугъэ",
-      "kabardian": "гъумыгъугъэ"
+      "adyghe": "гъумыгъугъэ (мэгъумыгъу)",
+      "kabardian": "гъумэтӀымэн / хъущӀэн (anlamdaş)"
     },
     "concept": "GRUMBLE",
     "conceptId": "GRUMBLE",
@@ -1398234,7 +1398431,7 @@
       {
         "tr": "homurdandı",
         "en": "grumbled, muttered",
-        "ru": "лъым. бурчал; ыӀорэр ыжэ къыдэмыкӀыпэу зыгорэ къыӀуагъ; унэм ихьэжьыгъ; гъумыгъугъэ лъым. бурчал",
+        "ru": "бурчал, ворчал (прош. от гъумыгъун); ыӀорэр ыжэ къыдэмыкӀыпэу зыгорэ къыӀуагъ",
         "ar": "تذمّر / تمتم بغضب"
       }
     ],
@@ -1398243,9 +1398440,13 @@
     "posConflictConfidence": "medium",
     "tr": "homurdandı",
     "en": "grumbled, muttered",
-    "ru": "лъым. бурчал; ыӀорэр ыжэ къыдэмыкӀыпэу зыгорэ къыӀуагъ; унэм ихьэжьыгъ; гъумыгъугъэ лъым. бурчал",
+    "ru": "бурчал, ворчал (прош. от гъумыгъун); ыӀорэр ыжэ къыдэмыкӀыпэу зыгорэ къыӀуагъ",
     "ar": "تذمّر / تمتم بغضب",
-    "rootIds": []
+    "rootIds": [
+      "R-GHUMYGHU"
+    ],
+    "rootId": "R-GHUMYGHU",
+    "root": "гъумыгъу"
   },
   {
     "form": "гъундж",
@@ -1398394,11 +1398595,11 @@
     "form": "гъупчъ",
     "translations": {
       "tr": "orak",
-      "ar": "مِنجل",
-      "en": "orak; alet adevat",
-      "ru": "серп; лэжьэкӀо Ӏэмэ-псымэу; ӀэкӀэ зэрыххэрэр ары; чъэх"
+      "en": "sickle",
+      "ru": "серп",
+      "ar": "منجل"
     },
-    "notes": "[SOZLUK] gъu analizi",
+    "notes": "Batı ADY temel alet adı (0.AIG, 2.Ara, 7.Tharkaho, 30.3Vol, 33.1960). KBD eşdeğeri: гъубжэ.",
     "etymologyType": "native",
     "id": "L-AUTO-00041",
     "status": "SYNTHETIC",
@@ -1398410,27 +1398611,33 @@
     "wordFamilyId": "WF-GHUPCH",
     "dialectVariants": {
       "adyghe": "гъупчъ",
-      "kabardian": "гъупж"
+      "kabardian": "гъубжэ"
     },
-    "concept": "WINDOW",
-    "conceptId": "WINDOW",
+    "concept": "TOOL",
+    "conceptId": "TOOL",
     "examples": [
-      "ГъупчъэкӀэ хыгъэ"
+      "ГъупчъэкӀэ хыгъэ.",
+      "Гъупчъэр ыгъэчаныгъ.",
+      "«Гъупчъэ-уатэр титамыгъ» (КӀ. Т.)."
     ],
     "pos": "noun",
     "senses": [
       {
         "tr": "orak",
-        "en": "orak; alet adevat",
-        "ru": "серп; лэжьэкӀо Ӏэмэ-псымэу; ӀэкӀэ зэрыххэрэр ары; чъэх",
-        "ar": "مِنجل"
+        "en": "sickle",
+        "ru": "серп",
+        "ar": "منجل"
       }
     ],
     "tr": "orak",
-    "en": "orak; alet adevat",
-    "ru": "серп; лэжьэкӀо Ӏэмэ-псымэу; ӀэкӀэ зэрыххэрэр ары; чъэх",
-    "ar": "مِنجل",
-    "rootIds": []
+    "en": "sickle",
+    "ru": "серп",
+    "ar": "منجل",
+    "rootIds": [
+      "R-GHUPCH"
+    ],
+    "rootId": "R-GHUPCH",
+    "root": "гъупчъ"
   },
   {
     "form": "хэӀатын",
@@ -1690305,13 +1690512,13 @@
     "isLemma": true,
     "ipa": "/xɐˈdᶎɐn/",
     "translations": {
-      "tr": "içine örmek, dokuyup katmak",
+      "tr": "içine eğirip örmek, dokuyup katmak",
       "en": "weave sth into sth",
       "ru": "впрясть что-л. во что-л.",
       "ar": "نسج وأدخل خيطاً في نسيج"
     },
     "source": "Wiktionary (kbd.wiktionary.org)",
-    "notes": "Wiktionary dogrulamali aktarim. Щымыщ дэгъакӀуэуэрэ джын (п. п. цыр).",
+    "notes": "Wiktionary ve Apasev 2008 dogrulamali. I (хеджэ) лъэӀ.: Щымыщ дэгъакӀуэуэрэ джын (впрясть, eğirip katmak). II (ходжэ) лъэмыӀ. -> хэгуоуэн (L-WIKT-KBD-32655, kalabalığa bağırmak).",
     "concept": "WEAVE_STH_INTO",
     "conceptId": "WEAVE_STH_INTO",
     "examples": [
@@ -1690321,7 +1690528,8 @@
     "senses": [
       {
         "en": "weave sth into sth; Бжэныцыр мэлыцым хэджэн: weave goat hair into wool.",
-        "ru": "впрясть что-л. во что-л.; Бжэныцыр мэлыцым хэджэн: козьи волосы впрясть в шерсть."
+        "ru": "впрясть что-л. во что-л.; Бжэныцыр мэлыцым хэджэн: козьи волосы впрясть в шерсть.",
+        "tr": "içine eğirip örmek, dokuyup katmak"
       }
     ],
     "sources": [
@@ -1690336,10 +1690544,11 @@
       "R-DZHE_1"
     ],
     "wordFamilyId": "WF-J",
-    "tr": "içine örmek, dokuyup katmak",
+    "tr": "içine eğirip örmek, dokuyup katmak",
     "en": "weave sth into sth",
     "ru": "впрясть что-л. во что-л.",
-    "ar": "نسج وأدخل خيطاً في نسيج"
+    "ar": "نسج وأدخل خيطاً في نسيج",
+    "etymologyType": "native"
   },
   {
     "id": "L-WIKT-KBD-32764",
@@ -1922160,10 +1922369,9 @@
       "ru": "быть повешенным, висеть"
     },
     "examples": [
-      "Анэ шыпхъу анэ палъэщи, адэ шыпхъу адэ палъэщ",
-      "Анэ шыпхъу анэ палъэщи, адэ къуэш адэ палъэщ",
-      "Ау Эстэр пачъыхьэм дэжь зэкӀом, пачъыхьэм тхылъ аригъэтхыгъ гухэлъ бзаджэу Хамэн джуртхэм яхьылӀагъэу ышӀыгъагъэр ежь къытефэжьынэу, ежьыри ыкъохэри пылъапӀэм палъэнхэу унашъуи къыдигъэкӀыгъ.",
-      "Ишъузэу Зэрэши зэкӀэ ежь иныбджэгъухэми ащ раӀуагъ: «Ӏэнтэгъу шъэныкъо илъэгагъэу пылъапӀэ къарэгъэхьазыри, Мардохъай ащ палъэнэу пачъыхьэм пчэдыжьым елъэӀу; етӀанэ пачъыхьэм уригъусэу ешхэ ешъом чэфэу кӀо». Ар Хамэн ыгу рихьыгъ, пылъапӀэри аригъэгъэхьазырыгъ."
+      "Лыкъум лыр палъагъ. (30.ThreeVolumes)",
+      "Ишы уанэ къытырахи хьакӀэщым палъэн аӀуи, ащи дэпкъы дасэр къырикӀыкӀэхыгъ. (Адыгэ ӀорӀуатэхэр, 2017)",
+      "КӀакӀоу тедзагъэр Ӏахи, дэпкъдасэм палъэн аӀуи шъхьае, къырикӀыкӀэхыгъ."
     ],
     "ipa": "/paːɬan/",
     "conceptId": "TO_BE_HANGED",
@@ -1922171,7 +1922379,21 @@
     "tr": "asılmak (idam edilmek veya asılı durmak)",
     "en": "to be hanged, to be suspended",
     "ru": "быть повешенным, висеть",
-    "rootIds": []
+    "rootIds": [
+      "R-LHE"
+    ],
+    "rootId": "R-LHE",
+    "root": "лъэ",
+    "wordFamilyId": "WF-LHE1",
+    "etymologyType": "native",
+    "derivation": {
+      "rule": "prefix",
+      "components": [
+        "па-",
+        "лъэн"
+      ]
+    },
+    "notes": "Batı ADY па- + лъэн (8.Huvaj: палъагъ; Adyghe korpus lemma: лъэн). KBD/COMMON пылъэн (L-PYLHEN), ADY пылъыгъ (L-PYLHYGH) ile aynı R-LHE / WF-LHE1 ailesi."
   },
   {
     "form": "пансион",
@@ -1947229,8 +1947451,15 @@
     "pos": "interj",
     "senses": [
       {
-        "tr": "cız",
-        "ar": "احذَر، الحذر الحذر / تقال للطفل للتحذير من لمس شيء"
+        "tr": "cıs! (çocuğu ateş ve sıcaktan sakındırma ünlemi)",
+        "en": "hot! burn! (warning a child away from fire/heat)",
+        "ru": "межд. цис (предостережение ребенка от горячего или огня)",
+        "ar": "احذَر، الحذر الحذر/ تقال للطفل للتحذير من لمس شيء"
+      },
+      {
+        "tr": "tıs, çıt, en ufak ses (korpus: зы цыс къытхэмыӀукӀэу)",
+        "en": "faint sound, peep, whisper",
+        "ru": "писк, шёпот, малейший звук"
       }
     ],
     "sources": [
@@ -1947238,26 +1947467,34 @@
     ],
     "id": "L-TSYS",
     "examples": [
-      "Гонорар нэхъ ин дыдэхэр зратыр гуэныхри бэлыхьри къызэзынэкӀахэращ, нэхъ цӀыкӀу дыдэр зылъысыр емыӀусэ цыс нэӀухэмрэ зэи щымыуахэмрэщ.",
-      "Сабиибзэм бгъэдэлъ псалъэхэм ящыщщ дадий, дзыдз, дуддэ, лал, лъабэ, къакъий, мэхь-мэхь, пӀапӀу, тӀутӀутӀ, хьэбэ, хьэкӀунэ, цӀыргъэ-цӀыргъэ, Ӏэбэ, ӀэпӀохуэ, шоп-шоп, цыс жыхуиӀэхэр.",
-      "КӀущэ, КӀущэ, КӀущэ бзаджэ, Джэдуунэ, Унэрыс, Цыс нэӀуцэ, ПащӀэтӀей, Щхьэнтэм тесу согъэжей."
+      "Цыс! УемыӀ! (0.AIG, 33.1960)",
+      "«Цыс» ыӀуи сабыим машӀом Ӏапэ фишӀыгъ. (30.ThreeVolumes)",
+      "Зы цыс къызыпӀокӀэ, сыкъао! (МэщбэшӀэ Исхьакъ, Къушъхьэ бгъэжъым инабгъу, 2021)",
+      "Зы цыс къытхэмыӀукӀэу гукӀэ тыбгъэдэӀуагъ. (МэщбэшӀэ Исхьакъ, Хэхэсхэр, 2016)"
     ],
     "dialect": "ADY",
-    "meaning": "cıs! (çocuğu ateşten sakındırma ünlemi)",
+    "meaning": "cıs! (çocuğu ateşten sakındırma ünlemi); tıs, çıt (ses)",
     "translations": {
-      "tr": "cıs! (çocuğu ateşten sakındırma ünlemi)",
-      "en": "hot! burn! (warning to a child)",
-      "ru": "Межд. Цис (используется как слово, предостерегающее ребенка от горячего или огня).",
-      "ar": "احذَر، الحذر الحذر / تقال للطفل للتحذير من لمس شيء"
+      "tr": "cıs! (çocuğu ateşten sakındırma ünlemi); tıs, çıt (ses)",
+      "en": "hot! burn! (warning to a child); faint sound, peep, rustle",
+      "ru": "межд. цис (предостережение ребенка от огня); писк, шорох, звук",
+      "ar": "احذَر، الحذر الحذر/ تقال للطفل للتحذير من لمس شيء"
     },
     "ipa": "/tsəs/",
     "conceptId": "HOT_BURN_WARNING_TO_A_CHILD",
     "partOfSpeech": "interj",
-    "tr": "cıs! (çocuğu ateşten sakındırma ünlemi)",
-    "en": "hot! burn! (warning to a child)",
-    "ru": "Межд. Цис (используется как слово, предостерегающее ребенка от горячего или огня).",
-    "ar": "احذَر، الحذر الحذر / تقال للطفل للتحذير من لمس شيء",
-    "rootIds": []
+    "tr": "cıs! (çocuğu ateşten sakındırma ünlemi); tıs, çıt (ses)",
+    "en": "hot! burn! (warning to a child); faint sound, peep, rustle",
+    "ru": "межд. цис (предостережение ребенка от огня); писк, шорох, звук",
+    "ar": "احذَر، الحذر الحذر/ تقال للطفل للتحذير من لمس شيء",
+    "rootIds": [
+      "R-TSYSS"
+    ],
+    "rootId": "R-TSYSS",
+    "root": "цысс",
+    "wordFamilyId": "WF-TSYSS",
+    "etymologyType": "native",
+    "notes": "Batı ADY ünlem/yansıma (0.AIG, 2.Ara, 30.3Vol, 33.1960) ve korpus kullanımı; KBD цысс (R-TSYSS) ile aynı yansıma kökü."
   },
   {
     "form": "цышэкӀ",
@@ -1947296,8 +1947533,16 @@
     "pos": "noun",
     "senses": [
       {
-        "tr": "tsey, Çerkeska",
-        "ar": "صاحب، رفيق / قرين / اسم أحد فروع قبيلة الأبزاخ"
+        "tr": "koşum/çift sürme ortağı (supryaga), yoldaş, arkadaş",
+        "en": "plow-team / work partner (supryaga), companion",
+        "ru": "супряга; напарник, товарищ (гъусэ)",
+        "ar": "صاحب، رفيق / قرين"
+      },
+      {
+        "tr": "Abzehlerin Tsey boyu / soyadı",
+        "en": "Abzakh Tsey clan / surname",
+        "ru": "название одного из абадзехских родов (Цэй)",
+        "ar": "اسم أحد فروع قبيلة الأبزاخ"
       }
     ],
     "sources": [
@@ -1947310,21 +1947555,33 @@
       "Январым и 19-м 1935-рэ илъ. зыугъоигъэр Цэй Ибрахьим."
     ],
     "dialect": "ADY",
-    "meaning": "çerkeska (geleneksel Çerkes kaftanı)",
+    "meaning": "koşum/çift sürme ortağı (supryaga), yoldaş, arkadaş; Abzeh Tsey boyu",
     "translations": {
-      "tr": "çerkeska (geleneksel Çerkes kaftanı)",
-      "ru": "супряга",
-      "en": "Cherkesska (traditional Circassian coat)",
+      "tr": "koşum/çift sürme ortağı (supryaga), yoldaş, arkadaş; Abzeh Tsey boyu",
+      "en": "plow-team / work partner (supryaga), companion; Abzakh Tsey clan",
+      "ru": "супряга; напарник, товарищ",
       "ar": "صاحب، رفيق / قرين / اسم أحد فروع قبيلة الأبزاخ"
     },
     "ipa": "/tsaj/",
-    "conceptId": "CHERKESKA",
+    "conceptId": "PARTNER",
     "partOfSpeech": "noun",
-    "tr": "çerkeska (geleneksel Çerkes kaftanı)",
-    "en": "Cherkesska (traditional Circassian coat)",
-    "ru": "супряга",
+    "tr": "koşum/çift sürme ortağı (supryaga), yoldaş, arkadaş; Abzeh Tsey boyu",
+    "en": "plow-team / work partner (supryaga), companion; Abzakh Tsey clan",
+    "ru": "супряга; напарник, товарищ",
     "ar": "صاحب، رفيق / قرين / اسم أحد فروع قبيلة الأبزاخ",
-    "rootIds": []
+    "rootIds": [
+      "R-DZYEY"
+    ],
+    "rootId": "R-DZYEY",
+    "root": "дзей",
+    "wordFamilyId": "WF-DZYEY",
+    "etymologyType": "native",
+    "concept": "PARTNER",
+    "dialectVariants": {
+      "adyghe": "цэй",
+      "kabardian": "дзей"
+    },
+    "notes": "Batı ADY цэй (30.ThreeVolumes, 33.1960, 7.Tharkaho, 2.Ady-Ara) = KBD дзей (R-DZYEY) kökteşi. Eski KBD цей (çerkeska) karışıklığı giderildi."
   },
   {
     "form": "цӀалэ",
@@ -1947711,13 +1947968,24 @@
       "ar": "صوفان، حرّاق (فتيل إشعال النار بالزناد)"
     },
     "ipa": "/ʃtaːməla/",
-    "conceptId": "STONE",
+    "conceptId": "FIRE",
     "partOfSpeech": "noun",
     "tr": "kav (çakmak taşıyla ateş yakmak için)",
     "en": "Tinder",
     "ru": "трут",
     "ar": "صوفان، حرّاق (فتيل إشعال النار بالزناد)",
-    "rootIds": []
+    "rootIds": [
+      "R-SHTAMYLE"
+    ],
+    "rootId": "R-SHTAMYLE",
+    "root": "штамылэ",
+    "wordFamilyId": "WF-SHTAMYLE",
+    "etymologyType": "native",
+    "concept": "FIRE",
+    "examples": [
+      "Штамылэр хигъани унэр къыгъэнэфыгъ. (30.ThreeVolumes)"
+    ],
+    "notes": "Batı ADY temel kelime (2.Ara, 30.3Vol: Шъэгъэ щыхьагъэу агъаблэрэр)."
   },
   {
     "form": "шхыныфӀ",
@@ -1948624,7 +1948892,14 @@
     "pos": "noun",
     "senses": [
       {
-        "tr": "zamk"
+        "tr": "nişasta",
+        "en": "starch",
+        "ru": "крахмал"
+      },
+      {
+        "tr": "yapıştırıcı, tutkal, zamk",
+        "en": "joiner's glue, paste",
+        "ru": "клей, клейстер"
       }
     ],
     "sources": [
@@ -1948632,22 +1948907,35 @@
     ],
     "id": "L-SHCHKHEPS",
     "dialect": "ADY",
-    "meaning": "tutkal, yapıştırıcı",
+    "meaning": "nişasta; yapıştırıcı, tutkal, zamk",
     "translations": {
-      "tr": "tutkal, yapıştırıcı",
-      "ru": "клей",
-      "en": "joiner's glue"
+      "tr": "nişasta; yapıştırıcı, tutkal, zamk",
+      "en": "starch; paste, joiner's glue",
+      "ru": "крахмал; клей, клейстер"
     },
     "examples": [
       "ЦӀыфыр ащ щхэпс гъуаткӀом хишӀыкӀыгъ."
     ],
     "ipa": "/ɕxaps/",
-    "conceptId": "ANATOMY",
+    "conceptId": "STUCK_GLUED",
     "partOfSpeech": "noun",
-    "tr": "tutkal, yapıştırıcı",
-    "en": "joiner's glue",
-    "ru": "клей",
-    "rootIds": []
+    "tr": "nişasta; yapıştırıcı, tutkal, zamk",
+    "en": "starch; paste, joiner's glue",
+    "ru": "крахмал; клей, клейстер",
+    "rootIds": [
+      "R-PS",
+      "R-SHKH"
+    ],
+    "rootId": "R-PS",
+    "root": "псэ",
+    "wordFamilyId": "WF-SHKHA",
+    "etymologyType": "native",
+    "concept": "STUCK_GLUED",
+    "dialectVariants": {
+      "adyghe": "щхэпс",
+      "kabardian": "шхэпс"
+    },
+    "notes": "Batı ADY щхэпс = Doğu KBD шхэпс (L-VERIFIED-01933, R-PS/WF-SHKHA). 8.Huvaj + adigebze.org (1. nişasta, 2. yapıştırıcı)."
   },
   {
     "form": "щыгуфӀыкӀ",
@@ -1968564,28 +1968852,47 @@
     "id": "L-LYKU",
     "form": "лыкъу",
     "ipa": "/ləqʷ/",
-    "notes": "гъущӀ папцӀэ захуэрэ гъэшарэ зыфӀэлъ бжэгъу",
+    "notes": "Batı ADY temel sözlük kelimesi (0.AIG, 2.Ara, 7.Tharkaho, 8.Huvaj, 30.3Vol, 33.1960); KBD 6.Sherdjes (гъущӀ папцӀэ... еплъ енцӀ) ile de geçer.",
     "partOfSpeech": "noun",
     "translations": {
-      "tr": "kancalı sırık, gönder",
-      "en": "boathook, pike pole, gaff",
-      "ru": "багор."
+      "tr": "kanca, çengel; kancalı sırık, gönder",
+      "en": "hook; boathook, pike pole; anchor",
+      "ru": "крюк; багор; якорь",
+      "ar": "خطاف (شنكل)"
     },
-    "meaning": "kancalı sırık, gönder",
+    "meaning": "kanca, çengel; kancalı sırık, gönder",
     "dialect": "ADY",
-    "conceptId": "GUSHCHINCA",
+    "conceptId": "HOOK",
     "pos": "noun",
     "senses": [
       {
+        "tr": "kanca, çengel",
+        "en": "hook",
+        "ru": "крюк",
+        "ar": "خطاف (شنكل)"
+      },
+      {
         "tr": "kancalı sırık, gönder",
-        "en": "boathook, pike pole, gaff",
-        "ru": "багор."
+        "en": "boathook, pike pole",
+        "ru": "багор"
       }
     ],
-    "tr": "kancalı sırık, gönder",
-    "en": "boathook, pike pole, gaff",
-    "ru": "багор.",
-    "rootIds": []
+    "tr": "kanca, çengel; kancalı sırık, gönder",
+    "en": "hook; boathook, pike pole; anchor",
+    "ru": "крюк; багор; якорь",
+    "rootIds": [
+      "R-LYKU"
+    ],
+    "rootId": "R-LYKU",
+    "root": "лыкъу",
+    "wordFamilyId": "WF-LYKU",
+    "etymologyType": "native",
+    "concept": "HOOK",
+    "ar": "خطاف (شنكل)",
+    "examples": [
+      "Щыуаныр лыкъум пылъагъ. (0.AIG, 33.1960)",
+      "Лыкъум лыр палъагъ. (30.ThreeVolumes)"
+    ]
   },
   {
     "id": "L-LERECH",
@@ -1969130,7 +1969437,7 @@
     "id": "L-ZEPE1UT",
     "form": "зэпэӀут",
     "ipa": "/zapaʔwt/",
-    "notes": "урам е къуэ я зэхуакуу зи куэбжэхэр зэхуэгъэза зэгъунэгъухэрщ",
+    "notes": "6.Ady-Rus_Sherdjes.json (Şerdjes Aliy, KBD nadir söz varlığı): урам е къуэ я зэхуакуу зи куэбжэхэр зэхуэгъэза зэгъунэгъухэрщ. Kök: Ӏут (R-ZY1UT).",
     "translations": {
       "tr": "sokağın veya dere yatağının karşısındaki, kapıları birbirine bakan komşular",
       "en": "neighbors across a street or ravine whose gates face each other",
@@ -1969138,7 +1969445,7 @@
       "ar": "متضاد، متواجه"
     },
     "meaning": "sokağın veya dere yatağının karşısındaki, kapıları birbirine bakan komşular",
-    "dialect": "ADY",
+    "dialect": "KBD",
     "conceptId": "NEIGHBORS_ACROSS_A_STREET_OR_BEA",
     "senses": [
       {
@@ -1969156,7 +1969463,25 @@
     "en": "neighbors across a street or ravine whose gates face each other",
     "ru": "соседи через улицу или балку, с супротивными воротами.",
     "ar": "متضاد، متواجه",
-    "rootIds": []
+    "rootIds": [
+      "R-ZY1UT"
+    ],
+    "rootId": "R-ZY1UT",
+    "root": "зыӀут",
+    "wordFamilyId": "WF-ZY1UT",
+    "etymologyType": "native",
+    "derivation": {
+      "rule": "prefix",
+      "components": [
+        "зэ-",
+        "пэ-",
+        "Ӏут"
+      ]
+    },
+    "dialectVariants": {
+      "adyghe": "зэпэӀут / зэпэчӀэт",
+      "kabardian": "зэпэӀут"
+    }
   },
   {
     "id": "L-ZEPYRYL",
@@ -1970704,33 +1971029,48 @@
     "id": "L-KURPEN",
     "form": "къурпэн",
     "ipa": "/qʷrpan/",
-    "notes": "щӀымахуэм и щӀыӀэгъуэ е гъэмахуэм и хуабэгъуэ дыдэ («шылэ» жыхуэтӀэм адыгэкӀэ аращ и цӀэр)",
+    "notes": "Şerdjes Aliy (6.Sherdjes: kaybolmakta olan kelimeleri derleme çalışması) ve Abaze İbrahim Alhas KBD kaydı. Eski yanlış KALMYK/къурмэн temizlendi; Batı ADY къурпэн (kuru toprak kesek) L-KURPEN-ADY olarak ayrıldı.",
     "examples": [
-      "Я ныкъуэ-ныкъуэу зи анэр зи къурмэн"
+      "ЩӀымахуэм и щӀыӀэгъуэ е гъэмахуэм и хуабэгъуэ дыдэ («шылэ» жыхуэтӀэм адыгэкӀэ аращ и цӀэр)."
     ],
     "translations": {
-      "tr": "kışın aşırı soğuk, yazın ise sıcak dönemler",
-      "en": "extremely cold periods in winter and hot periods in summer",
-      "ru": "периоды самой сильной стужи зимой и летнего зноя."
+      "tr": "kışın en şiddetli soğuğu veya yazın en sıcak dönemi (aşırı sıcak-soğuk, «шылэ»)",
+      "en": "periods of severest winter frost or extreme summer heat",
+      "ru": "периоды самой сильной стужи зимой и летнего зноя"
     },
-    "meaning": "kışın aşırı soğuk, yazın ise sıcak dönemler",
-    "dialect": "ADY",
-    "conceptId": "KALMYK",
+    "meaning": "kışın en şiddetli soğuğu veya yazın en sıcak dönemi (aşırı sıcak-soğuk, «шылэ»)",
+    "dialect": "KBD",
+    "conceptId": "SEASON",
     "senses": [
       {
-        "tr": "kışın aşırı soğuk, yazın ise sıcak dönemler",
-        "en": "extremely cold periods in winter and hot periods in summer",
-        "ru": "периоды самой сильной стужи зимой и летнего зноя."
+        "tr": "kışın en şiddetli soğuğu veya yazın en sıcak dönemi (aşırı sıcak-soğuk, «шылэ»)",
+        "en": "periods of severest winter frost or extreme summer heat",
+        "ru": "периоды самой сильной стужи зимой и летнего зноя"
       }
     ],
     "pos": "noun",
     "partOfSpeech": "noun",
     "pos_status": "curated-faz10",
     "pos_reason": "faz10:ethnographic_noun_curation",
-    "tr": "kışın aşırı soğuk, yazın ise sıcak dönemler",
-    "en": "extremely cold periods in winter and hot periods in summer",
-    "ru": "периоды самой сильной стужи зимой и летнего зноя.",
-    "rootIds": []
+    "tr": "kışın en şiddetli soğuğu veya yazın en sıcak dönemi (aşırı sıcak-soğuk, «шылэ»)",
+    "en": "periods of severest winter frost or extreme summer heat",
+    "ru": "периоды самой сильной стужи зимой и летнего зноя",
+    "rootIds": [
+      "R-KURPEN"
+    ],
+    "rootId": "R-KURPEN",
+    "root": "къурпэн",
+    "wordFamilyId": "WF-KURPEN",
+    "etymologyType": "native",
+    "concept": "SEASON",
+    "dialectVariants": {
+      "kabardian": "къурпэн (шылэ)",
+      "adyghe": "— (ADY къурпэн farklı sözcüktür: L-KURPEN-ADY)"
+    },
+    "sources": [
+      "6.Ady-Rus_Sherdjes.json",
+      "Abaze İbrahim Alhas"
+    ]
   },
   {
     "id": "L-PERYKHUME",
@@ -1982023,8 +1982363,24 @@
     "tr": "yüksek tansiyon, beyin kanaması",
     "en": "high blood pressure, cerebral hemorrhage",
     "ru": "высокое кровяное давление, кровоизлияние в мозг.",
-    "rootIds": [],
-    "ady": "лъыдэуай"
+    "rootIds": [
+      "R-LY",
+      "R-U"
+    ],
+    "ady": "лъыдэуай",
+    "rootId": "R-LY",
+    "root": "лъы",
+    "wordFamilyId": "WF-LY",
+    "etymologyType": "native",
+    "derivation": {
+      "rule": "compound",
+      "components": [
+        "лъы",
+        "дэ",
+        "уей"
+      ]
+    },
+    "notes": "8.Ady-Tur_Huvaj (лъыдэуай / лъыдэуей): лъы (R-LY, kan) + дэ + уей (vurmak, R-U) bileşiği."
   },
   {
     "id": "L-LYUZ-2",
@@ -1986118,8 +1986474,8 @@
       "ar": "إضافة"
     },
     "meaning": "tümleç, nesne (dilbilgisi)",
-    "dialect": "ADY",
-    "conceptId": "SEA",
+    "dialect": "KBD",
+    "conceptId": "GRAMMAR",
     "pos": "noun",
     "senses": [
       {
@@ -1986133,8 +1986489,16 @@
     "en": "object / complement (grammar)",
     "ru": "дополнение.",
     "ar": "إضافة",
-    "rootIds": [],
-    "ady": "чӏыгъур"
+    "rootIds": [
+      "R-GU"
+    ],
+    "ady": "чӏыгъур",
+    "rootId": "R-GU",
+    "root": "гу",
+    "wordFamilyId": "WF-GU",
+    "etymologyType": "native",
+    "concept": "GRAMMAR",
+    "notes": "6.Ady-Rus_Sherdjes.json (KBD) dilbilgisi terimi: грам. дополнение. KBD щӀыгъу (L-SHCH-YGHU, R-GU) ile aynı aile; Huvaj ADY чӀыгъур/щӀыгъур (kıraç) ile farklı sözcüktür."
   },
   {
     "id": "L-KEKHUK1ETS1E",
@@ -1996318,7 +1996682,7 @@
       "ru": "гребенчатое приспособление для обчески ворса домотканного сукна."
     },
     "meaning": "ev dokuması kumaşın havını tarama tarağı",
-    "dialect": "ADY",
+    "dialect": "KBD",
     "conceptId": "COMB_DEVICE_FOR_TRIMMING_THE_PIL",
     "pos": "phrase",
     "frequency": 0,
@@ -1997795,7 +1998159,7 @@
       "ru": "подхалим, блюдолиз."
     },
     "meaning": "dalkavuk, tabak yalayıcı",
-    "dialect": "ADY",
+    "dialect": "KBD",
     "conceptId": "SYCOPHANT",
     "pos": "phrase",
     "frequency": 0,
@@ -2056525,5 +2056889,52 @@
     "_source": "user-curation-2026-adim26",
     "integrationPeriod": "post_diaspora_regional",
     "donorLanguage": "ru"
+  },
+  {
+    "id": "L-KURPEN-ADY",
+    "form": "къурпэн",
+    "ipa": "/qʷərpan/",
+    "dialect": "ADY",
+    "pos": "noun",
+    "partOfSpeech": "noun",
+    "isLemma": true,
+    "rootId": "R-KURPEN-ADY",
+    "rootIds": [
+      "R-KURPEN-ADY"
+    ],
+    "root": "къурпэн",
+    "wordFamilyId": "WF-KURPEN-ADY",
+    "etymologyType": "native",
+    "concept": "EARTH",
+    "conceptId": "EARTH",
+    "dialectVariants": {
+      "adyghe": "къурпэн",
+      "kabardian": "хьэупӀэ / ӀэшкӀэ (anlamdaş)"
+    },
+    "tr": "kuru toprak kesek, toprak topağı",
+    "meaning": "kuru toprak kesek, toprak topağı",
+    "en": "dry clod of earth",
+    "ru": "сухой ком земли",
+    "translations": {
+      "tr": "kuru toprak kesek, toprak topağı",
+      "en": "dry clod of earth",
+      "ru": "сухой ком земли"
+    },
+    "senses": [
+      {
+        "tr": "kuru toprak kesek, toprak topağı",
+        "en": "dry clod of earth",
+        "ru": "сухой ком земли (ЕтӀэ гъугъэ зэхэс)"
+      }
+    ],
+    "examples": [
+      "ЕтӀэ гъугъэ зэхэс. (0.AIG, 30.ThreeVolumes)",
+      "Къурпэным ухэмыхьэу гъогу убагъэм рыкӀу. (30.ThreeVolumes)"
+    ],
+    "sources": [
+      "0.Ady-Ady_AIG.json",
+      "30.Ady-Rus_ThreeVolumes.json"
+    ],
+    "notes": "Batı ADY 0.AIG ve 30.ThreeVolumes kaydı; Şerdjes Aliy KBD къурпэн (L-KURPEN, aşırı soğuk/sıcak dönemi) maddesinden ayrıdır."
   }
 ]
