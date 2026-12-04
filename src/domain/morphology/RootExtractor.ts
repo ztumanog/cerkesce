@@ -124,6 +124,7 @@ export class RootExtractor {
     }
 
     for (const root of this.roots.values()) {
+      if (!root.form) continue;
       if (root.form === inp.form) {
         return {
           lexemeId: inp.lexemeId,
@@ -140,7 +141,7 @@ export class RootExtractor {
     const stripped = stripFunctionalPrefix(inp.form);
     if (stripped) {
       const stemExact = [...this.roots.values()].find(
-        r => r.form.toLowerCase() === stripped.stem || stripped.stem.startsWith(r.form.toLowerCase())
+        r => Boolean(r.form) && (r.form.toLowerCase() === stripped.stem || stripped.stem.startsWith(r.form.toLowerCase()))
       );
       if (stemExact && stemExact.form.length >= 2) {
         return {
@@ -157,6 +158,7 @@ export class RootExtractor {
 
     const candidates: Array<{ root: Root; matchLen: number }> = [];
     for (const root of this.roots.values()) {
+      if (!root.form) continue;
       if (inp.form.startsWith(root.form)) {
         candidates.push({ root, matchLen: root.form.length });
       }

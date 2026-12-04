@@ -71354,7 +71354,9 @@
       "L-NETS-EN",
       "L-SHCHYNEZHYN",
       "L-KEEMYNE-AUE",
+      "L-KEAGHENA",
       "L-KEYF-EGHENEN",
+      "L-KEEGHENEZHYN",
       "L-XENYN",
       "L-NAK-EPLH",
       "L-NE-KBD",
@@ -71441,9 +71443,9 @@
       "L-APAZHEV-G14-18"
     ],
     "productivity": {
-      "lexemeCount": 228,
+      "lexemeCount": 230,
       "conceptCount": 137,
-      "lemmaCount": 228,
+      "lemmaCount": 230,
       "corpusFrequency": 2137
     },
     "_source": "lexemes-sync-2026",
@@ -71593,7 +71595,9 @@
         "L-NETS-EN",
         "L-SHCHYNEZHYN",
         "L-KEEMYNE-AUE",
+        "L-KEAGHENA",
         "L-KEYF-EGHENEN",
+        "L-KEEGHENEZHYN",
         "L-XENYN",
         "L-NAK-EPLH",
         "L-NE-KBD",
@@ -182035,5 +182039,1088 @@
       "L-TRAGEDIE",
       "L-TRAGICHESKE"
     ]
+  },
+  {
+    "id": "R-GHAF",
+    "form": "гъаф",
+    "ipa": "ʁaːf",
+    "primaryMeaning": "küçük kartal cinsi (подорлик)",
+    "secondaryMeanings": [],
+    "semanticDomains": [],
+    "notes": "Faz 2 Adım 73: 5.Qarden + 4.Ady-En_Adam",
+    "source": "faz2_adim73_grup5_6-2026",
+    "wordFamily": {
+      "id": "WF-GHAF",
+      "lexemeIds": [
+        "L-GHAF"
+      ]
+    },
+    "lexemeIds": [
+      "L-GHAF"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-GHESHCHYK1",
+    "form": "гъэщыкӀэ",
+    "ipa": "ʁɐɕəkʼɐ",
+    "primaryMeaning": "örme biçimi, örgü tarzı",
+    "secondaryMeanings": [],
+    "semanticDomains": [],
+    "notes": "Faz 2 Adım 73: 17.Amjad + 5.Qarden",
+    "source": "faz2_adim73_grup5_6-2026",
+    "wordFamily": {
+      "id": "WF-GHESHCHYK1",
+      "lexemeIds": [
+        "L-GHESHCHYK-E"
+      ]
+    },
+    "lexemeIds": [
+      "L-GHESHCHYK-E"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-GHUOGHE1U",
+    "form": "гъуогъэӀу",
+    "ipa": "ʁʷoʁɐʔʷ",
+    "primaryMeaning": "ilan, duyuru, tellal",
+    "secondaryMeanings": [],
+    "semanticDomains": [],
+    "notes": "Faz 2 Adım 73: KBD (объявление, глашатай)",
+    "source": "faz2_adim73_grup5_6-2026",
+    "wordFamily": {
+      "id": "WF-GHUOGHE1U",
+      "lexemeIds": [
+        "L-GHUOGHE1U"
+      ]
+    },
+    "lexemeIds": [
+      "L-GHUOGHE1U"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-GHUZA",
+    "form": "гъуза",
+    "ipa": "ʁʷəzaː",
+    "primaryMeaning": "iyice kurutulmuş et/madde",
+    "secondaryMeanings": [],
+    "semanticDomains": [],
+    "notes": "Faz 2 Adım 73: 6.Sherdjes (гъур дыдэ хъуа)",
+    "source": "faz2_adim73_grup5_6-2026",
+    "wordFamily": {
+      "id": "WF-GHUZA",
+      "lexemeIds": [
+        "L-GHUZA"
+      ]
+    },
+    "lexemeIds": [
+      "L-GHUZA"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-IBZAP1E",
+    "form": "ибзапӀэ",
+    "ipa": "jəbzaːpʼɐ",
+    "primaryMeaning": "kesik, yarık, çentik",
+    "secondaryMeanings": [],
+    "semanticDomains": [],
+    "notes": "Faz 2 Adım 73: 17.Amjad + 5.Qarden",
+    "source": "faz2_adim73_grup5_6-2026",
+    "wordFamily": {
+      "id": "WF-IBZAP",
+      "lexemeIds": [
+        "L-IBZAP-E"
+      ]
+    },
+    "lexemeIds": [
+      "L-IBZAP-E"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-IGHEP1ESHCH1",
+    "form": "игъэпӀэщӀ",
+    "ipa": "jəʁɐpʼɐɕʼ",
+    "primaryMeaning": "mertek, çatı kirişi (стропило)",
+    "secondaryMeanings": [],
+    "semanticDomains": [],
+    "notes": "Faz 2 Adım 73: 14-20 Jonty + Ziwar (5 sözlük)",
+    "source": "faz2_adim73_grup5_6-2026",
+    "wordFamily": {
+      "id": "WF-IGHEP1ESHCH1",
+      "lexemeIds": [
+        "L-IGHEP-ESHCH-ASHCH"
+      ]
+    },
+    "lexemeIds": [
+      "L-IGHEP-ESHCH-ASHCH"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-IGUESHCHYGUE",
+    "form": "игъуэщыгъуэ",
+    "ipa": "jəʁʷɐɕəʁʷɐ",
+    "primaryMeaning": "tam sırası, uygun vakit",
+    "secondaryMeanings": [],
+    "semanticDomains": [],
+    "notes": "Faz 2 Adım 73: KBD (своевременность)",
+    "source": "faz2_adim73_grup5_6-2026",
+    "wordFamily": {
+      "id": "WF-IGUESHCHYGUE",
+      "lexemeIds": [
+        "L-IGUESHCHYGUE"
+      ]
+    },
+    "lexemeIds": [
+      "L-IGUESHCHYGUE"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-IK1EZHYM",
+    "form": "икӀэжым",
+    "ipa": "jəkʼɐʒəm",
+    "primaryMeaning": "sonunda, neticede",
+    "secondaryMeanings": [],
+    "semanticDomains": [],
+    "notes": "Faz 2 Adım 73: KBD (в результате)",
+    "source": "faz2_adim73_grup5_6-2026",
+    "wordFamily": {
+      "id": "WF-IK1EZHYM",
+      "lexemeIds": [
+        "L-IK1EZHYM"
+      ]
+    },
+    "lexemeIds": [
+      "L-IK1EZHYM"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-ILHXEN",
+    "form": "илъхэн",
+    "ipa": "jəɬxɐn",
+    "primaryMeaning": "girmek, yerleştirmek, girdi",
+    "secondaryMeanings": [],
+    "semanticDomains": [],
+    "notes": "Faz 2 Adım 73: 14-19 Jonty (ввод/entering)",
+    "source": "faz2_adim73_grup5_6-2026",
+    "wordFamily": {
+      "id": "WF-ILHXEN",
+      "lexemeIds": [
+        "L-ILHXEN"
+      ]
+    },
+    "lexemeIds": [
+      "L-ILHXEN"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-IRAGHERSYK1",
+    "form": "гъэрсыкӀ",
+    "ipa": "ʁɐrsəkʼ",
+    "primaryMeaning": "limiti aşmak, fazla çekmek",
+    "secondaryMeanings": [],
+    "semanticDomains": [],
+    "notes": "Faz 2 Adım 73: 14-20 Jonty + Ziwar (5 sözlük)",
+    "source": "faz2_adim73_grup5_6-2026",
+    "wordFamily": {
+      "id": "WF-IRAGHERSYK1",
+      "lexemeIds": [
+        "L-IRAGHERSYK-A"
+      ]
+    },
+    "lexemeIds": [
+      "L-IRAGHERSYK-A"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-IRAUDEK1",
+    "form": "ираудэкӀ",
+    "ipa": "jəraːwdɐkʼ",
+    "primaryMeaning": "çarpılan sayı (множимое)",
+    "secondaryMeanings": [],
+    "semanticDomains": [],
+    "notes": "Faz 2 Adım 73: KBD (матем. множимое)",
+    "source": "faz2_adim73_grup5_6-2026",
+    "wordFamily": {
+      "id": "WF-IRAUDEK1",
+      "lexemeIds": [
+        "L-IRAUDEK1"
+      ]
+    },
+    "lexemeIds": [
+      "L-IRAUDEK1"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-IRIZHE",
+    "form": "ирижэ",
+    "ipa": "jərəʒɐ",
+    "primaryMeaning": "akıcı, seri (беглый/fluent)",
+    "secondaryMeanings": [],
+    "semanticDomains": [],
+    "notes": "Faz 2 Adım 73: 15-20 Jonty + Ziwar",
+    "source": "faz2_adim73_grup5_6-2026",
+    "wordFamily": {
+      "id": "WF-IRIZHE",
+      "lexemeIds": [
+        "L-IRIZHEU"
+      ]
+    },
+    "lexemeIds": [
+      "L-IRIZHEU"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-ISHCHKHYKHA",
+    "form": "ищхыхьа",
+    "ipa": "jəɕxəħaː",
+    "primaryMeaning": "gevşek, sarkık, laçka",
+    "secondaryMeanings": [],
+    "semanticDomains": [],
+    "notes": "Faz 2 Adım 73: KBD (slack/свисать)",
+    "source": "faz2_adim73_grup5_6-2026",
+    "wordFamily": {
+      "id": "WF-ISHCHKHYKHA",
+      "lexemeIds": [
+        "L-ISHCHKHYKHA"
+      ]
+    },
+    "lexemeIds": [
+      "L-ISHCHKHYKHA"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-K1AP1INE",
+    "form": "кӀапӀинэ",
+    "ipa": "kʼaːpʼinɐ",
+    "primaryMeaning": "ot/saman yığını, tınaz (копна)",
+    "secondaryMeanings": [],
+    "semanticDomains": [],
+    "notes": "Faz 2 Adım 73: 17.Amjad + 5.Qarden",
+    "source": "faz2_adim73_grup5_6-2026",
+    "wordFamily": {
+      "id": "WF-K1AP1INE",
+      "lexemeIds": [
+        "L-K-AP-INE"
+      ]
+    },
+    "lexemeIds": [
+      "L-K-AP-INE"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-K1EMP1YRAFE",
+    "form": "кӀэмпӀырафэ",
+    "ipa": "kʼɐmpʼəraːfɐ",
+    "primaryMeaning": "zar, membran, fasya",
+    "secondaryMeanings": [],
+    "semanticDomains": [],
+    "notes": "Faz 2 Adım 73: 17.Amjad + 5.Qarden + 6.Sherdjes",
+    "source": "faz2_adim73_grup5_6-2026",
+    "wordFamily": {
+      "id": "WF-K1EMP1YRAFE",
+      "lexemeIds": [
+        "L-K-EMP-YRAFE"
+      ]
+    },
+    "lexemeIds": [
+      "L-K-EMP-YRAFE"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-K1EMSHCHHEM",
+    "form": "кӀэмщхьэм",
+    "ipa": "kʼɐmɕħɐm",
+    "primaryMeaning": "kalın sopa, lobut (дубинка)",
+    "secondaryMeanings": [],
+    "semanticDomains": [],
+    "notes": "Faz 2 Adım 73: 17.Amjad + 5.Qarden",
+    "source": "faz2_adim73_grup5_6-2026",
+    "wordFamily": {
+      "id": "WF-K1EMSHCHHEM",
+      "lexemeIds": [
+        "L-K-EMSHCHHEM"
+      ]
+    },
+    "lexemeIds": [
+      "L-K-EMSHCHHEM"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-K1EMYSHCHTYKH",
+    "form": "кӀэмыщтыкъ",
+    "ipa": "kʼɐməɕtəqʹ",
+    "primaryMeaning": "bozdoğan kuşu (кобчик/merlin)",
+    "secondaryMeanings": [],
+    "semanticDomains": [],
+    "notes": "Faz 2 Adım 73: 6.Sherdjes",
+    "source": "faz2_adim73_grup5_6-2026",
+    "wordFamily": {
+      "id": "WF-K1EMYSHCHTYKH",
+      "lexemeIds": [
+        "L-K-EMYSHCHTYKE"
+      ]
+    },
+    "lexemeIds": [
+      "L-K-EMYSHCHTYKE"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-K1ERYPS",
+    "form": "кӀэрыпс",
+    "ipa": "kʼɐrəps",
+    "primaryMeaning": "ince, zarif, rafine",
+    "secondaryMeanings": [],
+    "semanticDomains": [],
+    "notes": "Faz 2 Adım 73: 14-20 Jonty + Ziwar (5 sözlük)",
+    "source": "faz2_adim73_grup5_6-2026",
+    "wordFamily": {
+      "id": "WF-K1ERYPS",
+      "lexemeIds": [
+        "L-K-ERYPS"
+      ]
+    },
+    "lexemeIds": [
+      "L-K-ERYPS"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-K1ERYGHAZHE",
+    "form": "кӀэрыгъажьэ",
+    "ipa": "kʼɐrəʁaːʑɐ",
+    "primaryMeaning": "lehim / yapışma-yanma",
+    "secondaryMeanings": [],
+    "semanticDomains": [],
+    "notes": "Faz 2 Adım 73: 15-20 Jonty (2-li aile: yapışmaz + lehim)",
+    "source": "faz2_adim73_grup5_6-2026",
+    "wordFamily": {
+      "id": "WF-K1ERYGHAZHE",
+      "lexemeIds": [
+        "L-K-ERYZYMYGHAZHE",
+        "L-K1ERYGAZHE"
+      ]
+    },
+    "lexemeIds": [
+      "L-K-ERYZYMYGHAZHE",
+      "L-K1ERYGAZHE"
+    ],
+    "productivity": {
+      "lemmaCount": 2,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-K1ET1YRZHINE",
+    "form": "кӀэтӀыржинэ",
+    "ipa": "kʼɐtʼərʒinɐ",
+    "primaryMeaning": "angarya, ağır zorunlu iş (каторга)",
+    "secondaryMeanings": [],
+    "semanticDomains": [],
+    "notes": "Faz 2 Adım 73: 14-20 Jonty + Ziwar (5 sözlük)",
+    "source": "faz2_adim73_grup5_6-2026",
+    "wordFamily": {
+      "id": "WF-K1ET1YRZHINE",
+      "lexemeIds": [
+        "L-K-ET-YRZHINE"
+      ]
+    },
+    "lexemeIds": [
+      "L-K-ET-YRZHINE"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-K1UASE",
+    "form": "кӀуасэ",
+    "ipa": "kʼʷaːsɐ",
+    "primaryMeaning": "kız kaçırma / kaçarak evlenen kız",
+    "secondaryMeanings": [],
+    "semanticDomains": [],
+    "notes": "Faz 2 Adım 73: 17.Amjad + 5.Qarden",
+    "source": "faz2_adim73_grup5_6-2026",
+    "wordFamily": {
+      "id": "WF-K1UASE",
+      "lexemeIds": [
+        "L-K-UASE"
+      ]
+    },
+    "lexemeIds": [
+      "L-K-UASE"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-K1UT1KUEEPS",
+    "form": "кӀутӀкъуэпс",
+    "ipa": "kʼʷətʼqʷʹɐps",
+    "primaryMeaning": "fallop tüpleri",
+    "secondaryMeanings": [],
+    "semanticDomains": [],
+    "notes": "Faz 2 Adım 73: 14-20 Jonty + Ziwar (5 sözlük)",
+    "source": "faz2_adim73_grup5_6-2026",
+    "wordFamily": {
+      "id": "WF-K1UT1KUEEPS",
+      "lexemeIds": [
+        "L-K-UT-KUEEPS"
+      ]
+    },
+    "lexemeIds": [
+      "L-K-UT-KUEEPS"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-K1ATELATE",
+    "form": "кӀатэлъатэ",
+    "ipa": "kʼaːtɐɬaːtɐ",
+    "primaryMeaning": "eliçabuk, hızlı",
+    "secondaryMeanings": [],
+    "semanticDomains": [],
+    "notes": "Faz 2 Adım 73: KBD (незамедлительно)",
+    "source": "faz2_adim73_grup5_6-2026",
+    "wordFamily": {
+      "id": "WF-K1ATELATE",
+      "lexemeIds": [
+        "L-K1ATELATE"
+      ]
+    },
+    "lexemeIds": [
+      "L-K1ATELATE"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-K1EIT",
+    "form": "кӀэит",
+    "ipa": "kʼɐjit",
+    "primaryMeaning": "ardınca, peşinden (вслед)",
+    "secondaryMeanings": [],
+    "semanticDomains": [],
+    "notes": "Faz 2 Adım 73: KBD (вслед, вдогонку)",
+    "source": "faz2_adim73_grup5_6-2026",
+    "wordFamily": {
+      "id": "WF-K1EIT",
+      "lexemeIds": [
+        "L-K1EIT"
+      ]
+    },
+    "lexemeIds": [
+      "L-K1EIT"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-K1EZERYKHE",
+    "form": "кӀэзэрыхъэ",
+    "ipa": "kʼɐzɐrəχɐ",
+    "primaryMeaning": "dosya (файл)",
+    "secondaryMeanings": [],
+    "semanticDomains": [],
+    "notes": "Faz 2 Adım 73: KBD (bilgisayar/ofis: dosya)",
+    "source": "faz2_adim73_grup5_6-2026",
+    "wordFamily": {
+      "id": "WF-K1EZERYKHE",
+      "lexemeIds": [
+        "L-K1EZERYKHE"
+      ]
+    },
+    "lexemeIds": [
+      "L-K1EZERYKHE"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-K1UEK1UEL",
+    "form": "кӀуэкӀуэл",
+    "ipa": "kʼʷɐkʼʷɐl",
+    "primaryMeaning": "karamuk otu, kadın tuzluğu",
+    "secondaryMeanings": [],
+    "semanticDomains": [],
+    "notes": "Faz 2 Adım 73: 17.Amjad (см. кӀуэкӀуол)",
+    "source": "faz2_adim73_grup5_6-2026",
+    "wordFamily": {
+      "id": "WF-K1UEK1UEL",
+      "lexemeIds": [
+        "L-K1UEK1UEL"
+      ]
+    },
+    "lexemeIds": [
+      "L-K1UEK1UEL"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-K1YPKHESHCH1",
+    "form": "кӀыпхъэщӀ",
+    "ipa": "kʼəpχɐɕʼ",
+    "primaryMeaning": "mühendis, makinist, teknisyen",
+    "secondaryMeanings": [],
+    "semanticDomains": [],
+    "notes": "Faz 2 Adım 73: KBD (инженер/механик)",
+    "source": "faz2_adim73_grup5_6-2026",
+    "wordFamily": {
+      "id": "WF-K1YPKHESHCH1",
+      "lexemeIds": [
+        "L-K1YPKHESHCH1"
+      ]
+    },
+    "lexemeIds": [
+      "L-K1YPKHESHCH1"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-K1YSH",
+    "form": "кӀыш",
+    "ipa": "kʼəʃ",
+    "primaryMeaning": "işlik, atölye, stüdyo",
+    "secondaryMeanings": [],
+    "semanticDomains": [],
+    "notes": "Faz 2 Adım 73: KBD (мастерская, студия)",
+    "source": "faz2_adim73_grup5_6-2026",
+    "wordFamily": {
+      "id": "WF-K1YSH",
+      "lexemeIds": [
+        "L-K1YSH"
+      ]
+    },
+    "lexemeIds": [
+      "L-K1YSH"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-K1YSHCH1EKHE",
+    "form": "кӀыщӀэхьэ",
+    "ipa": "kʼəɕʼɐħɐ",
+    "primaryMeaning": "ulaşmak, yetişmek",
+    "secondaryMeanings": [],
+    "semanticDomains": [],
+    "notes": "Faz 2 Adım 73: KBD (быть достигнутым)",
+    "source": "faz2_adim73_grup5_6-2026",
+    "wordFamily": {
+      "id": "WF-K1YSHCH1EKHE",
+      "lexemeIds": [
+        "L-K1YSHCH1EKHEZHYN"
+      ]
+    },
+    "lexemeIds": [
+      "L-K1YSHCH1EKHEZHYN"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-KALGUL",
+    "form": "къалъгъулъ",
+    "ipa": "qʹaːɬʁʷəɬ",
+    "primaryMeaning": "kokuluyonca, taş yoncası (донник)",
+    "secondaryMeanings": [],
+    "semanticDomains": [],
+    "notes": "Faz 2 Adım 73: KBD bot. (донник)",
+    "source": "faz2_adim73_grup5_6-2026",
+    "wordFamily": {
+      "id": "WF-KALGUL",
+      "lexemeIds": [
+        "L-KALGUL"
+      ]
+    },
+    "lexemeIds": [
+      "L-KALGUL"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-QHURATY",
+    "form": "къураты",
+    "ipa": "qʹʷəraːtə",
+    "primaryMeaning": "Kurati at ırkı",
+    "secondaryMeanings": [],
+    "semanticDomains": [],
+    "notes": "Faz 2 Adım 73: 18.Kbd-Ru&En + 5.Qarden + 6.Sherdjes + 1.Ady",
+    "source": "faz2_adim73_grup5_6-2026",
+    "wordFamily": {
+      "id": "WF-QURAT",
+      "lexemeIds": [
+        "L-KBD-02614"
+      ]
+    },
+    "lexemeIds": [
+      "L-KBD-02614"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-QHANGHEP1IY",
+    "form": "къангъэпӀий",
+    "ipa": "qʹaːnʁɐpʼij",
+    "primaryMeaning": "kelebek",
+    "secondaryMeanings": [],
+    "semanticDomains": [],
+    "notes": "Faz 2 Adım 73: 6.Sherdjes (хьэндрабгъуэ)",
+    "source": "faz2_adim73_grup5_6-2026",
+    "wordFamily": {
+      "id": "WF-QHANGHEP1IY",
+      "lexemeIds": [
+        "L-KEANGHEP-IY"
+      ]
+    },
+    "lexemeIds": [
+      "L-KEANGHEP-IY"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-QHEBYSHCHK1EZH",
+    "form": "къэбыщкӀэж",
+    "ipa": "qʹɐbəɕkʼɐʒ",
+    "primaryMeaning": "ertesi günden sonraki gün (üç gün sonra)",
+    "secondaryMeanings": [],
+    "semanticDomains": [],
+    "notes": "Faz 2 Adım 73: 8.Ady-Tur_Huvaj",
+    "source": "faz2_adim73_grup5_6-2026",
+    "wordFamily": {
+      "id": "WF-QHEBYSHCHK1EZH",
+      "lexemeIds": [
+        "L-KEBYSHCHK1EZH"
+      ]
+    },
+    "lexemeIds": [
+      "L-KEBYSHCHK1EZH"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-KEBZEBZEKH",
+    "form": "къебзэбзэх",
+    "ipa": "qʹejbzɐbzɐx",
+    "primaryMeaning": "sağanak yağmur",
+    "secondaryMeanings": [],
+    "semanticDomains": [],
+    "notes": "Faz 2 Adım 73: 8.Ady-Tur_Huvaj",
+    "source": "faz2_adim73_grup5_6-2026",
+    "wordFamily": {
+      "id": "WF-KEBZEBZEKH",
+      "lexemeIds": [
+        "L-KEBZEBZEKH"
+      ]
+    },
+    "lexemeIds": [
+      "L-KEBZEBZEKH"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-KEE1YZYX",
+    "form": "къеӀызых",
+    "ipa": "qʹejʔəzəx",
+    "primaryMeaning": "bekleme/kabul odası (приёмная)",
+    "secondaryMeanings": [],
+    "semanticDomains": [],
+    "notes": "Faz 2 Adım 73: 14-20 Jonty + Ziwar (5 sözlük)",
+    "source": "faz2_adim73_grup5_6-2026",
+    "wordFamily": {
+      "id": "WF-KEE1YZYX",
+      "lexemeIds": [
+        "L-KEE-YZYX"
+      ]
+    },
+    "lexemeIds": [
+      "L-KEE-YZYX"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-QHEBEKHAU",
+    "form": "къэбэкъауэ",
+    "ipa": "qʹɐbɐqʹaːwɐ",
+    "primaryMeaning": "volkan püskürmesi, patlama",
+    "secondaryMeanings": [],
+    "semanticDomains": [],
+    "notes": "Faz 2 Adım 73: 14-20 Jonty + Ziwar + 6.Sherdjes (6 sözlük)",
+    "source": "faz2_adim73_grup5_6-2026",
+    "wordFamily": {
+      "id": "WF-KEEBEKEA",
+      "lexemeIds": [
+        "L-KEEBEKEAUE"
+      ]
+    },
+    "lexemeIds": [
+      "L-KEEBEKEAUE"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-QHEBENEBE",
+    "form": "къебэнебэ",
+    "ipa": "qʹejbɐnɐbɐ",
+    "primaryMeaning": "sendelemek, dengesiz olmak",
+    "secondaryMeanings": [],
+    "semanticDomains": [],
+    "notes": "Faz 2 Adım 73: 14-20 Jonty + Ziwar (5 sözlük)",
+    "source": "faz2_adim73_grup5_6-2026",
+    "wordFamily": {
+      "id": "WF-KEEBENEBEN",
+      "lexemeIds": [
+        "L-KEEBENEBEN"
+      ]
+    },
+    "lexemeIds": [
+      "L-KEEBENEBEN"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-QHEEDEHHEX",
+    "form": "къэдэхьэх",
+    "ipa": "qʹɐdɐħɐx",
+    "primaryMeaning": "yemlemek, cezbetmek",
+    "secondaryMeanings": [],
+    "semanticDomains": [],
+    "notes": "Faz 2 Adım 73: 14-20 Jonty + Ziwar (5 sözlük)",
+    "source": "faz2_adim73_grup5_6-2026",
+    "wordFamily": {
+      "id": "WF-QHEEDEHHEX",
+      "lexemeIds": [
+        "L-KEEDEHEXYN"
+      ]
+    },
+    "lexemeIds": [
+      "L-KEEDEHEXYN"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-QHEETEN",
+    "form": "къэетэн",
+    "ipa": "qʹɐjɐtɐn",
+    "primaryMeaning": "sinirlenme, tedirginlik",
+    "secondaryMeanings": [],
+    "semanticDomains": [],
+    "notes": "Faz 2 Adım 73: 15-20 Jonty + Ziwar",
+    "source": "faz2_adim73_grup5_6-2026",
+    "wordFamily": {
+      "id": "WF-QHEETEN",
+      "lexemeIds": [
+        "L-KEEETENYGHE"
+      ]
+    },
+    "lexemeIds": [
+      "L-KEEETENYGHE"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-QHEGHABLE",
+    "form": "къэгъаблэ",
+    "ipa": "qʹɐʁaːblɐ",
+    "primaryMeaning": "flaş, ani parıltı (вспышка)",
+    "secondaryMeanings": [],
+    "semanticDomains": [],
+    "notes": "Faz 2 Adım 73: 13-20 Jonty + Ziwar (7 sözlük)",
+    "source": "faz2_adim73_grup5_6-2026",
+    "wordFamily": {
+      "id": "WF-QHEGHABLE",
+      "lexemeIds": [
+        "L-KEEGHABLE"
+      ]
+    },
+    "lexemeIds": [
+      "L-KEEGHABLE"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-QHEGHEKHERDZHE",
+    "form": "къэгъэхъэрджэ",
+    "ipa": "qʹɐʁɐχɐrdʒɐ",
+    "primaryMeaning": "çekip çıkarmak, yarar sağlamak",
+    "secondaryMeanings": [],
+    "semanticDomains": [],
+    "notes": "Faz 2 Adım 73: 6.Sherdjes",
+    "source": "faz2_adim73_grup5_6-2026",
+    "wordFamily": {
+      "id": "WF-QHEGHEKHERDZHE",
+      "lexemeIds": [
+        "L-KEEGHEKHERDZHEN"
+      ]
+    },
+    "lexemeIds": [
+      "L-KEEGHEKHERDZHEN"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-QHEGHETEREFER",
+    "form": "къэгъэтэрэфэрэ",
+    "ipa": "qʹɐʁɐtɐrɐfɐrɐ",
+    "primaryMeaning": "tazelemek, yenilemek",
+    "secondaryMeanings": [],
+    "semanticDomains": [],
+    "notes": "Faz 2 Adım 73: 14-20 Jonty + Ziwar (5 sözlük)",
+    "source": "faz2_adim73_grup5_6-2026",
+    "wordFamily": {
+      "id": "WF-KEEGHETEREFEREN",
+      "lexemeIds": [
+        "L-KEEGHETEREFEREN"
+      ]
+    },
+    "lexemeIds": [
+      "L-KEEGHETEREFEREN"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-QHELAUE",
+    "form": "къелауэ",
+    "ipa": "qʹejlaːwɐ",
+    "primaryMeaning": "hayatta kalan, sağ kurtulan",
+    "secondaryMeanings": [],
+    "semanticDomains": [],
+    "notes": "Faz 2 Adım 73: 14-20 Jonty + Ziwar (5 sözlük)",
+    "source": "faz2_adim73_grup5_6-2026",
+    "wordFamily": {
+      "id": "WF-QHELAUE",
+      "lexemeIds": [
+        "L-KEELAUE"
+      ]
+    },
+    "lexemeIds": [
+      "L-KEELAUE"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-LHEZHYH",
+    "form": "лъэжыхь",
+    "ipa": "ɬɐʒəħ",
+    "primaryMeaning": "kovalamak, peşinden koşmak",
+    "secondaryMeanings": [],
+    "semanticDomains": [],
+    "notes": "Faz 2 Adım 73: 14-20 Jonty + Ziwar (5 sözlük)",
+    "source": "faz2_adim73_grup5_6-2026",
+    "wordFamily": {
+      "id": "WF-LHEZHYH",
+      "lexemeIds": [
+        "L-KEELHEZHYHYN"
+      ]
+    },
+    "lexemeIds": [
+      "L-KEELHEZHYHYN"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-KHASK1EN",
+    "form": "къаскӀэн",
+    "ipa": "qʹaːskʼɐn",
+    "primaryMeaning": "irkilmek, şaşırıp kalmak",
+    "secondaryMeanings": [],
+    "semanticDomains": [],
+    "notes": "Faz 2 Adım 73: KBD (прийти в недоумение)",
+    "source": "faz2_adim73_grup5_6-2026",
+    "wordFamily": {
+      "id": "WF-KHASK1EN",
+      "lexemeIds": [
+        "L-KASK1EN"
+      ]
+    },
+    "lexemeIds": [
+      "L-KASK1EN"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-LOAN-KAZNA",
+    "form": "кӀэзонэ",
+    "primaryMeaning": "Hazine, devlet mali (odunc)",
+    "ipa": null,
+    "semanticDomains": [],
+    "etymologyType": "borrowed",
+    "donorLanguage": "ru",
+    "source": "faz2_adim73_grup5_6-2026",
+    "wordFamily": {
+      "id": "WF-K_EZONE",
+      "lexemeIds": [
+        "L-K-EZONE"
+      ]
+    },
+    "lexemeIds": [
+      "L-K-EZONE"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-LOAN-KASHTAN-TAU",
+    "form": "каштан-тау",
+    "primaryMeaning": "Kastan-Tav dagi (odunc bilesik)",
+    "ipa": null,
+    "semanticDomains": [],
+    "etymologyType": "loan_compound",
+    "donorLanguage": "trk",
+    "source": "faz2_adim73_grup5_6-2026",
+    "wordFamily": {
+      "id": "WF-LOAN-KASHTAN-TAU",
+      "lexemeIds": [
+        "L-KASHTAN-TAU"
+      ]
+    },
+    "lexemeIds": [
+      "L-KASHTAN-TAU"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
   }
 ]
