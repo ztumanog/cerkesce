@@ -15330,7 +15330,7 @@
       "kabardian": "щӀэ"
     },
     "productivity": {
-      "lemmaCount": 441,
+      "lemmaCount": 442,
       "dictionarySources": 5,
       "corpusFrequency": 1190,
       "adyFreq": 2318,
@@ -15626,6 +15626,7 @@
         "L-SHCH-ESHCHESHCH",
         "L-SHCH-EU-UK-YN",
         "L-SHCH-EZYDZHEZH",
+        "L-PYSHCH-AP-E",
         "L-SHCH-EPXUELHE",
         "L-SHCH-ET-YSYK-A",
         "L-SHCH-E-UL-E",
@@ -16174,6 +16175,7 @@
       "L-SHCH-ESHCHESHCH",
       "L-SHCH-EU-UK-YN",
       "L-SHCH-EZYDZHEZH",
+      "L-PYSHCH-AP-E",
       "L-SHCH-EPXUELHE",
       "L-SHCH-ET-YSYK-A",
       "L-SHCH-E-UL-E",
@@ -17235,7 +17237,7 @@
       "kabardian": "шэ"
     },
     "productivity": {
-      "lemmaCount": 448,
+      "lemmaCount": 449,
       "dictionarySources": 18,
       "corpusFrequency": 13292,
       "adyFreq": 816,
@@ -17656,6 +17658,7 @@
         "L-TEUDA",
         "L-BOSTSEYK-E",
         "L-BOSTSEY",
+        "L-MESIL",
         "L-DIAMETR",
         "L-SHEGHUE",
         "L-KEADYR",
@@ -18116,6 +18119,7 @@
       "L-TEUDA",
       "L-BOSTSEYK-E",
       "L-BOSTSEY",
+      "L-MESIL",
       "L-DIAMETR",
       "L-SHEGHUE",
       "L-KEADYR",
@@ -25320,7 +25324,7 @@
       "kabardian": "щы"
     },
     "productivity": {
-      "lemmaCount": 455,
+      "lemmaCount": 456,
       "corpusFrequency": 10017
     },
     "notes": "C-11.4: uc koku.",
@@ -25736,6 +25740,7 @@
         "L-KEYZESHCH-EKUEEZHYN",
         "L-SHCHY-ENK-E",
         "L-ZYKEEGHESHCH-EN",
+        "L-SHCHYMY-A",
         "L-ZYF-ESHCHYN",
         "L-ZEXESHCHYHYN",
         "L-K-ERISHCH-EN",
@@ -26438,6 +26443,7 @@
       "L-KEYZESHCH-EKUEEZHYN",
       "L-SHCHY-ENK-E",
       "L-ZYKEEGHESHCH-EN",
+      "L-SHCHYMY-A",
       "L-ZYF-ESHCHYN",
       "L-ZEXESHCHYHYN",
       "L-K-ERISHCH-EN",
@@ -26510,6 +26516,7 @@
         "L-ZHEDEZ",
         "L-ZHENAXUE",
         "L-ZHENUZ",
+        "L-MYZE-MYT-E",
         "L-AUTO-00328",
         "L-AUTO-00589",
         "L-AUTO-01354",
@@ -26576,6 +26583,7 @@
       "L-ZHEDEZ",
       "L-ZHENAXUE",
       "L-ZHENUZ",
+      "L-MYZE-MYT-E",
       "L-AUTO-00328",
       "L-AUTO-00589",
       "L-AUTO-01354",
@@ -26613,7 +26621,7 @@
       "L-BRATOV-BIRD-040"
     ],
     "productivity": {
-      "lemmaCount": 48,
+      "lemmaCount": 49,
       "corpusFrequency": 0
     }
   },
@@ -42987,6 +42995,7 @@
         "L-CHYN-ADY",
         "L-VERIFIED-00911",
         "L-VERIFIED-02532",
+        "L-CHYXUGHURSHCHYPE",
         "L-KEYXECHYNYGHE",
         "L-WIKT-KBD-30022",
         "L-WIKT-KBD-32884",
@@ -43008,13 +43017,14 @@
       "L-CHYN-ADY",
       "L-VERIFIED-00911",
       "L-VERIFIED-02532",
+      "L-CHYXUGHURSHCHYPE",
       "L-KEYXECHYNYGHE",
       "L-WIKT-KBD-30022",
       "L-WIKT-KBD-32884",
       "L-WIKT-KBD-36892"
     ],
     "productivity": {
-      "lemmaCount": 7,
+      "lemmaCount": 8,
       "corpusFrequency": 19
     }
   },
@@ -50946,7 +50956,7 @@
       "0": "l",
       "1": "o",
       "2": "w",
-      "lemmaCount": 2,
+      "lemmaCount": 3,
       "corpusFrequency": 86
     },
     "notes": "Faz 15B",
@@ -50955,7 +50965,8 @@
     "created": "2026-11-03T21:24:27.393797",
     "lexemeIds": [
       "L-PSAOU",
-      "L-PSAU"
+      "L-PSAU",
+      "L-SAPSAUUE"
     ]
   },
   {
@@ -67635,6 +67646,7 @@
       "L-ZERYDZA",
       "L-LAKUESHCH1EDZ",
       "L-K1EDZ",
+      "L-PY1UDZA",
       "L-TEZYDZE",
       "L-PY1UDZAGE",
       "L-KHEDZ",
@@ -67653,7 +67665,7 @@
     "productivity": {
       "lexemeCount": 372,
       "conceptCount": 176,
-      "lemmaCount": 372,
+      "lemmaCount": 373,
       "corpusFrequency": 1108
     },
     "_source": "lexemes-sync-2026",
@@ -68018,6 +68030,7 @@
         "L-ZERYDZA",
         "L-LAKUESHCH1EDZ",
         "L-K1EDZ",
+        "L-PY1UDZA",
         "L-TEZYDZE",
         "L-PY1UDZAGE",
         "L-KHEDZ",
@@ -93637,6 +93650,7 @@
       "L-K-ELHYSHCH-EPKHUEN",
       "L-KEEPKHUX",
       "L-KEYK-ELHYPKHUEN",
+      "L-SHXYNTEPKHUE",
       "L-PKHURYLHXUEGHU",
       "L-PYPKHUESHCH",
       "L-EPKHUEZHYN",
@@ -93683,7 +93697,7 @@
     "productivity": {
       "lexemeCount": 112,
       "conceptCount": 53,
-      "lemmaCount": 113,
+      "lemmaCount": 114,
       "corpusFrequency": 426
     },
     "_source": "lexemes-sync-2026",
@@ -93761,6 +93775,7 @@
         "L-K-ELHYSHCH-EPKHUEN",
         "L-KEEPKHUX",
         "L-KEYK-ELHYPKHUEN",
+        "L-SHXYNTEPKHUE",
         "L-PKHURYLHXUEGHU",
         "L-PYPKHUESHCH",
         "L-EPKHUEZHYN",
@@ -126202,6 +126217,7 @@
       "L-BDZYGHE",
       "L-GUBZHETEBDZE",
       "L-NABDZEKUERASHE",
+      "L-BDZYRYBDZ",
       "L-AUTO-00429",
       "L-AUTO-00888",
       "L-WIKT-KBD-28542",
@@ -126218,7 +126234,7 @@
     "productivity": {
       "lexemeCount": 29,
       "conceptCount": 23,
-      "lemmaCount": 29,
+      "lemmaCount": 30,
       "corpusFrequency": 230
     },
     "_source": "lexemes-sync-2026",
@@ -126242,6 +126258,7 @@
         "L-BDZYGHE",
         "L-GUBZHETEBDZE",
         "L-NABDZEKUERASHE",
+        "L-BDZYRYBDZ",
         "L-AUTO-00429",
         "L-AUTO-00888",
         "L-WIKT-KBD-28542",
@@ -134564,6 +134581,7 @@
       "L-SHCHYMYSHCH-E-AUE",
       "L-SHCHYMYSHCH-E",
       "L-IMYSHCH-EU",
+      "L-PAMYSHCH",
       "L-SHCHYMYSHCH-EN",
       "L-AUTO-01368",
       "L-WIKT-KBD-28497",
@@ -134574,7 +134592,7 @@
     "productivity": {
       "lexemeCount": 9,
       "conceptCount": 7,
-      "lemmaCount": 9,
+      "lemmaCount": 10,
       "corpusFrequency": 0
     },
     "_source": "lexemes-sync-2026",
@@ -134584,6 +134602,7 @@
         "L-SHCHYMYSHCH-E-AUE",
         "L-SHCHYMYSHCH-E",
         "L-IMYSHCH-EU",
+        "L-PAMYSHCH",
         "L-SHCHYMYSHCH-EN",
         "L-AUTO-01368",
         "L-WIKT-KBD-28497",
@@ -134777,13 +134796,14 @@
     "lexemeIds": [
       "L-MYSHKEYSH",
       "L-MYSHKEYSHXEM",
+      "L-MYSHCHXYSH",
       "L-WIKT-KBD-29867",
       "L-MYSHKYSHYBZE"
     ],
     "productivity": {
       "lexemeCount": 3,
       "conceptCount": 2,
-      "lemmaCount": 4,
+      "lemmaCount": 5,
       "corpusFrequency": 0
     },
     "_source": "lexemes-sync-2026",
@@ -134792,6 +134812,7 @@
       "lexemeIds": [
         "L-MYSHKEYSH",
         "L-MYSHKEYSHXEM",
+        "L-MYSHCHXYSH",
         "L-WIKT-KBD-29867",
         "L-MYSHKYSHYBZE"
       ]
@@ -182195,6 +182216,7 @@
       "L-SIVOSK-E",
       "L-VAGONZEXUE",
       "L-MYCHYOTNE",
+      "L-SYRT",
       "L-ZHURI",
       "L-ZEPLIN",
       "L-LITRIPSHCH1",
@@ -184819,12 +184841,13 @@
     "source": "faz2_adim76_grup9_10-2026",
     "wordFamily": null,
     "lexemeIds": [
+      "L-KEYMYZ",
       "L-WIKI-00003",
       "L-WIKT-KBD-31016",
       "L-PASTYRMA"
     ],
     "productivity": {
-      "lemmaCount": 3,
+      "lemmaCount": 4,
       "corpusFrequency": 0
     }
   },
@@ -192610,6 +192633,204 @@
       "primaryMeaning": "etrafında sürünmek; çevresini ölçmek",
       "lexemeIds": [
         "L-KEEPSHCHEK-YN"
+      ]
+    }
+  },
+  {
+    "id": "R-KEYREGHESHYN",
+    "form": "къырегъэшын",
+    "primaryMeaning": "kuluçkadan çıkarmak (civciv vb.); ettirgen",
+    "ipa": "/qǝreʁɐʃǝn/",
+    "lexemeIds": [
+      "L-KEYREGHESHYN"
+    ],
+    "source": "curation-paket2c",
+    "wordFamily": {
+      "id": "WF-KEYREGHESHYN",
+      "rootForm": "къырегъэшын",
+      "primaryMeaning": "kuluçkadan çıkarmak (civciv vb.); ettirgen",
+      "lexemeIds": [
+        "L-KEYREGHESHYN"
+      ]
+    }
+  },
+  {
+    "id": "R-MASHCHASHCHHETET",
+    "form": "мащащхьэтет",
+    "primaryMeaning": "silolama / silaj baş sorumlusu",
+    "ipa": "/maɕaɕħɐtet/",
+    "lexemeIds": [
+      "L-MASHCHASHCHHETET"
+    ],
+    "source": "curation-paket2c",
+    "wordFamily": {
+      "id": "WF-MASHCHASHCHHETET",
+      "rootForm": "мащащхьэтет",
+      "primaryMeaning": "silolama / silaj baş sorumlusu",
+      "lexemeIds": [
+        "L-MASHCHASHCHHETET"
+      ]
+    }
+  },
+  {
+    "id": "R-PSHE1ERAME",
+    "form": "пшэӀэрамэ",
+    "primaryMeaning": "kuzu bulutları, kümelenmiş beyaz bulutlar",
+    "ipa": "/pʃɐʔɐramɐ/",
+    "lexemeIds": [
+      "L-PSHE-ERAME"
+    ],
+    "source": "curation-paket2c",
+    "wordFamily": {
+      "id": "WF-PSHE_ERAM",
+      "rootForm": "пшэӀэрамэ",
+      "primaryMeaning": "kuzu bulutları, kümelenmiş beyaz bulutlar",
+      "lexemeIds": [
+        "L-PSHE-ERAME"
+      ]
+    }
+  },
+  {
+    "id": "R-PYGHELYK1YN",
+    "form": "пыгъэлыкӀын",
+    "primaryMeaning": "ön kısmını kızgın demirle dağlamak, yakmak",
+    "ipa": "/pǝʁɐlǝkʼǝn/",
+    "lexemeIds": [
+      "L-PYGHELYK-YN"
+    ],
+    "source": "curation-paket2c",
+    "wordFamily": {
+      "id": "WF-PYGHELYK_YN",
+      "rootForm": "пыгъэлыкӀын",
+      "primaryMeaning": "ön kısmını kızgın demirle dağlamak, yakmak",
+      "lexemeIds": [
+        "L-PYGHELYK-YN"
+      ]
+    }
+  },
+  {
+    "id": "R-UHEHEY",
+    "form": "ухьэхьей",
+    "primaryMeaning": "hey!, imdat!, yetişin! (ünlem)",
+    "ipa": "/wħɐħej/",
+    "lexemeIds": [
+      "L-UHEHEY"
+    ],
+    "source": "curation-paket2c",
+    "wordFamily": {
+      "id": "WF-UHEHEY",
+      "rootForm": "ухьэхьей",
+      "primaryMeaning": "hey!, imdat!, yetişin! (ünlem)",
+      "lexemeIds": [
+        "L-UHEHEY"
+      ]
+    }
+  },
+  {
+    "id": "R-USEEZHYN",
+    "form": "Ӏусэежын",
+    "primaryMeaning": "sımsıkı kapatmak, tıkamak, örmek (kapı/delik)",
+    "ipa": "/ʔʷsɐeʒǝn/",
+    "lexemeIds": [
+      "L-USEEZHYN"
+    ],
+    "source": "curation-paket2c",
+    "wordFamily": {
+      "id": "WF-USEEZHYN",
+      "rootForm": "Ӏусэежын",
+      "primaryMeaning": "sımsıkı kapatmak, tıkamak, örmek (kapı/delik)",
+      "lexemeIds": [
+        "L-USEEZHYN"
+      ]
+    }
+  },
+  {
+    "id": "R-ABYT1E",
+    "form": "абытӀэ",
+    "primaryMeaning": "çift namlulu tarihi çakmaklı tüfek",
+    "ipa": "/abǝtʼɐ/",
+    "lexemeIds": [
+      "L-ABYT-E"
+    ],
+    "source": "curation-paket2c",
+    "wordFamily": {
+      "id": "WF-ABYT",
+      "rootForm": "абытӀэ",
+      "primaryMeaning": "çift namlulu tarihi çakmaklı tüfek",
+      "lexemeIds": [
+        "L-ABYT-E"
+      ]
+    }
+  },
+  {
+    "id": "R-ALER",
+    "form": "алэр",
+    "primaryMeaning": "sazan balığı",
+    "ipa": "/alɐr/",
+    "lexemeIds": [
+      "L-ALER"
+    ],
+    "source": "curation-paket2c",
+    "wordFamily": {
+      "id": "WF-ALER",
+      "rootForm": "алэр",
+      "primaryMeaning": "sazan balığı",
+      "lexemeIds": [
+        "L-ALER"
+      ]
+    }
+  },
+  {
+    "id": "R-ARKUEU",
+    "form": "аркъуу",
+    "primaryMeaning": "yaşlılıktan bacakları eğrilmiş; yaşlılık güçsüzlüğü",
+    "ipa": "/arqʷw/",
+    "lexemeIds": [
+      "L-ARKUEU"
+    ],
+    "source": "curation-paket2c",
+    "wordFamily": {
+      "id": "WF-ARKUEU",
+      "rootForm": "аркъуу",
+      "primaryMeaning": "yaşlılıktan bacakları eğrilmiş; yaşlılık güçsüzlüğü",
+      "lexemeIds": [
+        "L-ARKUEU"
+      ]
+    }
+  },
+  {
+    "id": "R-BZHYRYBZH",
+    "form": "бжырыбж",
+    "primaryMeaning": "uzun menzilli yay",
+    "ipa": "/bʒǝrǝbʒ/",
+    "lexemeIds": [
+      "L-BZHYRYBZH"
+    ],
+    "source": "curation-paket2c",
+    "wordFamily": {
+      "id": "WF-BZHYRYBZH",
+      "rootForm": "бжырыбж",
+      "primaryMeaning": "uzun menzilli yay",
+      "lexemeIds": [
+        "L-BZHYRYBZH"
+      ]
+    }
+  },
+  {
+    "id": "R-ANDZOREY",
+    "form": "андзорей",
+    "primaryMeaning": "Eski Lesken (Anzorey) köyü",
+    "ipa": "/andzorej/",
+    "lexemeIds": [
+      "L-ANDZOREY"
+    ],
+    "source": "curation-paket2c",
+    "wordFamily": {
+      "id": "WF-ANDZOREY",
+      "rootForm": "андзорей",
+      "primaryMeaning": "Eski Lesken (Anzorey) köyü",
+      "lexemeIds": [
+        "L-ANDZOREY"
       ]
     }
   }
