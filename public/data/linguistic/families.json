@@ -26600,6 +26600,7 @@
     },
     "lexemeIds": [
       "L-KEEGHE-ERYXUEN",
+      "L-FAF-ERYXU",
       "L-WIKT-KBD-35681"
     ]
   },
@@ -29176,20 +29177,6 @@
     ]
   },
   {
-    "id": "WF-FAF_ERYXU",
-    "kind": "root-family",
-    "rootIds": [],
-    "rootCount": 0,
-    "lexemeCount": 1,
-    "corpusFrequency": 0,
-    "dialects": {
-      "KBD": 1
-    },
-    "lexemeIds": [
-      "L-FAF-ERYXU"
-    ]
-  },
-  {
     "id": "WF-FAGHUE",
     "kind": "root-family",
     "rootIds": [
@@ -29667,6 +29654,7 @@
       "L-DELAGHE",
       "L-MAFEXER",
       "L-DELEN-KBD",
+      "L-GAFE",
       "L-MYDELE",
       "L-WIKT-KBD-31078",
       "L-WIKT-KBD-31998",
@@ -30055,20 +30043,6 @@
     },
     "lexemeIds": [
       "L-FETISHIZM"
-    ]
-  },
-  {
-    "id": "WF-FETYDZHENDESHEY",
-    "kind": "root-family",
-    "rootIds": [],
-    "rootCount": 0,
-    "lexemeCount": 1,
-    "corpusFrequency": 0,
-    "dialects": {
-      "KBD": 1
-    },
-    "lexemeIds": [
-      "L-FETYDZHENDESHEY"
     ]
   },
   {
@@ -32454,34 +32428,6 @@
     ]
   },
   {
-    "id": "WF-GAB",
-    "kind": "root-family",
-    "rootIds": [],
-    "rootCount": 0,
-    "lexemeCount": 1,
-    "corpusFrequency": 0,
-    "dialects": {
-      "KBD": 1
-    },
-    "lexemeIds": [
-      "L-GABE"
-    ]
-  },
-  {
-    "id": "WF-GAF",
-    "kind": "root-family",
-    "rootIds": [],
-    "rootCount": 0,
-    "lexemeCount": 1,
-    "corpusFrequency": 0,
-    "dialects": {
-      "KBD": 1
-    },
-    "lexemeIds": [
-      "L-GAFE"
-    ]
-  },
-  {
     "id": "WF-GALAKTIK",
     "kind": "loan-family",
     "rootIds": [],
@@ -34694,6 +34640,7 @@
       "L-XEZYGHEGHUAZE",
       "L-GHUAZ",
       "L-SHCHYZYGHEGHUAZE",
+      "L-XEZYSHE",
       "L-XEGHUAZE",
       "L-XEGHEGHUAZEN",
       "L-WIKT-KBD-29199",
@@ -35787,6 +35734,7 @@
       "L-PYGHUELHHEN",
       "L-GHUENEGHUU",
       "L-GHUEMYLEU",
+      "L-ZEGUEGHUXER",
       "L-ZEGHUEPYGHUE",
       "L-GHUETYGHE",
       "L-KEYZE-UXYNYGHE",
@@ -48702,20 +48650,6 @@
     ]
   },
   {
-    "id": "WF-KEEXUH",
-    "kind": "root-family",
-    "rootIds": [],
-    "rootCount": 0,
-    "lexemeCount": 1,
-    "corpusFrequency": 0,
-    "dialects": {
-      "KBD": 1
-    },
-    "lexemeIds": [
-      "L-KEEXUHA"
-    ]
-  },
-  {
     "id": "WF-KEEXUTA",
     "kind": "root-family",
     "rootIds": [
@@ -48792,20 +48726,6 @@
     ]
   },
   {
-    "id": "WF-KEEZYGHELYU",
-    "kind": "root-family",
-    "rootIds": [],
-    "rootCount": 0,
-    "lexemeCount": 1,
-    "corpusFrequency": 0,
-    "dialects": {
-      "KBD": 1
-    },
-    "lexemeIds": [
-      "L-KEEZYGHELYU"
-    ]
-  },
-  {
     "id": "WF-KEEZYGHEP_EYTEY",
     "kind": "root-family",
     "rootIds": [
@@ -48835,20 +48755,6 @@
     },
     "lexemeIds": [
       "L-KEEZYLHETYH"
-    ]
-  },
-  {
-    "id": "WF-KEEZYMYSH",
-    "kind": "root-family",
-    "rootIds": [],
-    "rootCount": 0,
-    "lexemeCount": 1,
-    "corpusFrequency": 0,
-    "dialects": {
-      "KBD": 1
-    },
-    "lexemeIds": [
-      "L-KEEZYMYSHA"
     ]
   },
   {
@@ -49050,20 +48956,6 @@
     ]
   },
   {
-    "id": "WF-KEISHCHESHCH",
-    "kind": "root-family",
-    "rootIds": [],
-    "rootCount": 0,
-    "lexemeCount": 1,
-    "corpusFrequency": 0,
-    "dialects": {
-      "KBD": 1
-    },
-    "lexemeIds": [
-      "L-KEISHCHESHCHA"
-    ]
-  },
-  {
     "id": "WF-KEISHCHYR",
     "kind": "root-family",
     "rootIds": [],
@@ -49075,7 +48967,10 @@
     },
     "lexemeIds": [
       "L-KEISHCHYR"
-    ]
+    ],
+    "rootId": "R-KEISHCHYR",
+    "rootForm": "къищыр",
+    "primaryMeaning": "yansıma (отражение)"
   },
   {
     "id": "WF-KEIT_ET",
@@ -49892,20 +49787,6 @@
     ]
   },
   {
-    "id": "WF-KEYDEZYGHEK_YR",
-    "kind": "root-family",
-    "rootIds": [],
-    "rootCount": 0,
-    "lexemeCount": 1,
-    "corpusFrequency": 0,
-    "dialects": {
-      "KBD": 1
-    },
-    "lexemeIds": [
-      "L-KEYDEZYGHEK-YR"
-    ]
-  },
-  {
     "id": "WF-KEYDYRYGU",
     "kind": "root-family",
     "rootIds": [],
@@ -50185,20 +50066,6 @@
     ]
   },
   {
-    "id": "WF-KEYPYZYSHCH",
-    "kind": "root-family",
-    "rootIds": [],
-    "rootCount": 0,
-    "lexemeCount": 1,
-    "corpusFrequency": 0,
-    "dialects": {
-      "KBD": 1
-    },
-    "lexemeIds": [
-      "L-KEYPYZYSHCHE"
-    ]
-  },
-  {
     "id": "WF-KEYP_ERYHEN",
     "kind": "root-family",
     "rootIds": [
@@ -50274,20 +50141,6 @@
     },
     "lexemeIds": [
       "L-KEYRIUBYDEU"
-    ]
-  },
-  {
-    "id": "WF-KEYSHCHEPSHCHYN",
-    "kind": "root-family",
-    "rootIds": [],
-    "rootCount": 0,
-    "lexemeCount": 1,
-    "corpusFrequency": 0,
-    "dialects": {
-      "KBD": 1
-    },
-    "lexemeIds": [
-      "L-KEYSHCHEPSHCHYN"
     ]
   },
   {
@@ -50502,7 +50355,10 @@
     },
     "lexemeIds": [
       "L-KEYXUEGHUU"
-    ]
+    ],
+    "rootId": "R-KEYXUEGHUU",
+    "rootForm": "къыхуэгъуу",
+    "primaryMeaning": "cezasız olarak, yanına kâr kalarak"
   },
   {
     "id": "WF-KEYXUEK_UEU",
@@ -50631,20 +50487,6 @@
     ]
   },
   {
-    "id": "WF-KEYZERYDEK",
-    "kind": "root-family",
-    "rootIds": [],
-    "rootCount": 0,
-    "lexemeCount": 1,
-    "corpusFrequency": 0,
-    "dialects": {
-      "KBD": 1
-    },
-    "lexemeIds": [
-      "L-KEYZERYDEK-A"
-    ]
-  },
-  {
     "id": "WF-KEYZERYSHCHYKHUAR",
     "kind": "root-family",
     "rootIds": [
@@ -50739,20 +50581,6 @@
     },
     "lexemeIds": [
       "L-KEYZESHCH-EVA"
-    ]
-  },
-  {
-    "id": "WF-KEYZESHCH_EZYGHEST",
-    "kind": "root-family",
-    "rootIds": [],
-    "rootCount": 0,
-    "lexemeCount": 1,
-    "corpusFrequency": 0,
-    "dialects": {
-      "KBD": 1
-    },
-    "lexemeIds": [
-      "L-KEYZESHCH-EZYGHEST"
     ]
   },
   {
@@ -50929,20 +50757,6 @@
     },
     "lexemeIds": [
       "L-KEYZYTEKHUK-A"
-    ]
-  },
-  {
-    "id": "WF-KEYZYXUET",
-    "kind": "root-family",
-    "rootIds": [],
-    "rootCount": 0,
-    "lexemeCount": 1,
-    "corpusFrequency": 0,
-    "dialects": {
-      "KBD": 1
-    },
-    "lexemeIds": [
-      "L-KEYZYXUET"
     ]
   },
   {
@@ -53473,6 +53287,7 @@
       "L-KHUMP1ETS1EDZH",
       "L-DZYXEN",
       "L-KHUMP-ETS-EDZHYLHE",
+      "L-KEEXUHA",
       "L-KHEZH",
       "L-KHUMP-YRE",
       "L-KHUZHYPS",
@@ -63042,6 +62857,9 @@
     },
     "lexemeIds": [
       "L-PXYRYK-YN",
+      "L-ZERYZEPYK",
+      "L-KEYDEZYGHEK-YR",
+      "L-KEYZERYDEK-A",
       "L-ZEGUEK-YK-YN",
       "L-BOTANIK-KBD-28002",
       "L-WIKT-KBD-31248",
@@ -100990,6 +100808,7 @@
       "L-SHCH-YXUGHE",
       "L-SHCH-YKHEY",
       "L-SHCH-YNABZE",
+      "L-XYUMYSHCH-YK-YU",
       "L-SHCH-YNYGHE",
       "L-KEYDESHCH-YN",
       "L-KEYSHCH-YHEP-E",
@@ -103933,6 +103752,7 @@
       "L-KBD-05128",
       "L-KBD-05129",
       "L-KBD-05544",
+      "L-KEEZYMYSHA",
       "L-MYGUESH",
       "L-ZEXUEDIZU",
       "L-KEYDEUERSHERYN",
@@ -105796,6 +105616,7 @@
       "L-XESHCHESHCHEN",
       "L-KEESHCHESHCHEZHYN",
       "L-K-ERYSHCHESHCHYN",
+      "L-KEISHCHESHCHA",
       "L-ZHEDEGHESHCHESHCHEN",
       "L-ZYK-ERYGHESHCHESHCHYN",
       "L-ZEK-ERYSHCHESHCHYN",
@@ -106576,20 +106397,6 @@
     ]
   },
   {
-    "id": "WF-SHCHREMY",
-    "kind": "root-family",
-    "rootIds": [],
-    "rootCount": 0,
-    "lexemeCount": 1,
-    "corpusFrequency": 0,
-    "dialects": {
-      "KBD": 1
-    },
-    "lexemeIds": [
-      "L-SHCHREMY-E"
-    ]
-  },
-  {
     "id": "WF-SHCHSHCHSHCH",
     "kind": "root-family",
     "rootIds": [],
@@ -106601,7 +106408,10 @@
     },
     "lexemeIds": [
       "L-SHCHSHCHSHCH"
-    ]
+    ],
+    "rootId": "R-SHCHSHCHSHCH",
+    "rootForm": "щщщ",
+    "primaryMeaning": "şşş!, sus! (yansıma ünlem)"
   },
   {
     "id": "WF-SHCHT",
@@ -107138,6 +106948,7 @@
       "KBD": 2
     },
     "lexemeIds": [
+      "L-SHCHYMYT-AUE",
       "L-WIKT-KBD-34980",
       "L-SHCHYMYUE"
     ]
@@ -107205,20 +107016,6 @@
     },
     "lexemeIds": [
       "L-SHCHYMYSHYN"
-    ]
-  },
-  {
-    "id": "WF-SHCHYMYT_A",
-    "kind": "root-family",
-    "rootIds": [],
-    "rootCount": 0,
-    "lexemeCount": 1,
-    "corpusFrequency": 0,
-    "dialects": {
-      "KBD": 1
-    },
-    "lexemeIds": [
-      "L-SHCHYMYT-AUE"
     ]
   },
   {
@@ -108009,6 +107806,7 @@
       "L-DESHCHESHCHEN",
       "L-P-ASHCHEU",
       "L-BASHCHYRYBE",
+      "L-KEYPYZYSHCHE",
       "L-KEYXUEGHEZA",
       "L-SHEYBZHEMYSHX",
       "L-SHCHEDAGHE",
@@ -114817,6 +114615,7 @@
     "lexemeIds": [
       "L-ZESHCH-EGHESTAK-UE",
       "L-KEYZESHCH-EGHESTYN",
+      "L-KEYZESHCH-EZYGHEST",
       "L-WIKT-KBD-30116",
       "L-WIKT-KBD-33439",
       "L-WIKT-KBD-34934"
@@ -116382,6 +116181,7 @@
       "L-SYNOLHE-U",
       "L-KHEMASHCHE",
       "L-IGHESYN",
+      "L-SHCHYSYK-YN",
       "L-WIKT-KBD-30066",
       "L-WIKT-KBD-30899",
       "L-WIKT-KBD-30983",
@@ -116713,6 +116513,7 @@
       "L-XETYGHUE",
       "L-PESHCH-ET",
       "L-PESHCH-ETYNYGHE",
+      "L-YAXETYN",
       "L-KEET-EK-YN",
       "L-T-EN",
       "L-ZET",
@@ -118585,20 +118386,6 @@
     ]
   },
   {
-    "id": "WF-TEMYGHEXUEN",
-    "kind": "root-family",
-    "rootIds": [],
-    "rootCount": 0,
-    "lexemeCount": 1,
-    "corpusFrequency": 0,
-    "dialects": {
-      "KBD": 1
-    },
-    "lexemeIds": [
-      "L-TEMYGHEXUEN"
-    ]
-  },
-  {
     "id": "WF-TEMYGUSHXUEU",
     "kind": "root-family",
     "rootIds": [
@@ -119565,6 +119352,7 @@
       "L-KBD-04281",
       "L-KBD-04282",
       "L-KBD-04283",
+      "L-TEMYGHEXUEN",
       "L-WIKT-KBD-33626",
       "L-WIKT-KBD-33657",
       "L-WIKT-KBD-37032",
@@ -137595,20 +137383,6 @@
     ]
   },
   {
-    "id": "WF-XEZYSH",
-    "kind": "root-family",
-    "rootIds": [],
-    "rootCount": 0,
-    "lexemeCount": 1,
-    "corpusFrequency": 0,
-    "dialects": {
-      "KBD": 1
-    },
-    "lexemeIds": [
-      "L-XEZYSHE"
-    ]
-  },
-  {
     "id": "WF-XE_EZYHYN",
     "kind": "root-family",
     "rootIds": [],
@@ -139647,20 +139421,6 @@
     ]
   },
   {
-    "id": "WF-XYUMYSHCH_YK_YU",
-    "kind": "root-family",
-    "rootIds": [],
-    "rootCount": 0,
-    "lexemeCount": 1,
-    "corpusFrequency": 0,
-    "dialects": {
-      "KBD": 1
-    },
-    "lexemeIds": [
-      "L-XYUMYSHCH-YK-YU"
-    ]
-  },
-  {
     "id": "WF-XYVYBZ",
     "kind": "root-family",
     "rootIds": [],
@@ -140265,20 +140025,6 @@
     },
     "lexemeIds": [
       "L-YAVE"
-    ]
-  },
-  {
-    "id": "WF-YAXETYN",
-    "kind": "root-family",
-    "rootIds": [],
-    "rootCount": 0,
-    "lexemeCount": 1,
-    "corpusFrequency": 0,
-    "dialects": {
-      "KBD": 1
-    },
-    "lexemeIds": [
-      "L-YAXETYN"
     ]
   },
   {
@@ -143518,20 +143264,6 @@
     ]
   },
   {
-    "id": "WF-ZEGUEGHU",
-    "kind": "root-family",
-    "rootIds": [],
-    "rootCount": 0,
-    "lexemeCount": 1,
-    "corpusFrequency": 0,
-    "dialects": {
-      "KBD": 1
-    },
-    "lexemeIds": [
-      "L-ZEGUEGHUXER"
-    ]
-  },
-  {
     "id": "WF-ZEGUEP",
     "kind": "root-family",
     "rootIds": [
@@ -145049,20 +144781,6 @@
     },
     "lexemeIds": [
       "L-ZERYZEK-ELHYK-UER"
-    ]
-  },
-  {
-    "id": "WF-ZERYZEPYK",
-    "kind": "root-family",
-    "rootIds": [],
-    "rootCount": 0,
-    "lexemeCount": 1,
-    "corpusFrequency": 0,
-    "dialects": {
-      "KBD": 1
-    },
-    "lexemeIds": [
-      "L-ZERYZEPYK"
     ]
   },
   {
@@ -147607,7 +147325,10 @@
     },
     "lexemeIds": [
       "L-ZHAUE-KBD"
-    ]
+    ],
+    "rootId": "R-ZHAUE_KBD",
+    "rootForm": "жауэ",
+    "primaryMeaning": "donmuş, katılaşmış"
   },
   {
     "id": "WF-ZHAZH",
@@ -163421,6 +163142,46 @@
     "primaryMeaning": "kabir meleği / sorgulayan melek (сэро)",
     "lexemeIds": [
       "L-WIKT-KBD-29567"
+    ],
+    "memberCount": 1
+  },
+  {
+    "id": "WF-GE",
+    "rootId": "R-GE",
+    "rootForm": "гэ",
+    "primaryMeaning": "testis, hayâ",
+    "lexemeIds": [
+      "L-GE"
+    ],
+    "memberCount": 1
+  },
+  {
+    "id": "WF-GABE",
+    "rootId": "R-GABE",
+    "rootForm": "габэ",
+    "primaryMeaning": "fıtık (hernia)",
+    "lexemeIds": [
+      "L-GABE"
+    ],
+    "memberCount": 1
+  },
+  {
+    "id": "WF-SHCH1ISEN",
+    "rootId": "R-SHCH1ISEN",
+    "rootForm": "щӀисэн",
+    "primaryMeaning": "öne doğru sertçe düşmek",
+    "lexemeIds": [
+      "L-SHCH-ISEN"
+    ],
+    "memberCount": 1
+  },
+  {
+    "id": "WF-T1OMP1YSH",
+    "rootId": "R-T1OMP1YSH",
+    "rootForm": "тӀомпӀыш",
+    "primaryMeaning": "güzelavrat otu (Atropa caucasica)",
+    "lexemeIds": [
+      "L-T1OMP1YSH"
     ],
     "memberCount": 1
   }
