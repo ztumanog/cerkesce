@@ -60,7 +60,21 @@ KARAR yalnız ayırım ilkesini belirler, kayıt formatını tanımlamaz.
 | къару | — | ordu (savaş için toplanan büyük silahlı grup) | ARMY? | Дзэ, зауэным хуэгъэса цӀыху гупышхуэ. |
 | бэ | I | çok, çokça | MANY? | Куэд хъу. |
 | зэи | — | bağlaç (зэкӀэлъызыхь союз) | (belirlenecek) | ЗэкӀэлъызыхь союз. |
-| гуп | — | selamlaşma kalıbı (фадэбжьэ grubu) | (belirlenecek) | Ефэ-ешхэ гупым яхыхьэу сэлам езыт цӀыхум ират фадэбжьэ. |
+| гуп | — | selamlaşma kalıbı (фадэбжьэ grubu) | (belirlenecek) | Ефэ-ешхэ гупум яхыхьэу сэлам езыт цӀыхум ират фадэбжьэ. |
+| нэс | — | «uygun, uygun düşen» | (belirlenecek) | Зэрыщытыпхъэм тет, щыщӀагъэ зимыӀэ, икъукӀэ фӀы. |
+| лей | II | acımasız, merhametsiz | (belirlenecek) | ЦӀыхугъэншагъэ, щӀэпхъэджагъэ. |
+| мысыр джэд | — | Kafkas tetrası (губгъуэ джэд) | (belirlenecek) | Губгъуэ джэд лъэпкъ. |
+
+### Batch 31 Çözümleri (kullanıcı kaynak teyitli)
+
+- **L-MYSYR (мысыр):** HOLD'dan çözüldü — etimoloji Arapça مصر; tanım (1) «Mısırlı»
+  yazıldı, (2) bizim джэд bileşiği kuyruğa. Concept notu: `MAN → EGYPTIAN?`
+- **L-ZERAN (зэран):** HOLD'dan çözüldü — kaynak: «ayrı, farklı, kendine mahsus»
+  (ягъэ, хэщӀ, пэрыуэгъу). Concept notu: `LOVE → SEPARATE/DIFFERENT?`
+- **L-UEBLEME:** pekiştirme partikülü «bile» teyitli. Concept notu: `WATER_SNAKE → EVEN?`
+- **L-KHU (хъу)** HOLD notu zenginleştirildi: resmi sözlük I = alfabenin 46. harfi
+  (pos `symbol` bunu açıklar), II = самец/erkek (literal «cinsel» bunu açıklar);
+  `concept: FORTY` hiçbir homonime ait değil.
 
 ### HOLD — L-KHU (хъу): kimlik çözümü GOV kararı bekler
 
