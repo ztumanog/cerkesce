@@ -50,6 +50,18 @@ KARAR yalnız ayırım ilkesini belirler, kayıt formatını tanımlamaz.
 | кӀэщӀ | — | kadın giysisi (цей теплъэ) | (belirlenecek) | Цей теплъэ зиӀэ, кӀагуэ хьисэпу цейм и пӀэкӀэ е щӀымахуэм джэдыгу щӀагъым щӀэлъу цӀыхухъухэм зэрахьэ щыгъын. |
 | дуней | — | pekiştirme partikülü | (belirlenecek) | Зыгуэр нэхъ хэкъузауэ щыжаӀэкӀэ къагъэсэбэп частицэщ. |
 | щхьэпс | — | akılsız/hafif kişi nitesi | (belirlenecek) | Акъыл, гупсысэ зэтет зимыӀэ, псынщӀэ. |
+| къуэ | II | овраг/уэх (derin çukur) | (belirlenecek) | Куууэ псым диха щӀыналъэ, уэх. |
+| къуэ- | — | fiil öneki (arkasında olma/arkasına hareket/arkasından çıkma) | (belirlenecek) | Зыгуэрым и къуагъым щыӀэныгъэ/кӀуэныгъэ/къыкъуэкӀыныгъэ къегъэлъагъуэ. |
+
+### HOLD — L-KHUN-3 (хъун): kimlik çözümü GOV kararı bekler
+
+Tek kayıt, dört yönlü çatışma: `concept: WORM` (homonim II — güve/moth),
+`literalMeaning: temel, dokuma ipliği` (VI — çözgü), `meaning: olmak` (IV —
+становиться), `pos: verb` (IV/V). Resmi sözlükte **7 homonim** (I çayır otu,
+II güve, III olgunlaşmak, IV olmak, V bağlaç, VI çözgü, VII otlayarak yemek);
+lexiconda L-KHUN / L-KHUN-2 kayıtları yok. Apasev'in 5 tanımı beş farklı
+homonime dağılıyor. Hangi homonimlerin ayrı kayıt olacağına (ve -1/-2
+kayıtlarının açılıp açılmayacağına) GOV karar vermelidir; yazılım askıda.
 
 ## Geriye Dönük Uyum
 
