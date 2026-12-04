@@ -19,9 +19,9 @@
 | FAIL | 0 |
 
 **Komutlar:** `npm test` (**1120/1120 PASS**) + `npm run test:cert` (**92/92 PASS**) + `npm run validate:data` (**21/21 PASS**)
-**Tarih:** 2026-12-04 05:36 (`41.846` lexeme, `4.214` root, `7.519` WF/family; `Bos rootId native: 822`)
+**Tarih:** 2026-12-04 05:43 (`41.846` lexeme, `4.214` root, `7.519` WF/family; `Bos rootId native: 822` · `post_diaspora_regional/ru: 2.652`)
 
-> **Not (2026-12-04 P0–P3 & Adım 70–74 Sonrası):** P0–P1 veri/morfoloji onarımı sonrası P2, P3 (`164 gray_zone`), P4 **Adım 70–74** (`+146` yeni kök · `171` bağ), `R-BORROWED-AR` (`WF-BORROWED-QURAN/MADRASAH/USTADH`) grup hizalaması ve `RootExtractor.ts` boş `root.form` koruması (`+1` regresyon testi) uygulandı (`0` köksüz `borrowed`, `0` senkron sapması). `npm test` + `npm run test:cert` = **1212/1212 PASS**.
+> **Not (2026-12-04 P0–P3, T1 & Adım 70–74 Sonrası):** P0–P1 veri/morfoloji onarımı sonrası P2, P3 (`164 gray_zone`), P4 **Adım 70–74** (`+146` yeni kök · `171` bağ), `R-BORROWED-AR` (`WF-BORROWED-QURAN/MADRASAH/USTADH`), **T1 Rusça/teknik katman** (`+2.572` `post_diaspora_regional / ru`) ve `RootExtractor.ts` boş `root.form` koruması (`+1` regresyon testi) uygulandı (`0` köksüz `borrowed`, `0` senkron sapması). `npm test` + `npm run test:cert` = **1212/1212 PASS**.
 
 ---
 
