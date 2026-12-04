@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-04T06:14:21.631Z",
+  "generatedAt": "2026-12-04T15:02:20.488Z",
   "posDistribution": {
-    "noun": 19228,
-    "verb": 15985,
-    "adj": 3122,
+    "noun": 19226,
+    "verb": 15984,
+    "adj": 3121,
     "num": 120,
-    "part": 91,
+    "part": 92,
     "pron": 75,
     "propn": 204,
     "adv": 1757,
-    "interj": 238,
+    "interj": 237,
     "conj": 31,
     "prefix": 41,
     "adp": 39,
@@ -19,9 +19,16 @@
   "posEmpty": 0,
   "invalidPos": 0,
   "posMismatch": 0,
-  "formDuplicateGroups": 12,
-  "formDuplicateRecords": 25,
+  "formDuplicateGroups": 14,
+  "formDuplicateRecords": 29,
   "duplicateGroups": [
+    {
+      "form": "тырку",
+      "ids": [
+        "L-TYRCU",
+        "L-TYRCU-2"
+      ]
+    },
     {
       "form": "бгъуэ",
       "ids": [
@@ -84,6 +91,13 @@
       "ids": [
         "L-ADY-PCHE",
         "L-PK1E-ATTIC-KBD"
+      ]
+    },
+    {
+      "form": "къурпэн",
+      "ids": [
+        "L-KURPEN",
+        "L-KURPEN-ADY"
       ]
     },
     {

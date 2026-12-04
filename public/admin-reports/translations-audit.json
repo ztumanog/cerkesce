@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-04T06:14:21.630Z",
-  "trCyrillic": 0,
+  "generatedAt": "2026-12-04T15:02:20.487Z",
+  "trCyrillic": 2,
   "trArabic": 0,
-  "enCyrillic": 0,
+  "enCyrillic": 1,
   "enArabic": 0,
   "ruLatinWords": 0,
   "trEnglishFull": 5,
@@ -10,12 +10,26 @@
   "trEqualsEn": 96,
   "trEmpty": 0,
   "enEmpty": 0,
-  "arEmpty": 7222,
+  "arEmpty": 7217,
   "ruEmpty": 0,
   "samples": {
-    "trCyrillic": [],
+    "trCyrillic": [
+      {
+        "id": "L-AUTO-00014",
+        "value": "nezaket ve iyi dilek hitap parçacığı (tek başına kullanılmaz; örn. Бэхъу апщ!)"
+      },
+      {
+        "id": "L-KURPEN",
+        "value": "kışın en şiddetli soğuğu veya yazın en sıcak dönemi (aşırı sıcak-soğuk, «шылэ»)"
+      }
+    ],
     "trArabic": [],
-    "enCyrillic": [],
+    "enCyrillic": [
+      {
+        "id": "L-AUTO-00036",
+        "value": "grumbling, muttering (past form of гъумтӀымын)"
+      }
+    ],
     "enArabic": [],
     "ruLatinWords": [],
     "trEnglishFull": [

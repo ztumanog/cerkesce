@@ -85,4 +85,4 @@ ADR onaylandığında (`ACCEPTED`) uygulanacak adımlar:
    - **P3 (`164 gray_zone`):** `+49` `R-LOAN-*` kökü, `80` `pre_diaspora` bağlama ve `77` modern Rusça (`post_diaspora_regional / ru`) katmanlaması uygulandı.
    - **T1 (`post_diaspora_regional / ru` toplu tarama):** `5.902` dönemsiz `loanword`/`loan_compound` kaydı taranarak (`quarantine/loan_period_scan_2026-12-04.{md,csv}`) `+2.572` kayıt `post_diaspora_regional / ru` olarak etiketlendi (`pre_diaspora / ru`: yalnızca tarihî *немыцэ*).
    - **Adım 74–80 Grup Kök Konsolidasyonu:** Yapay kelime-başı alıntı kökü yerine `R-BORROWED-AR` (`12` üye), `R-BORROWED-TUR` (`2` üye) ve `R-LOAN-RUS` (`18` üye) grup kökleri altında ayrı `WF-*` aileleriyle toplama standartlaştırıldı.
-   - **Canlı Katman Özeti (`2026-12-04`):** `pre_diaspora = 136`, `post_diaspora_regional / ru = 2.670`, `borrowed = 112` (**`0` köksüz**), `loanword = 5.991`, `loan_compound = 31`.
+   - **Canlı Katman Özeti (`2026-12-04`):** `pre_diaspora = 136`, `post_diaspora_regional = 2.671`, `borrowed = 112` (**`0` köksüz**), `loanword = 5.993`, `loan_compound = 31` (`41.835` lexeme · `4.498` kök · `Bos rootId native: 428`).

@@ -16,12 +16,12 @@
 | MVP-1.1 — Öneriler | CLOSED (KARAR-14, 2026-11-08) |
 | MVP-2 — Latin Arama | CLOSED (KARAR-15, 2026-11-11) |
 | Kürasyon | lexemes.json'a doğrudan yazım (KARAR-16, 2026-11-14) |
-| Veri & Yönetişim (ADR-GOV-016/017, ROOTS-007) | 41.839 lexeme · 4.350 kök · 7.594 WF/family · `validate:data` 21/21 PASS (`0` senkron sapması · `0` köksüz `borrowed`) |
+| Veri & Yönetişim (ADR-GOV-016/017, ROOTS-007) | 41.835 lexeme · 4.498 kök · 7.734 WF/family · `validate:data` 21/21 PASS (`0` senkron sapması · `0` köksüz `borrowed`) |
 
 **Test:** Ana 1120/1120 + Cert 92/92 = **1212/1212 PASS** (2026-12-04)
 
 > Kanonik kaynak: docs/governance/status/CURRENT_TEST_BASELINE.md
-**Kritik Teknik Borc:** 0 (P0–P3, T1 & Adım 70–80 kapandı; tek kelimelik KBD/COMMON ilk turu tamamlandı, kalan P4 `635` yerli kuyruk devam ediyor: `docs/governance/reports/MIMAR_DURUM_RAPORU_2026-12-04.md`)
+**Kritik Teknik Borc:** 0 (P0–P3, T1, Adım 70–80 & tek kelimelik `ADY` (`205 → 0`) kapandı; kalan P4 `428` yerli kuyruk [`344` KBD + `17` COMMON tek kelime, `52` çok kelimeli, `15` ek/hybrid/noise] devam ediyor: `docs/governance/reports/MIMAR_DURUM_RAPORU_2026-12-04.md`)
 
 
 

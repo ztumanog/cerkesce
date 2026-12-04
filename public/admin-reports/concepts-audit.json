@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-04T06:14:21.630Z",
+  "generatedAt": "2026-12-04T15:02:20.487Z",
   "emptyConceptIds": 0,
   "legacyConceptIdRecords": 42,
   "legacyConceptIdValues": 101,
   "conceptIdMismatch": 0,
   "conceptFieldMismatch": 612,
-  "wfDanglingConceptRefs": 328,
-  "wfDanglingConceptValues": 355,
+  "wfDanglingConceptRefs": 327,
+  "wfDanglingConceptValues": 353,
   "emptyConceptSamples": [],
   "legacyRecordSamples": [
     {
@@ -499,8 +499,7 @@
       "wfId": "WF-GU",
       "dangling": [
         "ABOUT",
-        "INTENT",
-        "MEMORY"
+        "INTENT"
       ]
     },
     {

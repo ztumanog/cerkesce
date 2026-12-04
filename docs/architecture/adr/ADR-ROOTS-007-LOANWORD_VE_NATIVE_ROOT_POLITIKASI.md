@@ -78,9 +78,9 @@ Faz 2 Adım 70–80 yürütmesi sırasında tekil alıntılar için yapay kelime
    - `R-LOAN-RUS` (`post_diaspora_regional / ru`, `18` üye) — sürgün sonrası Rusça / uluslararası teknik-idari alıntılar (*литр, мыштыку, трагическэ, пуро, реву, синема, сивоскӀэ, сыргъуч, царец, вагонзехуэ, зеплин, жури* vb.).
    - [RootExtractor.ts](file:///d:/projeler/Cerkesce/src/domain/morphology/RootExtractor.ts) boş/tanımsız `root.form` için koruma (`!root.form` eşleşmeme kuralı) ve regresyon testi ile güvenceye alındı.
 2. **Üç Katmanlı Ayrışma:** Aynı donör grup kökü (`rootId`) altında farklı etimolojik aileler mutlaka **ayrı `wordFamilyId`** (`WF-BORROWED-QURAN`, `WF-BORROWED-MADRASAH`, `WF-BORROWED-USTADH`, `WF-BORROWED-SALAM`, `WF-BORROWED-SHAYKH`, `WF-LOAN-SINEMA` vb.) ve **ayrı `conceptId`** ile tutulur; yalnız morfolojik/etimolojik olarak aynı gövdeden türeyen ikililer aynı `WF-*` altında toplanır.
-3. **Canlı Envanter Özeti (`Adım 80` sonrası):**
-   - Toplam `lexeme`: **`41.839`** (`DUP-6` + `L-SHE-FAT-ADY → L-SHE` birleşmesi sonrası)
-   - Toplam `root`: **`4.350`** (`38.810` / **`%92,76`** `rootId` kapsama)
-   - `families.json` / `word_families.json`: **`7.594`** (`0` senkron sapması)
-   - `borrowed`: **`112`** (**`0` köksüz `borrowed`**) · `loanword`: **`5.991`** · `loan_compound`: **`31`**
-   - Kalan `native/None` boş `rootId`: **`635`** (tek kelimelik KBD/COMMON ilk tarama turu `#1–397` tamamlandı)
+3. **Canlı Envanter Özeti (`2026-12-04` `ADY-205` Kapanışı Sonrası):**
+   - Toplam `lexeme`: **`41.835`** (`DUP-6`, `L-SHE-FAT-ADY → L-SHE` ve `6.Sherdjes` `ADY` kopya/artifakt temizlikleri sonrası)
+   - Toplam `root`: **`4.498`** (`39.014` / **`%93,26`** `rootId` kapsama; `83` adet `R-LOAN-*`/`R-BORROWED-*` kökü dâhil)
+   - `families.json` / `word_families.json`: **`7.734 / 7.734`** (`0` senkron sapması)
+   - `borrowed`: **`112`** (**`0` köksüz `borrowed`**) · `loanword`: **`5.993`** · `loan_compound`: **`31`**
+   - Kalan `native/None` boş `rootId`: **`428`** (tek kelimelik `ADY` kuyruğu **`205 → 0`**; kalanlar: `344` KBD + `17` COMMON tek kelime, `52` çok kelimeli, `15` ek/hybrid/noise)
