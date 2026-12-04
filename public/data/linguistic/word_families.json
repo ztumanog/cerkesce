@@ -1488,7 +1488,6 @@
     "lexemeIds": [
       "L-ANESHHUE",
       "L-ANESHYPHUE",
-      "L-ANEKUESHH",
       "L-KBD-00280",
       "L-KBD-00281",
       "L-KBD-00282",
@@ -1508,7 +1507,7 @@
       "L-NANEZH-ADY"
     ],
     "productivity": {
-      "totalLexemes": 20,
+      "totalLexemes": 19,
       "corpusFrequency": 21
     },
     "rootForm": "анэ",
@@ -8092,7 +8091,6 @@
       "L-WIKT-KBD-32533",
       "L-WIKT-KBD-32535",
       "L-WIKT-KBD-32800",
-      "L-WIKT-KBD-32917",
       "L-WIKT-KBD-33173",
       "L-WIKT-KBD-33233",
       "L-WIKT-KBD-33236",
@@ -8126,7 +8124,7 @@
       "L-SH1UAGH-ADY"
     ],
     "productivity": {
-      "totalLexemes": 111,
+      "totalLexemes": 110,
       "corpusFrequency": 2085
     },
     "conceptIds": [
@@ -19202,8 +19200,6 @@
       "L-KHEKHYGUE-37922",
       "L-KBDNEW-40953",
       "L-KBDNEW-40955",
-      "L-KBDNEW-40976",
-      "L-NE-BLIND-KBD",
       "L-APAZHEV-G3-01",
       "L-APAZHEV-G9-24",
       "L-APAZHEV-G9-25",
@@ -19212,7 +19208,7 @@
       "L-NEBZYTS-ADY"
     ],
     "productivity": {
-      "totalLexemes": 284,
+      "totalLexemes": 282,
       "corpusFrequency": 13784
     },
     "rootForm": "нэ",
@@ -26613,7 +26609,6 @@
       "L-SHESHEN",
       "L-NYSE",
       "L-SHEZAQUEURYUE",
-      "L-ZEKHHESHAN",
       "L-SHEXU",
       "L-UZYNSHAGHE",
       "L-SHECH-KEYTEHEN",
@@ -27086,7 +27081,7 @@
       "L-APAZHEV-G13-02"
     ],
     "productivity": {
-      "totalLexemes": 476,
+      "totalLexemes": 475,
       "corpusFrequency": 13465
     },
     "conceptIds": [
@@ -32548,12 +32543,16 @@
   {
     "id": "WF-TOP",
     "rootIds": [
-      "R-TOP"
+      "R-TOP",
+      "R-TOPGHA"
     ],
     "conceptIds": [
       "BALL",
       "FOOTBALL",
-      "GUNNER"
+      "GUNNER",
+      "KABARDIAN_GAME_LIKE_HOCKEY",
+      "MOUTH",
+      "SOCCER_BALL"
     ],
     "morphemeIds": [],
     "notes": "Otomatik onarıldı (lexemes.json referansı)",
@@ -32561,12 +32560,13 @@
     "lexemeIds": [
       "L-TOP",
       "L-VERIFIED-01242",
+      "L-TOPYPE",
       "L-AUTO-01611",
       "L-WIKT-KBD-29605",
       "L-KHEKHYGUE-37642"
     ],
     "productivity": {
-      "totalLexemes": 5,
+      "totalLexemes": 6,
       "corpusFrequency": 56
     },
     "rootForm": "топ",
@@ -45282,10 +45282,12 @@
   {
     "id": "WF-KHIN",
     "rootIds": [
+      "R-H",
       "R-KHIN"
     ],
     "lexemeIds": [
       "L-HYN",
+      "L-SHCHYRAGHEHYR",
       "L-DEHYN",
       "L-WIKT-KBD-31338",
       "L-WIKT-KBD-31702",
@@ -45304,15 +45306,28 @@
     "notes": "Faz 15A",
     "status": "ACTIVE",
     "conceptIds": [
+      "BRING_DO_AT_SAME_TIME",
+      "COMPARE_EACH_OTHER",
+      "CROWD",
+      "CUT",
+      "FIND",
+      "GETTING_LOST",
+      "GET_STUCK",
+      "LOST",
       "MOVE",
-      "TASIMAK"
+      "SHIPPING",
+      "SHOW_LENIENCY_INDULGENCE",
+      "TASIMAK",
+      "TOGETHER",
+      "TO_BE_SURROUNDED",
+      "YOUR"
     ],
     "productivity": {
-      "totalLexemes": 14,
+      "totalLexemes": 15,
       "corpusFrequency": 102
     },
     "rootForm": "хьын",
-    "rootId": "R-KHIN"
+    "rootId": "R-H"
   },
   {
     "id": "WF-SHKH",
@@ -72527,7 +72542,9 @@
       "TEA",
       "TEACUP",
       "TEA_PARTY",
-      "TIP"
+      "THEA_SINENSIS_MAKER",
+      "TIP",
+      "TOGETHER"
     ],
     "morphemeIds": [],
     "lexemeIds": [
@@ -72538,16 +72555,20 @@
       "L-SHEYBZHE",
       "L-AUTO-01655",
       "L-WIKT-KBD-34533",
+      "L-SHEISHCHE",
       "L-HAKUNOV-PLANT-146",
       "L-HAKUNOV-PLANT-173"
     ],
     "notes": "бот. чай ( Fhea s ailesi (шей).",
     "productivity": {
-      "totalLexemes": 9,
+      "totalLexemes": 10,
       "corpusFrequency": 0
     },
     "_source": "lexemes-sync-2026",
-    "rootForm": "шей"
+    "rootForm": "шей",
+    "rootIds": [
+      "R-SHYEY"
+    ]
   },
   {
     "id": "WF-SHTAB",
@@ -90145,20 +90166,26 @@
     "id": "WF-SHYBZHIY",
     "rootId": "R-SHYBZHIY",
     "conceptIds": [
-      "RED"
+      "RED",
+      "SAUCE",
+      "SEASONING_MAKER"
     ],
     "morphemeIds": [],
     "lexemeIds": [
       "L-SHYBZHIIFE",
-      "L-SHIBZHIITKHU"
+      "L-SHIBZHIITKHU",
+      "L-SHYBZHIYASHCHE"
     ],
     "notes": "Kırmızı ailesi (шыбжий).",
     "productivity": {
-      "totalLexemes": 2,
+      "totalLexemes": 3,
       "corpusFrequency": 0
     },
     "_source": "lexemes-sync-2026",
-    "rootForm": "шыбжий"
+    "rootForm": "шыбжий",
+    "rootIds": [
+      "R-SHYBZHIY"
+    ]
   },
   {
     "id": "WF-POGRANICHNIK",
@@ -153388,7 +153415,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "сивоскӀэ",
-    "rootId": null
+    "rootId": "R-LOAN-RUS",
+    "rootIds": [
+      "R-LOAN-RUS"
+    ]
   },
   {
     "id": "WF-SINTEZ",
@@ -154556,7 +154586,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "сыргъуч",
-    "rootId": null
+    "rootId": "R-LOAN-RUS",
+    "rootIds": [
+      "R-LOAN-RUS"
+    ]
   },
   {
     "id": "WF-SYRT",
@@ -155156,7 +155189,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "тегъэчыныхьауэ",
-    "rootId": null
+    "rootId": "R-TEGHECHYNYHAUE",
+    "rootIds": [
+      "R-TEGHECHYNYHAUE"
+    ]
   },
   {
     "id": "WF-TEDZAK",
@@ -155725,7 +155761,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "техъукӀа",
-    "rootId": null
+    "rootId": "R-TEKHUK1A",
+    "rootIds": [
+      "R-TEKHUK1A"
+    ]
   },
   {
     "id": "WF-TE_ETYK",
@@ -155956,25 +155995,6 @@
       "corpusFrequency": 0
     },
     "rootForm": "тоннаж",
-    "rootId": null
-  },
-  {
-    "id": "WF-TOPYP",
-    "conceptIds": [
-      "MOUTH"
-    ],
-    "morphemeIds": [],
-    "notes": "karisik govde ailesi",
-    "_source": "mixed-batch-2026-safe",
-    "lexemeIds": [
-      "L-TOPYPE"
-    ],
-    "productivity": {
-      "lemmaCount": 1,
-      "totalLexemes": 1,
-      "corpusFrequency": 0
-    },
-    "rootForm": "топыпэ",
     "rootId": null
   },
   {
@@ -163780,7 +163800,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "шкӀампӀыл",
-    "rootId": null
+    "rootId": "R-SHK1AMP1YL",
+    "rootIds": [
+      "R-SHK1AMP1YL"
+    ]
   },
   {
     "id": "WF-SHK_AF",
@@ -164465,7 +164488,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "шырыбыр",
-    "rootId": null
+    "rootId": "R-SHYRYBYR",
+    "rootIds": [
+      "R-SHYRYBYR"
+    ]
   },
   {
     "id": "WF-SHYF_EDZAP",
@@ -164888,7 +164914,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "шэхъуампцӀэ",
-    "rootId": null
+    "rootId": "R-SHEKHUAMPTS1E",
+    "rootIds": [
+      "R-SHEKHUAMPTS1E"
+    ]
   },
   {
     "id": "WF-SHETS_YV",
@@ -165216,7 +165245,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "щымыз",
-    "rootId": null
+    "rootId": "R-SHCHYMYZ",
+    "rootIds": [
+      "R-SHCHYMYZ"
+    ]
   },
   {
     "id": "WF-SHCHYMYSHYN",
@@ -165388,25 +165420,6 @@
     "rootId": null
   },
   {
-    "id": "WF-SHCHYRAGHEHYR",
-    "conceptIds": [
-      "SHIPPING"
-    ],
-    "morphemeIds": [],
-    "notes": "karisik govde ailesi",
-    "_source": "mixed-batch-2026-safe",
-    "lexemeIds": [
-      "L-SHCHYRAGHEHYR"
-    ],
-    "productivity": {
-      "lemmaCount": 1,
-      "totalLexemes": 1,
-      "corpusFrequency": 0
-    },
-    "rootForm": "щырагъэхьыр",
-    "rootId": null
-  },
-  {
     "id": "WF-SHCHYSY_UEN",
     "conceptIds": [
       "PLANT"
@@ -165423,7 +165436,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "щысыӀуэн",
-    "rootId": null
+    "rootId": "R-SHCHYSY_UEN",
+    "rootIds": [
+      "R-SHCHYSY_UEN"
+    ]
   },
   {
     "id": "WF-SHCHYUENYGHENSH",
@@ -181337,6 +181353,7 @@
       "R-EMYLYDZH"
     ],
     "conceptIds": [
+      "SCOUNDREL",
       "STATE",
       "WILD"
     ],
@@ -181344,10 +181361,11 @@
     "notes": "емылыдж = hırçın / vahşi / başıbozuk",
     "lexemeIds": [
       "L-EMYLYDZHU",
-      "L-EMYLYDZHYGE"
+      "L-EMYLYDZHYGE",
+      "L-SHYEMYLYDZH"
     ],
     "productivity": {
-      "totalLexemes": 2,
+      "totalLexemes": 3,
       "corpusFrequency": 0
     },
     "rootForm": "емылыдж",
@@ -183175,14 +183193,13 @@
     "morphemeIds": [],
     "notes": "Kur'an ve Kur'an ile ilgili terimler. Arapça alıntı (القرآن / Qur'an).",
     "lexemeIds": [
-      "L-KUER-AN",
       "L-KBD-02612",
       "L-KBD-02613",
       "L-AUTO-00396",
       "L-WIKT-KBD-30285"
     ],
     "productivity": {
-      "totalLexemes": 5,
+      "totalLexemes": 4,
       "corpusFrequency": 0
     },
     "rootForm": "",
@@ -184328,5 +184345,282 @@
     },
     "rootForm": "",
     "rootId": "R-BORROWED-TUR"
+  },
+  {
+    "id": "WF-BORROWED-SHAYKH",
+    "_source": "faz2_adim77_grup10_11-2026",
+    "rootIds": [
+      "R-BORROWED-AR"
+    ],
+    "conceptIds": [
+      "SHEIKH",
+      "SHEIKHDOM"
+    ],
+    "morphemeIds": [],
+    "notes": " = Arapça tarihsel alıntı (sürgün öncesi grup kökü)",
+    "lexemeIds": [
+      "L-SHIKH",
+      "L-SHIKHYGE"
+    ],
+    "productivity": {
+      "totalLexemes": 2,
+      "corpusFrequency": 0
+    },
+    "rootForm": "",
+    "rootId": "R-BORROWED-AR"
+  },
+  {
+    "id": "WF-LOAN-SINEMA",
+    "_source": "faz2_adim77_grup10_11-2026",
+    "rootIds": [
+      "R-LOAN-RUS"
+    ],
+    "conceptIds": [
+      "CINEMA"
+    ],
+    "morphemeIds": [],
+    "notes": " = Rusca / uluslararasi alinti (grup kok)",
+    "lexemeIds": [
+      "L-SINEMA"
+    ],
+    "productivity": {
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "",
+    "rootId": "R-LOAN-RUS"
+  },
+  {
+    "id": "WF-LOAN-TSAR",
+    "_source": "faz2_adim77_grup10_11-2026",
+    "rootIds": [
+      "R-LOAN-RUS"
+    ],
+    "conceptIds": [
+      "CZARINA"
+    ],
+    "morphemeIds": [],
+    "notes": " = Rusca / uluslararasi alinti (grup kok)",
+    "lexemeIds": [
+      "L-TSARETS"
+    ],
+    "productivity": {
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "",
+    "rootId": "R-LOAN-RUS"
+  },
+  {
+    "id": "WF-SHE1UMYL",
+    "_source": "faz2_adim77_grup10_11-2026",
+    "rootIds": [
+      "R-SHE1UMYL"
+    ],
+    "conceptIds": [
+      "CREAM",
+      "ICE_CREAM_MAKER"
+    ],
+    "morphemeIds": [],
+    "notes": "шэӀумыл = dondurma",
+    "lexemeIds": [
+      "L-SHE1UMYL",
+      "L-SHE1UMYLYSHCH1"
+    ],
+    "productivity": {
+      "totalLexemes": 2,
+      "corpusFrequency": 0
+    },
+    "rootForm": "шэӀумыл",
+    "rootId": "R-SHE1UMYL"
+  },
+  {
+    "id": "WF-SHKUKH",
+    "_source": "faz2_adim77_grup10_11-2026",
+    "rootIds": [
+      "R-SHKUKH"
+    ],
+    "conceptIds": [
+      "ROAR"
+    ],
+    "morphemeIds": [],
+    "notes": "шкъух = cayırtı, ağlayıp inleme (реветь, рыдать)",
+    "lexemeIds": [
+      "L-SHKUKH"
+    ],
+    "productivity": {
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "шкъух",
+    "rootId": "R-SHKUKH"
+  },
+  {
+    "id": "WF-SHRANK",
+    "_source": "faz2_adim77_grup10_11-2026",
+    "rootIds": [
+      "R-SHRANK"
+    ],
+    "conceptIds": [
+      "SHAKKADAK"
+    ],
+    "morphemeIds": [],
+    "notes": "шранкъ = şakkadak, küt (ani darbe sesi)",
+    "lexemeIds": [
+      "L-SHRANK"
+    ],
+    "productivity": {
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "шранкъ",
+    "rootId": "R-SHRANK"
+  },
+  {
+    "id": "WF-SHTEUK1YSHCHE",
+    "_source": "faz2_adim77_grup10_11-2026",
+    "rootIds": [
+      "R-SHTEUK1YSHCHE"
+    ],
+    "conceptIds": [
+      "LIGHTER_MAKER"
+    ],
+    "morphemeIds": [],
+    "notes": "штэукӀыщэ = çakmakçı, kav/çakmak ustası",
+    "lexemeIds": [
+      "L-SHTEUK1YSHCHE"
+    ],
+    "productivity": {
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "штэукӀыщэ",
+    "rootId": "R-SHTEUK1YSHCHE"
+  },
+  {
+    "id": "WF-SHYBZYN",
+    "_source": "faz2_adim77_grup10_11-2026",
+    "rootIds": [
+      "R-SHYBZYN"
+    ],
+    "conceptIds": [
+      "WHIP_OR_BEAT"
+    ],
+    "morphemeIds": [],
+    "notes": "шыбзын = çalkalamak, çırpmak",
+    "lexemeIds": [
+      "L-SHYBZYN"
+    ],
+    "productivity": {
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "шыбзын",
+    "rootId": "R-SHYBZYN"
+  },
+  {
+    "id": "WF-SHYNYP1E",
+    "_source": "faz2_adim77_grup10_11-2026",
+    "rootIds": [
+      "R-SHYNYP1E"
+    ],
+    "conceptIds": [
+      "HUNCHBACKED"
+    ],
+    "morphemeIds": [],
+    "notes": "шыныпӀэ = çalık, kambur, bükülmüş",
+    "lexemeIds": [
+      "L-SHYNYP1E"
+    ],
+    "productivity": {
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "шыныпӀэ",
+    "rootId": "R-SHYNYP1E"
+  },
+  {
+    "id": "WF-T1ET1AGEKHE",
+    "_source": "faz2_adim77_grup10_11-2026",
+    "rootIds": [
+      "R-T1ET1AGEKHE"
+    ],
+    "conceptIds": [
+      "WARP"
+    ],
+    "morphemeIds": [],
+    "notes": "тӀэтӀагъэхэ = çözgü (dokuma ipliği)",
+    "lexemeIds": [
+      "L-T1ET1AGEKHE"
+    ],
+    "productivity": {
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "тӀэтӀагъэхэ",
+    "rootId": "R-T1ET1AGEKHE"
+  },
+  {
+    "id": "WF-TEFETELAGE",
+    "_source": "faz2_adim77_grup10_11-2026",
+    "rootIds": [
+      "R-TEFETELAGE"
+    ],
+    "conceptIds": [
+      "SYCOPHANT_NESS"
+    ],
+    "morphemeIds": [],
+    "notes": "тефэтелагъэ = yağcılık, dalkavukluk",
+    "lexemeIds": [
+      "L-TEFETELAGE"
+    ],
+    "productivity": {
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "тефэтелагъэ",
+    "rootId": "R-TEFETELAGE"
+  },
+  {
+    "id": "WF-TS1AK1ERISHCH1EN",
+    "_source": "faz2_adim77_grup10_11-2026",
+    "rootIds": [
+      "R-TS1AK1ERISHCH1EN"
+    ],
+    "conceptIds": [
+      "TO_BURR"
+    ],
+    "morphemeIds": [],
+    "notes": "цӀакӀэрищӀэн = çapaklanmak (göz)",
+    "lexemeIds": [
+      "L-TS1AK1ERISHCH1EN"
+    ],
+    "productivity": {
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "цӀакӀэрищӀэн",
+    "rootId": "R-TS1AK1ERISHCH1EN"
+  },
+  {
+    "id": "WF-TSAGE",
+    "_source": "faz2_adim77_grup10_11-2026",
+    "rootIds": [
+      "R-TSAGE"
+    ],
+    "conceptIds": [
+      "NEW_DRESS"
+    ],
+    "morphemeIds": [],
+    "notes": "цагъэ = kuskun, sağrı kayışı (eyer)",
+    "lexemeIds": [
+      "L-TSAGE"
+    ],
+    "productivity": {
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "цагъэ",
+    "rootId": "R-TSAGE"
   }
 ]

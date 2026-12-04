@@ -3433,7 +3433,7 @@
       "kabardian": "нэ"
     },
     "productivity": {
-      "lemmaCount": 526,
+      "lemmaCount": 524,
       "corpusFrequency": 13911,
       "compoundCount": 12,
       "adyFreq": 5959,
@@ -3960,8 +3960,6 @@
         "L-KHEKHYGUE-37922",
         "L-KBDNEW-40953",
         "L-KBDNEW-40955",
-        "L-KBDNEW-40976",
-        "L-NE-BLIND-KBD",
         "L-APAZHEV-P4-024",
         "L-APAZHEV-G3-01",
         "L-APAZHEV-G9-19",
@@ -4583,8 +4581,6 @@
       "L-KHEKHYGUE-37922",
       "L-KBDNEW-40953",
       "L-KBDNEW-40955",
-      "L-KBDNEW-40976",
-      "L-NE-BLIND-KBD",
       "L-APAZHEV-P4-024",
       "L-APAZHEV-G3-01",
       "L-APAZHEV-G9-19",
@@ -17205,7 +17201,7 @@
       "kabardian": "шэ"
     },
     "productivity": {
-      "lemmaCount": 448,
+      "lemmaCount": 447,
       "dictionarySources": 18,
       "corpusFrequency": 13292,
       "adyFreq": 816,
@@ -17235,7 +17231,6 @@
         "L-PQYGHUE",
         "L-SHESHEN",
         "L-NYSE",
-        "L-ZEKHHESHAN",
         "L-SHEXU",
         "L-UZYNSHAGHE",
         "L-SHECH-KEYTEHEN",
@@ -17695,7 +17690,6 @@
       "L-PQYGHUE",
       "L-SHESHEN",
       "L-NYSE",
-      "L-ZEKHHESHAN",
       "L-SHEXU",
       "L-UZYNSHAGHE",
       "L-SHECH-KEYTEHEN",
@@ -23665,7 +23659,7 @@
       "kabardian": "анэ"
     },
     "productivity": {
-      "lemmaCount": 21,
+      "lemmaCount": 20,
       "compoundCount": 3,
       "corpusFrequency": 21,
       "adyFreq": 287,
@@ -23691,7 +23685,6 @@
       "lexemeIds": [
         "L-ANESHHUE",
         "L-ANESHYPHUE",
-        "L-ANEKUESHH",
         "L-KBD-00280",
         "L-KBD-00281",
         "L-KBD-00282",
@@ -23730,7 +23723,6 @@
     "lexemeIds": [
       "L-ANESHHUE",
       "L-ANESHYPHUE",
-      "L-ANEKUESHH",
       "L-KBD-00280",
       "L-KBD-00281",
       "L-KBD-00282",
@@ -26917,7 +26909,7 @@
     "primaryMeaning": "iyi, güzel (фӀы)",
     "productivity": {
       "corpusFrequency": 2102,
-      "lemmaCount": 129
+      "lemmaCount": 128
     },
     "wordFamily": {
       "id": "WF-FIY",
@@ -27018,7 +27010,6 @@
         "L-WIKT-KBD-32533",
         "L-WIKT-KBD-32535",
         "L-WIKT-KBD-32800",
-        "L-WIKT-KBD-32917",
         "L-WIKT-KBD-33173",
         "L-WIKT-KBD-33233",
         "L-WIKT-KBD-33236",
@@ -27150,7 +27141,6 @@
       "L-WIKT-KBD-32533",
       "L-WIKT-KBD-32535",
       "L-WIKT-KBD-32800",
-      "L-WIKT-KBD-32917",
       "L-WIKT-KBD-33173",
       "L-WIKT-KBD-33233",
       "L-WIKT-KBD-33236",
@@ -40782,6 +40772,7 @@
       "id": "WF-KHIN",
       "lexemeIds": [
         "L-KEYZETRIHENYGHE",
+        "L-SHCHYRAGHEHYR",
         "L-WIKT-KBD-31338",
         "L-WIKT-KBD-31702",
         "L-WIKT-KBD-31736",
@@ -40808,6 +40799,7 @@
     },
     "lexemeIds": [
       "L-KEYZETRIHENYGHE",
+      "L-SHCHYRAGHEHYR",
       "L-WIKT-KBD-31338",
       "L-WIKT-KBD-31702",
       "L-WIKT-KBD-31736",
@@ -40822,7 +40814,7 @@
       "L-UKAKHUKHYN"
     ],
     "productivity": {
-      "lemmaCount": 13,
+      "lemmaCount": 14,
       "corpusFrequency": 0
     }
   },
@@ -55721,13 +55713,14 @@
       "L-SHEYBZHE",
       "L-AUTO-01655",
       "L-WIKT-KBD-34533",
+      "L-SHEISHCHE",
       "L-HAKUNOV-PLANT-146",
       "L-HAKUNOV-PLANT-173"
     ],
     "productivity": {
-      "lexemeCount": 11,
+      "lexemeCount": 12,
       "conceptCount": 9,
-      "lemmaCount": 11,
+      "lemmaCount": 12,
       "corpusFrequency": 133
     },
     "_source": "lexemes-sync-2026",
@@ -55743,6 +55736,7 @@
         "L-SHEYBZHE",
         "L-AUTO-01655",
         "L-WIKT-KBD-34533",
+        "L-SHEISHCHE",
         "L-HAKUNOV-PLANT-146",
         "L-HAKUNOV-PLANT-173"
       ]
@@ -59352,14 +59346,15 @@
     ],
     "lexemeIds": [
       "L-TOP",
+      "L-TOPYPE",
       "L-AUTO-01611",
       "L-WIKT-KBD-29605",
       "L-KHEKHYGUE-37642"
     ],
     "productivity": {
-      "lexemeCount": 4,
+      "lexemeCount": 5,
       "conceptCount": 4,
-      "lemmaCount": 4,
+      "lemmaCount": 5,
       "corpusFrequency": 50
     },
     "_source": "lexemes-sync-2026",
@@ -59367,6 +59362,7 @@
       "id": "WF-TOP",
       "lexemeIds": [
         "L-TOP",
+        "L-TOPYPE",
         "L-AUTO-01611",
         "L-WIKT-KBD-29605",
         "L-KHEKHYGUE-37642"
@@ -140319,12 +140315,13 @@
       "L-SHYBZHIILHE",
       "L-SHYBZHIYGHULHE",
       "L-SHYBZHIIFE",
-      "L-SHIBZHIITKHU"
+      "L-SHIBZHIITKHU",
+      "L-SHYBZHIYASHCHE"
     ],
     "productivity": {
-      "lexemeCount": 4,
+      "lexemeCount": 5,
       "conceptCount": 3,
-      "lemmaCount": 4,
+      "lemmaCount": 5,
       "corpusFrequency": 0
     },
     "_source": "lexemes-sync-2026",
@@ -140334,7 +140331,8 @@
         "L-SHYBZHIILHE",
         "L-SHYBZHIYGHULHE",
         "L-SHYBZHIIFE",
-        "L-SHIBZHIITKHU"
+        "L-SHIBZHIITKHU",
+        "L-SHYBZHIYASHCHE"
       ]
     }
   },
@@ -180677,15 +180675,17 @@
       "id": "WF-EMYLYDZH",
       "lexemeIds": [
         "L-EMYLYDZHU",
-        "L-EMYLYDZHYGE"
+        "L-EMYLYDZHYGE",
+        "L-SHYEMYLYDZH"
       ]
     },
     "lexemeIds": [
       "L-EMYLYDZHU",
-      "L-EMYLYDZHYGE"
+      "L-EMYLYDZHYGE",
+      "L-SHYEMYLYDZH"
     ],
     "productivity": {
-      "lemmaCount": 2,
+      "lemmaCount": 3,
       "corpusFrequency": 0
     }
   },
@@ -181964,14 +181964,18 @@
       "L-LITR",
       "L-MYSHTYKU",
       "L-TRAGEDIE",
+      "L-SYRGHUCH",
       "L-TRAGICHESKE",
+      "L-SIVOSK-E",
       "L-MYCHYOTNE",
       "L-LITRIPSHCH1",
       "L-LITRE",
       "L-MIL",
       "L-LENS",
       "L-PURO",
-      "L-REVU"
+      "L-SINEMA",
+      "L-REVU",
+      "L-TSARETS"
     ]
   },
   {
@@ -183074,7 +183078,6 @@
     "source": "loan-group-roots",
     "wordFamily": null,
     "lexemeIds": [
-      "L-KUER-AN",
       "L-KBD-02612",
       "L-KBD-02613",
       "L-MYDRISE",
@@ -183082,10 +183085,12 @@
       "L-AUTO-00396",
       "L-WIKT-KBD-28152",
       "L-WIKT-KBD-29591",
-      "L-WIKT-KBD-30285"
+      "L-WIKT-KBD-30285",
+      "L-SHIKH",
+      "L-SHIKHYGE"
     ],
     "productivity": {
-      "lemmaCount": 9,
+      "lemmaCount": 10,
       "corpusFrequency": 0
     }
   },
@@ -184582,6 +184587,444 @@
     "wordFamily": null,
     "lexemeIds": [
       "L-PASTYRMA"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-SHCHYMYZ",
+    "form": "щымыз",
+    "ipa": "",
+    "primaryMeaning": "tamamlanmamış, eksik",
+    "secondaryMeanings": [],
+    "semanticDomains": [
+      "state"
+    ],
+    "notes": "Faz 2 Adım 77 (Grup 10, #271): 2 KBD sözlüğü (Amjad, Qarden) ile doğrulandı.",
+    "source": "faz2_adim77_grup10_11-2026",
+    "wordFamily": {
+      "id": "WF-SHCHYMYZ",
+      "lexemeIds": [
+        "L-SHCHYMYZ"
+      ]
+    },
+    "lexemeIds": [
+      "L-SHCHYMYZ"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-SHCHYSY_UEN",
+    "form": "щысыӀуэн",
+    "ipa": "",
+    "primaryMeaning": "dikmek, ekmek (bitki)",
+    "secondaryMeanings": [],
+    "semanticDomains": [
+      "agriculture",
+      "action"
+    ],
+    "notes": "Faz 2 Adım 77 (Grup 10, #273): 5 KBD sözlüğü (Jonty v1/v2, Ziwar) ile doğrulandı.",
+    "source": "faz2_adim77_grup10_11-2026",
+    "wordFamily": {
+      "id": "WF-SHCHYSY_UEN",
+      "lexemeIds": [
+        "L-SHCHYSY-UEN"
+      ]
+    },
+    "lexemeIds": [
+      "L-SHCHYSY-UEN"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-SHE1UMYL",
+    "form": "шэӀумыл",
+    "ipa": "",
+    "primaryMeaning": "dondurma",
+    "secondaryMeanings": [],
+    "semanticDomains": [
+      "food"
+    ],
+    "notes": "Faz 2 Adım 77 (Grup 10, #276-277): şэ (süt) + Ӏу + мыл (buz) yerli bileşik; Huvaj (щэӀумыл/шэӀумыл) ile doğrulandı (2 üye).",
+    "source": "faz2_adim77_grup10_11-2026",
+    "wordFamily": {
+      "id": "WF-SHE1UMYL",
+      "lexemeIds": [
+        "L-SHE1UMYL",
+        "L-SHE1UMYLYSHCH1"
+      ]
+    },
+    "lexemeIds": [
+      "L-SHE1UMYL",
+      "L-SHE1UMYLYSHCH1"
+    ],
+    "productivity": {
+      "lemmaCount": 2,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-SHEKHUAMPTS1E",
+    "form": "шэхъуампцӀэ",
+    "ipa": "",
+    "primaryMeaning": "şap, demir sülfat (железные квасцы)",
+    "secondaryMeanings": [],
+    "semanticDomains": [
+      "mineral",
+      "chemistry"
+    ],
+    "notes": "Faz 2 Adım 77 (Grup 10, #279): 2 KBD sözlüğü (Amjad, Qarden) ile doğrulandı.",
+    "source": "faz2_adim77_grup10_11-2026",
+    "wordFamily": {
+      "id": "WF-SHEKHUAMPTS",
+      "lexemeIds": [
+        "L-SHEKHUAMPTS-E"
+      ]
+    },
+    "lexemeIds": [
+      "L-SHEKHUAMPTS-E"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-SHK1AMP1YL",
+    "form": "шкӀампӀыл",
+    "ipa": "",
+    "primaryMeaning": "mantar, tıpa (пробка)",
+    "secondaryMeanings": [],
+    "semanticDomains": [
+      "object"
+    ],
+    "notes": "Faz 2 Adım 77 (Grup 10, #288): 3 KBD sözlüğü (Amjad, Qarden, Sherdjes) ile doğrulandı.",
+    "source": "faz2_adim77_grup10_11-2026",
+    "wordFamily": {
+      "id": "WF-SHK_AMP_YL",
+      "lexemeIds": [
+        "L-SHK-AMP-YL"
+      ]
+    },
+    "lexemeIds": [
+      "L-SHK-AMP-YL"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-SHKUKH",
+    "form": "шкъух",
+    "ipa": "",
+    "primaryMeaning": "cayırtı, ağlayıp inleme (реветь, рыдать)",
+    "secondaryMeanings": [],
+    "semanticDomains": [
+      "sound",
+      "emotion"
+    ],
+    "notes": "Faz 2 Adım 77 (Grup 10, #289): KBD masdar biçimi.",
+    "source": "faz2_adim77_grup10_11-2026",
+    "wordFamily": {
+      "id": "WF-SHKUKH",
+      "lexemeIds": [
+        "L-SHKUKH"
+      ]
+    },
+    "lexemeIds": [
+      "L-SHKUKH"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-SHRANK",
+    "form": "шранкъ",
+    "ipa": "",
+    "primaryMeaning": "şakkadak, küt (ani darbe sesi)",
+    "secondaryMeanings": [],
+    "semanticDomains": [
+      "sound"
+    ],
+    "notes": "Faz 2 Adım 77 (Grup 10, #290): KBD yansıma/ideofon.",
+    "source": "faz2_adim77_grup10_11-2026",
+    "wordFamily": {
+      "id": "WF-SHRANK",
+      "lexemeIds": [
+        "L-SHRANK"
+      ]
+    },
+    "lexemeIds": [
+      "L-SHRANK"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-SHTEUK1YSHCHE",
+    "form": "штэукӀыщэ",
+    "ipa": "",
+    "primaryMeaning": "çakmakçı, kav/çakmak ustası",
+    "secondaryMeanings": [],
+    "semanticDomains": [
+      "occupation",
+      "craft"
+    ],
+    "notes": "Faz 2 Adım 77 (Grup 10, #291): KBD meslek bileşiği (штэукӀ + -щэ).",
+    "source": "faz2_adim77_grup10_11-2026",
+    "wordFamily": {
+      "id": "WF-SHTEUK1YSHCHE",
+      "lexemeIds": [
+        "L-SHTEUK1YSHCHE"
+      ]
+    },
+    "lexemeIds": [
+      "L-SHTEUK1YSHCHE"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-SHYBZYN",
+    "form": "шыбзын",
+    "ipa": "",
+    "primaryMeaning": "çalkalamak, çırpmak",
+    "secondaryMeanings": [],
+    "semanticDomains": [
+      "action",
+      "food"
+    ],
+    "notes": "Faz 2 Adım 77 (Grup 10, #296): KBD eylem kökü.",
+    "source": "faz2_adim77_grup10_11-2026",
+    "wordFamily": {
+      "id": "WF-SHYBZYN",
+      "lexemeIds": [
+        "L-SHYBZYN"
+      ]
+    },
+    "lexemeIds": [
+      "L-SHYBZYN"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-SHYNYP1E",
+    "form": "шыныпӀэ",
+    "ipa": "",
+    "primaryMeaning": "çalık, kambur, bükülmüş",
+    "secondaryMeanings": [],
+    "semanticDomains": [
+      "form",
+      "body"
+    ],
+    "notes": "Faz 2 Adım 77 (Grup 10, #299): KBD sıfat/isim.",
+    "source": "faz2_adim77_grup10_11-2026",
+    "wordFamily": {
+      "id": "WF-SHYNYP1E",
+      "lexemeIds": [
+        "L-SHYNYP1E"
+      ]
+    },
+    "lexemeIds": [
+      "L-SHYNYP1E"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-SHYRYBYR",
+    "form": "шырыбыр",
+    "ipa": "",
+    "primaryMeaning": "idrar torbası, mesane",
+    "secondaryMeanings": [],
+    "semanticDomains": [
+      "anatomy"
+    ],
+    "notes": "Faz 2 Adım 77 (Grup 10, #300): Sherdjes sözlüğü ile doğrulandı.",
+    "source": "faz2_adim77_grup10_11-2026",
+    "wordFamily": {
+      "id": "WF-SHYRYBYR",
+      "lexemeIds": [
+        "L-SHYRYBYR"
+      ]
+    },
+    "lexemeIds": [
+      "L-SHYRYBYR"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-T1ET1AGEKHE",
+    "form": "тӀэтӀагъэхэ",
+    "ipa": "",
+    "primaryMeaning": "çözgü (dokuma ipliği)",
+    "secondaryMeanings": [],
+    "semanticDomains": [
+      "craft",
+      "textile"
+    ],
+    "notes": "Faz 2 Adım 77 (Grup 11, #310): KBD dokumacılık terimi.",
+    "source": "faz2_adim77_grup10_11-2026",
+    "wordFamily": {
+      "id": "WF-T1ET1AGEKHE",
+      "lexemeIds": [
+        "L-T1ET1AGEKHE"
+      ]
+    },
+    "lexemeIds": [
+      "L-T1ET1AGEKHE"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-TEFETELAGE",
+    "form": "тефэтелагъэ",
+    "ipa": "",
+    "primaryMeaning": "yağcılık, dalkavukluk",
+    "secondaryMeanings": [],
+    "semanticDomains": [
+      "behavior",
+      "social"
+    ],
+    "notes": "Faz 2 Adım 77 (Grup 11, #314): KBD yerli soyut isim.",
+    "source": "faz2_adim77_grup10_11-2026",
+    "wordFamily": {
+      "id": "WF-TEFETELAGE",
+      "lexemeIds": [
+        "L-TEFETELAGE"
+      ]
+    },
+    "lexemeIds": [
+      "L-TEFETELAGE"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-TEGHECHYNYHAUE",
+    "form": "тегъэчыныхьауэ",
+    "ipa": "",
+    "primaryMeaning": "ikna edici biçimde, inandırıcı olarak",
+    "secondaryMeanings": [],
+    "semanticDomains": [
+      "cognition",
+      "manner"
+    ],
+    "notes": "Faz 2 Adım 77 (Grup 11, #316): 5 KBD sözlüğü (Jonty v1/v2, Ziwar) ile doğrulandı.",
+    "source": "faz2_adim77_grup10_11-2026",
+    "wordFamily": {
+      "id": "WF-TEGHECHYNYHA",
+      "lexemeIds": [
+        "L-TEGHECHYNYHAUE"
+      ]
+    },
+    "lexemeIds": [
+      "L-TEGHECHYNYHAUE"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-TEKHUK1A",
+    "form": "техъукӀа",
+    "ipa": "",
+    "primaryMeaning": "sürtünmeyle aşınmış, silinmiş",
+    "secondaryMeanings": [],
+    "semanticDomains": [
+      "state"
+    ],
+    "notes": "Faz 2 Adım 77 (Grup 11, #317): 2 KBD sözlüğü (Amjad, Qarden) ile doğrulandı.",
+    "source": "faz2_adim77_grup10_11-2026",
+    "wordFamily": {
+      "id": "WF-TEKHUK",
+      "lexemeIds": [
+        "L-TEKHUK-A"
+      ]
+    },
+    "lexemeIds": [
+      "L-TEKHUK-A"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-TS1AK1ERISHCH1EN",
+    "form": "цӀакӀэрищӀэн",
+    "ipa": "",
+    "primaryMeaning": "çapaklanmak (göz)",
+    "secondaryMeanings": [],
+    "semanticDomains": [
+      "body",
+      "health"
+    ],
+    "notes": "Faz 2 Adım 77 (Grup 11, #324): KBD eylem kökü.",
+    "source": "faz2_adim77_grup10_11-2026",
+    "wordFamily": {
+      "id": "WF-TS1AK1ERISHCH1EN",
+      "lexemeIds": [
+        "L-TS1AK1ERISHCH1EN"
+      ]
+    },
+    "lexemeIds": [
+      "L-TS1AK1ERISHCH1EN"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-TSAGE",
+    "form": "цагъэ",
+    "ipa": "",
+    "primaryMeaning": "kuskun, sağrı kayışı (eyer)",
+    "secondaryMeanings": [],
+    "semanticDomains": [
+      "equestrian",
+      "craft"
+    ],
+    "notes": "Faz 2 Adım 77 (Grup 11, #325): geleneksel atçılık/eyer terimi.",
+    "source": "faz2_adim77_grup10_11-2026",
+    "wordFamily": {
+      "id": "WF-TSAGE",
+      "lexemeIds": [
+        "L-TSAGE"
+      ]
+    },
+    "lexemeIds": [
+      "L-TSAGE"
     ],
     "productivity": {
       "lemmaCount": 1,
