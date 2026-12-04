@@ -45,6 +45,9 @@ KARAR yalnız ayırım ilkesini belirler, kayıt formatını tanımlamaz.
 | хьэ | II | arpa (hordeum) | BARLEY | Хьэцыпэ куэд зыпыт щхьэмыж къэзыщӀ гъавэ лӀэужьыгъуэ. |
 | шхэн | II | alçı yapmak | (belirlenecek) | Шхэпс гуэр зыщӀэзыфа щэкӀхэкӀ гуэркӀэ Ӏэпкълъэпкъым щыщу къутагъэ зиӀэм деж пхэн. |
 | шхэн | III | kaşınmak | (belirlenecek) | ЕтӀэхъун хуейуэ къыхэдзэкъыкӀын. |
+| лъэпкъ | III | biyoloji tür (bitki/hayvan лӀэужьыгъуэ) | (belirlenecek) | КъэкӀыгъэхэмрэ псэущхьэхэмрэ яӀэ лӀэужьыгъуэхэр. |
+| лъэпкъ | IV | dilbilgisi partikülü | (belirlenecek) | ЩымыӀэныгъэр щӀэзыгъэхуабжьэ частицэ. |
+| кӀэщӀ | — | kadın giysisi (цей теплъэ) | (belirlenecek) | Цей теплъэ зиӀэ, кӀагуэ хьисэпу цейм и пӀэкӀэ е щӀымахуэм джэдыгу щӀагъым щӀэлъу цӀыхухъухэм зэрахьэ щыгъын. |
 
 ## Geriye Dönük Uyum
 
