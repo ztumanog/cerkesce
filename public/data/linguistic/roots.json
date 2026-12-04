@@ -13866,6 +13866,7 @@
         "L-FEPS",
         "L-FEZESH",
         "L-DELEN-KBD",
+        "L-FEZESHCH",
         "L-KEYTEUFEN",
         "L-FESHCHABE",
         "L-KEEFEREY",
@@ -14128,6 +14129,7 @@
       "L-FEPS",
       "L-FEZESH",
       "L-DELEN-KBD",
+      "L-FEZESHCH",
       "L-KEYTEUFEN",
       "L-FESHCHABE",
       "L-KEEFEREY",
@@ -17681,6 +17683,7 @@
         "L-ROMB",
         "L-SHYLEHEP-ATS-E",
         "L-SHETS-YV",
+        "L-SHETALE",
         "L-AUTO-01440",
         "L-WIKT-KBD-28267",
         "L-WIKT-KBD-30106",
@@ -18142,6 +18145,7 @@
       "L-ROMB",
       "L-SHYLEHEP-ATS-E",
       "L-SHETS-YV",
+      "L-SHETALE",
       "L-AUTO-01440",
       "L-WIKT-KBD-28267",
       "L-WIKT-KBD-30106",
@@ -22984,6 +22988,7 @@
         "L-ZEKUEEXUN",
         "L-KUEELENPSHCH-ELEN",
         "L-KUEEDEGU",
+        "L-UERYKUEE",
         "L-KEYKUEELHETYN",
         "L-KEYKUEESYN",
         "L-KUEEXYN",
@@ -23081,6 +23086,7 @@
       "L-ZEKUEEXUN",
       "L-KUEELENPSHCH-ELEN",
       "L-KUEEDEGU",
+      "L-UERYKUEE",
       "L-KEYKUEELHETYN",
       "L-KEYKUEESYN",
       "L-KUEEXYN",
@@ -27346,6 +27352,7 @@
         "L-L-YZHGHEGUF-E",
         "L-L-YKHUZHU",
         "L-L-YSHXUASHCHE",
+        "L-UERYL",
         "L-SHCH-EL-YHYN",
         "L-L-YZHYSHCHHE",
         "L-L-YUIT",
@@ -27474,6 +27481,7 @@
       "L-L-YZHGHEGUF-E",
       "L-L-YKHUZHU",
       "L-L-YSHXUASHCHE",
+      "L-UERYL",
       "L-SHCH-EL-YHYN",
       "L-L-YZHYSHCHHE",
       "L-L-YUIT",
@@ -30161,6 +30169,7 @@
         "L-SHYZEBLEKHU",
         "L-SHYLHEMAKE",
         "L-SHYTS",
+        "L-SHUXEX",
         "L-AUTO-00094",
         "L-AUTO-01171",
         "L-AUTO-01184",
@@ -30491,6 +30500,7 @@
       "L-SHYZEBLEKHU",
       "L-SHYLHEMAKE",
       "L-SHYTS",
+      "L-SHUXEX",
       "L-AUTO-00094",
       "L-AUTO-01171",
       "L-AUTO-01184",
@@ -74533,6 +74543,7 @@
       "L-ICHEZUUE",
       "L-IMYCHEZU",
       "L-CHEZUUNSHE",
+      "L-CHEZUK-ERE",
       "L-CHEZU-CHEZUK-E-RE",
       "L-WIKT-KBD-29341",
       "L-WIKT-KBD-29342",
@@ -74551,6 +74562,7 @@
         "L-ICHEZUUE",
         "L-IMYCHEZU",
         "L-CHEZUUNSHE",
+        "L-CHEZUK-ERE",
         "L-CHEZU-CHEZUK-E-RE",
         "L-WIKT-KBD-29341",
         "L-WIKT-KBD-29342",
@@ -79507,6 +79519,7 @@
       "L-SHAPTS-E",
       "L-SHYGHUESHYGEY",
       "L-SHEDZHENALHE",
+      "L-SHEZE-ULH",
       "L-SHYGHE-L-YGHE",
       "L-DZAK-UE-DZASHE",
       "L-AUTO-00380",
@@ -79783,6 +79796,7 @@
         "L-SHAPTS-E",
         "L-SHYGHUESHYGEY",
         "L-SHEDZHENALHE",
+        "L-SHEZE-ULH",
         "L-SHYGHE-L-YGHE",
         "L-DZAK-UE-DZASHE",
         "L-AUTO-00380",
@@ -171943,11 +171957,13 @@
     "wordFamily": {
       "id": "WF-R-LHEK1",
       "lexemeIds": [
+        "L-XULHEK-YNYGHE",
         "L-LEK1YNSHE",
         "L-LEK1YNSHAGE"
       ]
     },
     "lexemeIds": [
+      "L-XULHEK-YNYGHE",
       "L-LEK1YNSHE",
       "L-LEK1YNSHAGE"
     ]
@@ -177278,10 +177294,12 @@
     "wordFamily": {
       "id": "WF-TSYSHTEUD",
       "lexemeIds": [
+        "L-TSYKHUTEUD",
         "L-WIKT-KBD-30669"
       ]
     },
     "lexemeIds": [
+      "L-TSYKHUTEUD",
       "L-WIKT-KBD-30669"
     ]
   },
@@ -192170,6 +192188,7 @@
     "primaryMeaning": "çıngırak, küçük zil, çan",
     "ipa": "/wɐr'dᶎǝnɐ/",
     "lexemeIds": [
+      "L-UERDZHAK-UE",
       "L-WIKT-KBD-29936"
     ],
     "source": "curation-paket1b",
@@ -192178,6 +192197,7 @@
       "rootForm": "уэрджынэ",
       "primaryMeaning": "çıngırak, küçük zil, çan",
       "lexemeIds": [
+        "L-UERDZHAK-UE",
         "L-WIKT-KBD-29936"
       ]
     }
@@ -192296,6 +192316,7 @@
     "primaryMeaning": "bir süre, bir müddet",
     "ipa": "/tɐˈmɐɕɐ/",
     "lexemeIds": [
+      "L-TEMASE",
       "L-WIKT-KBD-30141"
     ],
     "source": "curation-paket1b",
@@ -192304,6 +192325,7 @@
       "rootForm": "тэмэщэ",
       "primaryMeaning": "bir süre, bir müddet",
       "lexemeIds": [
+        "L-TEMASE",
         "L-WIKT-KBD-30141"
       ]
     }
@@ -193223,6 +193245,258 @@
       "primaryMeaning": "Eski Kale (Kuşmezıkey) köyü",
       "lexemeIds": [
         "L-KUSHMEZYKUEEY"
+      ]
+    }
+  },
+  {
+    "id": "R-SIYAKE",
+    "form": "сиякъ",
+    "primaryMeaning": "büyük ahşap ölçü çanağı, bir pişirimlik aile azığı ölçüsü",
+    "ipa": "/sijaq/",
+    "lexemeIds": [
+      "L-SIYAKE"
+    ],
+    "source": "curation-paket2e",
+    "wordFamily": {
+      "id": "WF-SIYAK",
+      "rootForm": "сиякъ",
+      "primaryMeaning": "büyük ahşap ölçü çanağı, bir pişirimlik aile azığı ölçüsü",
+      "lexemeIds": [
+        "L-SIYAKE"
+      ]
+    }
+  },
+  {
+    "id": "R-TABYL",
+    "form": "табыл",
+    "primaryMeaning": "içki sertlik derecesi, alkolmetre",
+    "ipa": "/tabǝl/",
+    "lexemeIds": [
+      "L-TABYL"
+    ],
+    "source": "curation-paket2e",
+    "wordFamily": {
+      "id": "WF-TABYL",
+      "rootForm": "табыл",
+      "primaryMeaning": "içki sertlik derecesi, alkolmetre",
+      "lexemeIds": [
+        "L-TABYL"
+      ]
+    }
+  },
+  {
+    "id": "R-TEGHASHCHHE",
+    "form": "тегъащхьэ",
+    "primaryMeaning": "ağızotu, çakmaklı tüfek falya barutu",
+    "ipa": "/teʁaɕħɐ/",
+    "lexemeIds": [
+      "L-TEGHASHCHHE"
+    ],
+    "source": "curation-paket2e",
+    "wordFamily": {
+      "id": "WF-TEGHASHCHH",
+      "rootForm": "тегъащхьэ",
+      "primaryMeaning": "ağızotu, çakmaklı tüfek falya barutu",
+      "lexemeIds": [
+        "L-TEGHASHCHHE"
+      ]
+    }
+  },
+  {
+    "id": "R-T1EUHEEZHE",
+    "form": "тӀэухьэежьэ",
+    "primaryMeaning": "eski Nart silahı (tarihsel soğuk silah türü)",
+    "ipa": "/tʼɐwħɐeʑɐ/",
+    "lexemeIds": [
+      "L-T-EUHEEZHE"
+    ],
+    "source": "curation-paket2e",
+    "wordFamily": {
+      "id": "WF-T_EUHEEZH",
+      "rootForm": "тӀэухьэежьэ",
+      "primaryMeaning": "eski Nart silahı (tarihsel soğuk silah türü)",
+      "lexemeIds": [
+        "L-T-EUHEEZHE"
+      ]
+    }
+  },
+  {
+    "id": "R-UARDETET",
+    "form": "уардэтет",
+    "primaryMeaning": "alay komutanı",
+    "ipa": "/wardɐtet/",
+    "lexemeIds": [
+      "L-UARDETET"
+    ],
+    "source": "curation-paket2e",
+    "wordFamily": {
+      "id": "WF-UARDETET",
+      "rootForm": "уардэтет",
+      "primaryMeaning": "alay komutanı",
+      "lexemeIds": [
+        "L-UARDETET"
+      ]
+    }
+  },
+  {
+    "id": "R-XURAZE",
+    "form": "хуразэ",
+    "primaryMeaning": "elek",
+    "ipa": "/xwrazɐ/",
+    "lexemeIds": [
+      "L-XURAZE"
+    ],
+    "source": "curation-paket2e",
+    "wordFamily": {
+      "id": "WF-XURAZ",
+      "rootForm": "хуразэ",
+      "primaryMeaning": "elek",
+      "lexemeIds": [
+        "L-XURAZE"
+      ]
+    }
+  },
+  {
+    "id": "R-TSYFEKEALE",
+    "form": "цыфэкъалэ",
+    "primaryMeaning": "çok gür sakallı ve bıyıklı kimse",
+    "ipa": "/tsǝfɐqalɐ/",
+    "lexemeIds": [
+      "L-TSYFEKEALE"
+    ],
+    "source": "curation-paket2e",
+    "wordFamily": {
+      "id": "WF-TSYFEKEAL",
+      "rootForm": "цыфэкъалэ",
+      "primaryMeaning": "çok gür sakallı ve bıyıklı kimse",
+      "lexemeIds": [
+        "L-TSYFEKEALE"
+      ]
+    }
+  },
+  {
+    "id": "R-TS1EPSAKUE",
+    "form": "цӀэпсакуэ",
+    "primaryMeaning": "güçten düşmüş, bitkin ve cılız kimse",
+    "ipa": "/tsʼɐpsakʷɐ/",
+    "lexemeIds": [
+      "L-TS-EPSAKUE"
+    ],
+    "source": "curation-paket2e",
+    "wordFamily": {
+      "id": "WF-TS_EPSAK",
+      "rootForm": "цӀэпсакуэ",
+      "primaryMeaning": "güçten düşmüş, bitkin ve cılız kimse",
+      "lexemeIds": [
+        "L-TS-EPSAKUE"
+      ]
+    }
+  },
+  {
+    "id": "R-SHYBYLYKE",
+    "form": "шыбылыкъ",
+    "primaryMeaning": "çardak, gölgelik kulübe türü",
+    "ipa": "/ʃǝbǝlǝq/",
+    "lexemeIds": [
+      "L-SHYBYLYKE"
+    ],
+    "source": "curation-paket2e",
+    "wordFamily": {
+      "id": "WF-SHYBYLYK",
+      "rootForm": "шыбылыкъ",
+      "primaryMeaning": "çardak, gölgelik kulübe türü",
+      "lexemeIds": [
+        "L-SHYBYLYKE"
+      ]
+    }
+  },
+  {
+    "id": "R-SHEMSHENAKE",
+    "form": "шэмшэнакъ",
+    "primaryMeaning": "cevahir, çok değerli taş",
+    "ipa": "/ʃɐmʃɐnaq/",
+    "lexemeIds": [
+      "L-SHEMSHENAKE"
+    ],
+    "source": "curation-paket2e",
+    "wordFamily": {
+      "id": "WF-SHEMSHENAK",
+      "rootForm": "шэмшэнакъ",
+      "primaryMeaning": "cevahir, çok değerli taş",
+      "lexemeIds": [
+        "L-SHEMSHENAKE"
+      ]
+    }
+  },
+  {
+    "id": "R-1UGHEGHU",
+    "form": "Ӏугъэгъу",
+    "primaryMeaning": "oruç",
+    "ipa": "/ʔʷʁɐʁʷ/",
+    "lexemeIds": [
+      "L-UGHEGHU"
+    ],
+    "source": "curation-paket2e",
+    "wordFamily": {
+      "id": "WF-UGHEGHU",
+      "rootForm": "Ӏугъэгъу",
+      "primaryMeaning": "oruç",
+      "lexemeIds": [
+        "L-UGHEGHU"
+      ]
+    }
+  },
+  {
+    "id": "R-1UPAZHE",
+    "form": "Ӏупажэ",
+    "primaryMeaning": "alıngan kimse",
+    "ipa": "/ʔʷpaʒɐ/",
+    "lexemeIds": [
+      "L-UPAZHE"
+    ],
+    "source": "curation-paket2e",
+    "wordFamily": {
+      "id": "WF-UPAZH",
+      "rootForm": "Ӏупажэ",
+      "primaryMeaning": "alıngan kimse",
+      "lexemeIds": [
+        "L-UPAZHE"
+      ]
+    }
+  },
+  {
+    "id": "R-SHYSHCHHEDYHE",
+    "form": "шыщхьэдыхьэ",
+    "primaryMeaning": "tarla veya çayır çıkıntısı, kama biçimli arazi köşesi",
+    "ipa": "/ʃǝɕħɐdǝħɐ/",
+    "lexemeIds": [
+      "L-SHYSHCHHEDYHE"
+    ],
+    "source": "curation-paket2e",
+    "wordFamily": {
+      "id": "WF-SHYSHCHHEDYH",
+      "rootForm": "шыщхьэдыхьэ",
+      "primaryMeaning": "tarla veya çayır çıkıntısı, kama biçimli arazi köşesi",
+      "lexemeIds": [
+        "L-SHYSHCHHEDYHE"
+      ]
+    }
+  },
+  {
+    "id": "R-CHERCHENEY",
+    "form": "чэрчэней",
+    "primaryMeaning": "Çerçeney (tarihî Çerkes boyu)",
+    "ipa": "/tʃɐrtʃɐnej/",
+    "lexemeIds": [
+      "L-CHERCHENEY"
+    ],
+    "source": "curation-paket2e",
+    "wordFamily": {
+      "id": "WF-CHERCHENEY",
+      "rootForm": "чэрчэней",
+      "primaryMeaning": "Çerçeney (tarihî Çerkes boyu)",
+      "lexemeIds": [
+        "L-CHERCHENEY"
       ]
     }
   }
