@@ -111,4 +111,30 @@ describe('ADR-0040: RootExtractor + RootClassifier', () => {
     const r = extractor.extract('xyzabc');
     expect(r.rootType).toBe('NEUTRAL');
   });
+
+  it('bos form tasiyan donor-dil grup kokunu (R-LOAN-*) sahte eslestirmez ve cokertmez', () => {
+    const groupExtractor = new RootExtractor([
+      ...mockRoots,
+      {
+        id: 'R-LOAN-RUS',
+        form: '',
+        primaryMeaning: 'Rusca / uluslararasi alinti (grup kok)',
+        source: 'loan-group-roots',
+      } as Root,
+    ]);
+
+    const miss = groupExtractor.extract({ lexemeId: 'UNKNOWN', form: 'xyzabc' });
+    expect(miss.rootId).toBeNull();
+    expect(miss.method).toBe('fallback');
+    expect(miss.rootType).toBe('NEUTRAL');
+
+    const direct = groupExtractor.extract({
+      lexemeId: 'L-LOAN-TEST',
+      form: 'трагедие',
+      derivation: { rootIds: ['R-LOAN-RUS'] },
+    });
+    expect(direct.rootId).toBe('R-LOAN-RUS');
+    expect(direct.method).toBe('dictionary');
+    expect(direct.rootType).toBe('NEUTRAL');
+  });
 });

@@ -39,7 +39,7 @@ Kasim 2026'dan itibaren gelisme MVP modeliyle yurutuluyor (asagiya bakin).
 | **Çerkes Alfabeleri ve Sesletim Rehberi (`/sozluk/alfabe`)** | TAMAMLANDI | Batı/Doğu Kiril, Evrensel Latin, 2015 Türkiye Çerkes Alfabesi ve IPA sesletim tablosu (`AlphabetGuide.test.ts`) |
 | **Faz 2 Kök/Etimoloji Kürasyonu (Adım 73 + P0–P3 Tamam)** | AKTİF | `41.846` lexeme · `4.195` kök (`%92,24` `rootId` kapsama · `82` `R-LOAN-*`) · `7.507` WF/family; kalan `native/None` boş `rootId`: `852` (`validate:data` **21/21 PASS**) |
 | **Veri Senkronu & Öncelik Kuyruğu (2026-12-04)** | P0–P3 & Adım 70–73 KAPANDI | P0–P1 senkron (`0` sapma) + P2 (`borrowed` %100 köklü) + P3 (`164 gray_zone`) + Adım 70–73 (`+124` kök · `141` bağ) tamamlandı; sırada **P4 (`852` yerli kuyruk)** (`MIMAR_DURUM_RAPORU_2026-12-04.md`) |
-| **Güncel Test Tabanı** | DOĞRULANDI | Ana **1119/1119 PASS** + Cert **92/92 PASS** = **1211/1211** (`CURRENT_TEST_BASELINE.md`) |
+| **Güncel Test Tabanı** | DOĞRULANDI | Ana **1120/1120 PASS** + Cert **92/92 PASS** = **1212/1212** (`CURRENT_TEST_BASELINE.md`) |
 
 ## Ayri Arastirma Hatti (Faz Değil)
 

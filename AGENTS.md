@@ -18,7 +18,7 @@
 | Kürasyon | lexemes.json'a doğrudan yazım (KARAR-16, 2026-11-14) |
 | Veri & Yönetişim (ADR-GOV-016/017, ROOTS-007) | 41.846 lexeme · 4.195 kök · 7.507 WF/family · `validate:data` 21/21 PASS (`0` senkron sapması · `0` köksüz `borrowed`) |
 
-**Test:** Ana 1119/1119 + Cert 92/92 = **1211/1211 PASS** (2026-12-04)
+**Test:** Ana 1120/1120 + Cert 92/92 = **1212/1212 PASS** (2026-12-04)
 
 > Kanonik kaynak: docs/governance/status/CURRENT_TEST_BASELINE.md
 **Kritik Teknik Borc:** 0 (P0–P3 & Adım 70–73 kapandı; P4 `852` yerli kuyruk devam ediyor: `docs/governance/reports/MIMAR_DURUM_RAPORU_2026-12-04.md`)

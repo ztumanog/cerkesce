@@ -12,7 +12,7 @@
 |---|---|---|---|
 | `npm run validate:data` | `15 / 15 PASS` | **21 / 21 PASS** | `41.846` lexeme · `4.195` kök (`%92,24` · `82` `R-LOAN-*`) · `7.507` WF/family (`Bos rootId native: 852`, `0` senkron sapması) |
 | `npm run test:cert` | `92 / 92 PASS` | **92 / 92 PASS** | `22 / 22` sertifika test dosyası |
-| `npm test` | `1116 / 1117` (1 FAIL) | **1119 / 1119 PASS** | `198 / 198` dosya PASS (`RootExtractor.ts` boş `root.form` koruması dâhil) |
+| `npm test` | `1116 / 1117` (1 FAIL) | **1120 / 1120 PASS** | `198 / 198` dosya PASS (`RootExtractor.ts` boş `root.form` koruması + regresyon testi dâhil) |
 
 > [!NOTE]
 > **P0–P3 Onarım & Stratifikasyon Özeti:**

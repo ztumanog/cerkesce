@@ -114,7 +114,7 @@ export default function KokDenetimiPage() {
                               {r.id}
                             </Link>
                           </td>
-                          <td className="py-2 pr-4 font-semibold text-slate-800 dark:text-slate-100">{r.form ?? '—'}</td>
+                          <td className="py-2 pr-4 font-semibold text-slate-800 dark:text-slate-100">{r.form || '—'}</td>
                           <td className="py-2 text-slate-600 dark:text-slate-300">{r.primaryMeaning ?? '—'}</td>
                         </tr>
                       ))}
