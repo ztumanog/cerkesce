@@ -16142,8 +16142,10 @@
       "L-AUTO-01298",
       "L-WIKT-KBD-28206",
       "L-WIKT-KBD-29338",
+      "L-WIKT-KBD-29339",
       "L-WIKT-KBD-29957",
       "L-WIKT-KBD-30017",
+      "L-WIKT-KBD-30018",
       "L-WIKT-KBD-30670",
       "L-WIKT-KBD-35233",
       "L-WIKT-KBD-35607",
@@ -30608,6 +30610,7 @@
       "L-AUTO-01604",
       "L-AUTO-01605",
       "L-AUTO-01606",
+      "L-WIKT-KBD-28071",
       "L-WIKT-KBD-28425",
       "L-WIKT-KBD-28439",
       "L-WIKT-KBD-28692",
@@ -35830,6 +35833,7 @@
       "L-WIKT-KBD-30379",
       "L-WIKT-KBD-30491",
       "L-WIKT-KBD-30720",
+      "L-WIKT-KBD-30951",
       "L-WIKT-KBD-31004",
       "L-WIKT-KBD-31007",
       "L-WIKT-KBD-31009",
@@ -40934,6 +40938,7 @@
     "lexemeIds": [
       "L-GHEHEULEY",
       "L-WIKT-KBD-29995",
+      "L-WIKT-KBD-29996",
       "L-WIKT-KBD-32162",
       "L-WIKT-KBD-32850",
       "L-ZYGEKHEULEIN"
@@ -75562,6 +75567,7 @@
     },
     "lexemeIds": [
       "L-MYSHKEYSH",
+      "L-WIKT-KBD-29867",
       "L-MYSHKYSHYBZE"
     ]
   },
@@ -77171,6 +77177,7 @@
       "L-AUTO-01497",
       "L-WIKT-KBD-29197",
       "L-WIKT-KBD-30133",
+      "L-WIKT-KBD-30611",
       "L-WIKT-KBD-31526",
       "L-WIKT-KBD-31775",
       "L-WIKT-KBD-31982",
@@ -77948,6 +77955,7 @@
       "L-KBD-04436",
       "L-KBD-05580",
       "L-WIKT-KBD-29215",
+      "L-WIKT-KBD-31713",
       "L-WIKT-KBD-35623",
       "L-WIKT-KBD-37477",
       "L-NEK1UBGU",
@@ -85619,6 +85627,7 @@
       "L-WIKT-KBD-30979",
       "L-WIKT-KBD-31193",
       "L-WIKT-KBD-31194",
+      "L-WIKT-KBD-31289",
       "L-WIKT-KBD-31396",
       "L-WIKT-KBD-31634",
       "L-WIKT-KBD-31675",
@@ -153497,6 +153506,7 @@
       "KBD": 2
     },
     "lexemeIds": [
+      "L-WIKT-KBD-31000",
       "L-WIKT-KBD-32993",
       "L-WIKT-KBD-34914"
     ]
@@ -156100,6 +156110,7 @@
       "KBD": 2
     },
     "lexemeIds": [
+      "L-WIKT-KBD-33227",
       "L-WIKT-KBD-33758",
       "L-WIKT-KBD-35867"
     ]
@@ -163190,6 +163201,226 @@
     "primaryMeaning": "yapraktaki çentik, oyuk",
     "lexemeIds": [
       "L-HAKUNOV-TERM-004"
+    ],
+    "memberCount": 1
+  },
+  {
+    "id": "WF-EGHUREGHUZ",
+    "rootId": "R-EGHUREGHUZ",
+    "rootForm": "егъуэгъузэу",
+    "primaryMeaning": "kendini hasta hissederek, halsizce",
+    "lexemeIds": [
+      "L-WIKT-KBD-29119"
+    ],
+    "memberCount": 1
+  },
+  {
+    "id": "WF-HERXUER",
+    "rootId": "R-HERXUER",
+    "rootForm": "ехьэрхуэрын",
+    "primaryMeaning": "yarışmak, rekabet etmek",
+    "lexemeIds": [
+      "L-WIKT-KBD-31272"
+    ],
+    "memberCount": 1
+  },
+  {
+    "id": "WF-K1EPEY",
+    "rootId": "R-K1EPEY",
+    "rootForm": "кӀэпейлъэпей",
+    "primaryMeaning": "yaramaz çocuk, haşarı",
+    "lexemeIds": [
+      "L-WIKT-KBD-29814"
+    ],
+    "memberCount": 1
+  },
+  {
+    "id": "WF-LHET1ANE",
+    "rootId": "R-LHET1ANE",
+    "rootForm": "лъэтӀанэ",
+    "primaryMeaning": "yanak içi boşluğu",
+    "lexemeIds": [
+      "L-WIKT-KBD-30501"
+    ],
+    "memberCount": 1
+  },
+  {
+    "id": "WF-PYXUSYXU",
+    "rootId": "R-PYXUSYXU",
+    "rootForm": "пыфсыф",
+    "primaryMeaning": "burun akıntısı, nezle",
+    "lexemeIds": [
+      "L-WIKT-KBD-30273"
+    ],
+    "memberCount": 1
+  },
+  {
+    "id": "WF-UEZDZHYNE",
+    "rootId": "R-UEZDZHYNE",
+    "rootForm": "уэрджынэ",
+    "primaryMeaning": "çıngırak, küçük zil, çan",
+    "lexemeIds": [
+      "L-WIKT-KBD-29936"
+    ],
+    "memberCount": 1
+  },
+  {
+    "id": "WF-KHAXE",
+    "rootId": "R-KHAXE",
+    "rootForm": "хъахэ",
+    "primaryMeaning": "eski püskü, yıpranmış, köhne",
+    "lexemeIds": [
+      "L-WIKT-KBD-29960"
+    ],
+    "memberCount": 1
+  },
+  {
+    "id": "WF-HANDZHEREZU",
+    "rootId": "R-HANDZHEREZU",
+    "rootForm": "хьэнджэрэсу",
+    "primaryMeaning": "fırıldak (çocuk oyuncağı)",
+    "lexemeIds": [
+      "L-WIKT-KBD-29985"
+    ],
+    "memberCount": 1
+  },
+  {
+    "id": "WF-HERISKHUERIS",
+    "rootId": "R-HERISKHUERIS",
+    "rootForm": "хьэрескхъуэрес",
+    "primaryMeaning": "öz, doğa, karakter, içerik",
+    "lexemeIds": [
+      "L-WIKT-KBD-28199"
+    ],
+    "memberCount": 1
+  },
+  {
+    "id": "WF-ZHUMAR",
+    "rootId": "R-ZHUMAR",
+    "rootForm": "жумар",
+    "primaryMeaning": "aslanpençesi otu (Alchemilla)",
+    "lexemeIds": [
+      "L-WIKT-KBD-29763"
+    ],
+    "memberCount": 1
+  },
+  {
+    "id": "WF-ZHUXER",
+    "rootId": "R-ZHUXER",
+    "rootForm": "жухьэр",
+    "primaryMeaning": "kıvırcık kuyruklu at ırkı",
+    "lexemeIds": [
+      "L-WIKT-KBD-29765"
+    ],
+    "memberCount": 1
+  },
+  {
+    "id": "WF-PARIY",
+    "rootId": "R-PARIY",
+    "rootForm": "парий",
+    "primaryMeaning": "büyük sokak köpeği, barbos",
+    "lexemeIds": [
+      "L-WIKT-KBD-30770"
+    ],
+    "memberCount": 1
+  },
+  {
+    "id": "WF-TEMESHCHE",
+    "rootId": "R-TEMESHCHE",
+    "rootForm": "тэмэщэ",
+    "primaryMeaning": "bir süre, bir müddet",
+    "lexemeIds": [
+      "L-WIKT-KBD-30141"
+    ],
+    "memberCount": 1
+  },
+  {
+    "id": "WF-SHENT1EK1URE",
+    "rootId": "R-SHENT1EK1URE",
+    "rootForm": "шэнтӀэкӀурэ",
+    "primaryMeaning": "çelik çomak oyunu / çubuğu",
+    "lexemeIds": [
+      "L-WIKT-KBD-30752"
+    ],
+    "memberCount": 1
+  },
+  {
+    "id": "WF-SHEPYRKHAK1",
+    "rootId": "R-SHEPYRKHAK1",
+    "rootForm": "шэпырхъакъ",
+    "primaryMeaning": "çelik çomak oyunu / çubuğu",
+    "lexemeIds": [
+      "L-WIKT-KBD-30759"
+    ],
+    "memberCount": 1
+  },
+  {
+    "id": "WF-BAZYQ",
+    "rootId": "R-BAZYQ",
+    "rootForm": "базыкъ",
+    "primaryMeaning": "şişman, iri yarı kimse",
+    "lexemeIds": [
+      "L-WIKT-KBD-30291"
+    ],
+    "memberCount": 1
+  },
+  {
+    "id": "WF-CHYMCHYR",
+    "rootId": "R-CHYMCHYR",
+    "rootForm": "чымчыр",
+    "primaryMeaning": "kevgir, büyük yassı mutfak kepçesi",
+    "lexemeIds": [
+      "L-WIKT-KBD-30676"
+    ],
+    "memberCount": 1
+  },
+  {
+    "id": "WF-KERZHE",
+    "rootId": "R-KERZHE",
+    "rootForm": "кэржэ",
+    "primaryMeaning": "roket, füze",
+    "lexemeIds": [
+      "L-WIKT-KBD-29805"
+    ],
+    "memberCount": 1
+  },
+  {
+    "id": "WF-TEREFARE",
+    "rootId": "R-TEREFARE",
+    "rootForm": "тэрэфарагъ",
+    "primaryMeaning": "incelik, çeşitlilik, alacalık",
+    "lexemeIds": [
+      "L-WIKT-KBD-30756"
+    ],
+    "memberCount": 1
+  },
+  {
+    "id": "WF-BORROWED-BAYRAK",
+    "rootId": "R-BORROWED-TUR",
+    "rootForm": "",
+    "primaryMeaning": "bayrak / yüceltmek (бэракъ ← Türkic bayraq)",
+    "lexemeIds": [
+      "L-WIKT-KBD-31016"
+    ],
+    "memberCount": 1
+  },
+  {
+    "id": "WF-BORROWED-MAHDI",
+    "rootId": "R-BORROWED-AR",
+    "rootForm": "",
+    "primaryMeaning": "Mehdî / kıyamette ruhları kurtaran varlık (мыхьты)",
+    "lexemeIds": [
+      "L-WIKT-KBD-29556"
+    ],
+    "memberCount": 1
+  },
+  {
+    "id": "WF-BORROWED-SERO",
+    "rootId": "R-BORROWED-AR",
+    "rootForm": "",
+    "primaryMeaning": "kabir meleği / sorgulayan melek (сэро)",
+    "lexemeIds": [
+      "L-WIKT-KBD-29567"
     ],
     "memberCount": 1
   }
