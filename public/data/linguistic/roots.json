@@ -71289,6 +71289,7 @@
       "L-KBD-04957",
       "L-KBD-05141",
       "L-KBD-05390",
+      "L-F1EGHENEN",
       "L-NA-UE-KBD",
       "L-ZESHCH-ENEN",
       "L-MYNE-UASE",
@@ -71440,9 +71441,9 @@
       "L-APAZHEV-G14-18"
     ],
     "productivity": {
-      "lexemeCount": 227,
+      "lexemeCount": 228,
       "conceptCount": 137,
-      "lemmaCount": 227,
+      "lemmaCount": 228,
       "corpusFrequency": 2137
     },
     "_source": "lexemes-sync-2026",
@@ -71527,6 +71528,7 @@
         "L-KBD-04957",
         "L-KBD-05141",
         "L-KBD-05390",
+        "L-F1EGHENEN",
         "L-NA-UE-KBD",
         "L-ZESHCH-ENEN",
         "L-MYNE-UASE",
@@ -96565,11 +96567,13 @@
     "semanticDomains": [
       "KAVUN"
     ],
-    "lexemeIds": [],
+    "lexemeIds": [
+      "L-HAKUNOV-PLANT-059"
+    ],
     "productivity": {
-      "lexemeCount": 0,
+      "lexemeCount": 1,
       "conceptCount": 0,
-      "lemmaCount": 0,
+      "lemmaCount": 1,
       "corpusFrequency": 0
     },
     "_source": "lexemes-sync-2026"
@@ -179205,6 +179209,7 @@
       "id": "WF-KUELAY",
       "lexemeIds": [
         "L-KUELAYSYZ",
+        "L-KUELAIZH",
         "L-KUELAYSYZYGHE",
         "L-KUELAY",
         "L-KUELEYAGHE"
@@ -179212,12 +179217,13 @@
     },
     "lexemeIds": [
       "L-KUELAYSYZ",
+      "L-KUELAIZH",
       "L-KUELAYSYZYGHE",
       "L-KUELAY",
       "L-KUELEYAGHE"
     ],
     "productivity": {
-      "lemmaCount": 4,
+      "lemmaCount": 5,
       "corpusFrequency": 0
     }
   },
@@ -180828,6 +180834,765 @@
     },
     "lexemeIds": [
       "L-DEPSHCHEY"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-YEUERE",
+    "form": "еуэрэ",
+    "ipa": "jewɐrɐ",
+    "primaryMeaning": "bir varmış bir yokmuş (masal başlangıcı)",
+    "secondaryMeanings": [],
+    "semanticDomains": [],
+    "notes": "Faz 2 Adım 71: 18.Kbd-Ru&En + 1.Ady-Ady_AP",
+    "source": "faz2-adim71-2026",
+    "wordFamily": {
+      "id": "WF-YEUERE",
+      "lexemeIds": [
+        "L-APAZHEV-P1-029"
+      ]
+    },
+    "lexemeIds": [
+      "L-APAZHEV-P1-029"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-UQHWENTS1",
+    "form": "укъуэнцӀ",
+    "ipa": "wəqʷʹɐntɕʼ",
+    "primaryMeaning": "buruşturmak, gözlerini kısmak",
+    "secondaryMeanings": [],
+    "semanticDomains": [],
+    "notes": "Faz 2 Adım 71: Yetim WF-UQWENTS1EN bağlandı",
+    "source": "faz2-adim71-2026",
+    "wordFamily": {
+      "id": "WF-UQWENTS1EN",
+      "lexemeIds": [
+        "L-SHCH-EUKUEENTS-EN"
+      ]
+    },
+    "lexemeIds": [
+      "L-SHCH-EUKUEENTS-EN"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-GUZESHE",
+    "form": "гузешэ",
+    "ipa": "gʷəzeʃɐ",
+    "primaryMeaning": "şasi, araba dingil bağı",
+    "secondaryMeanings": [],
+    "semanticDomains": [],
+    "notes": "Faz 2 Adım 71: 17.Kbd-En_Amjad + 5.Ady-Rus_Qarden",
+    "source": "faz2-adim71-2026",
+    "wordFamily": {
+      "id": "WF-GUZESHE",
+      "lexemeIds": [
+        "L-ABAZE-P4-005"
+      ]
+    },
+    "lexemeIds": [
+      "L-ABAZE-P4-005"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-GHUEDET",
+    "form": "гъуэдэт",
+    "ipa": "ʁʷɐdɐt",
+    "primaryMeaning": "kaleci",
+    "secondaryMeanings": [],
+    "semanticDomains": [],
+    "notes": "Faz 2 Adım 71: 8.Ady-Tur_Huvaj (гъодэт)",
+    "source": "faz2-adim71-2026",
+    "wordFamily": {
+      "id": "WF-GHUEDET",
+      "lexemeIds": [
+        "L-ABAZE-P7-001"
+      ]
+    },
+    "lexemeIds": [
+      "L-ABAZE-P7-001"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-QULHQUZHYN",
+    "form": "къулъкъужын",
+    "ipa": "qʷʹəɬqʷʹəʒən",
+    "primaryMeaning": "kurulup durmak / Kurkujin",
+    "secondaryMeanings": [],
+    "semanticDomains": [],
+    "notes": "Faz 2 Adım 71: 5.Ady-Rus_Qarden; yetim WF bağlandı",
+    "source": "faz2-adim71-2026",
+    "wordFamily": {
+      "id": "WF-TOPONYM-KULKUIJ",
+      "lexemeIds": [
+        "L-VERIFIED-01782"
+      ]
+    },
+    "lexemeIds": [
+      "L-VERIFIED-01782"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-NE1UES",
+    "form": "нэӀуэс",
+    "ipa": "nɐʔʷɐs",
+    "primaryMeaning": "tanıdık, alışık, evcil",
+    "secondaryMeanings": [],
+    "semanticDomains": [],
+    "notes": "Faz 2 Adım 71: гъэнэӀуэса",
+    "source": "faz2-adim71-2026",
+    "wordFamily": {
+      "id": "WF-NE1UES",
+      "lexemeIds": [
+        "L-GHENE1UESA"
+      ]
+    },
+    "lexemeIds": [
+      "L-GHENE1UESA"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-CHYPTS1E",
+    "form": "чыпцӀэ",
+    "ipa": "tɕəptɕʼɐ",
+    "primaryMeaning": "barut ağacı, akdiken",
+    "secondaryMeanings": [],
+    "semanticDomains": [],
+    "notes": "Faz 2 Adım 71: 17.Kbd-En_Amjad (см. чыпцӀэ)",
+    "source": "faz2-adim71-2026",
+    "wordFamily": {
+      "id": "WF-CHYPTS1E",
+      "lexemeIds": [
+        "L-HAKUNOV-PLANT-060"
+      ]
+    },
+    "lexemeIds": [
+      "L-HAKUNOV-PLANT-060"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-DAGHWE",
+    "form": "дагъуэ",
+    "ipa": "daʁʷɐ",
+    "primaryMeaning": "kusur, noksan, eksiklik",
+    "secondaryMeanings": [],
+    "semanticDomains": [],
+    "notes": "Faz 2 Adım 71: 18.Kbd-Ru&En + 1.Ady-Ady_AP (см. дагъуэ)",
+    "source": "faz2-adim71-2026",
+    "wordFamily": {
+      "id": "WF-DAGHWE",
+      "lexemeIds": [
+        "L-WIKT-KBD-28072"
+      ]
+    },
+    "lexemeIds": [
+      "L-WIKT-KBD-28072"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-QHURGHUEN",
+    "form": "къургъуэн",
+    "ipa": "qʷʹərʁʷɐn",
+    "primaryMeaning": "cimri, pinti, hasis",
+    "secondaryMeanings": [],
+    "semanticDomains": [],
+    "notes": "Faz 2 Adım 71: 1.Ady-Ady_AP (см. къузгъун)",
+    "source": "faz2-adim71-2026",
+    "wordFamily": {
+      "id": "WF-QHURGHUEN",
+      "lexemeIds": [
+        "L-WIKT-KBD-28988"
+      ]
+    },
+    "lexemeIds": [
+      "L-WIKT-KBD-28988"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-IPSHCHKH",
+    "form": "ипщхъ",
+    "ipa": "jəpɕχ",
+    "primaryMeaning": "tırmanmak, yukarı çıkmak",
+    "secondaryMeanings": [],
+    "semanticDomains": [],
+    "notes": "Faz 2 Adım 71: 15.Kbd-En + 20.Kbd-Ru",
+    "source": "faz2-adim71-2026",
+    "wordFamily": {
+      "id": "WF-IPSHCHKH",
+      "lexemeIds": [
+        "L-KBDNEW-40902"
+      ]
+    },
+    "lexemeIds": [
+      "L-KBDNEW-40902"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-UDYKH",
+    "form": "удых",
+    "ipa": "wədəx",
+    "primaryMeaning": "küçümsemek, aşağılamak",
+    "secondaryMeanings": [],
+    "semanticDomains": [],
+    "notes": "Faz 2 Adım 71: 15.Kbd-En + 20.Kbd-Ru",
+    "source": "faz2-adim71-2026",
+    "wordFamily": {
+      "id": "WF-UDYKH",
+      "lexemeIds": [
+        "L-KBDNEW-40904"
+      ]
+    },
+    "lexemeIds": [
+      "L-KBDNEW-40904"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-NEQEBZH",
+    "form": "некъэбж",
+    "ipa": "neqʹɐbʒ",
+    "primaryMeaning": "mırıldanmak, homurdanmak",
+    "secondaryMeanings": [],
+    "semanticDomains": [],
+    "notes": "Faz 2 Adım 71: 15.Kbd-En + 20.Kbd-Ru",
+    "source": "faz2-adim71-2026",
+    "wordFamily": {
+      "id": "WF-NEQEBZH",
+      "lexemeIds": [
+        "L-KBDNEW-40949"
+      ]
+    },
+    "lexemeIds": [
+      "L-KBDNEW-40949"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-ZEQHUEN",
+    "form": "зекъуэ",
+    "ipa": "zejqʹʷɐ",
+    "primaryMeaning": "üşüşmek, toplanmak",
+    "secondaryMeanings": [],
+    "semanticDomains": [],
+    "notes": "Faz 2 Adım 71: 15.Kbd-En + 20.Kbd-Ru",
+    "source": "faz2-adim71-2026",
+    "wordFamily": {
+      "id": "WF-ZEQHUEN",
+      "lexemeIds": [
+        "L-KBDNEW-41022"
+      ]
+    },
+    "lexemeIds": [
+      "L-KBDNEW-41022"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-SHYSH1EN",
+    "form": "щышӀэ",
+    "ipa": "ɕəɕʼɐ",
+    "primaryMeaning": "eksiklik, noksanlık",
+    "secondaryMeanings": [],
+    "semanticDomains": [],
+    "notes": "Faz 2 Adım 71: 15.Kbd-En + 20.Kbd-Ru",
+    "source": "faz2-adim71-2026",
+    "wordFamily": {
+      "id": "WF-SHYSH1EN",
+      "lexemeIds": [
+        "L-KBDNEW-41024"
+      ]
+    },
+    "lexemeIds": [
+      "L-KBDNEW-41024"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-BZHYSHCHEMYH",
+    "form": "бжьыщэмыхьэ",
+    "ipa": "bʑəɕɐməħɐ",
+    "primaryMeaning": "inatçı, dikbaşlı",
+    "secondaryMeanings": [],
+    "semanticDomains": [],
+    "notes": "Faz 2 Adım 71: Wiktionary KBD",
+    "source": "faz2-adim71-2026",
+    "wordFamily": {
+      "id": "WF-BZHYSHCHEMYH",
+      "lexemeIds": [
+        "L-WIKT-KBD-28042"
+      ]
+    },
+    "lexemeIds": [
+      "L-WIKT-KBD-28042"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-BEDOLE",
+    "form": "бэдолэ",
+    "ipa": "bɐdolɐ",
+    "primaryMeaning": "koridor, geçit (Kuban ağız)",
+    "secondaryMeanings": [],
+    "semanticDomains": [],
+    "notes": "Faz 2 Adım 71: 18.Kbd-Ru&En + 1.Ady-Ady_AP",
+    "source": "faz2-adim71-2026",
+    "wordFamily": {
+      "id": "WF-BEDOLE",
+      "lexemeIds": [
+        "L-WIKT-KBD-28053"
+      ]
+    },
+    "lexemeIds": [
+      "L-WIKT-KBD-28053"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-K1URK1UR",
+    "form": "кӀуркӀур",
+    "ipa": "kʷʼərkʷʼər",
+    "primaryMeaning": "hindi (Mozdok ağız)",
+    "secondaryMeanings": [],
+    "semanticDomains": [],
+    "notes": "Faz 2 Adım 71: 18.Kbd-Ru&En + 1.Ady-Ady_AP",
+    "source": "faz2-adim71-2026",
+    "wordFamily": {
+      "id": "WF-K1URK1UR",
+      "lexemeIds": [
+        "L-WIKT-KBD-28126"
+      ]
+    },
+    "lexemeIds": [
+      "L-WIKT-KBD-28126"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-HITXUIT",
+    "form": "хьитхуит",
+    "ipa": "ħitxʷit",
+    "primaryMeaning": "çevik, kıvrak",
+    "secondaryMeanings": [],
+    "semanticDomains": [],
+    "notes": "Faz 2 Adım 71: 18.Kbd-Ru&En + 5.Ady-Rus_Qarden + 1.Ady-Ady_AP",
+    "source": "faz2-adim71-2026",
+    "wordFamily": {
+      "id": "WF-HITXUIT",
+      "lexemeIds": [
+        "L-WIKT-KBD-28193"
+      ]
+    },
+    "lexemeIds": [
+      "L-WIKT-KBD-28193"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-HESK1ET1URE",
+    "form": "хьэскӀэтӀурэ",
+    "ipa": "ħɐskʼɐtʷʼərɐ",
+    "primaryMeaning": "hafifmeşrep, düşüncesiz",
+    "secondaryMeanings": [],
+    "semanticDomains": [],
+    "notes": "Faz 2 Adım 71: 18.Kbd-Ru&En + 1.Ady-Ady_AP",
+    "source": "faz2-adim71-2026",
+    "wordFamily": {
+      "id": "WF-HESK1ET1URE",
+      "lexemeIds": [
+        "L-WIKT-KBD-28201"
+      ]
+    },
+    "lexemeIds": [
+      "L-WIKT-KBD-28201"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-TS1YZMEZAN",
+    "form": "цӀызмэзан",
+    "ipa": "tɕʼəzmɐzan",
+    "primaryMeaning": "sıkıca, sağlamca",
+    "secondaryMeanings": [],
+    "semanticDomains": [],
+    "notes": "Faz 2 Adım 71: 18.Kbd-Ru&En + 1.Ady-Ady_AP",
+    "source": "faz2-adim71-2026",
+    "wordFamily": {
+      "id": "WF-TS1YZMEZAN",
+      "lexemeIds": [
+        "L-WIKT-KBD-28205"
+      ]
+    },
+    "lexemeIds": [
+      "L-WIKT-KBD-28205"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-TS1YRYMYQH",
+    "form": "цӀырымыкъ",
+    "ipa": "tɕʼərəməqʹ",
+    "primaryMeaning": "inatçı, dikbaşlı",
+    "secondaryMeanings": [],
+    "semanticDomains": [],
+    "notes": "Faz 2 Adım 71: 18.Kbd-Ru&En + 1.Ady-Ady_AP",
+    "source": "faz2-adim71-2026",
+    "wordFamily": {
+      "id": "WF-TS1YRYMYQH",
+      "lexemeIds": [
+        "L-WIKT-KBD-28207"
+      ]
+    },
+    "lexemeIds": [
+      "L-WIKT-KBD-28207"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-SHYMYLHTYQH",
+    "form": "шымылътыкъ",
+    "ipa": "ʃəməɬtəqʹ",
+    "primaryMeaning": "gelin duvağı, başörtüsü",
+    "secondaryMeanings": [],
+    "semanticDomains": [],
+    "notes": "Faz 2 Adım 71: 18.Kbd-Ru&En + 1.Ady-Ady_AP",
+    "source": "faz2-adim71-2026",
+    "wordFamily": {
+      "id": "WF-SHYMYLHTYQH",
+      "lexemeIds": [
+        "L-WIKT-KBD-28283"
+      ]
+    },
+    "lexemeIds": [
+      "L-WIKT-KBD-28283"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-BET1O",
+    "form": "бетӀо",
+    "ipa": "betʼo",
+    "primaryMeaning": "talihsizlik, felaket",
+    "secondaryMeanings": [],
+    "semanticDomains": [],
+    "notes": "Faz 2 Adım 71: 18.Kbd-Ru&En + 1.Ady-Ady_AP",
+    "source": "faz2-adim71-2026",
+    "wordFamily": {
+      "id": "WF-BET1O",
+      "lexemeIds": [
+        "L-WIKT-KBD-28326"
+      ]
+    },
+    "lexemeIds": [
+      "L-WIKT-KBD-28326"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-AGHEN",
+    "form": "агъэн",
+    "ipa": "aːʁɐn",
+    "primaryMeaning": "Kabardey at ırkı",
+    "secondaryMeanings": [],
+    "semanticDomains": [],
+    "notes": "Faz 2 Adım 71: 18.Kbd-Ru&En + 6.Ady-Rus_Sherdjes + 1.Ady-Ady_AP",
+    "source": "faz2-adim71-2026",
+    "wordFamily": {
+      "id": "WF-AGHEN",
+      "lexemeIds": [
+        "L-WIKT-KBD-28964"
+      ]
+    },
+    "lexemeIds": [
+      "L-WIKT-KBD-28964"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-ISLHAMEY",
+    "form": "ислъэмей",
+    "ipa": "jəsɬɐmej",
+    "primaryMeaning": "İslamiye (millî Çerkes dansı)",
+    "secondaryMeanings": [],
+    "semanticDomains": [],
+    "notes": "Faz 2 Adım 71: 17.Kbd-En + 18.Kbd-Ru + 1.Ady + 5.Qarden",
+    "source": "faz2-adim71-2026",
+    "wordFamily": {
+      "id": "WF-ISLHAMEY",
+      "lexemeIds": [
+        "L-WIKT-KBD-28985"
+      ]
+    },
+    "lexemeIds": [
+      "L-WIKT-KBD-28985"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-NOMEY",
+    "form": "номей",
+    "ipa": "nomej",
+    "primaryMeaning": "göz kararı, tahminen",
+    "secondaryMeanings": [],
+    "semanticDomains": [],
+    "notes": "Faz 2 Adım 71: 18.Kbd-Ru&En + 1.Ady-Ady_AP",
+    "source": "faz2-adim71-2026",
+    "wordFamily": {
+      "id": "WF-NOMEY",
+      "lexemeIds": [
+        "L-WIKT-KBD-29016"
+      ]
+    },
+    "lexemeIds": [
+      "L-WIKT-KBD-29016"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-XUANLHE",
+    "form": "хуанлъэ",
+    "ipa": "xʷanɬɐ",
+    "primaryMeaning": "rafadan",
+    "secondaryMeanings": [],
+    "semanticDomains": [],
+    "notes": "Faz 2 Adım 71: 18.Kbd-Ru&En + 1.Ady-Ady_AP",
+    "source": "faz2-adim71-2026",
+    "wordFamily": {
+      "id": "WF-XUANLHE",
+      "lexemeIds": [
+        "L-WIKT-KBD-29037"
+      ]
+    },
+    "lexemeIds": [
+      "L-WIKT-KBD-29037"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-ARKUIY",
+    "form": "аркуий",
+    "ipa": "aːrkʷij",
+    "primaryMeaning": "doğrudan, dobra dobra (Mozdok ağız)",
+    "secondaryMeanings": [],
+    "semanticDomains": [],
+    "notes": "Faz 2 Adım 71: 18.Kbd-Ru&En + 1.Ady-Ady_AP",
+    "source": "faz2-adim71-2026",
+    "wordFamily": {
+      "id": "WF-ARKUIY",
+      "lexemeIds": [
+        "L-WIKT-KBD-29076"
+      ]
+    },
+    "lexemeIds": [
+      "L-WIKT-KBD-29076"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-DYQHMYQH",
+    "form": "дыкъмыкъ",
+    "ipa": "dəqʹməqʹ",
+    "primaryMeaning": "bunalmış, yıpranmış",
+    "secondaryMeanings": [],
+    "semanticDomains": [],
+    "notes": "Faz 2 Adım 71: 18.Kbd-Ru&En + 1.Ady-Ady_AP",
+    "source": "faz2-adim71-2026",
+    "wordFamily": {
+      "id": "WF-DYQHMYQH",
+      "lexemeIds": [
+        "L-WIKT-KBD-29115"
+      ]
+    },
+    "lexemeIds": [
+      "L-WIKT-KBD-29115"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-NYSHEDIBE",
+    "form": "нышэдибэ",
+    "ipa": "nəʃɐdibɐ",
+    "primaryMeaning": "bu sabah",
+    "secondaryMeanings": [],
+    "semanticDomains": [],
+    "notes": "Faz 2 Adım 71: 17.Kbd-En + 18.Kbd-Ru + 5.Qarden + 1.Ady",
+    "source": "faz2-adim71-2026",
+    "wordFamily": {
+      "id": "WF-NYSHEDIBE",
+      "lexemeIds": [
+        "L-WIKT-KBD-29195"
+      ]
+    },
+    "lexemeIds": [
+      "L-WIKT-KBD-29195"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-EL1EL1ENEY",
+    "form": "елӀэлӀэней",
+    "ipa": "jelʼɐlʼɐnej",
+    "primaryMeaning": "zahmetli, emek isteyen",
+    "secondaryMeanings": [],
+    "semanticDomains": [],
+    "notes": "Faz 2 Adım 71: 18.Kbd-Ru&En + 6.Sherdjes + 1.Ady",
+    "source": "faz2-adim71-2026",
+    "wordFamily": {
+      "id": "WF-EL1EL1ENEY",
+      "lexemeIds": [
+        "L-WIKT-KBD-29223"
+      ]
+    },
+    "lexemeIds": [
+      "L-WIKT-KBD-29223"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-LOAN-KADR",
+    "form": "кадр",
+    "primaryMeaning": "Personel (odunc)",
+    "ipa": null,
+    "semanticDomains": [],
+    "etymologyType": "loanword",
+    "donorLanguage": "ru",
+    "source": "faz2-adim71-2026",
+    "wordFamily": {
+      "id": "WF-KADYR",
+      "lexemeIds": [
+        "L-KADYRXER"
+      ]
+    },
+    "lexemeIds": [
+      "L-KADYRXER"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-LOAN-SHAMBUL",
+    "form": "шамбул",
+    "primaryMeaning": "Hucum, saldiri (odunc)",
+    "ipa": null,
+    "semanticDomains": [],
+    "etymologyType": "borrowed",
+    "donorLanguage": "tr",
+    "source": "faz2-adim71-2026",
+    "wordFamily": {
+      "id": "WF-LOAN-SHAMBUL",
+      "lexemeIds": [
+        "L-WIKT-KBD-28211"
+      ]
+    },
+    "lexemeIds": [
+      "L-WIKT-KBD-28211"
     ],
     "productivity": {
       "lemmaCount": 1,

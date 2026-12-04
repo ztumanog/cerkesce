@@ -41440,7 +41440,10 @@
       "DOWN"
     ],
     "rootForm": "къулъкъужын",
-    "rootId": null
+    "rootId": "R-QULHQUZHYN",
+    "rootIds": [
+      "R-QULHQUZHYN"
+    ]
   },
   {
     "id": "WF-LOAN-KULASH",
@@ -43310,7 +43313,10 @@
       "CROWN_OF_HEAD"
     ],
     "rootForm": "uqwents1en",
-    "rootId": null
+    "rootId": "R-UQHWENTS1",
+    "rootIds": [
+      "R-UQHWENTS1"
+    ]
   },
   {
     "id": "WF-PSHYNE",
@@ -125523,25 +125529,6 @@
     ]
   },
   {
-    "id": "WF-GHENE1UES",
-    "conceptIds": [
-      "EVCIL"
-    ],
-    "morphemeIds": [],
-    "notes": "karisik govde ailesi",
-    "_source": "mixed-batch-2026-safe",
-    "lexemeIds": [
-      "L-GHENE1UESA"
-    ],
-    "productivity": {
-      "lemmaCount": 1,
-      "totalLexemes": 1,
-      "corpusFrequency": 0
-    },
-    "rootForm": "гъэнэІуэса",
-    "rootId": null
-  },
-  {
     "id": "WF-GHEPSK_Y",
     "conceptIds": [
       "BATHING"
@@ -137409,7 +137396,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "кадырхэр",
-    "rootId": null
+    "rootId": "R-LOAN-KADR",
+    "rootIds": [
+      "R-LOAN-KADR"
+    ]
   },
   {
     "id": "WF-KAZARM",
@@ -140660,20 +140650,22 @@
       "POOR",
       "POVERTY",
       "RICHES",
-      "RICH_MAN"
+      "RICH_MAN",
+      "WELL"
     ],
     "morphemeIds": [],
     "notes": "karisik govde ailesi",
     "_source": "mixed-batch-2026-safe",
     "lexemeIds": [
       "L-KUELAYSYZ",
+      "L-KUELAIZH",
       "L-KUELAYSYZYGHE",
       "L-KUELAY",
       "L-KUELEYAGHE"
     ],
     "productivity": {
       "lemmaCount": 4,
-      "totalLexemes": 4,
+      "totalLexemes": 5,
       "corpusFrequency": 0
     },
     "rootForm": "къулай",
@@ -181965,5 +181957,635 @@
     },
     "rootForm": "дэпщей",
     "rootId": "R-DEPSHCHEY"
+  },
+  {
+    "id": "WF-YEUERE",
+    "_source": "faz2-adim71-2026",
+    "rootIds": [
+      "R-YEUERE"
+    ],
+    "conceptIds": [
+      "STORY"
+    ],
+    "morphemeIds": [],
+    "notes": "еуэрэ = bir varmış bir yokmuş (masal başlangıcı)",
+    "lexemeIds": [
+      "L-APAZHEV-P1-029"
+    ],
+    "productivity": {
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "еуэрэ",
+    "rootId": "R-YEUERE"
+  },
+  {
+    "id": "WF-GUZESHE",
+    "_source": "faz2-adim71-2026",
+    "rootIds": [
+      "R-GUZESHE"
+    ],
+    "conceptIds": [
+      "CHASSIS"
+    ],
+    "morphemeIds": [],
+    "notes": "гузешэ = şasi, araba dingil bağı",
+    "lexemeIds": [
+      "L-ABAZE-P4-005"
+    ],
+    "productivity": {
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "гузешэ",
+    "rootId": "R-GUZESHE"
+  },
+  {
+    "id": "WF-GHUEDET",
+    "_source": "faz2-adim71-2026",
+    "rootIds": [
+      "R-GHUEDET"
+    ],
+    "conceptIds": [
+      "GOALKEEPER"
+    ],
+    "morphemeIds": [],
+    "notes": "гъуэдэт = kaleci",
+    "lexemeIds": [
+      "L-ABAZE-P7-001"
+    ],
+    "productivity": {
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "гъуэдэт",
+    "rootId": "R-GHUEDET"
+  },
+  {
+    "id": "WF-NE1UES",
+    "_source": "faz2-adim71-2026",
+    "rootIds": [
+      "R-NE1UES"
+    ],
+    "conceptIds": [
+      "EVCIL"
+    ],
+    "morphemeIds": [],
+    "notes": "нэӀуэс = tanıdık, alışık, evcil",
+    "lexemeIds": [
+      "L-GHENE1UESA"
+    ],
+    "productivity": {
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "нэӀуэс",
+    "rootId": "R-NE1UES"
+  },
+  {
+    "id": "WF-CHYPTS1E",
+    "_source": "faz2-adim71-2026",
+    "rootIds": [
+      "R-CHYPTS1E"
+    ],
+    "conceptIds": [
+      "TREE"
+    ],
+    "morphemeIds": [],
+    "notes": "чыпцӀэ = barut ağacı, akdiken",
+    "lexemeIds": [
+      "L-HAKUNOV-PLANT-060"
+    ],
+    "productivity": {
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "чыпцӀэ",
+    "rootId": "R-CHYPTS1E"
+  },
+  {
+    "id": "WF-DAGHWE",
+    "_source": "faz2-adim71-2026",
+    "rootIds": [
+      "R-DAGHWE"
+    ],
+    "conceptIds": [
+      "DEFECT"
+    ],
+    "morphemeIds": [],
+    "notes": "дагъуэ = kusur, noksan, eksiklik",
+    "lexemeIds": [
+      "L-WIKT-KBD-28072"
+    ],
+    "productivity": {
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "дагъуэ",
+    "rootId": "R-DAGHWE"
+  },
+  {
+    "id": "WF-QHURGHUEN",
+    "_source": "faz2-adim71-2026",
+    "rootIds": [
+      "R-QHURGHUEN"
+    ],
+    "conceptIds": [
+      "GREEDY"
+    ],
+    "morphemeIds": [],
+    "notes": "къургъуэн = cimri, pinti, hasis",
+    "lexemeIds": [
+      "L-WIKT-KBD-28988"
+    ],
+    "productivity": {
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "къургъуэн",
+    "rootId": "R-QHURGHUEN"
+  },
+  {
+    "id": "WF-IPSHCHKH",
+    "_source": "faz2-adim71-2026",
+    "rootIds": [
+      "R-IPSHCHKH"
+    ],
+    "conceptIds": [
+      "JOY"
+    ],
+    "morphemeIds": [],
+    "notes": "ипщхъ = tırmanmak, yukarı çıkmak",
+    "lexemeIds": [
+      "L-KBDNEW-40902"
+    ],
+    "productivity": {
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "ипщхъ",
+    "rootId": "R-IPSHCHKH"
+  },
+  {
+    "id": "WF-UDYKH",
+    "_source": "faz2-adim71-2026",
+    "rootIds": [
+      "R-UDYKH"
+    ],
+    "conceptIds": [
+      "JOY"
+    ],
+    "morphemeIds": [],
+    "notes": "удых = küçümsemek, aşağılamak",
+    "lexemeIds": [
+      "L-KBDNEW-40904"
+    ],
+    "productivity": {
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "удых",
+    "rootId": "R-UDYKH"
+  },
+  {
+    "id": "WF-NEQEBZH",
+    "_source": "faz2-adim71-2026",
+    "rootIds": [
+      "R-NEQEBZH"
+    ],
+    "conceptIds": [
+      "JOY"
+    ],
+    "morphemeIds": [],
+    "notes": "некъэбж = mırıldanmak, homurdanmak",
+    "lexemeIds": [
+      "L-KBDNEW-40949"
+    ],
+    "productivity": {
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "некъэбж",
+    "rootId": "R-NEQEBZH"
+  },
+  {
+    "id": "WF-ZEQHUEN",
+    "_source": "faz2-adim71-2026",
+    "rootIds": [
+      "R-ZEQHUEN"
+    ],
+    "conceptIds": [
+      "JOY"
+    ],
+    "morphemeIds": [],
+    "notes": "зекъуэ = üşüşmek, toplanmak",
+    "lexemeIds": [
+      "L-KBDNEW-41022"
+    ],
+    "productivity": {
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "зекъуэ",
+    "rootId": "R-ZEQHUEN"
+  },
+  {
+    "id": "WF-SHYSH1EN",
+    "_source": "faz2-adim71-2026",
+    "rootIds": [
+      "R-SHYSH1EN"
+    ],
+    "conceptIds": [
+      "JOY"
+    ],
+    "morphemeIds": [],
+    "notes": "щышӀэ = eksiklik, noksanlık",
+    "lexemeIds": [
+      "L-KBDNEW-41024"
+    ],
+    "productivity": {
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "щышӀэ",
+    "rootId": "R-SHYSH1EN"
+  },
+  {
+    "id": "WF-BZHYSHCHEMYH",
+    "_source": "faz2-adim71-2026",
+    "rootIds": [
+      "R-BZHYSHCHEMYH"
+    ],
+    "conceptIds": [
+      "STUBBORN"
+    ],
+    "morphemeIds": [],
+    "notes": "бжьыщэмыхьэ = inatçı, dikbaşlı",
+    "lexemeIds": [
+      "L-WIKT-KBD-28042"
+    ],
+    "productivity": {
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "бжьыщэмыхьэ",
+    "rootId": "R-BZHYSHCHEMYH"
+  },
+  {
+    "id": "WF-BEDOLE",
+    "_source": "faz2-adim71-2026",
+    "rootIds": [
+      "R-BEDOLE"
+    ],
+    "conceptIds": [
+      "CORRIDOR"
+    ],
+    "morphemeIds": [],
+    "notes": "бэдолэ = koridor, geçit (Kuban ağız)",
+    "lexemeIds": [
+      "L-WIKT-KBD-28053"
+    ],
+    "productivity": {
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "бэдолэ",
+    "rootId": "R-BEDOLE"
+  },
+  {
+    "id": "WF-K1URK1UR",
+    "_source": "faz2-adim71-2026",
+    "rootIds": [
+      "R-K1URK1UR"
+    ],
+    "conceptIds": [
+      "TURKEY"
+    ],
+    "morphemeIds": [],
+    "notes": "кӀуркӀур = hindi (Mozdok ağız)",
+    "lexemeIds": [
+      "L-WIKT-KBD-28126"
+    ],
+    "productivity": {
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "кӀуркӀур",
+    "rootId": "R-K1URK1UR"
+  },
+  {
+    "id": "WF-HITXUIT",
+    "_source": "faz2-adim71-2026",
+    "rootIds": [
+      "R-HITXUIT"
+    ],
+    "conceptIds": [
+      "AGILITY"
+    ],
+    "morphemeIds": [],
+    "notes": "хьитхуит = çevik, kıvrak",
+    "lexemeIds": [
+      "L-WIKT-KBD-28193"
+    ],
+    "productivity": {
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "хьитхуит",
+    "rootId": "R-HITXUIT"
+  },
+  {
+    "id": "WF-HESK1ET1URE",
+    "_source": "faz2-adim71-2026",
+    "rootIds": [
+      "R-HESK1ET1URE"
+    ],
+    "conceptIds": [
+      "FRIVOLOUS"
+    ],
+    "morphemeIds": [],
+    "notes": "хьэскӀэтӀурэ = hafifmeşrep, düşüncesiz",
+    "lexemeIds": [
+      "L-WIKT-KBD-28201"
+    ],
+    "productivity": {
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "хьэскӀэтӀурэ",
+    "rootId": "R-HESK1ET1URE"
+  },
+  {
+    "id": "WF-TS1YZMEZAN",
+    "_source": "faz2-adim71-2026",
+    "rootIds": [
+      "R-TS1YZMEZAN"
+    ],
+    "conceptIds": [
+      "FIRMLY"
+    ],
+    "morphemeIds": [],
+    "notes": "цӀызмэзан = sıkıca, sağlamca",
+    "lexemeIds": [
+      "L-WIKT-KBD-28205"
+    ],
+    "productivity": {
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "цӀызмэзан",
+    "rootId": "R-TS1YZMEZAN"
+  },
+  {
+    "id": "WF-TS1YRYMYQH",
+    "_source": "faz2-adim71-2026",
+    "rootIds": [
+      "R-TS1YRYMYQH"
+    ],
+    "conceptIds": [
+      "STUBBORN"
+    ],
+    "morphemeIds": [],
+    "notes": "цӀырымыкъ = inatçı, dikbaşlı",
+    "lexemeIds": [
+      "L-WIKT-KBD-28207"
+    ],
+    "productivity": {
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "цӀырымыкъ",
+    "rootId": "R-TS1YRYMYQH"
+  },
+  {
+    "id": "WF-SHYMYLHTYQH",
+    "_source": "faz2-adim71-2026",
+    "rootIds": [
+      "R-SHYMYLHTYQH"
+    ],
+    "conceptIds": [
+      "VEIL"
+    ],
+    "morphemeIds": [],
+    "notes": "шымылътыкъ = gelin duvağı, başörtüsü",
+    "lexemeIds": [
+      "L-WIKT-KBD-28283"
+    ],
+    "productivity": {
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "шымылътыкъ",
+    "rootId": "R-SHYMYLHTYQH"
+  },
+  {
+    "id": "WF-BET1O",
+    "_source": "faz2-adim71-2026",
+    "rootIds": [
+      "R-BET1O"
+    ],
+    "conceptIds": [
+      "MISFORTUNE"
+    ],
+    "morphemeIds": [],
+    "notes": "бетӀо = talihsizlik, felaket",
+    "lexemeIds": [
+      "L-WIKT-KBD-28326"
+    ],
+    "productivity": {
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "бетӀо",
+    "rootId": "R-BET1O"
+  },
+  {
+    "id": "WF-AGHEN",
+    "_source": "faz2-adim71-2026",
+    "rootIds": [
+      "R-AGHEN"
+    ],
+    "conceptIds": [
+      "VARIETY_KABARDIAN_BREED_HORSES"
+    ],
+    "morphemeIds": [],
+    "notes": "агъэн = Kabardey at ırkı",
+    "lexemeIds": [
+      "L-WIKT-KBD-28964"
+    ],
+    "productivity": {
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "агъэн",
+    "rootId": "R-AGHEN"
+  },
+  {
+    "id": "WF-ISLHAMEY",
+    "_source": "faz2-adim71-2026",
+    "rootIds": [
+      "R-ISLHAMEY"
+    ],
+    "conceptIds": [
+      "ISLAMEI_DANCE"
+    ],
+    "morphemeIds": [],
+    "notes": "ислъэмей = İslamiye (millî Çerkes dansı)",
+    "lexemeIds": [
+      "L-WIKT-KBD-28985"
+    ],
+    "productivity": {
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "ислъэмей",
+    "rootId": "R-ISLHAMEY"
+  },
+  {
+    "id": "WF-NOMEY",
+    "_source": "faz2-adim71-2026",
+    "rootIds": [
+      "R-NOMEY"
+    ],
+    "conceptIds": [
+      "BODY_PART"
+    ],
+    "morphemeIds": [],
+    "notes": "номей = göz kararı, tahminen",
+    "lexemeIds": [
+      "L-WIKT-KBD-29016"
+    ],
+    "productivity": {
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "номей",
+    "rootId": "R-NOMEY"
+  },
+  {
+    "id": "WF-XUANLHE",
+    "_source": "faz2-adim71-2026",
+    "rootIds": [
+      "R-XUANLHE"
+    ],
+    "conceptIds": [
+      "SOFT_BOILED"
+    ],
+    "morphemeIds": [],
+    "notes": "хуанлъэ = rafadan",
+    "lexemeIds": [
+      "L-WIKT-KBD-29037"
+    ],
+    "productivity": {
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "хуанлъэ",
+    "rootId": "R-XUANLHE"
+  },
+  {
+    "id": "WF-ARKUIY",
+    "_source": "faz2-adim71-2026",
+    "rootIds": [
+      "R-ARKUIY"
+    ],
+    "conceptIds": [
+      "STRAIGHT"
+    ],
+    "morphemeIds": [],
+    "notes": "аркуий = doğrudan, dobra dobra (Mozdok ağız)",
+    "lexemeIds": [
+      "L-WIKT-KBD-29076"
+    ],
+    "productivity": {
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "аркуий",
+    "rootId": "R-ARKUIY"
+  },
+  {
+    "id": "WF-DYQHMYQH",
+    "_source": "faz2-adim71-2026",
+    "rootIds": [
+      "R-DYQHMYQH"
+    ],
+    "conceptIds": [
+      "HARRIED"
+    ],
+    "morphemeIds": [],
+    "notes": "дыкъмыкъ = bunalmış, yıpranmış",
+    "lexemeIds": [
+      "L-WIKT-KBD-29115"
+    ],
+    "productivity": {
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "дыкъмыкъ",
+    "rootId": "R-DYQHMYQH"
+  },
+  {
+    "id": "WF-NYSHEDIBE",
+    "_source": "faz2-adim71-2026",
+    "rootIds": [
+      "R-NYSHEDIBE"
+    ],
+    "conceptIds": [
+      "ONLY_THIS_MORNING"
+    ],
+    "morphemeIds": [],
+    "notes": "нышэдибэ = bu sabah",
+    "lexemeIds": [
+      "L-WIKT-KBD-29195"
+    ],
+    "productivity": {
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "нышэдибэ",
+    "rootId": "R-NYSHEDIBE"
+  },
+  {
+    "id": "WF-EL1EL1ENEY",
+    "_source": "faz2-adim71-2026",
+    "rootIds": [
+      "R-EL1EL1ENEY"
+    ],
+    "conceptIds": [
+      "TIME_CONSUMING"
+    ],
+    "morphemeIds": [],
+    "notes": "елӀэлӀэней = zahmetli, emek isteyen",
+    "lexemeIds": [
+      "L-WIKT-KBD-29223"
+    ],
+    "productivity": {
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "елӀэлӀэней",
+    "rootId": "R-EL1EL1ENEY"
+  },
+  {
+    "id": "WF-LOAN-SHAMBUL",
+    "_source": "faz2-adim71-2026",
+    "rootIds": [
+      "R-LOAN-SHAMBUL"
+    ],
+    "conceptIds": [
+      "STORM"
+    ],
+    "morphemeIds": [],
+    "notes": "шамбул = Hucum, saldiri (odunc)",
+    "lexemeIds": [
+      "L-WIKT-KBD-28211"
+    ],
+    "productivity": {
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "шамбул",
+    "rootId": "R-LOAN-SHAMBUL"
   }
 ]

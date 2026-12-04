@@ -50815,7 +50815,7 @@
     "id": "L-GUSHCH1EGHU",
     "form": "гущӀэгъу",
     "ipa": "/gʷǝ'ɕʹɐʁʷ/",
-    "literalMeaning": "merhamet, şefkat, acıma",
+    "literalMeaning": "Зыгуэр пфӀэгуэныхь зэрыхъум къыуит гурыщӀэ; апхуэдэ гурыщӀэм уигъэлэжь Ӏуэху.",
     "partOfSpeech": "noun",
     "corpusFrequency": 219,
     "rootIds": [
@@ -50846,7 +50846,7 @@
     "audioUrl": "https://upload.wikimedia.org/wikipedia/commons/6/69/%D0%93%D1%83524%D0%B3%D1%83%D1%89%D3%8F%D1%8D%D0%B3%D1%8A%D1%83.ogg",
     "root": "гу",
     "etymologyType": "native",
-    "meaning": "merhamet",
+    "meaning": "Зыгуэр пфӀэгуэныхь зэрыхъум къыуит гурыщӀэ; апхуэдэ гурыщӀэм уигъэлэжь Ӏуэху.",
     "dialect": "KBD",
     "dialectNote": "Kbd kaynakli",
     "status": "VERIFIED",
@@ -50870,13 +50870,20 @@
     "en": "mercy, empathy, pity, compassion, sympathy, charity, clemency",
     "ru": "сострадание, жалость; милосердие",
     "ar": "تعاطف",
-    "ady": "гукӏэгъу"
+    "ady": "гукӏэгъу",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Зыгуэр пфӀэгуэныхь зэрыхъум къыуит гурыщӀэ; апхуэдэ гурыщӀэм уигъэлэжь Ӏуэху.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-SHCHESHCH1",
     "form": "щэщӀ",
     "ipa": "/ɕɐɕʹ/",
-    "literalMeaning": "otuz",
+    "literalMeaning": "Бжыгъэ 30; 30 хъу; тӀощӀрэ пщӀырэ.",
     "partOfSpeech": "num",
     "notes": "Kaynak: sukunov-1998 | Kavram 'NUMBER' geçersiz (sayı/gün/ay/belirsiz) olduğu için boşaltıldı.",
     "corpusFrequency": 27,
@@ -50898,7 +50905,7 @@
     "wordFamilyId": "WF-SHE",
     "etymologyType": "native",
     "status": "VERIFIED",
-    "meaning": "Otuz",
+    "meaning": "Бжыгъэ 30; 30 хъу; тӀощӀрэ пщӀырэ.",
     "rootId": "R-SHE",
     "dialect": "COMMON",
     "dialectVariants": {
@@ -50926,13 +50933,20 @@
     "en": "thirty (30)",
     "ru": "тридцать (30)",
     "ar": "ثلاثين",
-    "ady": "щэкӏы"
+    "ady": "щэкӏы",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Бжыгъэ 30; 30 хъу; тӀощӀрэ пщӀырэ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-PL1Y",
     "form": "плӀы",
     "ipa": "/pʹɬʹǝ/",
-    "literalMeaning": "dört",
+    "literalMeaning": "Бжыгъэ 4; 4 хъу.",
     "partOfSpeech": "num",
     "notes": "Kaynak: sukunov-1998 | Kavram 'FOUR' geçersiz (sayı/gün/ay/belirsiz) olduğu için boşaltıldı.",
     "corpusFrequency": 0,
@@ -50964,7 +50978,7 @@
     "root": "лӀы",
     "etymologyType": "native",
     "status": "VERIFIED",
-    "meaning": "dört",
+    "meaning": "Бжыгъэ 4; 4 хъу.",
     "rootId": "R-LIY",
     "dialect": "COMMON",
     "dialectVariants": {
@@ -50986,13 +51000,20 @@
     "tr": "dört",
     "en": "four (4)",
     "ru": "четыре (4)",
-    "ar": "أربع، أربعة"
+    "ar": "أربع، أربعة",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Бжыгъэ 4; 4 хъу.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-T1OSHCH1",
     "form": "тӀощӀ",
     "ipa": "/tʹo:ɕʹ/",
-    "literalMeaning": "yirmi",
+    "literalMeaning": "Бжыгъэ 20; 20 хъу.",
     "partOfSpeech": "num",
     "notes": "Onluk sistem | Kavram 'TWENTY' geçersiz (sayı/gün/ay/belirsiz) olduğu için boşaltıldı.",
     "corpusFrequency": 0,
@@ -51026,7 +51047,7 @@
     "root": "пщы",
     "etymologyType": "native",
     "status": "VERIFIED",
-    "meaning": "yirmi",
+    "meaning": "Бжыгъэ 20; 20 хъу.",
     "rootId": "R-PSHCHY",
     "dialect": "COMMON",
     "dialectVariants": {
@@ -51049,13 +51070,20 @@
     "en": "twenty (20)",
     "ru": "двадцать (20)",
     "ar": "عشرين",
-    "ady": "тӏокӏы"
+    "ady": "тӏокӏы",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Бжыгъэ 20; 20 хъу.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-PL1YSHCH1",
     "form": "плӀыщӀ",
     "ipa": "/pʹɬʹǝɕʹ/",
-    "literalMeaning": "kırk",
+    "literalMeaning": "Бжыгъэ 40; 40 хъу.",
     "partOfSpeech": "num",
     "notes": "Onluk sistem | Kaynak: sukunov-1998 | Kavram 'FORTY' geçersiz (sayı/gün/ay/belirsiz) olduğu için boşaltıldı.",
     "corpusFrequency": 0,
@@ -51089,7 +51117,7 @@
     "root": "лӀы",
     "etymologyType": "native",
     "status": "VERIFIED",
-    "meaning": "kırk",
+    "meaning": "Бжыгъэ 40; 40 хъу.",
     "rootId": "R-LIY",
     "dialect": "COMMON",
     "dialectVariants": {
@@ -51111,7 +51139,14 @@
     "tr": "kırk",
     "en": "forty (40)",
     "ru": "сорок (40)",
-    "ar": "أربعون"
+    "ar": "أربعون",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Бжыгъэ 40; 40 хъу.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-XYSHCH1",
@@ -51179,7 +51214,7 @@
     "id": "L-BLYSHCH1",
     "form": "блыщӀ",
     "ipa": "/bɮǝɕʹ/",
-    "literalMeaning": "yetmiş",
+    "literalMeaning": "Бжыгъэ 70; 70 хъу.",
     "partOfSpeech": "num",
     "notes": "Onluk sistem | Kaynak: sukunov-1998 | Kavram 'SEVENTY' geçersiz (sayı/gün/ay/belirsiz) olduğu için boşaltıldı.",
     "corpusFrequency": 0,
@@ -51212,7 +51247,7 @@
     ],
     "etymologyType": "native",
     "status": "VERIFIED",
-    "meaning": "yetmiş",
+    "meaning": "Бжыгъэ 70; 70 хъу.",
     "rootId": "R-BLE",
     "dialect": "COMMON",
     "dialectVariants": {
@@ -51234,13 +51269,20 @@
     "tr": "yetmiş",
     "en": "seventy (70)",
     "ru": "семьдесят (70)",
-    "ar": "سبعين"
+    "ar": "سبعين",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Бжыгъэ 70; 70 хъу.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-ISHCH1",
     "form": "ищӀ",
     "ipa": "/jǝɕʹ/",
-    "literalMeaning": "seksen",
+    "literalMeaning": "Бжыгъэ 80; 80 хъу.",
     "partOfSpeech": "num",
     "notes": "Onluk sistem Kabardeyce standart | Kavram 'EIGHTY' geçersiz (sayı/gün/ay/belirsiz) olduğu için boşaltıldı.",
     "corpusFrequency": 0,
@@ -51268,7 +51310,7 @@
     "etymologyType": "native",
     "rootForm": "ищӀ",
     "status": "VERIFIED",
-    "meaning": "Seksen (80)",
+    "meaning": "Бжыгъэ 80; 80 хъу.",
     "rootId": "R-ISHCH",
     "dialect": "COMMON",
     "dialectVariants": {
@@ -51299,7 +51341,14 @@
     "tr": "Seksen (80)",
     "en": "eighty (80)",
     "ru": "восемьдесят (80)",
-    "ar": "ثمانون (80)"
+    "ar": "ثمانون (80)",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Бжыгъэ 80; 80 хъу.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-T1OSHCH1IT1",
@@ -51489,7 +51538,7 @@
     "id": "L-PSHCH1EY",
     "form": "пщӀей",
     "ipa": "/pʹɕʹe:j/",
-    "literalMeaning": "seksen",
+    "literalMeaning": "Бжыгъэ 80; 80 хъу.",
     "partOfSpeech": "num",
     "notes": "Alternatif",
     "corpusFrequency": 0,
@@ -51516,7 +51565,7 @@
     "root": "щӀы",
     "etymologyType": "native",
     "status": "VERIFIED",
-    "meaning": "seksen",
+    "meaning": "Бжыгъэ 80; 80 хъу.",
     "rootId": "R-SH1Y",
     "dialect": "COMMON",
     "dialectVariants": {
@@ -51544,13 +51593,20 @@
     "tr": "seksen",
     "en": "eighty (80)",
     "ru": "восемьдесят (80)",
-    "ar": "ثمانون"
+    "ar": "ثمانون",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Бжыгъэ 80; 80 хъу.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-GHEPTS1YN",
     "form": "гъэпцӀын",
     "ipa": "/ʁɐp'tʹsǝn/",
-    "literalMeaning": "kandırmak, aldatmak",
+    "literalMeaning": "Зыгуэрым хуэмыпэжын.",
     "corpusFrequency": 5,
     "examples": [
       "Егор... пащтыхьыр зэригъэпцӀым хуэдэ къабзэу сэри согъэпцӀ."
@@ -51576,7 +51632,7 @@
     "root": "пцӀ",
     "etymologyType": "loanword",
     "status": "VERIFIED",
-    "meaning": "kandırmak, aldatmak",
+    "meaning": "Зыгуэрым хуэмыпэжын.",
     "rootId": "R-P1C1",
     "partOfSpeech": "verb",
     "dialect": "COMMON",
@@ -51598,7 +51654,14 @@
     "tr": "kandırmak, aldatmak",
     "en": "to break one's allegiance, be disloyal, to betray",
     "ru": "изменить чему-л., нарушить верность",
-    "ar": "خدع، غشّ، خان العهد"
+    "ar": "خدع، غشّ، خان العهد",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Зыгуэрым хуэмыпэжын.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-GHEZHYN",
@@ -51660,7 +51723,7 @@
     "id": "L-UPSHCH1EN",
     "form": "упщӀэн",
     "ipa": "/wǝp'ɕʹɐn/",
-    "literalMeaning": "danışmak, sormak",
+    "literalMeaning": "Жэуап хуей псалъэкӀэ зыгуэрым зыхуэгъэзэн.",
     "corpusFrequency": 2,
     "rootIds": [
       "R-UPCH1E"
@@ -51685,7 +51748,7 @@
     "root": "упчӀэ",
     "etymologyType": "native",
     "status": "VERIFIED",
-    "meaning": "danışmak, sormak",
+    "meaning": "Жэуап хуей псалъэкӀэ зыгуэрым зыхуэгъэзэн.",
     "rootId": "R-UPCH1E",
     "partOfSpeech": "verb",
     "dialect": "COMMON",
@@ -51714,7 +51777,14 @@
     "ru": "упщӀэн = спрашивать кого-л., задавать вопросы кому-л.",
     "ar": "سأل، استفسر، استشار",
     "rootForm": "упчӀэ",
-    "ady": "упкӏэн"
+    "ady": "упкӏэн",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Жэуап хуей псалъэкӀэ зыгуэрым зыхуэгъэзэн.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-ZYLHEFYN",
@@ -51770,7 +51840,7 @@
     "id": "L-KQEGHESHCH1YN",
     "form": "къэгъэщӀын",
     "ipa": "/qʹɐʁɐ'ɕʹǝn/",
-    "literalMeaning": "var etmek, yaratmak",
+    "literalMeaning": "Къызэгъэпэщын, щӀын, дунейм къытегъэхьэн.",
     "corpusFrequency": 6,
     "rootIds": [
       "R-SH1Y"
@@ -51796,7 +51866,7 @@
     "root": "щӀы",
     "etymologyType": "native",
     "status": "VERIFIED",
-    "meaning": "yaratmak, var etmek",
+    "meaning": "Къызэгъэпэщын, щӀын, дунейм къытегъэхьэн.",
     "rootId": "R-SH1Y",
     "partOfSpeech": "verb",
     "dialect": "COMMON",
@@ -51818,7 +51888,14 @@
     "tr": "yaratmak, var etmek",
     "en": "create, make",
     "ru": "создать, сотворить",
-    "ar": "يُولد"
+    "ar": "يُولد",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Къызэгъэпэщын, щӀын, дунейм къытегъэхьэн.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-UASESHCH1YN",
@@ -51994,7 +52071,7 @@
     "id": "L-KQEUVY1EN",
     "form": "къэувыӀэн",
     "ipa": "/qʹɐwǝvǝ'ʔɐn/",
-    "literalMeaning": "duraklamak, mola vermek",
+    "literalMeaning": "Лэжьыгъэ гуэр щыгъэтын, зэпыгъэун (жэн, хъеин, мэкъу еуэн).",
     "corpusFrequency": 13,
     "examples": [
       "Шухэм къыжьэдакъуэри къэувыӀащ."
@@ -52023,7 +52100,7 @@
     "root": "Ӏэ",
     "etymologyType": "native",
     "status": "VERIFIED",
-    "meaning": "Durmak",
+    "meaning": "Лэжьыгъэ гуэр щыгъэтын, зэпыгъэун (жэн, хъеин, мэкъу еуэн).",
     "oldFamily": "WF-1E",
     "wordFamilyId": "WF-UVY",
     "rootId": "R-UVY",
@@ -52048,7 +52125,14 @@
     "en": "stop, cease, discontinue",
     "ru": "остановиться",
     "ar": "توقّف، كفّ عن",
-    "ady": "къэуцун"
+    "ady": "къэуцун",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Лэжьыгъэ гуэр щыгъэтын, зэпыгъэун (жэн, хъеин, мэкъу еуэн).",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-PSALHEETYN",
@@ -52170,7 +52254,7 @@
     "id": "L-GHEGHUESHCHEN",
     "form": "гъэгъуэщэн",
     "ipa": "/ʁɐʁʷɐ'ɕɐn/",
-    "literalMeaning": "yanıltmak",
+    "literalMeaning": "Гъуэщэн псалъэм и каузатив.",
     "corpusFrequency": 0,
     "examples": [
       "Дыгъужьыр и гъуэм жыжьэу ӀуокӀ, и лъэужьыр игъэгъуэщэн папщӀэ.",
@@ -52198,7 +52282,7 @@
     "root": "уэщ",
     "etymologyType": "native",
     "status": "VERIFIED",
-    "meaning": "yanıltmak",
+    "meaning": "Гъуэщэн псалъэм и каузатив.",
     "rootId": "R-GHUESHCH",
     "partOfSpeech": "verb",
     "dialect": "COMMON",
@@ -52221,7 +52305,14 @@
     "en": "causative: get lost, be mistaken, be in error",
     "ru": "каузатив к гъуэщэн: заставить заблудиться, блуждать; заставить ошибаться, заблуждаться",
     "ar": "أضلّ، أوقع في الخطأ، أوهم",
-    "ady": "гъэгъошэн"
+    "ady": "гъэгъошэн",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Гъуэщэн псалъэм и каузатив.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-ZYGHEGHUESHCHEN",
@@ -52282,7 +52373,7 @@
     "id": "L-K1ELHYK1UEN",
     "form": "кӀэлъыкӀуэн",
     "ipa": "/tʹʂɐɬǝ'kʹʷɐn/",
-    "literalMeaning": "takip etmek",
+    "literalMeaning": "Зыгуэрым и ужь иту кӀуэн.",
     "corpusFrequency": 14,
     "rootIds": [
       "R-KWA"
@@ -52311,7 +52402,7 @@
     "root": "кӀуэ",
     "etymologyType": "native",
     "status": "VERIFIED",
-    "meaning": "takip etmek",
+    "meaning": "Зыгуэрым и ужь иту кӀуэн.; Зыр зым и ужь иту кӀуэн, блэкӀын.; Зыгуэрым деж кӀуэн, зыщӀыпӀэ кӀуа гуэр деж, зыщӀыпӀэ щыӀэ гуэр деж кӀуэн.; Нэчыхь зыхуимыӀэ цӀыхубзыр зешэн.",
     "rootId": "R-KWA",
     "partOfSpeech": "verb",
     "dialect": "COMMON",
@@ -52334,13 +52425,35 @@
     "en": "follow, go behind sb, go past in sequence, order, go see or visit sb, have an extramarital affair with sb",
     "ru": "следовать за кем-чем-л., проходить, пройти чередой, сходить к кому-чему-л., посетить кого-что-л., находиться во внебрачной связи с женщиной",
     "ar": "يتبع",
-    "ady": "кӏэлъыкӏон"
+    "ady": "кӏэлъыкӏон",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Зыгуэрым и ужь иту кӀуэн.",
+        "source": "Apaşev 2008"
+      },
+      {
+        "n": 2,
+        "kbd": "Зыр зым и ужь иту кӀуэн, блэкӀын.",
+        "source": "Apaşev 2008"
+      },
+      {
+        "n": 3,
+        "kbd": "Зыгуэрым деж кӀуэн, зыщӀыпӀэ кӀуа гуэр деж, зыщӀыпӀэ щыӀэ гуэр деж кӀуэн.",
+        "source": "Apaşev 2008"
+      },
+      {
+        "n": 4,
+        "kbd": "Нэчыхь зыхуимыӀэ цӀыхубзыр зешэн.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-DEGUSHY1EN",
     "form": "дэгушыӀэн",
     "ipa": "/dɐgʷǝʂǝ'ʔɐn/",
-    "literalMeaning": "şakalaşmak",
+    "literalMeaning": "ГушыӀэ хэлъу зыгуэрым епсэлъэн.",
     "corpusFrequency": 4,
     "rootIds": [
       "R-GU",
@@ -52364,7 +52477,7 @@
     },
     "root": "гу",
     "etymologyType": "native",
-    "meaning": "şakalaşmak",
+    "meaning": "ГушыӀэ хэлъу зыгуэрым епсэлъэн.; ЩӀалэр хъыджэбзым е хъыджэбзыр щӀалэм лъагъуныгъэкӀэ пыщӀауэ щытын.",
     "dialect": "KBD",
     "dialectNote": "Kbd kaynakli",
     "status": "VERIFIED",
@@ -52389,7 +52502,19 @@
     "tr": "şakalaşmak",
     "en": "joke with sb, woo sb, court sb",
     "ru": "шутить с кем-л., ухаживать за кем-л., любезничать с кем-л.",
-    "ar": "مازح، داعب، تودّد"
+    "ar": "مازح، داعب، تودّد",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "ГушыӀэ хэлъу зыгуэрым епсэлъэн.",
+        "source": "Apaşev 2008"
+      },
+      {
+        "n": 2,
+        "kbd": "ЩӀалэр хъыджэбзым е хъыджэбзыр щӀалэм лъагъуныгъэкӀэ пыщӀауэ щытын.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-ZYDEK1YN",
@@ -370294,7 +370419,10 @@
     "en": "crumple, rumple; squint (eyes)",
     "ru": "щӀэукъуэнцӀэн: см.",
     "ar": "جعّد، كرمش / ضيّق عينيه",
-    "rootIds": []
+    "rootIds": [
+      "R-UQHWENTS1"
+    ],
+    "rootId": "R-UQHWENTS1"
   },
   {
     "id": "L-UEXUEPLHYK-E",
@@ -462265,7 +462393,10 @@
     "en": "strut; pose proudly; settle down comfortably",
     "ru": "Куркужин р",
     "ar": "تبختر، جلس باعتزاز / كوركوجين (نهر)",
-    "rootIds": []
+    "rootIds": [
+      "R-QULHQUZHYN"
+    ],
+    "rootId": "R-QULHQUZHYN"
   },
   {
     "id": "L-VERIFIED-01783",
@@ -765021,7 +765152,7 @@
     "legacyIds": [
       "HUV6-ГЪЭНЭІУЭСА"
     ],
-    "wordFamilyId": "WF-GHENE1UES",
+    "wordFamilyId": "WF-NE1UES",
     "concept": "EVCIL",
     "conceptId": "EVCIL",
     "pos": "noun",
@@ -765037,7 +765168,10 @@
     "en": "bred",
     "ru": "ручной, приручённый, домашний",
     "ar": "أليف، مروَّض، مستأنس",
-    "rootIds": []
+    "rootIds": [
+      "R-NE1UES"
+    ],
+    "rootId": "R-NE1UES"
   },
   {
     "id": "L-GHEPSA",
@@ -775596,7 +775730,10 @@
     "en": "insist, persist",
     "ru": "упираться, настаивать",
     "ar": "أصرّ وعاند وثبت على رأيه",
-    "rootIds": []
+    "rootIds": [
+      "R-N"
+    ],
+    "rootId": "R-N"
   },
   {
     "id": "L-F1EGHESHCH1EGHUEN",
@@ -881630,7 +881767,7 @@
     },
     "ipa": "/kadǝrxɐr/",
     "notes": "Kaynak: 19.Kbd-Ru-2-Jonty.json, 20.Kbd-Ru-Jonty.json",
-    "etymologyType": "native",
+    "etymologyType": "loanword",
     "conceptNorm": "КАДРЫ",
     "meaning": "personel",
     "dialect": "KBD",
@@ -881657,7 +881794,12 @@
     "en": "personnel",
     "ru": "кадры",
     "ar": "طاقم",
-    "rootIds": []
+    "rootIds": [
+      "R-LOAN-KADR"
+    ],
+    "rootId": "R-LOAN-KADR",
+    "integrationPeriod": "post_diaspora_regional",
+    "donorLanguage": "ru"
   },
   {
     "id": "L-NESHCH-YXU",
@@ -918016,7 +918158,7 @@
     "notes": "Kaynak: 5.Ady-Rus_Qarden.json",
     "literalMeaning": "fist",
     "literalMeaningSource": "ru->tr (KAVRAM_ etiketi) (orta)",
-    "etymologyType": "native",
+    "etymologyType": "borrowed",
     "conceptNorm": "КУЛАК",
     "meaning": "Yumruk",
     "dialect": "KBD",
@@ -918042,7 +918184,13 @@
     "en": "a well-to-do peasant",
     "ru": "кулак",
     "ar": "فلّاح ميسور الحال، غنيّ",
-    "rootIds": []
+    "rootIds": [
+      "R-LOAN-QULAY"
+    ],
+    "rootId": "R-LOAN-QULAY",
+    "integrationPeriod": "pre_diaspora",
+    "donorLanguage": "trk",
+    "wordFamilyId": "WF-KUELAY"
   },
   {
     "id": "L-LHEU-E",
@@ -1480775,7 +1480923,12 @@
     "en": "stubborn, unyielding, quarrelsome (about a person)",
     "ru": "упрямый, непокладистый, неуживчивый (о человеке)",
     "ar": "عنيد / مشاكس / صعب المراس",
-    "rootIds": []
+    "rootIds": [
+      "R-BZHYSHCHEMYH"
+    ],
+    "rootId": "R-BZHYSHCHEMYH",
+    "etymologyType": "native",
+    "wordFamilyId": "WF-BZHYSHCHEMYH"
   },
   {
     "id": "L-WIKT-KBD-28043",
@@ -1481226,7 +1481379,12 @@
     "en": "corridor, hall (in a building)",
     "ru": "коридор (в здании)",
     "ar": "ممر / رواق / دهليز",
-    "rootIds": []
+    "rootIds": [
+      "R-BEDOLE"
+    ],
+    "rootId": "R-BEDOLE",
+    "etymologyType": "native",
+    "wordFamilyId": "WF-BEDOLE"
   },
   {
     "id": "L-WIKT-KBD-28055",
@@ -1481950,7 +1482108,12 @@
     "en": "defect, flaw, fault, deficiency, shortcoming",
     "ru": "дефект, изъян, недостаток",
     "ar": "إمساك فجأة / عيب / نقص / خلل",
-    "rootIds": []
+    "rootIds": [
+      "R-DAGHWE"
+    ],
+    "rootId": "R-DAGHWE",
+    "etymologyType": "native",
+    "wordFamilyId": "WF-DAGHWE"
   },
   {
     "id": "L-WIKT-KBD-28073",
@@ -1484219,7 +1484382,12 @@
     "en": "turkey",
     "ru": "индейка",
     "ar": "ديك الحبش",
-    "rootIds": []
+    "rootIds": [
+      "R-K1URK1UR"
+    ],
+    "rootId": "R-K1URK1UR",
+    "etymologyType": "native",
+    "wordFamilyId": "WF-K1URK1UR"
   },
   {
     "id": "L-WIKT-KBD-28127",
@@ -1487088,7 +1487256,12 @@
     "en": "agility, nimbleness, quickness; skillfulness",
     "ru": "расторопность, проворство; умелость",
     "ar": "رشاقة / خفة / مهارة",
-    "rootIds": []
+    "rootIds": [
+      "R-HITXUIT"
+    ],
+    "rootId": "R-HITXUIT",
+    "etymologyType": "native",
+    "wordFamilyId": "WF-HITXUIT"
   },
   {
     "id": "L-WIKT-KBD-28194",
@@ -1487400,7 +1487573,12 @@
     "en": "frivolous, unthinking, thoughtless, careless (about a person)",
     "ru": "легкомысленный (о человеке)",
     "ar": "طائش، متهور، عديم الاكتراث",
-    "rootIds": []
+    "rootIds": [
+      "R-HESK1ET1URE"
+    ],
+    "rootId": "R-HESK1ET1URE",
+    "etymologyType": "native",
+    "wordFamilyId": "WF-HESK1ET1URE"
   },
   {
     "id": "L-WIKT-KBD-28202",
@@ -1487570,7 +1487748,12 @@
     "en": "firmly, tightly, securely",
     "ru": "плотно, крепко.",
     "ar": "بإحكام / بقوة / بثبات",
-    "rootIds": []
+    "rootIds": [
+      "R-TS1YZMEZAN"
+    ],
+    "rootId": "R-TS1YZMEZAN",
+    "etymologyType": "native",
+    "wordFamilyId": "WF-TS1YZMEZAN"
   },
   {
     "id": "L-WIKT-KBD-28206",
@@ -1487650,7 +1487833,12 @@
     "en": "stubborn, obstinate, pig-headed",
     "ru": "упрямый",
     "ar": "عنيد / مشاكس / صعب المراس",
-    "rootIds": []
+    "rootIds": [
+      "R-TS1YRYMYQH"
+    ],
+    "rootId": "R-TS1YRYMYQH",
+    "etymologyType": "native",
+    "wordFamilyId": "WF-TS1YRYMYQH"
   },
   {
     "id": "L-WIKT-KBD-28208",
@@ -1487806,7 +1487994,14 @@
     "en": "storm, attack",
     "ru": "штурм; наступление",
     "ar": "عاصفة / هجوم / اقتحام",
-    "rootIds": []
+    "rootIds": [
+      "R-LOAN-SHAMBUL"
+    ],
+    "rootId": "R-LOAN-SHAMBUL",
+    "etymologyType": "borrowed",
+    "integrationPeriod": "pre_diaspora",
+    "donorLanguage": "tr",
+    "wordFamilyId": "WF-LOAN-SHAMBUL"
   },
   {
     "id": "L-WIKT-KBD-28212",
@@ -1490869,7 +1491064,12 @@
     "en": "veil (to cover the bride's face during a wedding)",
     "ru": "покрывало на голову, фата (для невесты во время свадьбы)",
     "ar": "غطاء رأس / حجاب العروس / نقاب",
-    "rootIds": []
+    "rootIds": [
+      "R-SHYMYLHTYQH"
+    ],
+    "rootId": "R-SHYMYLHTYQH",
+    "etymologyType": "native",
+    "wordFamilyId": "WF-SHYMYLHTYQH"
   },
   {
     "id": "L-WIKT-KBD-28284",
@@ -1492754,7 +1492954,12 @@
     "en": "trouble, misfortune, calamity, disaster",
     "ru": "беда, несчастье, неприятность",
     "ar": "مصيبة / كارثة / بلاء / نكبة",
-    "rootIds": []
+    "rootIds": [
+      "R-BET1O"
+    ],
+    "rootId": "R-BET1O",
+    "etymologyType": "native",
+    "wordFamilyId": "WF-BET1O"
   },
   {
     "id": "L-WIKT-KBD-28327",
@@ -1519716,7 +1519921,12 @@
     "en": "a variety of the Kabardian (Circassian) breed of horses",
     "ru": "разновидность кабардинской породы лошадей",
     "ar": "أبقو (ضرب من الخيول الشركسية)",
-    "rootIds": []
+    "rootIds": [
+      "R-AGHEN"
+    ],
+    "rootId": "R-AGHEN",
+    "etymologyType": "native",
+    "wordFamilyId": "WF-AGHEN"
   },
   {
     "id": "L-WIKT-KBD-28965",
@@ -1520613,7 +1520823,12 @@
     "en": "islamei (national Kabardian (Circassian) dance)",
     "ru": "исламей (национальный кабардинский танец)",
     "ar": "إسلاميه (رقصة شعبية قبردية شركسية)",
-    "rootIds": []
+    "rootIds": [
+      "R-ISLHAMEY"
+    ],
+    "rootId": "R-ISLHAMEY",
+    "etymologyType": "native",
+    "wordFamilyId": "WF-ISLHAMEY"
   },
   {
     "id": "L-WIKT-KBD-28986",
@@ -1520734,7 +1520949,12 @@
     "en": "stingy, miserly, curmudgeonly, avaricious, covetous, penurious, greedy, mean",
     "ru": "скряга, скупой",
     "ar": "بخيل / شحيح / جشع",
-    "rootIds": []
+    "rootIds": [
+      "R-QHURGHUEN"
+    ],
+    "rootId": "R-QHURGHUEN",
+    "etymologyType": "native",
+    "wordFamilyId": "WF-QHURGHUEN"
   },
   {
     "id": "L-WIKT-KBD-28989",
@@ -1521920,7 +1522140,12 @@
     "en": "by eye, about, approximately",
     "ru": "на глаз, на глазок, приблизительно",
     "ar": "بالعين / تقريباً / على وجه التقريب",
-    "rootIds": []
+    "rootIds": [
+      "R-NOMEY"
+    ],
+    "rootId": "R-NOMEY",
+    "etymologyType": "native",
+    "wordFamilyId": "WF-NOMEY"
   },
   {
     "id": "L-WIKT-KBD-29017",
@@ -1522834,7 +1523059,12 @@
     "en": "soft-boiled (egg)",
     "ru": "всмятку (об яйце)",
     "ar": "مسلوق نصف سلق / بيض مسلوق نصفاً (برشت)",
-    "rootIds": []
+    "rootIds": [
+      "R-XUANLHE"
+    ],
+    "rootId": "R-XUANLHE",
+    "etymologyType": "native",
+    "wordFamilyId": "WF-XUANLHE"
   },
   {
     "id": "L-WIKT-KBD-29038",
@@ -1524515,7 +1524745,12 @@
     "en": "1. directly; in a straight line 2. straight, as the crow flies 3. openly, candidly, without hiding 4. without hesitation, decidedly 5. immediately, instantly, at once 6. right, absolutely",
     "ru": "1. прямо; по прямой линии 2. напрямик, прямиком 3. откровенно, не скрывая, без обиняков 4. без колебания, решительно 5. тотчас, немедленно, мгновенно 6. прямо-таки, совершенно",
     "ar": "مباشرة / باستقامة / كطيران الغراب / بصراحة / دون تردد / فوراً / تماماً",
-    "rootIds": []
+    "rootIds": [
+      "R-ARKUIY"
+    ],
+    "rootId": "R-ARKUIY",
+    "etymologyType": "native",
+    "wordFamilyId": "WF-ARKUIY"
   },
   {
     "id": "L-WIKT-KBD-29077",
@@ -1526235,7 +1526470,12 @@
     "en": "harried, stressed, overworked",
     "ru": "затюканный, затурканный",
     "ar": "مضطهد / مرهق / منهك / مجهد",
-    "rootIds": []
+    "rootIds": [
+      "R-DYQHMYQH"
+    ],
+    "rootId": "R-DYQHMYQH",
+    "etymologyType": "native",
+    "wordFamilyId": "WF-DYQHMYQH"
   },
   {
     "id": "L-WIKT-KBD-29116",
@@ -1529687,7 +1529927,12 @@
     "en": "only this morning",
     "ru": "только сегодня утром",
     "ar": "هذا الصباح فقط / صباح اليوم فقط",
-    "rootIds": []
+    "rootIds": [
+      "R-NYSHEDIBE"
+    ],
+    "rootId": "R-NYSHEDIBE",
+    "etymologyType": "native",
+    "wordFamilyId": "WF-NYSHEDIBE"
   },
   {
     "id": "L-WIKT-KBD-29196",
@@ -1530955,7 +1531200,12 @@
     "en": "time-consuming, troublesome",
     "ru": "трудоёмкий, хлопотный",
     "ar": "متعب / شاق / يتطلب جهداً كبيراً",
-    "rootIds": []
+    "rootIds": [
+      "R-EL1EL1ENEY"
+    ],
+    "rootId": "R-EL1EL1ENEY",
+    "etymologyType": "native",
+    "wordFamilyId": "WF-EL1EL1ENEY"
   },
   {
     "id": "L-WIKT-KBD-29224",
@@ -1876244,7 +1876494,12 @@
     "tr": "şasi, araba dingil bağı",
     "en": "chassis, wagon reach",
     "ru": "Толстая жердь в телеге",
-    "rootIds": []
+    "rootIds": [
+      "R-GUZESHE"
+    ],
+    "rootId": "R-GUZESHE",
+    "etymologyType": "native",
+    "wordFamilyId": "WF-GUZESHE"
   },
   {
     "id": "L-ABAZE-P4-006",
@@ -1877639,8 +1877894,13 @@
     "tr": "kaleci",
     "en": "goalkeeper",
     "ru": "вратарь",
-    "rootIds": [],
-    "ady": "гъодэт"
+    "rootIds": [
+      "R-GHUEDET"
+    ],
+    "ady": "гъодэт",
+    "rootId": "R-GHUEDET",
+    "etymologyType": "native",
+    "wordFamilyId": "WF-GHUEDET"
   },
   {
     "id": "L-ABAZE-P7-002",
@@ -2006270,8 +2006530,10 @@
     "corpusFrequencyKbd": 0,
     "partOfSpeech": "verb",
     "corpusFrequency": 0,
-    "rootIds": [],
-    "wordFamilyId": "",
+    "rootIds": [
+      "R-IPSHCHKH"
+    ],
+    "wordFamilyId": "WF-IPSHCHKH",
     "derivation": {},
     "examples": [],
     "isLemma": true,
@@ -2006289,7 +2006551,7 @@
     "meaning": "tırmanmak, yukarı çıkmak",
     "dialect": "KBD",
     "dialectNote": "Kbd kaynakli",
-    "rootId": "",
+    "rootId": "R-IPSHCHKH",
     "concept": "JOY",
     "conceptId": "JOY",
     "pos": "verb",
@@ -2006320,8 +2006582,10 @@
     "corpusFrequencyKbd": 0,
     "partOfSpeech": "adj",
     "corpusFrequency": 0,
-    "rootIds": [],
-    "wordFamilyId": "",
+    "rootIds": [
+      "R-UDYKH"
+    ],
+    "wordFamilyId": "WF-UDYKH",
     "derivation": {},
     "examples": [],
     "isLemma": true,
@@ -2006339,7 +2006603,7 @@
     "meaning": "aşağılanmış, küçük düşürücü",
     "dialect": "KBD",
     "dialectNote": "Kbd kaynakli",
-    "rootId": "",
+    "rootId": "R-UDYKH",
     "concept": "JOY",
     "conceptId": "JOY",
     "pos": "adj",
@@ -2008487,8 +2008751,10 @@
     "corpusFrequencyKbd": 0,
     "partOfSpeech": "verb",
     "corpusFrequency": 0,
-    "rootIds": [],
-    "wordFamilyId": "",
+    "rootIds": [
+      "R-NEQEBZH"
+    ],
+    "wordFamilyId": "WF-NEQEBZH",
     "derivation": {},
     "examples": [],
     "isLemma": true,
@@ -2008506,7 +2008772,7 @@
     "meaning": "mırıldanma, homurdanma",
     "dialect": "KBD",
     "dialectNote": "Kbd kaynakli",
-    "rootId": "",
+    "rootId": "R-NEQEBZH",
     "concept": "JOY",
     "conceptId": "JOY",
     "pos": "verb",
@@ -2011365,8 +2011631,10 @@
     "corpusFrequencyKbd": 0,
     "partOfSpeech": "verb",
     "corpusFrequency": 0,
-    "rootIds": [],
-    "wordFamilyId": "",
+    "rootIds": [
+      "R-ZEQHUEN"
+    ],
+    "wordFamilyId": "WF-ZEQHUEN",
     "derivation": {},
     "examples": [],
     "isLemma": true,
@@ -2011384,7 +2011652,7 @@
     "meaning": "toplanmak, kalabalıklaşmak, üşüşmek",
     "dialect": "KBD",
     "dialectNote": "Kbd kaynakli",
-    "rootId": "",
+    "rootId": "R-ZEQHUEN",
     "concept": "JOY",
     "conceptId": "JOY",
     "pos": "verb",
@@ -2011415,8 +2011683,10 @@
     "corpusFrequencyKbd": 0,
     "partOfSpeech": "noun",
     "corpusFrequency": 0,
-    "rootIds": [],
-    "wordFamilyId": "",
+    "rootIds": [
+      "R-SHYSH1EN"
+    ],
+    "wordFamilyId": "WF-SHYSH1EN",
     "derivation": {},
     "examples": [],
     "isLemma": true,
@@ -2011434,7 +2011704,7 @@
     "meaning": "eksiklik, kusur, noksanlık",
     "dialect": "KBD",
     "dialectNote": "Kbd kaynakli",
-    "rootId": "",
+    "rootId": "R-SHYSH1EN",
     "concept": "JOY",
     "conceptId": "JOY",
     "pos": "noun",
@@ -2016168,7 +2016438,10 @@
     "tr": "kavun (varyant)",
     "en": "melon",
     "ru": "дыня посевная",
-    "rootIds": []
+    "rootIds": [
+      "R-KHEUAN"
+    ],
+    "rootId": "R-KHEUAN"
   },
   {
     "id": "L-HAKUNOV-PLANT-060",
@@ -2016200,7 +2016473,11 @@
     "tr": "barut ağacı, akdiken türü",
     "en": "alder buckthorn",
     "ru": "крушина ломкая, крушина ольховидная",
-    "rootIds": []
+    "rootIds": [
+      "R-CHYPTS1E"
+    ],
+    "rootId": "R-CHYPTS1E",
+    "wordFamilyId": "WF-CHYPTS1E"
   },
   {
     "id": "L-HAKUNOV-PLANT-061",
@@ -2019020,7 +2019297,11 @@
     "tr": "bir varmış bir yokmuş",
     "en": "once upon a time",
     "ru": "зачин к сказке, сказанию (еуэрэ-еуэрэт)",
-    "rootIds": []
+    "rootIds": [
+      "R-YEUERE"
+    ],
+    "rootId": "R-YEUERE",
+    "wordFamilyId": "WF-YEUERE"
   },
   {
     "id": "L-APAZHEV-P1-030",

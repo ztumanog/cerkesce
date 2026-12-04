@@ -1,18 +1,18 @@
 # Çerkesçe Sözlük Veritabanı — Baş Mimara Detaylı Durum & Denetim Raporu
 
-**Tarih:** 2026-12-04 02:42 (P0–P3 & Adım 70 Tamamlandı)  
-**Canlı `HEAD`:** `ad9868a` + working tree P0–P3 & Adım 70 paketi  
-**Veri Tabanı Durumu:** `public/data/linguistic/*.json` (P0–P3 + `Adım 70` uygulandı; P4 `964` yerli kuyruk devam ediyor)  
+**Tarih:** 2026-12-04 03:04 (P0–P3 & Adım 70–71 Tamamlandı)  
+**Canlı `HEAD`:** `a8cb9d2` + Adım 71 paketi  
+**Veri Tabanı Durumu:** `public/data/linguistic/*.json` (P0–P3 + `Adım 70–71` uygulandı; P4 `928` yerli kuyruk devam ediyor)  
 
 ---
 
 ## 1. Doğrulama ve Test Özeti (Canlı Ölçüm — 2026-12-04)
 
-| Komut / Kontrol | İlk Denetim (01:44) | **P0–P3 & Adım 70 Sonrası (02:42)** | Kapsam & Notlar |
+| Komut / Kontrol | İlk Denetim (01:44) | **Adım 71 Sonrası (03:04)** | Kapsam & Notlar |
 |---|---|---|---|
-| `npm run validate:data` | `15 / 15 PASS` | **21 / 21 PASS** | `41.846` lexeme · `4.096` kök · `7.453` WF/family (`0` kırık ref, `0` boş `conceptId`, `0` çift yönlü `lexemeIds` sapması, `0` sahipli WF/köksüz lexeme) |
+| `npm run validate:data` | `15 / 15 PASS` | **21 / 21 PASS** | `41.846` lexeme · `4.129` kök (`%92,06`) · `7.482` WF/family (`Bos rootId native: 928`, `0` senkron sapması) |
 | `npm run test:cert` | `92 / 92 PASS` | **92 / 92 PASS** | `22 / 22` sertifika test dosyası |
-| `npm test` | `1116 / 1117` (1 FAIL) | **1119 / 1119 PASS** | `198 / 198` dosya PASS (`MorphologyApi.test.ts:19` kapandı + `DialectConverter.huvaj.test.ts` +2) |
+| `npm test` | `1116 / 1117` (1 FAIL) | **1119 / 1119 PASS** | `198 / 198` dosya PASS |
 
 > [!NOTE]
 > **P0–P3 Onarım & Stratifikasyon Özeti:**
