@@ -8055,6 +8055,7 @@
       "L-KBD-04541",
       "L-KBD-04933",
       "L-F1Y-2",
+      "L-F1YSHCH1EXUET",
       "L-F-YTS-AFE",
       "L-F-YSHCH-E",
       "L-F-EF-YNYGHE",
@@ -9579,6 +9580,7 @@
       "L-AUTO-00496",
       "L-AUTO-00497",
       "L-AUTO-00498",
+      "L-AUTO-00560",
       "L-AUTO-01008",
       "L-AUTO-01312",
       "L-AUTO-01313",
@@ -10594,7 +10596,8 @@
       "L-WIKT-KBD-35759",
       "L-WIKT-KBD-36215",
       "L-WIKT-KBD-36526",
-      "L-WIKT-KBD-36666"
+      "L-WIKT-KBD-36666",
+      "L-ZI1EN"
     ],
     "productivity": {
       "totalLexemes": 29,
@@ -16981,6 +16984,7 @@
       "L-AUTO-01537",
       "L-AUTO-01731",
       "L-ZHEDELHYN",
+      "L-BOTANIK-KBD-28015",
       "L-WIKT-KBD-28135",
       "L-WIKT-KBD-28137",
       "L-WIKT-KBD-28139",
@@ -26473,6 +26477,7 @@
       "L-ZYSHCH-EGUPSYSYN",
       "L-ZYSHCH-EPXEN",
       "L-KEEKHUN-KEESHCH-EN",
+      "L-AUTO-00107",
       "L-AUTO-01290",
       "L-AUTO-01335",
       "L-AUTO-01392",
@@ -27095,6 +27100,7 @@
       "L-PIRAMID",
       "L-SHEEUAP1E",
       "L-SHESHENKHEM",
+      "L-KBDNEW-40894",
       "L-HAKUNOV-PLANT-011",
       "L-HAKUNOV-PLANT-037",
       "L-APAZHEV-P1-039",
@@ -29951,6 +29957,7 @@
       "L-ZESHCHHESHCHYXYNYGHE",
       "L-KEYXESHCHHERYUEN",
       "L-ZHAGHUAGH-E",
+      "L-AUTO-00658",
       "L-SHHXHESH-TS1YK1U",
       "L-SHHXHESH-GHUABZHE",
       "L-BOTANIK-KBD-28016",
@@ -34467,7 +34474,8 @@
       "L-WIKT-KBD-36612",
       "L-WIKT-KBD-36670",
       "L-K1ESHCH1USHCHYGENSHE",
-      "L-K1ESHCH1USHCHYNSHE"
+      "L-K1ESHCH1USHCHYNSHE",
+      "L-APAZHEV-P3-069"
     ],
     "productivity": {
       "totalLexemes": 18,
@@ -40290,7 +40298,8 @@
       "L-NARTYBZHE",
       "L-AUTO-00877",
       "L-AUTO-00878",
-      "L-AUTO-00879"
+      "L-AUTO-00879",
+      "L-HAKUNOV-PLANT-042"
     ],
     "productivity": {
       "totalLexemes": 7,
@@ -86668,7 +86677,8 @@
       "corpusFrequency": 0
     },
     "_source": "lexemes-sync-2026",
-    "rootForm": "кӀыгу"
+    "rootForm": "кӀыгу",
+    "primaryMeaning": "çiçek sapı, sürgün ucu"
   },
   {
     "id": "WF-KYQHITAQH",
@@ -122078,7 +122088,8 @@
       "corpusFrequency": 0
     },
     "rootForm": "Апщын",
-    "rootId": null
+    "rootId": "R-APSHCHYN",
+    "primaryMeaning": "Elma / адамово яблоко (bitki)"
   },
   {
     "id": "WF-ARAZY",
@@ -159841,25 +159852,6 @@
     ]
   },
   {
-    "id": "WF-F1YSHCH1EXUET",
-    "conceptIds": [
-      "ZEK_T"
-    ],
-    "morphemeIds": [],
-    "notes": "karisik govde ailesi - batch 46",
-    "_source": "mixed-batch46-2026-safe",
-    "lexemeIds": [
-      "L-F1YSHCH1EXUET"
-    ],
-    "productivity": {
-      "lemmaCount": 1,
-      "totalLexemes": 1,
-      "corpusFrequency": 0
-    },
-    "rootForm": "фІыщІэхуэт",
-    "rootId": null
-  },
-  {
     "id": "WF-F1Y1UPS",
     "conceptIds": [
       "TURSU_SUYU",
@@ -160243,25 +160235,6 @@
       "corpusFrequency": 0
     },
     "rootForm": "фӀеялъэ",
-    "rootId": null
-  },
-  {
-    "id": "WF-F_E",
-    "conceptIds": [
-      "VERBAL_PREFIX"
-    ],
-    "morphemeIds": [],
-    "notes": "karisik govde ailesi - batch 46",
-    "_source": "mixed-batch46-2026-safe",
-    "lexemeIds": [
-      "L-F-E"
-    ],
-    "productivity": {
-      "lemmaCount": 1,
-      "totalLexemes": 1,
-      "corpusFrequency": 0
-    },
-    "rootForm": "фӀэ",
     "rootId": null
   },
   {
@@ -167299,26 +167272,8 @@
       "corpusFrequency": 0
     },
     "rootForm": "агъ",
-    "rootId": null
-  },
-  {
-    "id": "WF-ADRYSHCHY",
-    "conceptIds": [
-      "OTHER_SIDE"
-    ],
-    "morphemeIds": [],
-    "notes": "auto govde ailesi - formdan uretildi",
-    "_source": "auto-batch-2026-safe",
-    "lexemeIds": [
-      "L-AUTO-00107"
-    ],
-    "productivity": {
-      "lemmaCount": 1,
-      "totalLexemes": 1,
-      "corpusFrequency": 0
-    },
-    "rootForm": "адрыщӀы",
-    "rootId": null
+    "rootId": "R-AGH",
+    "primaryMeaning": "ah, vah! (ünlem)"
   },
   {
     "id": "WF-ALE",
@@ -167935,7 +167890,8 @@
       "corpusFrequency": 0
     },
     "rootForm": "джэрмэпэж",
-    "rootId": null
+    "rootId": "R-DZHERMEPEZH",
+    "primaryMeaning": "gazal boynuzu (bitki)"
   },
   {
     "id": "WF-DYMP",
@@ -167954,63 +167910,6 @@
       "corpusFrequency": 0
     },
     "rootForm": "дымпӀ",
-    "rootId": null
-  },
-  {
-    "id": "WF-DEGHECHY",
-    "conceptIds": [
-      "ESCAPE"
-    ],
-    "morphemeIds": [],
-    "notes": "auto govde ailesi - formdan uretildi",
-    "_source": "auto-batch-2026-safe",
-    "lexemeIds": [
-      "L-AUTO-00241"
-    ],
-    "productivity": {
-      "lemmaCount": 1,
-      "totalLexemes": 1,
-      "corpusFrequency": 0
-    },
-    "rootForm": "дэгъэчъы",
-    "rootId": null
-  },
-  {
-    "id": "WF-DECHYHY",
-    "conceptIds": [
-      "WRITE"
-    ],
-    "morphemeIds": [],
-    "notes": "auto govde ailesi - formdan uretildi",
-    "_source": "auto-batch-2026-safe",
-    "lexemeIds": [
-      "L-AUTO-00277"
-    ],
-    "productivity": {
-      "lemmaCount": 1,
-      "totalLexemes": 1,
-      "corpusFrequency": 0
-    },
-    "rootForm": "дэчыхьы",
-    "rootId": null
-  },
-  {
-    "id": "WF-EGHGUN",
-    "conceptIds": [
-      "ACTION"
-    ],
-    "morphemeIds": [],
-    "notes": "auto govde ailesi - formdan uretildi",
-    "_source": "auto-batch-2026-safe",
-    "lexemeIds": [
-      "L-AUTO-00560"
-    ],
-    "productivity": {
-      "lemmaCount": 1,
-      "totalLexemes": 1,
-      "corpusFrequency": 0
-    },
-    "rootForm": "егъгун",
     "rootId": null
   },
   {
@@ -168068,25 +167967,6 @@
       "corpusFrequency": 0
     },
     "rootForm": "енэб",
-    "rootId": null
-  },
-  {
-    "id": "WF-EPO",
-    "conceptIds": [
-      "ORDER"
-    ],
-    "morphemeIds": [],
-    "notes": "auto govde ailesi - formdan uretildi",
-    "_source": "auto-batch-2026-safe",
-    "lexemeIds": [
-      "L-AUTO-00164"
-    ],
-    "productivity": {
-      "lemmaCount": 1,
-      "totalLexemes": 1,
-      "corpusFrequency": 0
-    },
-    "rootForm": "епӀо",
     "rootId": null
   },
   {
@@ -168232,44 +168112,6 @@
       "corpusFrequency": 0
     },
     "rootForm": "зонтӀык",
-    "rootId": null
-  },
-  {
-    "id": "WF-ZE_T",
-    "conceptIds": [
-      "THIS"
-    ],
-    "morphemeIds": [],
-    "notes": "auto govde ailesi - formdan uretildi",
-    "_source": "auto-batch-2026-safe",
-    "lexemeIds": [
-      "L-AUTO-00336"
-    ],
-    "productivity": {
-      "lemmaCount": 1,
-      "totalLexemes": 1,
-      "corpusFrequency": 0
-    },
-    "rootForm": "зэ-тӀэ",
-    "rootId": null
-  },
-  {
-    "id": "WF-ZEMYUSHCHHESYN",
-    "conceptIds": [
-      "HOPE"
-    ],
-    "morphemeIds": [],
-    "notes": "auto govde ailesi - formdan uretildi",
-    "_source": "auto-batch-2026-safe",
-    "lexemeIds": [
-      "L-AUTO-00658"
-    ],
-    "productivity": {
-      "lemmaCount": 1,
-      "totalLexemes": 1,
-      "corpusFrequency": 0
-    },
-    "rootForm": "зэмыущхьэсын",
     "rootId": null
   },
   {
@@ -168661,25 +168503,6 @@
     "rootId": null
   },
   {
-    "id": "WF-XISHEN",
-    "conceptIds": [
-      "SOME"
-    ],
-    "morphemeIds": [],
-    "notes": "auto govde ailesi - formdan uretildi",
-    "_source": "auto-batch-2026-safe",
-    "lexemeIds": [
-      "L-AUTO-01248"
-    ],
-    "productivity": {
-      "lemmaCount": 1,
-      "totalLexemes": 1,
-      "corpusFrequency": 0
-    },
-    "rootForm": "хишӀэн",
-    "rootId": null
-  },
-  {
     "id": "WF-XEZHYSHEN",
     "conceptIds": [
       "SMALL"
@@ -168718,44 +168541,6 @@
       "corpusFrequency": 0
     },
     "rootForm": "хэзэрыхын",
-    "rootId": null
-  },
-  {
-    "id": "WF-XESHYH",
-    "conceptIds": [
-      "ADJ"
-    ],
-    "morphemeIds": [],
-    "notes": "auto govde ailesi - formdan uretildi",
-    "_source": "auto-batch-2026-safe",
-    "lexemeIds": [
-      "L-AUTO-01249"
-    ],
-    "productivity": {
-      "lemmaCount": 1,
-      "totalLexemes": 1,
-      "corpusFrequency": 0
-    },
-    "rootForm": "хэшӀыхьа",
-    "rootId": null
-  },
-  {
-    "id": "WF-XESHCHTEN",
-    "conceptIds": [
-      "BUILD"
-    ],
-    "morphemeIds": [],
-    "notes": "auto govde ailesi - formdan uretildi",
-    "_source": "auto-batch-2026-safe",
-    "lexemeIds": [
-      "L-AUTO-00046"
-    ],
-    "productivity": {
-      "lemmaCount": 1,
-      "totalLexemes": 1,
-      "corpusFrequency": 0
-    },
-    "rootForm": "хэщтэн",
     "rootId": null
   },
   {
@@ -170525,7 +170310,8 @@
       "corpusFrequency": 16
     },
     "rootForm": "купкӀ",
-    "rootId": "R-KUPK"
+    "rootId": "R-KUPK",
+    "primaryMeaning": "çekirdek, öz, orta kısım"
   },
   {
     "id": "WF-TSAKE",
@@ -171661,6 +171447,7 @@
     "_source": "roots.json",
     "lexemeIds": [
       "L-ZHETS",
+      "L-KMOKSY-BIRD-003",
       "L-BRATOV-BIRD-041"
     ],
     "productivity": {
@@ -188729,5 +188516,65 @@
       "totalLexemes": 1,
       "corpusFrequency": 0
     }
+  },
+  {
+    "id": "WF-EP1YRK1",
+    "rootId": "R-EP1YRK1",
+    "rootForm": "епӀыркъ-ешыркъыу",
+    "primaryMeaning": "zar zor, kıt kanaat",
+    "lexemeIds": [
+      "L-APAZHEV-P3-073"
+    ],
+    "memberCount": 1
+  },
+  {
+    "id": "WF-ZEDOS",
+    "rootId": "R-ZEDOS",
+    "rootForm": "зэдос",
+    "primaryMeaning": "arkadaş, yaşıt (k.-z.)",
+    "lexemeIds": [
+      "L-AUTO-00652"
+    ],
+    "memberCount": 1
+  },
+  {
+    "id": "WF-1UX_INTERJ",
+    "rootId": "R-1UX_INTERJ",
+    "rootForm": "Ӏух",
+    "primaryMeaning": "boş ver!, bırak! (ünlem)",
+    "lexemeIds": [
+      "L-APAZHEV-P3-034"
+    ],
+    "memberCount": 1
+  },
+  {
+    "id": "WF-DEZHEY",
+    "rootId": "R-DEZHEY",
+    "rootForm": "дэжей",
+    "primaryMeaning": "sarılan/tırmanan bitki; küsküt",
+    "lexemeIds": [
+      "L-HAKUNOV-PLANT-018"
+    ],
+    "memberCount": 1
+  },
+  {
+    "id": "WF-KUALEPS",
+    "rootId": "R-KUALEPS",
+    "rootForm": "къуалэпс",
+    "primaryMeaning": "yer üstü sürünücü sürgünler",
+    "lexemeIds": [
+      "L-BOTANIK-KBD-28005"
+    ],
+    "memberCount": 1
+  },
+  {
+    "id": "WF-TEDEX",
+    "rootId": "R-TEDEX",
+    "rootForm": "тэдэх",
+    "primaryMeaning": "yapraktaki çentik, oyuk",
+    "lexemeIds": [
+      "L-HAKUNOV-TERM-004"
+    ],
+    "memberCount": 1
   }
 ]

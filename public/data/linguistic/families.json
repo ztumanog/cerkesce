@@ -1984,20 +1984,6 @@
     ]
   },
   {
-    "id": "WF-ADRYSHCHY",
-    "kind": "root-family",
-    "rootIds": [],
-    "rootCount": 0,
-    "lexemeCount": 1,
-    "corpusFrequency": 0,
-    "dialects": {
-      "COMMON": 1
-    },
-    "lexemeIds": [
-      "L-AUTO-00107"
-    ]
-  },
-  {
     "id": "WF-ADVERB-",
     "kind": "root-family",
     "rootIds": [
@@ -2445,7 +2431,10 @@
     },
     "lexemeIds": [
       "L-AUTO-01283"
-    ]
+    ],
+    "rootId": "R-AGH",
+    "rootForm": "агъ",
+    "primaryMeaning": "ah, vah! (ünlem)"
   },
   {
     "id": "WF-AGHE",
@@ -5319,7 +5308,10 @@
     },
     "lexemeIds": [
       "L-APSHCHYN"
-    ]
+    ],
+    "rootId": "R-APSHCHYN",
+    "rootForm": "Апщын",
+    "primaryMeaning": "Elma / адамово яблоко (bitki)"
   },
   {
     "id": "WF-APTECHK",
@@ -18911,20 +18903,6 @@
     ]
   },
   {
-    "id": "WF-DECHYHY",
-    "kind": "root-family",
-    "rootIds": [],
-    "rootCount": 0,
-    "lexemeCount": 1,
-    "corpusFrequency": 0,
-    "dialects": {
-      "COMMON": 1
-    },
-    "lexemeIds": [
-      "L-AUTO-00277"
-    ]
-  },
-  {
     "id": "WF-DED",
     "kind": "root-family",
     "rootIds": [
@@ -18987,20 +18965,6 @@
     },
     "lexemeIds": [
       "L-DEFITSIT"
-    ]
-  },
-  {
-    "id": "WF-DEGHECHY",
-    "kind": "root-family",
-    "rootIds": [],
-    "rootCount": 0,
-    "lexemeCount": 1,
-    "corpusFrequency": 0,
-    "dialects": {
-      "COMMON": 1
-    },
-    "lexemeIds": [
-      "L-AUTO-00241"
     ]
   },
   {
@@ -23705,7 +23669,10 @@
     },
     "lexemeIds": [
       "L-AUTO-00531"
-    ]
+    ],
+    "rootId": "R-DZHERMEPEZH",
+    "rootForm": "джэрмэпэж",
+    "primaryMeaning": "gazal boynuzu (bitki)"
   },
   {
     "id": "WF-DZHETER",
@@ -24607,20 +24574,6 @@
     },
     "lexemeIds": [
       "L-EGHEZYRABGHU"
-    ]
-  },
-  {
-    "id": "WF-EGHGUN",
-    "kind": "root-family",
-    "rootIds": [],
-    "rootCount": 0,
-    "lexemeCount": 1,
-    "corpusFrequency": 0,
-    "dialects": {
-      "COMMON": 1
-    },
-    "lexemeIds": [
-      "L-AUTO-00560"
     ]
   },
   {
@@ -26403,20 +26356,6 @@
     },
     "lexemeIds": [
       "L-EPLHAK-UE"
-    ]
-  },
-  {
-    "id": "WF-EPO",
-    "kind": "root-family",
-    "rootIds": [],
-    "rootCount": 0,
-    "lexemeCount": 1,
-    "corpusFrequency": 0,
-    "dialects": {
-      "COMMON": 1
-    },
-    "lexemeIds": [
-      "L-AUTO-00164"
     ]
   },
   {
@@ -28791,20 +28730,6 @@
     ]
   },
   {
-    "id": "WF-F1YSHCH1EXUET",
-    "kind": "root-family",
-    "rootIds": [],
-    "rootCount": 0,
-    "lexemeCount": 1,
-    "corpusFrequency": 0,
-    "dialects": {
-      "COMMON": 1
-    },
-    "lexemeIds": [
-      "L-F1YSHCH1EXUET"
-    ]
-  },
-  {
     "id": "WF-F1YXUEK1",
     "kind": "root-family",
     "rootIds": [
@@ -30653,6 +30578,7 @@
       "L-KBD-04541",
       "L-KBD-04933",
       "L-F1Y-2",
+      "L-F1YSHCH1EXUET",
       "L-F-YTS-AFE",
       "L-F-YSHCH-E",
       "L-F-EF-YNYGHE",
@@ -32400,20 +32326,6 @@
     },
     "lexemeIds": [
       "L-F-AMYSHCH-YSHCHKHUE"
-    ]
-  },
-  {
-    "id": "WF-F_E",
-    "kind": "root-family",
-    "rootIds": [],
-    "rootCount": 0,
-    "lexemeCount": 1,
-    "corpusFrequency": 0,
-    "dialects": {
-      "KBD": 1
-    },
-    "lexemeIds": [
-      "L-F-E"
     ]
   },
   {
@@ -37977,6 +37889,7 @@
       "L-AUTO-00496",
       "L-AUTO-00497",
       "L-AUTO-00498",
+      "L-AUTO-00560",
       "L-AUTO-01008",
       "L-AUTO-01312",
       "L-AUTO-01313",
@@ -41774,7 +41687,8 @@
       "L-WIKT-KBD-35759",
       "L-WIKT-KBD-36215",
       "L-WIKT-KBD-36526",
-      "L-WIKT-KBD-36666"
+      "L-WIKT-KBD-36666",
+      "L-ZI1EN"
     ]
   },
   {
@@ -61486,7 +61400,8 @@
     },
     "lexemeIds": [
       "L-KUPK"
-    ]
+    ],
+    "primaryMeaning": "çekirdek, öz, orta kısım"
   },
   {
     "id": "WF-KUPLYET",
@@ -63022,7 +62937,8 @@
     },
     "lexemeIds": [
       "L-K-YGU"
-    ]
+    ],
+    "primaryMeaning": "çiçek sapı, sürgün ucu"
   },
   {
     "id": "WF-KYHLYH",
@@ -66237,6 +66153,7 @@
       "L-AUTO-01537",
       "L-AUTO-01731",
       "L-ZHEDELHYN",
+      "L-BOTANIK-KBD-28015",
       "L-WIKT-KBD-28135",
       "L-WIKT-KBD-28137",
       "L-WIKT-KBD-28139",
@@ -76601,7 +76518,8 @@
       "L-NARTYBZHE",
       "L-AUTO-00877",
       "L-AUTO-00878",
-      "L-AUTO-00879"
+      "L-AUTO-00879",
+      "L-HAKUNOV-PLANT-042"
     ]
   },
   {
@@ -103341,6 +103259,7 @@
       "L-ZYSHCH-EGUPSYSYN",
       "L-ZYSHCH-EPXEN",
       "L-KEEKHUN-KEESHCH-EN",
+      "L-AUTO-00107",
       "L-AUTO-01290",
       "L-AUTO-01335",
       "L-AUTO-01392",
@@ -104045,6 +103964,7 @@
       "L-PIRAMID",
       "L-SHEEUAP1E",
       "L-SHESHENKHEM",
+      "L-KBDNEW-40894",
       "L-HAKUNOV-PLANT-011",
       "L-HAKUNOV-PLANT-037",
       "L-APAZHEV-P1-039",
@@ -110015,6 +109935,7 @@
       "L-ZESHCHHESHCHYXYNYGHE",
       "L-KEYXESHCHHERYUEN",
       "L-ZHAGHUAGH-E",
+      "L-AUTO-00658",
       "L-SHHXHESH-TS1YK1U",
       "L-SHHXHESH-GHUABZHE",
       "L-BOTANIK-KBD-28016",
@@ -132029,7 +131950,8 @@
       "L-WIKT-KBD-36612",
       "L-WIKT-KBD-36670",
       "L-K1ESHCH1USHCHYGENSHE",
-      "L-K1ESHCH1USHCHYNSHE"
+      "L-K1ESHCH1USHCHYNSHE",
+      "L-APAZHEV-P3-069"
     ]
   },
   {
@@ -137381,20 +137303,6 @@
     ]
   },
   {
-    "id": "WF-XESHCHTEN",
-    "kind": "root-family",
-    "rootIds": [],
-    "rootCount": 0,
-    "lexemeCount": 1,
-    "corpusFrequency": 0,
-    "dialects": {
-      "COMMON": 1
-    },
-    "lexemeIds": [
-      "L-AUTO-00046"
-    ]
-  },
-  {
     "id": "WF-XESHCH_AP_ENSHAG",
     "kind": "root-family",
     "rootIds": [],
@@ -137422,20 +137330,6 @@
     },
     "lexemeIds": [
       "L-XESHCH-YNYGHESHXUE"
-    ]
-  },
-  {
-    "id": "WF-XESHYH",
-    "kind": "root-family",
-    "rootIds": [],
-    "rootCount": 0,
-    "lexemeCount": 1,
-    "corpusFrequency": 0,
-    "dialects": {
-      "COMMON": 1
-    },
-    "lexemeIds": [
-      "L-AUTO-01249"
     ]
   },
   {
@@ -137936,20 +137830,6 @@
     },
     "lexemeIds": [
       "L-XIRURGIE"
-    ]
-  },
-  {
-    "id": "WF-XISHEN",
-    "kind": "root-family",
-    "rootIds": [],
-    "rootCount": 0,
-    "lexemeCount": 1,
-    "corpusFrequency": 0,
-    "dialects": {
-      "COMMON": 1
-    },
-    "lexemeIds": [
-      "L-AUTO-01248"
     ]
   },
   {
@@ -144299,20 +144179,6 @@
     ]
   },
   {
-    "id": "WF-ZEMYUSHCHHESYN",
-    "kind": "root-family",
-    "rootIds": [],
-    "rootCount": 0,
-    "lexemeCount": 1,
-    "corpusFrequency": 0,
-    "dialects": {
-      "COMMON": 1
-    },
-    "lexemeIds": [
-      "L-AUTO-00658"
-    ]
-  },
-  {
     "id": "WF-ZEMZEM",
     "kind": "root-family",
     "rootIds": [
@@ -146611,20 +146477,6 @@
     },
     "lexemeIds": [
       "L-ZEZYGHEUZH"
-    ]
-  },
-  {
-    "id": "WF-ZE_T",
-    "kind": "root-family",
-    "rootIds": [],
-    "rootCount": 0,
-    "lexemeCount": 1,
-    "corpusFrequency": 0,
-    "dialects": {
-      "COMMON": 1
-    },
-    "lexemeIds": [
-      "L-AUTO-00336"
     ]
   },
   {
@@ -149603,6 +149455,7 @@
     },
     "lexemeIds": [
       "L-ZHETS",
+      "L-KMOKSY-BIRD-003",
       "L-BRATOV-BIRD-041"
     ]
   },
@@ -163279,5 +163132,65 @@
     "lexemeIds": [
       "L-ZERYPYSHCH1AR"
     ]
+  },
+  {
+    "id": "WF-EP1YRK1",
+    "rootId": "R-EP1YRK1",
+    "rootForm": "епӀыркъ-ешыркъыу",
+    "primaryMeaning": "zar zor, kıt kanaat",
+    "lexemeIds": [
+      "L-APAZHEV-P3-073"
+    ],
+    "memberCount": 1
+  },
+  {
+    "id": "WF-ZEDOS",
+    "rootId": "R-ZEDOS",
+    "rootForm": "зэдос",
+    "primaryMeaning": "arkadaş, yaşıt (k.-z.)",
+    "lexemeIds": [
+      "L-AUTO-00652"
+    ],
+    "memberCount": 1
+  },
+  {
+    "id": "WF-1UX_INTERJ",
+    "rootId": "R-1UX_INTERJ",
+    "rootForm": "Ӏух",
+    "primaryMeaning": "boş ver!, bırak! (ünlem)",
+    "lexemeIds": [
+      "L-APAZHEV-P3-034"
+    ],
+    "memberCount": 1
+  },
+  {
+    "id": "WF-DEZHEY",
+    "rootId": "R-DEZHEY",
+    "rootForm": "дэжей",
+    "primaryMeaning": "sarılan/tırmanan bitki; küsküt",
+    "lexemeIds": [
+      "L-HAKUNOV-PLANT-018"
+    ],
+    "memberCount": 1
+  },
+  {
+    "id": "WF-KUALEPS",
+    "rootId": "R-KUALEPS",
+    "rootForm": "къуалэпс",
+    "primaryMeaning": "yer üstü sürünücü sürgünler",
+    "lexemeIds": [
+      "L-BOTANIK-KBD-28005"
+    ],
+    "memberCount": 1
+  },
+  {
+    "id": "WF-TEDEX",
+    "rootId": "R-TEDEX",
+    "rootForm": "тэдэх",
+    "primaryMeaning": "yapraktaki çentik, oyuk",
+    "lexemeIds": [
+      "L-HAKUNOV-TERM-004"
+    ],
+    "memberCount": 1
   }
 ]
