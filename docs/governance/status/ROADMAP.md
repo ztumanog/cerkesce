@@ -37,8 +37,8 @@ Kasim 2026'dan itibaren gelisme MVP modeliyle yurutuluyor (asagiya bakin).
 | **ADR-GOV-016 v1–v3 Yönetişim Merkezi** | TAMAMLANDI | Sağlık, kök, kavram, çeviri, POS ve lehçe denetimleri + `/admin/ceviri-denetimi` arayüzü |
 | **ADR-GOV-017 & ADR-ROOTS-007 Politika Hizalaması** | KABUL EDİLDİ | `borrowed` / `derived` / `compound` şema-UI-validator uyumu (`2026-12-03`) + sürdürülebilir `R-LOAN-*` vs yerli `rootId` ayrımı |
 | **Çerkes Alfabeleri ve Sesletim Rehberi (`/sozluk/alfabe`)** | TAMAMLANDI | Batı/Doğu Kiril, Evrensel Latin, 2015 Türkiye Çerkes Alfabesi ve IPA sesletim tablosu (`AlphabetGuide.test.ts`) |
-| **Faz 2 Kök/Etimoloji Kürasyonu (Adım 73 + P0–P3 Tamam)** | AKTİF | `41.846` lexeme · `4.195` kök (`%92,24` `rootId` kapsama · `82` `R-LOAN-*`) · `7.507` WF/family; kalan `native/None` boş `rootId`: `852` (`validate:data` **21/21 PASS**) |
-| **Veri Senkronu & Öncelik Kuyruğu (2026-12-04)** | P0–P3 & Adım 70–73 KAPANDI | P0–P1 senkron (`0` sapma) + P2 (`borrowed` %100 köklü) + P3 (`164 gray_zone`) + Adım 70–73 (`+124` kök · `141` bağ) tamamlandı; sırada **P4 (`852` yerli kuyruk)** (`MIMAR_DURUM_RAPORU_2026-12-04.md`) |
+| **Faz 2 Kök/Etimoloji Kürasyonu (Adım 74 + P0–P3 Tamam)** | AKTİF | `41.846` lexeme · `4.214` kök (`%92,31` `rootId` kapsama · `R-BORROWED-AR` dâhil) · `7.519` WF/family; kalan `native/None` boş `rootId`: `822` (`validate:data` **21/21 PASS**) |
+| **Veri Senkronu & Öncelik Kuyruğu (2026-12-04)** | P0–P3 & Adım 70–74 KAPANDI | P0–P1 senkron (`0` sapma) + P2 (`borrowed` %100 köklü) + P3 (`164 gray_zone`) + Adım 70–74 (`+146` kök · `171` bağ) tamamlandı; sırada **P4 (`822` yerli kuyruk)** + `2.572` `T1` `post_diaspora_regional/ru` (`MIMAR_DURUM_RAPORU_2026-12-04.md`) |
 | **Güncel Test Tabanı** | DOĞRULANDI | Ana **1120/1120 PASS** + Cert **92/92 PASS** = **1212/1212** (`CURRENT_TEST_BASELINE.md`) |
 
 ## Ayri Arastirma Hatti (Faz Değil)

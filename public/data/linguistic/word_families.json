@@ -5472,10 +5472,14 @@
       "corpusFrequency": 26
     },
     "conceptIds": [
-      "LESSON"
+      "LESSON",
+      "POINTER_MADE_BONE_NON"
     ],
     "rootForm": "дерс",
-    "rootId": "R-DERS"
+    "rootId": "R-DERS",
+    "rootIds": [
+      "R-DERS"
+    ]
   },
   {
     "id": "WF-DES",
@@ -41887,30 +41891,6 @@
     "rootId": "R-QHURMEN"
   },
   {
-    "id": "WF-LOAN-QURAN",
-    "lexemeIds": [
-      "L-KUER-AN",
-      "L-KBD-02612",
-      "L-KBD-02613",
-      "L-AUTO-00396",
-      "L-WIKT-KBD-30285"
-    ],
-    "notes": "Kur'an ve Kur'an ile ilgili terimler. Arapca alinti (القرآن / Qur'an).",
-    "_source": "faz4-diger-2-qw",
-    "productivity": {
-      "totalLexemes": 5,
-      "corpusFrequency": 13
-    },
-    "conceptIds": [
-      "QURAN"
-    ],
-    "rootForm": "къурӀан",
-    "rootId": "R-LOAN-QURAN",
-    "rootIds": [
-      "R-LOAN-QURAN"
-    ]
-  },
-  {
     "id": "WF-LOAN-QUBGHAN",
     "lexemeIds": [
       "L-KUEBGHAN"
@@ -42399,7 +42379,10 @@
       "BODY_PART"
     ],
     "rootForm": "quesh1iy",
-    "rootId": null
+    "rootId": "R-QHUASHCH1IY",
+    "rootIds": [
+      "R-QHUASHCH1IY"
+    ]
   },
   {
     "id": "WF-QUESHYN",
@@ -59573,19 +59556,25 @@
     "id": "WF-KHIY",
     "rootId": "R-KHIY",
     "conceptIds": [
-      "ENTHUSIASM"
+      "ENTHUSIASM",
+      "RAGE_FOR_EXAMPLE"
     ],
     "morphemeIds": [],
     "lexemeIds": [
-      "L-KBD-04767"
+      "L-KBD-04767",
+      "L-KHIEN",
+      "L-KHIIGE"
     ],
     "notes": "to rave. ailesi (хъий).",
     "productivity": {
-      "totalLexemes": 1,
+      "totalLexemes": 3,
       "corpusFrequency": 0
     },
     "_source": "lexemes-sync-2026",
-    "rootForm": "хъий"
+    "rootForm": "хъий",
+    "rootIds": [
+      "R-KHIY"
+    ]
   },
   {
     "id": "WF-TSORM",
@@ -60997,11 +60986,12 @@
     "rootId": "R-KQH",
     "conceptIds": [
       "ADVERB",
+      "COLUMN",
+      "FUNERAL_WAKE",
       "HANDFUL",
-      "LETTER",
       "MEZARLIK_KABRISTAN",
       "MEZAR_TASI",
-      "REL_WAKE_WITH_THE_READING_OF_THE_KORAN"
+      "SPECIAL_STRETCHER_ON_WHICH_THE_D"
     ],
     "morphemeIds": [],
     "lexemeIds": [
@@ -61023,7 +61013,10 @@
       "corpusFrequency": 0
     },
     "_source": "lexemes-sync-2026",
-    "rootForm": "кхъ"
+    "rootForm": "кхъ",
+    "rootIds": [
+      "R-KQH"
+    ]
   },
   {
     "id": "WF-KQHUYEY",
@@ -89199,24 +89192,6 @@
     },
     "_source": "lexemes-sync-2026",
     "rootForm": "шэрхъ"
-  },
-  {
-    "id": "WF-MYDRIS",
-    "rootId": "R-MYDRIS",
-    "conceptIds": [
-      "MADRASAH"
-    ],
-    "morphemeIds": [],
-    "lexemeIds": [
-      "L-MYDRISE"
-    ],
-    "notes": "MEDRESE ailesi (мыдрис).",
-    "productivity": {
-      "totalLexemes": 1,
-      "corpusFrequency": 0
-    },
-    "_source": "lexemes-sync-2026",
-    "rootForm": "мыдрис"
   },
   {
     "id": "WF-MYLHKU",
@@ -138918,7 +138893,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "кроликыбз",
-    "rootId": null
+    "rootId": "R-LOAN-KROLIK",
+    "rootIds": [
+      "R-LOAN-KROLIK"
+    ]
   },
   {
     "id": "WF-KRUASSAN",
@@ -139138,7 +139116,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "курэжьей",
-    "rootId": null
+    "rootId": "R-KUREZHEY",
+    "rootIds": [
+      "R-KUREZHEY"
+    ]
   },
   {
     "id": "WF-KUSAB",
@@ -139261,7 +139242,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "кхъуакӀэпыкӀэ",
-    "rootId": null
+    "rootId": "R-KQHUAK1EPYK1E",
+    "rootIds": [
+      "R-KQHUAK1EPYK1E"
+    ]
   },
   {
     "id": "WF-KHUAFEZHEISHCH",
@@ -140364,7 +140348,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "къуабэ-бжьабэ",
-    "rootId": null
+    "rootId": "R-QHUABE_BZHABE",
+    "rootIds": [
+      "R-QHUABE_BZHABE"
+    ]
   },
   {
     "id": "WF-KUEAZHEKEEXUEK",
@@ -140538,7 +140525,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "къундэтей",
-    "rootId": null
+    "rootId": "R-QHUENDETEY",
+    "rootIds": [
+      "R-QHUENDETEY"
+    ]
   },
   {
     "id": "WF-KUEPSHCHHEB",
@@ -161781,44 +161771,6 @@
     "rootId": null
   },
   {
-    "id": "WF-KHYDANK_AP",
-    "conceptIds": [
-      "RAG"
-    ],
-    "morphemeIds": [],
-    "notes": "karisik govde ailesi - batch 48",
-    "_source": "mixed-batch48-2026-safe",
-    "lexemeIds": [
-      "L-KHYDANK-APE"
-    ],
-    "productivity": {
-      "lemmaCount": 1,
-      "totalLexemes": 1,
-      "corpusFrequency": 0
-    },
-    "rootForm": "хъыданкӀапэ",
-    "rootId": null
-  },
-  {
-    "id": "WF-KHYDEN",
-    "conceptIds": [
-      "CAPUT"
-    ],
-    "morphemeIds": [],
-    "notes": "karisik govde ailesi - batch 48",
-    "_source": "mixed-batch48-2026-safe",
-    "lexemeIds": [
-      "L-KHYDEN"
-    ],
-    "productivity": {
-      "lemmaCount": 1,
-      "totalLexemes": 1,
-      "corpusFrequency": 0
-    },
-    "rootForm": "хъыдэн",
-    "rootId": null
-  },
-  {
     "id": "WF-KHYMAST",
     "conceptIds": [
       "TIG_DANTEL"
@@ -161900,7 +161852,10 @@
       "corpusFrequency": 0
     },
     "rootForm": "хъышт",
-    "rootId": null
+    "rootId": "R-KHYSHT",
+    "rootIds": [
+      "R-KHYSHT"
+    ]
   },
   {
     "id": "WF-KHELAT",
@@ -169567,19 +169522,26 @@
   },
   {
     "id": "WF-XETE",
-    "conceptIds": [],
+    "conceptIds": [
+      "EXCLUDED",
+      "WHO"
+    ],
     "morphemeIds": [],
     "notes": "хэтэ koku ailesi.",
     "_source": "roots.json",
     "lexemeIds": [
-      "L-XETEU"
+      "L-XETEU",
+      "L-KHEMYT"
     ],
     "productivity": {
-      "totalLexemes": 1,
+      "totalLexemes": 2,
       "corpusFrequency": 94
     },
     "rootForm": "хэтэ",
-    "rootId": "R-XETE"
+    "rootId": "R-XETE",
+    "rootIds": [
+      "R-XETE"
+    ]
   },
   {
     "id": "WF-MERTAZE",
@@ -176651,16 +176613,18 @@
     "_source": "notebooklm-curation-2026",
     "lexemeIds": [
       "L-KHUSHCHYSHCHA",
-      "L-KHUSHCHYSHCHE"
+      "L-KHUSHCHYSHCHE",
+      "L-KHUSHCHESHCHEN"
     ],
     "productivity": {
-      "totalLexemes": 2,
+      "totalLexemes": 3,
       "corpusFrequency": 0
     },
     "rootIds": [
       "R-KHUSHCHYSHCH"
     ],
     "conceptIds": [
+      "GET_ANGRY",
       "JUSTICE",
       "WRATHFUL"
     ],
@@ -180090,48 +180054,6 @@
     "rootId": "R-LOAN-SHAHID"
   },
   {
-    "id": "WF-LOAN-MADRASAH",
-    "_source": "p2-borrowed-2026",
-    "rootIds": [
-      "R-LOAN-MADRASAH"
-    ],
-    "conceptIds": [
-      "MADRASAH"
-    ],
-    "morphemeIds": [],
-    "notes": "мэдрисэ = Medrese (odunc)",
-    "lexemeIds": [
-      "L-WIKT-KBD-28152"
-    ],
-    "productivity": {
-      "totalLexemes": 1,
-      "corpusFrequency": 0
-    },
-    "rootForm": "мэдрисэ",
-    "rootId": "R-LOAN-MADRASAH"
-  },
-  {
-    "id": "WF-LOAN-USTADH",
-    "_source": "p2-borrowed-2026",
-    "rootIds": [
-      "R-LOAN-USTADH"
-    ],
-    "conceptIds": [
-      "TEACHER"
-    ],
-    "morphemeIds": [],
-    "notes": "Ӏустаз = Ustat, medrese hocasi (odunc)",
-    "lexemeIds": [
-      "L-WIKT-KBD-29591"
-    ],
-    "productivity": {
-      "totalLexemes": 1,
-      "corpusFrequency": 0
-    },
-    "rootForm": "Ӏустаз",
-    "rootId": "R-LOAN-USTADH"
-  },
-  {
     "id": "WF-LOAN-ALLAH",
     "_source": "p2-borrowed-2026",
     "rootIds": [
@@ -183228,5 +183150,394 @@
     },
     "rootForm": "каштан-тау",
     "rootId": "R-LOAN-KASHTAN-TAU"
+  },
+  {
+    "id": "WF-BORROWED-QURAN",
+    "_source": "borrowed-ar-group-2026",
+    "rootIds": [
+      "R-BORROWED-AR"
+    ],
+    "conceptIds": [
+      "QURAN"
+    ],
+    "morphemeIds": [],
+    "notes": "Kur'an ve Kur'an ile ilgili terimler. Arapça alıntı (القرآن / Qur'an).",
+    "lexemeIds": [
+      "L-KUER-AN",
+      "L-KBD-02612",
+      "L-KBD-02613",
+      "L-AUTO-00396",
+      "L-WIKT-KBD-30285"
+    ],
+    "productivity": {
+      "totalLexemes": 5,
+      "corpusFrequency": 0
+    },
+    "rootForm": "",
+    "rootId": "R-BORROWED-AR"
+  },
+  {
+    "id": "WF-BORROWED-MADRASAH",
+    "_source": "borrowed-ar-group-2026",
+    "rootIds": [
+      "R-BORROWED-AR"
+    ],
+    "conceptIds": [
+      "MADRASAH"
+    ],
+    "morphemeIds": [],
+    "notes": "мэдрисэ / мыдрисэ = Medrese (Arapça alıntı: مدرسة).",
+    "lexemeIds": [
+      "L-MYDRISE",
+      "L-WIKT-KBD-28152"
+    ],
+    "productivity": {
+      "totalLexemes": 2,
+      "corpusFrequency": 0
+    },
+    "rootForm": "",
+    "rootId": "R-BORROWED-AR"
+  },
+  {
+    "id": "WF-BORROWED-USTADH",
+    "_source": "borrowed-ar-group-2026",
+    "rootIds": [
+      "R-BORROWED-AR"
+    ],
+    "conceptIds": [
+      "TEACHER"
+    ],
+    "morphemeIds": [],
+    "notes": "Ӏустаз = Üstat, medrese hocası (Arapça alıntı: أستاذ).",
+    "lexemeIds": [
+      "L-WIKT-KBD-29591"
+    ],
+    "productivity": {
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "",
+    "rootId": "R-BORROWED-AR"
+  },
+  {
+    "id": "WF-HEFEBASH",
+    "_source": "faz2_adim74_grup7_8-2026",
+    "rootIds": [
+      "R-HEFEBASH"
+    ],
+    "conceptIds": [
+      "RUBBISH"
+    ],
+    "morphemeIds": [],
+    "notes": "хьэфэбаш = çöp, döküntü, ıvır zıvır",
+    "lexemeIds": [
+      "L-KHEFEBASH"
+    ],
+    "productivity": {
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "хьэфэбаш",
+    "rootId": "R-HEFEBASH"
+  },
+  {
+    "id": "WF-HEFTYRYGUDZASE",
+    "_source": "faz2_adim74_grup7_8-2026",
+    "rootIds": [
+      "R-HEFTYRYGUDZASE"
+    ],
+    "conceptIds": [
+      "TUMBLE"
+    ],
+    "morphemeIds": [],
+    "notes": "хьэфтырыгудзасэ = takla, yuvarlanıp düşme",
+    "lexemeIds": [
+      "L-KHEFTYRYGUDZASE"
+    ],
+    "productivity": {
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "хьэфтырыгудзасэ",
+    "rootId": "R-HEFTYRYGUDZASE"
+  },
+  {
+    "id": "WF-HEGAPKHEREY",
+    "_source": "faz2_adim74_grup7_8-2026",
+    "rootIds": [
+      "R-HEGAPKHEREY"
+    ],
+    "conceptIds": [
+      "YAYGARA_MAKER"
+    ],
+    "morphemeIds": [],
+    "notes": "хьэгъапхъэрей = yaygaracı, kavgacı gürültücü",
+    "lexemeIds": [
+      "L-KHEGAPKHEREY"
+    ],
+    "productivity": {
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "хьэгъапхъэрей",
+    "rootId": "R-HEGAPKHEREY"
+  },
+  {
+    "id": "WF-HEGUAGUEN",
+    "_source": "faz2_adim74_grup7_8-2026",
+    "rootIds": [
+      "R-HEGUAGUEN"
+    ],
+    "conceptIds": [
+      "TO_SWING"
+    ],
+    "morphemeIds": [],
+    "notes": "хьэгуагуэн = salınmak, sallanmak",
+    "lexemeIds": [
+      "L-KHEGUAGUEN"
+    ],
+    "productivity": {
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "хьэгуагуэн",
+    "rootId": "R-HEGUAGUEN"
+  },
+  {
+    "id": "WF-HEK1EKHUNE",
+    "_source": "faz2_adim74_grup7_8-2026",
+    "rootIds": [
+      "R-HEK1EKHUNE"
+    ],
+    "conceptIds": [
+      "BRAT"
+    ],
+    "morphemeIds": [],
+    "notes": "хьэкӀэхунэ = soysuz, dejenere, yoz",
+    "lexemeIds": [
+      "L-KHEK1EKHUNE"
+    ],
+    "productivity": {
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "хьэкӀэхунэ",
+    "rootId": "R-HEK1EKHUNE"
+  },
+  {
+    "id": "WF-HEPSHCHEKHUEN",
+    "_source": "faz2_adim74_grup7_8-2026",
+    "rootIds": [
+      "R-HEPSHCHEKHUEN"
+    ],
+    "conceptIds": [
+      "NOT_TO_NOTICE"
+    ],
+    "morphemeIds": [],
+    "notes": "хэпщэхъуэн = sezdirmemek, belli etmeden gizlemek",
+    "lexemeIds": [
+      "L-KHEPSHCHEKHUEN"
+    ],
+    "productivity": {
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "хэпщэхъуэн",
+    "rootId": "R-HEPSHCHEKHUEN"
+  },
+  {
+    "id": "WF-HEVEKHEZHE",
+    "_source": "faz2_adim74_grup7_8-2026",
+    "rootIds": [
+      "R-HEVEKHEZHE"
+    ],
+    "conceptIds": [
+      "INOPPORTUNE"
+    ],
+    "morphemeIds": [],
+    "notes": "хьэвэхьэжьэ = münasebetsiz, yersiz, zamansız",
+    "lexemeIds": [
+      "L-KHEVEKHEZHE"
+    ],
+    "productivity": {
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "хьэвэхьэжьэ",
+    "rootId": "R-HEVEKHEZHE"
+  },
+  {
+    "id": "WF-XEMASHE",
+    "_source": "faz2_adim74_grup7_8-2026",
+    "rootIds": [
+      "R-XEMASHE"
+    ],
+    "conceptIds": [
+      "PENIS"
+    ],
+    "morphemeIds": [],
+    "notes": "хьэмашэ = erkeklik organı (anatomik)",
+    "lexemeIds": [
+      "L-KHEMASHE"
+    ],
+    "productivity": {
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "хьэмашэ",
+    "rootId": "R-XEMASHE"
+  },
+  {
+    "id": "WF-KHUERDZHE",
+    "_source": "faz2_adim74_grup7_8-2026",
+    "rootIds": [
+      "R-KHUERDZHE"
+    ],
+    "conceptIds": [
+      "CAGLA",
+      "DRIED_APRICOT"
+    ],
+    "morphemeIds": [],
+    "notes": "хуэрджэ = zerdalı, kayısı",
+    "lexemeIds": [
+      "L-KHUERDZHEGUR",
+      "L-KHUERDZHEMYKHU"
+    ],
+    "productivity": {
+      "totalLexemes": 2,
+      "corpusFrequency": 0
+    },
+    "rootForm": "хуэрджэ",
+    "rootId": "R-KHUERDZHE"
+  },
+  {
+    "id": "WF-KHUESHCH1AIGE",
+    "_source": "faz2_adim74_grup7_8-2026",
+    "rootIds": [
+      "R-KHUESHCH1AIGE"
+    ],
+    "conceptIds": [
+      "WEALTHY"
+    ],
+    "morphemeIds": [],
+    "notes": "хуэщӀаигъэ = varlıklı, müreffeh, zengin",
+    "lexemeIds": [
+      "L-KHUESHCH1AIGE"
+    ],
+    "productivity": {
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "хуэщӀаигъэ",
+    "rootId": "R-KHUESHCH1AIGE"
+  },
+  {
+    "id": "WF-KHYDAN",
+    "_source": "faz2_adim74_grup7_8-2026",
+    "rootIds": [
+      "R-KHYDAN"
+    ],
+    "conceptIds": [
+      "CAPUT",
+      "RAG"
+    ],
+    "morphemeIds": [],
+    "notes": "хъыдан = bez, çaput, paçavra",
+    "lexemeIds": [
+      "L-KHYDEN",
+      "L-KHYDANK-APE"
+    ],
+    "productivity": {
+      "totalLexemes": 2,
+      "corpusFrequency": 0
+    },
+    "rootForm": "хъыдан",
+    "rootId": "R-KHYDAN"
+  },
+  {
+    "id": "WF-QHUHHEP1EZHYBGHE",
+    "_source": "faz2_adim74_grup7_8-2026",
+    "rootIds": [
+      "R-QHUHHEP1EZHYBGHE"
+    ],
+    "conceptIds": [
+      "MISTRAL"
+    ],
+    "morphemeIds": [],
+    "notes": "къухьэпӀэжыбгъэ = karayel, kuzeybatı rüzgârı",
+    "lexemeIds": [
+      "L-KUKHEP1EZHYBGE"
+    ],
+    "productivity": {
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "къухьэпӀэжыбгъэ",
+    "rootId": "R-QHUHHEP1EZHYBGHE"
+  },
+  {
+    "id": "WF-KYDEGEZHYLE",
+    "_source": "faz2_adim74_grup7_8-2026",
+    "rootIds": [
+      "R-KYDEGEZHYLE"
+    ],
+    "conceptIds": [
+      "DRAWER"
+    ],
+    "morphemeIds": [],
+    "notes": "къыдэгэжылъэ = çekmece",
+    "lexemeIds": [
+      "L-KYDEGEZHYLE"
+    ],
+    "productivity": {
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "къыдэгэжылъэ",
+    "rootId": "R-KYDEGEZHYLE"
+  },
+  {
+    "id": "WF-KYKHAGESHCHAU",
+    "_source": "faz2_adim74_grup7_8-2026",
+    "rootIds": [
+      "R-KYKHAGESHCHAU"
+    ],
+    "conceptIds": [
+      "ACCENTED",
+      "UNSTRESSED"
+    ],
+    "morphemeIds": [],
+    "notes": "къыхагъэщау = vurgulu, altı çizili (dilbilgisi/vurgu çifti)",
+    "lexemeIds": [
+      "L-KYKHAGESHCHAU",
+      "L-KYKHAMYGESHCHAUE"
+    ],
+    "productivity": {
+      "totalLexemes": 2,
+      "corpusFrequency": 0
+    },
+    "rootForm": "къыхагъэщау",
+    "rootId": "R-KYKHAGESHCHAU"
+  },
+  {
+    "id": "WF-KYPQHYS",
+    "_source": "faz2_adim74_grup7_8-2026",
+    "rootIds": [
+      "R-KYPQHYS"
+    ],
+    "conceptIds": [
+      "STINGY"
+    ],
+    "morphemeIds": [],
+    "notes": "къыпкъыс = pinti, cimri, eli sıkı",
+    "lexemeIds": [
+      "L-KYPKYS"
+    ],
+    "productivity": {
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "къыпкъыс",
+    "rootId": "R-KYPQHYS"
   }
 ]
