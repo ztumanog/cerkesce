@@ -56,7 +56,18 @@ KARAR yalnız ayırım ilkesini belirler, kayıt formatını tanımlamaz.
 | щыгъуэ | — | «o zamanda» (zaman anlamı) | TIME (kayıt etiketi) | А зэманым. |
 | шыр | — | бабыщ balığının çıkardığı ses | (belirlenecek) | Бабыщ зэрыӀуагъэщтыкӀ, абы зэрыхуилъ макъ. |
 | щыщ | — | ses sözcüğü (шых/пыsı akışı sesi) | (belirlenecek) | Шыхэм я кӀий макъ. / Псы ежэхым ищӀ макъ. |
-| хуей | II | orman açıklığı (мэзыкум ağaçsız yer) | (belirlenecek) | Мэзыкум жыг зэрымыту иӀэ щӀы нэщӀ. |
+| хуей | II | orman açıklığı (мэзыкуm ağaçsız yer) | (belirlenecek) | Мэзыкум жыг зэрымыту иӀэ щӀы нэщӀ. |
+| къару | — | ordu (savaş için toplanan büyük silahlı grup) | ARMY? | Дзэ, зауэным хуэгъэса цӀыху гупышхуэ. |
+| бэ | I | çok, çokça | MANY? | Куэд хъу. |
+| зэи | — | bağlaç (зэкӀэлъызыхь союз) | (belirlenecek) | ЗэкӀэлъызыхь союз. |
+| гуп | — | selamlaşma kalıbı (фадэбжьэ grubu) | (belirlenecek) | Ефэ-ешхэ гупым яхыхьэу сэлам езыт цӀыхум ират фадэбжьэ. |
+
+### HOLD — L-KHU (хъу): kimlik çözümü GOV kararı bekler
+
+Üçlü çatışma: `concept: FORTY` (hiçbir tanımla ilişkisiz), `pos: symbol` (alfabe
+harfi ✓ tanım 1), `literalMeaning: 'cinsel'` (açıklanamayan etiket). Apasev
+tanımları: (1) alfabenin плӀыщӀрэ еханэ harfi, (2) мыбз (erkek deve). Hangi
+homonimin/kullanımın kaydı olacağına GOV karar vermelidir; yazılım askıda.
 
 ### Concept Düzeltme Notları (Batch 29 tespitleri)
 
