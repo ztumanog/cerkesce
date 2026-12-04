@@ -66,6 +66,14 @@ KARAR yalnız ayırım ilkesini belirler, kayıt formatını tanımlamaz.
 | мысыр джэд | — | Kafkas tetrası (губгъуэ джэд) | (belirlenecek) | Губгъуэ джэд лъэпкъ. |
 | еуэн | II | bitki bitmek/yetişmek (пыупщӀын, къэхын) | (belirlenecek) | ПыупщӀын, къэхын. |
 | тын | — | radyo (dinleme/alım) | (belirlenecek) | Радио с. ху. зыгуэрхэр къэгъэӀун. |
+| лъабжьэ | — | mülk/servet (мылъку) | (belirlenecek) | Мылъку. |
+| шу | — | dokuma ipliği (хьэлу) | (belirlenecek) | ШатэкӀэ пща ху хьэжыгъэм къыхэщӀыкӀа хьэлу. |
+| шу | — | kuş sesi (джэд макъы) | (belirlenecek) | Джэд зэрыӀуаху, зэрагъащтэ макъ. |
+| бзаджэ | — | böcek larvası (шэрыпӀ псэущхьэ) | (belirlenecek) | ШэрыпӀ псэущхьэхэм я ныбэм щӀэжьейр щилъым зыкӀуэцӀылъ, къалъхуа нэужь къакӀэрыху лыджанэ пӀащӀэ. |
+
+**Concept notlarına Batch 33 ekleri (kullanıcı kaynak teyitli):** щапхъэ
+`PLANT_KINGDOM → MEASURE` (мера/ölçü), къалэн `CITY → DUTY/TASK`
+(обязанность, задание — etiket къалэ/şehir ile karışmış).
 
 **Concept notlarına Batch 32 ekleri:** теплъэ `WAIT → APPEARANCE?` (tanım: görünüş/yüz),
 къабзэ `BOS → CLEAN?` (etiket boş placeholder; tanımlar temiz/güzel/iyi).
