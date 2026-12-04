@@ -1,13 +1,13 @@
 # ADR_INDEX — Single Source of Truth
 
 > Bu belge, tüm ADR'lerin tek otoritesidir.
-> Son güncelleme: 2026-10-03
+> Son güncelleme: 2026-12-04
 
 ---
 ## ADR INDEX — Single Source of Truth (SSOT)
 
-**Tarih:** 2026-10-02
-**Versiyon:** v2.0
+**Tarih:** 2026-12-04
+**Versiyon:** v2.1
 **Statü:** ✅ Aktif
 **Strateji:** ADR-GOV-001
 
@@ -70,7 +70,9 @@
 | ADR-GOV-014 | Dialect Engine Authority | `ADR-GOV-014-DIALECT_ENGINE_AUTHORITY.md` | Accepted | — |
 | ADR-GOV-015 | Canonical Concept Identifier Strategy | `ADR-GOV-015-CANONICAL_CONCEPT_IDENTIFIER_STRATEGY.md` | Accepted | 15 |
 | ADR-GOV-016 | Linguistic Governance Center | `ADR-GOV-016-LINGUISTIC_GOVERNANCE_CENTER.md` | Implemented | Linguistic |
+| ADR-GOV-017 | Historical Borrowing Stratification (`borrowed` vs `loanword`) | `ADR-GOV-017-HISTORICAL_BORROWING_STRATIFICATION.md` | Accepted | Linguistic |
 | ADR-ROOTS-006 | Wiki Kalıntısı Temizliği (Faz A + Faz B) | `ADR-ROOTS-006-WIKI_KALINTISI_TEMIZLIGI.md` | Accepted (Closed) | Linguistic |
+| ADR-ROOTS-007 | Sürdürülebilir `rootId` Politikası (Native vs `R-LOAN-*`) | `ADR-ROOTS-007-LOANWORD_VE_NATIVE_ROOT_POLITIKASI.md` | Accepted | Linguistic |
 | ADR-P9-001 | Platform Intelligence Layer | `ADR-P9-001-PLATFORM_INTELLIGENCE.md` | Accepted | 9 |
 | ADR-P10-001 | Platform Intelligence Automation | `ADR-P10-001-PLATFORM_INTELLIGENCE_AUTOMATION.md` | Accepted | 10 |
 | ADR-P11-001 | Governance Intelligence | `ADR-P11-001-GOVERNANCE_INTELLIGENCE.md` | Accepted | 11 |
@@ -91,8 +93,8 @@
 
 | Kategori | Sayı |
 |----------|------|
-| **Toplam** | 45 |
-| **Accepted** | 37 |
+| **Toplam** | 47 |
+| **Accepted** | 39 |
 | **Draft** | 1 |
 | **Proposed** | 6 |
 | **Superseded** | 1 |

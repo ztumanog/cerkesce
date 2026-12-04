@@ -30,15 +30,16 @@ Kasim 2026'dan itibaren gelisme MVP modeliyle yurutuluyor (asagiya bakin).
 **İlke (KARAR-14):** Yeni özellikler mevcut MVP-1 akışına eklenir; yeni paralel sistem kurulmaz.
 **Kürasyon yazma yeri:** doğrudan `lexemes.json` (KARAR-16, 2026-11-14).
 
-## Son Tamamlanan Teslimatlar ve Güncel Yol Haritası (2026-12-01)
+## Son Tamamlanan Teslimatlar ve Güncel Yol Haritası (2026-12-04)
 
 | Alan | Durum | Özet |
 |---|---|---|
 | **ADR-GOV-016 v1–v3 Yönetişim Merkezi** | TAMAMLANDI | Sağlık, kök, kavram, çeviri, POS ve lehçe denetimleri + `/admin/ceviri-denetimi` arayüzü |
+| **ADR-GOV-017 & ADR-ROOTS-007 Politika Hizalaması** | KABUL EDİLDİ | `borrowed` / `derived` / `compound` şema-UI-validator uyumu (`2026-12-03`) + sürdürülebilir `R-LOAN-*` vs yerli `rootId` ayrımı |
 | **Çerkes Alfabeleri ve Sesletim Rehberi (`/sozluk/alfabe`)** | TAMAMLANDI | Batı/Doğu Kiril, Evrensel Latin, 2015 Türkiye Çerkes Alfabesi ve IPA sesletim tablosu (`AlphabetGuide.test.ts`) |
-| **Veri Sertleştirme ve Çeviri Temizliği** | TAMAMLANDI | `41.899` lexeme için ölü kök/WF referansı, Kiril/Arapça/RU Latin/TR-EN sızıntıları ve boş temel alanlar sıfırlandı (`validate:data` 15/15 PASS) |
-| **Süregelen Kürasyon & Boşluk Kapatma** | AKTİF | Kalan `AR boş` (`8.185`), `WF boş` (`3.246`) ve `rootId boş` (`7.070`, native `5.042`) kapsamlarının hedefli kapatılması |
-| **Devreye Hazır Test Tabanı** | DOĞRULANDI | Ana `1102/1102` + Cert `92/92` PASS (`CURRENT_TEST_BASELINE.md`) |
+| **Faz 2 Kök/Etimoloji Kürasyonu (Adım 70 + P0–P3 Tamam)** | AKTİF | `41.846` lexeme · `4.096` kök (`%91,97` `rootId` kapsama · `76` `R-LOAN-*`) · `7.453` WF/family; kalan `native/None` boş `rootId`: `964` (`validate:data` **21/21 PASS**) |
+| **Veri Senkronu & Öncelik Kuyruğu (2026-12-04)** | P0–P3 & Adım 70 KAPANDI | P0–P1 senkron (`0` sapma) + P2 (`borrowed` %100 köklü) + P3 (`164 gray_zone`) + Adım 70 (`+25` yerli kök) tamamlandı; sırada **P4 (`964` yerli kuyruk)** (`MIMAR_DURUM_RAPORU_2026-12-04.md`) |
+| **Güncel Test Tabanı** | DOĞRULANDI | Ana **1119/1119 PASS** + Cert **92/92 PASS** = **1211/1211** (`CURRENT_TEST_BASELINE.md`) |
 
 ## Ayri Arastirma Hatti (Faz Değil)
 

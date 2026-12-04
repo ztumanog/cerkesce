@@ -49,10 +49,23 @@ let posEmpty = 0;
 let rootIdMissingWhenRids = 0;
 let rootIdMismatch = 0;
 let conceptIdMismatch = 0;
+let conceptEmpty = 0;
 let brokenRootRef = 0;
 let wfEmpty = 0;
 let rootEmpty = 0;
 let rootEmptyNative = 0;
+
+const lexemeIdsByRoot = new Map();
+const lexemeIdsByWf = new Map();
+
+function setsEqual(aSet, arr) {
+  const bSet = new Set(Array.isArray(arr) ? arr : []);
+  if (aSet.size !== bSet.size) return false;
+  for (const item of aSet) {
+    if (!bSet.has(item)) return false;
+  }
+  return true;
+}
 
 for (const x of lexemes) {
   const id = x?.id;
@@ -92,9 +105,17 @@ for (const x of lexemes) {
     brokenRootRef += 1;
   }
 
+  if (!x.conceptId || !String(x.conceptId).trim()) {
+    conceptEmpty += 1;
+  }
   const cids = Array.isArray(x.conceptIds) ? x.conceptIds : [];
   if (cids.length > 0 && x.conceptId !== cids[0]) {
     conceptIdMismatch += 1;
+  }
+
+  if (rid) {
+    if (!lexemeIdsByRoot.has(rid)) lexemeIdsByRoot.set(rid, new Set());
+    lexemeIdsByRoot.get(rid).add(id);
   }
 
   if (!rid && rids.length === 0) {
@@ -107,7 +128,18 @@ for (const x of lexemes) {
 
   if (!x.wordFamilyId) {
     wfEmpty += 1;
+  } else {
+    if (!lexemeIdsByWf.has(x.wordFamilyId)) lexemeIdsByWf.set(x.wordFamilyId, new Set());
+    lexemeIdsByWf.get(x.wordFamilyId).add(id);
   }
+}
+
+let rootMemberDrift = 0;
+let rootWfMemberDrift = 0;
+for (const r of roots) {
+  const expected = lexemeIdsByRoot.get(r.id) || new Set();
+  if (!setsEqual(expected, r.lexemeIds)) rootMemberDrift += 1;
+  if (r.wordFamily && !setsEqual(expected, r.wordFamily.lexemeIds)) rootWfMemberDrift += 1;
 }
 
 const checks = [
@@ -118,8 +150,11 @@ const checks = [
   ['POS catismasi (pos != partOfSpeech)', posMismatch, 0],
   ['rootId bos ama rootIds dolu', rootIdMissingWhenRids, 0],
   ['rootId != rootIds[0]', rootIdMismatch, 0],
+  ['Bos conceptId', conceptEmpty, 0],
   ['conceptId != conceptIds[0] (conceptIds varsa)', conceptIdMismatch, 0],
   ['Kirik rootId/rootIds referansi', brokenRootRef, 0],
+  ['roots.lexemeIds <-> lexemes.rootId sapmasi', rootMemberDrift, 0],
+  ['roots.wordFamily.lexemeIds sapmasi', rootWfMemberDrift, 0],
   [`Bos POS (baseline <= ${MAX_POS_EMPTY})`, posEmpty, MAX_POS_EMPTY],
   [`Bos wordFamilyId (baseline <= ${MAX_WF_EMPTY})`, wfEmpty, MAX_WF_EMPTY],
   [`Bos rootId ham (baseline <= ${MAX_ROOT_EMPTY})`, rootEmpty, MAX_ROOT_EMPTY],
@@ -129,11 +164,27 @@ const checks = [
 if (fs.existsSync(FAMILIES_PATH)) {
   const families = readJson(FAMILIES_PATH);
   const famIds = new Set(families.map((f) => f.id));
+  const famOwnedIds = new Set(
+    families
+      .filter((f) => Boolean(f.rootId) || (Array.isArray(f.rootIds) && f.rootIds.length > 0))
+      .map((f) => f.id),
+  );
   let brokenWfRef = 0;
+  let wfOwnedRootless = 0;
+  let famMemberDrift = 0;
   for (const x of lexemes) {
     if (x.wordFamilyId && !famIds.has(x.wordFamilyId)) brokenWfRef += 1;
+    if (x.wordFamilyId && famOwnedIds.has(x.wordFamilyId) && !x.rootId && !(Array.isArray(x.rootIds) && x.rootIds.length > 0)) {
+      wfOwnedRootless += 1;
+    }
+  }
+  for (const f of families) {
+    const expected = lexemeIdsByWf.get(f.id) || new Set();
+    if (!setsEqual(expected, f.lexemeIds)) famMemberDrift += 1;
   }
   checks.push(['Kirik wordFamilyId (families.json)', brokenWfRef, 0]);
+  checks.push(['Sahipli WF bagli ama lexeme koksuz', wfOwnedRootless, 0]);
+  checks.push(['families.lexemeIds <-> wordFamilyId sapmasi', famMemberDrift, 0]);
 }
 
 if (fs.existsSync(WORD_FAMILIES_PATH)) {
@@ -141,10 +192,16 @@ if (fs.existsSync(WORD_FAMILIES_PATH)) {
   const wfList = Array.isArray(wfRaw) ? wfRaw : (wfRaw.families || []);
   const wfIds = new Set(wfList.map((f) => f.id));
   let brokenLegacyWf = 0;
+  let wfMemberDrift = 0;
   for (const x of lexemes) {
     if (x.wordFamilyId && !wfIds.has(x.wordFamilyId)) brokenLegacyWf += 1;
   }
+  for (const f of wfList) {
+    const expected = lexemeIdsByWf.get(f.id) || new Set();
+    if (!setsEqual(expected, f.lexemeIds)) wfMemberDrift += 1;
+  }
   checks.push(['Kirik wordFamilyId (word_families.json)', brokenLegacyWf, 0]);
+  checks.push(['word_families.lexemeIds sapmasi', wfMemberDrift, 0]);
 }
 
 console.log('='.repeat(60));

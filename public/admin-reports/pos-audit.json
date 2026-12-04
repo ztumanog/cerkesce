@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-11-30T23:29:20.771Z",
+  "generatedAt": "2026-12-04T00:00:05.279Z",
   "posDistribution": {
-    "noun": 19483,
-    "verb": 15999,
-    "adj": 2651,
+    "noun": 19232,
+    "verb": 15987,
+    "adj": 3123,
     "num": 120,
     "part": 91,
-    "propn": 441,
-    "pron": 71,
-    "adv": 1741,
-    "interj": 232,
+    "pron": 75,
+    "propn": 204,
+    "adv": 1757,
+    "interj": 238,
     "conj": 31,
     "prefix": 41,
     "adp": 39,
@@ -19,8 +19,8 @@
   "posEmpty": 0,
   "invalidPos": 0,
   "posMismatch": 0,
-  "formDuplicateGroups": 15,
-  "formDuplicateRecords": 32,
+  "formDuplicateGroups": 16,
+  "formDuplicateRecords": 34,
   "duplicateGroups": [
     {
       "form": "нэф",
@@ -85,6 +85,13 @@
       "ids": [
         "L-ZEPYU",
         "L-ZEPU"
+      ]
+    },
+    {
+      "form": "упщӀэ",
+      "ids": [
+        "L-UPSHCH-E",
+        "L-UPSHCH1E-SORU"
       ]
     },
     {

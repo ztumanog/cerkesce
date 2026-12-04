@@ -152,25 +152,22 @@ analytics/services/* grubu arşiv adayı (KARAR-14).
 **İlke (KARAR-14):** Yeni özellikler mevcut MVP-1 akışına eklenir; yeni paralel sistem kurulmaz.
 **Kürasyon yazma yeri:** doğrudan `lexemes.json` (KARAR-16, 2026-11-14).
 **SSOT ConceptId migration:** TAMAMLANDI (2026-11-13).
-**Güncel test:** Ana 1102/1102 + Cert 92/92 PASS (Toplam 1194/1194, 2026-12-01)
+**Güncel test:** Ana 1119/1119 + Cert 92/92 = **1211/1211 PASS** (2026-12-04)
 — kanonik kaynak: CURRENT_TEST_BASELINE.md
 
 ---
 
-## Veri Kalitesi, Yönetişim (ADR-GOV-016) ve UI Durumu (2026-12-01)
+## Veri Kalitesi, Yönetişim (ADR-GOV-016 / 017, ROOTS-007) ve UI Durumu (2026-12-04)
 
 | Ölçüt / Bileşen | Güncel Değer / Durum |
 |---|---|
-| **Veri Büyüklüğü (`validate:data`)** | `41.899` lexeme · `3.683` kök · `7.192` word family (`15/15 PASS`, `0` mükerrer ID, `0` kırık kök/WF ref) |
-| **Lehçe Dağılımı** | `KBD`: `30.929` · `COMMON`: `7.440` · `ADY`: `3.530` (`0` geçersiz dialect; Apazhev işaretli: `518`) |
-| **POS Dağılımı** | `noun`: `19.516`, `verb`: `16.005`, `adj`: `2.661`, `adv`: `1.742`, `phrase`: `876`, `propn`: `441`, `interj`: `233`, `num`: `120`, `part`: `91`, `pron`: `71`, `prefix`: `41`, `adp`: `39`, `symbol`: `32`, `conj`: `31` (`0` boş/çakışma) |
-| **Çeviri Temizliği (ADR-GOV-016)** | `TR/EN Kiril: 0` · `TR/EN Arapça: 0` · `RU Latin: 0` · `TR/EN/RU boş: 0` · `conceptId boş: 0` |
-| **`TR == EN` & İngilizce Taraması** | `TR == EN: 96` (yalnızca geçerli uluslararası ortak sözcük/özel adlar) · `TR İngilizce A: 4` (tümü Türkçe `Kur'an`/`not`/`an` yanlış pozitifleri) · `TR İngilizce B: 0` |
-| **Kürasyon & Zenginleştirme** | *Çerkes Alfabeleri (2015)* (`51` yeni `ADY` madde), `L-GHEY` anlam düzeltmesi, `families`/`roots`/`word_families`/`derivation.rootIds` ölü referans temizliği, `Synonyms Batch 21–32`, `Apasev Batch 1–4`, `Wiktionary IPA 590` & `AR` |
-| **Yeni UI / Yönetişim Teslimatları** | `/sozluk/alfabe` (Çerkes Alfabeleri ve Sesletim Rehberi), `/admin/ceviri-denetimi` ve `ADR-GOV-016 v1–v3` panelleri, `GununKelimesi` birleşik havuzu |
-| **Açık Veri Alanları (Bilinen Kapsam)** | `AR boş: 8.185` · `WF boş: 3.246` · `rootId boş (ham): 7.070` (native boş: `5.042`) |
+| **Veri Büyüklüğü (`validate:data`)** | `41.846` lexeme · `4.096` kök · `7.453` family/WF (**21/21 PASS**, `0` mükerrer ID, `0` kırık ref, `0` çift yönlü senkron sapması) |
+| **Lehçe Dağılımı** | `KBD`: `30.878` · `COMMON`: `7.440` · `ADY`: `3.528` (`dialectVariants` dolu: `28.133`) |
+| **Kapsama (`rootId` / `WF` / `conceptId`)** | `rootId` dolu: `38.486` (**%91,97**) · `wordFamilyId` dolu: `40.742` · `conceptId` dolu: `41.846` (**%100 / 0 boş**) |
+| **Açık Veri Alanları (`validate:data`)** | `WF boş: 1.104` (limit `<= 3.246`) · `rootId boş (ham): 3.360` (limit `<= 7.070`) · `rootId boş (native/non-loan): 964` (limit `<= 5.061`) · `R-LOAN-*` kök/üye: `76` / `112` (`0` köksüz `borrowed`) |
+| **Kalan Mimar Öncelik Kuyruğu** | P0–P3 & Adım 70 **KAPANDI**; sıradaki **P4 (`964` kalan yerli kuyruk / Adım 71)** |
 
-> Detaylı oturum ve temizlik özeti: `docs/governance/reports/PROJE_DURUM_VE_TEMIZLIK_OZETI_2026-12-01.md`
+> Detaylı oturum, anomali ve mimar brifingi: `docs/governance/reports/MIMAR_DURUM_RAPORU_2026-12-04.md` (önceki: `PROJE_DURUM_VE_TEMIZLIK_OZETI_2026-12-01.md`)
 
 
 

@@ -1,647 +1,24 @@
 {
-  "generatedAt": "2026-11-30T23:29:20.771Z",
-  "trCyrillic": 201,
-  "trArabic": 3,
-  "enCyrillic": 112,
+  "generatedAt": "2026-12-04T00:00:05.278Z",
+  "trCyrillic": 0,
+  "trArabic": 0,
+  "enCyrillic": 0,
   "enArabic": 0,
-  "ruLatinWords": 101,
-  "trEnglishFull": 232,
+  "ruLatinWords": 0,
+  "trEnglishFull": 6,
   "trEnglishMixed": 0,
-  "trEqualsEn": 382,
-  "trEmpty": 1,
-  "enEmpty": 1,
-  "arEmpty": 8666,
-  "ruEmpty": 1,
+  "trEqualsEn": 96,
+  "trEmpty": 0,
+  "enEmpty": 0,
+  "arEmpty": 7225,
+  "ruEmpty": 0,
   "samples": {
-    "trCyrillic": [
-      {
-        "id": "L-GUSHCHTE",
-        "value": "ürkek, korkak (гущтэ щӀын: ürkmek)"
-      },
-      {
-        "id": "L-KBD-05037",
-        "value": "kolay gelsin!, Allah kolaylık versin! (шхошх апщий)"
-      },
-      {
-        "id": "L-AUTO-00822",
-        "value": "ölümüne, bilincini kaybedene dek, kendinden geçercesine (лӀэрыӀулъэфу дэуэн: kendinden geçene kadar tartışmak; лӀэрыӀулъ"
-      },
-      {
-        "id": "L-BEUESHCHIE",
-        "value": "taziye, başsağlığı (бэуэщие кӀуэн: taziyeye gitmek)"
-      },
-      {
-        "id": "L-DZYGUEKHER",
-        "value": "sıçanlar ve fareler (мэцӀу: ciyaklar)"
-      },
-      {
-        "id": "L-KHEKHYGUE-38009",
-        "value": "çekirgegiller (мэцӀыр: cırlar, öter)"
-      },
-      {
-        "id": "L-KBDNEW-40976",
-        "value": "gözetim, ilgi, bakım (нэӀэ тедзэн: göz kulak olmak)"
-      },
-      {
-        "id": "L-APAZHEV-P1-004",
-        "value": "dağda bulunan, dağlık (бгырылъ мыл: buzul)"
-      },
-      {
-        "id": "L-APAZHEV-P1-005",
-        "value": "çıt, tık (быхъ жымыӀэн: çıt çıkarmamak, susmak)"
-      },
-      {
-        "id": "L-APAZHEV-P1-006",
-        "value": "bereketli olsun! (yün kırkıcılarına selam: бэвыщэ апщий!)"
-      },
-      {
-        "id": "L-APAZHEV-P1-007",
-        "value": "uzun ömürlü (бэгъащӀэ ухъу!: ömrün uzun olsun!)"
-      },
-      {
-        "id": "L-APAZHEV-P1-008",
-        "value": "iki öküz, çift öküz (витӀ аужь: ikişerli koşum)"
-      },
-      {
-        "id": "L-APAZHEV-P1-009",
-        "value": "gıcırdayan, ürpertici (гугъэкӀыщтэ макъ: gıcırtılı ses)"
-      },
-      {
-        "id": "L-APAZHEV-P1-016",
-        "value": "bereketli, mutlu, güneşli (дыгъэщыгъэ бын: mutlu kalabalık aile)"
-      },
-      {
-        "id": "L-APAZHEV-P1-017",
-        "value": "içeri koşturmak, tekrar içeri sokmak (дэлъэдэн ettirgeni)"
-      },
-      {
-        "id": "L-APAZHEV-P1-022",
-        "value": "büyütmek, yetiştirmek; yakıştırmak (екӀын ettirgeni)"
-      },
-      {
-        "id": "L-APAZHEV-P1-029",
-        "value": "bir varmış bir yokmuş (masal tekerlemesi: еуэрэ-еуэрэт)"
-      },
-      {
-        "id": "L-APAZHEV-P1-044",
-        "value": "kendine doğru çevirtmek (зыкъыпыгъэзэн ettirgeni)"
-      },
-      {
-        "id": "L-APAZHEV-P1-053",
-        "value": "altına/gölgeye sığındırmak (зыщӀэдзэн I ettirgeni)"
-      },
-      {
-        "id": "L-APAZHEV-P1-056",
-        "value": "çarpıştırmak, vurdurtmak (зэуэкӀын ettirgeni)"
-      },
-      {
-        "id": "L-APAZHEV-P1-058",
-        "value": "arka arkaya indirtmek (зэкӀэлъехын ettirgeni)"
-      },
-      {
-        "id": "L-APAZHEV-P1-067",
-        "value": "birbirinden ayırıp toplattırmak (зэлъыӀутхъун ettirgeni)"
-      },
-      {
-        "id": "L-APAZHEV-P2-001",
-        "value": "parçaları birbirine iyice oturtmak/uydurmak (зэпкърызэгъэн ettirgeni)"
-      },
-      {
-        "id": "L-APAZHEV-P2-006",
-        "value": "karşılaştırmak, denk getirmek (зэтехьэн ettirgeni)"
-      },
-      {
-        "id": "L-APAZHEV-P2-016",
-        "value": "buluşturmak, toplamak (зэӀущӀэн ettirgeni)"
-      },
-      {
-        "id": "L-APAZHEV-P2-020",
-        "value": "kama namlusunun ortasındaki oluk (къамэку жуд)"
-      },
-      {
-        "id": "L-APAZHEV-P2-021",
-        "value": "göstermek, görmesini sağlamak (къэлъагъун ettirgeni)"
-      },
-      {
-        "id": "L-APAZHEV-P2-022",
-        "value": "tekrar baktırmak (къеплъыжын ettirgeni)"
-      },
-      {
-        "id": "L-APAZHEV-P2-023",
-        "value": "baktırmak (къеплъын ettirgeni)"
-      },
-      {
-        "id": "L-APAZHEV-P2-024",
-        "value": "yanaştırmak, yaklaştırmak (къеуэлӀэн ettirgeni)"
-      },
-      {
-        "id": "L-APAZHEV-P2-025",
-        "value": "düşürmek, içinden düşürtmek (къихун II ettirgeni)"
-      },
-      {
-        "id": "L-APAZHEV-P2-027",
-        "value": "arkasından/köşeden baktırmak (къуэплъын ettirgeni)"
-      },
-      {
-        "id": "L-APAZHEV-P2-039",
-        "value": "ateşin hayırlı olsun! (ocak başında oturan kişiye selam: мафӀохъу апщий!)"
-      },
-      {
-        "id": "L-APAZHEV-P2-040",
-        "value": "çocuk tekerlemesinde geçen ünlem (мимэ щӀын: ağır ağır sürünmek)"
-      },
-      {
-        "id": "L-APAZHEV-P2-045",
-        "value": "içinden geçirtip yedirmek/kemirtmek (пхрышхыкӀын ettirgeni)"
-      },
-      {
-        "id": "L-APAZHEV-P2-051",
-        "value": "boynuna/üzerine attırmak (пщӀэхэдзэн ettirgeni)"
-      },
-      {
-        "id": "L-APAZHEV-P2-057",
-        "value": "gıcır gıcır, gıcırtı (скъыскъ макъ)"
-      },
-      {
-        "id": "L-APAZHEV-P2-068",
-        "value": "fes, kalpak (esk. başlık: фӀэс пыӀэ)"
-      },
-      {
-        "id": "L-APAZHEV-P3-015",
-        "value": "çatırtı, çıtırtı (dal, buz vb. kırılma sesi: цӀыч макъ)"
-      },
-      {
-        "id": "L-APAZHEV-P3-020",
-        "value": "sağım sırasında buzağıyı inekten uzaklaştırmak için kullanılan sopa (шкӀауэ баш)"
-      },
-      {
-        "id": "L-APAZHEV-P3-021",
-        "value": "görmezden gelme, dışlama (шугъунэ щӀын: hiçe saymak, önemsememek — esk.)"
-      },
-      {
-        "id": "L-APAZHEV-P3-022",
-        "value": "tek atlı (шызакъуэ Ӏэжьэ: tek atlı kızak)"
-      },
-      {
-        "id": "L-APAZHEV-P3-023",
-        "value": "çok kısa (шэмыгъапцӀэ жэщ: kısa yaz gecesi)"
-      },
-      {
-        "id": "L-APAZHEV-P3-026",
-        "value": "giysi ilik dikiminde kullanılan kemik veya boynuz biz (щхьэкъуэ дыд — esk.)"
-      },
-      {
-        "id": "L-APAZHEV-P3-029",
-        "value": "altından ısıtmak (щӀэхуэбэн ettirgeni)"
-      },
-      {
-        "id": "L-APAZHEV-P3-032",
-        "value": "hayır, yok (olumsuz cevap edatı = хьэуэ)"
-      },
-      {
-        "id": "L-APAZHEV-P3-035",
-        "value": "el üstü tutma çocuk oyunu (ӀэбэцӀыуэ щӀын)"
-      },
-      {
-        "id": "L-APAZHEV-P3-036",
-        "value": "beştaş / el üstü taş kapma oyunu (Kuban-Zelençuk: ӀэгуӀэщӀ джэгун)"
-      },
-      {
-        "id": "L-APAZHEV-P3-039",
-        "value": "el ile çalıştırılan (Ӏэрыгъадэ машинэ: el dikiş makinesi)"
-      },
-      {
-        "id": "L-APAZHEV-P3-043",
-        "value": "zorla, dayak zoruyla yaptırma (баштекъузэ щӀын)"
-      }
-    ],
-    "trArabic": [
-      {
-        "id": "L-KHEGHUEN",
-        "value": "ييبس في"
-      },
-      {
-        "id": "L-NEUTX",
-        "value": "سريع الإدراك والبديهة، حاد الذهن/ الرحيق (عسل الزهور)"
-      },
-      {
-        "id": "L-MEGHY",
-        "value": "يبكي"
-      }
-    ],
-    "enCyrillic": [
-      {
-        "id": "L-KBD-05037",
-        "value": "may God help you! (greeting: шхошх апщий)"
-      },
-      {
-        "id": "L-BEUESHCHIE",
-        "value": "condolence, sympathy (бэуэщие кӀуэн: to offer condolences)"
-      },
-      {
-        "id": "L-APAZHEV-P1-004",
-        "value": "mountain-lying (бгырылъ мыл: glacier)"
-      },
-      {
-        "id": "L-APAZHEV-P1-005",
-        "value": "not a peep (быхъ жымыӀэн: not utter a sound)"
-      },
-      {
-        "id": "L-APAZHEV-P1-006",
-        "value": "greeting to sheep shearers (бэвыщэ апщий!)"
-      },
-      {
-        "id": "L-APAZHEV-P1-007",
-        "value": "long-lived (бэгъащӀэ ухъу!: long life to you!)"
-      },
-      {
-        "id": "L-APAZHEV-P1-008",
-        "value": "pair of oxen (витӀ аужь: tandem ox-team)"
-      },
-      {
-        "id": "L-APAZHEV-P1-016",
-        "value": "blessed, happy (дыгъэщыгъэ бын: happy large family)"
-      },
-      {
-        "id": "L-APAZHEV-P1-017",
-        "value": "to make run in again (causative of дэлъэдэн)"
-      },
-      {
-        "id": "L-APAZHEV-P1-022",
-        "value": "causative of екӀын"
-      },
-      {
-        "id": "L-APAZHEV-P1-029",
-        "value": "once upon a time (folktale opening: еуэрэ-еуэрэт)"
-      },
-      {
-        "id": "L-APAZHEV-P1-044",
-        "value": "causative of зыкъыпыгъэзэн"
-      },
-      {
-        "id": "L-APAZHEV-P1-053",
-        "value": "causative of зыщӀэдзэн I"
-      },
-      {
-        "id": "L-APAZHEV-P1-056",
-        "value": "causative of зэуэкӀын"
-      },
-      {
-        "id": "L-APAZHEV-P1-058",
-        "value": "causative of зэкӀэлъехын"
-      },
-      {
-        "id": "L-APAZHEV-P1-067",
-        "value": "causative of зэлъыӀутхъун"
-      },
-      {
-        "id": "L-APAZHEV-P2-016",
-        "value": "to assemble, bring together (causative of зэӀущӀэн)"
-      },
-      {
-        "id": "L-APAZHEV-P2-021",
-        "value": "to show, make visible (causative of къэлъагъун)"
-      },
-      {
-        "id": "L-APAZHEV-P2-023",
-        "value": "to make look at (causative of къеплъын)"
-      },
-      {
-        "id": "L-APAZHEV-P2-040",
-        "value": "exclamation in a children's song (мимэ щӀын: to drag along)"
-      },
-      {
-        "id": "L-APAZHEV-P2-045",
-        "value": "causative of пхрышхыкӀын"
-      },
-      {
-        "id": "L-APAZHEV-P2-051",
-        "value": "causative of пщӀэхэдзэн"
-      },
-      {
-        "id": "L-APAZHEV-P2-057",
-        "value": "creak, squeak (скъыскъ макъ)"
-      },
-      {
-        "id": "L-APAZHEV-P2-068",
-        "value": "fez, cap (arch. headgear: фӀэс пыӀэ)"
-      },
-      {
-        "id": "L-APAZHEV-P3-021",
-        "value": "disregard, neglect (шугъунэ щӀын: to ignore, slight — arch.)"
-      },
-      {
-        "id": "L-APAZHEV-P3-022",
-        "value": "single-horse (шызакъуэ Ӏэжьэ: one-horse sleigh)"
-      },
-      {
-        "id": "L-APAZHEV-P3-023",
-        "value": "very short (шэмыгъапцӀэ жэщ: short summer night)"
-      },
-      {
-        "id": "L-APAZHEV-P3-029",
-        "value": "to warm from underneath (causative of щӀэхуэбэн)"
-      },
-      {
-        "id": "L-APAZHEV-P3-039",
-        "value": "hand-operated (Ӏэрыгъадэ машинэ: hand sewing machine)"
-      },
-      {
-        "id": "L-APAZHEV-P3-043",
-        "value": "coercion (баштекъузэ щӀын: force under duress)"
-      },
-      {
-        "id": "L-APAZHEV-P3-044",
-        "value": "sheaf-binding work (бганэщӀэдз кӀуэн)"
-      },
-      {
-        "id": "L-APAZHEV-P3-048",
-        "value": "male sparrow (бзуухъу кӀагуэ: plucked sparrow)"
-      },
-      {
-        "id": "L-APAZHEV-P3-050",
-        "value": "guest's greeting to the host (бысымфӀэхъу апщий!)"
-      },
-      {
-        "id": "L-APAZHEV-P3-051",
-        "value": "peace, respite, rest (бэяупӀэ емытын: give no rest)"
-      },
-      {
-        "id": "L-APAZHEV-P3-057",
-        "value": "pent-up anger, spite (гушыкъур гъэтӀысын: vent anger)"
-      },
-      {
-        "id": "L-APAZHEV-P3-066",
-        "value": "age of naivety/childhood (зи делэгъуэ: naive, immature)"
-      },
-      {
-        "id": "L-APAZHEV-P4-005",
-        "value": "as said by you (уи жыӀауэ)"
-      },
-      {
-        "id": "L-APAZHEV-P4-006",
-        "value": "to smithereens, to shatters (жьгъыб щӀын)"
-      },
-      {
-        "id": "L-APAZHEV-P4-019",
-        "value": "soporific, sleep-inducing (зыгъэжей хущхъуэ: sleeping pill)"
-      },
-      {
-        "id": "L-APAZHEV-P4-021",
-        "value": "upside down, in complete disorder (зыкӀзыщхьэ щӀын)"
-      },
-      {
-        "id": "L-APAZHEV-P4-026",
-        "value": "a single peep/sound (зыцӀутӀ жымыӀэн: keep mum)"
-      },
-      {
-        "id": "L-APAZHEV-P4-033",
-        "value": "cardinal (grammar: зэрабж бжыгъэцӀэ = cardinal numeral)"
-      },
-      {
-        "id": "L-APAZHEV-P4-034",
-        "value": "auditory, hearing (зэрыдаӀуэ аппарат: hearing aid)"
-      },
-      {
-        "id": "L-APAZHEV-P4-036",
-        "value": "reconciled, on good terms (зэфӀ хъужын: make up)"
-      },
-      {
-        "id": "L-APAZHEV-P4-039",
-        "value": "exceedingly, bursting (зэщыпкӀыу пшэр: very fat)"
-      },
-      {
-        "id": "L-APAZHEV-G10-07",
-        "value": "handkerchief (in phrase: пэрылъэщӀ бэлътоку)"
-      },
-      {
-        "id": "L-APAZHEV-G10-17",
-        "value": "folding the fingers to whistle (тӀаркъуэ щӀын)"
-      },
-      {
-        "id": "L-APAZHEV-G11-02",
-        "value": "carefreeness, merry living (и тӀроцэщ — he is carefree, lives merrily; lit. Troitsa)"
-      },
-      {
-        "id": "L-APAZHEV-G11-03",
-        "value": "crushing, squashing (тӀумпӀ щӀын — to crush someone/something)"
-      },
-      {
-        "id": "L-APAZHEV-G11-08",
-        "value": "family door (унагъуэбжэр хуэщӀыжын — to meet one's doom/ruin)"
-      }
-    ],
+    "trCyrillic": [],
+    "trArabic": [],
+    "enCyrillic": [],
     "enArabic": [],
-    "ruLatinWords": [
-      {
-        "id": "L-BZHEY",
-        "value": "бук восточный (Fadus orientalis Lipsky)"
-      },
-      {
-        "id": "L-ZY",
-        "value": "one, one (as a substantive); Один"
-      },
-      {
-        "id": "L-DESHXUEY",
-        "value": "дерево грецкого ореха (adyghe)"
-      },
-      {
-        "id": "L-GHASH1E",
-        "value": "жизнь, жизнь, период существования кого-л., образ, способ существования (людей); hayat; yasam; omur"
-      },
-      {
-        "id": "L-YUSYF",
-        "value": "ЮСЫФ YUSUF"
-      },
-      {
-        "id": "L-SHEY",
-        "value": "бот. чай ( Fhea s"
-      },
-      {
-        "id": "L-ZYFAER",
-        "value": "зыхуейр / зыфаер GEREKEN"
-      },
-      {
-        "id": "L-ZYXUEYR",
-        "value": "зыхуейр / зыфаер GEREKEN"
-      },
-      {
-        "id": "L-IREKHU",
-        "value": "~ апхуэдэу: all right, very well"
-      },
-      {
-        "id": "L-XEMYTU",
-        "value": "хэмытэу / хэмыту AYRICA"
-      },
-      {
-        "id": "L-GHUNAPKEE",
-        "value": "граница; грань ; край; межа ; territory; boundary)"
-      },
-      {
-        "id": "L-TYAT-ADY",
-        "value": "тят / дядэ ты / адэ PEDER, BABA-MIZ"
-      },
-      {
-        "id": "L-KUEDYSHCHE",
-        "value": "куэдыщэ / бащэ FAZLA 3"
-      },
-      {
-        "id": "L-YUNYS",
-        "value": "ЮНЫС YUNUS"
-      },
-      {
-        "id": "L-FAEME",
-        "value": "хуеймэ / фаемэ GEREK"
-      },
-      {
-        "id": "L-XUEYME",
-        "value": "хуеймэ / фаемэ GEREK"
-      },
-      {
-        "id": "L-KEEGHEGUBZHYN",
-        "value": "c.f. къэгубжьын; 2. to make angry, enrage, anger, infuriate"
-      },
-      {
-        "id": "L-FEDER",
-        "value": "фэдэр / хуэдэр ехьщырыр / ещхьыр BEN"
-      },
-      {
-        "id": "L-KHARBYZ",
-        "value": "бот. арбуз обыкновенный ( Citrulus vulgaris Schrad"
-      },
-      {
-        "id": "L-EUENYGHE",
-        "value": "act. of еуэн"
-      },
-      {
-        "id": "L-ISHCHHEM",
-        "value": "above; upstairs; ар ~ щопэу: he lives upstairs"
-      },
-      {
-        "id": "L-TOXUE",
-        "value": "тохуэ / тефэ LAYIK"
-      },
-      {
-        "id": "L-SOVETSKE",
-        "value": "hist. Soviet; Советскэ : the Soviet Union"
-      },
-      {
-        "id": "L-GUP-GUPU",
-        "value": "куп-купэу / гуп-гупу GRUP-GRUP"
-      },
-      {
-        "id": "L-KEINY",
-        "value": "one, one (as a substantive); Один"
-      },
-      {
-        "id": "L-XEMYTEU",
-        "value": "хэмытэу / хэмыту AYRICA"
-      },
-      {
-        "id": "L-ZYXUENYKUEER",
-        "value": "зыхуэныкъуэр / зыфэныкъор GEREKEN"
-      },
-      {
-        "id": "L-DYADE",
-        "value": "тят / дядэ ты / адэ PEDER, BABA-MIZ"
-      },
-      {
-        "id": "L-XEGHETYN",
-        "value": "c.f хэтын; 2. to give the opportunity to become member in smth. ; to…"
-      },
-      {
-        "id": "L-TXYGHEU",
-        "value": "тхыгъэу / тхауэ YAZILI"
-      },
-      {
-        "id": "L-YAUBYDYN",
-        "value": "яубыдын / аубытын YAKALAMAK, HAPSETMEK"
-      },
-      {
-        "id": "L-ZESA",
-        "value": "habit; * ~ сэгъейщ: prov. habit is second nature"
-      },
-      {
-        "id": "L-E-O-OY",
-        "value": "е-о-ой / е-у-уей е-уей YAZIK"
-      },
-      {
-        "id": "L-KEINYGHO",
-        "value": "one, one (as a substantive); Один"
-      },
-      {
-        "id": "L-XETYNYGHE",
-        "value": "act. of хэтын"
-      },
-      {
-        "id": "L-GUBZHYNYGHE",
-        "value": "act of губжьын"
-      },
-      {
-        "id": "L-EPER",
-        "value": "бот. 1. фиалка ( Vio"
-      },
-      {
-        "id": "L-SHAPKHEXER",
-        "value": "щапхъэхэр / шапхъэхэр EBAT"
-      },
-      {
-        "id": "L-UVYP-E",
-        "value": "место для кого-чего-л., место, положение (напр. в общественной жизни, науке и т. п.), место (в соревновании, конкурсе и "
-      },
-      {
-        "id": "L-IDIN",
-        "value": "one, one (as a substantive); Один"
-      },
-      {
-        "id": "L-ZEK-O",
-        "value": "зекӀуэ: raid, campaign"
-      },
-      {
-        "id": "L-VERIFIED-00011",
-        "value": "къэбэстхъэ / къэбэскъэ / къэбыстэ ГЪА­ГЪЭ КАПУСТА ЦВЕТНАЯ KARNIBAHAR"
-      },
-      {
-        "id": "L-VERIFIED-00077",
-        "value": "mil. explosive, bursting; шэ ~: explosive bullet"
-      },
-      {
-        "id": "L-VERIFIED-00105",
-        "value": "act. of техын"
-      },
-      {
-        "id": "L-VERIFIED-00115",
-        "value": "тхыгъэу / тхауэ YAZILI"
-      },
-      {
-        "id": "L-VERIFIED-00412",
-        "value": "зэхэхьэ / зэхыхьэ KATILIM"
-      },
-      {
-        "id": "L-VERIFIED-00836",
-        "value": "УЭСМЭН / ОСМЭН OSMAN-LI"
-      },
-      {
-        "id": "L-VERIFIED-01013",
-        "value": "щапхъэхэр / шапхъэхэр EBAT"
-      },
-      {
-        "id": "L-VERIFIED-01044",
-        "value": "хъункъэ / хъунба дэгъуба / дэгъуэкъэ PEK ALA"
-      },
-      {
-        "id": "L-VERIFIED-01163",
-        "value": "хышхуэ / хышхо OKYANUS"
-      }
-    ],
+    "ruLatinWords": [],
     "trEnglishFull": [
-      {
-        "id": "L-ZEK-EMK-I",
-        "value": "cem'an",
-        "hits": [
-          "an"
-        ]
-      },
       {
         "id": "L-KUER-AN",
         "value": "Kur'an",
@@ -650,365 +27,38 @@
         ]
       },
       {
-        "id": "L-VERIFIED-01598",
-        "value": "building materials, timber for construction.",
-        "hits": [
-          "for"
-        ]
-      },
-      {
-        "id": "L-KBD-00112",
-        "value": "yemin, and",
-        "hits": [
-          "and"
-        ]
-      },
-      {
-        "id": "L-KBD-00148",
-        "value": "round stone for throwing",
-        "hits": [
-          "for"
-        ]
-      },
-      {
-        "id": "L-KBD-00174",
-        "value": "collect leavings, leftovers",
-        "hits": [
-          "collect"
-        ]
-      },
-      {
-        "id": "L-KBD-00208",
-        "value": "name of an ancient weapon",
-        "hits": [
-          "an",
-          "of"
-        ]
-      },
-      {
-        "id": "L-KBD-00313",
-        "value": "an adult look.",
+        "id": "L-KBD-02612",
+        "value": "Kur'an",
         "hits": [
           "an"
         ]
       },
       {
-        "id": "L-KBD-00387",
-        "value": "dressing for bees",
+        "id": "L-KBD-02613",
+        "value": "Kur'an okuyan kimse; Kur'an hatmi meclisi",
         "hits": [
-          "for"
+          "an"
         ]
       },
       {
-        "id": "L-KBD-00455",
-        "value": "dreams of children",
-        "hits": [
-          "of"
-        ]
-      },
-      {
-        "id": "L-KBD-00458",
-        "value": "mother of many children",
-        "hits": [
-          "of"
-        ]
-      },
-      {
-        "id": "L-KBD-00462",
-        "value": "fuss was about.",
-        "hits": [
-          "was"
-        ]
-      },
-      {
-        "id": "L-KBD-00491",
-        "value": "access to plowing",
-        "hits": [
-          "to"
-        ]
-      },
-      {
-        "id": "L-KBD-00606",
-        "value": "a bed for a cradle",
-        "hits": [
-          "for"
-        ]
-      },
-      {
-        "id": "L-KBD-00804",
-        "value": "causative to",
-        "hits": [
-          "to",
-          "^causative\\b"
-        ]
-      },
-      {
-        "id": "L-KBD-00812",
-        "value": "causative to",
-        "hits": [
-          "to",
-          "^causative\\b"
-        ]
-      },
-      {
-        "id": "L-KBD-00828",
-        "value": "causative to",
-        "hits": [
-          "to",
-          "^causative\\b"
-        ]
-      },
-      {
-        "id": "L-KBD-00836",
-        "value": "causative to",
-        "hits": [
-          "to",
-          "^causative\\b"
-        ]
-      },
-      {
-        "id": "L-KBD-00839",
-        "value": "causative to",
-        "hits": [
-          "to",
-          "^causative\\b"
-        ]
-      },
-      {
-        "id": "L-KBD-00865",
-        "value": "not spun silk thread",
+        "id": "L-ZRATXE",
+        "value": "not defteri ile ilgili, notluk",
         "hits": [
           "not"
         ]
       },
       {
-        "id": "L-KBD-00955",
-        "value": "zhy kind of fabric",
+        "id": "L-AUTO-00396",
+        "value": "ayet (Kur'an ayeti)",
         "hits": [
-          "of"
+          "an"
         ]
       },
       {
-        "id": "L-KBD-00964",
-        "value": "zhy felt case for guns",
+        "id": "L-N1AP1EZYP1E",
+        "value": "an, lahza",
         "hits": [
-          "for"
-        ]
-      },
-      {
-        "id": "L-KBD-00994",
-        "value": "articles of gold",
-        "hits": [
-          "of"
-        ]
-      },
-      {
-        "id": "L-KBD-01007",
-        "value": "causative to",
-        "hits": [
-          "to",
-          "^causative\\b"
-        ]
-      },
-      {
-        "id": "L-KBD-01009",
-        "value": "i causative to i",
-        "hits": [
-          "to"
-        ]
-      },
-      {
-        "id": "L-KBD-01014",
-        "value": "causative to",
-        "hits": [
-          "to",
-          "^causative\\b"
-        ]
-      },
-      {
-        "id": "L-KBD-01015",
-        "value": "causative to",
-        "hits": [
-          "to",
-          "^causative\\b"
-        ]
-      },
-      {
-        "id": "L-KBD-01018",
-        "value": "to causative ii",
-        "hits": [
-          "to"
-        ]
-      },
-      {
-        "id": "L-KBD-01020",
-        "value": "two-year-goat",
-        "hits": [
-          "two"
-        ]
-      },
-      {
-        "id": "L-KBD-01114",
-        "value": "causative to",
-        "hits": [
-          "to",
-          "^causative\\b"
-        ]
-      },
-      {
-        "id": "L-KBD-01115",
-        "value": "causative to",
-        "hits": [
-          "to",
-          "^causative\\b"
-        ]
-      },
-      {
-        "id": "L-KBD-01116",
-        "value": "causative to",
-        "hits": [
-          "to",
-          "^causative\\b"
-        ]
-      },
-      {
-        "id": "L-KBD-01122",
-        "value": "causative to",
-        "hits": [
-          "to",
-          "^causative\\b"
-        ]
-      },
-      {
-        "id": "L-KBD-01123",
-        "value": "causative to",
-        "hits": [
-          "to",
-          "^causative\\b"
-        ]
-      },
-      {
-        "id": "L-KBD-01124",
-        "value": "causative to",
-        "hits": [
-          "to",
-          "^causative\\b"
-        ]
-      },
-      {
-        "id": "L-KBD-01126",
-        "value": "causative to",
-        "hits": [
-          "to",
-          "^causative\\b"
-        ]
-      },
-      {
-        "id": "L-KBD-01127",
-        "value": "causative to",
-        "hits": [
-          "to",
-          "^causative\\b"
-        ]
-      },
-      {
-        "id": "L-KBD-01130",
-        "value": "causative to",
-        "hits": [
-          "to",
-          "^causative\\b"
-        ]
-      },
-      {
-        "id": "L-KBD-01132",
-        "value": "causative to",
-        "hits": [
-          "to",
-          "^causative\\b"
-        ]
-      },
-      {
-        "id": "L-KBD-01135",
-        "value": "causative to",
-        "hits": [
-          "to",
-          "^causative\\b"
-        ]
-      },
-      {
-        "id": "L-KBD-01139",
-        "value": "causative to",
-        "hits": [
-          "to",
-          "^causative\\b"
-        ]
-      },
-      {
-        "id": "L-KBD-01140",
-        "value": "causative to",
-        "hits": [
-          "to",
-          "^causative\\b"
-        ]
-      },
-      {
-        "id": "L-KBD-01141",
-        "value": "causative to",
-        "hits": [
-          "to",
-          "^causative\\b"
-        ]
-      },
-      {
-        "id": "L-KBD-01142",
-        "value": "causative to",
-        "hits": [
-          "to",
-          "^causative\\b"
-        ]
-      },
-      {
-        "id": "L-KBD-01262",
-        "value": "{all} gray",
-        "hits": [
-          "all"
-        ]
-      },
-      {
-        "id": "L-KBD-01385",
-        "value": "wet and windy",
-        "hits": [
-          "and"
-        ]
-      },
-      {
-        "id": "L-KBD-01420",
-        "value": "some time",
-        "hits": [
-          "some"
-        ]
-      },
-      {
-        "id": "L-KBD-01542",
-        "value": "causative to",
-        "hits": [
-          "to",
-          "^causative\\b"
-        ]
-      },
-      {
-        "id": "L-KBD-01545",
-        "value": "i causative to",
-        "hits": [
-          "to"
-        ]
-      },
-      {
-        "id": "L-KBD-01576",
-        "value": "causative to i",
-        "hits": [
-          "to",
-          "^causative\\b"
+          "an"
         ]
       }
     ],
@@ -1019,176 +69,28 @@
         "value": "Pyatigorsk"
       },
       {
-        "id": "L-LAZHESHKHUE",
-        "value": "bela"
-      },
-      {
-        "id": "L-BGYUE",
-        "value": "heyelan"
-      },
-      {
-        "id": "L-ZYXUEYR",
-        "value": "gereken"
-      },
-      {
-        "id": "L-IORDAN",
-        "value": "jordan"
-      },
-      {
-        "id": "L-AMIN",
-        "value": "amen!"
-      },
-      {
-        "id": "L-THEMATE",
-        "value": "kodaman"
-      },
-      {
         "id": "L-TERCH",
         "value": "Terek"
-      },
-      {
-        "id": "L-ZESHCHH",
-        "value": "alike, similar"
-      },
-      {
-        "id": "L-GHEGHUN",
-        "value": "pardon"
-      },
-      {
-        "id": "L-GHERY",
-        "value": "tutsak"
       },
       {
         "id": "L-REFORME",
         "value": "reform"
       },
       {
-        "id": "L-DZHENCH",
-        "value": "Fasulye"
-      },
-      {
         "id": "L-BAKHSEN",
         "value": "Baksan"
-      },
-      {
-        "id": "L-BUKVE",
-        "value": "harf"
-      },
-      {
-        "id": "L-RETY",
-        "value": "vermek"
-      },
-      {
-        "id": "L-EVROPE",
-        "value": "Europe"
       },
       {
         "id": "L-INDYL",
         "value": "Volga"
       },
       {
-        "id": "L-TEORIE",
-        "value": "theory"
-      },
-      {
         "id": "L-BALHKE",
         "value": "Malka"
       },
       {
-        "id": "L-ZYXUENYKUEER",
-        "value": "gereken"
-      },
-      {
-        "id": "L-MYSHCHYU",
-        "value": "tuzsuz"
-      },
-      {
-        "id": "L-YAUBYDYN",
-        "value": "tutuklanmak"
-      },
-      {
-        "id": "L-ZEXAXYN",
-        "value": "duyulmak"
-      },
-      {
-        "id": "L-NEMYTS",
-        "value": "alman"
-      },
-      {
-        "id": "L-KEYZETEGHEUTSON",
-        "value": "duraklatmak"
-      },
-      {
-        "id": "L-IDEZHYN",
-        "value": "Yama"
-      },
-      {
-        "id": "L-IDASHCH",
-        "value": "razi"
-      },
-      {
         "id": "L-ATOM",
         "value": "atom"
-      },
-      {
-        "id": "L-KEEGHEKHU",
-        "value": "otlatmak"
-      },
-      {
-        "id": "L-ZEKEOSH",
-        "value": "ihvan"
-      },
-      {
-        "id": "L-DEGHUBA",
-        "value": "pek ala"
-      },
-      {
-        "id": "L-APSHCHI",
-        "value": "aman aman"
-      },
-      {
-        "id": "L-ZEK-UE",
-        "value": "trek"
-      },
-      {
-        "id": "L-EK-E",
-        "value": "manual"
-      },
-      {
-        "id": "L-MYK-ODYZH",
-        "value": "kalici"
-      },
-      {
-        "id": "L-ANE-ADY",
-        "value": "table"
-      },
-      {
-        "id": "L-THARY-O",
-        "value": "vow"
-      },
-      {
-        "id": "L-ZYK-EKHURER",
-        "value": "neden"
-      },
-      {
-        "id": "L-PSYFAL-E",
-        "value": "susamak"
-      },
-      {
-        "id": "L-AZE",
-        "value": "doctor"
-      },
-      {
-        "id": "L-DE-UEN",
-        "value": "listen"
-      },
-      {
-        "id": "L-UETEZH",
-        "value": "hikaye"
-      },
-      {
-        "id": "L-VERIFIED-00616",
-        "value": "akitmak"
       },
       {
         "id": "L-VERIFIED-00817",
@@ -1199,20 +101,168 @@
         "value": "baron"
       },
       {
-        "id": "L-VERIFIED-00836",
-        "value": "osman-li"
-      },
-      {
-        "id": "L-VERIFIED-00883",
-        "value": "forgotten"
-      },
-      {
-        "id": "L-VERIFIED-00926",
-        "value": "talim etmek"
-      },
-      {
         "id": "L-VERIFIED-00996",
         "value": "Lena"
+      },
+      {
+        "id": "L-VERIFIED-01236",
+        "value": "Tibet"
+      },
+      {
+        "id": "L-VERIFIED-02291",
+        "value": "tank"
+      },
+      {
+        "id": "L-VERIFIED-02617",
+        "value": "gram"
+      },
+      {
+        "id": "L-VERIFIED-02709",
+        "value": "Balkar"
+      },
+      {
+        "id": "L-PSHCH1ENT1AP1E",
+        "value": "sauna"
+      },
+      {
+        "id": "L-TXYPKHE-K1YPKHE",
+        "value": "motif"
+      },
+      {
+        "id": "L-PROPAGANDE",
+        "value": "propaganda"
+      },
+      {
+        "id": "L-KEFIR",
+        "value": "kefir"
+      },
+      {
+        "id": "L-TERMINAL",
+        "value": "terminal"
+      },
+      {
+        "id": "L-ATLAS",
+        "value": "atlas"
+      },
+      {
+        "id": "L-GANGSTER",
+        "value": "gangster"
+      },
+      {
+        "id": "L-REVOLVER",
+        "value": "revolver"
+      },
+      {
+        "id": "L-KINOFILM",
+        "value": "film"
+      },
+      {
+        "id": "L-LOZUNG",
+        "value": "slogan"
+      },
+      {
+        "id": "L-MANIFEST",
+        "value": "manifesto"
+      },
+      {
+        "id": "L-OPERE",
+        "value": "opera"
+      },
+      {
+        "id": "L-PILOT",
+        "value": "pilot"
+      },
+      {
+        "id": "L-TRIO",
+        "value": "trio"
+      },
+      {
+        "id": "L-TUNDRE",
+        "value": "tundra"
+      },
+      {
+        "id": "L-FORMAT",
+        "value": "format"
+      },
+      {
+        "id": "L-ESPERANTO",
+        "value": "Esperanto"
+      },
+      {
+        "id": "L-ASPIRIN",
+        "value": "aspirin"
+      },
+      {
+        "id": "L-BADMINTON",
+        "value": "badminton"
+      },
+      {
+        "id": "L-BIKINI",
+        "value": "bikini"
+      },
+      {
+        "id": "L-BURGER",
+        "value": "burger"
+      },
+      {
+        "id": "L-BURRITO",
+        "value": "burrito"
+      },
+      {
+        "id": "L-VIDEO",
+        "value": "video"
+      },
+      {
+        "id": "L-VOLT",
+        "value": "volt"
+      },
+      {
+        "id": "L-GAMBURGER",
+        "value": "hamburger"
+      },
+      {
+        "id": "L-GRANOLE",
+        "value": "granola"
+      },
+      {
+        "id": "L-GUAVA",
+        "value": "guava"
+      },
+      {
+        "id": "L-DEZODORANT",
+        "value": "deodorant"
+      },
+      {
+        "id": "L-DISK",
+        "value": "disk"
+      },
+      {
+        "id": "L-DNK",
+        "value": "DNA"
+      },
+      {
+        "id": "L-IGUANE",
+        "value": "iguana"
+      },
+      {
+        "id": "L-YOGE",
+        "value": "yoga"
+      },
+      {
+        "id": "L-LOGOTIP",
+        "value": "logo"
+      },
+      {
+        "id": "L-LORD",
+        "value": "lord"
+      },
+      {
+        "id": "L-MANGO",
+        "value": "mango"
+      },
+      {
+        "id": "L-MUTANT",
+        "value": "mutant"
       }
     ]
   }

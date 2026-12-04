@@ -1,161 +1,69 @@
 {
-  "generatedAt": "2026-11-30T23:29:20.763Z",
-  "rootIdMissing": 7070,
-  "rootIdsMissing": 7070,
+  "generatedAt": "2026-12-04T00:00:05.278Z",
+  "rootIdMissing": 3360,
+  "rootIdsMissing": 3360,
   "rootIdMissingWhenRootIdsPresent": 0,
   "rootIdMismatch": 0,
   "brokenRootRefs": 0,
-  "unusedRoots": 15,
-  "orphanRoots": [
-    {
-      "id": "R-SHCH1YP1E",
-      "form": "щӀыпӀэ",
-      "primaryMeaning": "yer, mekan, bölge"
-    },
-    {
-      "id": "R-UPCH1E",
-      "form": "упчӀэ",
-      "primaryMeaning": "soru"
-    },
-    {
-      "id": "R-PSHCH1AMP1",
-      "form": "пщіампіэ",
-      "primaryMeaning": "yaka"
-    },
-    {
-      "id": "R-TXYP",
-      "form": "тхып",
-      "primaryMeaning": "zirve"
-    },
-    {
-      "id": "кхъуей",
-      "form": "кхъуей",
-      "primaryMeaning": "Peynir"
-    },
-    {
-      "id": "R-SHCH1E",
-      "form": "щӏэ",
-      "primaryMeaning": "yeni; dip, alt"
-    },
-    {
-      "id": "R-SHCHY",
-      "form": "щы",
-      "primaryMeaning": "uc (3)"
-    },
-    {
-      "id": "R-LOAN-STEEL",
-      "form": "жыр",
-      "primaryMeaning": "celik (odunc)"
-    },
-    {
-      "id": "R-LOAN-GOAL",
-      "form": "мурад",
-      "primaryMeaning": "hedef (Arapca odunc)"
-    },
-    {
-      "id": "R-LOAN-DELEGATION",
-      "form": "делегацэ",
-      "primaryMeaning": "delegasyon (odunc)"
-    },
-    {
-      "id": "R-LOAN-HONOR",
-      "form": "намыс",
-      "primaryMeaning": "onur (odunc)"
-    },
-    {
-      "id": "R-NUM-7",
-      "form": "блы",
-      "primaryMeaning": "yedi (7)"
-    },
-    {
-      "id": "R-ETHNONYM-CIRCASSIAN",
-      "form": "шэрджэс",
-      "primaryMeaning": "Cerkes"
-    },
-    {
-      "id": "R-GUER",
-      "form": "гуэр",
-      "primaryMeaning": "birisi"
-    },
-    {
-      "id": "R-ZAQUE",
-      "form": "закъуэ",
-      "primaryMeaning": "yalniz, tek"
-    }
-  ],
-  "unusedWordFamilies": 5,
+  "unusedRoots": 0,
+  "orphanRoots": [],
+  "unusedWordFamilies": 1,
   "orphanWordFamilies": [
     {
-      "id": "WF-DYZHYN_2",
-      "rootForm": null
-    },
-    {
-      "id": "WF-MURAD",
-      "rootForm": "мурад"
-    },
-    {
-      "id": "WF-SHCH1YP1E",
-      "rootForm": "щӀыпӀэ"
-    },
-    {
-      "id": "WF-UPCH1E",
-      "rootForm": "упчӀэ"
-    },
-    {
-      "id": "WF-КОU",
-      "rootForm": null
+      "id": "WF-YENEB",
+      "rootForm": "енэб"
     }
   ],
   "rootIdMissingSamples": [
-    "L-SHCHABZ",
-    "L-KALMYK",
-    "L-BLANE",
-    "L-CHYGAE",
-    "L-KUMBYL",
-    "L-MAMKUT",
-    "L-PYRAMYZH",
-    "L-XUOMU",
-    "L-T1YSYN",
-    "L-NAMYS",
-    "L-SHERDJES",
-    "L-ZEI",
-    "L-PACHYHE",
-    "L-SYDEU",
-    "L-VAKEE",
-    "L-MEREM",
-    "L-ZHURT",
-    "L-SETENEY",
-    "L-CHETEN",
-    "L-RAZE",
-    "L-KEAYMET",
-    "L-MAKEAME",
-    "L-SETEY",
-    "L-ZHGHEY",
-    "L-ZAGHORE",
-    "L-SEDAKEE",
-    "L-SHCHODZHEN",
-    "L-CHYE",
-    "L-ZEZYHE",
-    "L-TEMYR",
-    "L-BLAGHEU",
-    "L-REHATEU",
-    "L-KEARYUNCHE",
-    "L-CHYRBYSH",
-    "L-KEABYL",
     "L-TOLHKUEN",
-    "L-IKUEN",
-    "L-SHCHIKH",
-    "L-SAUGHET",
-    "L-ZEHAN",
-    "L-BAKHE",
-    "L-YAZAKEOU",
-    "L-KEALHXUA",
-    "L-ARBA",
-    "L-PACHYH",
-    "L-ONTEGHU",
-    "L-MAXE",
-    "L-PCHE",
-    "L-REHAT",
-    "L-KEASHCHTA"
+    "L-DOKUMENT",
+    "L-DOKTOR",
+    "L-DOKLAD",
+    "L-YAZYRER",
+    "L-ZHURNAL",
+    "L-ZAKON",
+    "L-ZAKAZ",
+    "L-SHCH-EUKUEENTS-EN",
+    "L-VERIFIED-01782",
+    "L-VERIFIED-01881",
+    "L-VERIFIED-02195",
+    "L-VERIFIED-02206",
+    "L-VERIFIED-02249",
+    "L-EXTRA-00015",
+    "L-KBD-02614",
+    "L-KBD-03491",
+    "L-GHEZET",
+    "L-GHENE1UESA",
+    "L-GHUOGHE1U",
+    "L-DZHINS",
+    "L-DZHYNYPKHE",
+    "L-DZHUMHURIET",
+    "L-KH-KHU",
+    "L-F1YSHCH1EXUET",
+    "L-F1EGHENEN",
+    "L-F1ENAP1E",
+    "L-KHYDEN",
+    "L-KHYTYDZH",
+    "L-KHUDZHE",
+    "L-KUEESHCH-IY",
+    "L-FONAR",
+    "L-GHYRBZHER",
+    "L-K-EMP-YRAFE",
+    "L-ZHINTYNSHE",
+    "L-KEEXUHA",
+    "L-PREMIE",
+    "L-KEEZYMYSHA",
+    "L-YAMYSHA",
+    "L-FILTR",
+    "L-KAZNACHEYSTVO",
+    "L-KEEBEKEAUE",
+    "L-U-EGHEGYN",
+    "L-XORVAT",
+    "L-SAMP-EIMYHE",
+    "L-MUZYKANT",
+    "L-BAMPER",
+    "L-RASPISANIE",
+    "L-PARTIE",
+    "L-ATLET"
   ]
 }
