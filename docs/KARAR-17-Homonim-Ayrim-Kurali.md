@@ -64,6 +64,12 @@ KARAR yalnız ayırım ilkesini belirler, kayıt formatını tanımlamaz.
 | нэс | — | «uygun, uygun düşen» | (belirlenecek) | Зэрыщытыпхъэм тет, щыщӀагъэ зимыӀэ, икъукӀэ фӀы. |
 | лей | II | acımasız, merhametsiz | (belirlenecek) | ЦӀыхугъэншагъэ, щӀэпхъэджагъэ. |
 | мысыр джэд | — | Kafkas tetrası (губгъуэ джэд) | (belirlenecek) | Губгъуэ джэд лъэпкъ. |
+| еуэн | II | bitki bitmek/yetişmek (пыупщӀын, къэхын) | (belirlenecek) | ПыупщӀын, къэхын. |
+| тын | — | radyo (dinleme/alım) | (belirlenecek) | Радио с. ху. зыгуэрхэр къэгъэӀун. |
+
+**Concept notlarına Batch 32 ekleri:** теплъэ `WAIT → APPEARANCE?` (tanım: görünüş/yüz),
+къабзэ `BOS → CLEAN?` (etiket boş placeholder; tanımlar temiz/güzel/iyi).
+мо (THAT) kullanıcı kaynak teyitli: gösterme zamiri «тот/та/то».
 
 ### Batch 31 Çözümleri (kullanıcı kaynak teyitli)
 
