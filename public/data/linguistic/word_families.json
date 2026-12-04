@@ -2563,7 +2563,8 @@
     "notes": "Otomatik onarıldı (lexemes.json referansı)",
     "_source": "word_families.json",
     "lexemeIds": [
-      "L-BEY"
+      "L-BEY",
+      "L-ZYGHEBEIN"
     ],
     "productivity": {
       "totalLexemes": 1,
@@ -21061,6 +21062,7 @@
       "L-XEK-YP-ENSHAGHE",
       "L-XEK-YP-ENSHE",
       "L-P-EREP-ESHCHEZH",
+      "L-KEYXETKHYP-E",
       "L-BAMP-EN",
       "L-NAPEK-UETS",
       "L-P-EIGHESHCH",
@@ -36171,6 +36173,7 @@
     "lexemeIds": [
       "L-ZE",
       "L-ZHENYKUEE",
+      "L-ZHAK-EPENEPS",
       "L-ZHESER",
       "L-ZHEBGHU",
       "L-ZHEZHENYGHE",
@@ -38992,7 +38995,8 @@
     "notes": "Faz 3 / Adım 4.1c-5: Gemini 54 kaynak sınıflandırması",
     "status": "ACTIVE",
     "lexemeIds": [
-      "L-BZAGUE"
+      "L-BZAGUE",
+      "L-BZAGUALHE"
     ],
     "productivity": {
       "totalLexemes": 1,
@@ -61171,6 +61175,7 @@
       "L-F-EKHYU",
       "L-KHASHCHK-E",
       "L-KHEDEK",
+      "L-KHESEY",
       "L-WIKT-KBD-29794",
       "L-WIKT-KBD-30446",
       "L-WIKT-KBD-30449",
@@ -88187,6 +88192,7 @@
     ],
     "morphemeIds": [],
     "lexemeIds": [
+      "L-KUEAZHEKEEXUEK",
       "L-KUEAZHEGUU",
       "L-WIKT-KBD-29798",
       "L-WIKT-KBD-30455",
@@ -123374,25 +123380,6 @@
     ]
   },
   {
-    "id": "WF-BZAGUALH",
-    "conceptIds": [
-      "CHARACTER"
-    ],
-    "morphemeIds": [],
-    "notes": "karisik govde ailesi",
-    "_source": "mixed-batch-2026-safe",
-    "lexemeIds": [
-      "L-BZAGUALHE"
-    ],
-    "productivity": {
-      "lemmaCount": 1,
-      "totalLexemes": 1,
-      "corpusFrequency": 0
-    },
-    "rootForm": "бзагуалъэ",
-    "rootId": null
-  },
-  {
     "id": "WF-BIGUDI",
     "conceptIds": [
       "CURLER"
@@ -123567,7 +123554,8 @@
       "corpusFrequency": 0
     },
     "rootForm": "болътей",
-    "rootId": null
+    "rootId": "R-BOLHTEY",
+    "primaryMeaning": "Terek Nehri"
   },
   {
     "id": "WF-BONGO",
@@ -123643,7 +123631,8 @@
       "corpusFrequency": 0
     },
     "rootForm": "брамбыху",
-    "rootId": null
+    "rootId": "R-BRAMBYXU",
+    "primaryMeaning": "ince ipek tül, muslin"
   },
   {
     "id": "WF-BRANYCH",
@@ -126342,7 +126331,8 @@
       "corpusFrequency": 0
     },
     "rootForm": "дамыгъэпщ",
-    "rootId": null
+    "rootId": "R-DAMYGHEPSHCH",
+    "primaryMeaning": "soy veya aile baş damgası, ana arma"
   },
   {
     "id": "WF-DAMEKUEEZEGUEGHEZA",
@@ -126427,7 +126417,8 @@
       "corpusFrequency": 0
     },
     "rootForm": "даналъэ",
-    "rootId": null
+    "rootId": "R-DANALHE",
+    "primaryMeaning": "başlangıç çizgisi (koşu veya yarışta)"
   },
   {
     "id": "WF-DANNE",
@@ -126923,7 +126914,8 @@
       "corpusFrequency": 0
     },
     "rootForm": "джэтэр",
-    "rootId": null
+    "rootId": "R-DZHETER",
+    "primaryMeaning": "çelik çomak oyunu ve vuruş mesafesi ölçme yöntemi"
   },
   {
     "id": "WF-DZAKEEGHUE",
@@ -126964,7 +126956,8 @@
       "corpusFrequency": 0
     },
     "rootForm": "дзахуэ",
-    "rootId": null
+    "rootId": "R-DZAXUE",
+    "primaryMeaning": "değirmen taşı dişlendikten sonra çıkan ilk kaba un"
   },
   {
     "id": "WF-DZU",
@@ -126983,7 +126976,8 @@
       "corpusFrequency": 0
     },
     "rootForm": "дзу",
-    "rootId": null
+    "rootId": "R-DZU",
+    "primaryMeaning": "deri çuval, torba"
   },
   {
     "id": "WF-DZYGHUENEPTS",
@@ -127021,7 +127015,8 @@
       "corpusFrequency": 0
     },
     "rootForm": "дзырхъ",
-    "rootId": null
+    "rootId": "R-DZYRKH",
+    "primaryMeaning": "çinko"
   },
   {
     "id": "WF-DZYKHUDZYSHX",
@@ -127430,7 +127425,8 @@
       "corpusFrequency": 0
     },
     "rootForm": "дохъушыкъуей",
-    "rootId": null
+    "rootId": "R-DOKHUSHYKUEEY",
+    "primaryMeaning": "Eski Çerek (Dohuşukey) köyü"
   },
   {
     "id": "WF-DRENAZH",
@@ -128258,7 +128254,8 @@
       "corpusFrequency": 0
     },
     "rootForm": "емсыку",
-    "rootId": null
+    "rootId": "R-EMSYKU",
+    "primaryMeaning": "yaklaşılmaz harlı büyük ateş"
   },
   {
     "id": "WF-EMYNERYLHXU",
@@ -129164,25 +129161,6 @@
     "rootId": null
   },
   {
-    "id": "WF-ZHAK_EPENEPS",
-    "conceptIds": [
-      "EMOTION"
-    ],
-    "morphemeIds": [],
-    "notes": "karisik govde ailesi",
-    "_source": "mixed-batch-2026-safe",
-    "lexemeIds": [
-      "L-ZHAK-EPENEPS"
-    ],
-    "productivity": {
-      "lemmaCount": 1,
-      "totalLexemes": 1,
-      "corpusFrequency": 0
-    },
-    "rootForm": "жьакӀэпэнэпс",
-    "rootId": null
-  },
-  {
     "id": "WF-ZHAK_EF_YTS",
     "conceptIds": [
       "BLACK"
@@ -130070,25 +130048,6 @@
     "rootId": null
   },
   {
-    "id": "WF-ZZPYGHEK_EN",
-    "conceptIds": [
-      "BONE"
-    ],
-    "morphemeIds": [],
-    "notes": "karisik govde ailesi - batch 11",
-    "_source": "mixed-batch11-2026-safe",
-    "lexemeIds": [
-      "L-ZZPYGHEK-EN"
-    ],
-    "productivity": {
-      "lemmaCount": 1,
-      "totalLexemes": 1,
-      "corpusFrequency": 0
-    },
-    "rootForm": "ззпыгъэкӀэн",
-    "rootId": null
-  },
-  {
     "id": "WF-ZZSHCH_EPLHEN",
     "conceptIds": [
       "WASH"
@@ -130315,25 +130274,6 @@
       "corpusFrequency": 0
     },
     "rootForm": "зыблэхуэпыкӀа",
-    "rootId": null
-  },
-  {
-    "id": "WF-ZYGHEBEIN",
-    "conceptIds": [
-      "SEEM"
-    ],
-    "morphemeIds": [],
-    "notes": "karisik govde ailesi - batch 11",
-    "_source": "mixed-batch11-2026-safe",
-    "lexemeIds": [
-      "L-ZYGHEBEIN"
-    ],
-    "productivity": {
-      "lemmaCount": 1,
-      "totalLexemes": 1,
-      "corpusFrequency": 0
-    },
-    "rootForm": "зыгъэбеин",
     "rootId": null
   },
   {
@@ -134539,7 +134479,8 @@
       "corpusFrequency": 0
     },
     "rootForm": "зэфӀэшын",
-    "rootId": null
+    "rootId": "R-ZEF1ESHYN",
+    "primaryMeaning": "uzatmak, germek, çekip uzatmak"
   },
   {
     "id": "WF-ZEXAMYGHEK",
@@ -134747,7 +134688,8 @@
       "corpusFrequency": 0
     },
     "rootForm": "зэхъун-зэӀущэ",
-    "rootId": null
+    "rootId": "R-ZEKHUN1USHCHE",
+    "primaryMeaning": "orta halli, herkes gibi gösterişsiz yaşamak"
   },
   {
     "id": "WF-ZEKHUEK_YNYGHESHX",
@@ -134878,7 +134820,8 @@
       "corpusFrequency": 0
     },
     "rootForm": "зэхэгъэжьа",
-    "rootId": null
+    "rootId": "R-ZEXEGHEZHA",
+    "primaryMeaning": "birlikte kızartılmış; eritilmiş, alaşım"
   },
   {
     "id": "WF-ZEXEGHEK",
@@ -135177,7 +135120,8 @@
       "corpusFrequency": 0
     },
     "rootForm": "зэхэщӀытыхьын",
-    "rootId": null
+    "rootId": "R-ZEXESHCH1YTYHYN",
+    "primaryMeaning": "suda bekletilip yumuşamak (çamaşır vb.)"
   },
   {
     "id": "WF-ZECHIIF",
@@ -139114,7 +139058,8 @@
       "corpusFrequency": 0
     },
     "rootForm": "курыпс",
-    "rootId": null
+    "rootId": "R-KURYPS",
+    "primaryMeaning": "dürüst, güvenilir, sözünün eri insan"
   },
   {
     "id": "WF-KUREZHEY",
@@ -139174,7 +139119,8 @@
       "corpusFrequency": 0
     },
     "rootForm": "кушмэзыкъуей",
-    "rootId": null
+    "rootId": "R-KUSHMEZYKUEEY",
+    "primaryMeaning": "Eski Kale (Kuşmezıkey) köyü"
   },
   {
     "id": "WF-KUETENYR",
@@ -139374,25 +139320,6 @@
     "rootIds": [
       "R-KHY1E"
     ]
-  },
-  {
-    "id": "WF-KHESEY",
-    "conceptIds": [
-      "ALMS"
-    ],
-    "morphemeIds": [],
-    "notes": "karisik govde ailesi - batch 21",
-    "_source": "mixed-batch21-2026-safe",
-    "lexemeIds": [
-      "L-KHESEY"
-    ],
-    "productivity": {
-      "lemmaCount": 1,
-      "totalLexemes": 1,
-      "corpusFrequency": 0
-    },
-    "rootForm": "кхъэсей",
-    "rootId": null
   },
   {
     "id": "WF-KEABZERYTX",
@@ -140240,25 +140167,6 @@
     ]
   },
   {
-    "id": "WF-KUEAZHEKEEXUEK",
-    "conceptIds": [
-      "ARM"
-    ],
-    "morphemeIds": [],
-    "notes": "karisik govde ailesi",
-    "_source": "mixed-batch-2026-safe",
-    "lexemeIds": [
-      "L-KUEAZHEKEEXUEK"
-    ],
-    "productivity": {
-      "lemmaCount": 1,
-      "totalLexemes": 1,
-      "corpusFrequency": 0
-    },
-    "rootForm": "къуажэкъехуэкӀ",
-    "rootId": null
-  },
-  {
     "id": "WF-KUEAZHETS",
     "conceptIds": [
       "NAME"
@@ -140297,7 +140205,8 @@
       "corpusFrequency": 0
     },
     "rootForm": "къуампырэ",
-    "rootId": null
+    "rootId": "R-KUEAMPYRE",
+    "primaryMeaning": "köprü"
   },
   {
     "id": "WF-KUEENARU",
@@ -140418,25 +140327,6 @@
     "rootIds": [
       "R-QWEPSHCHHH"
     ]
-  },
-  {
-    "id": "WF-KUERAMBEY",
-    "conceptIds": [
-      "TASTY"
-    ],
-    "morphemeIds": [],
-    "notes": "karisik govde ailesi - batch 23",
-    "_source": "mixed-batch23-2026-safe",
-    "lexemeIds": [
-      "L-KUERAMBEY"
-    ],
-    "productivity": {
-      "lemmaCount": 1,
-      "totalLexemes": 1,
-      "corpusFrequency": 0
-    },
-    "rootForm": "къурамбей",
-    "rootId": null
   },
   {
     "id": "WF-KUERSHKEEPLHEN",
@@ -141666,25 +141556,6 @@
     ]
   },
   {
-    "id": "WF-KEYXETKHYP",
-    "conceptIds": [
-      "PLACE"
-    ],
-    "morphemeIds": [],
-    "notes": "karisik govde ailesi",
-    "_source": "mixed-batch-2026-safe",
-    "lexemeIds": [
-      "L-KEYXETKHYP-E"
-    ],
-    "productivity": {
-      "lemmaCount": 1,
-      "totalLexemes": 1,
-      "corpusFrequency": 0
-    },
-    "rootForm": "къыхэтхъыпӀэ",
-    "rootId": null
-  },
-  {
     "id": "WF-KEYXETXYK",
     "conceptIds": [
       "ACCOUNTING",
@@ -142807,7 +142678,8 @@
       "corpusFrequency": 0
     },
     "rootForm": "къэрэкъэшагъэ",
-    "rootId": null
+    "rootId": "R-KEREKESH",
+    "primaryMeaning": "eğrilik, çarpıklık, büküklük"
   },
   {
     "id": "WF-KEESAGHASHCH",
@@ -143110,25 +142982,6 @@
     "rootIds": [
       "R-SH1E"
     ]
-  },
-  {
-    "id": "WF-KEEYAK",
-    "conceptIds": [
-      "SKY"
-    ],
-    "morphemeIds": [],
-    "notes": "karisik govde ailesi",
-    "_source": "mixed-batch-2026-safe",
-    "lexemeIds": [
-      "L-KEEYAKE"
-    ],
-    "productivity": {
-      "lemmaCount": 1,
-      "totalLexemes": 1,
-      "corpusFrequency": 0
-    },
-    "rootForm": "къэякъ",
-    "rootId": null
   },
   {
     "id": "WF-KEE_UETEZH",
@@ -143476,7 +143329,8 @@
       "corpusFrequency": 0
     },
     "rootForm": "кӀупӀинэ",
-    "rootId": null
+    "rootId": "R-K1UP1INE",
+    "primaryMeaning": "mısır hamurunda haşlanmış yumurta yemeği"
   },
   {
     "id": "WF-K_YRGHYU",
@@ -143648,7 +143502,8 @@
       "corpusFrequency": 0
     },
     "rootForm": "кӀэпэгъу",
-    "rootId": null
+    "rootId": "R-K1EPEGHU",
+    "primaryMeaning": "üç arşın kabzalı tarihi piyade kaması"
   },
   {
     "id": "WF-K_ERYSHCH",
@@ -145176,7 +145031,8 @@
       "corpusFrequency": 0
     },
     "rootForm": "мацыху",
-    "rootId": null
+    "rootId": "R-MATSYXU",
+    "primaryMeaning": "tembel, uyuşuk, beceriksiz kimse"
   },
   {
     "id": "WF-MASHINEGHELAZH",
@@ -187709,6 +187565,26 @@
     "primaryMeaning": "сырть / eğrez balığı (сыртӀ ← Rusça сырть)",
     "lexemeIds": [
       "L-SYRT"
+    ],
+    "memberCount": 1
+  },
+  {
+    "id": "WF-BORROWED-KURABIYE",
+    "rootId": "R-BORROWED-TUR",
+    "rootForm": "",
+    "primaryMeaning": "kurabiye / tatlı yol çöreği (къурамбей ← Türkic/Farsça)",
+    "lexemeIds": [
+      "L-KUERAMBEY"
+    ],
+    "memberCount": 1
+  },
+  {
+    "id": "WF-BORROWED-KAYIK",
+    "rootId": "R-BORROWED-TUR",
+    "rootForm": "",
+    "primaryMeaning": "kayık / deri kaplı sandal (къэякъ ← Türkic kayık)",
+    "lexemeIds": [
+      "L-KEEYAKE"
     ],
     "memberCount": 1
   }

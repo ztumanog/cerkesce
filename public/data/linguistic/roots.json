@@ -11726,7 +11726,7 @@
       "kabardian": "пӀэ"
     },
     "productivity": {
-      "lemmaCount": 102,
+      "lemmaCount": 103,
       "corpusFrequency": 510,
       "compoundCount": 40,
       "adyFreq": 353,
@@ -11773,6 +11773,7 @@
         "L-BAMP-EGHUE",
         "L-P-EREP-ASHCHEZH",
         "L-P-EREP-ESHCHEZH",
+        "L-KEYXETKHYP-E",
         "L-BAMP-EN",
         "L-ZEGUEDAP",
         "L-P-EIGHESHCH",
@@ -11935,6 +11936,7 @@
       "L-BAMP-EGHUE",
       "L-P-EREP-ASHCHEZH",
       "L-P-EREP-ESHCHEZH",
+      "L-KEYXETKHYP-E",
       "L-BAMP-EN",
       "L-ZEGUEDAP",
       "L-P-EIGHESHCH",
@@ -26507,6 +26509,7 @@
         "L-ZHERY1UETEZH",
         "L-ZHEREGHU",
         "L-ZHEPEPS",
+        "L-ZHAK-EPENEPS",
         "L-ZHEXUAGHE",
         "L-ZHESER",
         "L-ZHEBGHU",
@@ -26574,6 +26577,7 @@
       "L-ZHERY1UETEZH",
       "L-ZHEREGHU",
       "L-ZHEPEPS",
+      "L-ZHAK-EPENEPS",
       "L-ZHEXUAGHE",
       "L-ZHESER",
       "L-ZHEBGHU",
@@ -26621,7 +26625,7 @@
       "L-BRATOV-BIRD-040"
     ],
     "productivity": {
-      "lemmaCount": 49,
+      "lemmaCount": 50,
       "corpusFrequency": 0
     }
   },
@@ -59949,12 +59953,13 @@
       "L-KBD-00363",
       "L-KBD-00364",
       "L-KBD-00370",
-      "L-BEIZH"
+      "L-BEIZH",
+      "L-ZYGHEBEIN"
     ],
     "productivity": {
       "lexemeCount": 5,
       "conceptCount": 3,
-      "lemmaCount": 5,
+      "lemmaCount": 6,
       "corpusFrequency": 41
     },
     "_source": "lexemes-sync-2026",
@@ -59965,7 +59970,8 @@
         "L-KBD-00363",
         "L-KBD-00364",
         "L-KBD-00370",
-        "L-BEIZH"
+        "L-BEIZH",
+        "L-ZYGHEBEIN"
       ]
     }
   },
@@ -95789,6 +95795,7 @@
       "L-FADZHYKHE",
       "L-KHASHCHK-E",
       "L-KHEDEK",
+      "L-KHESEY",
       "L-WIKT-KBD-29794",
       "L-WIKT-KBD-30446",
       "L-WIKT-KBD-30449",
@@ -95798,7 +95805,7 @@
     "productivity": {
       "lexemeCount": 15,
       "conceptCount": 11,
-      "lemmaCount": 15,
+      "lemmaCount": 16,
       "corpusFrequency": 41
     },
     "_source": "lexemes-sync-2026",
@@ -95815,6 +95822,7 @@
         "L-FADZHYKHE",
         "L-KHASHCHK-E",
         "L-KHEDEK",
+        "L-KHESEY",
         "L-WIKT-KBD-29794",
         "L-WIKT-KBD-30446",
         "L-WIKT-KBD-30449",
@@ -99822,6 +99830,7 @@
       "L-BZEGURAFE",
       "L-KEYGUEBZYK-YN",
       "L-NESHCH-YBZE",
+      "L-BZAGUALHE",
       "L-IBZYK-YN",
       "L-AUTO-00685",
       "L-AUTO-00762",
@@ -99836,7 +99845,7 @@
     "productivity": {
       "lexemeCount": 38,
       "conceptCount": 29,
-      "lemmaCount": 38,
+      "lemmaCount": 39,
       "corpusFrequency": 53
     },
     "_source": "lexemes-sync-2026",
@@ -99871,6 +99880,7 @@
         "L-BZEGURAFE",
         "L-KEYGUEBZYK-YN",
         "L-NESHCH-YBZE",
+        "L-BZAGUALHE",
         "L-IBZYK-YN",
         "L-AUTO-00685",
         "L-AUTO-00762",
@@ -137296,6 +137306,7 @@
       "L-KBD-02585",
       "L-KBD-02586",
       "L-KBD-02588",
+      "L-KUEAZHEKEEXUEK",
       "L-KUEAZHEGUU",
       "L-WIKT-KBD-29798",
       "L-WIKT-KBD-30455",
@@ -137308,7 +137319,7 @@
     "productivity": {
       "lexemeCount": 17,
       "conceptCount": 9,
-      "lemmaCount": 17,
+      "lemmaCount": 18,
       "corpusFrequency": 207
     },
     "_source": "lexemes-sync-2026",
@@ -137324,6 +137335,7 @@
         "L-KBD-02585",
         "L-KBD-02586",
         "L-KBD-02588",
+        "L-KUEAZHEKEEXUEK",
         "L-KUEAZHEGUU",
         "L-WIKT-KBD-29798",
         "L-WIKT-KBD-30455",
@@ -184841,13 +184853,15 @@
     "source": "faz2_adim76_grup9_10-2026",
     "wordFamily": null,
     "lexemeIds": [
+      "L-KEEYAKE",
+      "L-KUERAMBEY",
       "L-KEYMYZ",
       "L-WIKI-00003",
       "L-WIKT-KBD-31016",
       "L-PASTYRMA"
     ],
     "productivity": {
-      "lemmaCount": 4,
+      "lemmaCount": 6,
       "corpusFrequency": 0
     }
   },
@@ -192831,6 +192845,384 @@
       "primaryMeaning": "Eski Lesken (Anzorey) köyü",
       "lexemeIds": [
         "L-ANDZOREY"
+      ]
+    }
+  },
+  {
+    "id": "R-BRAMBYXU",
+    "form": "брамбыху",
+    "primaryMeaning": "ince ipek tül, muslin",
+    "ipa": "/brambǝxw/",
+    "lexemeIds": [
+      "L-BRAMBYXU"
+    ],
+    "source": "curation-paket2d",
+    "wordFamily": {
+      "id": "WF-BRAMBYXU",
+      "rootForm": "брамбыху",
+      "primaryMeaning": "ince ipek tül, muslin",
+      "lexemeIds": [
+        "L-BRAMBYXU"
+      ]
+    }
+  },
+  {
+    "id": "R-DAMYGHEPSHCH",
+    "form": "дамыгъэпщ",
+    "primaryMeaning": "soy veya aile baş damgası, ana arma",
+    "ipa": "/damǝʁɐpɕ/",
+    "lexemeIds": [
+      "L-DAMYGHEPSHCH"
+    ],
+    "source": "curation-paket2d",
+    "wordFamily": {
+      "id": "WF-DAMYGHEPSHCH",
+      "rootForm": "дамыгъэпщ",
+      "primaryMeaning": "soy veya aile baş damgası, ana arma",
+      "lexemeIds": [
+        "L-DAMYGHEPSHCH"
+      ]
+    }
+  },
+  {
+    "id": "R-DANALHE",
+    "form": "даналъэ",
+    "primaryMeaning": "başlangıç çizgisi (koşu veya yarışta)",
+    "ipa": "/danaɬɐ/",
+    "lexemeIds": [
+      "L-DANALHE"
+    ],
+    "source": "curation-paket2d",
+    "wordFamily": {
+      "id": "WF-DANALH",
+      "rootForm": "даналъэ",
+      "primaryMeaning": "başlangıç çizgisi (koşu veya yarışta)",
+      "lexemeIds": [
+        "L-DANALHE"
+      ]
+    }
+  },
+  {
+    "id": "R-DZHETER",
+    "form": "джэтэр",
+    "primaryMeaning": "çelik çomak oyunu ve vuruş mesafesi ölçme yöntemi",
+    "ipa": "/dʒɐtɐr/",
+    "lexemeIds": [
+      "L-DZHETER"
+    ],
+    "source": "curation-paket2d",
+    "wordFamily": {
+      "id": "WF-DZHETER",
+      "rootForm": "джэтэр",
+      "primaryMeaning": "çelik çomak oyunu ve vuruş mesafesi ölçme yöntemi",
+      "lexemeIds": [
+        "L-DZHETER"
+      ]
+    }
+  },
+  {
+    "id": "R-DZAXUE",
+    "form": "дзахуэ",
+    "primaryMeaning": "değirmen taşı dişlendikten sonra çıkan ilk kaba un",
+    "ipa": "/dzaxwɐ/",
+    "lexemeIds": [
+      "L-DZAXUE"
+    ],
+    "source": "curation-paket2d",
+    "wordFamily": {
+      "id": "WF-DZAXU",
+      "rootForm": "дзахуэ",
+      "primaryMeaning": "değirmen taşı dişlendikten sonra çıkan ilk kaba un",
+      "lexemeIds": [
+        "L-DZAXUE"
+      ]
+    }
+  },
+  {
+    "id": "R-DZU",
+    "form": "дзу",
+    "primaryMeaning": "deri çuval, torba",
+    "ipa": "/dzʷ/",
+    "lexemeIds": [
+      "L-DZU"
+    ],
+    "source": "curation-paket2d",
+    "wordFamily": {
+      "id": "WF-DZU",
+      "rootForm": "дзу",
+      "primaryMeaning": "deri çuval, torba",
+      "lexemeIds": [
+        "L-DZU"
+      ]
+    }
+  },
+  {
+    "id": "R-DZYRKH",
+    "form": "дзырхъ",
+    "primaryMeaning": "çinko",
+    "ipa": "/dzǝrχ/",
+    "lexemeIds": [
+      "L-DZYRKH"
+    ],
+    "source": "curation-paket2d",
+    "wordFamily": {
+      "id": "WF-DZYRKH",
+      "rootForm": "дзырхъ",
+      "primaryMeaning": "çinko",
+      "lexemeIds": [
+        "L-DZYRKH"
+      ]
+    }
+  },
+  {
+    "id": "R-EMSYKU",
+    "form": "емсыку",
+    "primaryMeaning": "yaklaşılmaz harlı büyük ateş",
+    "ipa": "/emsǝkʷ/",
+    "lexemeIds": [
+      "L-EMSYKU"
+    ],
+    "source": "curation-paket2d",
+    "wordFamily": {
+      "id": "WF-EMSYKU",
+      "rootForm": "емсыку",
+      "primaryMeaning": "yaklaşılmaz harlı büyük ateş",
+      "lexemeIds": [
+        "L-EMSYKU"
+      ]
+    }
+  },
+  {
+    "id": "R-ZEF1ESHYN",
+    "form": "зэфӀэшын",
+    "primaryMeaning": "uzatmak, germek, çekip uzatmak",
+    "ipa": "/zɐfʼɐʃǝn/",
+    "lexemeIds": [
+      "L-ZEF-ESHYN"
+    ],
+    "source": "curation-paket2d",
+    "wordFamily": {
+      "id": "WF-ZEF_ESHYN",
+      "rootForm": "зэфӀэшын",
+      "primaryMeaning": "uzatmak, germek, çekip uzatmak",
+      "lexemeIds": [
+        "L-ZEF-ESHYN"
+      ]
+    }
+  },
+  {
+    "id": "R-ZEKHUN1USHCHE",
+    "form": "зэхъун-зэӀущэ",
+    "primaryMeaning": "orta halli, herkes gibi gösterişsiz yaşamak",
+    "ipa": "/zɐχʷn-zɐʔʷɕɐ/",
+    "lexemeIds": [
+      "L-ZEKHUN-ZE-USHCHE"
+    ],
+    "source": "curation-paket2d",
+    "wordFamily": {
+      "id": "WF-ZEKHUN_ZE_USHCH",
+      "rootForm": "зэхъун-зэӀущэ",
+      "primaryMeaning": "orta halli, herkes gibi gösterişsiz yaşamak",
+      "lexemeIds": [
+        "L-ZEKHUN-ZE-USHCHE"
+      ]
+    }
+  },
+  {
+    "id": "R-ZEXEGHEZHA",
+    "form": "зэхэгъэжьа",
+    "primaryMeaning": "birlikte kızartılmış; eritilmiş, alaşım",
+    "ipa": "/zɐxɐʁɐʑa/",
+    "lexemeIds": [
+      "L-ZEXEGHEZHA"
+    ],
+    "source": "curation-paket2d",
+    "wordFamily": {
+      "id": "WF-ZEXEGHEZH",
+      "rootForm": "зэхэгъэжьа",
+      "primaryMeaning": "birlikte kızartılmış; eritilmiş, alaşım",
+      "lexemeIds": [
+        "L-ZEXEGHEZHA"
+      ]
+    }
+  },
+  {
+    "id": "R-ZEXESHCH1YTYHYN",
+    "form": "зэхэщӀытыхьын",
+    "primaryMeaning": "suda bekletilip yumuşamak (çamaşır vb.)",
+    "ipa": "/zɐxɐɕʼǝtǝħǝn/",
+    "lexemeIds": [
+      "L-ZEXESHCH-YTYHYN"
+    ],
+    "source": "curation-paket2d",
+    "wordFamily": {
+      "id": "WF-ZEXESHCH_YTYHYN",
+      "rootForm": "зэхэщӀытыхьын",
+      "primaryMeaning": "suda bekletilip yumuşamak (çamaşır vb.)",
+      "lexemeIds": [
+        "L-ZEXESHCH-YTYHYN"
+      ]
+    }
+  },
+  {
+    "id": "R-KURYPS",
+    "form": "курыпс",
+    "primaryMeaning": "dürüst, güvenilir, sözünün eri insan",
+    "ipa": "/kʷrǝps/",
+    "lexemeIds": [
+      "L-KURYPS"
+    ],
+    "source": "curation-paket2d",
+    "wordFamily": {
+      "id": "WF-KURYPS",
+      "rootForm": "курыпс",
+      "primaryMeaning": "dürüst, güvenilir, sözünün eri insan",
+      "lexemeIds": [
+        "L-KURYPS"
+      ]
+    }
+  },
+  {
+    "id": "R-KUEAMPYRE",
+    "form": "къуампырэ",
+    "primaryMeaning": "köprü",
+    "ipa": "/qʷampǝrɐ/",
+    "lexemeIds": [
+      "L-KUEAMPYRE"
+    ],
+    "source": "curation-paket2d",
+    "wordFamily": {
+      "id": "WF-KUEAMPYR",
+      "rootForm": "къуампырэ",
+      "primaryMeaning": "köprü",
+      "lexemeIds": [
+        "L-KUEAMPYRE"
+      ]
+    }
+  },
+  {
+    "id": "R-KEREKESH",
+    "form": "къэрэкъэшагъэ",
+    "primaryMeaning": "eğrilik, çarpıklık, büküklük",
+    "ipa": "/qɐrɐqɐʃaʁɐ/",
+    "lexemeIds": [
+      "L-KEEREKEESHAGHE"
+    ],
+    "source": "curation-paket2d",
+    "wordFamily": {
+      "id": "WF-KEEREKEESH",
+      "rootForm": "къэрэкъэшагъэ",
+      "primaryMeaning": "eğrilik, çarpıklık, büküklük",
+      "lexemeIds": [
+        "L-KEEREKEESHAGHE"
+      ]
+    }
+  },
+  {
+    "id": "R-K1UP1INE",
+    "form": "кӀупӀинэ",
+    "primaryMeaning": "mısır hamurunda haşlanmış yumurta yemeği",
+    "ipa": "/kʷʼpʼinɐ/",
+    "lexemeIds": [
+      "L-K-UP-INE"
+    ],
+    "source": "curation-paket2d",
+    "wordFamily": {
+      "id": "WF-K_UP_I",
+      "rootForm": "кӀупӀинэ",
+      "primaryMeaning": "mısır hamurunda haşlanmış yumurta yemeği",
+      "lexemeIds": [
+        "L-K-UP-INE"
+      ]
+    }
+  },
+  {
+    "id": "R-K1EPEGHU",
+    "form": "кӀэпэгъу",
+    "primaryMeaning": "üç arşın kabzalı tarihi piyade kaması",
+    "ipa": "/kʼɐpɐʁʷ/",
+    "lexemeIds": [
+      "L-K-EPEGHU"
+    ],
+    "source": "curation-paket2d",
+    "wordFamily": {
+      "id": "WF-K_EPEGHU",
+      "rootForm": "кӀэпэгъу",
+      "primaryMeaning": "üç arşın kabzalı tarihi piyade kaması",
+      "lexemeIds": [
+        "L-K-EPEGHU"
+      ]
+    }
+  },
+  {
+    "id": "R-MATSYXU",
+    "form": "мацыху",
+    "primaryMeaning": "tembel, uyuşuk, beceriksiz kimse",
+    "ipa": "/matsǝxw/",
+    "lexemeIds": [
+      "L-MATSYXU"
+    ],
+    "source": "curation-paket2d",
+    "wordFamily": {
+      "id": "WF-MATSYXU",
+      "rootForm": "мацыху",
+      "primaryMeaning": "tembel, uyuşuk, beceriksiz kimse",
+      "lexemeIds": [
+        "L-MATSYXU"
+      ]
+    }
+  },
+  {
+    "id": "R-BOLHTEY",
+    "form": "болътей",
+    "primaryMeaning": "Terek Nehri",
+    "ipa": "/boɬtej/",
+    "lexemeIds": [
+      "L-BOLHTEY"
+    ],
+    "source": "curation-paket2d",
+    "wordFamily": {
+      "id": "WF-BOLHTEY",
+      "rootForm": "болътей",
+      "primaryMeaning": "Terek Nehri",
+      "lexemeIds": [
+        "L-BOLHTEY"
+      ]
+    }
+  },
+  {
+    "id": "R-DOKHUSHYKUEEY",
+    "form": "дохъушыкъуей",
+    "primaryMeaning": "Eski Çerek (Dohuşukey) köyü",
+    "ipa": "/doχʷʃǝqʷej/",
+    "lexemeIds": [
+      "L-DOKHUSHYKUEEY"
+    ],
+    "source": "curation-paket2d",
+    "wordFamily": {
+      "id": "WF-DOKHUSHYKUEEY",
+      "rootForm": "дохъушыкъуей",
+      "primaryMeaning": "Eski Çerek (Dohuşukey) köyü",
+      "lexemeIds": [
+        "L-DOKHUSHYKUEEY"
+      ]
+    }
+  },
+  {
+    "id": "R-KUSHMEZYKUEEY",
+    "form": "кушмэзыкъуей",
+    "primaryMeaning": "Eski Kale (Kuşmezıkey) köyü",
+    "ipa": "/kʷʃmɐzǝqʷej/",
+    "lexemeIds": [
+      "L-KUSHMEZYKUEEY"
+    ],
+    "source": "curation-paket2d",
+    "wordFamily": {
+      "id": "WF-KUSHMEZYKUEEY",
+      "rootForm": "кушмэзыкъуей",
+      "primaryMeaning": "Eski Kale (Kuşmezıkey) köyü",
+      "lexemeIds": [
+        "L-KUSHMEZYKUEEY"
       ]
     }
   }
