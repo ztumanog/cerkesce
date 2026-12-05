@@ -25082,10 +25082,11 @@
     "_source": "roots.json",
     "lexemeIds": [
       "L-SAUGHET",
-      "L-AUTO-01370"
+      "L-AUTO-01370",
+      "L-SAUGETYGE"
     ],
     "productivity": {
-      "totalLexemes": 2,
+      "totalLexemes": 3,
       "corpusFrequency": 34
     },
     "conceptIds": [
@@ -40556,10 +40557,12 @@
     "notes": "Etnonim odunc. журт = Yahudi.",
     "lexemeIds": [
       "L-ZHURT",
+      "L-AUTO-01347",
+      "L-ZHURTYGE",
       "L-ZHURTKHEM"
     ],
     "productivity": {
-      "totalLexemes": 2,
+      "totalLexemes": 4,
       "corpusFrequency": 78
     },
     "rootForm": "zhurt",
@@ -48417,11 +48420,12 @@
     "morphemeIds": [],
     "lexemeIds": [
       "L-BOMBE",
-      "L-VERIFIED-00692"
+      "L-VERIFIED-00692",
+      "L-WIKT-KBD-29648"
     ],
     "notes": "бомба / Къутэныгъэшхуэ къэзышэ, езыр-езыру къэуэж шэ ailesi (бомб).",
     "productivity": {
-      "totalLexemes": 2,
+      "totalLexemes": 3,
       "corpusFrequency": 20
     },
     "_source": "lexemes-sync-2026",
@@ -56584,11 +56588,12 @@
     ],
     "morphemeIds": [],
     "lexemeIds": [
-      "L-VERIFIED-02209"
+      "L-VERIFIED-02209",
+      "L-AUTO-01287"
     ],
     "notes": "allerji̇ ailesi (ллергие).",
     "productivity": {
-      "totalLexemes": 1,
+      "totalLexemes": 2,
       "corpusFrequency": 5
     },
     "_source": "lexemes-sync-2026",
@@ -64232,11 +64237,12 @@
     ],
     "morphemeIds": [],
     "lexemeIds": [
-      "L-SEKRETAR"
+      "L-SEKRETAR",
+      "L-SEKRETAR_2"
     ],
     "notes": "sekreter ailesi (секретарь).",
     "productivity": {
-      "totalLexemes": 1,
+      "totalLexemes": 2,
       "corpusFrequency": 0
     },
     "_source": "lexemes-sync-2026",
@@ -69508,11 +69514,13 @@
       "L-BOTANIK-S17-27981",
       "L-BOTANIK-S17-27982",
       "L-BOTANIK-S17-27983",
-      "L-BOTANIK-S17-27986"
+      "L-BOTANIK-S17-27985",
+      "L-BOTANIK-S17-27986",
+      "L-BOTANIK-S17-27988"
     ],
     "notes": "Kayısı ağacı ailesi (абрикос).",
     "productivity": {
-      "totalLexemes": 6,
+      "totalLexemes": 8,
       "corpusFrequency": 0
     },
     "_source": "lexemes-sync-2026",
@@ -74235,12 +74243,13 @@
     "morphemeIds": [],
     "lexemeIds": [
       "L-KULTURE",
-      "L-KULTURNE"
+      "L-KULTURNE",
+      "L-WIKT-KBD-30441"
     ],
     "notes": "AHLAK ailesi (культур).",
     "productivity": {
-      "lemmaCount": 2,
-      "totalLexemes": 2,
+      "lemmaCount": 3,
+      "totalLexemes": 3,
       "corpusFrequency": 0
     },
     "_source": "lexemes-sync-2026",
@@ -77976,11 +77985,12 @@
     ],
     "morphemeIds": [],
     "lexemeIds": [
-      "L-KOLONIALIZM"
+      "L-KOLONIALIZM",
+      "L-KOLONI"
     ],
     "notes": "KOLONIYALIZM ailesi (колониализм).",
     "productivity": {
-      "totalLexemes": 1,
+      "totalLexemes": 2,
       "corpusFrequency": 0
     },
     "_source": "lexemes-sync-2026",
@@ -83643,11 +83653,12 @@
     ],
     "morphemeIds": [],
     "lexemeIds": [
-      "L-GERB"
+      "L-GERB",
+      "L-WIKT-KBD-29673"
     ],
     "notes": "İbik ailesi (герб).",
     "productivity": {
-      "totalLexemes": 1,
+      "totalLexemes": 2,
       "corpusFrequency": 0
     },
     "_source": "lexemes-sync-2026",
@@ -83954,11 +83965,12 @@
     ],
     "morphemeIds": [],
     "lexemeIds": [
-      "L-GRIM"
+      "L-GRIM",
+      "L-WIKT-KBD-29678"
     ],
     "notes": "Ağacın alt kısmı ailesi (грим).",
     "productivity": {
-      "totalLexemes": 1,
+      "totalLexemes": 2,
       "corpusFrequency": 0
     },
     "_source": "lexemes-sync-2026",
@@ -84584,11 +84596,12 @@
     ],
     "morphemeIds": [],
     "lexemeIds": [
-      "L-DIALEKTIKE"
+      "L-DIALEKTIKE",
+      "L-WIKT-KBD-28081"
     ],
     "notes": "DİYALEKTİK ailesi (диалектик).",
     "productivity": {
-      "totalLexemes": 1,
+      "totalLexemes": 2,
       "corpusFrequency": 0
     },
     "_source": "lexemes-sync-2026",
@@ -89487,11 +89500,12 @@
     ],
     "morphemeIds": [],
     "lexemeIds": [
-      "L-MORFOLOGIE"
+      "L-MORFOLOGIE",
+      "L-MORFOLOGI"
     ],
     "notes": "MORFOLOJI ailesi (морфологий).",
     "productivity": {
-      "totalLexemes": 1,
+      "totalLexemes": 2,
       "corpusFrequency": 0
     },
     "_source": "lexemes-sync-2026",
@@ -91213,11 +91227,12 @@
     ],
     "morphemeIds": [],
     "lexemeIds": [
-      "L-REKORD"
+      "L-REKORD",
+      "L-REKOR"
     ],
     "notes": "REKOR ailesi (рекорд).",
     "productivity": {
-      "totalLexemes": 1,
+      "totalLexemes": 2,
       "corpusFrequency": 0
     },
     "_source": "lexemes-sync-2026",
@@ -91343,11 +91358,12 @@
     "morphemeIds": [],
     "lexemeIds": [
       "L-SANTIMETR",
-      "L-SANTIMETRE"
+      "L-SANTIMETRE",
+      "L-SANTIM"
     ],
     "notes": "SANTİMETRE ailesi (сантиметр).",
     "productivity": {
-      "totalLexemes": 2,
+      "totalLexemes": 3,
       "corpusFrequency": 0
     },
     "_source": "lexemes-sync-2026",
@@ -102718,11 +102734,12 @@
     "notes": "alinti govde ailesi - batch 2",
     "_source": "loan-batch2-2026-safe",
     "lexemeIds": [
-      "L-BELORUSSKE"
+      "L-BELORUSSKE",
+      "L-WIKT-KBD-28967"
     ],
     "productivity": {
-      "lemmaCount": 1,
-      "totalLexemes": 1,
+      "lemmaCount": 2,
+      "totalLexemes": 2,
       "corpusFrequency": 0
     },
     "rootForm": "белорусскэ",
@@ -103461,11 +103478,13 @@
     "notes": "alinti govde ailesi - batch 3",
     "_source": "loan-batch3-2026-safe",
     "lexemeIds": [
-      "L-VIDEO"
+      "L-VIDEO",
+      "L-WIKT-KBD-28970",
+      "L-WIKT-KBD-29665"
     ],
     "productivity": {
-      "lemmaCount": 1,
-      "totalLexemes": 1,
+      "lemmaCount": 3,
+      "totalLexemes": 3,
       "corpusFrequency": 0
     },
     "rootForm": "видео",
@@ -104034,11 +104053,12 @@
     "notes": "alinti govde ailesi - batch 3",
     "_source": "loan-batch3-2026-safe",
     "lexemeIds": [
-      "L-GIDROELEKTROSTANTSIE"
+      "L-GIDROELEKTROSTANTSIE",
+      "L-WIKT-KBD-29674"
     ],
     "productivity": {
-      "lemmaCount": 1,
-      "totalLexemes": 1,
+      "lemmaCount": 2,
+      "totalLexemes": 2,
       "corpusFrequency": 0
     },
     "rootForm": "гидроэлектростанцие",
@@ -105543,11 +105563,12 @@
     "notes": "alinti govde ailesi - batch 4",
     "_source": "loan-batch4-2026-safe",
     "lexemeIds": [
-      "L-EVRO"
+      "L-EVRO",
+      "L-WIKT-KBD-28087"
     ],
     "productivity": {
-      "lemmaCount": 1,
-      "totalLexemes": 1,
+      "lemmaCount": 2,
+      "totalLexemes": 2,
       "corpusFrequency": 0
     },
     "rootForm": "евро",
@@ -107018,11 +107039,12 @@
     "notes": "alinti govde ailesi - batch 5",
     "_source": "loan-batch5-2026-safe",
     "lexemeIds": [
-      "L-KAZNACHEYSTVO"
+      "L-KAZNACHEYSTVO",
+      "L-WIKT-KBD-29782"
     ],
     "productivity": {
-      "lemmaCount": 1,
-      "totalLexemes": 1,
+      "lemmaCount": 2,
+      "totalLexemes": 2,
       "corpusFrequency": 0
     },
     "rootForm": "казначейство",
@@ -110168,11 +110190,12 @@
     "notes": "alinti govde ailesi - batch 9",
     "_source": "loan-batch9-2026-safe",
     "lexemeIds": [
-      "L-MASKIROVKE"
+      "L-MASKIROVKE",
+      "L-MASK"
     ],
     "productivity": {
-      "lemmaCount": 1,
-      "totalLexemes": 1,
+      "lemmaCount": 2,
+      "totalLexemes": 2,
       "corpusFrequency": 0
     },
     "rootForm": "маскировкэ",
@@ -110497,11 +110520,12 @@
     "_source": "loan-batch9-2026-safe",
     "lexemeIds": [
       "L-METOD",
-      "L-METODIST"
+      "L-METODIST",
+      "L-WIKT-KBD-28390"
     ],
     "productivity": {
-      "lemmaCount": 2,
-      "totalLexemes": 2,
+      "lemmaCount": 3,
+      "totalLexemes": 3,
       "corpusFrequency": 0
     },
     "rootForm": "метод",
@@ -110787,11 +110811,12 @@
     "notes": "alinti govde ailesi - batch 10",
     "_source": "loan-batch10-2026-safe",
     "lexemeIds": [
-      "L-MOZAIKE"
+      "L-MOZAIKE",
+      "L-MOZAIK"
     ],
     "productivity": {
-      "lemmaCount": 1,
-      "totalLexemes": 1,
+      "lemmaCount": 2,
+      "totalLexemes": 2,
       "corpusFrequency": 0
     },
     "rootForm": "мозаикэ",
@@ -115094,11 +115119,12 @@
     "notes": "alinti govde ailesi - batch 14",
     "_source": "loan-batch14-2026-safe",
     "lexemeIds": [
-      "L-SABOTAZHNIK"
+      "L-SABOTAZHNIK",
+      "L-SABOTAZH"
     ],
     "productivity": {
-      "lemmaCount": 1,
-      "totalLexemes": 1,
+      "lemmaCount": 2,
+      "totalLexemes": 2,
       "corpusFrequency": 0
     },
     "rootForm": "саботажник",
@@ -117002,11 +117028,12 @@
     "notes": "alinti govde ailesi - batch 17",
     "_source": "loan-batch17-2026-safe",
     "lexemeIds": [
-      "L-TOSTER"
+      "L-TOSTER",
+      "L-TOST"
     ],
     "productivity": {
-      "lemmaCount": 1,
-      "totalLexemes": 1,
+      "lemmaCount": 2,
+      "totalLexemes": 2,
       "corpusFrequency": 0
     },
     "rootForm": "тостер",
@@ -117232,11 +117259,12 @@
     "_source": "loan-batch17-2026-safe",
     "lexemeIds": [
       "L-TROPICHESKE",
-      "L-TROPIK"
+      "L-TROPIK",
+      "L-TROPIKAL"
     ],
     "productivity": {
-      "lemmaCount": 2,
-      "totalLexemes": 2,
+      "lemmaCount": 3,
+      "totalLexemes": 3,
       "corpusFrequency": 0
     },
     "rootForm": "тропик",
@@ -129921,11 +129949,12 @@
     "notes": "karisik govde ailesi",
     "_source": "mixed-batch-2026-safe",
     "lexemeIds": [
-      "L-ZACHYOTNE"
+      "L-ZACHYOTNE",
+      "L-WIKT-KBD-29056"
     ],
     "productivity": {
-      "lemmaCount": 1,
-      "totalLexemes": 1,
+      "lemmaCount": 2,
+      "totalLexemes": 2,
       "corpusFrequency": 0
     },
     "rootForm": "зачётнэ",
@@ -143908,11 +143937,12 @@
     "notes": "karisik govde ailesi - batch 27",
     "_source": "mixed-batch27-2026-safe",
     "lexemeIds": [
-      "L-LIBERALNE"
+      "L-LIBERALNE",
+      "L-LIBERAL"
     ],
     "productivity": {
-      "lemmaCount": 1,
-      "totalLexemes": 1,
+      "lemmaCount": 2,
+      "totalLexemes": 2,
       "corpusFrequency": 0
     },
     "rootForm": "либеральнэ",
@@ -148025,11 +148055,12 @@
     "notes": "karisik govde ailesi - batch 32",
     "_source": "mixed-batch32-2026-safe",
     "lexemeIds": [
-      "L-ORTODOKSALNE"
+      "L-ORTODOKSALNE",
+      "L-ORTODOKS"
     ],
     "productivity": {
-      "lemmaCount": 1,
-      "totalLexemes": 1,
+      "lemmaCount": 2,
+      "totalLexemes": 2,
       "corpusFrequency": 0
     },
     "rootForm": "ортодоксальнэ",
@@ -169353,10 +169384,11 @@
     "notes": "телеграммэ koku ailesi.",
     "_source": "roots.json",
     "lexemeIds": [
-      "L-VERIFIED-02087"
+      "L-VERIFIED-02087",
+      "L-TELEGRAM"
     ],
     "productivity": {
-      "totalLexemes": 1,
+      "totalLexemes": 2,
       "corpusFrequency": 5
     },
     "rootForm": "телеграммэ",
@@ -171140,6 +171172,7 @@
     "gloss": "",
     "lexemeIds": [
       "L-WIKT-KBD-30321",
+      "L-BEZERKAN",
       "L-KHEKHYGUE-37515"
     ]
   },
@@ -182964,10 +182997,12 @@
     "morphemeIds": [],
     "notes": " = Rusca / uluslararasi alinti (grup kok)",
     "lexemeIds": [
-      "L-TSARETS"
+      "L-TSAR",
+      "L-TSARETS",
+      "L-TSARYGE"
     ],
     "productivity": {
-      "totalLexemes": 1,
+      "totalLexemes": 3,
       "corpusFrequency": 0
     },
     "rootForm": "",
@@ -189195,11 +189230,12 @@
     "notes": "Paket 5 yeni kok ailesi",
     "_source": "curation-paket5",
     "lexemeIds": [
-      "L-KALMYKSHCHEY"
+      "L-KALMYKSHCHEY",
+      "L-TYRGUTKHEM"
     ],
     "productivity": {
-      "lemmaCount": 1,
-      "totalLexemes": 1,
+      "lemmaCount": 2,
+      "totalLexemes": 2,
       "corpusFrequency": 0
     },
     "rootForm": "къалмыкъ",
@@ -189511,5 +189547,107 @@
     "rootForm": "хъэуан",
     "rootId": "R-KHEUAN",
     "primaryMeaning": "KAVUN"
+  },
+  {
+    "id": "WF-LOAN-SHABBAT",
+    "conceptIds": [
+      "SATURDAY"
+    ],
+    "morphemeIds": [],
+    "notes": "Paket 6A yeni odunc aile",
+    "_source": "curation-paket6a",
+    "lexemeIds": [
+      "L-KHEKHYGUE-38078"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "щэбэт",
+    "rootId": "R-LOAN-SHABBAT",
+    "primaryMeaning": "Cumartesi, Şabat (ödünç)"
+  },
+  {
+    "id": "WF-LOAN-HALAK",
+    "conceptIds": [
+      "EXHAUSTED"
+    ],
+    "morphemeIds": [],
+    "notes": "Paket 6A yeni odunc aile (Ar. halak)",
+    "_source": "curation-paket6a",
+    "lexemeIds": [
+      "L-WIKT-KBD-28197",
+      "L-WIKT-KBD-28442",
+      "L-KHELECHYGE"
+    ],
+    "productivity": {
+      "lemmaCount": 3,
+      "totalLexemes": 3,
+      "corpusFrequency": 0
+    },
+    "rootForm": "хьэлэч",
+    "rootId": "R-LOAN-HALAK",
+    "primaryMeaning": "perişan, bitkin (< Ar. halak)"
+  },
+  {
+    "id": "WF-KOROBKA-PEREDACH",
+    "conceptIds": [
+      "TRANSMISSION"
+    ],
+    "morphemeIds": [],
+    "notes": "Paket 6A sahipsiz odunc aile",
+    "_source": "curation-paket6a",
+    "lexemeIds": [
+      "L-AUTO-01416"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "коробкэ передач",
+    "rootId": null,
+    "primaryMeaning": "şanzıman (ödünç)"
+  },
+  {
+    "id": "WF-RIM-PAPA",
+    "conceptIds": [
+      "POPE"
+    ],
+    "morphemeIds": [],
+    "notes": "Paket 6A sahipsiz odunc aile",
+    "_source": "curation-paket6a",
+    "lexemeIds": [
+      "L-AUTO-01548"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "римскэ папэ",
+    "rootId": null,
+    "primaryMeaning": "papa (ödünç)"
+  },
+  {
+    "id": "WF-LOAN-ASTRAKHAN",
+    "conceptIds": [
+      "ASTRAKHAN"
+    ],
+    "morphemeIds": [],
+    "notes": "Paket 6A sahipsiz odunc aile",
+    "_source": "curation-paket6a",
+    "lexemeIds": [
+      "L-ASHCHTYRKHAN"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "ащтырхъан",
+    "rootId": null,
+    "primaryMeaning": "Astrahan"
   }
 ]

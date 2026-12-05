@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-05T19:55:54.385Z",
+  "generatedAt": "2026-12-05T20:02:34.039Z",
   "posDistribution": {
-    "noun": 19197,
+    "noun": 19200,
     "verb": 15972,
     "adj": 3120,
     "num": 120,
@@ -14,13 +14,13 @@
     "prefix": 39,
     "adp": 39,
     "symbol": 32,
-    "phrase": 876
+    "phrase": 875
   },
   "posEmpty": 0,
   "invalidPos": 0,
   "posMismatch": 0,
-  "formDuplicateGroups": 14,
-  "formDuplicateRecords": 29,
+  "formDuplicateGroups": 18,
+  "formDuplicateRecords": 37,
   "duplicateGroups": [
     {
       "form": "тырку",
@@ -42,6 +42,34 @@
       "ids": [
         "L-GU",
         "L-GU-LETTER"
+      ]
+    },
+    {
+      "form": "хьэ",
+      "ids": [
+        "L-KHHE",
+        "L-KHHE-2"
+      ]
+    },
+    {
+      "form": "щыгъуэ",
+      "ids": [
+        "L-SHCHYGHUE",
+        "L-SHCHYGHUE-2"
+      ]
+    },
+    {
+      "form": "къару",
+      "ids": [
+        "L-KEARU",
+        "L-KEARU-2"
+      ]
+    },
+    {
+      "form": "бэ",
+      "ids": [
+        "L-BE-2",
+        "L-BE-3"
       ]
     },
     {

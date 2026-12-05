@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-05T19:55:54.384Z",
+  "generatedAt": "2026-12-05T20:02:34.038Z",
   "emptyConceptIds": 0,
-  "legacyConceptIdRecords": 42,
-  "legacyConceptIdValues": 101,
+  "legacyConceptIdRecords": 46,
+  "legacyConceptIdValues": 105,
   "conceptIdMismatch": 0,
   "conceptFieldMismatch": 612,
   "wfDanglingConceptRefs": 327,
@@ -360,6 +360,34 @@
       "conceptId": "DECAY",
       "conceptIds": [
         "DECAY"
+      ]
+    },
+    {
+      "id": "L-KHHE-2",
+      "conceptId": "BARLEY",
+      "conceptIds": [
+        "BARLEY"
+      ]
+    },
+    {
+      "id": "L-SHCHYGHUE-2",
+      "conceptId": "TIME",
+      "conceptIds": [
+        "TIME"
+      ]
+    },
+    {
+      "id": "L-KEARU-2",
+      "conceptId": "ARMY",
+      "conceptIds": [
+        "ARMY"
+      ]
+    },
+    {
+      "id": "L-BE-3",
+      "conceptId": "MANY",
+      "conceptIds": [
+        "MANY"
       ]
     }
   ],
