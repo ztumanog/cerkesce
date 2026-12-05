@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T23:46:00.518Z",
+  "generatedAt": "2026-12-05T23:55:00.970Z",
   "trCyrillic": 0,
   "trArabic": 0,
   "enCyrillic": 0,
@@ -7,7 +7,7 @@
   "ruLatinWords": 0,
   "trEnglishFull": 5,
   "trEnglishMixed": 0,
-  "trEqualsEn": 93,
+  "trEqualsEn": 94,
   "trEmpty": 0,
   "enEmpty": 0,
   "arEmpty": 7088,
@@ -96,6 +96,10 @@
       {
         "id": "L-VERIFIED-01236",
         "value": "Tibet"
+      },
+      {
+        "id": "L-VERIFIED-01292",
+        "value": "Tokyo"
       },
       {
         "id": "L-VERIFIED-02291",
@@ -252,10 +256,6 @@
       {
         "id": "L-MUTANT",
         "value": "mutant"
-      },
-      {
-        "id": "L-PANDA",
-        "value": "panda"
       }
     ]
   }

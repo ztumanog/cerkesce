@@ -9754,6 +9754,7 @@
         "INFORM",
         "INJUSTICE",
         "INNER_EDGE_OF_FOOT",
+        "INSIDE",
         "INSOLE",
         "INTERESTING",
         "IRKCI",
@@ -9796,7 +9797,6 @@
         "LOOSELY_WOVEN_WATTLE_FENCE",
         "LOW",
         "LOW_SHORT",
-        "MAGPIE",
         "MAKE",
         "MAKE_JUMP_DOWN",
         "MAKE_NOISE",
@@ -21091,6 +21091,7 @@
         "APPROACH",
         "ARRANGE",
         "ARTIRMAK",
+        "ATTRACTION",
         "BASTIRMAK",
         "BEACH",
         "BEND",
@@ -21108,6 +21109,7 @@
         "CATTLE",
         "CEKMEK",
         "CHEST",
+        "CHOOSE",
         "CLEAR",
         "COK_YORMAK",
         "COME",
@@ -21128,6 +21130,7 @@
         "DOOR",
         "DOUGH",
         "DOWN",
+        "DOWNPOUR",
         "DRAG",
         "DRESS",
         "DROP",
@@ -21138,8 +21141,11 @@
         "EDGE",
         "EGILIM",
         "ENCLOSURE",
+        "EXAMINE",
         "EXHALE_SMELL",
+        "EXIT",
         "EXPEL",
+        "FACE_DOWN",
         "FALL",
         "FEED",
         "FINISH",
@@ -21174,10 +21180,13 @@
         "LAUGH",
         "LAUGHTER",
         "LEAD",
+        "LEAD_THROUGH",
         "LOCATION",
         "LOOK",
         "LOW",
+        "LOWER",
         "MANNER",
+        "MISLEAD",
         "MOUTH",
         "MOVE",
         "NUMBER",
@@ -21200,12 +21209,14 @@
         "PROFIT",
         "PUSH_ASIDE",
         "RAGE",
+        "RAIN",
         "RED",
         "REMOVE",
         "RETURN",
         "ROT",
         "RUN",
         "SCATTER",
+        "SCOLD",
         "SEA",
         "SEAS_DENIZLER",
         "SECIM",
@@ -21219,6 +21230,7 @@
         "SIXTY",
         "SIX_YEAR_OLD_CASTRATED",
         "SLACK",
+        "SLOPE",
         "SOME",
         "SOUND",
         "SPARK",
@@ -21230,6 +21242,7 @@
         "SUN",
         "SUSLU",
         "SWALLOW",
+        "SWEAR",
         "TAKE",
         "TAKE_AFTER_SEARCH",
         "TAKE_OFF",
@@ -50348,7 +50361,7 @@
         "L-TENOR"
       ],
       "conceptIds": [
-        "MAGPIE"
+        "WAVE"
       ],
       "morphemeIds": [],
       "productivity": {
@@ -64583,6 +64596,7 @@
         "GLASS",
         "GO",
         "HOUSE",
+        "INSIDE",
         "KALMYK",
         "MANNER",
         "MATCHMAKING",
@@ -79249,7 +79263,7 @@
         "L-TIZ"
       ],
       "conceptIds": [
-        "MAGPIE"
+        "FULL"
       ]
     }
   },
@@ -79307,7 +79321,7 @@
         "L-BYUN"
       ],
       "conceptIds": [
-        "MAGPIE",
+        "ROAR",
         "SHOUT"
       ]
     }
@@ -91516,7 +91530,7 @@
         "L-VERIFIED-00647"
       ],
       "conceptIds": [
-        "MAGPIE"
+        "SLOPE"
       ]
     }
   },
@@ -94014,7 +94028,7 @@
         "L-VERIFIED-01292"
       ],
       "conceptIds": [
-        "MAGPIE"
+        "TOKYO"
       ]
     }
   },
@@ -99087,7 +99101,7 @@
         "L-AKTIVNAGHE"
       ],
       "conceptIds": [
-        "MAGPIE"
+        "ACTIVITY"
       ]
     }
   },
@@ -149683,7 +149697,7 @@
         "L-NYUESHCH"
       ],
       "conceptIds": [
-        "MAGPIE"
+        "SHED"
       ]
     }
   },
@@ -151725,6 +151739,7 @@
       "conceptIds": [
         "CAUSATIVE_FOR",
         "CAUSATIVE_FOR_MAKE_OR_HAVE_WASH",
+        "SMALL",
         "WASH",
         "WASH_IN",
         "WASH_OR_LAUNDER"
@@ -166892,7 +166907,7 @@
         "L-AUTO-00020"
       ],
       "conceptIds": [
-        "BODY_PART",
+        "INTERJECTION",
         "KISS"
       ]
     }
@@ -170398,11 +170413,11 @@
       ],
       "conceptIds": [
         "CAUSTIVE_FOR",
+        "FABRIC",
         "FRONT",
         "HUNT_SB_FOR_STH",
         "JERSEY",
         "MATERIAL",
-        "SEA",
         "TEXTILE",
         "WEAVER"
       ]
@@ -207404,6 +207419,7 @@
       "L-MUZYKANT",
       "L-RASPISANIE",
       "L-PARTIE",
+      "L-REKOMENDATSEXER",
       "L-ANIMATSE",
       "L-EMOTSIONALNE",
       "L-INNOVATSE",
@@ -207423,11 +207439,13 @@
       "L-TEXNICHESKE",
       "L-ILLYUMINATSIE",
       "L-INVENTARIZATSIE",
+      "L-GENXER",
       "L-DEMONSTRATSIE",
       "L-DEMONSTRATSE",
       "L-DISSERTATSIE",
       "L-ZOOLOG",
       "L-KONSPIRATSE",
+      "L-KAVYCHKEXER",
       "L-LITR",
       "L-MEXANIZATSIE",
       "L-MYSHTYKU",
@@ -207436,6 +207454,7 @@
       "L-FOTOGRAF",
       "L-TRAGEDIE",
       "L-FUTBOLTIST",
+      "L-DANNEXER",
       "L-INFORMATSIE",
       "L-INFORMATSE",
       "L-SYRGHUCH",
@@ -207448,6 +207467,7 @@
       "L-AKADEMICHESKE",
       "L-GRECHESKE",
       "L-ANALITICHESKE",
+      "L-ANTIBIOTIKXER",
       "L-ANTISEMITIZM",
       "L-ARGUMENTATSE",
       "L-ASTRONOMICHESKE",
@@ -207455,6 +207475,7 @@
       "L-AUTIZM",
       "L-BIOLOG",
       "L-BIOLOGICHESKE",
+      "L-BREKETXER",
       "L-BUDDIZM",
       "L-BUDDIST",
       "L-VANDALIZM",
@@ -207513,6 +207534,8 @@
       "L-SENSATSE",
       "L-LIBERALNE",
       "L-LOGICHESKE",
+      "L-LOTEREY",
+      "L-LOTOREY",
       "L-NATSIONALNE",
       "L-RASIZM",
       "L-PROFESSIONALNE",
@@ -207535,6 +207558,7 @@
       "L-MUNITSIPALNE-KBD",
       "L-NATSIONALIZM",
       "L-NOMINATSE",
+      "L-NOTEXER",
       "L-INVALIDYGHE",
       "L-SIMVOLICHESKE",
       "L-OPERATSIE",
@@ -207543,6 +207567,7 @@
       "L-ORGANIZM",
       "L-POTENTSIALNE",
       "L-PRAKTICHESKE",
+      "L-PRISYAZHNEXER",
       "L-PROGRAMMIST",
       "L-PROFILAKTICHESKE",
       "L-PSIXICHESKE",
@@ -207561,6 +207586,7 @@
       "L-REKOMENDATSIE",
       "L-ROBOT",
       "L-ROMANTICHESKE",
+      "L-SANKTSEXER",
       "L-SIVOSK-E",
       "L-SISTEMATICHESKE",
       "L-SOTSIALIST",
@@ -207568,6 +207594,7 @@
       "L-STOMATOLOGICHESKE",
       "L-STRATEGICHESKE",
       "L-STUDENCHESKE",
+      "L-SCHYOTXER",
       "L-UNIVERSALNE",
       "L-TAKTICHESKE",
       "L-TEATRALNE",
@@ -207577,17 +207604,21 @@
       "L-TERMALNE",
       "L-TERRORIZM",
       "L-TERRORIST",
+      "L-TEXNOLOGIEXER",
       "L-TEXNOLOGIESHCH-EXER",
       "L-TEXNOLOGICHESKE",
+      "L-TORTILYAXER",
       "L-TRANSPLANTATSE",
       "L-TROPICHESKE",
       "L-ISTORICHESKE",
+      "L-UGLEVODXER",
       "L-FEDERALNE",
       "L-FEDERATSIE",
       "L-FEMINISTICHESKE",
       "L-FENOMENALNE",
       "L-FIZICHESKE",
       "L-FINANSIST",
+      "L-FINANSXER",
       "L-FISKALNE",
       "L-FLORIST",
       "L-XOKKEIST",
@@ -207730,16 +207761,32 @@
       "L-ETIMOLOGICHESKE",
       "L-YUMORIST",
       "L-BURZHUAZNO-DEMOKRATICHESKE",
+      "L-VITSE-PREZIDENT",
+      "L-VOENNO-MORSKOY",
+      "L-KOK-SAGYZ",
       "L-NARODNO-DEMOKRATICHESKE",
       "L-PLASH-PALATKE",
+      "L-POLITSAY-TS-YXUBZ",
+      "L-SEVERO-VOSTOK",
+      "L-SEVERO-ZAPAD",
+      "L-SEVERO-ZAPADNE",
+      "L-SOTSIAL-DEMOKRAT",
+      "L-SOTSIAL-DEMOKRATIE",
       "L-SOTSIAL-DEMOKRATICHESKE",
+      "L-SHTRIX-KOD",
+      "L-YUGO-VOSTOK",
+      "L-YUGO-ZAPAD",
       "L-AUTO-01555",
+      "L-WIKT-KBD-28087",
       "L-WIKT-KBD-28346",
+      "L-WIKT-KBD-28419",
       "L-WIKT-KBD-28461",
       "L-WIKT-KBD-29715",
       "L-WIKT-KBD-29789",
       "L-WIKT-KBD-30064",
       "L-WIKT-KBD-30193",
+      "L-WIKT-KBD-37471",
+      "L-WIKT-KBD-37472",
       "L-DEKAMETR",
       "L-ZHURI",
       "L-ZEPLIN",
@@ -222582,11 +222629,21 @@
       "L-DOMEN",
       "L-SKRINNING",
       "L-CHIP",
+      "L-KOKA-KOLA",
+      "L-VEB-KAMERA",
       "L-VEB-SAYT",
+      "L-VEST-INDIE",
+      "L-DI-VI-DI",
+      "L-YO-YO",
+      "L-PLEY-OFF",
+      "L-XAY-TEK",
+      "L-XIP-XOP",
+      "L-XOT-DOG",
+      "L-AUTO-01275",
       "L-ZHET"
     ],
     "productivity": {
-      "lemmaCount": 47,
+      "lemmaCount": 57,
       "corpusFrequency": 0
     }
   },

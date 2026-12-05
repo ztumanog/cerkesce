@@ -2047,7 +2047,7 @@
       "R-BA"
     ],
     "conceptIds": [
-      "BODY_PART",
+      "INTERJECTION",
       "KISS"
     ],
     "morphemeIds": [],
@@ -3891,7 +3891,7 @@
       "R-BYU"
     ],
     "conceptIds": [
-      "MAGPIE",
+      "ROAR",
       "SHOUT"
     ],
     "morphemeIds": [],
@@ -5063,7 +5063,7 @@
       "R-CHAP"
     ],
     "conceptIds": [
-      "MAGPIE"
+      "SLOPE"
     ],
     "morphemeIds": [],
     "notes": "Otomatik onarıldı (lexemes.json referansı)",
@@ -7348,7 +7348,7 @@
       "R-YEO"
     ],
     "conceptIds": [
-      "MAGPIE"
+      "SAY"
     ],
     "morphemeIds": [],
     "notes": "Otomatik onarıldı (lexemes.json referansı)",
@@ -11484,7 +11484,7 @@
       "R-AY"
     ],
     "conceptIds": [
-      "MAGPIE"
+      "UGLY"
     ],
     "morphemeIds": [],
     "notes": "Otomatik onarıldı (lexemes.json referansı)",
@@ -13855,7 +13855,7 @@
       "R-XIZ"
     ],
     "conceptIds": [
-      "MAGPIE"
+      "FULL"
     ],
     "morphemeIds": [],
     "notes": "Otomatik onarıldı (lexemes.json referansı)",
@@ -14917,6 +14917,7 @@
       "APPROACH",
       "ARRANGE",
       "ARTIRMAK",
+      "ATTRACTION",
       "BASTIRMAK",
       "BEACH",
       "BEND",
@@ -14934,6 +14935,7 @@
       "CATTLE",
       "CEKMEK",
       "CHEST",
+      "CHOOSE",
       "CLEAR",
       "COK_YORMAK",
       "COME",
@@ -14954,6 +14956,7 @@
       "DOOR",
       "DOUGH",
       "DOWN",
+      "DOWNPOUR",
       "DRAG",
       "DRESS",
       "DROP",
@@ -14964,8 +14967,11 @@
       "EDGE",
       "EGILIM",
       "ENCLOSURE",
+      "EXAMINE",
       "EXHALE_SMELL",
+      "EXIT",
       "EXPEL",
+      "FACE_DOWN",
       "FALL",
       "FEED",
       "FINISH",
@@ -15000,10 +15006,13 @@
       "LAUGH",
       "LAUGHTER",
       "LEAD",
+      "LEAD_THROUGH",
       "LOCATION",
       "LOOK",
       "LOW",
+      "LOWER",
       "MANNER",
+      "MISLEAD",
       "MOUTH",
       "MOVE",
       "NUMBER",
@@ -15026,12 +15035,14 @@
       "PROFIT",
       "PUSH_ASIDE",
       "RAGE",
+      "RAIN",
       "RED",
       "REMOVE",
       "RETURN",
       "ROT",
       "RUN",
       "SCATTER",
+      "SCOLD",
       "SEA",
       "SEAS_DENIZLER",
       "SECIM",
@@ -15045,6 +15056,7 @@
       "SIXTY",
       "SIX_YEAR_OLD_CASTRATED",
       "SLACK",
+      "SLOPE",
       "SOME",
       "SOUND",
       "SPARK",
@@ -15056,6 +15068,7 @@
       "SUN",
       "SUSLU",
       "SWALLOW",
+      "SWEAR",
       "TAKE",
       "TAKE_AFTER_SEARCH",
       "TAKE_OFF",
@@ -17872,6 +17885,7 @@
       "INFORM",
       "INJUSTICE",
       "INNER_EDGE_OF_FOOT",
+      "INSIDE",
       "INSOLE",
       "INTERESTING",
       "IRKCI",
@@ -17914,7 +17928,6 @@
       "LOOSELY_WOVEN_WATTLE_FENCE",
       "LOW",
       "LOW_SHORT",
-      "MAGPIE",
       "MAKE",
       "MAKE_JUMP_DOWN",
       "MAKE_NOISE",
@@ -22939,7 +22952,7 @@
       "R-OR"
     ],
     "conceptIds": [
-      "MAGPIE"
+      "WAVE"
     ],
     "morphemeIds": [],
     "notes": "Otomatik onarıldı (lexemes.json referansı)",
@@ -35314,7 +35327,7 @@
       "R-TIZ"
     ],
     "conceptIds": [
-      "MAGPIE"
+      "FULL"
     ],
     "morphemeIds": [],
     "notes": "Otomatik onarıldı (lexemes.json referansı)",
@@ -43860,7 +43873,7 @@
       "corpusFrequency": 0
     },
     "conceptIds": [
-      "MAGPIE"
+      "SHED"
     ],
     "rootForm": "nywesh",
     "rootId": "R-NYWESH"
@@ -44921,7 +44934,7 @@
     "_source": "faz4-gu35-split",
     "rootIds": [],
     "conceptIds": [
-      "MAGPIE"
+      "STUPIDITY"
     ],
     "morphemeIds": [],
     "notes": "пагуа = gurur",
@@ -47389,7 +47402,7 @@
       "corpusFrequency": 10
     },
     "conceptIds": [
-      "MAGPIE"
+      "TOPONYM"
     ],
     "rootForm": "дзэлыкъуэ",
     "rootId": "R-DZEL",
@@ -56078,6 +56091,7 @@
       "GLASS",
       "GO",
       "HOUSE",
+      "INSIDE",
       "KALMYK",
       "MANNER",
       "MATCHMAKING",
@@ -93435,6 +93449,7 @@
     "conceptIds": [
       "CAUSATIVE_FOR",
       "CAUSATIVE_FOR_MAKE_OR_HAVE_WASH",
+      "SMALL",
       "WASH",
       "WASH_IN",
       "WASH_OR_LAUNDER"
@@ -93447,11 +93462,12 @@
       "L-WIKT-KBD-32773",
       "L-WIKT-KBD-34635",
       "L-WIKT-KBD-34636",
-      "L-WIKT-KBD-37392"
+      "L-WIKT-KBD-37392",
+      "L-AUTO-01133"
     ],
     "notes": "yikatmak ailesi (жьыщӀ).",
     "productivity": {
-      "totalLexemes": 7,
+      "totalLexemes": 8,
       "corpusFrequency": 0
     },
     "_source": "lexemes-sync-2026",
@@ -104800,11 +104816,11 @@
     "rootId": "R-SHCHEK",
     "conceptIds": [
       "CAUSTIVE_FOR",
+      "FABRIC",
       "FRONT",
       "HUNT_SB_FOR_STH",
       "JERSEY",
       "MATERIAL",
-      "SEA",
       "TEXTILE",
       "WEAVER"
     ],
@@ -130366,7 +130382,7 @@
   {
     "id": "WF-AKTIV",
     "conceptIds": [
-      "MAGPIE"
+      "ACTIVITY"
     ],
     "morphemeIds": [],
     "notes": "native govde ailesi - batch 1",
@@ -139312,7 +139328,7 @@
   {
     "id": "WF-ZNAT",
     "conceptIds": [
-      "MAGPIE"
+      "NOBILITY"
     ],
     "morphemeIds": [],
     "notes": "karisik govde ailesi - batch 11",
@@ -178547,7 +178563,7 @@
   {
     "id": "WF-TOKIO",
     "conceptIds": [
-      "MAGPIE"
+      "TOKYO"
     ],
     "morphemeIds": [],
     "notes": "токио koku ailesi.",
