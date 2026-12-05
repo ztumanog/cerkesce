@@ -47933,6 +47933,19 @@
     "productivity": {
       "lemmaCount": 6,
       "corpusFrequency": 0
+    },
+    "wordFamily": {
+      "id": "WF-GHWSCHE-DRY",
+      "rootForm": "гъущэ",
+      "primaryMeaning": "kuru (гъущэ)",
+      "lexemeIds": [
+        "L-WIKT-KBD-31022",
+        "L-WIKT-KBD-33455",
+        "L-WIKT-KBD-33456",
+        "L-WIKT-KBD-35345",
+        "L-ABAZE-P6-009",
+        "L-IGUSHCH1YK1A"
+      ]
     }
   },
   {
@@ -49582,7 +49595,16 @@
     "lexemeIds": [
       "L-TKHEMAKHUEK1U",
       "L-TKHEMAKHUEPSHCH1ELERYZHE"
-    ]
+    ],
+    "wordFamily": {
+      "id": "WF-TKHEMAKHUE",
+      "rootForm": "тхьэмахуэ",
+      "primaryMeaning": "hafta, pazar (gün). тхьэ (tanrı) + махуэ (gün) bileşiği.",
+      "lexemeIds": [
+        "L-TKHEMAKHUEK1U",
+        "L-TKHEMAKHUEPSHCH1ELERYZHE"
+      ]
+    }
   },
   {
     "id": "R-TKHESH1",
@@ -51925,7 +51947,16 @@
     "lexemeIds": [
       "L-KBD-04264",
       "L-WIKT-KBD-34630"
-    ]
+    ],
+    "wordFamily": {
+      "id": "WF-TEGHUKHYN",
+      "rootForm": "тегъухьын",
+      "primaryMeaning": "kuruyup kalmak",
+      "lexemeIds": [
+        "L-KBD-04264",
+        "L-WIKT-KBD-34630"
+      ]
+    }
   },
   {
     "id": "R-TEGHUEGHUEN",
@@ -64439,7 +64470,24 @@
       "lemmaCount": 10,
       "corpusFrequency": 0
     },
-    "_source": "lexemes-sync-2026"
+    "_source": "lexemes-sync-2026",
+    "wordFamily": {
+      "id": "WF-GUE-1",
+      "rootForm": "гуэ",
+      "primaryMeaning": "къуэдзэ",
+      "lexemeIds": [
+        "L-KEYGUEZH",
+        "L-WIKT-KBD-28548",
+        "L-WIKT-KBD-30970",
+        "L-WIKT-KBD-30973",
+        "L-WIKT-KBD-30983",
+        "L-WIKT-KBD-30984",
+        "L-WIKT-KBD-30994",
+        "L-WIKT-KBD-36386",
+        "L-ZYGUEK1A",
+        "L-ZYGUEK1E"
+      ]
+    }
   },
   {
     "id": "R-RAM",
@@ -71493,7 +71541,17 @@
       "lemmaCount": 3,
       "corpusFrequency": 15
     },
-    "_source": "lexemes-sync-2026"
+    "_source": "lexemes-sync-2026",
+    "wordFamily": {
+      "id": "WF-EO",
+      "rootForm": "эо",
+      "primaryMeaning": "имасд. воевать",
+      "lexemeIds": [
+        "L-ZEON",
+        "L-VERIFIED-02494",
+        "L-E-2"
+      ]
+    }
   },
   {
     "id": "R-N",
@@ -80342,7 +80400,15 @@
       "lemmaCount": 1,
       "corpusFrequency": 0
     },
-    "_source": "lexemes-sync-2026"
+    "_source": "lexemes-sync-2026",
+    "wordFamily": {
+      "id": "WF-XUEM",
+      "rootForm": "хуэм",
+      "primaryMeaning": "замедлить",
+      "lexemeIds": [
+        "L-WIKT-KBD-28245"
+      ]
+    }
   },
   {
     "id": "R-PLOMB",
@@ -83179,7 +83245,15 @@
       "lemmaCount": 1,
       "corpusFrequency": 0
     },
-    "_source": "lexemes-sync-2026"
+    "_source": "lexemes-sync-2026",
+    "wordFamily": {
+      "id": "WF-YEFA",
+      "rootForm": "ефа",
+      "primaryMeaning": "drunken",
+      "lexemeIds": [
+        "L-EFAP1ETES"
+      ]
+    }
   },
   {
     "id": "R-TARIKH",
@@ -84413,7 +84487,18 @@
       "lemmaCount": 4,
       "corpusFrequency": 5
     },
-    "_source": "lexemes-sync-2026"
+    "_source": "lexemes-sync-2026",
+    "wordFamily": {
+      "id": "WF-DY",
+      "rootForm": "ды",
+      "primaryMeaning": "звукоподр",
+      "lexemeIds": [
+        "L-VERIFIED-01638",
+        "L-DYHEKE",
+        "L-AUTO-00545",
+        "L-WIKT-KBD-31505"
+      ]
+    }
   },
   {
     "id": "R-VULKAN",
@@ -85930,7 +86015,15 @@
       "lemmaCount": 1,
       "corpusFrequency": 0
     },
-    "_source": "lexemes-sync-2026"
+    "_source": "lexemes-sync-2026",
+    "wordFamily": {
+      "id": "WF-YELH",
+      "rootForm": "елъ",
+      "primaryMeaning": "междом",
+      "lexemeIds": [
+        "L-KBDNEW-40881"
+      ]
+    }
   },
   {
     "id": "R-ABAZE",
@@ -96931,7 +97024,15 @@
       "lemmaCount": 1,
       "corpusFrequency": 0
     },
-    "_source": "lexemes-sync-2026"
+    "_source": "lexemes-sync-2026",
+    "wordFamily": {
+      "id": "WF-KHEUAN",
+      "rootForm": "хъэуан",
+      "primaryMeaning": "KAVUN",
+      "lexemeIds": [
+        "L-HAKUNOV-PLANT-059"
+      ]
+    }
   },
   {
     "id": "R-KHUPQHE",
@@ -97770,7 +97871,15 @@
       "lemmaCount": 1,
       "corpusFrequency": 0
     },
-    "_source": "lexemes-sync-2026"
+    "_source": "lexemes-sync-2026",
+    "wordFamily": {
+      "id": "WF-TKHUS",
+      "rootForm": "тхъус",
+      "primaryMeaning": "bicak",
+      "lexemeIds": [
+        "L-WIKT-KBD-32389"
+      ]
+    }
   },
   {
     "id": "R-TYKUEN",
@@ -99048,7 +99157,15 @@
       "lemmaCount": 1,
       "corpusFrequency": 0
     },
-    "_source": "lexemes-sync-2026"
+    "_source": "lexemes-sync-2026",
+    "wordFamily": {
+      "id": "WF-YERYP",
+      "rootForm": "ерыпӀ",
+      "primaryMeaning": "sharp-tongued",
+      "lexemeIds": [
+        "L-WIKT-KBD-29228"
+      ]
+    }
   },
   {
     "id": "R-BYQHSHYQH",
@@ -100474,7 +100591,17 @@
       "lemmaCount": 3,
       "corpusFrequency": 0
     },
-    "_source": "lexemes-sync-2026"
+    "_source": "lexemes-sync-2026",
+    "wordFamily": {
+      "id": "WF-UM",
+      "rootForm": "ум",
+      "primaryMeaning": "TOKMAK",
+      "lexemeIds": [
+        "L-UME",
+        "L-BDZYUME",
+        "L-WIKT-KBD-31230"
+      ]
+    }
   },
   {
     "id": "R-BURSH",
@@ -117846,7 +117973,16 @@
       "lemmaCount": 2,
       "corpusFrequency": 0
     },
-    "_source": "lexemes-sync-2026"
+    "_source": "lexemes-sync-2026",
+    "wordFamily": {
+      "id": "WF-UARD",
+      "rootForm": "уард",
+      "primaryMeaning": "İri",
+      "lexemeIds": [
+        "L-UARDE-ESHCHHEKHU",
+        "L-WIKT-KBD-35214"
+      ]
+    }
   },
   {
     "id": "R-PY",
@@ -124960,7 +125096,15 @@
       "lemmaCount": 1,
       "corpusFrequency": 0
     },
-    "_source": "lexemes-sync-2026"
+    "_source": "lexemes-sync-2026",
+    "wordFamily": {
+      "id": "WF-UASHX",
+      "rootForm": "уашх",
+      "primaryMeaning": "PORSUK",
+      "lexemeIds": [
+        "L-UASHKHER"
+      ]
+    }
   },
   {
     "id": "R-EPIDYEMIY",
@@ -137986,7 +138130,33 @@
       "lemmaCount": 19,
       "corpusFrequency": 111
     },
-    "_source": "lexemes-sync-2026"
+    "_source": "lexemes-sync-2026",
+    "wordFamily": {
+      "id": "WF-NESHCHKHYEY",
+      "rootForm": "нэщхъей",
+      "primaryMeaning": "üzülmek",
+      "lexemeIds": [
+        "L-NESHCHXQEY",
+        "L-KQENESHCHXQEIN",
+        "L-NESHCHKHEYAGHUE",
+        "L-NESHCHKHEYUE",
+        "L-VERIFIED-00076",
+        "L-KBD-03747",
+        "L-ZYGHENESHCHKHEIN",
+        "L-XENESHCHKHEIHYN",
+        "L-NESHCHKHEYAGHUENSHE",
+        "L-XUENESHCHKHEIN",
+        "L-NESHCHKHEY-NESHCHKHEYUE",
+        "L-AUTO-00905",
+        "L-AUTO-00907",
+        "L-WIKT-KBD-29219",
+        "L-WIKT-KBD-29270",
+        "L-WIKT-KBD-33491",
+        "L-WIKT-KBD-34489",
+        "L-WIKT-KBD-35809",
+        "L-NESHCHKHEYAGE"
+      ]
+    }
   },
   {
     "id": "R-QHERUAQH",
@@ -149209,7 +149379,18 @@
       "lemmaCount": 4,
       "corpusFrequency": 10
     },
-    "_source": "lexemes-sync-2026"
+    "_source": "lexemes-sync-2026",
+    "wordFamily": {
+      "id": "WF-XYV",
+      "rootForm": "хыв",
+      "primaryMeaning": "TATARDIKENI",
+      "lexemeIds": [
+        "L-XYV",
+        "L-XYVYBZ",
+        "L-XYVYSHE",
+        "L-KHYVSHCHOT1E"
+      ]
+    }
   },
   {
     "id": "R-CHERDESHCH",
@@ -151113,7 +151294,18 @@
       "lemmaCount": 4,
       "corpusFrequency": 0
     },
-    "_source": "lexemes-sync-2026"
+    "_source": "lexemes-sync-2026",
+    "wordFamily": {
+      "id": "WF-DYQHUEN",
+      "rootForm": "дыкъуэн",
+      "primaryMeaning": "Вяз гладкий, ильм гладкий",
+      "lexemeIds": [
+        "L-AUTO-00544",
+        "L-HAKUNOV-PLANT-020",
+        "L-HAKUNOV-PLANT-132",
+        "L-HAKUNOV-PLANT-198"
+      ]
+    }
   },
   {
     "id": "R-DYMSYM",
@@ -152128,7 +152320,17 @@
       "lemmaCount": 3,
       "corpusFrequency": 0
     },
-    "_source": "lexemes-sync-2026"
+    "_source": "lexemes-sync-2026",
+    "wordFamily": {
+      "id": "WF-QHUSHCHHEMYSHX",
+      "rootForm": "къущхьэмышх",
+      "primaryMeaning": "Мушмула германская",
+      "lexemeIds": [
+        "L-AUTO-00770",
+        "L-WIKT-KBD-28991",
+        "L-KUSHCHKHEMYSHCHKHE"
+      ]
+    }
   },
   {
     "id": "R-QHUYAN",
@@ -154537,7 +154739,16 @@
       "lemmaCount": 2,
       "corpusFrequency": 0
     },
-    "_source": "lexemes-sync-2026"
+    "_source": "lexemes-sync-2026",
+    "wordFamily": {
+      "id": "WF-SHCHEBE",
+      "rootForm": "щэбэ",
+      "primaryMeaning": "daha yumuşak olmak; birine karşı yumuşak olmak",
+      "lexemeIds": [
+        "L-ESHCHEBEK-YN",
+        "L-WIKT-KBD-31139"
+      ]
+    }
   },
   {
     "id": "R-HELE",
@@ -158152,7 +158363,15 @@
     "notes": "legacyRootForms havuzundan otomatik terfi (11 kelime kaydı).",
     "lexemeIds": [
       "L-WIKT-KBD-29681"
-    ]
+    ],
+    "wordFamily": {
+      "id": "WF-GUBGU",
+      "rootForm": "губгъу",
+      "primaryMeaning": "губгъу (legacy kök havuzundan terfi)",
+      "lexemeIds": [
+        "L-WIKT-KBD-29681"
+      ]
+    }
   },
   {
     "id": "R-PXER",
@@ -158418,7 +158637,16 @@
     "lexemeIds": [
       "L-KBD-00892",
       "L-DZHATE1EPSHCHE"
-    ]
+    ],
+    "wordFamily": {
+      "id": "WF-DZHAT",
+      "rootForm": "джат",
+      "primaryMeaning": "джат (legacy kök havuzundan terfi)",
+      "lexemeIds": [
+        "L-KBD-00892",
+        "L-DZHATE1EPSHCHE"
+      ]
+    }
   },
   {
     "id": "R-K1IY",
@@ -158459,7 +158687,35 @@
       "L-KBDNEW-40940",
       "L-APAZHEV-P4-029",
       "L-APAZHEV-G14-07"
-    ]
+    ],
+    "wordFamily": {
+      "id": "WF-K1IY",
+      "rootForm": "кӀий",
+      "primaryMeaning": "кӀий (legacy kök havuzundan terfi)",
+      "lexemeIds": [
+        "L-KBD-01865",
+        "L-WIKT-KBD-28125",
+        "L-WIKT-KBD-28557",
+        "L-WIKT-KBD-28588",
+        "L-WIKT-KBD-28591",
+        "L-WIKT-KBD-28607",
+        "L-WIKT-KBD-28698",
+        "L-WIKT-KBD-28707",
+        "L-WIKT-KBD-28839",
+        "L-WIKT-KBD-28860",
+        "L-WIKT-KBD-28888",
+        "L-WIKT-KBD-31042",
+        "L-WIKT-KBD-31653",
+        "L-WIKT-KBD-31664",
+        "L-WIKT-KBD-32386",
+        "L-WIKT-KBD-32682",
+        "L-WIKT-KBD-33608",
+        "L-WIKT-KBD-35504",
+        "L-KBDNEW-40940",
+        "L-APAZHEV-P4-029",
+        "L-APAZHEV-G14-07"
+      ]
+    }
   },
   {
     "id": "R-SHYGU",
@@ -158785,7 +159041,15 @@
     "notes": "legacyRootForms havuzundan otomatik terfi (9 kelime kaydı).",
     "lexemeIds": [
       "L-SHCHKHUANT1ERYKHUFE"
-    ]
+    ],
+    "wordFamily": {
+      "id": "WF-SHCHXUANT1",
+      "rootForm": "щхъуантӀ",
+      "primaryMeaning": "щхъуантӀ (legacy kök havuzundan terfi)",
+      "lexemeIds": [
+        "L-SHCHKHUANT1ERYKHUFE"
+      ]
+    }
   },
   {
     "id": "R-P1ASHCH1",
@@ -159127,7 +159391,18 @@
       "L-ELEKTROHEKU",
       "L-WIKT-KBD-28435",
       "L-KHEKUPESH"
-    ]
+    ],
+    "wordFamily": {
+      "id": "WF-XEKU",
+      "rootForm": "хьэку",
+      "primaryMeaning": "хьэку (legacy kök havuzundan terfi)",
+      "lexemeIds": [
+        "L-KBD-04876",
+        "L-ELEKTROHEKU",
+        "L-WIKT-KBD-28435",
+        "L-KHEKUPESH"
+      ]
+    }
   },
   {
     "id": "R-GUEMYL",
@@ -159694,7 +159969,16 @@
     "lexemeIds": [
       "L-P-ASHCHEAGHE",
       "L-L1YP1ASHCHE"
-    ]
+    ],
+    "wordFamily": {
+      "id": "WF-P1ASHCH",
+      "rootForm": "пӀащ",
+      "primaryMeaning": "пӀащ (legacy kök havuzundan terfi)",
+      "lexemeIds": [
+        "L-P-ASHCHEAGHE",
+        "L-L1YP1ASHCHE"
+      ]
+    }
   },
   {
     "id": "R-GURYM",
@@ -159775,7 +160059,16 @@
     "lexemeIds": [
       "L-WIKT-KBD-29506",
       "L-PSHCHEDDZHYZHYF1"
-    ]
+    ],
+    "wordFamily": {
+      "id": "WF-PSHCHEDDZHYZH",
+      "rootForm": "пщэдджыжь",
+      "primaryMeaning": "пщэдджыжь (legacy kök havuzundan terfi)",
+      "lexemeIds": [
+        "L-WIKT-KBD-29506",
+        "L-PSHCHEDDZHYZHYF1"
+      ]
+    }
   },
   {
     "id": "R-PSHCHYX",
@@ -160063,7 +160356,15 @@
     "notes": "legacyRootForms havuzundan otomatik terfi (5 kelime kaydı).",
     "lexemeIds": [
       "L-LEGUPEZH"
-    ]
+    ],
+    "wordFamily": {
+      "id": "WF-LEGUP",
+      "rootForm": "лэгъуп",
+      "primaryMeaning": "лэгъуп (legacy kök havuzundan terfi)",
+      "lexemeIds": [
+        "L-LEGUPEZH"
+      ]
+    }
   },
   {
     "id": "R-BGUNZH",
@@ -161239,7 +161540,17 @@
       "L-HILAGHE",
       "L-WIKT-KBD-28362",
       "L-WIKT-KBD-28432"
-    ]
+    ],
+    "wordFamily": {
+      "id": "WF-HHIL",
+      "rootForm": "хьил",
+      "primaryMeaning": "hileli",
+      "lexemeIds": [
+        "L-HILAGHE",
+        "L-WIKT-KBD-28362",
+        "L-WIKT-KBD-28432"
+      ]
+    }
   },
   {
     "id": "R-NEMEZ",
@@ -161266,7 +161577,16 @@
     "lexemeIds": [
       "L-WIKT-KBD-30546",
       "L-NEMEZSHCHYGE"
-    ]
+    ],
+    "wordFamily": {
+      "id": "WF-NEMEZ",
+      "rootForm": "нэмэз",
+      "primaryMeaning": "din. prayer",
+      "lexemeIds": [
+        "L-WIKT-KBD-30546",
+        "L-NEMEZSHCHYGE"
+      ]
+    }
   },
   {
     "id": "R-QXWEESHCHYN",
@@ -161822,7 +162142,15 @@
     "notes": "Paket A terfisi: legacyRootForms havuzundan (4 uye) kanoniklestirildi.",
     "lexemeIds": [
       "L-WIKT-KBD-28225"
-    ]
+    ],
+    "wordFamily": {
+      "id": "WF-1UZ",
+      "rootForm": "Ӏуз",
+      "primaryMeaning": "Dar, ensiz",
+      "lexemeIds": [
+        "L-WIKT-KBD-28225"
+      ]
+    }
   },
   {
     "id": "R-HHETS",
@@ -161966,7 +162294,16 @@
     "lexemeIds": [
       "L-K-ELHEZHEZHEN",
       "L-WIKT-KBD-33859"
-    ]
+    ],
+    "wordFamily": {
+      "id": "WF-ZHEZH_2",
+      "rootForm": "жэжь",
+      "primaryMeaning": "ani̇-den",
+      "lexemeIds": [
+        "L-K-ELHEZHEZHEN",
+        "L-WIKT-KBD-33859"
+      ]
+    }
   },
   {
     "id": "R-XWER",
@@ -162308,7 +162645,15 @@
     "notes": "Paket A terfisi: legacyRootForms havuzundan (4 uye) kanoniklestirildi.",
     "lexemeIds": [
       "L-WIKT-KBD-29024"
-    ]
+    ],
+    "wordFamily": {
+      "id": "WF-XHWEMP1",
+      "rootForm": "хъумпӀ",
+      "primaryMeaning": "kind of ant",
+      "lexemeIds": [
+        "L-WIKT-KBD-29024"
+      ]
+    }
   },
   {
     "id": "R-MPӀ",
@@ -163009,7 +163354,18 @@
       "L-WIKT-KBD-30102",
       "L-SHEDZHAGUEF1",
       "L-SHEDZHAGUENAG"
-    ]
+    ],
+    "wordFamily": {
+      "id": "WF-SHEDZHAGHWE",
+      "rootForm": "шэджагъу",
+      "primaryMeaning": "afternoon snack",
+      "lexemeIds": [
+        "L-SHEDZHAGHUENEUZH",
+        "L-WIKT-KBD-30102",
+        "L-SHEDZHAGUEF1",
+        "L-SHEDZHAGUENAG"
+      ]
+    }
   },
   {
     "id": "R-PISMO",
@@ -163810,7 +164166,17 @@
       "L-WIKT-KBD-30591",
       "L-WIKT-KBD-30592",
       "L-WIKT-KBD-31108"
-    ]
+    ],
+    "wordFamily": {
+      "id": "WF-FEYTSEY",
+      "rootForm": "фейцей",
+      "primaryMeaning": "fakir, yoksul",
+      "lexemeIds": [
+        "L-WIKT-KBD-30591",
+        "L-WIKT-KBD-30592",
+        "L-WIKT-KBD-31108"
+      ]
+    }
   },
   {
     "id": "R-DYU",
@@ -164615,7 +164981,15 @@
     "notes": "Paket A terfisi: legacyRootForms havuzundan (3 uye) kanoniklestirildi.",
     "lexemeIds": [
       "L-WIKT-KBD-29697"
-    ]
+    ],
+    "wordFamily": {
+      "id": "WF-GHWER",
+      "rootForm": "гъур",
+      "primaryMeaning": "thickets of small shrubs",
+      "lexemeIds": [
+        "L-WIKT-KBD-29697"
+      ]
+    }
   },
   {
     "id": "R-SHCHXHWEENTӀ",
@@ -164648,7 +165022,22 @@
       "L-WIKT-KBD-35891",
       "L-KESHCHKHUENTEN",
       "L-SHCHKHUENT1ABZE"
-    ]
+    ],
+    "wordFamily": {
+      "id": "WF-SHCHXHWEENT1",
+      "rootForm": "щхъуэнтӀ",
+      "primaryMeaning": "yeşillenme",
+      "lexemeIds": [
+        "L-WIKT-KBD-31105",
+        "L-WIKT-KBD-32451",
+        "L-WIKT-KBD-34761",
+        "L-WIKT-KBD-34822",
+        "L-WIKT-KBD-34966",
+        "L-WIKT-KBD-35891",
+        "L-KESHCHKHUENTEN",
+        "L-SHCHKHUENT1ABZE"
+      ]
+    }
   },
   {
     "id": "R-DUMP",
@@ -165285,7 +165674,18 @@
       "L-LEGUAZHALE",
       "L-LEGURGAZHE",
       "L-MYSHCHELEGU"
-    ]
+    ],
+    "wordFamily": {
+      "id": "WF-LHEGW",
+      "rootForm": "лъэгу",
+      "primaryMeaning": "İnce",
+      "lexemeIds": [
+        "L-LEGULESHCH1",
+        "L-LEGUAZHALE",
+        "L-LEGURGAZHE",
+        "L-MYSHCHELEGU"
+      ]
+    }
   },
   {
     "id": "R-LHAXH",
@@ -167893,7 +168293,16 @@
       "lemmaCount": 2,
       "corpusFrequency": 16
     },
-    "source": "manual-add"
+    "source": "manual-add",
+    "wordFamily": {
+      "id": "WF-KALMYK",
+      "rootForm": "къалмыкъ",
+      "primaryMeaning": "Kalmuk (halk)",
+      "lexemeIds": [
+        "L-KALMYK",
+        "L-KALMYKSHCHEY"
+      ]
+    }
   },
   {
     "id": "R-KUMBYL",

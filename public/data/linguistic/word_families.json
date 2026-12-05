@@ -4300,14 +4300,15 @@
       "L-AUTO-01297",
       "L-AUTO-01355",
       "L-AUTO-01381",
+      "L-AUTO-01424",
       "L-AUTO-01539",
       "L-UMYBZHYF",
       "L-SHCHYGEBZH",
       "L-APAZHEV-P4-033"
     ],
     "productivity": {
-      "lemmaCount": 23,
-      "totalLexemes": 23,
+      "lemmaCount": 24,
+      "totalLexemes": 24,
       "corpusFrequency": 5625
     },
     "conceptIds": [
@@ -18113,6 +18114,8 @@
       "L-AUTO-00869",
       "L-WIKT-KBD-28154",
       "L-WIKT-KBD-29871",
+      "L-WIKT-KBD-29872",
+      "L-WIKT-KBD-29873",
       "L-WIKT-KBD-29874",
       "L-WIKT-KBD-30119",
       "L-WIKT-KBD-30530",
@@ -18123,7 +18126,7 @@
       "L-HAKUNOV-PLANT-174"
     ],
     "productivity": {
-      "totalLexemes": 36,
+      "totalLexemes": 38,
       "corpusFrequency": 399
     },
     "conceptIds": [
@@ -32471,6 +32474,7 @@
       "L-KEETKHUEK-YN",
       "L-AUTO-00567",
       "L-AUTO-00580",
+      "L-WIKT-KBD-28264",
       "L-WIKT-KBD-28457",
       "L-WIKT-KBD-28628",
       "L-WIKT-KBD-28629",
@@ -32519,7 +32523,7 @@
       "L-APAZHEV-P1-028"
     ],
     "productivity": {
-      "totalLexemes": 67,
+      "totalLexemes": 68,
       "corpusFrequency": 3935
     },
     "rootForm": "тхъу",
@@ -32761,13 +32765,16 @@
       "L-KBD-04980",
       "L-KBD-05612",
       "L-TSEISHCHE",
+      "L-WIKT-KBD-27992",
       "L-WIKT-KBD-30005",
       "L-WIKT-KBD-30007",
       "L-WIKT-KBD-30008",
-      "L-WIKT-KBD-30011"
+      "L-WIKT-KBD-30011",
+      "L-KHEKHYGUE-37730",
+      "L-KHEKHYGUE-37766"
     ],
     "productivity": {
-      "totalLexemes": 9,
+      "totalLexemes": 12,
       "corpusFrequency": 35
     },
     "rootForm": "tsey",
@@ -36346,10 +36353,11 @@
       "L-WIKT-KBD-30588",
       "L-WIKT-KBD-34878",
       "L-WIKT-KBD-35239",
+      "L-ZEINSHEN",
       "L-APAZHEV-P4-015"
     ],
     "productivity": {
-      "totalLexemes": 20,
+      "totalLexemes": 21,
       "corpusFrequency": 390
     },
     "conceptIds": [
@@ -40328,10 +40336,11 @@
       "L-GHETXE",
       "L-GHAGHE",
       "L-KBD-00630",
-      "L-KBD-00631"
+      "L-KBD-00631",
+      "L-KHEKHYGUE-37609"
     ],
     "productivity": {
-      "totalLexemes": 7,
+      "totalLexemes": 8,
       "corpusFrequency": 5380
     },
     "rootForm": "ghatxe",
@@ -41439,10 +41448,12 @@
     "lexemeIds": [
       "L-BLY",
       "L-BLYNEUBGHU",
-      "L-BLYNE-UL"
+      "L-BLYNE-UL",
+      "L-ABAZE-P2-008",
+      "L-CHYBLYN"
     ],
     "productivity": {
-      "totalLexemes": 3,
+      "totalLexemes": 5,
       "corpusFrequency": 32
     },
     "rootForm": "num-7",
@@ -41928,12 +41939,13 @@
       "L-KUER",
       "L-WIKT-KBD-29802",
       "L-WIKT-KBD-30460",
-      "L-WIKT-KBD-31940"
+      "L-WIKT-KBD-31940",
+      "L-KUERAG"
     ],
     "notes": "Tutamak/kulp ailesi. kyur.",
     "_source": "faz4-diger-2-qw",
     "productivity": {
-      "totalLexemes": 4,
+      "totalLexemes": 5,
       "corpusFrequency": 8
     },
     "conceptIds": [
@@ -43001,10 +43013,15 @@
       "L-BANEXU",
       "L-AUTO-00418",
       "L-BITKI-00020",
+      "L-BOTANIK-S30-28019",
+      "L-BOTANIK-S30-28020",
+      "L-BOTANIK-S30-28021",
       "L-WIKT-KBD-28491",
       "L-WIKI-00004",
       "L-WIKT-KBD-29519",
       "L-WIKT-KBD-29966",
+      "L-HAKUNOV-PLANT-101",
+      "L-HAKUNOV-PLANT-102",
       "L-HAKUNOV-PLANT-138",
       "L-HAKUNOV-PLANT-153",
       "L-HAKUNOV-PLANT-154",
@@ -43014,7 +43031,7 @@
     ],
     "_source": "kue99-2a",
     "productivity": {
-      "totalLexemes": 18,
+      "totalLexemes": 23,
       "corpusFrequency": 23
     },
     "conceptIds": [
@@ -43237,11 +43254,12 @@
     "id": "WF-SHCH1AQUE",
     "notes": "shch1aque - sakat ailesi",
     "lexemeIds": [
-      "L-SHCH-AKUEE"
+      "L-SHCH-AKUEE",
+      "L-WIKT-KBD-32870"
     ],
     "_source": "grup-h-3a",
     "productivity": {
-      "totalLexemes": 1,
+      "totalLexemes": 2,
       "corpusFrequency": 17
     },
     "conceptIds": [
@@ -45698,11 +45716,12 @@
       "L-MYVEGUASHCHE",
       "L-KHEKHYGUE-37538",
       "L-KHEKHYGUE-37539",
-      "L-KHEKHYGUE-37573"
+      "L-KHEKHYGUE-37573",
+      "L-HAKUNOV-PLANT-121"
     ],
     "notes": "prenses; kayınvalide; oyuncak bebek ailesi (гуащэ).",
     "productivity": {
-      "totalLexemes": 11,
+      "totalLexemes": 12,
       "corpusFrequency": 122
     },
     "_source": "lexemes-sync-2026",
@@ -67531,6 +67550,7 @@
       "L-WIKT-KBD-30910",
       "L-WIKT-KBD-30911",
       "L-WIKT-KBD-30925",
+      "L-WIKT-KBD-30930",
       "L-WIKT-KBD-30958",
       "L-WIKT-KBD-30977",
       "L-WIKT-KBD-31385",
@@ -67589,7 +67609,7 @@
     ],
     "notes": "ucmak (лъэт) ailesi (лъэт).",
     "productivity": {
-      "totalLexemes": 91,
+      "totalLexemes": 92,
       "corpusFrequency": 104
     },
     "_source": "lexemes-sync-2026",
@@ -73225,6 +73245,7 @@
       "L-WIKT-KBD-36600",
       "L-WIKT-KBD-36603",
       "L-WIKT-KBD-36604",
+      "L-WIKT-KBD-36776",
       "L-WIKT-KBD-36974",
       "L-WIKT-KBD-36994",
       "L-WIKT-KBD-37047",
@@ -73236,7 +73257,7 @@
     ],
     "notes": "akmak/kosmek (лъэд) ailesi (лъэд).",
     "productivity": {
-      "totalLexemes": 66,
+      "totalLexemes": 67,
       "corpusFrequency": 124
     },
     "_source": "lexemes-sync-2026",
@@ -76570,6 +76591,7 @@
       "L-WIKT-KBD-31823",
       "L-WIKT-KBD-31964",
       "L-WIKT-KBD-31965",
+      "L-WIKT-KBD-32138",
       "L-WIKT-KBD-32249",
       "L-WIKT-KBD-32250",
       "L-WIKT-KBD-32324",
@@ -76631,11 +76653,13 @@
       "L-WIKT-KBD-37230",
       "L-WIKT-KBD-37311",
       "L-ZEDELEFYN",
+      "L-L1ERY1ULEF",
+      "L-APAZHEV-G2-03",
       "L-APAZHEV-G11-12"
     ],
     "notes": "suruklemek (лъэф) ailesi (лъэф).",
     "productivity": {
-      "totalLexemes": 131,
+      "totalLexemes": 134,
       "corpusFrequency": 162
     },
     "_source": "lexemes-sync-2026",
@@ -86898,11 +86922,12 @@
     "lexemeIds": [
       "L-K-EP-EYK-E",
       "L-WIKT-KBD-29549",
-      "L-WIKT-KBD-29550"
+      "L-WIKT-KBD-29550",
+      "L-K1EP1EYCH1ENEF"
     ],
     "notes": "kopeck ailesi (кӀэпӀейкӀ).",
     "productivity": {
-      "totalLexemes": 3,
+      "totalLexemes": 4,
       "corpusFrequency": 0
     },
     "_source": "lexemes-sync-2026",
@@ -88811,11 +88836,12 @@
     ],
     "morphemeIds": [],
     "lexemeIds": [
-      "L-MAMKUETEY"
+      "L-MAMKUETEY",
+      "L-HAKUNOV-PLANT-034"
     ],
     "notes": "null ailesi (mamkut).",
     "productivity": {
-      "totalLexemes": 1,
+      "totalLexemes": 2,
       "corpusFrequency": 0
     },
     "_source": "lexemes-sync-2026",
@@ -123310,11 +123336,13 @@
     "notes": "karisik govde ailesi",
     "_source": "mixed-batch-2026-safe",
     "lexemeIds": [
-      "L-BDZAK-UENEF"
+      "L-BDZAK-UENEF",
+      "L-KAPLENEF",
+      "L-FENEFYGE"
     ],
     "productivity": {
-      "lemmaCount": 1,
-      "totalLexemes": 1,
+      "lemmaCount": 3,
+      "totalLexemes": 3,
       "corpusFrequency": 0
     },
     "rootForm": "бдзакӀуэнэф",
@@ -134389,11 +134417,14 @@
     "notes": "karisik govde ailesi - batch 15",
     "_source": "mixed-batch15-2026-safe",
     "lexemeIds": [
-      "L-ZEFEDAFEGHU"
+      "L-ZEFEDAFEGHU",
+      "L-URAGEFEN",
+      "L-FEDAFE",
+      "L-SHCH1EFYLE"
     ],
     "productivity": {
-      "lemmaCount": 1,
-      "totalLexemes": 1,
+      "lemmaCount": 4,
+      "totalLexemes": 4,
       "corpusFrequency": 0
     },
     "rootForm": "зэфэдафэгъу",
@@ -155973,11 +156004,12 @@
       "L-TEMAKEYSHCH-EXER",
       "L-TEMAKYSHKHE",
       "L-TEMAKYPS",
-      "L-KHEKHYGUE-37860"
+      "L-KHEKHYGUE-37860",
+      "L-KBDNEW-40981"
     ],
     "productivity": {
-      "lemmaCount": 14,
-      "totalLexemes": 14,
+      "lemmaCount": 15,
+      "totalLexemes": 15,
       "corpusFrequency": 15
     },
     "rootForm": "тэмакъ",
@@ -157423,11 +157455,12 @@
     "notes": "karisik govde ailesi - batch 44",
     "_source": "mixed-batch44-2026-safe",
     "lexemeIds": [
-      "L-UERAMDET"
+      "L-UERAMDET",
+      "L-KBDNEW-40992"
     ],
     "productivity": {
-      "lemmaCount": 1,
-      "totalLexemes": 1,
+      "lemmaCount": 2,
+      "totalLexemes": 2,
       "corpusFrequency": 0
     },
     "rootForm": "уэрамдэт",
@@ -166172,11 +166205,12 @@
     "notes": "auto govde ailesi - formdan uretildi",
     "_source": "auto-batch-2026-safe",
     "lexemeIds": [
-      "L-AUTO-00029"
+      "L-AUTO-00029",
+      "L-ABAZE-P6-015"
     ],
     "productivity": {
-      "lemmaCount": 1,
-      "totalLexemes": 1,
+      "lemmaCount": 2,
+      "totalLexemes": 2,
       "corpusFrequency": 0
     },
     "rootForm": "гъубдж",
@@ -167150,11 +167184,12 @@
     "notes": "auto govde ailesi - formdan uretildi",
     "_source": "auto-batch-2026-safe",
     "lexemeIds": [
-      "L-AUTO-00063"
+      "L-AUTO-00063",
+      "L-WIKT-KBD-30187"
     ],
     "productivity": {
-      "lemmaCount": 1,
-      "totalLexemes": 1,
+      "lemmaCount": 2,
+      "totalLexemes": 2,
       "corpusFrequency": 0
     },
     "rootForm": "щырыкъу",
@@ -167598,7 +167633,9 @@
       "L-ASLHEN",
       "L-ASLHENDZHERIY",
       "L-ASLHAN",
-      "L-ASLENYR"
+      "L-ASLENYR",
+      "L-HAKUNOV-PLANT-099",
+      "L-HAKUNOV-PLANT-100"
     ],
     "conceptIds": [
       "MELODY"
@@ -169595,10 +169632,12 @@
     "notes": "зэлымпӀын koku ailesi.",
     "_source": "roots.json",
     "lexemeIds": [
-      "L-KBD-01695"
+      "L-KBD-01695",
+      "L-ZEGELYMP1YN",
+      "L-ZELYMP1A"
     ],
     "productivity": {
-      "totalLexemes": 1,
+      "totalLexemes": 3,
       "corpusFrequency": 0
     },
     "rootForm": "зэлымпӀын",
@@ -169808,10 +169847,11 @@
     "notes": "цӀащхъ koku ailesi.",
     "_source": "roots.json",
     "lexemeIds": [
-      "L-KBD-04956"
+      "L-KBD-04956",
+      "L-APAZHEV-P3-016"
     ],
     "productivity": {
-      "totalLexemes": 1,
+      "totalLexemes": 2,
       "corpusFrequency": 0
     },
     "rootForm": "цӀащхъ",
@@ -188645,5 +188685,831 @@
     "rootForm": "нашэ - къашэ",
     "rootId": "R-NASHEQASHE",
     "primaryMeaning": "zikzaglı, kabartma veya eğri biçimli"
+  },
+  {
+    "id": "WF-1UZ",
+    "conceptIds": [
+      "NARROWNESS"
+    ],
+    "morphemeIds": [],
+    "notes": "Paket 5 yeni kok ailesi",
+    "_source": "curation-paket5",
+    "lexemeIds": [
+      "L-WIKT-KBD-28225"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "Ӏуз",
+    "rootId": "R-ӀUZ",
+    "primaryMeaning": "Dar, ensiz"
+  },
+  {
+    "id": "WF-XUEM",
+    "conceptIds": [
+      "SLOWNESS"
+    ],
+    "morphemeIds": [],
+    "notes": "Paket 5 yeni kok ailesi",
+    "_source": "curation-paket5",
+    "lexemeIds": [
+      "L-WIKT-KBD-28245"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "хуэм",
+    "rootId": "R-XUEM",
+    "primaryMeaning": "замедлить"
+  },
+  {
+    "id": "WF-HHIL",
+    "conceptIds": [
+      "TRICK"
+    ],
+    "morphemeIds": [],
+    "notes": "Paket 5 yeni kok ailesi",
+    "_source": "curation-paket5",
+    "lexemeIds": [
+      "L-WIKT-KBD-28432"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "хьил",
+    "rootId": "R-HHIL",
+    "primaryMeaning": "hileli"
+  },
+  {
+    "id": "WF-XEKU",
+    "conceptIds": [
+      "WHEELBARROW",
+      "BOILER_ROOM"
+    ],
+    "morphemeIds": [],
+    "notes": "Paket 5 yeni kok ailesi",
+    "_source": "curation-paket5",
+    "lexemeIds": [
+      "L-WIKT-KBD-28435",
+      "L-KHEKUPESH"
+    ],
+    "productivity": {
+      "lemmaCount": 2,
+      "totalLexemes": 2,
+      "corpusFrequency": 0
+    },
+    "rootForm": "хьэку",
+    "rootId": "R-XEKU",
+    "primaryMeaning": "хьэку (legacy kök havuzundan terfi)"
+  },
+  {
+    "id": "WF-XHWEMP1",
+    "conceptIds": [
+      "FRUIT"
+    ],
+    "morphemeIds": [],
+    "notes": "Paket 5 yeni kok ailesi",
+    "_source": "curation-paket5",
+    "lexemeIds": [
+      "L-WIKT-KBD-29024"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "хъумпӀ",
+    "rootId": "R-XHWEMPӀ",
+    "primaryMeaning": "kind of ant"
+  },
+  {
+    "id": "WF-NESHCHKHYEY",
+    "conceptIds": [
+      "OFTEN_SAD_SORROWFUL",
+      "BEING_OFTEN_SAD_SORROWFUL",
+      "FEEL",
+      "MAKE",
+      "CAUSATIVE_TO"
+    ],
+    "morphemeIds": [],
+    "notes": "Paket 5 yeni kok ailesi",
+    "_source": "curation-paket5",
+    "lexemeIds": [
+      "L-WIKT-KBD-29219",
+      "L-WIKT-KBD-29270",
+      "L-WIKT-KBD-33491",
+      "L-WIKT-KBD-34489",
+      "L-WIKT-KBD-35809",
+      "L-NESHCHKHEYAGE"
+    ],
+    "productivity": {
+      "lemmaCount": 6,
+      "totalLexemes": 6,
+      "corpusFrequency": 0
+    },
+    "rootForm": "нэщхъей",
+    "rootId": "R-NESHCHKHYEY",
+    "primaryMeaning": "üzülmek"
+  },
+  {
+    "id": "WF-YERYP",
+    "conceptIds": [
+      "PERSISTENTLY"
+    ],
+    "morphemeIds": [],
+    "notes": "Paket 5 yeni kok ailesi",
+    "_source": "curation-paket5",
+    "lexemeIds": [
+      "L-WIKT-KBD-29228"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "ерыпӀ",
+    "rootId": "R-YERYP",
+    "primaryMeaning": "sharp-tongued"
+  },
+  {
+    "id": "WF-PSHCHEDDZHYZH",
+    "conceptIds": [
+      "IN_THE_MORNING",
+      "GOOD_MORNING"
+    ],
+    "morphemeIds": [],
+    "notes": "Paket 5 yeni kok ailesi",
+    "_source": "curation-paket5",
+    "lexemeIds": [
+      "L-WIKT-KBD-29506",
+      "L-PSHCHEDDZHYZHYF1"
+    ],
+    "productivity": {
+      "lemmaCount": 2,
+      "totalLexemes": 2,
+      "corpusFrequency": 0
+    },
+    "rootForm": "пщэдджыжь",
+    "rootId": "R-PSHCHEDDZHYZH",
+    "primaryMeaning": "пщэдджыжь (legacy kök havuzundan terfi)"
+  },
+  {
+    "id": "WF-GUBGU",
+    "conceptIds": [
+      "DESERTED"
+    ],
+    "morphemeIds": [],
+    "notes": "Paket 5 yeni kok ailesi",
+    "_source": "curation-paket5",
+    "lexemeIds": [
+      "L-WIKT-KBD-29681"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "губгъу",
+    "rootId": "R-GUBGU",
+    "primaryMeaning": "губгъу (legacy kök havuzundan terfi)"
+  },
+  {
+    "id": "WF-GHWER",
+    "conceptIds": [
+      "DROUGHT"
+    ],
+    "morphemeIds": [],
+    "notes": "Paket 5 yeni kok ailesi",
+    "_source": "curation-paket5",
+    "lexemeIds": [
+      "L-WIKT-KBD-29697"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "гъур",
+    "rootId": "R-GHWER",
+    "primaryMeaning": "thickets of small shrubs"
+  },
+  {
+    "id": "WF-FEYTSEY",
+    "conceptIds": [
+      "ALMS",
+      "NOT"
+    ],
+    "morphemeIds": [],
+    "notes": "Paket 5 yeni kok ailesi",
+    "_source": "curation-paket5",
+    "lexemeIds": [
+      "L-WIKT-KBD-30591",
+      "L-WIKT-KBD-30592",
+      "L-WIKT-KBD-31108"
+    ],
+    "productivity": {
+      "lemmaCount": 3,
+      "totalLexemes": 3,
+      "corpusFrequency": 0
+    },
+    "rootForm": "фейцей",
+    "rootId": "R-FEYTSEY",
+    "primaryMeaning": "fakir, yoksul"
+  },
+  {
+    "id": "WF-GHWSCHE-DRY",
+    "conceptIds": [
+      "COMPASSION",
+      "DRY_OFF_OUT",
+      "LET",
+      "BONE_DRY",
+      "DRY_MOUTH_AND_THROAT"
+    ],
+    "morphemeIds": [],
+    "notes": "Paket 5 yeni kok ailesi",
+    "_source": "curation-paket5",
+    "lexemeIds": [
+      "L-WIKT-KBD-31022",
+      "L-WIKT-KBD-33455",
+      "L-WIKT-KBD-33456",
+      "L-WIKT-KBD-35345",
+      "L-ABAZE-P6-009",
+      "L-IGUSHCH1YK1A"
+    ],
+    "productivity": {
+      "lemmaCount": 6,
+      "totalLexemes": 6,
+      "corpusFrequency": 0
+    },
+    "rootForm": "гъущэ",
+    "rootId": "R-GHWSCHE-DRY",
+    "primaryMeaning": "kuru (гъущэ)"
+  },
+  {
+    "id": "WF-SHCHXHWEENT1",
+    "conceptIds": [
+      "CAUSATIVE_FOR",
+      "TURN_BLUE",
+      "TURN_TOTALLY_BLUE",
+      "TURN_GREEN",
+      "GREEN"
+    ],
+    "morphemeIds": [],
+    "notes": "Paket 5 yeni kok ailesi",
+    "_source": "curation-paket5",
+    "lexemeIds": [
+      "L-WIKT-KBD-31105",
+      "L-WIKT-KBD-32451",
+      "L-WIKT-KBD-34761",
+      "L-WIKT-KBD-34822",
+      "L-WIKT-KBD-34966",
+      "L-WIKT-KBD-35891",
+      "L-KESHCHKHUENTEN",
+      "L-SHCHKHUENT1ABZE"
+    ],
+    "productivity": {
+      "lemmaCount": 8,
+      "totalLexemes": 8,
+      "corpusFrequency": 0
+    },
+    "rootForm": "щхъуэнтӀ",
+    "rootId": "R-SHCHXHWEENTӀ",
+    "primaryMeaning": "yeşillenme"
+  },
+  {
+    "id": "WF-SHCHEBE",
+    "conceptIds": [
+      "SOFTEN_ONCE_AGAIN"
+    ],
+    "morphemeIds": [],
+    "notes": "Paket 5 yeni kok ailesi",
+    "_source": "curation-paket5",
+    "lexemeIds": [
+      "L-WIKT-KBD-31139"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "щэбэ",
+    "rootId": "R-SHCHEBE",
+    "primaryMeaning": "daha yumuşak olmak; birine karşı yumuşak olmak"
+  },
+  {
+    "id": "WF-UM",
+    "conceptIds": [
+      "WOO"
+    ],
+    "morphemeIds": [],
+    "notes": "Paket 5 yeni kok ailesi",
+    "_source": "curation-paket5",
+    "lexemeIds": [
+      "L-WIKT-KBD-31230"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "ум",
+    "rootId": "R-UM",
+    "primaryMeaning": "TOKMAK"
+  },
+  {
+    "id": "WF-DY",
+    "conceptIds": [
+      "SILVER"
+    ],
+    "morphemeIds": [],
+    "notes": "Paket 5 yeni kok ailesi",
+    "_source": "curation-paket5",
+    "lexemeIds": [
+      "L-WIKT-KBD-31505"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "ды",
+    "rootId": "R-DY",
+    "primaryMeaning": "звукоподр"
+  },
+  {
+    "id": "WF-TKHUS",
+    "conceptIds": [
+      "SHOVEL"
+    ],
+    "morphemeIds": [],
+    "notes": "Paket 5 yeni kok ailesi",
+    "_source": "curation-paket5",
+    "lexemeIds": [
+      "L-WIKT-KBD-32389"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "тхъус",
+    "rootId": "R-TKHUS",
+    "primaryMeaning": "bicak"
+  },
+  {
+    "id": "WF-ZHEZH_2",
+    "conceptIds": [
+      "RUN"
+    ],
+    "morphemeIds": [],
+    "notes": "Paket 5 yeni kok ailesi",
+    "_source": "curation-paket5",
+    "lexemeIds": [
+      "L-WIKT-KBD-33859"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "жэжь",
+    "rootId": "R-ZHEZH_2",
+    "primaryMeaning": "ani̇-den"
+  },
+  {
+    "id": "WF-TEGHUKHYN",
+    "conceptIds": [
+      "DRY_UP"
+    ],
+    "morphemeIds": [],
+    "notes": "Paket 5 yeni kok ailesi",
+    "_source": "curation-paket5",
+    "lexemeIds": [
+      "L-WIKT-KBD-34630"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "тегъухьын",
+    "rootId": "R-TEGHUKHYN",
+    "primaryMeaning": "kuruyup kalmak"
+  },
+  {
+    "id": "WF-UARD",
+    "conceptIds": [
+      "STATELY"
+    ],
+    "morphemeIds": [],
+    "notes": "Paket 5 yeni kok ailesi",
+    "_source": "curation-paket5",
+    "lexemeIds": [
+      "L-WIKT-KBD-35214"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "уард",
+    "rootId": "R-UARD",
+    "primaryMeaning": "İri"
+  },
+  {
+    "id": "WF-GUE-1",
+    "conceptIds": [
+      "BRANCH_OFF_SEPARATE",
+      "SEPARATE",
+      "ROOTSTOCK"
+    ],
+    "morphemeIds": [],
+    "notes": "Paket 5 yeni kok ailesi",
+    "_source": "curation-paket5",
+    "lexemeIds": [
+      "L-WIKT-KBD-36386",
+      "L-ZYGUEK1A",
+      "L-ZYGUEK1E"
+    ],
+    "productivity": {
+      "lemmaCount": 3,
+      "totalLexemes": 3,
+      "corpusFrequency": 0
+    },
+    "rootForm": "гуэ",
+    "rootId": "R-GUE-1",
+    "primaryMeaning": "къуэдзэ"
+  },
+  {
+    "id": "WF-DZHAT",
+    "conceptIds": [
+      "FENUGREEK"
+    ],
+    "morphemeIds": [],
+    "notes": "Paket 5 yeni kok ailesi",
+    "_source": "curation-paket5",
+    "lexemeIds": [
+      "L-DZHATE1EPSHCHE"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "джат",
+    "rootId": "R-DZHAT",
+    "primaryMeaning": "джат (legacy kök havuzundan terfi)"
+  },
+  {
+    "id": "WF-YEFA",
+    "conceptIds": [
+      "DRINKING_ESTABLISHMENT_MAKER"
+    ],
+    "morphemeIds": [],
+    "notes": "Paket 5 yeni kok ailesi",
+    "_source": "curation-paket5",
+    "lexemeIds": [
+      "L-EFAP1ETES"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "ефа",
+    "rootId": "R-YEFA",
+    "primaryMeaning": "drunken"
+  },
+  {
+    "id": "WF-KALMYK",
+    "conceptIds": [
+      "KITCHEN"
+    ],
+    "morphemeIds": [],
+    "notes": "Paket 5 yeni kok ailesi",
+    "_source": "curation-paket5",
+    "lexemeIds": [
+      "L-KALMYKSHCHEY"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "къалмыкъ",
+    "rootId": "R-KALMYK",
+    "primaryMeaning": "Kalmuk (halk)"
+  },
+  {
+    "id": "WF-QHUSHCHHEMYSHX",
+    "conceptIds": [
+      "FRUIT"
+    ],
+    "morphemeIds": [],
+    "notes": "Paket 5 yeni kok ailesi",
+    "_source": "curation-paket5",
+    "lexemeIds": [
+      "L-KUSHCHKHEMYSHCHKHE"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "къущхьэмышх",
+    "rootId": "R-QHUSHCHHEMYSHX",
+    "primaryMeaning": "Мушмула германская"
+  },
+  {
+    "id": "WF-LHEGW",
+    "conceptIds": [
+      "KNEE_NESS",
+      "BICYCLE",
+      "IN_OTHER_WORDS"
+    ],
+    "morphemeIds": [],
+    "notes": "Paket 5 yeni kok ailesi",
+    "_source": "curation-paket5",
+    "lexemeIds": [
+      "L-LEGUAZHALE",
+      "L-LEGURGAZHE",
+      "L-MYSHCHELEGU"
+    ],
+    "productivity": {
+      "lemmaCount": 3,
+      "totalLexemes": 3,
+      "corpusFrequency": 0
+    },
+    "rootForm": "лъэгу",
+    "rootId": "R-LHEGW",
+    "primaryMeaning": "İnce"
+  },
+  {
+    "id": "WF-LEGUP",
+    "conceptIds": [
+      "YEARKICIBASI"
+    ],
+    "morphemeIds": [],
+    "notes": "Paket 5 yeni kok ailesi",
+    "_source": "curation-paket5",
+    "lexemeIds": [
+      "L-LEGUPEZH"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "лэгъуп",
+    "rootId": "R-LEGUP",
+    "primaryMeaning": "лэгъуп (legacy kök havuzundan terfi)"
+  },
+  {
+    "id": "WF-P1ASHCH",
+    "conceptIds": [
+      "IZBANDUT"
+    ],
+    "morphemeIds": [],
+    "notes": "Paket 5 yeni kok ailesi",
+    "_source": "curation-paket5",
+    "lexemeIds": [
+      "L-L1YP1ASHCHE"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "пӀащ",
+    "rootId": "R-P1ASHCH",
+    "primaryMeaning": "пӀащ (legacy kök havuzundan terfi)"
+  },
+  {
+    "id": "WF-NEMEZ",
+    "conceptIds": [
+      "PRAYER_BEADS"
+    ],
+    "morphemeIds": [],
+    "notes": "Paket 5 yeni kok ailesi",
+    "_source": "curation-paket5",
+    "lexemeIds": [
+      "L-NEMEZSHCHYGE"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "нэмэз",
+    "rootId": "R-NEMEZ",
+    "primaryMeaning": "din. prayer"
+  },
+  {
+    "id": "WF-TKHEMAKHUE",
+    "conceptIds": [
+      "SUNDAY_INTERVAL",
+      "WEEK_MAKER"
+    ],
+    "morphemeIds": [],
+    "notes": "Paket 5 yeni kok ailesi",
+    "_source": "curation-paket5",
+    "lexemeIds": [
+      "L-TKHEMAKHUEK1U",
+      "L-TKHEMAKHUEPSHCH1ELERYZHE"
+    ],
+    "productivity": {
+      "lemmaCount": 2,
+      "totalLexemes": 2,
+      "corpusFrequency": 0
+    },
+    "rootForm": "тхьэмахуэ",
+    "rootId": "R-TKHEMAKHUE",
+    "primaryMeaning": "hafta, pazar (gün). тхьэ (tanrı) + махуэ (gün) bileşiği."
+  },
+  {
+    "id": "WF-XYV",
+    "conceptIds": [
+      "LARGE_PUDDLE"
+    ],
+    "morphemeIds": [],
+    "notes": "Paket 5 yeni kok ailesi",
+    "_source": "curation-paket5",
+    "lexemeIds": [
+      "L-KHYVSHCHOT1E"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "хыв",
+    "rootId": "R-XYV",
+    "primaryMeaning": "TATARDIKENI"
+  },
+  {
+    "id": "WF-SHCHXUANT1",
+    "conceptIds": [
+      "OILGREEN"
+    ],
+    "morphemeIds": [],
+    "notes": "Paket 5 yeni kok ailesi",
+    "_source": "curation-paket5",
+    "lexemeIds": [
+      "L-SHCHKHUANT1ERYKHUFE"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "щхъуантӀ",
+    "rootId": "R-SHCHXUANT1",
+    "primaryMeaning": "щхъуантӀ (legacy kök havuzundan terfi)"
+  },
+  {
+    "id": "WF-EO",
+    "conceptIds": [
+      "E_2"
+    ],
+    "morphemeIds": [],
+    "notes": "Paket 5 yeni kok ailesi",
+    "_source": "curation-paket5",
+    "lexemeIds": [
+      "L-E-2"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "эо",
+    "rootId": "R-EO",
+    "primaryMeaning": "имасд. воевать"
+  },
+  {
+    "id": "WF-SHEDZHAGHWE",
+    "conceptIds": [
+      "ELEVEN_O_CLOCK_IN_THE_AFTERNOON"
+    ],
+    "morphemeIds": [],
+    "notes": "Paket 5 yeni kok ailesi",
+    "_source": "curation-paket5",
+    "lexemeIds": [
+      "L-SHEDZHAGUENAG"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "шэджагъу",
+    "rootId": "R-SHEDZHAGHWE",
+    "primaryMeaning": "afternoon snack"
+  },
+  {
+    "id": "WF-UASHX",
+    "conceptIds": [
+      "WHINES"
+    ],
+    "morphemeIds": [],
+    "notes": "Paket 5 yeni kok ailesi",
+    "_source": "curation-paket5",
+    "lexemeIds": [
+      "L-UASHKHER"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "уашх",
+    "rootId": "R-UASHX",
+    "primaryMeaning": "PORSUK"
+  },
+  {
+    "id": "WF-YELH",
+    "conceptIds": [
+      "JOY"
+    ],
+    "morphemeIds": [],
+    "notes": "Paket 5 yeni kok ailesi",
+    "_source": "curation-paket5",
+    "lexemeIds": [
+      "L-KBDNEW-40881"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "елъ",
+    "rootId": "R-YELH",
+    "primaryMeaning": "междом"
+  },
+  {
+    "id": "WF-K1IY",
+    "conceptIds": [
+      "JOY"
+    ],
+    "morphemeIds": [],
+    "notes": "Paket 5 yeni kok ailesi",
+    "_source": "curation-paket5",
+    "lexemeIds": [
+      "L-KBDNEW-40940"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "кӀий",
+    "rootId": "R-K1IY",
+    "primaryMeaning": "кӀий (legacy kök havuzundan terfi)"
+  },
+  {
+    "id": "WF-DYQHUEN",
+    "conceptIds": [
+      "TREE"
+    ],
+    "morphemeIds": [],
+    "notes": "Paket 5 yeni kok ailesi",
+    "_source": "curation-paket5",
+    "lexemeIds": [
+      "L-HAKUNOV-PLANT-020"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "дыкъуэн",
+    "rootId": "R-DYQHUEN",
+    "primaryMeaning": "Вяз гладкий, ильм гладкий"
+  },
+  {
+    "id": "WF-KHEUAN",
+    "conceptIds": [
+      "PLANT"
+    ],
+    "morphemeIds": [],
+    "notes": "Paket 5 yeni kok ailesi",
+    "_source": "curation-paket5",
+    "lexemeIds": [
+      "L-HAKUNOV-PLANT-059"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "хъэуан",
+    "rootId": "R-KHEUAN",
+    "primaryMeaning": "KAVUN"
   }
 ]
