@@ -1,23 +1,23 @@
 {
-  "generatedAt": "2026-12-05T20:14:26.616Z",
-  "lexemes": 41795,
+  "generatedAt": "2026-12-05T20:57:24.564Z",
+  "lexemes": 41821,
   "roots": 4658,
-  "wordFamilies": 8065,
+  "wordFamilies": 8064,
   "duplicateIds": 0,
   "brokenRootRefs": 0,
   "brokenWordFamilyRefs": 0,
   "posEmpty": 0,
   "fill": {
-    "wordFamilyEmpty": 0,
-    "wordFamilyFillPct": 100,
-    "rootEmpty": 2362,
-    "rootFillPct": 94.35,
-    "arabicEmpty": 7089,
-    "arabicFillPct": 83.04,
+    "wordFamilyEmpty": 26,
+    "wordFamilyFillPct": 99.94,
+    "rootEmpty": 2388,
+    "rootFillPct": 94.29,
+    "arabicEmpty": 7115,
+    "arabicFillPct": 82.99,
     "ipaEmpty": 6,
     "conceptEmpty": 0,
     "conceptFillPct": 100,
     "withExamples": 31024,
-    "exampleCoveragePct": 74.23
+    "exampleCoveragePct": 74.18
   }
 }

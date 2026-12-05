@@ -26094,20 +26094,6 @@
     ]
   },
   {
-    "id": "WF-ENEB",
-    "kind": "root-family",
-    "rootIds": [],
-    "rootCount": 0,
-    "lexemeCount": 1,
-    "corpusFrequency": 0,
-    "dialects": {
-      "COMMON": 1
-    },
-    "lexemeIds": [
-      "L-AUTO-00077"
-    ]
-  },
-  {
     "id": "WF-ENERGET",
     "kind": "loan-family",
     "rootIds": [],
@@ -154271,10 +154257,14 @@
       "R-YENEB"
     ],
     "rootCount": 1,
-    "lexemeCount": 0,
+    "lexemeCount": 1,
     "corpusFrequency": 0,
-    "dialects": {},
-    "lexemeIds": []
+    "dialects": {
+      "COMMON": 1
+    },
+    "lexemeIds": [
+      "L-AUTO-00077"
+    ]
   },
   {
     "id": "WF-BLECH",

@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-05T20:14:26.619Z",
+  "generatedAt": "2026-12-05T20:57:24.568Z",
   "posDistribution": {
-    "noun": 19200,
-    "verb": 15972,
-    "adj": 3120,
+    "noun": 19216,
+    "verb": 15975,
+    "adj": 3122,
     "num": 120,
-    "part": 91,
+    "part": 93,
     "pron": 75,
     "propn": 208,
-    "adv": 1751,
+    "adv": 1752,
     "interj": 242,
-    "conj": 31,
-    "prefix": 39,
+    "conj": 32,
+    "prefix": 40,
     "adp": 39,
     "symbol": 32,
     "phrase": 875
@@ -19,8 +19,8 @@
   "posEmpty": 0,
   "invalidPos": 0,
   "posMismatch": 0,
-  "formDuplicateGroups": 18,
-  "formDuplicateRecords": 37,
+  "formDuplicateGroups": 39,
+  "formDuplicateRecords": 84,
   "duplicateGroups": [
     {
       "form": "тырку",
@@ -45,6 +45,14 @@
       ]
     },
     {
+      "form": "шхэн",
+      "ids": [
+        "L-SHKHEN",
+        "L-SHKHEN-2",
+        "L-SHKHEN-3"
+      ]
+    },
+    {
       "form": "хьэ",
       "ids": [
         "L-KHHE",
@@ -52,10 +60,75 @@
       ]
     },
     {
+      "form": "лъэпкъ",
+      "ids": [
+        "L-LHEPQU",
+        "L-LHEPQU-3",
+        "L-LHEPQU-4"
+      ]
+    },
+    {
+      "form": "кӀэщӀ",
+      "ids": [
+        "L-K1ESH1",
+        "L-K1ESH1-2"
+      ]
+    },
+    {
+      "form": "дуней",
+      "ids": [
+        "L-DUNEY",
+        "L-DUNEY-2"
+      ]
+    },
+    {
+      "form": "щхьэпс",
+      "ids": [
+        "L-SHHYEPS",
+        "L-SHHYEPS-2"
+      ]
+    },
+    {
+      "form": "къуэ",
+      "ids": [
+        "L-QUE",
+        "L-QUE-2",
+        "L-PREF-QUE"
+      ]
+    },
+    {
+      "form": "дауэ",
+      "ids": [
+        "L-DAUE",
+        "L-DAUE-2"
+      ]
+    },
+    {
+      "form": "щыщ",
+      "ids": [
+        "L-SHCHYSHCH",
+        "L-SHCHYSHCH-2"
+      ]
+    },
+    {
       "form": "щыгъуэ",
       "ids": [
         "L-SHCHYGHUE",
         "L-SHCHYGHUE-2"
+      ]
+    },
+    {
+      "form": "хуей",
+      "ids": [
+        "L-XUEY",
+        "L-XUEY-2"
+      ]
+    },
+    {
+      "form": "шыр",
+      "ids": [
+        "L-SHYR",
+        "L-SHYR-2"
       ]
     },
     {
@@ -69,7 +142,86 @@
       "form": "бэ",
       "ids": [
         "L-BE-2",
-        "L-BE-3"
+        "L-BE-3",
+        "L-BE-1"
+      ]
+    },
+    {
+      "form": "зэи",
+      "ids": [
+        "L-ZEI",
+        "L-ZEI-2"
+      ]
+    },
+    {
+      "form": "гуп",
+      "ids": [
+        "L-GUP",
+        "L-GUP-2"
+      ]
+    },
+    {
+      "form": "нэс",
+      "ids": [
+        "L-NES",
+        "L-NES-2"
+      ]
+    },
+    {
+      "form": "лей",
+      "ids": [
+        "L-LEY",
+        "L-LEY-2"
+      ]
+    },
+    {
+      "form": "еуэн",
+      "ids": [
+        "L-EUEN",
+        "L-EUEN-2"
+      ]
+    },
+    {
+      "form": "тын",
+      "ids": [
+        "L-TYN-2",
+        "L-TYN-3"
+      ]
+    },
+    {
+      "form": "лъабжьэ",
+      "ids": [
+        "L-LHABZHE",
+        "L-LHABZHE-2"
+      ]
+    },
+    {
+      "form": "шу",
+      "ids": [
+        "L-SHU",
+        "L-SHU-2",
+        "L-SHU-3"
+      ]
+    },
+    {
+      "form": "бзаджэ",
+      "ids": [
+        "L-BZADZHE",
+        "L-BZADZHE-2"
+      ]
+    },
+    {
+      "form": "дамыгъэ",
+      "ids": [
+        "L-DAMYGHE",
+        "L-DAMYGHE-2"
+      ]
+    },
+    {
+      "form": "уасэ",
+      "ids": [
+        "L-UASE",
+        "L-UASE-2"
       ]
     },
     {

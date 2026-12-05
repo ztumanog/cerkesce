@@ -166587,25 +166587,6 @@
     "rootId": null
   },
   {
-    "id": "WF-ENEB",
-    "conceptIds": [
-      "FERN"
-    ],
-    "morphemeIds": [],
-    "notes": "auto govde ailesi - formdan uretildi",
-    "_source": "auto-batch-2026-safe",
-    "lexemeIds": [
-      "L-AUTO-00077"
-    ],
-    "productivity": {
-      "lemmaCount": 1,
-      "totalLexemes": 1,
-      "corpusFrequency": 0
-    },
-    "rootForm": "енэб",
-    "rootId": null
-  },
-  {
     "id": "WF-ESYXY",
     "conceptIds": [
       "SWIM"
@@ -176594,9 +176575,11 @@
   {
     "id": "WF-YENEB",
     "_source": "notebooklm-curation-2026",
-    "lexemeIds": [],
+    "lexemeIds": [
+      "L-AUTO-00077"
+    ],
     "productivity": {
-      "totalLexemes": 0,
+      "totalLexemes": 1,
       "corpusFrequency": 0
     },
     "rootIds": [

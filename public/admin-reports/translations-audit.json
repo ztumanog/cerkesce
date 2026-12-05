@@ -1,42 +1,64 @@
 {
-  "generatedAt": "2026-12-05T20:14:26.618Z",
-  "trCyrillic": 2,
+  "generatedAt": "2026-12-05T20:57:24.567Z",
+  "trCyrillic": 10,
   "trArabic": 0,
-  "enCyrillic": 1,
+  "enCyrillic": 0,
   "enArabic": 0,
-  "ruLatinWords": 1,
+  "ruLatinWords": 0,
   "trEnglishFull": 5,
   "trEnglishMixed": 0,
-  "trEqualsEn": 97,
+  "trEqualsEn": 93,
   "trEmpty": 0,
-  "enEmpty": 0,
-  "arEmpty": 7089,
-  "ruEmpty": 0,
+  "enEmpty": 26,
+  "arEmpty": 7115,
+  "ruEmpty": 26,
   "samples": {
     "trCyrillic": [
       {
-        "id": "L-AUTO-00014",
-        "value": "nezaket ve iyi dilek hitap parçacığı (tek başına kullanılmaz; örn. Бэхъу апщ!)"
+        "id": "L-LHEPQU-3",
+        "value": "tür, лӀэужьыгъуэ (bitki/hayvan)"
       },
       {
-        "id": "L-KURPEN",
-        "value": "kışın en şiddetli soğuğu veya yazın en sıcak dönemi (aşırı sıcak-soğuk, «шылэ»)"
+        "id": "L-K1ESH1-2",
+        "value": "kadın giysisi (цей теплъэ)"
+      },
+      {
+        "id": "L-SHYR-2",
+        "value": "бабыщ balığının çıkardığı ses"
+      },
+      {
+        "id": "L-SHCHYSHCH-2",
+        "value": "ses sözcüğü (шых / псы akışı sesi)"
+      },
+      {
+        "id": "L-GUP-2",
+        "value": "selamlaşma kalıbı (фадэбжьэ)"
+      },
+      {
+        "id": "L-SHU-2",
+        "value": "dokuma ipliği (хьэлу)"
+      },
+      {
+        "id": "L-SHU-3",
+        "value": "kuş sesi (джэд макъы)"
+      },
+      {
+        "id": "L-BZADZHE-2",
+        "value": "böcek larvası (шэрыпӀ псэущхьэ)"
+      },
+      {
+        "id": "L-DAMYGHE-2",
+        "value": "gümüş (нагъыщэ)"
+      },
+      {
+        "id": "L-UASE-2",
+        "value": "калым"
       }
     ],
     "trArabic": [],
-    "enCyrillic": [
-      {
-        "id": "L-AUTO-00036",
-        "value": "grumbling, muttering (past form of гъумтӀымын)"
-      }
-    ],
+    "enCyrillic": [],
     "enArabic": [],
-    "ruLatinWords": [
-      {
-        "id": "L-AUTO-00531",
-        "value": "бот. кубано-зеленчукские лядвенец (Lotus)"
-      }
-    ],
+    "ruLatinWords": [],
     "trEnglishFull": [
       {
         "id": "L-KBD-02612",
@@ -91,10 +113,6 @@
       {
         "id": "L-BAKHSEN",
         "value": "Baksan"
-      },
-      {
-        "id": "L-INDYL",
-        "value": "Volga"
       },
       {
         "id": "L-BALHKE",
@@ -275,6 +293,10 @@
       {
         "id": "L-MUTANT",
         "value": "mutant"
+      },
+      {
+        "id": "L-PANDA",
+        "value": "panda"
       }
     ]
   }
