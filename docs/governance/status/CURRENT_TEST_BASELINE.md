@@ -1,6 +1,6 @@
 # Guncel Test Baseline
 
-**Tarih:** 2026-12-04
+**Tarih:** 2026-12-05
 **Durum:** KANONIK (SSOT)
 
 ---
@@ -19,9 +19,9 @@
 | FAIL | 0 |
 
 **Komutlar:** `npm test` (**1120/1120 PASS**) + `npm run test:cert` (**92/92 PASS**) + `npm run validate:data` (**21/21 PASS**)
-**Tarih:** 2026-12-04 18:04 (`41.835` lexeme, `4.498` root [`%93,26` kapsama], `7.734` WF/family; `Bos rootId native: 428` · `post_diaspora_regional: 2.671` · tek kelimelik `ADY: 0`)
+**Tarih:** 2026-12-05 21:20 (`41.795` lexeme, `4.636` root [`%94,09` kapsama], `7.726` WF/family; `Bos rootId native: 68` · `Bos wordFamilyId: 523` · tek kelimelik `ADY: 0` · tek kelimelik `KBD + COMMON: 0`)
 
-> **Not (2026-12-04 P0–P3, T1, Adım 70–80 & ADY-205 Kapanışı):** P0–P1 veri/morfoloji onarımı, P2 (`0` köksüz `borrowed`), P3 (`164 gray_zone`), P4 **Adım 70–80** (tek kelimelik KBD/COMMON `#1–397` ilk turu), `R-BORROWED-AR/TUR` + `R-LOAN-RUS`, **T1** (`post_diaspora_regional: 2.671`), `RootExtractor.ts` boş `root.form` koruması ve ardından **tek kelimelik `ADY` (`205 → 0`) kuyruğunun** yerel sözlük + Adyghe Corpus + canlı `adigebze.org` doğrulamalı kapanışı (`173` adet `6.Sherdjes/5.Qarden/17.Amjad` hatalı `ADY → KBD` lehçe düzeltmesi + gerçek ADY/çapraz-lehçe kök bağları + `6` gürültü/kopya silme) tamamlandı (`0` senkron sapması, `0` apazhev-ADY sapması). `npm test` + `npm run test:cert` = **1212/1212 PASS**.
+> **Not (2026-12-05 Öncelik 1: Tek Kelimelik `KBD + COMMON` `361 → 0` Kapanışı):** `ADY-205` kapanışı ardından Baş Mimar onaylı Öncelik 1 kapsamındaki **`361` tek kelimelik `KBD + COMMON` (`344 KBD + 17 COMMON`)** yerli/niteliksiz kuyruğu **12 paket (`Paket 1A`, `1B`, `2A–2E`, `3A–3E`)** halinde yerel sözlükler, `roots.json` ve canlı `https://adigebze.org` doğrulamalarıyla sıfırlandı (`361 → 0`). `Boş rootId native` **`428 → 68`** (`%84,1` azalma; yalnızca `52` çok kelimeli + `16` özel tip/gürültü kaldı), `Boş wordFamilyId` **`719 → 523`** düştü; `0` senkron sapması, `0` köksüz `borrowed` (`118` tam köklü) korundu. `npm test` + `npm run test:cert` = **1212/1212 PASS**.
 
 ---
 
@@ -63,8 +63,9 @@
 | **2026-11-26 (Gunun-Kelimesi-001)** | **1080 (+92 cert)** | **+8 ana** | Günün Kelimesi yeniden yapılandırıldı: build-time havuz (SSOT senses.examples + Abaze İbrahim, 292 KB), örnekli aday önceliklendirme, çevirili iki katmanlı örnek gösterimi; GK-001..008 testleri |
 | **2026-11-27 .. 2026-12-01 (ADR-GOV-016, Alfabe Rehberi & Kürasyon)** | **1102 (+92 cert)** | **+22 ana** | ADR-GOV-016 v1–v3 (`reportGovernance.test.ts`, `/admin/ceviri-denetimi`), `dialectConverter` (`щ/ш`, Palochka, Latin koruması), kompakt `lexemes.json` kürasyon yazım testleri (`bulk-route.test.ts`, `valueObjects.test.ts`), Çerkes Alfabeleri ve Sesletim Rehberi (`/sozluk/alfabe`, `AlphabetGuide.test.ts`) ve `41.899` kayıt veri/çeviri temizliği (`validate:data` 15/15 PASS) |
 | **2026-12-02 .. 2026-12-04 (ADR-GOV-017, ROOTS-007, P0–P3, Adım 70–80 & ADY-205 Kapanışı)** | **1120 (+92 cert)** | **+18 ana (0 FAIL)** | P0–P1 veri/morfoloji onarımı + P2/P3 (`0` köksüz `borrowed`) + **Adım 70–80** (tek kelimelik KBD/COMMON `#1–397`) + `R-BORROWED-AR/TUR` + `R-LOAN-RUS` + **T1** (`post_diaspora_regional: 2.671`) + `RootExtractor` boş `root.form` koruması (+1) + **tek kelimelik `ADY` (`205 → 0`) kapanışı** (`adigebze.org` + yerel sözlük doğrulaması; `173` hatalı `ADY → KBD`, gerçek ADY kök bağları, `6` artifakt temizliği) + `21/21 validate:data` (`41.835` lexeme · `4.498` kök [`%93,26`] · `7.734` WF/family · `Bos rootId native: 428`) |
+| **2026-12-04 .. 2026-12-05 (Öncelik 1: Tek Kelimelik `KBD + COMMON` `361 → 0` Kapanışı)** | **1120 (+92 cert)** | **0 FAIL (veri/kök +138)** | 12 kürasyon paketi (`Paket 1A`, `1B`, `2A–2E`, `3A–3E`; canlı `adigebze.org` + `5.Qarden` + `6.Sherdjes` doğrulaması) ile `17 COMMON` (`→ 0`), `33 L-WIKT-KBD-*` (`→ 0`), `145` sözlüklü `LEGACY-L` (`→ 0`) ve `152` sıfır-sözlüklü `KBD` (`→ 0`) tamamen kapatıldı (`Boş rootId native: 428 → 68`, `Boş WF: 719 → 523`); `21/21 validate:data` (`41.795` lexeme · `4.636` kök [`%94,09`] · `7.726` WF/family · `0` senkron sapması) |
 
-> **Not (2026-12-04):** Ana suit `npm test` (vitest run), sertifika suiti `npm run test:cert`
+> **Not (2026-12-05):** Ana suit `npm test` (vitest run), sertifika suiti `npm run test:cert`
 > (vitest.cert.config.ts) ayrı çalışır. Toplam = 1120 + 92 = 1212/1212 PASS.
 
 ---
