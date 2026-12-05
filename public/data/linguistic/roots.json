@@ -19842,6 +19842,7 @@
         "L-ZEKHYKHA",
         "L-UKHYGUE",
         "L-UKHYGEM",
+        "L-KHUKHEGEKHUEN",
         "L-KHYT1UALE",
         "L-KHY1UFE",
         "L-KHEKHYGUE",
@@ -20476,6 +20477,7 @@
       "L-ZEKHYKHA",
       "L-UKHYGUE",
       "L-UKHYGEM",
+      "L-KHUKHEGEKHUEN",
       "L-KHYT1UALE",
       "L-KHY1UFE",
       "L-KHEKHYGUE",
@@ -21776,6 +21778,7 @@
         "L-DZESHKHUE",
         "L-DZEPSHCHYSHKHUE",
         "L-SHCH1EDZE",
+        "L-KHEIDZE",
         "L-DZAPSHCHE",
         "L-DZEGASE",
         "L-KEBKITKHU",
@@ -21903,6 +21906,7 @@
       "L-DZESHKHUE",
       "L-DZEPSHCHYSHKHUE",
       "L-SHCH1EDZE",
+      "L-KHEIDZE",
       "L-DZAPSHCHE",
       "L-DZEGASE",
       "L-KEBKITKHU",
@@ -25833,6 +25837,7 @@
         "L-SHCHYTU",
         "L-SHCHYUA",
         "L-KHUESHCHYGUE",
+        "L-SHYGETYZHYGUE",
         "L-SHCHYTKHUNSHCH1",
         "L-KBDNEW-40892",
         "L-APAZHEV-G12-04",
@@ -26537,6 +26542,7 @@
       "L-SHCHYTU",
       "L-SHCHYUA",
       "L-KHUESHCHYGUE",
+      "L-SHYGETYZHYGUE",
       "L-SHCHYTKHUNSHCH1",
       "L-KBDNEW-40892",
       "L-APAZHEV-G12-04",
@@ -31054,6 +31060,7 @@
         "L-PSHCHYNYN",
         "L-PSHCHYSHCHKHUE",
         "L-UPSHCHYNYFYN",
+        "L-TSYDZHANYPSHCH",
         "L-YAMYPSHCHYNA",
         "L-PSHCHYZEKHUES",
         "L-KHEKHYGUE-37952",
@@ -31172,6 +31179,7 @@
       "L-PSHCHYNYN",
       "L-PSHCHYSHCHKHUE",
       "L-UPSHCHYNYFYN",
+      "L-TSYDZHANYPSHCH",
       "L-YAMYPSHCHYNA",
       "L-PSHCHYZEKHUES",
       "L-KHEKHYGUE-37952",
@@ -37482,6 +37490,7 @@
         "L-KHEK1E1UPSYN",
         "L-KHELEGU",
         "L-KHELEN",
+        "L-KHESHPAK",
         "L-KHESHCHE",
         "L-EKH-EKHK1E",
         "L-KEDEKH",
@@ -37808,6 +37817,7 @@
       "L-KHEK1E1UPSYN",
       "L-KHELEGU",
       "L-KHELEN",
+      "L-KHESHPAK",
       "L-KHESHCHE",
       "L-EKH-EKHK1E",
       "L-KEDEKH",
@@ -41902,7 +41912,8 @@
         "L-XET-ESA",
         "L-TESTIROVANE",
         "L-TRASA",
-        "L-TUCHANTES"
+        "L-TUCHANTES",
+        "L-SHCHAP1ETES"
       ],
       "conceptIds": [
         "CALM",
@@ -41928,7 +41939,8 @@
       "L-XET-ESA",
       "L-TESTIROVANE",
       "L-TRASA",
-      "L-TUCHANTES"
+      "L-TUCHANTES",
+      "L-SHCHAP1ETES"
     ],
     "productivity": {
       "lemmaCount": 10,
@@ -56186,6 +56198,7 @@
       "L-WIKT-KBD-37460",
       "L-ZE1UKHA",
       "L-KYSHCH1IKHA",
+      "L-KHEZYKH",
       "L-KHAMYKHAUE",
       "L-KBDNEW-40933",
       "L-APAZHEV-XAB-07"
@@ -56399,6 +56412,7 @@
         "L-WIKT-KBD-37460",
         "L-ZE1UKHA",
         "L-KYSHCH1IKHA",
+        "L-KHEZYKH",
         "L-KHAMYKHAUE",
         "L-KBDNEW-40933",
         "L-APAZHEV-XAB-07"
@@ -58678,6 +58692,7 @@
       "L-WIKT-KBD-37119",
       "L-EGAZHE",
       "L-ZHAPSHCHESHCHKHUE",
+      "L-KHUEGEZHEN",
       "L-KBDNEW-40916",
       "L-APAZHEV-P2-002",
       "L-APAZHEV-P4-007",
@@ -58976,6 +58991,7 @@
         "L-WIKT-KBD-37119",
         "L-EGAZHE",
         "L-ZHAPSHCHESHCHKHUE",
+        "L-KHUEGEZHEN",
         "L-KBDNEW-40916",
         "L-APAZHEV-P2-002",
         "L-APAZHEV-P4-007",
@@ -59324,7 +59340,8 @@
       "L-ABAZE-P6-002",
       "L-ZEDEUGUESHEN",
       "L-UAUGUESHYN",
-      "L-YAKHUEUGUESHYN"
+      "L-YAKHUEUGUESHYN",
+      "L-KHEUGUASHE"
     ],
     "productivity": {
       "lexemeCount": 23,
@@ -59358,7 +59375,8 @@
         "L-ABAZE-P6-002",
         "L-ZEDEUGUESHEN",
         "L-UAUGUESHYN",
-        "L-YAKHUEUGUESHYN"
+        "L-YAKHUEUGUESHYN",
+        "L-KHEUGUASHE"
       ]
     }
   },
@@ -122462,7 +122480,8 @@
       "CRAFT"
     ],
     "lexemeIds": [
-      "L-SHETSYKUE"
+      "L-SHETSYKUE",
+      "L-SHETSYK1UE"
     ],
     "productivity": {
       "lexemeCount": 1,
@@ -122474,7 +122493,8 @@
     "wordFamily": {
       "id": "WF-SHETSYKU",
       "lexemeIds": [
-        "L-SHETSYKUE"
+        "L-SHETSYKUE",
+        "L-SHETSYK1UE"
       ]
     }
   },
@@ -148029,6 +148049,7 @@
       "L-WIKT-KBD-33576",
       "L-ISHCH1YK1A",
       "L-ISHCH1YK1",
+      "L-SHCH1YK1AGEZH",
       "L-KBDNEW-40919",
       "L-KBDNEW-40935"
     ],
@@ -148062,6 +148083,7 @@
         "L-WIKT-KBD-33576",
         "L-ISHCH1YK1A",
         "L-ISHCH1YK1",
+        "L-SHCH1YK1AGEZH",
         "L-KBDNEW-40919",
         "L-KBDNEW-40935"
       ]
@@ -168923,6 +168945,7 @@
         "L-ZEXUEZE",
         "L-KEYXUEZENYGHE",
         "L-UKHUEZE",
+        "L-KHUEMYZA",
         "L-KBDNEW-41002"
       ]
     },
@@ -168931,6 +168954,7 @@
       "L-ZEXUEZE",
       "L-KEYXUEZENYGHE",
       "L-UKHUEZE",
+      "L-KHUEMYZA",
       "L-KBDNEW-41002"
     ]
   },
@@ -184979,11 +185003,13 @@
       "id": "WF-SHCHIE",
       "lexemeIds": [
         "L-KEGEUSHCHIE",
+        "L-SHIEN",
         "L-SHCHIE"
       ]
     },
     "lexemeIds": [
       "L-KEGEUSHCHIE",
+      "L-SHIEN",
       "L-SHCHIE"
     ],
     "productivity": {
@@ -187201,11 +187227,13 @@
     "wordFamily": {
       "id": "WF-ZYGEKHAYNAT1EN",
       "lexemeIds": [
-        "L-ZYGEKHAYNAT1EN"
+        "L-ZYGEKHAYNAT1EN",
+        "L-KHAYNAT1E"
       ]
     },
     "lexemeIds": [
-      "L-ZYGEKHAYNAT1EN"
+      "L-ZYGEKHAYNAT1EN",
+      "L-KHAYNAT1E"
     ],
     "productivity": {
       "lemmaCount": 1,
@@ -194357,6 +194385,204 @@
       "primaryMeaning": "çaresiz, güç, zorunlu; şart",
       "lexemeIds": [
         "L-F1EK1YGENSHE"
+      ]
+    }
+  },
+  {
+    "id": "R-KHUKHEGESHCH1YN",
+    "form": "хухэгъэщӀын",
+    "primaryMeaning": "zarar vermek, zayiat verdirmek, ızrar",
+    "ipa": "/xʷxaʁaɕʔən/",
+    "lexemeIds": [
+      "L-KHUKHEGESHCH1YN"
+    ],
+    "source": "curation-paket3e",
+    "wordFamily": {
+      "id": "WF-KHUKHEGESHCH1YN",
+      "rootForm": "хухэгъэщӀын",
+      "primaryMeaning": "zarar vermek, zayiat verdirmek, ızrar",
+      "lexemeIds": [
+        "L-KHUKHEGESHCH1YN"
+      ]
+    }
+  },
+  {
+    "id": "R-KHUSHCHEGUEZHYN",
+    "form": "хущегъуэжын",
+    "primaryMeaning": "hayıflanmak, pişmanlık duymak",
+    "ipa": "/xʷɕjeʁʷaʒən/",
+    "lexemeIds": [
+      "L-KHUSHCHEGUEZHYN"
+    ],
+    "source": "curation-paket3e",
+    "wordFamily": {
+      "id": "WF-KHUSHCHEGUEZHYN",
+      "rootForm": "хущегъуэжын",
+      "primaryMeaning": "hayıflanmak, pişmanlık duymak",
+      "lexemeIds": [
+        "L-KHUSHCHEGUEZHYN"
+      ]
+    }
+  },
+  {
+    "id": "R-KHUEGEZHYKHUN",
+    "form": "хуэгъэжьыхун",
+    "primaryMeaning": "yellemek, havalandırmak",
+    "ipa": "/xʷaʁaʑəxʷn/",
+    "lexemeIds": [
+      "L-KHUEGEZHYKHUN"
+    ],
+    "source": "curation-paket3e",
+    "wordFamily": {
+      "id": "WF-KHUEGEZHYKHUN",
+      "rootForm": "хуэгъэжьыхун",
+      "primaryMeaning": "yellemek, havalandırmak",
+      "lexemeIds": [
+        "L-KHUEGEZHYKHUN"
+      ]
+    }
+  },
+  {
+    "id": "R-KHARYFE",
+    "form": "хъарыфэ",
+    "primaryMeaning": "ağsı, ağ örüntülü",
+    "ipa": "/χaːrəfa/",
+    "lexemeIds": [
+      "L-KHARYFE"
+    ],
+    "source": "curation-paket3e",
+    "wordFamily": {
+      "id": "WF-KHARYFE",
+      "rootForm": "хъарыфэ",
+      "primaryMeaning": "ağsı, ağ örüntülü",
+      "lexemeIds": [
+        "L-KHARYFE"
+      ]
+    }
+  },
+  {
+    "id": "R-KHEZYMYGEK1",
+    "form": "хэзымыгъэкӀ",
+    "primaryMeaning": "yalıtkan, izolatör",
+    "ipa": "/xazəməʁakʔ/",
+    "lexemeIds": [
+      "L-KHEZYMYGEK1"
+    ],
+    "source": "curation-paket3e",
+    "wordFamily": {
+      "id": "WF-KHEZYMYGEK1",
+      "rootForm": "хэзымыгъэкӀ",
+      "primaryMeaning": "yalıtkan, izolatör",
+      "lexemeIds": [
+        "L-KHEZYMYGEK1"
+      ]
+    }
+  },
+  {
+    "id": "R-SHEKHYSHCH1E",
+    "form": "шэхыщӀэ",
+    "primaryMeaning": "gam, keder, tasa",
+    "ipa": "/ʃaxəɕʔa/",
+    "lexemeIds": [
+      "L-SHEKHYSHCH1E"
+    ],
+    "source": "curation-paket3e",
+    "wordFamily": {
+      "id": "WF-SHEKHYSHCH1E",
+      "rootForm": "шэхыщӀэ",
+      "primaryMeaning": "gam, keder, tasa",
+      "lexemeIds": [
+        "L-SHEKHYSHCH1E"
+      ]
+    }
+  },
+  {
+    "id": "R-SHCHAK",
+    "form": "щакъ",
+    "primaryMeaning": "çat! (kırılma veya çarpma sesi)",
+    "ipa": "/ɕaːq/",
+    "lexemeIds": [
+      "L-SHCHAK"
+    ],
+    "source": "curation-paket3e",
+    "wordFamily": {
+      "id": "WF-SHCHAK",
+      "rootForm": "щакъ",
+      "primaryMeaning": "çat! (kırılma veya çarpma sesi)",
+      "lexemeIds": [
+        "L-SHCHAK"
+      ]
+    }
+  },
+  {
+    "id": "R-SHCHK1EPSHCHEKHU",
+    "form": "щкӀэпщэхъу",
+    "primaryMeaning": "porsuk, margındak",
+    "ipa": "/ɕkʔapɕaχʷ/",
+    "lexemeIds": [
+      "L-SHCHK1EPSHCHEKHU"
+    ],
+    "source": "curation-paket3e",
+    "wordFamily": {
+      "id": "WF-SHCHK1EPSHCHEKHU",
+      "rootForm": "щкӀэпщэхъу",
+      "primaryMeaning": "porsuk, margındak",
+      "lexemeIds": [
+        "L-SHCHK1EPSHCHEKHU"
+      ]
+    }
+  },
+  {
+    "id": "R-SHCHTEZHYN",
+    "form": "щтэжын",
+    "primaryMeaning": "iğfal etmek, baştan çıkarmak, aldatmak",
+    "ipa": "/ɕtaʒən/",
+    "lexemeIds": [
+      "L-SHCHTEZHYN"
+    ],
+    "source": "curation-paket3e",
+    "wordFamily": {
+      "id": "WF-SHCHTEZHYN",
+      "rootForm": "щтэжын",
+      "primaryMeaning": "iğfal etmek, baştan çıkarmak, aldatmak",
+      "lexemeIds": [
+        "L-SHCHTEZHYN"
+      ]
+    }
+  },
+  {
+    "id": "R-SHCHYKHEK1UEN",
+    "form": "щыхьэкӀуэн",
+    "primaryMeaning": "üzülmek, kederlenmek",
+    "ipa": "/ɕəħakʔwan/",
+    "lexemeIds": [
+      "L-SHCHYKHEK1UEN"
+    ],
+    "source": "curation-paket3e",
+    "wordFamily": {
+      "id": "WF-SHCHYKHEK1UEN",
+      "rootForm": "щыхьэкӀуэн",
+      "primaryMeaning": "üzülmek, kederlenmek",
+      "lexemeIds": [
+        "L-SHCHYKHEK1UEN"
+      ]
+    }
+  },
+  {
+    "id": "R-SHCH1YFASHCHKHE",
+    "form": "щӀыфащхэ",
+    "primaryMeaning": "uyuz (hastalığı)",
+    "ipa": "/ɕʔəfaːɕxa/",
+    "lexemeIds": [
+      "L-SHCH1YFASHCHKHE"
+    ],
+    "source": "curation-paket3e",
+    "wordFamily": {
+      "id": "WF-SHCH1YFASHCHKHE",
+      "rootForm": "щӀыфащхэ",
+      "primaryMeaning": "uyuz (hastalığı)",
+      "lexemeIds": [
+        "L-SHCH1YFASHCHKHE"
       ]
     }
   }

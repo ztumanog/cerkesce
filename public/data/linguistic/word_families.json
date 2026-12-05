@@ -6385,6 +6385,7 @@
       "L-DZESHKHUE",
       "L-DZEPSHCHYSHKHUE",
       "L-SHCH1EDZE",
+      "L-KHEIDZE",
       "L-DZAPSHCHE",
       "L-DZEGASE",
       "L-KEBKITKHU",
@@ -6396,7 +6397,7 @@
       "L-HAKUNOV-PLANT-134"
     ],
     "productivity": {
-      "totalLexemes": 109,
+      "totalLexemes": 110,
       "corpusFrequency": 859
     },
     "rootForm": "дзэ",
@@ -12236,12 +12237,13 @@
       "L-KHAKHYN",
       "L-KHUKHAKHA",
       "L-KHUKHEKHA",
+      "L-KHEZYKH",
       "L-KHAMYKHAUE",
       "L-KHEKHUAGE",
       "L-KBDNEW-40895"
     ],
     "productivity": {
-      "totalLexemes": 17,
+      "totalLexemes": 18,
       "corpusFrequency": 100
     },
     "conceptIds": [
@@ -14065,6 +14067,7 @@
       "L-ZEKHYKHA",
       "L-UKHYGUE",
       "L-UKHYGEM",
+      "L-KHUKHEGEKHUEN",
       "L-KHYT1UALE",
       "L-KHY1UFE",
       "L-KHEKHYGUE",
@@ -14086,7 +14089,7 @@
       "L-APAZHEV-XAB-38"
     ],
     "productivity": {
-      "totalLexemes": 481,
+      "totalLexemes": 482,
       "corpusFrequency": 6333
     },
     "rootForm": "хы",
@@ -23851,13 +23854,14 @@
       "L-PSHCHYNYN",
       "L-PSHCHYSHCHKHUE",
       "L-UPSHCHYNYFYN",
+      "L-TSYDZHANYPSHCH",
       "L-YAMYPSHCHYNA",
       "L-PSHCHYZEKHUES",
       "L-KHEKHYGUE-37952",
       "L-APAZHEV-G10-02"
     ],
     "productivity": {
-      "totalLexemes": 118,
+      "totalLexemes": 119,
       "corpusFrequency": 1002
     },
     "conceptIds": [
@@ -28084,13 +28088,14 @@
       "L-ZESHYGEKHEN",
       "L-KYPSHCHYGUGYN",
       "L-KHUESHCHYGUE",
+      "L-SHYGETYZHYGUE",
       "L-KBDNEW-40892",
       "L-APAZHEV-G12-04",
       "L-SHAKO-ADY",
       "L-CH1EGH-ADY"
     ],
     "productivity": {
-      "totalLexemes": 457,
+      "totalLexemes": 458,
       "corpusFrequency": 10130
     },
     "rootForm": "щы",
@@ -31811,10 +31816,11 @@
       "L-TESABYREN",
       "L-TESTIROVANE",
       "L-TRASA",
-      "L-TUCHANTES"
+      "L-TUCHANTES",
+      "L-SHCHAP1ETES"
     ],
     "productivity": {
-      "totalLexemes": 12,
+      "totalLexemes": 13,
       "corpusFrequency": 72
     },
     "rootForm": "тес",
@@ -36881,13 +36887,14 @@
       "L-EGAZHE",
       "L-ZHYZHE_2",
       "L-NYKUERYLAZHE",
+      "L-KHUEGEZHEN",
       "L-KBDNEW-40916",
       "L-APAZHEV-P4-009",
       "L-APAZHEV-P4-010",
       "L-APAZHEV-P4-042"
     ],
     "productivity": {
-      "totalLexemes": 161,
+      "totalLexemes": 162,
       "corpusFrequency": 1780
     },
     "rootForm": "zha",
@@ -39890,11 +39897,12 @@
     "id": "WF-KHESHPAK",
     "_source": "faz4-split-wf-nyk",
     "lexemeIds": [
-      "L-HESHCHPAKE"
+      "L-HESHCHPAKE",
+      "L-KHESHPAK"
     ],
     "notes": "Samanlik sundurma. хьэщпакъ (saman golgeligi).",
     "productivity": {
-      "totalLexemes": 1,
+      "totalLexemes": 2,
       "corpusFrequency": 0
     },
     "conceptIds": [
@@ -98885,13 +98893,14 @@
       "L-WIKT-KBD-33576",
       "L-ISHCH1YK1A",
       "L-ISHCH1YK1",
+      "L-SHCH1YK1AGEZH",
       "L-KBDNEW-40919",
       "L-KBDNEW-40935"
     ],
     "notes": "DIMI ailesi (щӀыкӀ).",
     "productivity": {
-      "lemmaCount": 15,
-      "totalLexemes": 15,
+      "lemmaCount": 16,
+      "totalLexemes": 16,
       "corpusFrequency": 0
     },
     "_source": "lexemes-sync-2026",
@@ -169953,10 +169962,11 @@
     "notes": "шэцыку koku ailesi.",
     "_source": "roots.json",
     "lexemeIds": [
-      "L-SHETSYKUE"
+      "L-SHETSYKUE",
+      "L-SHETSYK1UE"
     ],
     "productivity": {
-      "totalLexemes": 1,
+      "totalLexemes": 2,
       "corpusFrequency": 0
     },
     "rootForm": "шэцыку",
@@ -171509,6 +171519,7 @@
       "L-ZEDEUGUESHEN",
       "L-UAUGUESHYN",
       "L-YAKHUEUGUESHYN",
+      "L-KHEUGUASHE",
       "L-APAZHEV-G7-06"
     ]
   },
@@ -173916,10 +173927,11 @@
     "_source": "notebooklm-curation-2026",
     "lexemeIds": [
       "L-UKHUEZE",
+      "L-KHUEMYZA",
       "L-KBDNEW-41002"
     ],
     "productivity": {
-      "totalLexemes": 2,
+      "totalLexemes": 3,
       "corpusFrequency": 0
     },
     "rootIds": [
@@ -182727,10 +182739,11 @@
     "notes": "щие = telkin, öğüt, nasihat",
     "lexemeIds": [
       "L-KEGEUSHCHIE",
+      "L-SHIEN",
       "L-SHCHIE"
     ],
     "productivity": {
-      "totalLexemes": 2,
+      "totalLexemes": 3,
       "corpusFrequency": 0
     },
     "rootForm": "щие",
@@ -183847,10 +183860,11 @@
     "morphemeIds": [],
     "notes": "зыгъэхьайнатӀэн = cimrileşmek, açgözlüleşmek",
     "lexemeIds": [
-      "L-ZYGEKHAYNAT1EN"
+      "L-ZYGEKHAYNAT1EN",
+      "L-KHAYNAT1E"
     ],
     "productivity": {
-      "totalLexemes": 1,
+      "totalLexemes": 2,
       "corpusFrequency": 0
     },
     "rootForm": "зыгъэхьайнатӀэн",
@@ -188254,5 +188268,225 @@
     "rootForm": "фӀэкӀыгъэншэ",
     "rootId": "R-F1EK1YGENSHE",
     "primaryMeaning": "çaresiz, güç, zorunlu; şart"
+  },
+  {
+    "id": "WF-KHUKHEGESHCH1YN",
+    "conceptIds": [
+      "HARM"
+    ],
+    "morphemeIds": [],
+    "notes": "Paket 3E yeni aile",
+    "_source": "curation-paket3e",
+    "lexemeIds": [
+      "L-KHUKHEGESHCH1YN"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "хухэгъэщӀын",
+    "rootId": "R-KHUKHEGESHCH1YN",
+    "primaryMeaning": "zarar vermek, zayiat verdirmek, ızrar"
+  },
+  {
+    "id": "WF-KHUSHCHEGUEZHYN",
+    "conceptIds": [
+      "REGRET"
+    ],
+    "morphemeIds": [],
+    "notes": "Paket 3E yeni aile",
+    "_source": "curation-paket3e",
+    "lexemeIds": [
+      "L-KHUSHCHEGUEZHYN"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "хущегъуэжын",
+    "rootId": "R-KHUSHCHEGUEZHYN",
+    "primaryMeaning": "hayıflanmak, pişmanlık duymak"
+  },
+  {
+    "id": "WF-KHUEGEZHYKHUN",
+    "conceptIds": [
+      "FAN"
+    ],
+    "morphemeIds": [],
+    "notes": "Paket 3E yeni aile",
+    "_source": "curation-paket3e",
+    "lexemeIds": [
+      "L-KHUEGEZHYKHUN"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "хуэгъэжьыхун",
+    "rootId": "R-KHUEGEZHYKHUN",
+    "primaryMeaning": "yellemek, havalandırmak"
+  },
+  {
+    "id": "WF-KHARYFE",
+    "conceptIds": [
+      "NET"
+    ],
+    "morphemeIds": [],
+    "notes": "Paket 3E yeni aile",
+    "_source": "curation-paket3e",
+    "lexemeIds": [
+      "L-KHARYFE"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "хъарыфэ",
+    "rootId": "R-KHARYFE",
+    "primaryMeaning": "ağsı, ağ örüntülü"
+  },
+  {
+    "id": "WF-KHEZYMYGEK1",
+    "conceptIds": [
+      "INSULATOR"
+    ],
+    "morphemeIds": [],
+    "notes": "Paket 3E yeni aile",
+    "_source": "curation-paket3e",
+    "lexemeIds": [
+      "L-KHEZYMYGEK1"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "хэзымыгъэкӀ",
+    "rootId": "R-KHEZYMYGEK1",
+    "primaryMeaning": "yalıtkan, izolatör"
+  },
+  {
+    "id": "WF-SHEKHYSHCH1E",
+    "conceptIds": [
+      "GRIEF"
+    ],
+    "morphemeIds": [],
+    "notes": "Paket 3E yeni aile",
+    "_source": "curation-paket3e",
+    "lexemeIds": [
+      "L-SHEKHYSHCH1E"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "шэхыщӀэ",
+    "rootId": "R-SHEKHYSHCH1E",
+    "primaryMeaning": "gam, keder, tasa"
+  },
+  {
+    "id": "WF-SHCHAK",
+    "conceptIds": [
+      "SOUND"
+    ],
+    "morphemeIds": [],
+    "notes": "Paket 3E yeni aile",
+    "_source": "curation-paket3e",
+    "lexemeIds": [
+      "L-SHCHAK"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "щакъ",
+    "rootId": "R-SHCHAK",
+    "primaryMeaning": "çat! (kırılma veya çarpma sesi)"
+  },
+  {
+    "id": "WF-SHCHK1EPSHCHEKHU",
+    "conceptIds": [
+      "BADGER"
+    ],
+    "morphemeIds": [],
+    "notes": "Paket 3E yeni aile",
+    "_source": "curation-paket3e",
+    "lexemeIds": [
+      "L-SHCHK1EPSHCHEKHU"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "щкӀэпщэхъу",
+    "rootId": "R-SHCHK1EPSHCHEKHU",
+    "primaryMeaning": "porsuk, margındak"
+  },
+  {
+    "id": "WF-SHCHTEZHYN",
+    "conceptIds": [
+      "DECEIVE"
+    ],
+    "morphemeIds": [],
+    "notes": "Paket 3E yeni aile",
+    "_source": "curation-paket3e",
+    "lexemeIds": [
+      "L-SHCHTEZHYN"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "щтэжын",
+    "rootId": "R-SHCHTEZHYN",
+    "primaryMeaning": "iğfal etmek, baştan çıkarmak, aldatmak"
+  },
+  {
+    "id": "WF-SHCHYKHEK1UEN",
+    "conceptIds": [
+      "SAD"
+    ],
+    "morphemeIds": [],
+    "notes": "Paket 3E yeni aile",
+    "_source": "curation-paket3e",
+    "lexemeIds": [
+      "L-SHCHYKHEK1UEN"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "щыхьэкӀуэн",
+    "rootId": "R-SHCHYKHEK1UEN",
+    "primaryMeaning": "üzülmek, kederlenmek"
+  },
+  {
+    "id": "WF-SHCH1YFASHCHKHE",
+    "conceptIds": [
+      "DISEASE"
+    ],
+    "morphemeIds": [],
+    "notes": "Paket 3E yeni aile",
+    "_source": "curation-paket3e",
+    "lexemeIds": [
+      "L-SHCH1YFASHCHKHE"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "щӀыфащхэ",
+    "rootId": "R-SHCH1YFASHCHKHE",
+    "primaryMeaning": "uyuz (hastalığı)"
   }
 ]

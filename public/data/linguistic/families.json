@@ -23184,12 +23184,12 @@
       "R-ZH"
     ],
     "rootCount": 51,
-    "lexemeCount": 109,
+    "lexemeCount": 110,
     "corpusFrequency": 859,
     "dialects": {
       "COMMON": 17,
       "ADY": 4,
-      "KBD": 88
+      "KBD": 89
     },
     "lexemeIds": [
       "L-DZE",
@@ -23292,6 +23292,7 @@
       "L-DZESHKHUE",
       "L-DZEPSHCHYSHKHUE",
       "L-SHCH1EDZE",
+      "L-KHEIDZE",
       "L-DZAPSHCHE",
       "L-DZEGASE",
       "L-KEBKITKHU",
@@ -38468,10 +38469,10 @@
       "R-GUESH"
     ],
     "rootCount": 1,
-    "lexemeCount": 22,
+    "lexemeCount": 23,
     "corpusFrequency": 0,
     "dialects": {
-      "KBD": 22
+      "KBD": 23
     },
     "lexemeIds": [
       "L-WIKT-KBD-31485",
@@ -38495,6 +38496,7 @@
       "L-ZEDEUGUESHEN",
       "L-UAUGUESHYN",
       "L-YAKHUEUGUESHYN",
+      "L-KHEUGUASHE",
       "L-APAZHEV-G7-06"
     ]
   },
@@ -51118,11 +51120,11 @@
       "R-XHW"
     ],
     "rootCount": 4,
-    "lexemeCount": 17,
+    "lexemeCount": 18,
     "corpusFrequency": 100,
     "dialects": {
       "COMMON": 4,
-      "KBD": 13
+      "KBD": 14
     },
     "lexemeIds": [
       "L-XEXA",
@@ -51139,6 +51141,7 @@
       "L-KHAKHYN",
       "L-KHUKHAKHA",
       "L-KHUKHEKHA",
+      "L-KHEZYKH",
       "L-KHAMYKHAUE",
       "L-KHEKHUAGE",
       "L-KBDNEW-40895"
@@ -51371,13 +51374,14 @@
       "R-HAE"
     ],
     "rootCount": 1,
-    "lexemeCount": 1,
+    "lexemeCount": 2,
     "corpusFrequency": 0,
     "dialects": {
-      "KBD": 1
+      "KBD": 2
     },
     "lexemeIds": [
-      "L-HESHCHPAKE"
+      "L-HESHCHPAKE",
+      "L-KHESHPAK"
     ]
   },
   {
@@ -53748,11 +53752,11 @@
       "R-ZHE"
     ],
     "rootCount": 29,
-    "lexemeCount": 481,
+    "lexemeCount": 482,
     "corpusFrequency": 6333,
     "dialects": {
       "COMMON": 229,
-      "KBD": 196,
+      "KBD": 197,
       "ADY": 56
     },
     "lexemeIds": [
@@ -54218,6 +54222,7 @@
       "L-ZEKHYKHA",
       "L-UKHYGUE",
       "L-UKHYGEM",
+      "L-KHUKHEGEKHUEN",
       "L-KHYT1UALE",
       "L-KHY1UFE",
       "L-KHEKHYGUE",
@@ -91049,11 +91054,11 @@
       "R-ZH"
     ],
     "rootCount": 26,
-    "lexemeCount": 118,
+    "lexemeCount": 119,
     "corpusFrequency": 1002,
     "dialects": {
       "ADY": 16,
-      "KBD": 55,
+      "KBD": 56,
       "COMMON": 47
     },
     "lexemeIds": [
@@ -91171,6 +91176,7 @@
       "L-PSHCHYNYN",
       "L-PSHCHYSHCHKHUE",
       "L-UPSHCHYNYFYN",
+      "L-TSYDZHANYPSHCH",
       "L-YAMYPSHCHYNA",
       "L-PSHCHYZEKHUES",
       "L-KHEKHYGUE-37952",
@@ -103951,11 +103957,11 @@
       "R-ZHESHCH_2"
     ],
     "rootCount": 89,
-    "lexemeCount": 457,
+    "lexemeCount": 458,
     "corpusFrequency": 10130,
     "dialects": {
       "COMMON": 178,
-      "KBD": 193,
+      "KBD": 194,
       "ADY": 86
     },
     "lexemeIds": [
@@ -104412,6 +104418,7 @@
       "L-ZESHYGEKHEN",
       "L-KYPSHCHYGUGYN",
       "L-KHUESHCHYGUE",
+      "L-SHYGETYZHYGUE",
       "L-KBDNEW-40892",
       "L-APAZHEV-G12-04",
       "L-SHAKO-ADY",
@@ -106518,10 +106525,10 @@
       "R-SHCHYK"
     ],
     "rootCount": 1,
-    "lexemeCount": 15,
+    "lexemeCount": 16,
     "corpusFrequency": 0,
     "dialects": {
-      "KBD": 12,
+      "KBD": 13,
       "COMMON": 3
     },
     "lexemeIds": [
@@ -106538,6 +106545,7 @@
       "L-WIKT-KBD-33576",
       "L-ISHCH1YK1A",
       "L-ISHCH1YK1",
+      "L-SHCH1YK1AGEZH",
       "L-KBDNEW-40919",
       "L-KBDNEW-40935"
     ]
@@ -108131,13 +108139,14 @@
       "R-SHETSYKU"
     ],
     "rootCount": 1,
-    "lexemeCount": 1,
+    "lexemeCount": 2,
     "corpusFrequency": 0,
     "dialects": {
-      "KBD": 1
+      "KBD": 2
     },
     "lexemeIds": [
-      "L-SHETSYKUE"
+      "L-SHETSYKUE",
+      "L-SHETSYK1UE"
     ]
   },
   {
@@ -118432,12 +118441,12 @@
       "R-TӀES"
     ],
     "rootCount": 6,
-    "lexemeCount": 12,
+    "lexemeCount": 13,
     "corpusFrequency": 72,
     "dialects": {
       "COMMON": 6,
       "ADY": 2,
-      "KBD": 4
+      "KBD": 5
     },
     "lexemeIds": [
       "L-TES",
@@ -118451,7 +118460,8 @@
       "L-TESABYREN",
       "L-TESTIROVANE",
       "L-TRASA",
-      "L-TUCHANTES"
+      "L-TUCHANTES",
+      "L-SHCHAP1ETES"
     ]
   },
   {
@@ -146080,12 +146090,12 @@
       "R-ZHYZH"
     ],
     "rootCount": 78,
-    "lexemeCount": 161,
+    "lexemeCount": 162,
     "corpusFrequency": 1780,
     "dialects": {
       "COMMON": 80,
       "ADY": 15,
-      "KBD": 66
+      "KBD": 67
     },
     "lexemeIds": [
       "L-ZHE",
@@ -146245,6 +146255,7 @@
       "L-EGAZHE",
       "L-ZHYZHE_2",
       "L-NYKUERYLAZHE",
+      "L-KHUEGEZHEN",
       "L-KBDNEW-40916",
       "L-APAZHEV-P4-009",
       "L-APAZHEV-P4-010",
@@ -151972,13 +151983,14 @@
       "R-KHUEZE"
     ],
     "rootCount": 1,
-    "lexemeCount": 2,
+    "lexemeCount": 3,
     "corpusFrequency": 0,
     "dialects": {
-      "KBD": 2
+      "KBD": 3
     },
     "lexemeIds": [
       "L-UKHUEZE",
+      "L-KHUEMYZA",
       "L-KBDNEW-41002"
     ]
   },
@@ -159012,13 +159024,14 @@
       "R-SHCHIE"
     ],
     "rootCount": 1,
-    "lexemeCount": 2,
+    "lexemeCount": 3,
     "corpusFrequency": 0,
     "dialects": {
-      "KBD": 2
+      "KBD": 3
     },
     "lexemeIds": [
       "L-KEGEUSHCHIE",
+      "L-SHIEN",
       "L-SHCHIE"
     ]
   },
@@ -159867,13 +159880,14 @@
       "R-ZYGEKHAYNAT1EN"
     ],
     "rootCount": 1,
-    "lexemeCount": 1,
+    "lexemeCount": 2,
     "corpusFrequency": 0,
     "dialects": {
-      "KBD": 1
+      "KBD": 2
     },
     "lexemeIds": [
-      "L-ZYGEKHAYNAT1EN"
+      "L-ZYGEKHAYNAT1EN",
+      "L-KHAYNAT1E"
     ]
   },
   {
@@ -163297,5 +163311,192 @@
     "rootId": "R-F1EK1YGENSHE",
     "rootForm": "фӀэкӀыгъэншэ",
     "primaryMeaning": "çaresiz, güç, zorunlu; şart"
+  },
+  {
+    "id": "WF-KHUKHEGESHCH1YN",
+    "kind": "root-family",
+    "rootIds": [],
+    "rootCount": 0,
+    "lexemeCount": 1,
+    "corpusFrequency": 0,
+    "dialects": {
+      "KBD": 1
+    },
+    "lexemeIds": [
+      "L-KHUKHEGESHCH1YN"
+    ],
+    "rootId": "R-KHUKHEGESHCH1YN",
+    "rootForm": "хухэгъэщӀын",
+    "primaryMeaning": "zarar vermek, zayiat verdirmek, ızrar"
+  },
+  {
+    "id": "WF-KHUSHCHEGUEZHYN",
+    "kind": "root-family",
+    "rootIds": [],
+    "rootCount": 0,
+    "lexemeCount": 1,
+    "corpusFrequency": 0,
+    "dialects": {
+      "KBD": 1
+    },
+    "lexemeIds": [
+      "L-KHUSHCHEGUEZHYN"
+    ],
+    "rootId": "R-KHUSHCHEGUEZHYN",
+    "rootForm": "хущегъуэжын",
+    "primaryMeaning": "hayıflanmak, pişmanlık duymak"
+  },
+  {
+    "id": "WF-KHUEGEZHYKHUN",
+    "kind": "root-family",
+    "rootIds": [],
+    "rootCount": 0,
+    "lexemeCount": 1,
+    "corpusFrequency": 0,
+    "dialects": {
+      "KBD": 1
+    },
+    "lexemeIds": [
+      "L-KHUEGEZHYKHUN"
+    ],
+    "rootId": "R-KHUEGEZHYKHUN",
+    "rootForm": "хуэгъэжьыхун",
+    "primaryMeaning": "yellemek, havalandırmak"
+  },
+  {
+    "id": "WF-KHARYFE",
+    "kind": "root-family",
+    "rootIds": [],
+    "rootCount": 0,
+    "lexemeCount": 1,
+    "corpusFrequency": 0,
+    "dialects": {
+      "KBD": 1
+    },
+    "lexemeIds": [
+      "L-KHARYFE"
+    ],
+    "rootId": "R-KHARYFE",
+    "rootForm": "хъарыфэ",
+    "primaryMeaning": "ağsı, ağ örüntülü"
+  },
+  {
+    "id": "WF-KHEZYMYGEK1",
+    "kind": "root-family",
+    "rootIds": [],
+    "rootCount": 0,
+    "lexemeCount": 1,
+    "corpusFrequency": 0,
+    "dialects": {
+      "KBD": 1
+    },
+    "lexemeIds": [
+      "L-KHEZYMYGEK1"
+    ],
+    "rootId": "R-KHEZYMYGEK1",
+    "rootForm": "хэзымыгъэкӀ",
+    "primaryMeaning": "yalıtkan, izolatör"
+  },
+  {
+    "id": "WF-SHEKHYSHCH1E",
+    "kind": "root-family",
+    "rootIds": [],
+    "rootCount": 0,
+    "lexemeCount": 1,
+    "corpusFrequency": 0,
+    "dialects": {
+      "KBD": 1
+    },
+    "lexemeIds": [
+      "L-SHEKHYSHCH1E"
+    ],
+    "rootId": "R-SHEKHYSHCH1E",
+    "rootForm": "шэхыщӀэ",
+    "primaryMeaning": "gam, keder, tasa"
+  },
+  {
+    "id": "WF-SHCHAK",
+    "kind": "root-family",
+    "rootIds": [],
+    "rootCount": 0,
+    "lexemeCount": 1,
+    "corpusFrequency": 0,
+    "dialects": {
+      "KBD": 1
+    },
+    "lexemeIds": [
+      "L-SHCHAK"
+    ],
+    "rootId": "R-SHCHAK",
+    "rootForm": "щакъ",
+    "primaryMeaning": "çat! (kırılma veya çarpma sesi)"
+  },
+  {
+    "id": "WF-SHCHK1EPSHCHEKHU",
+    "kind": "root-family",
+    "rootIds": [],
+    "rootCount": 0,
+    "lexemeCount": 1,
+    "corpusFrequency": 0,
+    "dialects": {
+      "KBD": 1
+    },
+    "lexemeIds": [
+      "L-SHCHK1EPSHCHEKHU"
+    ],
+    "rootId": "R-SHCHK1EPSHCHEKHU",
+    "rootForm": "щкӀэпщэхъу",
+    "primaryMeaning": "porsuk, margındak"
+  },
+  {
+    "id": "WF-SHCHTEZHYN",
+    "kind": "root-family",
+    "rootIds": [],
+    "rootCount": 0,
+    "lexemeCount": 1,
+    "corpusFrequency": 0,
+    "dialects": {
+      "KBD": 1
+    },
+    "lexemeIds": [
+      "L-SHCHTEZHYN"
+    ],
+    "rootId": "R-SHCHTEZHYN",
+    "rootForm": "щтэжын",
+    "primaryMeaning": "iğfal etmek, baştan çıkarmak, aldatmak"
+  },
+  {
+    "id": "WF-SHCHYKHEK1UEN",
+    "kind": "root-family",
+    "rootIds": [],
+    "rootCount": 0,
+    "lexemeCount": 1,
+    "corpusFrequency": 0,
+    "dialects": {
+      "KBD": 1
+    },
+    "lexemeIds": [
+      "L-SHCHYKHEK1UEN"
+    ],
+    "rootId": "R-SHCHYKHEK1UEN",
+    "rootForm": "щыхьэкӀуэн",
+    "primaryMeaning": "üzülmek, kederlenmek"
+  },
+  {
+    "id": "WF-SHCH1YFASHCHKHE",
+    "kind": "root-family",
+    "rootIds": [],
+    "rootCount": 0,
+    "lexemeCount": 1,
+    "corpusFrequency": 0,
+    "dialects": {
+      "KBD": 1
+    },
+    "lexemeIds": [
+      "L-SHCH1YFASHCHKHE"
+    ],
+    "rootId": "R-SHCH1YFASHCHKHE",
+    "rootForm": "щӀыфащхэ",
+    "primaryMeaning": "uyuz (hastalığı)"
   }
 ]
