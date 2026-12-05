@@ -16,8 +16,8 @@ const load = (name) => {
   const raw = fs.readFileSync(p, 'utf8');
   const nl = raw.indexOf('\n');
   files.set(name, {
-    p,
-    raw,
+    p, raw,
+    crlf: raw.includes('\r\n'),
     indent: nl < 0 ? undefined : (raw.slice(nl + 1).match(/^(\s+)/)?.[1].length ?? 2),
     data: JSON.parse(raw),
   });
@@ -68,9 +68,10 @@ if (fam) {
 }
 
 console.log((APPLY ? 'UYGULANIYOR' : 'DRY-RUN') + ' - ' + touched.length + ' lexeme: ' + touched.join(', '));
-if (touched.length === 0) console.log('UYARI: hic lexeme dokunulmadi, eski kok yine de silinecek');
 for (const [name, f] of files) {
-  const out = JSON.stringify(f.data, null, f.indent);
+  let out = JSON.stringify(f.data, null, f.indent);
+  if (f.crlf) out = out.replace(/\n/g, '\r\n');
+  if (f.raw.endsWith('\n') && !out.endsWith('\n')) out += f.crlf ? '\r\n' : '\n';
   console.log('  ' + name + ': ' + f.raw.length + ' -> ' + out.length + ' bayt' + (out === f.raw ? ' (degismedi)' : ''));
   if (APPLY && out !== f.raw) fs.writeFileSync(f.p, out, 'utf8');
 }
