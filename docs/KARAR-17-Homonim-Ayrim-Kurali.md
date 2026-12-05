@@ -70,6 +70,12 @@ hariç tutuldu, filtre/HOLD oluşmadı. Yeni concept notları (KARAR-16 ikinci o
 bekler): L-NA (CONE→SURPRISE?), L-GHUNEGHUU (HOUSEWIFE→NEAR?), L-BZADZHAGHE
 (LOVE→WICKED?), L-MYKHUMI (SPARE→HOPELESS?), L-K1UER (GO→HERD?).
 
+**Batch 36 (2026-12-06, commit `9a06f950` içinde):** 20 tek-tanımlı kayıt daha
+(L-TEMEM … L-TYGHE). Yeni concept notları (KARAR-16 ikinci onayı bekler):
+L-PSYF (MIND→WET? — tanım: ıslak/sulu), L-TEREZ (CORRECT→SCALE? — tanım: terazi),
+L-ILHHEN (LEG_FOOT→PUT_IN? — tanım: içine koymak), L-XUEMYDEU (NOT→DIFFERENT?),
+L-IPKE (BASIS→ACCORDING_TO? — tanım: -e göre), L-SHCHHEZH (SELF→ANYONE?).
+
 **Concept notlarına Batch 33 ekleri (kullanıcı kaynak teyitli):** щапхъэ
 `PLANT_KINGDOM → MEASURE` (мера/ölçü), къалэн `CITY → DUTY/TASK`
 (обязанность, задание — etiket къалэ/şehir ile karışmış).
