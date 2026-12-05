@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-05T22:38:19.151Z",
+  "generatedAt": "2026-12-05T23:09:23.732Z",
   "posDistribution": {
     "noun": 19218,
     "verb": 15975,
-    "adj": 3122,
+    "adj": 3121,
     "num": 120,
     "part": 94,
     "pron": 75,
@@ -19,8 +19,8 @@
   "posEmpty": 0,
   "invalidPos": 0,
   "posMismatch": 0,
-  "formDuplicateGroups": 40,
-  "formDuplicateRecords": 87,
+  "formDuplicateGroups": 38,
+  "formDuplicateRecords": 84,
   "duplicateGroups": [
     {
       "form": "тырку",
@@ -208,7 +208,8 @@
       "form": "бзаджэ",
       "ids": [
         "L-BZADZHE",
-        "L-BZADZHE-2"
+        "L-BZADZHE-2",
+        "L-BZADZHE-3"
       ]
     },
     {
@@ -244,13 +245,6 @@
       "ids": [
         "L-UEY",
         "L-UEY-INTERJ"
-      ]
-    },
-    {
-      "form": "зэпыу",
-      "ids": [
-        "L-ZEPYU",
-        "L-ZEPU"
       ]
     },
     {
@@ -300,13 +294,6 @@
       "ids": [
         "L-ATE-COMMON",
         "L-ATE-CONJ"
-      ]
-    },
-    {
-      "form": "анэш",
-      "ids": [
-        "L-ANESH-MATERNAL-KBD",
-        "L-ANESH"
       ]
     }
   ]

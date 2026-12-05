@@ -20,7 +20,7 @@
       "kabardian": "гу"
     },
     "productivity": {
-      "lemmaCount": 1237,
+      "lemmaCount": 1239,
       "corpusFrequency": 22422,
       "compoundCount": 22,
       "adyFreq": 5995,
@@ -3823,7 +3823,7 @@
       "kabardian": "нэ"
     },
     "productivity": {
-      "lemmaCount": 527,
+      "lemmaCount": 530,
       "corpusFrequency": 13911,
       "compoundCount": 12,
       "adyFreq": 5959,
@@ -5448,6 +5448,7 @@
         "WATER",
         "WATER_HEATER",
         "WELL",
+        "WET",
         "WOMAN",
         "WOOD",
         "WORM",
@@ -5785,7 +5786,7 @@
       "kabardian": "Ӏэ"
     },
     "productivity": {
-      "lemmaCount": 1185,
+      "lemmaCount": 1186,
       "corpusFrequency": 22179,
       "compoundCount": 8,
       "adyFreq": 2880,
@@ -8466,7 +8467,7 @@
       "kabardian": "лъэ"
     },
     "productivity": {
-      "lemmaCount": 1028,
+      "lemmaCount": 1033,
       "compoundCount": 5,
       "corpusFrequency": 15949,
       "adyFreq": 4531,
@@ -11100,7 +11101,7 @@
       "kabardian": "пэ"
     },
     "productivity": {
-      "lemmaCount": 351,
+      "lemmaCount": 353,
       "compoundCount": 100,
       "corpusFrequency": 18288,
       "adyFreq": 1928,
@@ -12480,7 +12481,7 @@
       "kabardian": "пӀэ"
     },
     "productivity": {
-      "lemmaCount": 103,
+      "lemmaCount": 104,
       "corpusFrequency": 510,
       "compoundCount": 40,
       "adyFreq": 353,
@@ -14525,7 +14526,7 @@
       "kabardian": "фэ"
     },
     "productivity": {
-      "lemmaCount": 245,
+      "lemmaCount": 252,
       "dictionarySources": 19,
       "corpusFrequency": 7106,
       "adyFreq": 8030,
@@ -17571,7 +17572,7 @@
       "kabardian": "щэ"
     },
     "productivity": {
-      "lemmaCount": 300,
+      "lemmaCount": 301,
       "dictionarySources": 12,
       "corpusFrequency": 8102,
       "adyFreq": 816,
@@ -17930,6 +17931,7 @@
         "CRY",
         "CUCUMBER",
         "CUKUR",
+        "DIFFERENT",
         "DOGWOOD",
         "DOWN",
         "DRAG",
@@ -18346,7 +18348,7 @@
       "kabardian": "шэ"
     },
     "productivity": {
-      "lemmaCount": 449,
+      "lemmaCount": 453,
       "dictionarySources": 18,
       "corpusFrequency": 13292,
       "adyFreq": 816,
@@ -20483,7 +20485,7 @@
       "kabardian": "хы"
     },
     "productivity": {
-      "lemmaCount": 487,
+      "lemmaCount": 489,
       "dictionarySources": 12,
       "corpusFrequency": 6329,
       "adyFreq": 897,
@@ -22914,7 +22916,7 @@
       "kabardian": "дзэ"
     },
     "productivity": {
-      "lemmaCount": 87,
+      "lemmaCount": 88,
       "corpusFrequency": 573,
       "compoundCount": 2,
       "adyFreq": 506,
@@ -23592,7 +23594,7 @@
       "kabardian": "джэд"
     },
     "productivity": {
-      "lemmaCount": 86,
+      "lemmaCount": 87,
       "corpusFrequency": 208,
       "compoundCount": 1,
       "adyFreq": 26,
@@ -23861,7 +23863,7 @@
       "kabardian": "шхуэ"
     },
     "productivity": {
-      "lemmaCount": 35,
+      "lemmaCount": 36,
       "corpusFrequency": 147,
       "compoundCount": 2,
       "adyFreq": 0,
@@ -24302,7 +24304,7 @@
       "kabardian": "къуэ"
     },
     "productivity": {
-      "lemmaCount": 84,
+      "lemmaCount": 85,
       "corpusFrequency": 953,
       "compoundCount": 2,
       "adyFreq": 0,
@@ -25118,7 +25120,8 @@
       "compoundCount": 3,
       "corpusFrequency": 21,
       "adyFreq": 287,
-      "kbdFreq": 922
+      "kbdFreq": 922,
+      "lexemeCount": 19
     },
     "derivedWords": [
       {
@@ -25155,7 +25158,6 @@
         "L-WIKT-KBD-29300",
         "L-LENYKUANE",
         "L-NENEZH",
-        "L-ANESH-MATERNAL-KBD",
         "L-ANESH",
         "L-NANEZH-ADY"
       ],
@@ -25197,7 +25199,6 @@
       "L-WIKT-KBD-29300",
       "L-LENYKUANE",
       "L-NENEZH",
-      "L-ANESH-MATERNAL-KBD",
       "L-ANESH",
       "L-NANEZH-ADY"
     ]
@@ -26249,7 +26250,7 @@
       "L-LEKUMBLA"
     ],
     "productivity": {
-      "lemmaCount": 217,
+      "lemmaCount": 218,
       "corpusFrequency": 3422
     }
   },
@@ -26808,7 +26809,7 @@
       "L-KHEKHYGUE-38029"
     ],
     "productivity": {
-      "lemmaCount": 15,
+      "lemmaCount": 16,
       "corpusFrequency": 263
     }
   },
@@ -26828,7 +26829,7 @@
       "kabardian": "щы"
     },
     "productivity": {
-      "lemmaCount": 456,
+      "lemmaCount": 459,
       "corpusFrequency": 10017
     },
     "notes": "C-11.4: uc koku.",
@@ -28988,7 +28989,7 @@
     "primaryMeaning": "erkek, adam",
     "productivity": {
       "corpusFrequency": 1029,
-      "lemmaCount": 125
+      "lemmaCount": 126
     },
     "wordFamily": {
       "id": "WF-LIY",
@@ -29523,7 +29524,7 @@
     "primaryMeaning": "tohum, çekirdek",
     "productivity": {
       "corpusFrequency": 161,
-      "lemmaCount": 16
+      "lemmaCount": 18
     },
     "wordFamily": {
       "id": "WF-ZHYL",
@@ -29933,7 +29934,7 @@
     "primaryMeaning": "tanrı (homonym: yıkamak)",
     "productivity": {
       "corpusFrequency": 6813,
-      "lemmaCount": 117
+      "lemmaCount": 118
     },
     "wordFamily": {
       "id": "WF-TKH",
@@ -32183,7 +32184,7 @@
     "primaryMeaning": "at, beygir (horse)",
     "productivity": {
       "corpusFrequency": 6788,
-      "lemmaCount": 327
+      "lemmaCount": 328
     },
     "wordFamily": {
       "id": "WF-SHY",
@@ -33001,7 +33002,7 @@
     "primaryMeaning": "kapı (бжэ)",
     "productivity": {
       "corpusFrequency": 58,
-      "lemmaCount": 50
+      "lemmaCount": 51
     },
     "wordFamily": {
       "id": "WF-BZHE",
@@ -33156,7 +33157,7 @@
     "primaryMeaning": "ciddiyet, ciddi",
     "productivity": {
       "corpusFrequency": 1331,
-      "lemmaCount": 37
+      "lemmaCount": 38
     },
     "wordFamily": {
       "id": "WF-FIE",
@@ -33421,7 +33422,7 @@
     "primaryMeaning": "prens, bey, soylu",
     "productivity": {
       "corpusFrequency": 1016,
-      "lemmaCount": 115
+      "lemmaCount": 116
     },
     "wordFamily": {
       "id": "WF-PSHCHY",
@@ -33843,7 +33844,7 @@
     "primaryMeaning": "fayda, yarar",
     "productivity": {
       "corpusFrequency": 233,
-      "lemmaCount": 23
+      "lemmaCount": 24
     },
     "wordFamily": {
       "id": "WF-SEB",
@@ -33863,6 +33864,7 @@
         "L-KEESEBEPYN",
         "L-ESEBEUEN",
         "L-SEBEPYN",
+        "L-AUTO-01432",
         "L-AUTO-01566",
         "L-WIKT-KBD-28173",
         "L-WIKT-KBD-28174",
@@ -33903,6 +33905,7 @@
       "L-KEESEBEPYN",
       "L-ESEBEUEN",
       "L-SEBEPYN",
+      "L-AUTO-01432",
       "L-AUTO-01566",
       "L-WIKT-KBD-28173",
       "L-WIKT-KBD-28174",
@@ -36537,7 +36540,7 @@
     "primaryMeaning": "zengin, varlıklı",
     "productivity": {
       "corpusFrequency": 746,
-      "lemmaCount": 88
+      "lemmaCount": 89
     },
     "wordFamily": {
       "id": "WF-KU",
@@ -37071,7 +37074,7 @@
     "primaryMeaning": "zaman, vakit, devir, dönem",
     "productivity": {
       "corpusFrequency": 452,
-      "lemmaCount": 11
+      "lemmaCount": 12
     },
     "wordFamily": {
       "id": "WF-ZEM",
@@ -37875,7 +37878,7 @@
     "primaryMeaning": "ülke, devlet",
     "productivity": {
       "corpusFrequency": 317,
-      "lemmaCount": 11
+      "lemmaCount": 12
     },
     "wordFamily": {
       "id": "WF-KE",
@@ -39024,7 +39027,7 @@
       "L-APAZHEV-P3-060"
     ],
     "productivity": {
-      "lemmaCount": 95,
+      "lemmaCount": 96,
       "corpusFrequency": 5155
     },
     "meaning": "dayı, anne tarafından akraba",
@@ -39626,7 +39629,7 @@
       "L-ZEBGHEDET-KBD"
     ],
     "productivity": {
-      "lemmaCount": 117,
+      "lemmaCount": 118,
       "corpusFrequency": 4018
     }
   },
@@ -40809,7 +40812,7 @@
       "L-APAZHEV-P3-062"
     ],
     "productivity": {
-      "lemmaCount": 221,
+      "lemmaCount": 223,
       "corpusFrequency": 1848
     }
   },
@@ -41726,7 +41729,7 @@
       "L-HAKUNOV-PLANT-215"
     ],
     "productivity": {
-      "lemmaCount": 322,
+      "lemmaCount": 323,
       "corpusFrequency": 795
     }
   },
@@ -43276,7 +43279,7 @@
       "L-PKHASHSHO-ADY"
     ],
     "productivity": {
-      "lemmaCount": 142,
+      "lemmaCount": 143,
       "corpusFrequency": 1222
     }
   },
@@ -43840,7 +43843,7 @@
       "L-KHEKHYGUE-37742"
     ],
     "productivity": {
-      "lemmaCount": 4,
+      "lemmaCount": 5,
       "corpusFrequency": 30
     },
     "meaning": "sandalye",
@@ -46526,7 +46529,7 @@
       "L-SHCHAP1ETES"
     ],
     "productivity": {
-      "lemmaCount": 10,
+      "lemmaCount": 12,
       "corpusFrequency": 72
     }
   },
@@ -46979,7 +46982,7 @@
       "L-APAZHEV-P1-060"
     ],
     "productivity": {
-      "lemmaCount": 19,
+      "lemmaCount": 20,
       "corpusFrequency": 72
     }
   },
@@ -47246,7 +47249,7 @@
       "L-SYNY"
     ],
     "productivity": {
-      "lemmaCount": 19,
+      "lemmaCount": 20,
       "corpusFrequency": 92
     },
     "notes": "Homonim kök (Kumahov kök listesi, ayrı maddeler):\n- s. 400: yem/karma yem (Ӏус — doğrulandı: \"корм, фураж\"; Ӏуэ 'ağız' ile karıştırma)\n- s. 713: zayıf, güçsüz, dar (Ӏэслъэс — doğrulandı: \"тесный; тщедушный\", Ӏэ+лъэ)\n- s. 714: yaya (лъэс — doğrulandı: \"пеший\", лъэ 'ayak')\n- s. 799: ne (сыт — doğrulandı: \"что\"; щыт kök değildir, щытын \"durmak\" fiilindedir)\n- s. 884: varmak/erişmek (къэсын); toplamak (зэхуэхьэсын); nasip olmak (лъысын)\n- s. 885: oturmak (тӀысын, дэсын, сэсын, бгъэдэсын — lok. preverb'lerle); хэсэн \"dikmek/gömüp dikmek, meclis kurmak\" (I: сажать/вкопать, II: совещаться — doğrulandı)\n- s. 887: yanmak/yakmak, üşümek (сын II — doğrulandı: \"гореть\", сырын)\n- s. 888: yüzmek (эсын)\n- s. 889: titremek (щысын)\n- s. 1154: layık görmek (эпэсын, зэпэсын)\n- s. 1289: işaret parçacığı (мыс — doğrulandı: \"there, over there; here\"; мес \"here you go\")\nKişi öneki щы- (1. tekil değil) kök değildir.",
@@ -48684,7 +48687,7 @@
       "L-APAZHEV-XAB-43"
     ],
     "productivity": {
-      "lemmaCount": 40,
+      "lemmaCount": 41,
       "corpusFrequency": 471
     }
   },
@@ -48867,7 +48870,7 @@
       "L-KHEKHYGUE-38041"
     ],
     "productivity": {
-      "lemmaCount": 10,
+      "lemmaCount": 11,
       "corpusFrequency": 81
     }
   },
@@ -54047,7 +54050,7 @@
       "L-KBDNEW-41008"
     ],
     "productivity": {
-      "lemmaCount": 270,
+      "lemmaCount": 271,
       "corpusFrequency": 497
     },
     "wordFamily": {
@@ -54609,7 +54612,7 @@
     ],
     "kategori": "numeral_root",
     "productivity": {
-      "lemmaCount": 25,
+      "lemmaCount": 27,
       "corpusFrequency": 327
     },
     "notes": "Tek heceli öz sayı kökü (2). Sevgi anlamı ikincil.",
@@ -57463,7 +57466,7 @@
       "0": "l",
       "1": "o",
       "2": "w",
-      "lemmaCount": 1,
+      "lemmaCount": 2,
       "corpusFrequency": 5
     },
     "notes": "Faz 15B kalan",
@@ -59402,7 +59405,7 @@
     "productivity": {
       "lexemeCount": 175,
       "conceptCount": 112,
-      "lemmaCount": 175,
+      "lemmaCount": 176,
       "corpusFrequency": 11835
     },
     "_source": "lexemes-sync-2026",
@@ -60023,7 +60026,7 @@
     "productivity": {
       "lexemeCount": 22,
       "conceptCount": 19,
-      "lemmaCount": 22,
+      "lemmaCount": 24,
       "corpusFrequency": 321
     },
     "_source": "lexemes-sync-2026",
@@ -61398,7 +61401,6 @@
       "L-PERYUEN",
       "L-SHCHHERYUEN",
       "L-ZEPRYUUE",
-      "L-ZEPYU",
       "L-TEUTYN",
       "L-ZEPEUE",
       "L-SHENTIUE",
@@ -61628,7 +61630,7 @@
       "L-APAZHEV-XAB-37"
     ],
     "productivity": {
-      "lexemeCount": 272,
+      "lexemeCount": 271,
       "conceptCount": 179,
       "lemmaCount": 272,
       "corpusFrequency": 14215
@@ -61681,7 +61683,6 @@
         "L-PERYUEN",
         "L-SHCHHERYUEN",
         "L-ZEPRYUUE",
-        "L-ZEPYU",
         "L-TEUTYN",
         "L-ZEPEUE",
         "L-SHENTIUE",
@@ -62612,7 +62613,7 @@
     "productivity": {
       "lexemeCount": 201,
       "conceptCount": 131,
-      "lemmaCount": 201,
+      "lemmaCount": 203,
       "corpusFrequency": 453
     },
     "_source": "lexemes-sync-2026",
@@ -63579,7 +63580,7 @@
     "productivity": {
       "lexemeCount": 179,
       "conceptCount": 119,
-      "lemmaCount": 180,
+      "lemmaCount": 183,
       "corpusFrequency": 1813
     },
     "_source": "lexemes-sync-2026",
@@ -65491,7 +65492,7 @@
     "productivity": {
       "lexemeCount": 285,
       "conceptCount": 197,
-      "lemmaCount": 285,
+      "lemmaCount": 288,
       "corpusFrequency": 1479
     },
     "_source": "lexemes-sync-2026",
@@ -66321,7 +66322,7 @@
     "productivity": {
       "lexemeCount": 23,
       "conceptCount": 17,
-      "lemmaCount": 23,
+      "lemmaCount": 24,
       "corpusFrequency": 0
     },
     "_source": "lexemes-sync-2026",
@@ -66608,7 +66609,7 @@
     "productivity": {
       "lexemeCount": 5,
       "conceptCount": 4,
-      "lemmaCount": 5,
+      "lemmaCount": 6,
       "corpusFrequency": 50
     },
     "_source": "lexemes-sync-2026",
@@ -69698,7 +69699,7 @@
     "productivity": {
       "lexemeCount": 115,
       "conceptCount": 92,
-      "lemmaCount": 115,
+      "lemmaCount": 116,
       "corpusFrequency": 735
     },
     "_source": "lexemes-sync-2026",
@@ -74048,7 +74049,7 @@
     "productivity": {
       "lexemeCount": 3,
       "conceptCount": 3,
-      "lemmaCount": 3,
+      "lemmaCount": 5,
       "corpusFrequency": 16
     },
     "_source": "lexemes-sync-2026",
@@ -76082,7 +76083,7 @@
     "productivity": {
       "lexemeCount": 372,
       "conceptCount": 176,
-      "lemmaCount": 373,
+      "lemmaCount": 374,
       "corpusFrequency": 1108
     },
     "_source": "lexemes-sync-2026",
@@ -76715,7 +76716,7 @@
     "productivity": {
       "lexemeCount": 2,
       "conceptCount": 2,
-      "lemmaCount": 2,
+      "lemmaCount": 3,
       "corpusFrequency": 20
     },
     "_source": "lexemes-sync-2026",
@@ -77321,7 +77322,7 @@
     "productivity": {
       "lexemeCount": 114,
       "conceptCount": 91,
-      "lemmaCount": 114,
+      "lemmaCount": 115,
       "corpusFrequency": 318
     },
     "_source": "lexemes-sync-2026",
@@ -78518,7 +78519,7 @@
     "productivity": {
       "lexemeCount": 288,
       "conceptCount": 171,
-      "lemmaCount": 288,
+      "lemmaCount": 290,
       "corpusFrequency": 1002
     },
     "_source": "lexemes-sync-2026",
@@ -79321,7 +79322,7 @@
     "productivity": {
       "lexemeCount": 12,
       "conceptCount": 12,
-      "lemmaCount": 13,
+      "lemmaCount": 14,
       "corpusFrequency": 10
     },
     "_source": "lexemes-sync-2026",
@@ -81796,12 +81797,13 @@
       "L-TEREZY",
       "L-UT-EREZA",
       "L-WIKT-KBD-28669",
-      "L-WIKT-KBD-30755"
+      "L-WIKT-KBD-30755",
+      "L-TEREZ-2"
     ],
     "productivity": {
       "lexemeCount": 8,
       "conceptCount": 8,
-      "lemmaCount": 8,
+      "lemmaCount": 9,
       "corpusFrequency": 9
     },
     "_source": "lexemes-sync-2026",
@@ -81815,10 +81817,12 @@
         "L-TEREZY",
         "L-UT-EREZA",
         "L-WIKT-KBD-28669",
-        "L-WIKT-KBD-30755"
+        "L-WIKT-KBD-30755",
+        "L-TEREZ-2"
       ],
       "conceptIds": [
         "COME",
+        "COMPASS",
         "NOT",
         "ONCE",
         "SCALE",
@@ -84120,7 +84124,7 @@
     "productivity": {
       "lexemeCount": 7,
       "conceptCount": 6,
-      "lemmaCount": 7,
+      "lemmaCount": 8,
       "corpusFrequency": 8
     },
     "_source": "lexemes-sync-2026",
@@ -89995,7 +89999,7 @@
     "productivity": {
       "lexemeCount": 265,
       "conceptCount": 156,
-      "lemmaCount": 265,
+      "lemmaCount": 266,
       "corpusFrequency": 339
     },
     "_source": "lexemes-sync-2026",
@@ -97210,7 +97214,7 @@
     "productivity": {
       "lexemeCount": 1,
       "conceptCount": 1,
-      "lemmaCount": 1,
+      "lemmaCount": 2,
       "corpusFrequency": 5
     },
     "_source": "lexemes-sync-2026",
@@ -99833,7 +99837,7 @@
     "productivity": {
       "lexemeCount": 1,
       "conceptCount": 1,
-      "lemmaCount": 1,
+      "lemmaCount": 2,
       "corpusFrequency": 0
     },
     "_source": "lexemes-sync-2026",
@@ -101108,7 +101112,7 @@
     "productivity": {
       "lexemeCount": 78,
       "conceptCount": 37,
-      "lemmaCount": 78,
+      "lemmaCount": 79,
       "corpusFrequency": 3993
     },
     "_source": "lexemes-sync-2026",
@@ -102908,7 +102912,7 @@
     "productivity": {
       "lexemeCount": 1,
       "conceptCount": 1,
-      "lemmaCount": 1,
+      "lemmaCount": 2,
       "corpusFrequency": 0
     },
     "_source": "lexemes-sync-2026",
@@ -103456,7 +103460,7 @@
     "productivity": {
       "lexemeCount": 1,
       "conceptCount": 1,
-      "lemmaCount": 1,
+      "lemmaCount": 2,
       "corpusFrequency": 0
     },
     "_source": "lexemes-sync-2026",
@@ -105665,7 +105669,7 @@
     "productivity": {
       "lexemeCount": 1,
       "conceptCount": 1,
-      "lemmaCount": 1,
+      "lemmaCount": 3,
       "corpusFrequency": 0
     },
     "_source": "lexemes-sync-2026"
@@ -108069,7 +108073,7 @@
     "productivity": {
       "lexemeCount": 9,
       "conceptCount": 5,
-      "lemmaCount": 9,
+      "lemmaCount": 10,
       "corpusFrequency": 20
     },
     "_source": "lexemes-sync-2026",
@@ -108541,7 +108545,7 @@
     "productivity": {
       "lexemeCount": 15,
       "conceptCount": 11,
-      "lemmaCount": 16,
+      "lemmaCount": 17,
       "corpusFrequency": 41
     },
     "_source": "lexemes-sync-2026",
@@ -110523,7 +110527,7 @@
     "productivity": {
       "lexemeCount": 34,
       "conceptCount": 23,
-      "lemmaCount": 34,
+      "lemmaCount": 35,
       "corpusFrequency": 29
     },
     "_source": "lexemes-sync-2026",
@@ -111838,7 +111842,7 @@
     "productivity": {
       "lexemeCount": 65,
       "conceptCount": 41,
-      "lemmaCount": 65,
+      "lemmaCount": 66,
       "corpusFrequency": 0
     },
     "_source": "lexemes-sync-2026",
@@ -111987,7 +111991,7 @@
     "productivity": {
       "lexemeCount": 13,
       "conceptCount": 10,
-      "lemmaCount": 13,
+      "lemmaCount": 15,
       "corpusFrequency": 77
     },
     "_source": "lexemes-sync-2026",
@@ -113363,7 +113367,7 @@
     "productivity": {
       "lexemeCount": 38,
       "conceptCount": 29,
-      "lemmaCount": 39,
+      "lemmaCount": 41,
       "corpusFrequency": 53
     },
     "_source": "lexemes-sync-2026",
@@ -115052,7 +115056,7 @@
     "productivity": {
       "lexemeCount": 1,
       "conceptCount": 1,
-      "lemmaCount": 1,
+      "lemmaCount": 2,
       "corpusFrequency": 0
     },
     "_source": "lexemes-sync-2026",
@@ -118219,7 +118223,7 @@
     "productivity": {
       "lexemeCount": 115,
       "conceptCount": 90,
-      "lemmaCount": 115,
+      "lemmaCount": 116,
       "corpusFrequency": 1236
     },
     "_source": "lexemes-sync-2026",
@@ -120410,7 +120414,7 @@
     "productivity": {
       "lexemeCount": 1,
       "conceptCount": 1,
-      "lemmaCount": 1,
+      "lemmaCount": 2,
       "corpusFrequency": 0
     },
     "_source": "lexemes-sync-2026",
@@ -123093,7 +123097,7 @@
     "productivity": {
       "lexemeCount": 21,
       "conceptCount": 20,
-      "lemmaCount": 21,
+      "lemmaCount": 22,
       "corpusFrequency": 0
     },
     "_source": "lexemes-sync-2026",
@@ -124123,7 +124127,7 @@
     "productivity": {
       "lexemeCount": 6,
       "conceptCount": 2,
-      "lemmaCount": 6,
+      "lemmaCount": 8,
       "corpusFrequency": 0
     },
     "_source": "lexemes-sync-2026",
@@ -124346,7 +124350,7 @@
     "productivity": {
       "lexemeCount": 1,
       "conceptCount": 1,
-      "lemmaCount": 1,
+      "lemmaCount": 2,
       "corpusFrequency": 0
     },
     "_source": "lexemes-sync-2026",
@@ -128069,7 +128073,7 @@
     "productivity": {
       "lexemeCount": 10,
       "conceptCount": 5,
-      "lemmaCount": 10,
+      "lemmaCount": 11,
       "corpusFrequency": 143
     },
     "_source": "lexemes-sync-2026",
@@ -129183,7 +129187,7 @@
     "productivity": {
       "lexemeCount": 58,
       "conceptCount": 50,
-      "lemmaCount": 58,
+      "lemmaCount": 59,
       "corpusFrequency": 298
     },
     "_source": "lexemes-sync-2026",
@@ -129327,7 +129331,7 @@
     "productivity": {
       "lexemeCount": 1,
       "conceptCount": 1,
-      "lemmaCount": 1,
+      "lemmaCount": 2,
       "corpusFrequency": 0
     },
     "_source": "lexemes-sync-2026",
@@ -129718,7 +129722,7 @@
     "productivity": {
       "lexemeCount": 2,
       "conceptCount": 2,
-      "lemmaCount": 2,
+      "lemmaCount": 3,
       "corpusFrequency": 0
     },
     "_source": "lexemes-sync-2026",
@@ -132732,7 +132736,7 @@
     "productivity": {
       "lexemeCount": 2,
       "conceptCount": 2,
-      "lemmaCount": 2,
+      "lemmaCount": 3,
       "corpusFrequency": 0
     },
     "_source": "lexemes-sync-2026",
@@ -136626,7 +136630,7 @@
     "productivity": {
       "lexemeCount": 31,
       "conceptCount": 21,
-      "lemmaCount": 31,
+      "lemmaCount": 32,
       "corpusFrequency": 26
     },
     "_source": "lexemes-sync-2026",
@@ -138589,7 +138593,7 @@
     "productivity": {
       "lexemeCount": 6,
       "conceptCount": 6,
-      "lemmaCount": 6,
+      "lemmaCount": 7,
       "corpusFrequency": 7
     },
     "_source": "lexemes-sync-2026",
@@ -139089,7 +139093,7 @@
     "productivity": {
       "lexemeCount": 1,
       "conceptCount": 1,
-      "lemmaCount": 1,
+      "lemmaCount": 2,
       "corpusFrequency": 0
     },
     "_source": "lexemes-sync-2026",
@@ -139473,7 +139477,7 @@
     "productivity": {
       "lexemeCount": 1,
       "conceptCount": 1,
-      "lemmaCount": 1,
+      "lemmaCount": 2,
       "corpusFrequency": 0
     },
     "_source": "lexemes-sync-2026",
@@ -139844,7 +139848,7 @@
     "productivity": {
       "lexemeCount": 8,
       "conceptCount": 7,
-      "lemmaCount": 8,
+      "lemmaCount": 9,
       "corpusFrequency": 0
     },
     "_source": "lexemes-sync-2026",
@@ -147461,7 +147465,7 @@
     "productivity": {
       "lexemeCount": 4,
       "conceptCount": 4,
-      "lemmaCount": 4,
+      "lemmaCount": 5,
       "corpusFrequency": 42
     },
     "_source": "lexemes-sync-2026",
@@ -148927,7 +148931,7 @@
     "productivity": {
       "lexemeCount": 1,
       "conceptCount": 1,
-      "lemmaCount": 1,
+      "lemmaCount": 2,
       "corpusFrequency": 0
     },
     "_source": "lexemes-sync-2026",
@@ -149163,7 +149167,7 @@
     "productivity": {
       "lexemeCount": 1,
       "conceptCount": 1,
-      "lemmaCount": 1,
+      "lemmaCount": 3,
       "corpusFrequency": 0
     },
     "_source": "lexemes-sync-2026",
@@ -149434,7 +149438,7 @@
     "productivity": {
       "lexemeCount": 1,
       "conceptCount": 1,
-      "lemmaCount": 1,
+      "lemmaCount": 2,
       "corpusFrequency": 0
     },
     "_source": "lexemes-sync-2026",
@@ -150413,7 +150417,7 @@
     "productivity": {
       "lexemeCount": 1,
       "conceptCount": 1,
-      "lemmaCount": 1,
+      "lemmaCount": 2,
       "corpusFrequency": 0
     },
     "_source": "lexemes-sync-2026",
@@ -150742,7 +150746,7 @@
     "productivity": {
       "lexemeCount": 19,
       "conceptCount": 17,
-      "lemmaCount": 19,
+      "lemmaCount": 20,
       "corpusFrequency": 0
     },
     "_source": "lexemes-sync-2026",
@@ -155683,7 +155687,7 @@
     "productivity": {
       "lexemeCount": 1,
       "conceptCount": 1,
-      "lemmaCount": 1,
+      "lemmaCount": 2,
       "corpusFrequency": 0
     },
     "_source": "lexemes-sync-2026",
@@ -158449,7 +158453,7 @@
     "productivity": {
       "lexemeCount": 1,
       "conceptCount": 1,
-      "lemmaCount": 1,
+      "lemmaCount": 2,
       "corpusFrequency": 0
     },
     "_source": "lexemes-sync-2026",
@@ -158819,7 +158823,7 @@
     "productivity": {
       "lexemeCount": 1,
       "conceptCount": 1,
-      "lemmaCount": 1,
+      "lemmaCount": 2,
       "corpusFrequency": 0
     },
     "_source": "lexemes-sync-2026",
@@ -161369,7 +161373,7 @@
     "productivity": {
       "lexemeCount": 1,
       "conceptCount": 1,
-      "lemmaCount": 1,
+      "lemmaCount": 2,
       "corpusFrequency": 0
     },
     "_source": "lexemes-sync-2026",
@@ -161576,7 +161580,7 @@
     "productivity": {
       "lexemeCount": 2,
       "conceptCount": 1,
-      "lemmaCount": 2,
+      "lemmaCount": 3,
       "corpusFrequency": 0
     },
     "_source": "lexemes-sync-2026",
@@ -163570,7 +163574,7 @@
     "productivity": {
       "lexemeCount": 1,
       "conceptCount": 1,
-      "lemmaCount": 1,
+      "lemmaCount": 2,
       "corpusFrequency": 0
     },
     "_source": "lexemes-sync-2026",
@@ -165919,7 +165923,7 @@
     "productivity": {
       "lexemeCount": 1,
       "conceptCount": 1,
-      "lemmaCount": 1,
+      "lemmaCount": 2,
       "corpusFrequency": 0
     },
     "_source": "lexemes-sync-2026",
@@ -168458,7 +168462,7 @@
     "productivity": {
       "lexemeCount": 22,
       "conceptCount": 20,
-      "lemmaCount": 22,
+      "lemmaCount": 23,
       "corpusFrequency": 0
     },
     "_source": "lexemes-sync-2026",
@@ -170161,7 +170165,7 @@
     "productivity": {
       "lexemeCount": 2,
       "conceptCount": 2,
-      "lemmaCount": 2,
+      "lemmaCount": 3,
       "corpusFrequency": 0
     },
     "_source": "lexemes-sync-2026",
@@ -172602,7 +172606,7 @@
     "productivity": {
       "lexemeCount": 1,
       "conceptCount": 1,
-      "lemmaCount": 1,
+      "lemmaCount": 2,
       "corpusFrequency": 0
     },
     "_source": "lexemes-sync-2026",
@@ -175359,7 +175363,7 @@
     "productivity": {
       "lexemeCount": 1,
       "conceptCount": 1,
-      "lemmaCount": 1,
+      "lemmaCount": 2,
       "corpusFrequency": 0
     },
     "_source": "lexemes-sync-2026",
@@ -176699,7 +176703,7 @@
     "productivity": {
       "lexemeCount": 5,
       "conceptCount": 5,
-      "lemmaCount": 5,
+      "lemmaCount": 6,
       "corpusFrequency": 0
     },
     "_source": "lexemes-sync-2026",
@@ -176939,7 +176943,7 @@
       "kabardian": "хъу"
     },
     "productivity": {
-      "lemmaCount": 72,
+      "lemmaCount": 74,
       "corpusFrequency": 142,
       "compoundCount": 0
     },
@@ -177961,7 +177965,7 @@
       "kabardian": "плӀ"
     },
     "productivity": {
-      "lemmaCount": 21,
+      "lemmaCount": 22,
       "corpusFrequency": 0,
       "compoundCount": 0
     },
@@ -179677,7 +179681,7 @@
       "kabardian": "щӀыху"
     },
     "productivity": {
-      "lemmaCount": 5,
+      "lemmaCount": 6,
       "corpusFrequency": 0,
       "compoundCount": 0
     },
@@ -181361,7 +181365,7 @@
       "kabardian": "сырыху"
     },
     "productivity": {
-      "lemmaCount": 1,
+      "lemmaCount": 2,
       "corpusFrequency": 0,
       "compoundCount": 0
     },
@@ -181700,7 +181704,7 @@
       "kabardian": "саб"
     },
     "productivity": {
-      "lemmaCount": 2,
+      "lemmaCount": 3,
       "corpusFrequency": 0,
       "compoundCount": 0
     },
@@ -181723,7 +181727,7 @@
       "kabardian": "бэзэр"
     },
     "productivity": {
-      "lemmaCount": 5,
+      "lemmaCount": 6,
       "corpusFrequency": 32,
       "compoundCount": 0
     },
@@ -182398,7 +182402,7 @@
       "kabardian": "ӀупщӀ"
     },
     "productivity": {
-      "lemmaCount": 4,
+      "lemmaCount": 7,
       "corpusFrequency": 0,
       "compoundCount": 0
     },
@@ -190141,7 +190145,7 @@
       "L-KBDNEW-41030"
     ],
     "productivity": {
-      "lemmaCount": 9,
+      "lemmaCount": 10,
       "corpusFrequency": 0
     }
   },
@@ -191081,7 +191085,7 @@
       "L-TYRGUTKHEM"
     ],
     "productivity": {
-      "lemmaCount": 2,
+      "lemmaCount": 3,
       "corpusFrequency": 16
     },
     "source": "manual-add",
@@ -192357,7 +192361,7 @@
       "kabardian": "хуэзэ"
     },
     "productivity": {
-      "lemmaCount": 5,
+      "lemmaCount": 6,
       "corpusFrequency": 6,
       "compoundCount": 0
     },
@@ -192829,7 +192833,7 @@
       "kabardian": "афэ"
     },
     "productivity": {
-      "lemmaCount": 3,
+      "lemmaCount": 4,
       "corpusFrequency": 0,
       "compoundCount": 0
     },
@@ -193822,7 +193826,7 @@
       "ady": "ундэкӀ"
     },
     "productivity": {
-      "lemmaCount": 2,
+      "lemmaCount": 3,
       "corpusFrequency": 0,
       "compoundCount": 0
     },
@@ -195794,7 +195798,7 @@
       "ady": "уей"
     },
     "productivity": {
-      "lemmaCount": 5,
+      "lemmaCount": 6,
       "corpusFrequency": 0,
       "compoundCount": 0
     },
@@ -195884,7 +195888,7 @@
       "ady": "лъэкӀ"
     },
     "productivity": {
-      "lemmaCount": 2,
+      "lemmaCount": 3,
       "corpusFrequency": 0,
       "compoundCount": 0
     },
@@ -195967,7 +195971,7 @@
       "ady": "щинэ"
     },
     "productivity": {
-      "lemmaCount": 2,
+      "lemmaCount": 3,
       "corpusFrequency": 0,
       "compoundCount": 0
     },
@@ -197375,7 +197379,7 @@
       "kbd": "кӀэкуакуэ"
     },
     "productivity": {
-      "lemmaCount": 2,
+      "lemmaCount": 3,
       "corpusFrequency": 0,
       "compoundCount": 0
     },
@@ -199020,7 +199024,7 @@
       "kbd": "зэгуэгъэжа"
     },
     "productivity": {
-      "lemmaCount": 1,
+      "lemmaCount": 2,
       "corpusFrequency": 0,
       "compoundCount": 0
     },
@@ -201732,7 +201736,7 @@
       "kbd": "цыщтеуд"
     },
     "productivity": {
-      "lemmaCount": 1,
+      "lemmaCount": 2,
       "corpusFrequency": 0,
       "compoundCount": 0
     },
@@ -204241,7 +204245,7 @@
       "L-SAUGETYGE"
     ],
     "productivity": {
-      "lemmaCount": 1,
+      "lemmaCount": 3,
       "corpusFrequency": 0
     }
   },
@@ -204430,7 +204434,7 @@
       "L-WIKT-KBD-32538"
     ],
     "productivity": {
-      "lemmaCount": 2,
+      "lemmaCount": 3,
       "corpusFrequency": 0
     }
   },
@@ -205041,7 +205045,7 @@
       "L-ZHURTKHEM"
     ],
     "productivity": {
-      "lemmaCount": 2,
+      "lemmaCount": 4,
       "corpusFrequency": 0
     }
   },
@@ -207297,15 +207301,32 @@
     "source": "loan-group-roots",
     "wordFamily": null,
     "lexemeIds": [
+      "L-DOKUMENT",
+      "L-DOKTOR",
+      "L-DOKLAD",
+      "L-ZHURNAL",
+      "L-ZAKON",
+      "L-ZAKAZ",
+      "L-VERIFIED-01881",
+      "L-VERIFIED-02195",
+      "L-VERIFIED-02206",
+      "L-EXTRA-00015",
+      "L-KBD-03491",
+      "L-FONAR",
+      "L-ZHINTYNSHE",
       "L-LITR",
       "L-MYSHTYKU",
+      "L-FORMENSHE",
       "L-TRAGEDIE",
       "L-SYRGHUCH",
       "L-TRAGICHESKE",
       "L-SIVOSK-E",
       "L-VAGONZEXUE",
+      "L-KULTURNAGHE",
       "L-MYCHYOTNE",
+      "L-PRINTSIPYNSHE",
       "L-SYRT",
+      "L-USLOVNAGHE",
       "L-ZHURI",
       "L-ZEPLIN",
       "L-LITRIPSHCH1",
@@ -207318,7 +207339,10 @@
       "L-TSAR",
       "L-TSARETS",
       "L-TSARYGE"
-    ]
+    ],
+    "etymologyType": "loanword",
+    "donorLanguage": "rus",
+    "integrationPeriod": "post_diaspora"
   },
   {
     "id": "R-GHAF",
@@ -208564,7 +208588,11 @@
     "lexemeIds": [
       "L-KBD-02612",
       "L-KBD-02613",
+      "L-DZHUMHURIET",
+      "L-MUT-AFIV",
+      "L-USTAZ",
       "L-MYDRISE",
+      "L-LAHXEM",
       "L-SALAM",
       "L-UEGIY",
       "L-AUTO-00396",
@@ -208573,12 +208601,24 @@
       "L-WIKT-KBD-29567",
       "L-WIKT-KBD-29591",
       "L-WIKT-KBD-30285",
+      "L-WIKT-KBD-30318",
       "L-ZEYTUN",
+      "L-ZIFT",
+      "L-SHCHAFI",
       "L-SHIKH",
-      "L-SHIKHYGE"
+      "L-SHIKHYGE",
+      "L-AKLYK",
+      "L-AFERYM-2",
+      "L-DARBYSHCH",
+      "L-KEDER",
+      "L-MEDET",
+      "L-NEBAKHTE",
+      "L-DZHEZYL",
+      "L-KHEBESH",
+      "L-KHEDZHEZ"
     ],
     "productivity": {
-      "lemmaCount": 14,
+      "lemmaCount": 30,
       "corpusFrequency": 0
     }
   },
@@ -209151,6 +209191,7 @@
     "wordFamily": {
       "id": "WF-KROLIKYBZ",
       "lexemeIds": [
+        "L-KROLIK",
         "L-KROLIKYBZ"
       ],
       "conceptIds": [
@@ -209158,10 +209199,11 @@
       ]
     },
     "lexemeIds": [
+      "L-KROLIK",
       "L-KROLIKYBZ"
     ],
     "productivity": {
-      "lemmaCount": 1,
+      "lemmaCount": 2,
       "corpusFrequency": 0
     }
   },
@@ -210259,7 +210301,7 @@
       "L-SHCHIE"
     ],
     "productivity": {
-      "lemmaCount": 1,
+      "lemmaCount": 3,
       "corpusFrequency": 0
     }
   },
@@ -210271,19 +210313,29 @@
     "semanticDomains": [],
     "etymologyType": "borrowed",
     "integrationPeriod": "pre_diaspora",
-    "donorLanguage": "tr",
+    "donorLanguage": "tur",
     "source": "faz2_adim76_grup9_10-2026",
     "wordFamily": null,
     "lexemeIds": [
+      "L-TOLHKUEN",
       "L-KEEYAKE",
       "L-KUERAMBEY",
       "L-KEYMYZ",
+      "L-AUTO-00597",
+      "L-AUTO-01573",
       "L-WIKI-00003",
+      "L-WIKT-KBD-29781",
       "L-WIKT-KBD-31016",
-      "L-PASTYRMA"
+      "L-PASTYRMA",
+      "L-ASKALE",
+      "L-KULTYKU",
+      "L-KHURYSH",
+      "L-KEZERKHEM",
+      "L-MEZHERKHEM",
+      "L-KBDNEW-40975"
     ],
     "productivity": {
-      "lemmaCount": 6,
+      "lemmaCount": 16,
       "corpusFrequency": 0
     }
   },
@@ -212743,7 +212795,7 @@
       "L-KHAYNAT1E"
     ],
     "productivity": {
-      "lemmaCount": 1,
+      "lemmaCount": 2,
       "corpusFrequency": 0
     }
   },
@@ -213509,7 +213561,7 @@
       "L-KHEKHYGUE-37912"
     ],
     "productivity": {
-      "lemmaCount": 1,
+      "lemmaCount": 2,
       "corpusFrequency": 0
     },
     "notes": "6.Sherdjes (джэрыщӀэ кӀэпкъщӀэдз): кӀэпкъ + щӀэдз koşum terimi.",
@@ -222011,6 +222063,102 @@
       ],
       "conceptIds": [
         "BIRD"
+      ]
+    }
+  },
+  {
+    "id": "R-LOAN-TUR",
+    "form": "",
+    "ipa": null,
+    "primaryMeaning": "Türkçe bölgesel alıntı (1864 sonrası grup kökü)",
+    "secondaryMeanings": [],
+    "semanticDomains": [],
+    "etymologyType": "loanword",
+    "donorLanguage": "tur",
+    "integrationPeriod": "post_diaspora",
+    "source": "karar18-layer-curation-2026",
+    "wordFamily": null,
+    "lexemeIds": [
+      "L-GHEZET",
+      "L-TURKUAZ"
+    ],
+    "productivity": {
+      "lemmaCount": 2,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-LOAN-ENG",
+    "form": "",
+    "ipa": null,
+    "primaryMeaning": "İngilizce / küresel alıntı (1864 sonrası grup kökü)",
+    "secondaryMeanings": [],
+    "semanticDomains": [],
+    "etymologyType": "loanword",
+    "donorLanguage": "eng",
+    "integrationPeriod": "post_diaspora",
+    "source": "karar18-layer-curation-2026",
+    "wordFamily": null,
+    "lexemeIds": [
+      "L-DIZAYN",
+      "L-XOBBI",
+      "L-BLOG",
+      "L-BLOGER",
+      "L-BOKS",
+      "L-BREND"
+    ],
+    "productivity": {
+      "lemmaCount": 6,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-YAPER",
+    "form": "япэ",
+    "ipa": null,
+    "primaryMeaning": "ilk, ön, birinci",
+    "secondaryMeanings": [],
+    "semanticDomains": [],
+    "etymologyType": "native",
+    "source": "karar18-layer-curation-2026",
+    "wordFamily": {
+      "id": "WF-YAPER",
+      "lexemeIds": [
+        "L-AUTO-00067",
+        "L-AUTO-01243"
+      ],
+      "conceptIds": [
+        "BODY_PART",
+        "FIRST"
+      ]
+    },
+    "lexemeIds": [
+      "L-AUTO-00067",
+      "L-AUTO-01243"
+    ],
+    "productivity": {
+      "lemmaCount": 2,
+      "corpusFrequency": 0
+    }
+  },
+  {
+    "id": "R-BZADZHE-3",
+    "form": "бзаджэ",
+    "primaryMeaning": "etene zarı, plasenta, son (anatomi)",
+    "ipa": "/'bzɑ:dᶎɐ/",
+    "lexemeIds": [
+      "L-BZADZHE-3"
+    ],
+    "source": "curation-adim2",
+    "wordFamily": {
+      "id": "WF-BZADZHE-3",
+      "rootForm": "бзаджэ",
+      "primaryMeaning": "etene zarı, plasenta, son (anatomi)",
+      "lexemeIds": [
+        "L-BZADZHE-3"
+      ],
+      "conceptIds": [
+        "PLACENTA"
       ]
     }
   }
