@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-05T21:48:05.728Z",
+  "generatedAt": "2026-12-05T22:38:19.151Z",
   "posDistribution": {
-    "noun": 19216,
+    "noun": 19218,
     "verb": 15975,
     "adj": 3122,
     "num": 120,
-    "part": 93,
+    "part": 94,
     "pron": 75,
     "propn": 208,
     "adv": 1752,
@@ -19,8 +19,8 @@
   "posEmpty": 0,
   "invalidPos": 0,
   "posMismatch": 0,
-  "formDuplicateGroups": 39,
-  "formDuplicateRecords": 84,
+  "formDuplicateGroups": 40,
+  "formDuplicateRecords": 87,
   "duplicateGroups": [
     {
       "form": "тырку",
@@ -64,7 +64,8 @@
       "ids": [
         "L-LHEPQU",
         "L-LHEPQU-3",
-        "L-LHEPQU-4"
+        "L-LHEPQU-4",
+        "L-LHEPQU-2"
       ]
     },
     {
@@ -222,6 +223,13 @@
       "ids": [
         "L-UASE",
         "L-UASE-2"
+      ]
+    },
+    {
+      "form": "тэрэз",
+      "ids": [
+        "L-TEREZ",
+        "L-TEREZ-2"
       ]
     },
     {
