@@ -35,41 +35,40 @@ açılır (mevcut numaralandırma konvansiyonu: `L-ASHCH-2`, `L-KHUN-3`, `L-TKHE
 - Yazım **yalnız seçili indekslerle** yapılır (`secim` alanı; `None` = tümü).
 - Filtre kararı dry-run tablosu üzerinde kullanıcı tarafından verilir.
 
-## Homonim Kayıt Kuyruğu (ilk girdiler)
+## Homonim Kayıt Kuyruğu — KAPANDI (2026-12-05/06)
 
-Yeni kayıt açmak ayrı kürasyon işidir (id, kök, senses, translations) — bu
-KARAR yalnız ayırım ilkesini belirler, kayıt formatını tanımlamaz.
+Kuyruğun 30 girdisinin tamamı işlendi (commit `b5676c8e`): 26 yeni homonim kaydı
+açıldı, paralel oturumun açtığı 3 kayda (L-KHHE-2, L-SHCHYGHUE-2, L-KEARU-2)
+Apashev tanım dolgusu yapıldı, 1 mevcut kayıt (L-MYSYRDZHED, мысырджэд)
+açıklamalandı. Tüm tanımlar Apashev 2008'de birebir doğrulandı (KLOS disiplini).
 
-| Form | Homonim | Anlam | Hedef concept | Bekleyen tanım |
-|---|---|---|---|---|
-| хьэ | II | arpa (hordeum) | BARLEY | Хьэцыпэ куэд зыпыт щхьэмыж къэзыщӀ гъавэ лӀэужьыгъуэ. |
-| шхэн | II | alçı yapmak | (belirlenecek) | Шхэпс гуэр зыщӀэзыфа щэкӀхэкӀ гуэркӀэ Ӏэпкълъэпкъым щыщу къутагъэ зиӀэм деж пхэн. |
-| шхэн | III | kaşınmak | (belirlenecek) | ЕтӀэхъун хуейуэ къыхэдзэкъыкӀын. |
-| лъэпкъ | III | biyoloji tür (bitki/hayvan лӀэужьыгъуэ) | (belirlenecek) | КъэкӀыгъэхэмрэ псэущхьэхэмрэ яӀэ лӀэужьыгъуэхэр. |
-| лъэпкъ | IV | dilbilgisi partikülü | (belirlenecek) | ЩымыӀэныгъэр щӀэзыгъэхуабжьэ частицэ. |
-| кӀэщӀ | — | kadın giysisi (цей теплъэ) | (belirlenecek) | Цей теплъэ зиӀэ, кӀагуэ хьисэпу цейм и пӀэкӀэ е щӀымахуэм джэдыгу щӀагъым щӀэлъу цӀыхухъухэм зэрахьэ щыгъын. |
-| дуней | — | pekiştirme partikülü | (belirlenecek) | Зыгуэр нэхъ хэкъузауэ щыжаӀэкӀэ къагъэсэбэп частицэщ. |
-| щхьэпс | — | akılsız/hafif kişi nitesi | (belirlenecek) | Акъыл, гупсысэ зэтет зимыӀэ, псынщӀэ. |
-| къуэ | II | овраг/уэх (derin çukur) | (belirlenecek) | Куууэ псым диха щӀыналъэ, уэх. |
-| къуэ- | — | fiil öneki (arkasında olma/arkasına hareket/arkasından çıkma) | (belirlenecek) | Зыгуэрым и къуагъым щыӀэныгъэ/кӀуэныгъэ/къыкъуэкӀыныгъэ къегъэлъагъуэ. |
-| дауэ | II | tartışma, anlaşmazlık / dedikodu | (belirlenecek) | Зыгуэр зэпаубыдауэ зэныкъуэкныгъэ, зэпсэлъэныгъэ. / Тхьэусыхафэ. |
-| щыгъуэ | — | «o zamanda» (zaman anlamı) | TIME (kayıt etiketi) | А зэманым. |
-| шыр | — | бабыщ balığının çıkardığı ses | (belirlenecek) | Бабыщ зэрыӀуагъэщтыкӀ, абы зэрыхуилъ макъ. |
-| щыщ | — | ses sözcüğü (шых/пыsı akışı sesi) | (belirlenecek) | Шыхэм я кӀий макъ. / Псы ежэхым ищӀ макъ. |
-| хуей | II | orman açıklığı (мэзыкуm ağaçsız yer) | (belirlenecek) | Мэзыкум жыг зэрымыту иӀэ щӀы нэщӀ. |
-| къару | — | ordu (savaş için toplanan büyük silahlı grup) | ARMY? | Дзэ, зауэным хуэгъэса цӀыху гупышхуэ. |
-| бэ | I | çok, çokça | MANY? | Куэд хъу. |
-| зэи | — | bağlaç (зэкӀэлъызыхь союз) | (belirlenecek) | ЗэкӀэлъызыхь союз. |
-| гуп | — | selamlaşma kalıbı (фадэбжьэ grubu) | (belirlenecek) | Ефэ-ешхэ гупум яхыхьэу сэлам езыт цӀыхум ират фадэбжьэ. |
-| нэс | — | «uygun, uygun düşen» | (belirlenecek) | Зэрыщытыпхъэм тет, щыщӀагъэ зимыӀэ, икъукӀэ фӀы. |
-| лей | II | acımasız, merhametsiz | (belirlenecek) | ЦӀыхугъэншагъэ, щӀэпхъэджагъэ. |
-| мысыр джэд | — | Kafkas tetrası (губгъуэ джэд) | (belirlenecek) | Губгъуэ джэд лъэпкъ. |
-| еуэн | II | bitki bitmek/yetişmek (пыупщӀын, къэхын) | (belirlenecek) | ПыупщӀын, къэхын. |
-| тын | — | radyo (dinleme/alım) | (belirlenecek) | Радио с. ху. зыгуэрхэр къэгъэӀун. |
-| лъабжьэ | — | mülk/servet (мылъку) | (belirlenecek) | Мылъку. |
-| шу | — | dokuma ipliği (хьэлу) | (belirlenecek) | ШатэкӀэ пща ху хьэжыгъэм къыхэщӀыкӀа хьэлу. |
-| шу | — | kuş sesi (джэд макъы) | (belirlenecek) | Джэд зэрыӀуаху, зэрагъащтэ макъ. |
-| бзаджэ | — | böcek larvası (шэрыпӀ псэущхьэ) | (belirlenecek) | ШэрыпӀ псэущхьэхэм я ныбэм щӀэжьейр щилъым зыкӀуэцӀылъ, къалъхуа нэужь къакӀэрыху лыджанэ пӀащӀэ. |
+**Açılan kayıtlar:** L-KHHE-2 (arpa/BARLEY) · L-SHKHEN-2 (alçı/PLASTER) ·
+L-SHKHEN-3 (kaşınmak/SCRATCH) · L-LHEPQU-3 (tür/SPECIES) · L-LHEPQU-4
+(partikül/PARTICLE) · L-K1ESH1-2 (kadın giysisi/CLOTHING) · L-DUNEY-2
+(pekiştirme partikülü/PARTICLE) · L-SHHYEPS-2 (akılsız kişi/FOOL) · L-QUE-2
+(ovrag/DEEP_RAVINE) · L-PREF-QUE (fiil öneki/VERBAL_PREFIX) · L-DAUE-2
+(tartışma/ARGUMENT) · L-SHCHYGHUE-2 (zaman/TIME) · L-SHYR-2 (ses/SOUND) ·
+L-SHCHYSHCH-2 (ses sözcüğü/SOUND_IMITATION) · L-XUEY-2 (orman açıklığı/SPACE) ·
+L-KEARU-2 (ordu/ARMY) · L-BE-1 (çok/MANY) · L-ZEI-2 (bağlaç/CONJUNCTION) ·
+L-GUP-2 (selamlaşma/GREETING) · L-NES-2 (uygun/SUITABLE) · L-LEY-2
+(acımasız/CRUELTY) · L-EUEN-2 (bitmek/SPROUT) · L-TYN-3 (radyo/RADIO) ·
+L-LHABZHE-2 (mülk/PROPERTY) · L-SHU-2 (iplik/THREAD) · L-SHU-3 (kuş
+sesi/SOUND) · L-BZADZHE-2 (larva/LARVA) · L-DAMYGHE-2 (gümüş/SILVER) ·
+L-UASE-2 (калым/DOWRY) · L-MYSYRDZHED (mevcut, açıklamalandı).
+
+**Concept yaklaşıkları (GOV ikinci onayı bekler — registry eksikleri):**
+L-SHKHEN-3 SCRATCH (kaşınmak; ITCH yok) · L-XUEY-2 SPACE (orman açıklığı;
+CLEARING/GLADE yok) · L-UASE-2 DOWRY (калым; BRIDE_PRICE yok) · L-LEY-2
+CRUELTY (CRUEL yok).
+
+**Not:** Kuyruk dokümanındaki `гуп` tanımında yazım hatası vardı (гупум →
+Apashev'te `гупым`); betik Apashev birebir doğrulamasıyla düzeltti.
+
+**Batch 35 (2026-12-06, commit `b7b1b05d`):** literal serisi tek-tanımlı
+adaylarla devam etti (20 kayıt, 20 açıklama) — kuyruk formları aday havuzundan
+hariç tutuldu, filtre/HOLD oluşmadı. Yeni concept notları (KARAR-16 ikinci onayı
+bekler): L-NA (CONE→SURPRISE?), L-GHUNEGHUU (HOUSEWIFE→NEAR?), L-BZADZHAGHE
+(LOVE→WICKED?), L-MYKHUMI (SPARE→HOPELESS?), L-K1UER (GO→HERD?).
 
 **Concept notlarına Batch 33 ekleri (kullanıcı kaynak teyitli):** щапхъэ
 `PLANT_KINGDOM → MEASURE` (мера/ölçü), къалэн `CITY → DUTY/TASK`

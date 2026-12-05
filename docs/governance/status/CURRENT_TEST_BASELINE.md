@@ -1,6 +1,6 @@
 # Guncel Test Baseline
 
-**Tarih:** 2026-12-05
+**Tarih:** 2026-12-06
 **Durum:** KANONIK (SSOT)
 
 ---
@@ -19,7 +19,7 @@
 | FAIL | 0 |
 
 **Komutlar:** `npm test` (**1120/1120 PASS**) + `npm run test:cert` (**92/92 PASS**) + `npm run validate:data` (**22/22 PASS**)
-**Tarih:** 2026-12-05 23:25 (`41.795` lexeme, `4.658` root [`%94,35` kapsama], `8.065` WF/family [`%100,00` doluluk]; `Bos rootId native: 0` · `Bos wordFamilyId: 0` · tek kelimelik `ADY/KBD/COMMON: 0`)
+**Tarih:** 2026-12-06 00:20 (`41.821` lexeme, `4.658` root [`%94,29` kapsama], `8.064` WF/family; `Bos rootId native: 0` · `Bos wordFamilyId: 26` [KARAR-17 homonim kayıtları — aile ataması ayrı kürasyon işi] · tek kelimelik `ADY/KBD/COMMON: 0`)
 
 > **Not (2026-12-05 P4–P6 Kapanışı: `Boş rootId native: 68 → 0` & `Boş wordFamilyId: 523 → 0`):** Öncelik 1 `KBD + COMMON` (`361 → 0`) kapanışının ardından **Paket 4A–4B** ile kalan tüm `68` `Boş rootId native` (`16` özel tür + `52` çok kelimeli ifade) sıfırlandı (`68 → 0`); ardından **Paket 5** (`105` köklü ama WF-siz kayıt → `39` yeni + `40` mevcut WF) ve **Paket 6A–6C** (`363` köksüz ödünç + `4` `46985225` eşseslisi + `EN/RU boş: 4 → 0` onarımı) ile **`Boş wordFamilyId = 0`** (`%100,00` aile doluluğu) elde edildi (`22/22 validate:data`, `1212/1212 PASS`).
 
@@ -66,6 +66,7 @@
 | **2026-12-04 .. 2026-12-05 (Öncelik 1: Tek Kelimelik `KBD + COMMON` `361 → 0` Kapanışı)** | **1120 (+92 cert)** | **0 FAIL (veri/kök +138)** | 12 kürasyon paketi (`Paket 1A`, `1B`, `2A–2E`, `3A–3E`; canlı `adigebze.org` + `5.Qarden` + `6.Sherdjes` doğrulaması) ile `17 COMMON` (`→ 0`), `33 L-WIKT-KBD-*` (`→ 0`), `145` sözlüklü `LEGACY-L` (`→ 0`) ve `152` sıfır-sözlüklü `KBD` (`→ 0`) tamamen kapatıldı (`Boş rootId native: 428 → 68`, `Boş WF: 719 → 523`); `21/21 validate:data` (`41.795` lexeme · `4.636` kök [`%94,09`] · `7.726` WF/family · `0` senkron sapması) |
 | **2026-12-05 (ADR-GOV-018 WF SSOT & Veri Senkronu)** | **1120 (+92 cert)** | **0 FAIL** | `word_families.json` tek türetim hattı (`syncWordFamiliesFromLexemes`), `lexemes.json` format round-trip koruması, kanonik `circassianDefinition` şema/UI alanı; `22/22 validate:data` (`41.793` lexeme · `4.647` kök [`%94,14`] · `7.727` WF/family · `0` senkron sapması) |
 | **2026-12-05 (Paket 4A–6C: `Boş rootId native 68 → 0` & `Boş WF 523 → 0`)** | **1120 (+92 cert)** | **0 FAIL (kök +11, WF +338)** | **Paket 4A–4B** (`16` özel + `52` çok kelimeli ifade) ile `Boş rootId native: 68 → 0`, ardından **Paket 5** (`105` köklü ama WF-siz) ve **Paket 6A–6C** (`363` köksüz ödünç + `4` `46985225` eşseslisi + `EN/RU boş: 4 → 0`) ile **`Boş wordFamilyId: 523 → 0` (`%100,00`)** kapandı; `22/22 validate:data` (`41.795` lexeme · `4.658` kök [`%94,35`] · `8.065` WF/family · `0` senkron sapması) |
+| **2026-12-06 (KARAR-17 Homonim Kuyruğu Kapanışı + Apashev Batch 35)** | **1120 (+92 cert)** | **0 FAIL (lexeme +26)** | KARAR-17 kuyruğunun `30` girdisinin tamamı işlendi: `26` yeni homonim kaydı (`L-*-2`/`L-*-3`/`L-PREF-QUE`/`L-BE-1`), paralel oturumun açtığı `3` kayda Apashev tanım dolgusu, `1` mevcut kayıt açıklamalandı (`L-MYSYRDZHED`) — tüm tanımlar Apashev 2008'de birebir doğrulandı; ardından **Batch 35** (`20` tek-tanımlı kayıt). HOLD: `L-KHU`, `L-KHUN-3` (GOV kimlik kararı). Yeni bilinen borç: `26` homonim kaydı ailesiz (`Boş wordFamilyId: 26`); `22/22 validate:data` (`41.821` lexeme · `4.658` kök · `8.064` WF/family · `0` senkron sapması) |
 
 > **Not (2026-12-05):** Ana suit `npm test` (vitest run), sertifika suiti `npm run test:cert`
 > (vitest.cert.config.ts) ayrı çalışır. Toplam = 1120 + 92 = 1212/1212 PASS.
