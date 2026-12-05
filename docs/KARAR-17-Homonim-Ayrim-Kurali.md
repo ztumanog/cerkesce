@@ -76,6 +76,15 @@ L-PSYF (MIND→WET? — tanım: ıslak/sulu), L-TEREZ (CORRECT→SCALE? — tan�
 L-ILHHEN (LEG_FOOT→PUT_IN? — tanım: içine koymak), L-XUEMYDEU (NOT→DIFFERENT?),
 L-IPKE (BASIS→ACCORDING_TO? — tanım: -e göre), L-SHCHHEZH (SELF→ANYONE?).
 
+**Batch 36 düzeltmesi — тэрэз homonim ayrımı (2026-12-06, kullanıcı kaynak
+teyitli — native speaker; дыгэ-урыс + Адыгэбзэ псалъалъэ):** тэрэз **I** =
+см. тэмэм (doğru/tam) → L-TEREZ concept `CORRECT` **doğru çıktı**, Batch 36'da
+yanlışlıkla yazılan homonim II tanımı geri alındı; тэрэз **II** = pergel benzeri
+marangoz aleti (плотницкий инструмент наподобие циркуля) → yeni kayıt
+**L-TEREZ-2** (`COMPASS`); terazi anlamı ayrı kelimedir: **тэрэзэ** → L-TEREZE'ye
+Apashev'in 2 tanımı yazıldı, concept notu `FOR→WEIGH?` (registry'de SCALES yok;
+FOR, CRADLE temizliğinden kalma placeholder).
+
 **Concept notlarına Batch 33 ekleri (kullanıcı kaynak teyitli):** щапхъэ
 `PLANT_KINGDOM → MEASURE` (мера/ölçü), къалэн `CITY → DUTY/TASK`
 (обязанность, задание — etiket къалэ/şehir ile karışmış).
