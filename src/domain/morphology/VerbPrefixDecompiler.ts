@@ -1,10 +1,11 @@
 /**
  * VerbPrefixDecompiler - Fiil Önek Çözümleyici
- * ADR-0042: Verbal Prefix Unstacking (Directional, Person, Applicative, Locative, Causative)
+ * ADR-0042 + Wikipedia Kabardian_verbs (-12..-1) + Arkadiev (2020) Table 2-3
  */
+import { normalizePalochka } from './utils/textUtils';
 
 export interface VerbPrefix {
-  type: 'causative' | 'reflexive' | 'reciprocal' | 'person' | 'locative' | 'directional' | 'applicative';
+  type: 'causative' | 'reflexive' | 'reciprocal' | 'person' | 'locative' | 'directional' | 'applicative' | 'prefix';
   morpheme: string;
   glossTr: string;
 }
@@ -15,9 +16,44 @@ export interface VerbPrefixDecompileResult {
   prefixes: VerbPrefix[];
 }
 
+const ARKADIEV_ALLOMORPHS: Array<[RegExp, string]> = [
+  [/^(?:с|з)(?![аеиоуыэ])/, '1. Tekil Şahıs (Bana / Benim — alomorf)'],
+  [/^(?:п|б|у)(?![аеиоуыэ])/, '2. Tekil Şahıs (Sana / Senin — alomorf)'],
+  [/^(?:д|т)(?![аеиоуыэ])/, '1. Çoğul Şahıs (Bize / Bizim — alomorf)'],
+  [/^(?:в|ф)(?![аеиоуыэ])/, '2. Çoğul Şahıs (Size / Sizin — alomorf)'],
+];
+
+const LOCATIVE_PREVERBS: Array<[string, string]> = [
+  ['зэпкъыры', 'Bileşik Yönelim / Ayrıştırma Öneki'],
+  ['зэкӀуэцӀы', 'İç İçe / Birbirinin İçinden Öneki'],
+  ['кӀуэцӀы', 'İçinden / İçinde Öneki (-6)'],
+  ['кӀэлъы', 'Arkasından / Peşinden Öneki'],
+  ['кӀэры', 'Yanında / Ucunda Öneki'],
+  ['бгъэдэ', 'Yanına / Yanında Öneki'],
+  ['бгъуры', 'Yanı Sıra Öneki'],
+  ['пхыры', 'İçinden Geçme Öneki'],
+  ['пэры', 'Karşısında / Önünde Öneki'],
+  ['пыры', 'Üzerinden Aşma Öneki'],
+  ['жьэхэ', 'Yüzüne / Ağzına Öneki'],
+  ['жьэдэ', 'Ağzından / Çenesinden Öneki'],
+  ['щӀэ', 'Altında / İçinde Öneki'],
+  ['щӀы', 'Altında / İçinde Öneki (-6)'],
+  ['къуэ', 'Arkasında / Köşesinde Öneki (-6)'],
+  ['гуэ', 'Yanında / Kenarında Öneki (-6)'],
+  ['блэ', 'Yanından Geçme Öneki'],
+  ['те', 'Üzerine / Üstünde Öneki'],
+  ['де', 'Birliktelik / Yer Öneki'],
+  ['хэ', 'İçinde / Arasında Öneki'],
+  ['дэ', 'İçinde / Birlikte Öneki'],
+  ['пы', 'Üzerinde / Ucunda Öneki (-6)'],
+  ['щы', 'Orada / İçinde Lokatif Öneki (-7)'],
+  ['Ӏу', 'Ağzında / Kenarında Öneki (-6)'],
+];
+
 export class VerbPrefixDecompiler {
   parse(verbWord: string): VerbPrefixDecompileResult {
-    const input = verbWord ? verbWord.trim() : '';
+    const rawInput = verbWord ? verbWord.trim() : '';
+    const input = normalizePalochka(rawInput);
     if (!input) {
       return { word: '', stem: '', prefixes: [] };
     }
@@ -25,40 +61,22 @@ export class VerbPrefixDecompiler {
     let stem = input;
     const prefixes: VerbPrefix[] = [];
 
-    // 1. En Dış Yönelim Öneki (къы-) veya Başlangıç Şahıs Önekleri (сы-, у-, и-, т-, ф-)
-    if (stem.startsWith('къы') && stem.length > 3) {
-      prefixes.push({ type: 'directional', morpheme: 'къы', glossTr: 'Yönelim Öneki (Buraya / Bize)' });
-      stem = stem.slice(3);
+    const take = (len: number, type: VerbPrefix['type'], glossTr: string) => {
+      prefixes.push({ type, morpheme: stem.slice(0, len), glossTr });
+      stem = stem.slice(len);
+    };
 
-      // къы- hemen ardından gelen dolaylı nesne şahıs önekleri (с-, у-, т-, ф-)
-      if (stem.startsWith('с') && stem.length > 3 && !stem.startsWith('сы')) {
-        prefixes.push({ type: 'person', morpheme: 'с', glossTr: '1. Tekil Şahıs (Bana / Benim)' });
-        stem = stem.slice(1);
-      } else if (stem.startsWith('у') && stem.length > 3 && !stem.startsWith('ун') && !stem.startsWith('ур')) {
-        prefixes.push({ type: 'person', morpheme: 'у', glossTr: '2. Tekil Şahıs (Sana / Senin)' });
-        stem = stem.slice(1);
-      } else if (
-        stem.startsWith('т') &&
-        stem.length > 3 &&
-        (!stem.startsWith('тх') || stem.startsWith('тху')) &&
-        !stem.startsWith('те') &&
-        !stem.startsWith('ты')
-      ) {
-        prefixes.push({ type: 'person', morpheme: 'т', glossTr: '1. Çoğul Şahıs (Bize / Bizim)' });
-        stem = stem.slice(1);
-      } else if (stem.startsWith('ф') && stem.length > 3 && !stem.startsWith('фэ') && !stem.startsWith('ху')) {
-        prefixes.push({ type: 'person', morpheme: 'ф', glossTr: '2. Çoğul Şahıs (Size / Sizin)' });
-        stem = stem.slice(1);
-      }
-    } else if (stem.startsWith('сы') && stem.length > 3) {
-      prefixes.push({ type: 'person', morpheme: 'сы', glossTr: '1. Tekil Şahıs (Ben)' });
-      stem = stem.slice(2);
-    } else if (stem.startsWith('у') && stem.length > 2 && !stem.startsWith('ун') && !stem.startsWith('ур')) {
-      prefixes.push({ type: 'person', morpheme: 'у', glossTr: '2. Tekil Şahıs (Sen)' });
-      stem = stem.slice(1);
-    } else if (stem.startsWith('и') && stem.length > 2) {
-      prefixes.push({ type: 'person', morpheme: 'и', glossTr: '3. Tekil Şahıs (O / Onun)' });
-      stem = stem.slice(1);
+    // 1. Slot -12/-5: En dış Absolutive / Şahıs Önekleri (сы-, ды-, фы-, у-, и-, т-, ф-)
+    if (stem.startsWith('сы') && stem.length > 3) {
+      take(2, 'person', '1. Tekil Şahıs (Ben)');
+    } else if (stem.startsWith('ды') && stem.length > 3 && !stem.startsWith('дыгъ') && !stem.startsWith('дыщ')) {
+      take(2, 'person', '1. Çoğul Şahıs (Biz)');
+    } else if (stem.startsWith('фы') && stem.length > 3 && !stem.startsWith('фыз')) {
+      take(2, 'person', '2. Çoğul Şahıs (Siz)');
+    } else if (stem.startsWith('у') && stem.length > 2 && !stem.startsWith('ун') && !stem.startsWith('ур') && !stem.startsWith('уа') && !stem.startsWith('уэ')) {
+      take(1, 'person', '2. Tekil Şahıs (Sen)');
+    } else if (stem.startsWith('и') && stem.length > 2 && !stem.startsWith('ин')) {
+      take(1, 'person', '3. Tekil Şahıs (O / Onun)');
     } else if (
       stem.startsWith('т') &&
       stem.length > 2 &&
@@ -66,66 +84,89 @@ export class VerbPrefixDecompiler {
       !stem.startsWith('те') &&
       !stem.startsWith('ты')
     ) {
-      prefixes.push({ type: 'person', morpheme: 'т', glossTr: '1. Çoğul Şahıs (Biz)' });
-      stem = stem.slice(1);
-    } else if (stem.startsWith('ф') && stem.length > 2 && !stem.startsWith('фэ')) {
-      prefixes.push({ type: 'person', morpheme: 'ф', glossTr: '2. Çoğul Şahıs (Siz)' });
-      stem = stem.slice(1);
+      take(1, 'person', '1. Çoğul Şahıs (Biz)');
+    } else if (stem.startsWith('ф') && stem.length > 2 && !stem.startsWith('фэ') && !stem.startsWith('ху')) {
+      take(1, 'person', '2. Çoğul Şahıs (Siz)');
     }
 
-    // 2. Yarar / Yönelme & Enstrümental Önekleri (хуэ-, хуи-, хуа-, фэ-, ри-)
-    if (stem.startsWith('хуэ') && stem.length > 3) {
-      prefixes.push({ type: 'applicative', morpheme: 'хуэ', glossTr: 'Yarar / Yönelme Öneki (İçin / Ona)' });
-      stem = stem.slice(3);
-    } else if (stem.startsWith('хуи') && stem.length > 3) {
-      prefixes.push({ type: 'applicative', morpheme: 'хуи', glossTr: 'Yarar + 3. Tekil Ergatif (Onun İçin)' });
-      stem = stem.slice(3);
-    } else if (stem.startsWith('хуа') && stem.length > 3) {
-      prefixes.push({ type: 'applicative', morpheme: 'хуа', glossTr: 'Yarar + 3. Çoğul Ergatif (Onlar İçin)' });
-      stem = stem.slice(3);
-    } else if (stem.startsWith('фэ') && stem.length > 2) {
-      prefixes.push({ type: 'applicative', morpheme: 'фэ', glossTr: 'Yarar / Yönelme Öneki (İçin / Ona)' });
-      stem = stem.slice(2);
-    } else if (stem.startsWith('ри') && stem.length > 3) {
-      prefixes.push({ type: 'applicative', morpheme: 'ри', glossTr: 'Dolaylı / Araç Öneki (Onunla / Ona)' });
-      stem = stem.slice(2);
+    // 1b. Slot -11: Cislocative / Translocative (къы-, къэ-, ны-)
+    let hasDeicticOrManner = false;
+    if ((stem.startsWith('къы') || stem.startsWith('къэ')) && stem.length > 3) {
+      take(3, 'directional', 'Yönelim / Cislocative Öneki (Buraya / Bize)');
+      hasDeicticOrManner = true;
+    } else if (stem.startsWith('ны') && stem.length > 3 && !stem.startsWith('ныб') && !stem.startsWith('ныс')) {
+      take(2, 'directional', 'Translocative Önek (Oraya / Karşıya)');
+      hasDeicticOrManner = true;
+    }
+
+    // 1c. Slot -10: Tarz / Olgu (зэры-, зэра-, зэр-)
+    for (const m of ['зэры', 'зэра', 'зэр']) {
+      if (stem.startsWith(m) && stem.length - m.length >= 2) {
+        take(m.length, 'prefix', 'Tarz / Olgu Öneki (-10)');
+        hasDeicticOrManner = true;
+        break;
+      }
+    }
+
+    // 1d. Slot -9/-5: Arkadiev (2020) Tablo 3 Dolaylı Nesne / Ergatif Alomorfları
+    // Yalın isim köklerini kesmemek için önde yönelim/şahıs/tarz öneki veya aşağıda aplikatif/preverb varsa çalışır
+    if (hasDeicticOrManner || prefixes.length > 0) {
+      for (const [pat, gloss] of ARKADIEV_ALLOMORPHS) {
+        const match = stem.match(pat);
+        if (match && stem.length - match[0].length >= 2) {
+          take(match[0].length, 'person', gloss);
+          break;
+        }
+      }
+    }
+
+    // 2. Slot -8: Yarar / Yönelme & Malefaktif & Enstrümental (хуэ-, хуи-, хуа-, ху-, фӀэ-, фӀ-, фэ-, ри-)
+    const applicatives: Array<[string, string]> = [
+      ['хуи', 'Yarar + 3. Tekil Ergatif (Onun İçin)'],
+      ['хуа', 'Yarar + 3. Çoğul Ergatif (Onlar İçin)'],
+      ['хуэ', 'Yarar / Yönelme Öneki (İçin / Ona)'],
+      ['фӀэ', 'Malefaktif Uygulama Öneki (-8)'],
+      ['ху', 'Yarar / Yönelme Öneki (İçin / Ona)'],
+      ['фӀ', 'Malefaktif Uygulama Öneki (-8)'],
+      ['фэ', 'Yarar / Yönelme Öneki (İçin / Ona)'],
+      ['ри', 'Dolaylı / Araç Öneki (Onunla / Ona)'],
+    ];
+    for (const [app, gloss] of applicatives) {
+      if (stem.startsWith(app) && stem.length - app.length >= 2) {
+        // Kısaltılmış ху-/фӀ- önekini yalnızca gövdede başka ön ek veya bilinen preverb/kök kaldığında soy
+        if ((app === 'ху' || app === 'фӀ') && prefixes.length === 0) continue;
+        take(app.length, 'applicative', gloss);
+        break;
+      }
     }
 
     // 3. Dönüşlülük (зы-) ve İşteşlik (зэ-) Önekleri
     if (stem.startsWith('зы') && stem.length > 2) {
-      prefixes.push({ type: 'reflexive', morpheme: 'зы', glossTr: 'Dönüşlülük Öneki (Kendi)' });
-      stem = stem.slice(2);
+      take(2, 'reflexive', 'Dönüşlülük Öneki (Kendi)');
     } else if (stem.startsWith('зэ') && stem.length > 2) {
-      prefixes.push({ type: 'reciprocal', morpheme: 'зэ', glossTr: 'İşteşlik Öneki (Birbiri)' });
-      stem = stem.slice(2);
+      take(2, 'reciprocal', 'İşteşlik Öneki (Birbiri)');
     }
 
-    // 4. Yer / Yön & Birliktelik Önekleri (те-, де-, хэ-, щӀэ-, дэ-)
-    if (stem.startsWith('те') && stem.length > 2) {
-      prefixes.push({ type: 'locative', morpheme: 'те', glossTr: 'Üzerine / Üstünde Öneki' });
-      stem = stem.slice(2);
-    } else if (stem.startsWith('де') && stem.length > 2) {
-      prefixes.push({ type: 'locative', morpheme: 'де', glossTr: 'Birliktelik / Yer Öneki' });
-      stem = stem.slice(2);
-    } else if (stem.startsWith('хэ') && stem.length > 2) {
-      prefixes.push({ type: 'locative', morpheme: 'хэ', glossTr: 'İçinde / Arasında Öneki' });
-      stem = stem.slice(2);
-    } else if (stem.startsWith('щӀэ') && stem.length > 3) {
-      prefixes.push({ type: 'locative', morpheme: 'щӀэ', glossTr: 'Altında / İçinde Öneki' });
-      stem = stem.slice(3);
-    } else if (stem.startsWith('дэ') && stem.length > 2) {
-      prefixes.push({ type: 'locative', morpheme: 'дэ', glossTr: 'İçinde / Birlikte Öneki' });
-      stem = stem.slice(2);
+    // 4. Slot -7/-6: Lokatif ve Yönelme Preverbleri (en uzun önce)
+    for (const [loc, gloss] of LOCATIVE_PREVERBS) {
+      if (stem.startsWith(loc) && stem.length - loc.length >= 2) {
+        take(loc.length, 'locative', gloss);
+        break;
+      }
     }
 
-    // 5. Ettirgenlik Öneki (гъэ-)
+    // 4b. Slot -2: Olumsuzluk (мы-) — yalnızca önünde söylenmiş fiil öneki varsa (мывэ vb. isimleri korumak için)
+    if (prefixes.length > 0 && stem.startsWith('мы') && stem.length > 3) {
+      take(2, 'prefix', 'Olumsuzluk Öneki (-2)');
+    }
+
+    // 5. Slot -1: Ettirgenlik Öneki (гъэ-)
     if (stem.startsWith('гъэ') && stem.length > 3) {
-      prefixes.push({ type: 'causative', morpheme: 'гъэ', glossTr: 'Ettirgenlik Öneki (Yaptırma)' });
-      stem = stem.slice(3);
+      take(3, 'causative', 'Ettirgenlik Öneki (Yaptırma)');
     }
 
     return {
-      word: input,
+      word: rawInput,
       stem,
       prefixes,
     };

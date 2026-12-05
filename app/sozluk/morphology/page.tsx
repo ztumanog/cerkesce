@@ -128,7 +128,8 @@ export default function MorphologyPage() {
           />
           <button
             onClick={() => handleAnalyze()}
-            disabled={loading}
+            suppressHydrationWarning
+            disabled={Boolean(loading)}
             className="bg-emerald-500 hover:bg-emerald-600 text-slate-950 font-bold px-7 py-3 rounded-xl transition-all shadow-lg shadow-emerald-500/20 disabled:opacity-50"
           >
             {loading ? 'Çözümleniyor...' : 'Çözümle'}
@@ -192,7 +193,8 @@ export default function MorphologyPage() {
             </label>
             <button
               onClick={handleInflect}
-              disabled={inflectLoading || !verb.trim()}
+              suppressHydrationWarning
+              disabled={Boolean(inflectLoading || !verb.trim())}
               className="bg-amber-500 hover:bg-amber-600 text-slate-950 font-bold px-5 py-2.5 rounded-xl transition-all shadow-lg shadow-amber-500/20 disabled:opacity-50"
             >
               {inflectLoading ? 'Üretiliyor...' : 'Çek'}

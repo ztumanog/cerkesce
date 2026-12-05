@@ -19,4 +19,14 @@ describe('VerbSuffixDecompiler', () => {
     const resNeg = decompiler.parse('ищӀакъым');
     expect(resNeg.suffixes.some(s => s.type === 'negative' || s.morpheme === 'къым')).toBe(true);
   });
+
+  it('Wikipedia +6 dinamik -р- + -къым ve +2 yeterlilik (-ф) eklerini ayrıştırmalıdır', () => {
+    const resDynNeg = decompiler.parse('хьэркъым', true);
+    expect(resDynNeg.stem).toBe('хьэ');
+    expect(resDynNeg.suffixes.map(s => s.morpheme)).toEqual(['р', 'къым']);
+
+    const resPot = decompiler.parse('кӀуэф', true);
+    expect(resPot.stem).toBe('кӀуэ');
+    expect(resPot.suffixes[0].morpheme).toBe('ф');
+  });
 });

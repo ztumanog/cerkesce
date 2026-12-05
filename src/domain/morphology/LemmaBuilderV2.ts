@@ -105,15 +105,51 @@ export interface LemmaBuildResult {
   };
 }
 
+/**
+ * Normalizes palochka variants (ASCII 'I', Cyrillic 'І'/'ӏ') to canonical 'Ӏ'
+ * for 1:1 length-preserving matching without corrupting Latin 'l' or digits.
+ */
+function normalizePalochkaForMatch(text: string): string {
+  return text.replace(/[IІ]/g, 'Ӏ').toLowerCase().replace(/ӏ/g, 'Ӏ');
+}
+
+function matchFirstPattern(
+  text: string,
+  patterns: RegExp[],
+  minRemaining: number = 1
+): string | null {
+  const norm = normalizePalochkaForMatch(text);
+  for (const pat of patterns) {
+    const match = norm.match(pat);
+    if (match && text.length - match[0].length >= minRemaining) {
+      return text.slice(0, match[0].length);
+    }
+  }
+  return null;
+}
+
 export class VerbPrefixDecompiler {
+  // Ordered along the Kabardian verbal template (Wikipedia -12..-1 & Arkadiev 2020 Table 2-3)
   public static readonly PREFIX_SLOTS: Array<[string, RegExp[], string]> = [
-    ['SLOT_7_REFLEXIVE', [/^зы/, /^з/], 'Reflexive (Dönüşlü)'],
-    ['SLOT_6_DIRECTIONAL', [/^къы/, /^къэ/, /^ны/, /^нэ/], 'Directional (Yönsel)'],
-    ['SLOT_5_VERSION_POTENTIAL', [/^хуэ/, /^ху/, /^фIэ/, /^фIы/], 'Version/Potential (Sürüm/Yeterlilik)'],
-    ['SLOT_4_COMITATIVE', [/^зды/, /^здэ/, /^зэ/, /^дэ/, /^ды/], 'Comitative/Reciprocal (Birliktelik/Karşılıklılık)'],
-    ['SLOT_3_LOCATIVE', [/^кIэры/, /^бгъэдэ/, /^бгъуры/, /^те/, /^щIэ/, /^хэ/, /^дэ/, /^и/, /^блэ/, /^пы/, /^Iу/, /^щы/], 'Locative Preverb (Yersel)'],
-    ['SLOT_2_CAUSATIVE', [/^гъэ/, /^гъа/], 'Causative (Ettirgen)'],
-    ['SLOT_1_FACTITIVE', [/^уэ/, /^у/], 'Factitive (Faktatif)']
+    ['SLOT_7_REFLEXIVE', [/^зы/, /^з(?=[аеиоуыэ])/], 'Reflexive (Dönüşlü)'],
+    ['SLOT_6_DIRECTIONAL', [/^къы/, /^къэ/, /^къи/, /^къе/, /^ны/, /^нэ/], 'Directional / Cislocative (Yönsel / CISL)'],
+    ['SLOT_6B_MANNER', [/^зэры/, /^зэра/, /^зэр/], 'Manner / Factive / Subordinator (-10)'],
+    ['SLOT_5_VERSION_POTENTIAL', [/^хуэ/, /^ху/, /^фӀэ/, /^фӀы/, /^фӀ/], 'Version / Applicative (-8)'],
+    ['SLOT_4_COMITATIVE', [/^зды/, /^здэ/, /^зэ/, /^дэ/, /^ды/], 'Comitative / Reciprocal (Birliktelik / Karşılıklılık)'],
+    [
+      'SLOT_3_LOCATIVE',
+      [
+        /^зэпкъыры/, /^зэкӀуэцӀы/, /^зэкӀэры/,
+        /^кӀуэцӀы/, /^кӀэлъы/, /^кӀэры/, /^бгъэдэ/, /^бгъуры/,
+        /^пхыры/, /^пхры/, /^пэры/, /^пыры/, /^жьэхэ/, /^жьэдэ/,
+        /^те/, /^щӀэ/, /^щӀы/, /^хэ/, /^дэ/, /^и/, /^блэ/, /^пы/, /^Ӏу/, /^щы/, /^къуэ/, /^гуэ/
+      ],
+      'Locative / Prepositional Preverb (-7/-6)'
+    ],
+    ['SLOT_2B_DYNAMIC', [/^мэ/, /^ма/, /^о/, /^ире/, /^рэ/], 'Dynamicity / Jussive (-4/-3)'],
+    ['SLOT_2A_NEGATION', [/^мы/], 'Negation (-2)'],
+    ['SLOT_2_CAUSATIVE', [/^гъэ/, /^гъа/], 'Causative (-1)'],
+    ['SLOT_1_FACTITIVE', [/^уэ/, /^у/], 'Factitive (-1)']
   ];
 
   public static readonly PERSON_PREFIXES: Array<[RegExp, string, string]> = [
@@ -124,6 +160,19 @@ export class VerbPrefixDecompiler {
     [/^я|^а/, '3PL', 'Onlar'],
     [/^и|^й|^р/, '3SG', 'O']
   ];
+
+  // Oblique IO / Ergative consonantal allomorphs (Arkadiev 2020 Table 3: s/z, p/b, d/t, f/v, j/a)
+  // Guarded so CV stems (e.g. зэ-, дэ-) pass cleanly to applicative/comitative slots unless followed by vowel-stem or anchor
+  public static readonly ALLOMORPH_OBJECT_PREFIXES: Array<[RegExp, string, string]> = [
+    [/^(?:с|з)(?![аеиоуыэ])/, '1SG.IO/ERG', '1T.Dolaylı/Ergatif'],
+    [/^(?:п|б)(?![аеиоуыэ])/, '2SG.IO/ERG', '2T.Dolaylı/Ergatif'],
+    [/^(?:т|д)(?![аеиоуыэ])/, '1PL.IO/ERG', '1Ç.Dolaylı/Ergatif'],
+    [/^(?:в|ф)(?![аеиоуыэ])/, '2PL.IO/ERG', '2Ç.Dolaylı/Ergatif'],
+    [/^я|^а|^е|^и/, '3.IO/ERG', '3.Dolaylı/Ergatif']
+  ];
+
+  private static readonly DOWNSTREAM_ANCHOR_RE =
+    /^(зэры|зэра|зэр|хуэ|ху|фӀэ|фӀы|фӀ|дэ|те|щӀэ|щӀы|хэ|пы|Ӏу|гуэ|къуэ|щы|пэ|гъэ|гъа|мы|мэ|ма|о|рэ|кӀуэцӀы|кӀэлъы|кӀэры|бгъэдэ|пхыры)/;
 
   public static decompile(
     verbStem: string,
@@ -146,25 +195,35 @@ export class VerbPrefixDecompiler {
     }
 
     for (const [pattern, code, gloss] of this.PERSON_PREFIXES) {
-      const match = remaining.match(pattern);
-      if (match) {
-        const matchedText = match[0];
-        if (remaining.length - matchedText.length >= 1) {
-          personMarkers.push({ morpheme: matchedText, code, gloss });
-          remaining = remaining.slice(matchedText.length);
-          break;
-        }
+      const matchedText = matchFirstPattern(remaining, [pattern], 2);
+      if (matchedText) {
+        personMarkers.push({ morpheme: matchedText, code, gloss });
+        remaining = remaining.slice(matchedText.length);
+        break;
       }
     }
 
+    let hadPreObjectSlot = personMarkers.length > 0;
+
     for (const [slotName, patterns, slotGloss] of this.PREFIX_SLOTS) {
-      for (const pat of patterns) {
-        const match = remaining.match(pat);
-        if (match) {
-          const matchedText = match[0];
-          if (remaining.length - matchedText.length >= 1) {
-            unpackedPrefixes.push({ slot: slotName, morpheme: matchedText, gloss: slotGloss });
-            remaining = remaining.slice(matchedText.length);
+      const matchedText = matchFirstPattern(remaining, patterns, 2);
+      if (matchedText) {
+        unpackedPrefixes.push({ slot: slotName, morpheme: matchedText, gloss: slotGloss });
+        remaining = remaining.slice(matchedText.length);
+        if (['SLOT_7_REFLEXIVE', 'SLOT_6_DIRECTIONAL', 'SLOT_6B_MANNER'].includes(slotName)) {
+          hadPreObjectSlot = true;
+        }
+      }
+
+      // Check Arkadiev (2020) IO / ERG allomorphs right after Deictic/Manner/Reflexive slots
+      if (slotName === 'SLOT_6B_MANNER') {
+        for (const [pattern, code, gloss] of this.ALLOMORPH_OBJECT_PREFIXES) {
+          const allomorph = matchFirstPattern(remaining, [pattern], 2);
+          if (!allomorph) continue;
+          const tail = normalizePalochkaForMatch(remaining.slice(allomorph.length));
+          if (hadPreObjectSlot || this.DOWNSTREAM_ANCHOR_RE.test(tail)) {
+            personMarkers.push({ morpheme: allomorph, code, gloss });
+            remaining = remaining.slice(allomorph.length);
             break;
           }
         }
@@ -180,15 +239,22 @@ export class VerbPrefixDecompiler {
 }
 
 export class VerbSuffixDecompiler {
+  // Ordered longest-first along Wikipedia +1..+7 verbal suffix slots
   public static readonly SUFFIX_RULES: Array<[RegExp, string, string, string]> = [
     [/щтэп$/, 'FUTURE_NEGATION', '-щтэп', 'Olumsuz Gelecek Zaman (-meyecek)'],
     [/тэп$/, 'IMPERFECT_NEGATION', '-тэп', 'Olumsuz Geniş/Geçmiş Zaman (-mezdi)'],
     [/щэп$/, 'DECLARATIVE_NEGATION', '-щэп', 'Olumsuz Bildirme (-değildir)'],
     [/къым$/, 'FINITE_NEGATION', '-къым', 'Olumsuzluk (Finite Negation)'],
+    [/гъуафӀэ$/, 'FACILITATIVE', '-гъуафӀэ', 'Kolaylık Soneki'],
+    [/гъуей$/, 'DIFFICULTATIVE', '-гъуей', 'Zorluk Soneki'],
+    [/ныгъэ$/, 'NOMINALIZER_MASDAR', '-ныгъэ', 'Soyut İsim / Masdar'],
     [/ащ$/, 'PRETERITE_DECLARATIVE', '-ащ', 'Belirli Geçmiş Zaman Bildirme'],
+    [/хэр$/, 'PLURAL_ABS', '-хэр', 'Çoğul Belirli'],
+    [/хэм$/, 'PLURAL_OBL', '-хэм', 'Çoğul Oblik'],
     [/хэ$/, 'PLURAL', '-хэ', 'Çoğul (Plural)'],
     [/гъат$/, 'ANTERIOR_PLUPERFECT', '-гъат', 'Uzak Geçmiş Anterior'],
     [/гъа$/, 'PLUPERFECT', '-гъа', 'Uzak Geçmiş'],
+    [/урэ$/, 'CONVERB_SIMULTANEOUS', '-урэ', 'Eşzamanlı Ulaç (-erek)'],
     [/ат$/, 'PAST_ANTERIOR', '-ат', 'Geçmiş Zaman Anterior'],
     [/а$/, 'PRETERITE', '-а', 'Belirli Geçmiş Zaman'],
     [/рт$/, 'IMPERFECT_DYN', '-рт', 'Şimdiki/Geniş Zamanın Hikayesi'],
@@ -202,6 +268,8 @@ export class VerbSuffixDecompiler {
     [/ф$/, 'POTENTIAL_SUFFIX', '-ф', 'Yeterlilik Soneki'],
     [/пэ$/, 'TOTALITIVE', '-пэ', 'Tamamen/Tüketerek Yapma'],
     [/мэ$/, 'CONDITIONAL', '-мэ', 'Şart/Koşul'],
+    [/ми$/, 'CONCESSIVE', '-ми', 'Ödünleme (-se bile)'],
+    [/къэ$/, 'NEGATIVE_INTERROGATIVE', '-къэ', 'Olumsuz Soru (-miyor mu?)'],
     [/м$/, 'CONDITIONAL_SHORT', '-м', 'Şart/Koşul'],
     [/щ$/, 'INDICATIVE_DECLARATIVE', '-щ', 'Bildirme/Tasdik Eki']
   ];
@@ -216,13 +284,20 @@ export class VerbSuffixDecompiler {
     let changed = true;
     while (changed) {
       changed = false;
-      for (const [pattern, code, morph, gloss] of this.SUFFIX_RULES) {
-        const match = remaining.match(pattern);
+      const norm = normalizePalochkaForMatch(remaining);
+      for (const [pattern, code, , gloss] of this.SUFFIX_RULES) {
+        const match = norm.match(pattern);
         if (match) {
-          const matchedText = match[0];
-          if (remaining.length - matchedText.length >= 1) {
+          const matchLen = match[0].length;
+          if (remaining.length - matchLen >= 1) {
+            const matchedText = remaining.slice(remaining.length - matchLen);
             unpackedSuffixes.unshift({ code, morpheme: matchedText, gloss });
-            remaining = remaining.slice(0, remaining.length - matchedText.length);
+            remaining = remaining.slice(0, remaining.length - matchLen);
+            // Strip Wikipedia slot +6 dynamic -р- when exposed before finite negation/mood
+            if (['FINITE_NEGATION', 'CONDITIONAL', 'CONCESSIVE', 'NEGATIVE_INTERROGATIVE'].includes(code) && remaining.endsWith('р') && remaining.length > 2) {
+              unpackedSuffixes.unshift({ code: 'DYNAMIC_SUFFIX', morpheme: 'р', gloss: 'Dinamik Sonek (+6)' });
+              remaining = remaining.slice(0, -1);
+            }
             changed = true;
             break;
           }
@@ -238,17 +313,17 @@ export class NounCaseDecompiler {
   public static readonly CASE_PATTERNS: Array<
     [RegExp, CaseInfo['case'], CaseInfo['definiteness'], boolean, string, string]
   > = [
-    [/хэмкIэ$/, 'INSTRUMENTAL', 'DEFINITE', true, '-хэмкIэ', 'Enstrümantal Çoğul Belirli'],
+    [/хэмкӀэ$/, 'INSTRUMENTAL', 'DEFINITE', true, '-хэмкIэ', 'Enstrümantal Çoğul Belirli'],
     [/хэмэ$/, 'ERGATIVE', 'DEFINITE', true, '-хэмэ', 'Ergatif Çoğul Diyalektik'],
     [/хэм$/, 'ERGATIVE', 'DEFINITE', true, '-хэм', 'Ergatif Çoğul Belirli'],
     [/хэр$/, 'NOMINATIVE', 'DEFINITE', true, '-хэр', 'Nominatif Çoğul Belirli'],
     [/хэуэ$/, 'ADVERBIAL', 'INDEFINITE', true, '-хэуэ', 'Adverbiyal Çoğul'],
     [/хэу$/, 'ADVERBIAL', 'INDEFINITE', true, '-хэу', 'Adverbiyal Çoğul Kısa'],
-    [/мкIэ$/, 'INSTRUMENTAL', 'DEFINITE', false, '-мкIэ', 'Enstrümantal Tekil Belirli'],
-    [/кIэ$/, 'INSTRUMENTAL', 'INDEFINITE', false, '-кIэ', 'Enstrümantal Tekil Belirsiz'],
+    [/мкӀэ$/, 'INSTRUMENTAL', 'DEFINITE', false, '-мкIэ', 'Enstrümantal Tekil Belirli'],
+    [/кӀэ$/, 'INSTRUMENTAL', 'INDEFINITE', false, '-кIэ', 'Enstrümantal Tekil Belirsiz'],
     [/рауэ$/, 'ADVERBIAL', 'DEFINITE', false, '-рауэ', 'Adverbiyal Vurgulu Belirli'],
     [/уэ$/, 'ADVERBIAL', 'INDEFINITE', false, '-уэ', 'Adverbiyal Tekil'],
-    [/(?<![гкхI])у$/, 'ADVERBIAL', 'INDEFINITE', false, '-у', 'Adverbiyal Tekil Kısa'],
+    [/(?<![гкхӀ])у$/, 'ADVERBIAL', 'INDEFINITE', false, '-у', 'Adverbiyal Tekil Kısa'],
     [/м$/, 'ERGATIVE', 'DEFINITE', false, '-м', 'Ergatif Tekil Belirli'],
     [/р$/, 'NOMINATIVE', 'DEFINITE', false, '-р', 'Nominatif Tekil Belirli']
   ];
@@ -294,9 +369,11 @@ export class NounCaseDecompiler {
     };
 
     for (const [pattern, caseName, defStatus, isPlural, morph, gloss] of this.CASE_PATTERNS) {
-      if (pattern.test(stem)) {
+      const normStem = normalizePalochkaForMatch(stem);
+      const match = normStem.match(pattern);
+      if (match) {
         caseInfo = { case: caseName, definiteness: defStatus, isPlural, morpheme: morph, gloss };
-        stem = stem.replace(pattern, '');
+        stem = stem.slice(0, stem.length - match[0].length);
         break;
       }
     }
@@ -348,7 +425,11 @@ export class MorphemeParser {
 
     if (suffixRes.suffixSlots.length > 0) {
       const isStrongVerbSuffix = suffixRes.suffixSlots.some((s) =>
-        ['FUTURE_NEGATION', 'IMPERFECT_NEGATION', 'DECLARATIVE_NEGATION', 'PRETERITE_DECLARATIVE', 'FINITE_NEGATION', 'PRETERITE', 'CATEGORICAL_FUTURE', 'FACTUAL_FUTURE'].includes(s.code)
+        [
+          'FUTURE_NEGATION', 'IMPERFECT_NEGATION', 'DECLARATIVE_NEGATION', 'PRETERITE_DECLARATIVE',
+          'FINITE_NEGATION', 'PRETERITE', 'CATEGORICAL_FUTURE', 'FACTUAL_FUTURE',
+          'CONCESSIVE', 'NEGATIVE_INTERROGATIVE', 'DYNAMIC_SUFFIX', 'POTENTIAL_SUFFIX', 'REPETITIVE'
+        ].includes(s.code)
       );
       if (isStrongVerbSuffix) {
         verbScore += 5.0;
@@ -488,25 +569,27 @@ export class LemmaBuilderV2 {
   }
 
   private matchRoots(stem: string): RootMatch[] {
-    const cleanStem = stem.trim().toLowerCase();
+    const cleanStem = normalizePalochkaForMatch(stem.trim());
     const matches: RootMatch[] = [];
 
     // 1. Tam bileşik eşleşme
-    if (this.compoundsDb.has(cleanStem)) {
-      const cmp = this.compoundsDb.get(cleanStem);
-      matches.push({
-        matchType: 'EXACT_COMPOUND',
-        matchedItem: cmp.word,
-        parentRoot: cmp.parentRoot,
-        meaning: cmp.meaning,
-        morphemes: cmp.morphemes,
-        literalTranslation: cmp.literalTranslation,
-      });
+    for (const [key, cmp] of this.compoundsDb.entries()) {
+      if (normalizePalochkaForMatch(key) === cleanStem) {
+        matches.push({
+          matchType: 'EXACT_COMPOUND',
+          matchedItem: cmp.word,
+          parentRoot: cmp.parentRoot,
+          meaning: cmp.meaning,
+          morphemes: cmp.morphemes,
+          literalTranslation: cmp.literalTranslation,
+        });
+        break;
+      }
     }
 
     // 2. Birincil kök eşleşmesi
     for (const r of this.rootsDb) {
-      if (r.root.toLowerCase() === cleanStem) {
+      if (normalizePalochkaForMatch(r.root) === cleanStem) {
         matches.push({
           matchType: 'PRIMARY_ROOT',
           matchedItem: r.root,
@@ -530,14 +613,52 @@ export class LemmaBuilderV2 {
     return matches;
   }
 
+  private hasRecognizedTailStem(tail: string): boolean {
+    const cleanTail = normalizePalochkaForMatch(tail.trim());
+    if (cleanTail.length < 2) return false;
+    const tailBase = cleanTail.replace(/[эыа]$/, '');
+
+    for (const rootSym of Object.keys(LemmaBuilderV2.KNOWN_CORE_ROOTS)) {
+      const normRoot = normalizePalochkaForMatch(rootSym);
+      const rootBase = normRoot.replace(/[эыа]$/, '');
+      if (
+        cleanTail === normRoot ||
+        (tailBase.length >= 2 && (tailBase === rootBase || (rootBase.length >= 2 && tailBase.startsWith(rootBase))))
+      ) {
+        return true;
+      }
+    }
+
+    for (const r of this.rootsDb) {
+      const normDbRoot = normalizePalochkaForMatch(r.root || '');
+      if (
+        normDbRoot === cleanTail ||
+        normDbRoot === tailBase ||
+        (normDbRoot.length >= 3 && cleanTail.startsWith(normDbRoot))
+      ) {
+        return true;
+      }
+    }
+    return false;
+  }
+
   private decomposeSubroots(stem: string): SubrootMatch[] {
     const foundSubroots: SubrootMatch[] = [];
-    const clean = stem.trim();
+    const clean = normalizePalochkaForMatch(stem.trim());
 
     for (const [rootSym, meaning] of Object.entries(LemmaBuilderV2.KNOWN_CORE_ROOTS)) {
-      // Sadece kelime kok ile BASLIYORSA veya TAM OLARAK kok ise
-      if (clean === rootSym || clean.startsWith(rootSym)) {
+      const normRoot = normalizePalochkaForMatch(rootSym);
+      if (clean === normRoot) {
         foundSubroots.push({ root: rootSym, meaning });
+        continue;
+      }
+      if (clean.startsWith(normRoot)) {
+        const tail = clean.slice(normRoot.length);
+        // 3+ harfli çekirdek köklerde anlamlı kalan gövde (>= 2 karakter) yeterli;
+        // 2 harfli kısa köklerde sahte ön-ek eşleşmelerini engellemek için kalan kısımda tanınan kök/gövde ara.
+        if (tail.length >= 2 && (normRoot.length >= 3 || this.hasRecognizedTailStem(tail))) {
+          foundSubroots.push({ root: rootSym, meaning });
+        }
       }
     }
     return foundSubroots;

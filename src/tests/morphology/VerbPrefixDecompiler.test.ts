@@ -25,4 +25,18 @@ describe('VerbPrefixDecompiler Fiil Önek Çözümleyici', () => {
     expect(res.prefixes.map(p => p.type)).toEqual(['person', 'locative', 'causative']);
     expect(res.stem).toBe('щӀэн');
   });
+
+  it('Arkadiev (2020) inverse q̇ə- + б/з alomorfları ve Wiki -12..-2 slotlarını ayrıştırmalıdır', () => {
+    const r1 = decompiler.parse('къыбдэщӀын');
+    expect(r1.prefixes.map(p => p.morpheme)).toEqual(['къы', 'б', 'дэ']);
+    expect(r1.stem).toBe('щӀын');
+
+    const r2 = decompiler.parse('узтемыкӀуэф');
+    expect(r2.prefixes.map(p => p.morpheme)).toEqual(['у', 'з', 'те', 'мы']);
+    expect(r2.stem).toBe('кӀуэф');
+
+    const r3 = decompiler.parse('укъызэплъащ');
+    expect(r3.prefixes.map(p => p.morpheme)).toEqual(['у', 'къы', 'зэ']);
+    expect(r3.stem).toBe('плъащ');
+  });
 });
