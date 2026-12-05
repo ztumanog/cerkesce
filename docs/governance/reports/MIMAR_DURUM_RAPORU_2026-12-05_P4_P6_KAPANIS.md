@@ -44,3 +44,11 @@
 
 - **Ödünç `rootId` (`Boş rootId ham: 2.362`):** Tamamı `loanword` sınıfındadır (`validate:data` uyumlu); morfolojik aile (`wordFamilyId`) bağı `%100,00` tamamlanmıştır.
 - **Küçük denetim izleri (`translations-audit.json` & `roots-audit.json`):** `1` üyesiz aile (`WF-YENEB`), `TR'de Kiril: 2`, `EN'de Kiril: 1`, `RU'da Latin kelime: 1`, `TR == EN: 97`.
+
+---
+
+## 5. Devam: Mikro Temizlik + Paket 7 (`KARAR-17` `26` Homonim Kapanışı · `2026-12-06`)
+
+- **Mikro Temizlik (`487c942a`):** `WF-ENEB → WF-YENEB` (`L-AUTO-00077`) birleştirilerek **`Üyesiz wordFamily: 1 → 0`** sıfırlandı (`8.065 → 8.064`); `15` çeviri & alfabe sızıntısı (`L-AUTO-00014`, `L-KURPEN`, `L-AUTO-00036`, `L-AUTO-00531`, `L-N1AP1EZYP1E`, `L-INDYL`, `L-OB`, vb.) onarıldı (**`EN Kiril: 0`**, **`RU Latin: 0`**, **`TR == EN: 93`**).
+- **Paket 7 (`26 → 0`):** Paralel `b5676c8e` commit'iyle eklenen `26` `KARAR-17` eşsesli kaydın tamamı tamamlandı (`L-BE-1 → R-BE-2 / WF-BE-2`; `25` yeni bağımsız homonim kökü ve WF; `EN/RU boş: 26 → 0`; `TR Kiril: 10 → 0`; `L-SHYR-2` *"ördek"* düzeltmesi).
+- **Son Durum (`2026-12-06 00:50`):** **`41.821` lexeme · `4.683` kök (`%94,35`) · `8.089` WF/family (`%100,00`) · `Boş rootId native: 0` · `Boş wordFamilyId: 0` · `Üyesiz root: 0` · `Üyesiz WF: 0` · `TR/EN/RU boş: 0` · `TR/EN Kiril: 0` · `RU Latin: 0` · `validate:data 22/22 PASS` · `1212/1212 PASS`**.

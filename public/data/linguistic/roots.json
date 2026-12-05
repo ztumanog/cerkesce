@@ -195458,14 +195458,16 @@
     "dialect": "KBD",
     "meaning": "çok, çokça",
     "lexemeIds": [
-      "L-BE-3"
+      "L-BE-3",
+      "L-BE-1"
     ],
     "wordFamily": {
       "id": "WF-BE-2",
       "rootForm": "бэ",
       "primaryMeaning": "çok, çokça",
       "lexemeIds": [
-        "L-BE-3"
+        "L-BE-3",
+        "L-BE-1"
       ]
     }
   },
@@ -195546,6 +195548,456 @@
       "lexemeIds": [
         "L-WIKT-KBD-29952",
         "L-WIKT-KBD-29953"
+      ]
+    }
+  },
+  {
+    "id": "R-SHKHEN-2",
+    "form": "шхэн",
+    "primaryMeaning": "alçı yapmak",
+    "ipa": "",
+    "lexemeIds": [
+      "L-SHKHEN-2"
+    ],
+    "source": "curation-paket7",
+    "wordFamily": {
+      "id": "WF-SHKHEN-2",
+      "rootForm": "шхэн",
+      "primaryMeaning": "alçı yapmak",
+      "lexemeIds": [
+        "L-SHKHEN-2"
+      ]
+    }
+  },
+  {
+    "id": "R-SHKHEN-3",
+    "form": "шхэн",
+    "primaryMeaning": "kaşınmak",
+    "ipa": "",
+    "lexemeIds": [
+      "L-SHKHEN-3"
+    ],
+    "source": "curation-paket7",
+    "wordFamily": {
+      "id": "WF-SHKHEN-3",
+      "rootForm": "шхэн",
+      "primaryMeaning": "kaşınmak",
+      "lexemeIds": [
+        "L-SHKHEN-3"
+      ]
+    }
+  },
+  {
+    "id": "R-LHEPQU-3",
+    "form": "лъэпкъ",
+    "primaryMeaning": "tür, çeşit (bitki/hayvan)",
+    "ipa": "",
+    "lexemeIds": [
+      "L-LHEPQU-3"
+    ],
+    "source": "curation-paket7",
+    "wordFamily": {
+      "id": "WF-LHEPQU-3",
+      "rootForm": "лъэпкъ",
+      "primaryMeaning": "tür, çeşit (bitki/hayvan)",
+      "lexemeIds": [
+        "L-LHEPQU-3"
+      ]
+    }
+  },
+  {
+    "id": "R-LHEPQU-4",
+    "form": "лъэпкъ",
+    "primaryMeaning": "dilbilgisi partikülü",
+    "ipa": "",
+    "lexemeIds": [
+      "L-LHEPQU-4"
+    ],
+    "source": "curation-paket7",
+    "wordFamily": {
+      "id": "WF-LHEPQU-4",
+      "rootForm": "лъэпкъ",
+      "primaryMeaning": "dilbilgisi partikülü",
+      "lexemeIds": [
+        "L-LHEPQU-4"
+      ]
+    }
+  },
+  {
+    "id": "R-K1ESH1-2",
+    "form": "кӀэщӀ",
+    "primaryMeaning": "kadın giysisi (kaftan türü)",
+    "ipa": "",
+    "lexemeIds": [
+      "L-K1ESH1-2"
+    ],
+    "source": "curation-paket7",
+    "wordFamily": {
+      "id": "WF-K1ESH1-2",
+      "rootForm": "кӀэщӀ",
+      "primaryMeaning": "kadın giysisi (kaftan türü)",
+      "lexemeIds": [
+        "L-K1ESH1-2"
+      ]
+    }
+  },
+  {
+    "id": "R-DUNEY-2",
+    "form": "дуней",
+    "primaryMeaning": "pekiştirme partikülü",
+    "ipa": "",
+    "lexemeIds": [
+      "L-DUNEY-2"
+    ],
+    "source": "curation-paket7",
+    "wordFamily": {
+      "id": "WF-DUNEY-2",
+      "rootForm": "дуней",
+      "primaryMeaning": "pekiştirme partikülü",
+      "lexemeIds": [
+        "L-DUNEY-2"
+      ]
+    }
+  },
+  {
+    "id": "R-SHHYEPS-2",
+    "form": "щхьэпс",
+    "primaryMeaning": "akılsız, hafifmeşrep kişi",
+    "ipa": "",
+    "lexemeIds": [
+      "L-SHHYEPS-2"
+    ],
+    "source": "curation-paket7",
+    "wordFamily": {
+      "id": "WF-SHHYEPS-2",
+      "rootForm": "щхьэпс",
+      "primaryMeaning": "akılsız, hafifmeşrep kişi",
+      "lexemeIds": [
+        "L-SHHYEPS-2"
+      ]
+    }
+  },
+  {
+    "id": "R-QUE-2",
+    "form": "къуэ",
+    "primaryMeaning": "yar, derin çukur, vadi",
+    "ipa": "",
+    "lexemeIds": [
+      "L-QUE-2"
+    ],
+    "source": "curation-paket7",
+    "wordFamily": {
+      "id": "WF-QUE-2",
+      "rootForm": "къуэ",
+      "primaryMeaning": "yar, derin çukur, vadi",
+      "lexemeIds": [
+        "L-QUE-2"
+      ]
+    }
+  },
+  {
+    "id": "R-PREF-QUE",
+    "form": "къуэ",
+    "primaryMeaning": "fiil öneki: arkasında olma / arkasına hareket / arkasından çıkma",
+    "ipa": "",
+    "lexemeIds": [
+      "L-PREF-QUE"
+    ],
+    "source": "curation-paket7",
+    "wordFamily": {
+      "id": "WF-PREF-QUE",
+      "rootForm": "къуэ",
+      "primaryMeaning": "fiil öneki: arkasında olma / arkasına hareket / arkasından çıkma",
+      "lexemeIds": [
+        "L-PREF-QUE"
+      ]
+    }
+  },
+  {
+    "id": "R-DAUE-2",
+    "form": "дауэ",
+    "primaryMeaning": "tartışma, anlaşmazlık; dedikodu",
+    "ipa": "",
+    "lexemeIds": [
+      "L-DAUE-2"
+    ],
+    "source": "curation-paket7",
+    "wordFamily": {
+      "id": "WF-DAUE-2",
+      "rootForm": "дауэ",
+      "primaryMeaning": "tartışma, anlaşmazlık; dedikodu",
+      "lexemeIds": [
+        "L-DAUE-2"
+      ]
+    }
+  },
+  {
+    "id": "R-SHYR-2",
+    "form": "шыр",
+    "primaryMeaning": "ördek sesi, vaklama",
+    "ipa": "",
+    "lexemeIds": [
+      "L-SHYR-2"
+    ],
+    "source": "curation-paket7",
+    "wordFamily": {
+      "id": "WF-SHYR-2",
+      "rootForm": "шыр",
+      "primaryMeaning": "ördek sesi, vaklama",
+      "lexemeIds": [
+        "L-SHYR-2"
+      ]
+    }
+  },
+  {
+    "id": "R-SHCHYSHCH-2",
+    "form": "щыщ",
+    "primaryMeaning": "ses sözcüğü (su akışı sesi)",
+    "ipa": "",
+    "lexemeIds": [
+      "L-SHCHYSHCH-2"
+    ],
+    "source": "curation-paket7",
+    "wordFamily": {
+      "id": "WF-SHCHYSHCH-2",
+      "rootForm": "щыщ",
+      "primaryMeaning": "ses sözcüğü (su akışı sesi)",
+      "lexemeIds": [
+        "L-SHCHYSHCH-2"
+      ]
+    }
+  },
+  {
+    "id": "R-XUEY-2",
+    "form": "хуей",
+    "primaryMeaning": "orman açıklığı",
+    "ipa": "",
+    "lexemeIds": [
+      "L-XUEY-2"
+    ],
+    "source": "curation-paket7",
+    "wordFamily": {
+      "id": "WF-XUEY-2",
+      "rootForm": "хуей",
+      "primaryMeaning": "orman açıklığı",
+      "lexemeIds": [
+        "L-XUEY-2"
+      ]
+    }
+  },
+  {
+    "id": "R-ZEI-2",
+    "form": "зэи",
+    "primaryMeaning": "bağlaç",
+    "ipa": "",
+    "lexemeIds": [
+      "L-ZEI-2"
+    ],
+    "source": "curation-paket7",
+    "wordFamily": {
+      "id": "WF-ZEI-2",
+      "rootForm": "зэи",
+      "primaryMeaning": "bağlaç",
+      "lexemeIds": [
+        "L-ZEI-2"
+      ]
+    }
+  },
+  {
+    "id": "R-GUP-2",
+    "form": "гуп",
+    "primaryMeaning": "selamlaşma kalıbı (kadeh sunarken)",
+    "ipa": "",
+    "lexemeIds": [
+      "L-GUP-2"
+    ],
+    "source": "curation-paket7",
+    "wordFamily": {
+      "id": "WF-GUP-2",
+      "rootForm": "гуп",
+      "primaryMeaning": "selamlaşma kalıbı (kadeh sunarken)",
+      "lexemeIds": [
+        "L-GUP-2"
+      ]
+    }
+  },
+  {
+    "id": "R-NES-2",
+    "form": "нэс",
+    "primaryMeaning": "uygun, uygun düşen",
+    "ipa": "",
+    "lexemeIds": [
+      "L-NES-2"
+    ],
+    "source": "curation-paket7",
+    "wordFamily": {
+      "id": "WF-NES-2",
+      "rootForm": "нэс",
+      "primaryMeaning": "uygun, uygun düşen",
+      "lexemeIds": [
+        "L-NES-2"
+      ]
+    }
+  },
+  {
+    "id": "R-LEY-2",
+    "form": "лей",
+    "primaryMeaning": "acımasız, merhametsiz",
+    "ipa": "",
+    "lexemeIds": [
+      "L-LEY-2"
+    ],
+    "source": "curation-paket7",
+    "wordFamily": {
+      "id": "WF-LEY-2",
+      "rootForm": "лей",
+      "primaryMeaning": "acımasız, merhametsiz",
+      "lexemeIds": [
+        "L-LEY-2"
+      ]
+    }
+  },
+  {
+    "id": "R-EUEN-2",
+    "form": "еуэн",
+    "primaryMeaning": "(bitki) bitmek, yetişmek",
+    "ipa": "",
+    "lexemeIds": [
+      "L-EUEN-2"
+    ],
+    "source": "curation-paket7",
+    "wordFamily": {
+      "id": "WF-EUEN-2",
+      "rootForm": "еуэн",
+      "primaryMeaning": "(bitki) bitmek, yetişmek",
+      "lexemeIds": [
+        "L-EUEN-2"
+      ]
+    }
+  },
+  {
+    "id": "R-TYN-3",
+    "form": "тын",
+    "primaryMeaning": "radyo (dinleme/alım)",
+    "ipa": "",
+    "lexemeIds": [
+      "L-TYN-3"
+    ],
+    "source": "curation-paket7",
+    "wordFamily": {
+      "id": "WF-TYN-3",
+      "rootForm": "тын",
+      "primaryMeaning": "radyo (dinleme/alım)",
+      "lexemeIds": [
+        "L-TYN-3"
+      ]
+    }
+  },
+  {
+    "id": "R-LHABZHE-2",
+    "form": "лъабжьэ",
+    "primaryMeaning": "mülk, servet",
+    "ipa": "",
+    "lexemeIds": [
+      "L-LHABZHE-2"
+    ],
+    "source": "curation-paket7",
+    "wordFamily": {
+      "id": "WF-LHABZHE-2",
+      "rootForm": "лъабжьэ",
+      "primaryMeaning": "mülk, servet",
+      "lexemeIds": [
+        "L-LHABZHE-2"
+      ]
+    }
+  },
+  {
+    "id": "R-SHU-2",
+    "form": "шу",
+    "primaryMeaning": "dokuma ipliği",
+    "ipa": "",
+    "lexemeIds": [
+      "L-SHU-2"
+    ],
+    "source": "curation-paket7",
+    "wordFamily": {
+      "id": "WF-SHU-2",
+      "rootForm": "шу",
+      "primaryMeaning": "dokuma ipliği",
+      "lexemeIds": [
+        "L-SHU-2"
+      ]
+    }
+  },
+  {
+    "id": "R-SHU-3",
+    "form": "шу",
+    "primaryMeaning": "kuş sesi, tavuk sesi",
+    "ipa": "",
+    "lexemeIds": [
+      "L-SHU-3"
+    ],
+    "source": "curation-paket7",
+    "wordFamily": {
+      "id": "WF-SHU-3",
+      "rootForm": "шу",
+      "primaryMeaning": "kuş sesi, tavuk sesi",
+      "lexemeIds": [
+        "L-SHU-3"
+      ]
+    }
+  },
+  {
+    "id": "R-BZADZHE-2",
+    "form": "бзаджэ",
+    "primaryMeaning": "böcek larvası",
+    "ipa": "",
+    "lexemeIds": [
+      "L-BZADZHE-2"
+    ],
+    "source": "curation-paket7",
+    "wordFamily": {
+      "id": "WF-BZADZHE-2",
+      "rootForm": "бзаджэ",
+      "primaryMeaning": "böcek larvası",
+      "lexemeIds": [
+        "L-BZADZHE-2"
+      ]
+    }
+  },
+  {
+    "id": "R-DAMYGHE-2",
+    "form": "дамыгъэ",
+    "primaryMeaning": "gümüş (nişan/damga)",
+    "ipa": "",
+    "lexemeIds": [
+      "L-DAMYGHE-2"
+    ],
+    "source": "curation-paket7",
+    "wordFamily": {
+      "id": "WF-DAMYGHE-2",
+      "rootForm": "дамыгъэ",
+      "primaryMeaning": "gümüş (nişan/damga)",
+      "lexemeIds": [
+        "L-DAMYGHE-2"
+      ]
+    }
+  },
+  {
+    "id": "R-UASE-2",
+    "form": "уасэ",
+    "primaryMeaning": "kalım, başlık parası, mehir",
+    "ipa": "",
+    "lexemeIds": [
+      "L-UASE-2"
+    ],
+    "source": "curation-paket7",
+    "wordFamily": {
+      "id": "WF-UASE-2",
+      "rootForm": "уасэ",
+      "primaryMeaning": "kalım, başlık parası, mehir",
+      "lexemeIds": [
+        "L-UASE-2"
       ]
     }
   }

@@ -189719,11 +189719,12 @@
     "notes": "Paket 6B es sesli kok ailesi",
     "_source": "curation-paket6b",
     "lexemeIds": [
-      "L-BE-3"
+      "L-BE-3",
+      "L-BE-1"
     ],
     "productivity": {
-      "lemmaCount": 1,
-      "totalLexemes": 1,
+      "lemmaCount": 2,
+      "totalLexemes": 2,
       "corpusFrequency": 0
     },
     "rootForm": "бэ",
@@ -195483,5 +195484,505 @@
     "rootForm": "андыдз",
     "rootId": null,
     "primaryMeaning": "andız otu"
+  },
+  {
+    "id": "WF-SHKHEN-2",
+    "conceptIds": [
+      "PLASTER"
+    ],
+    "morphemeIds": [],
+    "notes": "Paket 7 KARAR-17 es sesli kok ailesi",
+    "_source": "curation-paket7",
+    "lexemeIds": [
+      "L-SHKHEN-2"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "шхэн",
+    "rootId": "R-SHKHEN-2",
+    "primaryMeaning": "alçı yapmak"
+  },
+  {
+    "id": "WF-SHKHEN-3",
+    "conceptIds": [
+      "SCRATCH"
+    ],
+    "morphemeIds": [],
+    "notes": "Paket 7 KARAR-17 es sesli kok ailesi",
+    "_source": "curation-paket7",
+    "lexemeIds": [
+      "L-SHKHEN-3"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "шхэн",
+    "rootId": "R-SHKHEN-3",
+    "primaryMeaning": "kaşınmak"
+  },
+  {
+    "id": "WF-LHEPQU-3",
+    "conceptIds": [
+      "SPECIES"
+    ],
+    "morphemeIds": [],
+    "notes": "Paket 7 KARAR-17 es sesli kok ailesi",
+    "_source": "curation-paket7",
+    "lexemeIds": [
+      "L-LHEPQU-3"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "лъэпкъ",
+    "rootId": "R-LHEPQU-3",
+    "primaryMeaning": "tür, çeşit (bitki/hayvan)"
+  },
+  {
+    "id": "WF-LHEPQU-4",
+    "conceptIds": [
+      "PARTICLE"
+    ],
+    "morphemeIds": [],
+    "notes": "Paket 7 KARAR-17 es sesli kok ailesi",
+    "_source": "curation-paket7",
+    "lexemeIds": [
+      "L-LHEPQU-4"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "лъэпкъ",
+    "rootId": "R-LHEPQU-4",
+    "primaryMeaning": "dilbilgisi partikülü"
+  },
+  {
+    "id": "WF-K1ESH1-2",
+    "conceptIds": [
+      "CLOTHING"
+    ],
+    "morphemeIds": [],
+    "notes": "Paket 7 KARAR-17 es sesli kok ailesi",
+    "_source": "curation-paket7",
+    "lexemeIds": [
+      "L-K1ESH1-2"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "кӀэщӀ",
+    "rootId": "R-K1ESH1-2",
+    "primaryMeaning": "kadın giysisi (kaftan türü)"
+  },
+  {
+    "id": "WF-DUNEY-2",
+    "conceptIds": [
+      "PARTICLE"
+    ],
+    "morphemeIds": [],
+    "notes": "Paket 7 KARAR-17 es sesli kok ailesi",
+    "_source": "curation-paket7",
+    "lexemeIds": [
+      "L-DUNEY-2"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "дуней",
+    "rootId": "R-DUNEY-2",
+    "primaryMeaning": "pekiştirme partikülü"
+  },
+  {
+    "id": "WF-SHHYEPS-2",
+    "conceptIds": [
+      "FOOL"
+    ],
+    "morphemeIds": [],
+    "notes": "Paket 7 KARAR-17 es sesli kok ailesi",
+    "_source": "curation-paket7",
+    "lexemeIds": [
+      "L-SHHYEPS-2"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "щхьэпс",
+    "rootId": "R-SHHYEPS-2",
+    "primaryMeaning": "akılsız, hafifmeşrep kişi"
+  },
+  {
+    "id": "WF-QUE-2",
+    "conceptIds": [
+      "DEEP_RAVINE"
+    ],
+    "morphemeIds": [],
+    "notes": "Paket 7 KARAR-17 es sesli kok ailesi",
+    "_source": "curation-paket7",
+    "lexemeIds": [
+      "L-QUE-2"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "къуэ",
+    "rootId": "R-QUE-2",
+    "primaryMeaning": "yar, derin çukur, vadi"
+  },
+  {
+    "id": "WF-PREF-QUE",
+    "conceptIds": [
+      "VERBAL_PREFIX"
+    ],
+    "morphemeIds": [],
+    "notes": "Paket 7 KARAR-17 es sesli kok ailesi",
+    "_source": "curation-paket7",
+    "lexemeIds": [
+      "L-PREF-QUE"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "къуэ",
+    "rootId": "R-PREF-QUE",
+    "primaryMeaning": "fiil öneki: arkasında olma / arkasına hareket / arkasından çıkma"
+  },
+  {
+    "id": "WF-DAUE-2",
+    "conceptIds": [
+      "ARGUMENT"
+    ],
+    "morphemeIds": [],
+    "notes": "Paket 7 KARAR-17 es sesli kok ailesi",
+    "_source": "curation-paket7",
+    "lexemeIds": [
+      "L-DAUE-2"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "дауэ",
+    "rootId": "R-DAUE-2",
+    "primaryMeaning": "tartışma, anlaşmazlık; dedikodu"
+  },
+  {
+    "id": "WF-SHYR-2",
+    "conceptIds": [
+      "SOUND"
+    ],
+    "morphemeIds": [],
+    "notes": "Paket 7 KARAR-17 es sesli kok ailesi",
+    "_source": "curation-paket7",
+    "lexemeIds": [
+      "L-SHYR-2"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "шыр",
+    "rootId": "R-SHYR-2",
+    "primaryMeaning": "ördek sesi, vaklama"
+  },
+  {
+    "id": "WF-SHCHYSHCH-2",
+    "conceptIds": [
+      "SOUND_IMITATION"
+    ],
+    "morphemeIds": [],
+    "notes": "Paket 7 KARAR-17 es sesli kok ailesi",
+    "_source": "curation-paket7",
+    "lexemeIds": [
+      "L-SHCHYSHCH-2"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "щыщ",
+    "rootId": "R-SHCHYSHCH-2",
+    "primaryMeaning": "ses sözcüğü (su akışı sesi)"
+  },
+  {
+    "id": "WF-XUEY-2",
+    "conceptIds": [
+      "SPACE"
+    ],
+    "morphemeIds": [],
+    "notes": "Paket 7 KARAR-17 es sesli kok ailesi",
+    "_source": "curation-paket7",
+    "lexemeIds": [
+      "L-XUEY-2"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "хуей",
+    "rootId": "R-XUEY-2",
+    "primaryMeaning": "orman açıklığı"
+  },
+  {
+    "id": "WF-ZEI-2",
+    "conceptIds": [
+      "CONJUNCTION"
+    ],
+    "morphemeIds": [],
+    "notes": "Paket 7 KARAR-17 es sesli kok ailesi",
+    "_source": "curation-paket7",
+    "lexemeIds": [
+      "L-ZEI-2"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "зэи",
+    "rootId": "R-ZEI-2",
+    "primaryMeaning": "bağlaç"
+  },
+  {
+    "id": "WF-GUP-2",
+    "conceptIds": [
+      "GREETING"
+    ],
+    "morphemeIds": [],
+    "notes": "Paket 7 KARAR-17 es sesli kok ailesi",
+    "_source": "curation-paket7",
+    "lexemeIds": [
+      "L-GUP-2"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "гуп",
+    "rootId": "R-GUP-2",
+    "primaryMeaning": "selamlaşma kalıbı (kadeh sunarken)"
+  },
+  {
+    "id": "WF-NES-2",
+    "conceptIds": [
+      "SUITABLE"
+    ],
+    "morphemeIds": [],
+    "notes": "Paket 7 KARAR-17 es sesli kok ailesi",
+    "_source": "curation-paket7",
+    "lexemeIds": [
+      "L-NES-2"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "нэс",
+    "rootId": "R-NES-2",
+    "primaryMeaning": "uygun, uygun düşen"
+  },
+  {
+    "id": "WF-LEY-2",
+    "conceptIds": [
+      "CRUELTY"
+    ],
+    "morphemeIds": [],
+    "notes": "Paket 7 KARAR-17 es sesli kok ailesi",
+    "_source": "curation-paket7",
+    "lexemeIds": [
+      "L-LEY-2"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "лей",
+    "rootId": "R-LEY-2",
+    "primaryMeaning": "acımasız, merhametsiz"
+  },
+  {
+    "id": "WF-EUEN-2",
+    "conceptIds": [
+      "SPROUT"
+    ],
+    "morphemeIds": [],
+    "notes": "Paket 7 KARAR-17 es sesli kok ailesi",
+    "_source": "curation-paket7",
+    "lexemeIds": [
+      "L-EUEN-2"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "еуэн",
+    "rootId": "R-EUEN-2",
+    "primaryMeaning": "(bitki) bitmek, yetişmek"
+  },
+  {
+    "id": "WF-TYN-3",
+    "conceptIds": [
+      "RADIO"
+    ],
+    "morphemeIds": [],
+    "notes": "Paket 7 KARAR-17 es sesli kok ailesi",
+    "_source": "curation-paket7",
+    "lexemeIds": [
+      "L-TYN-3"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "тын",
+    "rootId": "R-TYN-3",
+    "primaryMeaning": "radyo (dinleme/alım)"
+  },
+  {
+    "id": "WF-LHABZHE-2",
+    "conceptIds": [
+      "PROPERTY"
+    ],
+    "morphemeIds": [],
+    "notes": "Paket 7 KARAR-17 es sesli kok ailesi",
+    "_source": "curation-paket7",
+    "lexemeIds": [
+      "L-LHABZHE-2"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "лъабжьэ",
+    "rootId": "R-LHABZHE-2",
+    "primaryMeaning": "mülk, servet"
+  },
+  {
+    "id": "WF-SHU-2",
+    "conceptIds": [
+      "THREAD"
+    ],
+    "morphemeIds": [],
+    "notes": "Paket 7 KARAR-17 es sesli kok ailesi",
+    "_source": "curation-paket7",
+    "lexemeIds": [
+      "L-SHU-2"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "шу",
+    "rootId": "R-SHU-2",
+    "primaryMeaning": "dokuma ipliği"
+  },
+  {
+    "id": "WF-SHU-3",
+    "conceptIds": [
+      "SOUND"
+    ],
+    "morphemeIds": [],
+    "notes": "Paket 7 KARAR-17 es sesli kok ailesi",
+    "_source": "curation-paket7",
+    "lexemeIds": [
+      "L-SHU-3"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "шу",
+    "rootId": "R-SHU-3",
+    "primaryMeaning": "kuş sesi, tavuk sesi"
+  },
+  {
+    "id": "WF-BZADZHE-2",
+    "conceptIds": [
+      "LARVA"
+    ],
+    "morphemeIds": [],
+    "notes": "Paket 7 KARAR-17 es sesli kok ailesi",
+    "_source": "curation-paket7",
+    "lexemeIds": [
+      "L-BZADZHE-2"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "бзаджэ",
+    "rootId": "R-BZADZHE-2",
+    "primaryMeaning": "böcek larvası"
+  },
+  {
+    "id": "WF-DAMYGHE-2",
+    "conceptIds": [
+      "SILVER"
+    ],
+    "morphemeIds": [],
+    "notes": "Paket 7 KARAR-17 es sesli kok ailesi",
+    "_source": "curation-paket7",
+    "lexemeIds": [
+      "L-DAMYGHE-2"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "дамыгъэ",
+    "rootId": "R-DAMYGHE-2",
+    "primaryMeaning": "gümüş (nişan/damga)"
+  },
+  {
+    "id": "WF-UASE-2",
+    "conceptIds": [
+      "DOWRY"
+    ],
+    "morphemeIds": [],
+    "notes": "Paket 7 KARAR-17 es sesli kok ailesi",
+    "_source": "curation-paket7",
+    "lexemeIds": [
+      "L-UASE-2"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "уасэ",
+    "rootId": "R-UASE-2",
+    "primaryMeaning": "kalım, başlık parası, mehir"
   }
 ]

@@ -37,8 +37,8 @@ Kasim 2026'dan itibaren gelisme MVP modeliyle yurutuluyor (asagiya bakin).
 | **ADR-GOV-016 v1–v3 Yönetişim Merkezi** | TAMAMLANDI | Sağlık, kök, kavram, çeviri, POS ve lehçe denetimleri + `/admin/ceviri-denetimi` arayüzü |
 | **ADR-GOV-017 & ADR-ROOTS-007 Politika Hizalaması** | KABUL EDİLDİ | `borrowed` / `derived` / `compound` şema-UI-validator uyumu (`2026-12-03`) + sürdürülebilir `R-LOAN-*` vs yerli `rootId` ayrımı |
 | **Çerkes Alfabeleri ve Sesletim Rehberi (`/sozluk/alfabe`)** | TAMAMLANDI | Batı/Doğu Kiril, Evrensel Latin, 2015 Türkiye Çerkes Alfabesi ve IPA sesletim tablosu (`AlphabetGuide.test.ts`) |
-| **Faz 2 Kök/Etimoloji Kürasyonu (P4–P6 Kapanışı)** | TAMAMLANDI | `41.795` lexeme · `4.658` kök (`%94,35` `rootId` kapsama · **`%100,00`** `wordFamilyId` kapsama) · `8.065` WF/family; **`Boş rootId native: 0`** · **`Boş wordFamilyId: 0`** (`validate:data` **22/22 PASS**) |
-| **Veri Senkronu & Öncelik Kuyruğu (2026-12-05)** | TAMAMLANDI (`0` BORÇ) | Tek kelimelik `ADY` (`205 → 0`) ve Öncelik 1 `KBD + COMMON` (`361 → 0`) ardından **Paket 4A–4B** ile **`Boş rootId native` (`68 → 0`)** ve **Paket 5 + 6A–6C** ile **`Boş wordFamilyId` (`523 → 0`)** sıfırlandı (`MIMAR_DURUM_RAPORU_2026-12-05_P4_P6_KAPANIS.md`); kalan `2.362` köksüz kayıt tamamıyla `loanword` |
+| **Faz 2 Kök/Etimoloji Kürasyonu (P4–P7 Kapanışı)** | TAMAMLANDI | `41.821` lexeme · `4.683` kök (`%94,35` `rootId` kapsama · **`%100,00`** `wordFamilyId` kapsama) · `8.089` WF/family; **`Boş rootId native: 0`** · **`Boş wordFamilyId: 0`** · `Üyesiz root/WF: 0` (`validate:data` **22/22 PASS**) |
+| **Veri Senkronu & Öncelik Kuyruğu (2026-12-06)** | TAMAMLANDI (`0` BORÇ) | Tek kelimelik `ADY` (`205 → 0`) ve `KBD + COMMON` (`361 → 0`), **Paket 4A–4B** (`Boş rootId native: 68 → 0`), **Paket 5 + 6A–6C** (`Boş WF: 523 → 0`), **Mikro Temizlik** (`Üyesiz WF: 1 → 0`) ve **Paket 7** (`26` KARAR-17 homonimi → `0`) tamamlandı (`MIMAR_DURUM_RAPORU_2026-12-05_P4_P6_KAPANIS.md`) |
 | **Güncel Test Tabanı** | DOĞRULANDI | Ana **1120/1120 PASS** + Cert **92/92 PASS** = **1212/1212** (`CURRENT_TEST_BASELINE.md`) |
 
 ## Ayri Arastirma Hatti (Faz Değil)

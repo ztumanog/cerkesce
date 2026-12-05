@@ -164703,13 +164703,15 @@
       "R-BE-2"
     ],
     "rootCount": 1,
-    "lexemeCount": 1,
+    "lexemeCount": 2,
     "corpusFrequency": 0,
     "dialects": {
-      "KBD": 1
+      "KBD": 1,
+      "COMMON": 1
     },
     "lexemeIds": [
-      "L-BE-3"
+      "L-BE-3",
+      "L-BE-1"
     ],
     "rootId": "R-BE-2",
     "rootForm": "бэ",
@@ -169041,5 +169043,480 @@
       "L-HAKUNOV-PLANT-098"
     ],
     "primaryMeaning": "andız otu"
+  },
+  {
+    "id": "WF-SHKHEN-2",
+    "kind": "root-family",
+    "rootIds": [
+      "R-SHKHEN-2"
+    ],
+    "rootCount": 1,
+    "lexemeCount": 1,
+    "corpusFrequency": 0,
+    "dialects": {
+      "COMMON": 1
+    },
+    "lexemeIds": [
+      "L-SHKHEN-2"
+    ],
+    "rootId": "R-SHKHEN-2",
+    "rootForm": "шхэн",
+    "primaryMeaning": "alçı yapmak"
+  },
+  {
+    "id": "WF-SHKHEN-3",
+    "kind": "root-family",
+    "rootIds": [
+      "R-SHKHEN-3"
+    ],
+    "rootCount": 1,
+    "lexemeCount": 1,
+    "corpusFrequency": 0,
+    "dialects": {
+      "COMMON": 1
+    },
+    "lexemeIds": [
+      "L-SHKHEN-3"
+    ],
+    "rootId": "R-SHKHEN-3",
+    "rootForm": "шхэн",
+    "primaryMeaning": "kaşınmak"
+  },
+  {
+    "id": "WF-LHEPQU-3",
+    "kind": "root-family",
+    "rootIds": [
+      "R-LHEPQU-3"
+    ],
+    "rootCount": 1,
+    "lexemeCount": 1,
+    "corpusFrequency": 0,
+    "dialects": {
+      "COMMON": 1
+    },
+    "lexemeIds": [
+      "L-LHEPQU-3"
+    ],
+    "rootId": "R-LHEPQU-3",
+    "rootForm": "лъэпкъ",
+    "primaryMeaning": "tür, çeşit (bitki/hayvan)"
+  },
+  {
+    "id": "WF-LHEPQU-4",
+    "kind": "root-family",
+    "rootIds": [
+      "R-LHEPQU-4"
+    ],
+    "rootCount": 1,
+    "lexemeCount": 1,
+    "corpusFrequency": 0,
+    "dialects": {
+      "COMMON": 1
+    },
+    "lexemeIds": [
+      "L-LHEPQU-4"
+    ],
+    "rootId": "R-LHEPQU-4",
+    "rootForm": "лъэпкъ",
+    "primaryMeaning": "dilbilgisi partikülü"
+  },
+  {
+    "id": "WF-K1ESH1-2",
+    "kind": "root-family",
+    "rootIds": [
+      "R-K1ESH1-2"
+    ],
+    "rootCount": 1,
+    "lexemeCount": 1,
+    "corpusFrequency": 0,
+    "dialects": {
+      "COMMON": 1
+    },
+    "lexemeIds": [
+      "L-K1ESH1-2"
+    ],
+    "rootId": "R-K1ESH1-2",
+    "rootForm": "кӀэщӀ",
+    "primaryMeaning": "kadın giysisi (kaftan türü)"
+  },
+  {
+    "id": "WF-DUNEY-2",
+    "kind": "root-family",
+    "rootIds": [
+      "R-DUNEY-2"
+    ],
+    "rootCount": 1,
+    "lexemeCount": 1,
+    "corpusFrequency": 0,
+    "dialects": {
+      "KBD": 1
+    },
+    "lexemeIds": [
+      "L-DUNEY-2"
+    ],
+    "rootId": "R-DUNEY-2",
+    "rootForm": "дуней",
+    "primaryMeaning": "pekiştirme partikülü"
+  },
+  {
+    "id": "WF-SHHYEPS-2",
+    "kind": "root-family",
+    "rootIds": [
+      "R-SHHYEPS-2"
+    ],
+    "rootCount": 1,
+    "lexemeCount": 1,
+    "corpusFrequency": 0,
+    "dialects": {
+      "COMMON": 1
+    },
+    "lexemeIds": [
+      "L-SHHYEPS-2"
+    ],
+    "rootId": "R-SHHYEPS-2",
+    "rootForm": "щхьэпс",
+    "primaryMeaning": "akılsız, hafifmeşrep kişi"
+  },
+  {
+    "id": "WF-QUE-2",
+    "kind": "root-family",
+    "rootIds": [
+      "R-QUE-2"
+    ],
+    "rootCount": 1,
+    "lexemeCount": 1,
+    "corpusFrequency": 0,
+    "dialects": {
+      "COMMON": 1
+    },
+    "lexemeIds": [
+      "L-QUE-2"
+    ],
+    "rootId": "R-QUE-2",
+    "rootForm": "къуэ",
+    "primaryMeaning": "yar, derin çukur, vadi"
+  },
+  {
+    "id": "WF-PREF-QUE",
+    "kind": "root-family",
+    "rootIds": [
+      "R-PREF-QUE"
+    ],
+    "rootCount": 1,
+    "lexemeCount": 1,
+    "corpusFrequency": 0,
+    "dialects": {
+      "COMMON": 1
+    },
+    "lexemeIds": [
+      "L-PREF-QUE"
+    ],
+    "rootId": "R-PREF-QUE",
+    "rootForm": "къуэ",
+    "primaryMeaning": "fiil öneki: arkasında olma / arkasına hareket / arkasından çıkma"
+  },
+  {
+    "id": "WF-DAUE-2",
+    "kind": "root-family",
+    "rootIds": [
+      "R-DAUE-2"
+    ],
+    "rootCount": 1,
+    "lexemeCount": 1,
+    "corpusFrequency": 0,
+    "dialects": {
+      "COMMON": 1
+    },
+    "lexemeIds": [
+      "L-DAUE-2"
+    ],
+    "rootId": "R-DAUE-2",
+    "rootForm": "дауэ",
+    "primaryMeaning": "tartışma, anlaşmazlık; dedikodu"
+  },
+  {
+    "id": "WF-SHYR-2",
+    "kind": "root-family",
+    "rootIds": [
+      "R-SHYR-2"
+    ],
+    "rootCount": 1,
+    "lexemeCount": 1,
+    "corpusFrequency": 0,
+    "dialects": {
+      "COMMON": 1
+    },
+    "lexemeIds": [
+      "L-SHYR-2"
+    ],
+    "rootId": "R-SHYR-2",
+    "rootForm": "шыр",
+    "primaryMeaning": "ördek sesi, vaklama"
+  },
+  {
+    "id": "WF-SHCHYSHCH-2",
+    "kind": "root-family",
+    "rootIds": [
+      "R-SHCHYSHCH-2"
+    ],
+    "rootCount": 1,
+    "lexemeCount": 1,
+    "corpusFrequency": 0,
+    "dialects": {
+      "COMMON": 1
+    },
+    "lexemeIds": [
+      "L-SHCHYSHCH-2"
+    ],
+    "rootId": "R-SHCHYSHCH-2",
+    "rootForm": "щыщ",
+    "primaryMeaning": "ses sözcüğü (su akışı sesi)"
+  },
+  {
+    "id": "WF-XUEY-2",
+    "kind": "root-family",
+    "rootIds": [
+      "R-XUEY-2"
+    ],
+    "rootCount": 1,
+    "lexemeCount": 1,
+    "corpusFrequency": 0,
+    "dialects": {
+      "COMMON": 1
+    },
+    "lexemeIds": [
+      "L-XUEY-2"
+    ],
+    "rootId": "R-XUEY-2",
+    "rootForm": "хуей",
+    "primaryMeaning": "orman açıklığı"
+  },
+  {
+    "id": "WF-ZEI-2",
+    "kind": "root-family",
+    "rootIds": [
+      "R-ZEI-2"
+    ],
+    "rootCount": 1,
+    "lexemeCount": 1,
+    "corpusFrequency": 0,
+    "dialects": {
+      "COMMON": 1
+    },
+    "lexemeIds": [
+      "L-ZEI-2"
+    ],
+    "rootId": "R-ZEI-2",
+    "rootForm": "зэи",
+    "primaryMeaning": "bağlaç"
+  },
+  {
+    "id": "WF-GUP-2",
+    "kind": "root-family",
+    "rootIds": [
+      "R-GUP-2"
+    ],
+    "rootCount": 1,
+    "lexemeCount": 1,
+    "corpusFrequency": 0,
+    "dialects": {
+      "COMMON": 1
+    },
+    "lexemeIds": [
+      "L-GUP-2"
+    ],
+    "rootId": "R-GUP-2",
+    "rootForm": "гуп",
+    "primaryMeaning": "selamlaşma kalıbı (kadeh sunarken)"
+  },
+  {
+    "id": "WF-NES-2",
+    "kind": "root-family",
+    "rootIds": [
+      "R-NES-2"
+    ],
+    "rootCount": 1,
+    "lexemeCount": 1,
+    "corpusFrequency": 0,
+    "dialects": {
+      "KBD": 1
+    },
+    "lexemeIds": [
+      "L-NES-2"
+    ],
+    "rootId": "R-NES-2",
+    "rootForm": "нэс",
+    "primaryMeaning": "uygun, uygun düşen"
+  },
+  {
+    "id": "WF-LEY-2",
+    "kind": "root-family",
+    "rootIds": [
+      "R-LEY-2"
+    ],
+    "rootCount": 1,
+    "lexemeCount": 1,
+    "corpusFrequency": 0,
+    "dialects": {
+      "COMMON": 1
+    },
+    "lexemeIds": [
+      "L-LEY-2"
+    ],
+    "rootId": "R-LEY-2",
+    "rootForm": "лей",
+    "primaryMeaning": "acımasız, merhametsiz"
+  },
+  {
+    "id": "WF-EUEN-2",
+    "kind": "root-family",
+    "rootIds": [
+      "R-EUEN-2"
+    ],
+    "rootCount": 1,
+    "lexemeCount": 1,
+    "corpusFrequency": 0,
+    "dialects": {
+      "COMMON": 1
+    },
+    "lexemeIds": [
+      "L-EUEN-2"
+    ],
+    "rootId": "R-EUEN-2",
+    "rootForm": "еуэн",
+    "primaryMeaning": "(bitki) bitmek, yetişmek"
+  },
+  {
+    "id": "WF-TYN-3",
+    "kind": "root-family",
+    "rootIds": [
+      "R-TYN-3"
+    ],
+    "rootCount": 1,
+    "lexemeCount": 1,
+    "corpusFrequency": 0,
+    "dialects": {
+      "COMMON": 1
+    },
+    "lexemeIds": [
+      "L-TYN-3"
+    ],
+    "rootId": "R-TYN-3",
+    "rootForm": "тын",
+    "primaryMeaning": "radyo (dinleme/alım)"
+  },
+  {
+    "id": "WF-LHABZHE-2",
+    "kind": "root-family",
+    "rootIds": [
+      "R-LHABZHE-2"
+    ],
+    "rootCount": 1,
+    "lexemeCount": 1,
+    "corpusFrequency": 0,
+    "dialects": {
+      "COMMON": 1
+    },
+    "lexemeIds": [
+      "L-LHABZHE-2"
+    ],
+    "rootId": "R-LHABZHE-2",
+    "rootForm": "лъабжьэ",
+    "primaryMeaning": "mülk, servet"
+  },
+  {
+    "id": "WF-SHU-2",
+    "kind": "root-family",
+    "rootIds": [
+      "R-SHU-2"
+    ],
+    "rootCount": 1,
+    "lexemeCount": 1,
+    "corpusFrequency": 0,
+    "dialects": {
+      "COMMON": 1
+    },
+    "lexemeIds": [
+      "L-SHU-2"
+    ],
+    "rootId": "R-SHU-2",
+    "rootForm": "шу",
+    "primaryMeaning": "dokuma ipliği"
+  },
+  {
+    "id": "WF-SHU-3",
+    "kind": "root-family",
+    "rootIds": [
+      "R-SHU-3"
+    ],
+    "rootCount": 1,
+    "lexemeCount": 1,
+    "corpusFrequency": 0,
+    "dialects": {
+      "COMMON": 1
+    },
+    "lexemeIds": [
+      "L-SHU-3"
+    ],
+    "rootId": "R-SHU-3",
+    "rootForm": "шу",
+    "primaryMeaning": "kuş sesi, tavuk sesi"
+  },
+  {
+    "id": "WF-BZADZHE-2",
+    "kind": "root-family",
+    "rootIds": [
+      "R-BZADZHE-2"
+    ],
+    "rootCount": 1,
+    "lexemeCount": 1,
+    "corpusFrequency": 0,
+    "dialects": {
+      "COMMON": 1
+    },
+    "lexemeIds": [
+      "L-BZADZHE-2"
+    ],
+    "rootId": "R-BZADZHE-2",
+    "rootForm": "бзаджэ",
+    "primaryMeaning": "böcek larvası"
+  },
+  {
+    "id": "WF-DAMYGHE-2",
+    "kind": "root-family",
+    "rootIds": [
+      "R-DAMYGHE-2"
+    ],
+    "rootCount": 1,
+    "lexemeCount": 1,
+    "corpusFrequency": 0,
+    "dialects": {
+      "COMMON": 1
+    },
+    "lexemeIds": [
+      "L-DAMYGHE-2"
+    ],
+    "rootId": "R-DAMYGHE-2",
+    "rootForm": "дамыгъэ",
+    "primaryMeaning": "gümüş (nişan/damga)"
+  },
+  {
+    "id": "WF-UASE-2",
+    "kind": "root-family",
+    "rootIds": [
+      "R-UASE-2"
+    ],
+    "rootCount": 1,
+    "lexemeCount": 1,
+    "corpusFrequency": 0,
+    "dialects": {
+      "COMMON": 1
+    },
+    "lexemeIds": [
+      "L-UASE-2"
+    ],
+    "rootId": "R-UASE-2",
+    "rootForm": "уасэ",
+    "primaryMeaning": "kalım, başlık parası, mehir"
   }
 ]
