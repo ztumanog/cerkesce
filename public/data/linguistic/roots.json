@@ -3951,6 +3951,7 @@
         "L-NEKIK1",
         "L-NEKILET",
         "L-NEK1UBGU",
+        "L-NESA",
         "L-NESHCH1EPKHE",
         "L-NEGUDZHESHCHE",
         "L-NEZAGE",
@@ -4575,6 +4576,7 @@
       "L-NEKIK1",
       "L-NEKILET",
       "L-NEK1UBGU",
+      "L-NESA",
       "L-NESHCH1EPKHE",
       "L-NEGUDZHESHCHE",
       "L-NEZAGE",
@@ -8954,11 +8956,14 @@
         "L-LAKUETOP",
         "L-LAKUESHCH1EL",
         "L-LAPELEF",
+        "L-LYGEKHUEN",
         "L-LEGESHCH1YKHEN",
         "L-LEDAKENSHE",
         "L-LEK1AMP1E",
         "L-LERYKHU",
         "L-LESHCH1YKHE",
+        "L-LEGUDYGUENSHAGE",
+        "L-MYLLERYZHE",
         "L-PALEN",
         "L-NEKHULESHCH",
         "L-P1ELE",
@@ -10333,11 +10338,14 @@
       "L-LAKUETOP",
       "L-LAKUESHCH1EL",
       "L-LAPELEF",
+      "L-LYGEKHUEN",
       "L-LEGESHCH1YKHEN",
       "L-LEDAKENSHE",
       "L-LEK1AMP1E",
       "L-LERYKHU",
       "L-LESHCH1YKHE",
+      "L-LEGUDYGUENSHAGE",
+      "L-MYLLERYZHE",
       "L-PALEN",
       "L-NEKHULESHCH",
       "L-P1ELE",
@@ -10784,6 +10792,7 @@
         "L-IPEREY",
         "L-KYPESHCH1ET",
         "L-KYPESHYT",
+        "L-PAUBYDA",
         "L-PYR1EMBE",
         "L-PEPTS1ABZE",
         "L-PERMENYGE",
@@ -11407,6 +11416,7 @@
       "L-IPEREY",
       "L-KYPESHCH1ET",
       "L-KYPESHYT",
+      "L-PAUBYDA",
       "L-PYR1EMBE",
       "L-PEPTS1ABZE",
       "L-PERMENYGE",
@@ -16806,6 +16816,7 @@
         "L-WIKT-KBD-35234",
         "L-ZYSHCHE",
         "L-KESHCHESHCH1YN",
+        "L-NAGYSHCHKHE",
         "L-SHKHUSHCHE",
         "L-SHYRYKUSHCHE",
         "L-SHCHEGUAF1E",
@@ -17212,6 +17223,7 @@
       "L-WIKT-KBD-35234",
       "L-ZYSHCHE",
       "L-KESHCHESHCH1YN",
+      "L-NAGYSHCHKHE",
       "L-SHKHUSHCHE",
       "L-SHYRYKUSHCHE",
       "L-SHCHEGUAF1E",
@@ -24478,6 +24490,7 @@
         "L-WIKT-KBD-35335",
         "L-WIKT-KBD-35336",
         "L-ZYZMYKHUMEZHYF",
+        "L-MYKHUMYZ",
         "L-TEKHUMEN",
         "L-UKAKHUMEN",
         "L-KHUMP1EDZEDZH-2",
@@ -24800,6 +24813,7 @@
       "L-WIKT-KBD-35335",
       "L-WIKT-KBD-35336",
       "L-ZYZMYKHUMEZHYF",
+      "L-MYKHUMYZ",
       "L-TEKHUMEN",
       "L-UKAKHUMEN",
       "L-KHUMP1EDZEDZH-2",
@@ -25294,6 +25308,7 @@
         "L-WIKT-KBD-29858",
         "L-LAZHENSHAGE",
         "L-MYLAZHEZH",
+        "L-MYLAZHE_2",
         "L-KHEKHYGUE-38029"
       ],
       "conceptIds": [
@@ -25323,6 +25338,7 @@
       "L-WIKT-KBD-29858",
       "L-LAZHENSHAGE",
       "L-MYLAZHEZH",
+      "L-MYLAZHE_2",
       "L-KHEKHYGUE-38029"
     ],
     "productivity": {
@@ -35491,6 +35507,7 @@
         "L-ANESHXUE-ADESHXUE",
         "L-AUTO-00417",
         "L-ET1ANEU",
+        "L-NANUUGUE",
         "L-TURBAN",
         "L-HAKUNOV-PLANT-056",
         "L-HAKUNOV-PLANT-066",
@@ -35590,6 +35607,7 @@
       "L-ANESHXUE-ADESHXUE",
       "L-AUTO-00417",
       "L-ET1ANEU",
+      "L-NANUUGUE",
       "L-TURBAN",
       "L-HAKUNOV-PLANT-056",
       "L-HAKUNOV-PLANT-066",
@@ -42532,6 +42550,7 @@
         "L-WIKT-KBD-34555",
         "L-WIKT-KBD-34614",
         "L-WIKT-KBD-35573",
+        "L-SYNYSHCH1",
         "L-UAGESYN",
         "L-TSYSYN",
         "L-SYNY"
@@ -42567,6 +42586,7 @@
       "L-WIKT-KBD-34555",
       "L-WIKT-KBD-34614",
       "L-WIKT-KBD-35573",
+      "L-SYNYSHCH1",
       "L-UAGESYN",
       "L-TSYSYN",
       "L-SYNY"
@@ -90921,7 +90941,8 @@
       "MARBLE"
     ],
     "lexemeIds": [
-      "L-KBD-03521"
+      "L-KBD-03521",
+      "L-MYRAMYR"
     ],
     "productivity": {
       "lexemeCount": 1,
@@ -90933,7 +90954,8 @@
     "wordFamily": {
       "id": "WF-MRAMOR",
       "lexemeIds": [
-        "L-KBD-03521"
+        "L-KBD-03521",
+        "L-MYRAMYR"
       ]
     }
   },
@@ -91407,7 +91429,8 @@
       "TRAY"
     ],
     "lexemeIds": [
-      "L-KBD-03854"
+      "L-KBD-03854",
+      "L-PANDOS"
     ],
     "productivity": {
       "lexemeCount": 1,
@@ -91419,7 +91442,8 @@
     "wordFamily": {
       "id": "WF-PODNOS",
       "lexemeIds": [
-        "L-KBD-03854"
+        "L-KBD-03854",
+        "L-PANDOS"
       ]
     }
   },
@@ -112556,7 +112580,8 @@
       "L-KEINEMYSHCH",
       "L-KEYSHCHYNEMYSHCH-A",
       "L-KEISHCHYNEMYSHCH-A",
-      "L-KINEMYSHCH1U"
+      "L-KINEMYSHCH1U",
+      "L-NEPEMYSHCH1"
     ],
     "productivity": {
       "lexemeCount": 10,
@@ -112577,7 +112602,8 @@
         "L-KEINEMYSHCH",
         "L-KEYSHCHYNEMYSHCH-A",
         "L-KEISHCHYNEMYSHCH-A",
-        "L-KINEMYSHCH1U"
+        "L-KINEMYSHCH1U",
+        "L-NEPEMYSHCH1"
       ]
     }
   },
@@ -113968,7 +113994,8 @@
     ],
     "lexemeIds": [
       "L-T-O",
-      "L-T-ONEY"
+      "L-T-ONEY",
+      "L-P1IT1O"
     ],
     "productivity": {
       "lexemeCount": 2,
@@ -113981,7 +114008,8 @@
       "id": "WF-TO",
       "lexemeIds": [
         "L-T-O",
-        "L-T-ONEY"
+        "L-T-ONEY",
+        "L-P1IT1O"
       ]
     }
   },
@@ -149467,7 +149495,8 @@
     ],
     "lexemeIds": [
       "L-PARE",
-      "L-P-ARE-P-ARE"
+      "L-P-ARE-P-ARE",
+      "L-PARIPSHCH1"
     ],
     "productivity": {
       "lexemeCount": 2,
@@ -149480,7 +149509,8 @@
       "id": "WF-PAR",
       "lexemeIds": [
         "L-PARE",
-        "L-P-ARE-P-ARE"
+        "L-P-ARE-P-ARE",
+        "L-PARIPSHCH1"
       ]
     }
   },
@@ -155231,6 +155261,7 @@
     "lexemeIds": [
       "L-KBD-03575",
       "L-WIKT-KBD-29870",
+      "L-MEKUMESHYSHCH1E",
       "L-MEKUMESHYSHCH1AP1E",
       "L-MEKUMESHYSHCH1EN",
       "L-MEKUSHEZH"
@@ -155247,6 +155278,7 @@
       "lexemeIds": [
         "L-KBD-03575",
         "L-WIKT-KBD-29870",
+        "L-MEKUMESHYSHCH1E",
         "L-MEKUMESHYSHCH1AP1E",
         "L-MEKUMESHYSHCH1EN",
         "L-MEKUSHEZH"
@@ -193847,6 +193879,222 @@
       "primaryMeaning": "osurgan, çok gaz çıkaran",
       "lexemeIds": [
         "L-KETSYFYREY"
+      ]
+    }
+  },
+  {
+    "id": "R-MYKMYDZH",
+    "form": "мыкъмыдж",
+    "primaryMeaning": "kaba saba, görgüsüz, dangalak",
+    "ipa": "/məqmədʒ/",
+    "lexemeIds": [
+      "L-MYKMYDZH"
+    ],
+    "source": "curation-paket3c",
+    "wordFamily": {
+      "id": "WF-MYKMYDZH",
+      "rootForm": "мыкъмыдж",
+      "primaryMeaning": "kaba saba, görgüsüz, dangalak",
+      "lexemeIds": [
+        "L-MYKMYDZH"
+      ]
+    }
+  },
+  {
+    "id": "R-MYSHCH1EZHYFYN",
+    "form": "мыщӀэжыфын",
+    "primaryMeaning": "apışmak, bacaklarını açmak",
+    "ipa": "/məɕʔaʒəfən/",
+    "lexemeIds": [
+      "L-MYSHCH1EZHYFYN"
+    ],
+    "source": "curation-paket3c",
+    "wordFamily": {
+      "id": "WF-MYSHCH1EZHYFYN",
+      "rootForm": "мыщӀэжыфын",
+      "primaryMeaning": "apışmak, bacaklarını açmak",
+      "lexemeIds": [
+        "L-MYSHCH1EZHYFYN"
+      ]
+    }
+  },
+  {
+    "id": "R-MEF1",
+    "form": "мэфӀ",
+    "primaryMeaning": "ıtır (bitki)",
+    "ipa": "/mafʔ/",
+    "lexemeIds": [
+      "L-MEF1"
+    ],
+    "source": "curation-paket3c",
+    "wordFamily": {
+      "id": "WF-MEF1",
+      "rootForm": "мэфӀ",
+      "primaryMeaning": "ıtır (bitki)",
+      "lexemeIds": [
+        "L-MEF1"
+      ]
+    }
+  },
+  {
+    "id": "R-NAT1ERYUE",
+    "form": "натӀэрыуэ",
+    "primaryMeaning": "tos, kafa vuruşu",
+    "ipa": "/naːtʔarəwa/",
+    "lexemeIds": [
+      "L-NAT1ERYUE"
+    ],
+    "source": "curation-paket3c",
+    "wordFamily": {
+      "id": "WF-NAT1ERYUE",
+      "rootForm": "натӀэрыуэ",
+      "primaryMeaning": "tos, kafa vuruşu",
+      "lexemeIds": [
+        "L-NAT1ERYUE"
+      ]
+    }
+  },
+  {
+    "id": "R-NEGYSHYNALE",
+    "form": "нэгъышыналъэ",
+    "primaryMeaning": "korkuluk (tarla korkuluğu)",
+    "ipa": "/naʁəʃənaːɬa/",
+    "lexemeIds": [
+      "L-NEGYSHYNALE"
+    ],
+    "source": "curation-paket3c",
+    "wordFamily": {
+      "id": "WF-NEGYSHYNALE",
+      "rootForm": "нэгъышыналъэ",
+      "primaryMeaning": "korkuluk (tarla korkuluğu)",
+      "lexemeIds": [
+        "L-NEGYSHYNALE"
+      ]
+    }
+  },
+  {
+    "id": "R-NEKYRE",
+    "form": "нэкъырэ",
+    "primaryMeaning": "flüt, kaval",
+    "ipa": "/naqəra/",
+    "lexemeIds": [
+      "L-NEKYRE"
+    ],
+    "source": "curation-paket3c",
+    "wordFamily": {
+      "id": "WF-NEKYRE",
+      "rootForm": "нэкъырэ",
+      "primaryMeaning": "flüt, kaval",
+      "lexemeIds": [
+        "L-NEKYRE"
+      ]
+    }
+  },
+  {
+    "id": "R-NEP1ES",
+    "form": "нэпӀэс",
+    "primaryMeaning": "üvey, evlatlık",
+    "ipa": "/napʔas/",
+    "lexemeIds": [
+      "L-NEP1ES"
+    ],
+    "source": "curation-paket3c",
+    "wordFamily": {
+      "id": "WF-NEP1ES",
+      "rootForm": "нэпӀэс",
+      "primaryMeaning": "üvey, evlatlık",
+      "lexemeIds": [
+        "L-NEP1ES"
+      ]
+    }
+  },
+  {
+    "id": "R-PKHAKHUE",
+    "form": "пхъахуэ",
+    "primaryMeaning": "talaş, yonga",
+    "ipa": "/pχaːxʷa/",
+    "lexemeIds": [
+      "L-PKHAKHUE_2"
+    ],
+    "source": "curation-paket3c",
+    "wordFamily": {
+      "id": "WF-PKHAKHUE",
+      "rootForm": "пхъахуэ",
+      "primaryMeaning": "talaş, yonga",
+      "lexemeIds": [
+        "L-PKHAKHUE_2"
+      ]
+    }
+  },
+  {
+    "id": "R-PKHENSHCH1EY",
+    "form": "пхъэнщӀей",
+    "primaryMeaning": "süprüntü, çöp, kırıntı",
+    "ipa": "/pχanɕʔjej/",
+    "lexemeIds": [
+      "L-PKHENSHCH1EY"
+    ],
+    "source": "curation-paket3c",
+    "wordFamily": {
+      "id": "WF-PKHENSHCH1EY",
+      "rootForm": "пхъэнщӀей",
+      "primaryMeaning": "süprüntü, çöp, kırıntı",
+      "lexemeIds": [
+        "L-PKHENSHCH1EY"
+      ]
+    }
+  },
+  {
+    "id": "R-PKHESHCH1EDZE",
+    "form": "пхэщӀэдзэ",
+    "primaryMeaning": "minder, altlık",
+    "ipa": "/pxaɕʔadza/",
+    "lexemeIds": [
+      "L-PKHESHCH1EDZE"
+    ],
+    "source": "curation-paket3c",
+    "wordFamily": {
+      "id": "WF-PKHESHCH1EDZE",
+      "rootForm": "пхэщӀэдзэ",
+      "primaryMeaning": "minder, altlık",
+      "lexemeIds": [
+        "L-PKHESHCH1EDZE"
+      ]
+    }
+  },
+  {
+    "id": "R-PYKUEK1",
+    "form": "пыкъуэкӀ",
+    "primaryMeaning": "karşılama, kabul",
+    "ipa": "/pəqʷakʔ/",
+    "lexemeIds": [
+      "L-PYKUEK1"
+    ],
+    "source": "curation-paket3c",
+    "wordFamily": {
+      "id": "WF-PYKUEK1",
+      "rootForm": "пыкъуэкӀ",
+      "primaryMeaning": "karşılama, kabul",
+      "lexemeIds": [
+        "L-PYKUEK1"
+      ]
+    }
+  },
+  {
+    "id": "R-TEPSHECH",
+    "form": "тепшэч",
+    "primaryMeaning": "kap, çanak, tabak",
+    "ipa": "/tjepʃatʃ/",
+    "lexemeIds": [
+      "L-TEPSHECH"
+    ],
+    "source": "curation-paket3c",
+    "wordFamily": {
+      "id": "WF-TEPSHECH",
+      "rootForm": "тепшэч",
+      "primaryMeaning": "kap, çanak, tabak",
+      "lexemeIds": [
+        "L-TEPSHECH"
       ]
     }
   }
