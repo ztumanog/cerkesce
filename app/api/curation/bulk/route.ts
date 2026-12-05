@@ -4,9 +4,9 @@ import path from "path";
 import { validateCuration } from "../../../../src/lib/curationValidate";
 import { appendAudit, type AuditDiffEntry, type AuditEntry } from "../../../../src/lib/curation/auditLog";
 import { scheduleReportRefresh } from "@/infra/governance/reportRefresh";
+import { syncWordFamiliesFromLexemes } from "../../../../src/lib/curation/syncWordFamilies";
 const LEX_PATH = path.join(process.cwd(), "public/data/linguistic/lexemes.json");
 const ROOTS_PATH = path.join(process.cwd(), "public/data/linguistic/roots.json");
-const FAM_PATH = path.join(process.cwd(), "public/data/linguistic/word_families.json");
 const s = (v: unknown) => (typeof v === "string" ? v : v == null ? "" : String(v));
 export async function POST(req: Request) {
   try {
@@ -136,54 +136,16 @@ export async function POST(req: Request) {
     const appliedIds = new Set(ok);
 
     // Aile senkronu - wordFamilyId degisen lexemeyi eski aileden cikar, yenisine ekle
-    try {
-      const famPath = FAM_PATH;
-      if (fs.existsSync(famPath)) {
-        const famRaw = fs.readFileSync(famPath, "utf-8");
-        const famData = JSON.parse(famRaw);
-        const famList = Array.isArray(famData) ? famData : (famData.families ?? famData.wordFamilies ?? []);
-        const famById = new Map(famList.map((f: any) => [String(f.id), f]));
-        let famChanged = false;
-        for (const u of updates) {
-          if (!appliedIds.has(String(u.id))) continue;
-          const nid = String(u.id);
-          const newFam = String((u.patch as any)?.wordFamilyId || "");
-          const oldFam = oldFamById.get(nid) || "";
-          if (!newFam || newFam === oldFam) continue;
-          if (oldFam && famById.has(oldFam)) { const of: any = famById.get(oldFam); if (Array.isArray(of.lexemeIds)) { const ix = of.lexemeIds.indexOf(nid); if (ix !== -1) { of.lexemeIds.splice(ix, 1); famChanged = true; } } }
-          if (famById.has(newFam)) { const nf: any = famById.get(newFam); if (!Array.isArray(nf.lexemeIds)) nf.lexemeIds = []; if (!nf.lexemeIds.includes(nid)) { nf.lexemeIds.push(nid); famChanged = true; } }
-        }
-        if (famChanged) { const famStamp = new Date().toISOString().replace(/[:.]/g, "-"); fs.copyFileSync(famPath, famPath + ".bak-" + famStamp); const famOut = Array.isArray(famData) ? famList : { ...famData, families: famList }; fs.writeFileSync(famPath, JSON.stringify(famOut, null, 2), "utf-8"); }
-      }
-    } catch {}
-
-    // AILE YARATMA - WF yoksa yarat
-    let createdFams: string[] = [];
-    try {
-      if (fs.existsSync(FAM_PATH)) {
-        const famRaw2 = fs.readFileSync(FAM_PATH, "utf-8");
-        const famData2 = JSON.parse(famRaw2);
-        const famList2 = Array.isArray(famData2) ? famData2 : (famData2.families ?? famData2.wordFamilies ?? []);
-        const hasFam = new Set(famList2.map((f: any) => String(f.id)));
-        let famChanged2 = false;
-        for (const u of updates) {
-          if (!appliedIds.has(String(u.id))) continue;
-          const rec: any = byId.get(String(u.id));
-          if (!rec) continue;
-          const fid = s(rec.wordFamilyId || "").trim();
-          if (!fid || hasFam.has(fid)) continue;
-          famList2.push({ id: fid, lexemeIds: [String(u.id)], conceptId: s(rec.conceptId || ""), source: "Dil Kurasyonu / " + String(u.id) });
-          hasFam.add(fid);
-          createdFams.push(fid);
-          famChanged2 = true;
-        }
-        if (famChanged2) {
-          fs.copyFileSync(FAM_PATH, FAM_PATH + ".bak-" + new Date().toISOString().replace(/[:.]/g, "-"));
-          fs.writeFileSync(FAM_PATH, JSON.stringify(Array.isArray(famData2) ? famList2 : { ...famData2, families: famList2 }, null, 2), "utf-8");
-        }
-      }
-    } catch {}
-
+    const affectedFamIds = new Set<string>();
+    const createdFams: string[] = [];
+    for (const u of updates) {
+      if (!appliedIds.has(String(u.id))) continue;
+      const nid = String(u.id);
+      const oldFam = oldFamById.get(nid) || "";
+      const rec: any = byId.get(nid);
+      const newFam = s(rec?.wordFamilyId || "").trim();
+      if (oldFam !== newFam) { if (oldFam) affectedFamIds.add(oldFam); if (newFam) affectedFamIds.add(newFam); }
+    }
     // KOK SENKRONU - TEK BLOK, son hale bak, patch'e degil
     let createdRoots: string[] = [];
     let bakRoot: string | null = null;
@@ -237,6 +199,8 @@ export async function POST(req: Request) {
     fs.copyFileSync(LEX_PATH, bak);
     const out = Array.isArray(data) ? list : { ...(data as any), lexemes: list };
     fs.writeFileSync(LEX_PATH, JSON.stringify(out), "utf-8");
+    // ADR-GOV-018: word_families.json yalnizca syncWordFamiliesFromLexemes ile turetilir
+    if (affectedFamIds.size > 0) if (affectedFamIds.size > 0) if (affectedFamIds.size > 0) syncWordFamiliesFromLexemes(list, affectedFamIds, { createMissing: true });
     try {
       appendAudit(auditEntries);
     } catch {

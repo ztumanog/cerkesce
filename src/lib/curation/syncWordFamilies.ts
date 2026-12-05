@@ -6,7 +6,7 @@ import path from "path";
  * Kural: en az 3 uye + %50+ cogunluk. Isimden tahmin YOK.
  * Dolu conceptIds'e DOKUNMAZ, sadece bos olanlara uyelerden baslangic yazar.
  */
-export function syncWordFamiliesFromLexemes(lexemes: any[], targetFamilyIds?: Iterable<string>): void {
+export function syncWordFamiliesFromLexemes(lexemes: any[], targetFamilyIds?: Iterable<string>, options?: { createMissing?: boolean }): void {
   try {
     const lingDir = path.join(process.cwd(), "public", "data", "linguistic");
     const famPath = path.join(lingDir, "word_families.json");

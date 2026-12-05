@@ -3,6 +3,8 @@ import fs from "fs";
 import path from "path";
 import crypto from "crypto";
 import { scheduleReportRefresh } from "@/infra/governance/reportRefresh";
+import { serializeLexemesPreservingFormat } from "@/lib/curation/lexemesFileFormat";
+import { syncWordFamiliesFromLexemes } from "@/lib/curation/syncWordFamilies";
 
 const LEX_PATH = path.join(process.cwd(), "public/data/linguistic/lexemes.json");
 
@@ -106,50 +108,14 @@ export async function POST(req: Request) {
       );
     }
 
-    // Aile senkronu - wordFamilyId değişen lexemeyi eski aileden çıkar, yenisine ekle
-    try {
-      const famPath = path.join(process.cwd(), "public/data/linguistic/word_families.json");
-      if (fs.existsSync(famPath)) {
-        const famRaw = fs.readFileSync(famPath, "utf-8").replace(/^\uFEFF/, "");
-        const famData = JSON.parse(famRaw);
-        const famList = Array.isArray(famData) ? famData : famData.families ?? famData.wordFamilies ?? [];
-        const famById = new Map(famList.map((f: any) => [String(f.id), f]));
-        let famChanged = false;
-
-        for (const u of updates) {
-          const nid = String(u.id);
-          const newFam = String((u.patch as any)?.wordFamilyId || "");
-          const oldFam = oldFamById.get(nid) || "";
-          if (!newFam || newFam === oldFam) continue;
-
-          if (oldFam && famById.has(oldFam)) {
-            const of: any = famById.get(oldFam);
-            if (Array.isArray(of.lexemeIds)) {
-              const ix = of.lexemeIds.indexOf(nid);
-              if (ix !== -1) {
-                of.lexemeIds.splice(ix, 1);
-                famChanged = true;
-              }
-            }
-          }
-          if (famById.has(newFam)) {
-            const nf: any = famById.get(newFam);
-            if (!Array.isArray(nf.lexemeIds)) nf.lexemeIds = [];
-            if (!nf.lexemeIds.includes(nid)) {
-              nf.lexemeIds.push(nid);
-              famChanged = true;
-            }
-          }
-        }
-
-        if (famChanged) {
-          const famStamp = new Date().toISOString().replace(/[:.]/g, "-");
-          fs.copyFileSync(famPath, famPath + ".bak-" + famStamp);
-          const famOut = Array.isArray(famData) ? famList : { ...famData, families: famList };
-          fs.writeFileSync(famPath, JSON.stringify(famOut, null, 2), "utf-8");
-        }
-      }
-    } catch {}
+    const affectedFamIds = new Set<string>();
+    for (const u of updates) {
+      const nid = String(u.id);
+      const newFam = String((u.patch as any)?.wordFamilyId || "");
+      const oldFam = oldFamById.get(nid) || "";
+      if (oldFam) affectedFamIds.add(oldFam);
+      if (newFam) affectedFamIds.add(newFam);
+    }
 
     // Yedek al ve yaz
     const stamp = new Date().toISOString().replace(/[:.]/g, "-");
@@ -157,9 +123,12 @@ export async function POST(req: Request) {
     fs.copyFileSync(LEX_PATH, bak);
 
     const out = isArray ? list : { ...data, lexemes: list };
-    const outStr = JSON.stringify(out, null, 2);
+    // ADR-GOV-018: lexemes.json okunan bicimle (compact/indent2 varyantlari) yazilir
+    const outStr = serializeLexemesPreservingFormat(out, rawText);
     const outBuf = Buffer.from(outStr, "utf-8");
     fs.writeFileSync(LEX_PATH, outBuf);
+    // ADR-GOV-018: word_families.json yalnizca syncWordFamiliesFromLexemes ile turetilir
+    syncWordFamiliesFromLexemes(list, affectedFamIds);
 
     // ADR-GOV-016 Seçenek C: veri değişti — governance raporları arka planda yenilenir
     scheduleReportRefresh();

@@ -1,5 +1,6 @@
 import { verifyCurationAccess } from '@/lib/security/curationGuard';
 import { syncWordFamiliesFromLexemes } from "../../../../../src/lib/curation/syncWordFamilies";
+import { serializeLexemesPreservingFormat } from "../../../../../src/lib/curation/lexemesFileFormat";
 import { scheduleReportRefresh } from "@/infra/governance/reportRefresh";
 import { NextResponse } from 'next/server';
 import fs from 'fs';
@@ -9,8 +10,52 @@ function getLexemesPath() {
   return path.join(process.cwd(), 'public', 'data', 'linguistic', 'lexemes.json');
 }
 
+function getRootsPath() {
+  return path.join(process.cwd(), 'public', 'data', 'linguistic', 'roots.json');
+}
+
+function getWordFamiliesPath() {
+  return path.join(process.cwd(), 'public', 'data', 'linguistic', 'word_families.json');
+}
+
 function getAuditLogPath() {
   return path.join(process.cwd(), 'public', 'data', 'linguistic', 'audit_log.jsonl');
+}
+
+function readJsonList(filePath: string, keys: string[] = []): any[] {
+  if (!fs.existsSync(filePath)) return [];
+  try {
+    const raw = fs.readFileSync(filePath, 'utf-8').replace(/^\uFEFF/, '');
+    const parsed = JSON.parse(raw);
+    if (Array.isArray(parsed)) return parsed;
+    for (const k of keys) {
+      if (Array.isArray(parsed?.[k])) return parsed[k];
+    }
+    return [];
+  } catch {
+    return [];
+  }
+}
+
+function toOptionItem(item: any): { id: string; label: string } | null {
+  const id = String(item?.id || '').trim();
+  if (!id) return null;
+  const primary =
+    item?.form ||
+    item?.root ||
+    item?.headword ||
+    item?.title ||
+    item?.name ||
+    '';
+  const glossRaw =
+    item?.meaning ||
+    item?.gloss ||
+    (Array.isArray(item?.translations?.tr)
+      ? item.translations.tr.join(', ')
+      : item?.translations?.tr) ||
+    '';
+  const parts = [id, String(primary).trim(), String(glossRaw).trim()].filter(Boolean);
+  return { id, label: parts.join(' — ') };
 }
 
 export async function GET(req: Request) {
@@ -26,10 +71,20 @@ export async function GET(req: Request) {
     const parsed = JSON.parse(rawData);
     const lexemes = Array.isArray(parsed) ? parsed : parsed.lexemes ?? [];
 
+    const roots = readJsonList(getRootsPath(), ['roots'])
+      .map(toOptionItem)
+      .filter((x): x is { id: string; label: string } => Boolean(x));
+
+    const wordFamilies = readJsonList(getWordFamiliesPath(), ['families', 'wordFamilies'])
+      .map(toOptionItem)
+      .filter((x): x is { id: string; label: string } => Boolean(x));
+
     return NextResponse.json({
       success: true,
       total: lexemes.length,
       lexemes,
+      roots,
+      wordFamilies,
     });
   } catch (error: any) {
     return NextResponse.json({ error: error.message || 'Sunucu hatası' }, { status: 500 });
@@ -69,6 +124,9 @@ export async function POST(req: Request) {
     const currentItem = list[targetIndex];
     const diff: { field: string; oldValue: any; newValue: any }[] = [];
 
+    const normalizedWordFamilyId =
+      changes.wordFamilyId !== undefined ? String(changes.wordFamilyId ?? '').trim() : undefined;
+
     const checkScalar = (field: string, oldVal: any, newVal: any) => {
       if (newVal !== undefined && String(newVal ?? '') !== String(oldVal ?? '')) {
         diff.push({ field, oldValue: oldVal ?? '', newValue: newVal });
@@ -78,11 +136,11 @@ export async function POST(req: Request) {
     const scalarFields = [
       'form',
       'dialect',
-      'wordFamilyId',
       'ipa',
       'partOfSpeech',
       'conceptId',
       'meaning',
+      'circassianDefinition',
       'literalMeaning',
       'notes',
       'status',
@@ -97,6 +155,7 @@ export async function POST(req: Request) {
     for (const field of scalarFields) {
       checkScalar(field, currentItem[field], changes[field]);
     }
+    checkScalar('wordFamilyId', currentItem.wordFamilyId, normalizedWordFamilyId);
 
     if (changes.isLemma !== undefined) {
       const oldVal = Boolean(currentItem.isLemma);
@@ -149,21 +208,18 @@ export async function POST(req: Request) {
       return [];
     };
 
-    if (changes.wordFamilyId !== undefined && String(changes.wordFamilyId ?? '').trim()) {
-      const wfIdVal = String(changes.wordFamilyId).trim();
-      const wfPath = path.join(process.cwd(), 'public', 'data', 'linguistic', 'word_families.json');
+    if (normalizedWordFamilyId) {
+      const wfPath = getWordFamiliesPath();
       if (!fs.existsSync(wfPath)) {
         return NextResponse.json({ error: 'word_families.json dosyası bulunamadı.' }, { status: 500 });
       }
-      const wfRaw = fs.readFileSync(wfPath, 'utf-8').replace(/^\uFEFF/, '');
-      const wfParsed = JSON.parse(wfRaw);
-      const wfList = Array.isArray(wfParsed) ? wfParsed : (wfParsed.families ?? wfParsed.wordFamilies ?? []);
+      const wfList = readJsonList(wfPath, ['families', 'wordFamilies']);
       const validWfIds = new Set(
-        Array.isArray(wfList) ? wfList.map((f: any) => String(f?.id || '')).filter(Boolean) : []
+        wfList.map((f: any) => String(f?.id || '')).filter(Boolean)
       );
-      if (!validWfIds.has(wfIdVal)) {
+      if (!validWfIds.has(normalizedWordFamilyId)) {
         return NextResponse.json(
-          { error: `Geçersiz wordFamilyId (word_families.json içinde bulunamadı): ${wfIdVal}` },
+          { error: `Geçersiz wordFamilyId (word_families.json içinde bulunamadı): ${normalizedWordFamilyId}` },
           { status: 400 }
         );
       }
@@ -173,14 +229,13 @@ export async function POST(req: Request) {
     if (changes.rootIds !== undefined) {
       newRootsArray = parseCsvOrArray(changes.rootIds);
       if (newRootsArray.length > 0) {
-        const rootsPath = path.join(process.cwd(), 'public', 'data', 'linguistic', 'roots.json');
+        const rootsPath = getRootsPath();
         if (!fs.existsSync(rootsPath)) {
           return NextResponse.json({ error: 'roots.json dosyası bulunamadı.' }, { status: 500 });
         }
-        const rootsRaw = fs.readFileSync(rootsPath, 'utf-8').replace(/^\uFEFF/, '');
-        const rootsList = JSON.parse(rootsRaw);
+        const rootsList = readJsonList(rootsPath, ['roots']);
         const validRootIds = new Set(
-          Array.isArray(rootsList) ? rootsList.map((r: any) => String(r?.id || '')).filter(Boolean) : []
+          rootsList.map((r: any) => String(r?.id || '')).filter(Boolean)
         );
         const invalidRootIds = newRootsArray.filter((rid: string) => !validRootIds.has(rid));
         if (invalidRootIds.length > 0) {
@@ -255,12 +310,15 @@ export async function POST(req: Request) {
       ...currentItem,
       ...(changes.form !== undefined && String(changes.form).trim() ? { form: String(changes.form).trim() } : {}),
       ...(changes.dialect !== undefined ? { dialect: changes.dialect || null } : {}),
-      ...(changes.wordFamilyId !== undefined ? { wordFamilyId: changes.wordFamilyId || null } : {}),
+      ...(normalizedWordFamilyId !== undefined ? { wordFamilyId: normalizedWordFamilyId || null } : {}),
       ...(changes.ipa !== undefined ? { ipa: changes.ipa || null } : {}),
       ...(nextPartOfSpeech !== undefined ? { partOfSpeech: nextPartOfSpeech, pos: nextPartOfSpeech } : {}),
       ...(nextConceptId !== undefined ? { conceptId: nextConceptId } : {}),
       ...(syncedConceptIds !== undefined ? { conceptIds: syncedConceptIds } : {}),
       ...(changes.meaning !== undefined ? { meaning: changes.meaning } : {}),
+      ...(changes.circassianDefinition !== undefined
+        ? { circassianDefinition: String(changes.circassianDefinition ?? '').trim() || null }
+        : {}),
       ...(changes.literalMeaning !== undefined ? { literalMeaning: changes.literalMeaning || null } : {}),
       ...(changes.notes !== undefined ? { notes: changes.notes } : {}),
       ...(changes.status !== undefined ? { status: changes.status || null } : {}),
@@ -282,28 +340,14 @@ export async function POST(req: Request) {
       translations: updatedTranslations,
     };
 
+    if (updatedItem.circassianDefinition === undefined) delete (updatedItem as any).circassianDefinition;
     list[targetIndex] = updatedItem;
-    // Aile senkronu - wordFamilyId degistiyse aile dosyasini guncelle
-    try {
-      const newFam = changes.wordFamilyId;
-      const oldFam = currentItem.wordFamilyId;
-      if (typeof newFam === "string" && newFam && newFam !== oldFam) {
-        const famPath = path.join(process.cwd(), "public/data/linguistic/word_families.json");
-        if (fs.existsSync(famPath)) {
-          const famRaw = fs.readFileSync(famPath, "utf-8");
-          const famData = JSON.parse(famRaw);
-          const famList = Array.isArray(famData) ? famData : (famData.families ?? famData.wordFamilies ?? []);
-          const famById = new Map(famList.map((f: any) => [String(f.id), f]));
-          let famChanged = false;
-          if (oldFam && famById.has(String(oldFam))) { const of: any = famById.get(String(oldFam)); if (Array.isArray(of.lexemeIds)) { const ix = of.lexemeIds.indexOf(lexemeId); if (ix !== -1) { of.lexemeIds.splice(ix, 1); famChanged = true; } } }
-          if (famById.has(newFam)) { const nf: any = famById.get(newFam); if (!Array.isArray(nf.lexemeIds)) nf.lexemeIds = []; if (!nf.lexemeIds.includes(lexemeId)) { nf.lexemeIds.push(lexemeId); famChanged = true; } }
-          if (famChanged) { const famStamp = new Date().toISOString().replace(/[:.]/g, "-"); fs.copyFileSync(famPath, famPath + ".bak-" + famStamp); const famOut = Array.isArray(famData) ? famList : { ...famData, families: famList }; fs.writeFileSync(famPath, JSON.stringify(famOut, null, 2), "utf-8"); }
-        }
-      }
-    } catch {}
+
+    // ADR-GOV-018: word_families.json yalnizca syncWordFamiliesFromLexemes ile turetilir
 
     const finalData = isArray ? list : { ...lexemes, lexemes: list };
-    fs.writeFileSync(filePath, JSON.stringify(finalData, null, 2), 'utf-8');
+    // ADR-GOV-018: lexemes.json okunan bicimle (compact/indent2 varyantlari) yazilir
+    fs.writeFileSync(filePath, serializeLexemesPreservingFormat(finalData, rawData), 'utf-8');
     syncWordFamiliesFromLexemes(list, [currentItem.wordFamilyId, updatedItem.wordFamilyId].filter(Boolean));
 
     // ADR-GOV-016 Seçenek C: veri değişti — governance raporları arka planda yenilenir

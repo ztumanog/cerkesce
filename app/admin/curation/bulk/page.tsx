@@ -147,6 +147,8 @@ return `"${result.replace(/"/g, '""')}"`;
 
 
 export default function BulkTable() {
+  const [mounted, setMounted] = useState(false);
+  useEffect(() => { setMounted(true); }, []);
 
 const [lexemes, setLexemes] = useState<Lexeme[]>([]);
 
@@ -598,7 +600,7 @@ aria-label={`${record.id} ${label}`}
 
 className={`${inputClass} h-10 resize-y focus:h-28`}
 
-value={edit[key]} disabled={saving}
+value={edit[key]} suppressHydrationWarning disabled={!mounted || saving}
 
 onChange={event => change(record, key, event.target.value)}
 
@@ -610,7 +612,7 @@ return <input
 
 aria-label={`${record.id} ${label}`}
 
-className={inputClass} value={edit[key]} disabled={saving}
+className={inputClass} value={edit[key]} suppressHydrationWarning disabled={!mounted || saving}
 
 onChange={event => change(record, key, event.target.value)}
 
@@ -648,7 +650,7 @@ return (
 
 <div className="flex gap-2">
 
-<button className={buttonClass} disabled={!selected.size || saving} onClick={exportCsv}>
+<button className={buttonClass} suppressHydrationWarning disabled={!mounted || !selected.size || saving} onClick={exportCsv}>
 
 Seçili CSV
 
@@ -658,7 +660,7 @@ Seçili CSV
 
 className="rounded-lg bg-blue-600 px-4 py-2 text-sm font-semibold text-white disabled:opacity-40"
 
-disabled={loading || saving || !hash || !selectedUpdates.length}
+suppressHydrationWarning disabled={!mounted || loading || saving || !hash || !selectedUpdates.length}
 
 onClick={() => void save()}>
 
@@ -742,7 +744,7 @@ onChange={event => { setDialectFilter(event.target.value); setPage(1); }}>
 
 {index === 0 ? <input type="checkbox" aria-label="Sayfayı seç"
 
-checked={allSelected} disabled={saving || !visible.length}
+checked={allSelected} suppressHydrationWarning disabled={!mounted || saving || !visible.length}
 
 onChange={togglePage} /> : header}
 
@@ -768,7 +770,7 @@ return (
 
 <input type="checkbox" aria-label={`${record.id} seç`}
 
-checked={selected.has(record.id)} disabled={saving}
+checked={selected.has(record.id)} suppressHydrationWarning disabled={!mounted || saving}
 
 onChange={() => toggle(record.id)} />
 
@@ -826,19 +828,19 @@ onChange={() => toggle(record.id)} />
 
 <div className="flex items-center gap-3">
 
-<button className={buttonClass} disabled={currentPage === 1}
+<button className={buttonClass} suppressHydrationWarning disabled={!mounted || currentPage === 1}
 
 onClick={() => setPage(currentPage - 1)}>Önceki</button>
 
 <span className="text-xs">{currentPage} / {pages}</span>
 
-<button className={buttonClass} disabled={currentPage === pages}
+<button className={buttonClass} suppressHydrationWarning disabled={!mounted || currentPage === pages}
 
 onClick={() => setPage(currentPage + 1)}>Sonraki</button>
 
 </div>
 
-<button className={buttonClass} disabled={saving || !selected.size}
+<button className={buttonClass} suppressHydrationWarning disabled={!mounted || saving || !selected.size}
 
 onClick={() => setSelected(new Set())}>Seçimleri kaldır</button>
 

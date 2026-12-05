@@ -33,6 +33,7 @@ export interface LexemeEditInitial {
   corpusFrequency: string;
   meaning: string;
   literalMeaning: string;
+  circassianDefinition: string;
   translations: {
     tr: string;
     en: string;
@@ -126,6 +127,7 @@ export default function EditForm({
   // 2 — Ana Anlamlar & Çeviriler
   const [meaning, setMeaning] = useState(initial.meaning);
   const [literalMeaning, setLiteralMeaning] = useState(initial.literalMeaning);
+  const [circassianDefinition, setCircassianDefinition] = useState(initial.circassianDefinition);
   const [tr, setTr] = useState(initial.translations.tr);
   const [en, setEn] = useState(initial.translations.en);
   const [ru, setRu] = useState(initial.translations.ru);
@@ -307,6 +309,7 @@ export default function EditForm({
       corpusFrequency: corpusFrequency.trim() === "" ? null : Number(corpusFrequency),
       meaning,
       literalMeaning,
+      circassianDefinition,
       translations: { tr, en, ru, ar },
       wordFamilyId,
       conceptId,
@@ -533,6 +536,11 @@ export default function EditForm({
               <label style={labelStyle}>KELİME ANLAMI (`literalMeaning`)</label>
               <textarea rows={2} value={literalMeaning} onChange={(e) => setLiteralMeaning(e.target.value)} style={{ ...fieldStyle, resize: "vertical" }} />
             </div>
+          </div>
+
+          <div>
+            <label style={labelStyle}>ÇERKESÇE TANIM (`circassianDefinition`)</label>
+            <textarea rows={2} value={circassianDefinition} onChange={(e) => setCircassianDefinition(e.target.value)} placeholder="Çerkesçe sözlük açıklaması (АдыгэбзэкӀэ къызэрыкӀыр)..." style={{ ...fieldStyle, resize: "vertical" }} />
           </div>
 
           <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: 12 }}>

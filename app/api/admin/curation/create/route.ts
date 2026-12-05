@@ -1,5 +1,6 @@
 import { verifyCurationAccess } from '@/lib/security/curationGuard';
 import { syncWordFamiliesFromLexemes } from "../../../../../src/lib/curation/syncWordFamilies";
+import { serializeLexemesPreservingFormat } from "../../../../../src/lib/curation/lexemesFileFormat";
 import { scheduleReportRefresh } from "@/infra/governance/reportRefresh";
 import { NextResponse } from 'next/server';
 import fs from 'fs';
@@ -42,7 +43,8 @@ export async function POST(req: Request) {
 
     list.push(newLexeme);
     const finalData = isArray ? list : { ...lexemesData, lexemes: list };
-    fs.writeFileSync(filePath, JSON.stringify(finalData, null, 2), 'utf-8');
+    // ADR-GOV-018: lexemes.json okunan bicimle (compact/indent2 varyantlari) yazilir
+    fs.writeFileSync(filePath, serializeLexemesPreservingFormat(finalData, rawData), 'utf-8');
     syncWordFamiliesFromLexemes(list, [newLexeme.wordFamilyId]);
 
     // ADR-GOV-016 Seçenek C: veri değişti — governance raporları arka planda yenilenir

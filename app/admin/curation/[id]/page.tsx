@@ -84,6 +84,7 @@ export default async function LexemeDetailPage({
     corpusFrequency: raw.corpusFrequency != null ? String(raw.corpusFrequency) : "",
     meaning: toStr(raw.meaning),
     literalMeaning: toStr(raw.literalMeaning),
+    circassianDefinition: toStr(raw.circassianDefinition),
     translations: {
       tr: toStr(translationsObj.tr ?? raw.tr),
       en: toStr(translationsObj.en ?? raw.en),

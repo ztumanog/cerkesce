@@ -38,6 +38,7 @@ export interface LexemePatch {
   partOfSpeech?: string;
   ipa?: string;
   technicalDebt?: boolean;
+  circassianDefinition?: string;
   notes?: string;
 }
 

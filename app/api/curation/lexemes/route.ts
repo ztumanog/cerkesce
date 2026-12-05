@@ -5,6 +5,7 @@ import path from 'path';
 import { createHash } from 'crypto';
 import { GraphMutationService } from '@/domain/sync/services/GraphMutationService';
 import { ConceptId, isValidCanonicalConceptId } from '@/domain/shared/value-objects/ConceptId';
+import { syncWordFamiliesFromLexemes } from '@/lib/curation/syncWordFamilies';
 
 export const runtime = 'nodejs';
 export const dynamic = 'force-dynamic';
@@ -12,7 +13,7 @@ export const dynamic = 'force-dynamic';
 const fields = [
   'id', 'form', 'ipa', 'literalMeaning', 'meaning', 'partOfSpeech',
   'conceptId', 'dialect', 'notes', 'translations', 'rootIds',
-  'wordFamilyId'
+  'wordFamilyId', 'circassianDefinition'
 ];
 
 export async function GET(req: NextRequest) {
@@ -281,32 +282,16 @@ export async function PATCH(req: NextRequest) {
         if (rootsChanged) writeArrayFile(rf, rootData, rootKey, rootRows);
       }
 
+      const prevFamId = typeof current.wordFamilyId === 'string' && current.wordFamilyId.trim() ? current.wordFamilyId.trim() : null;
       if (familyId) {
         const ff = familiesFile();
-        const { rows: famRows, containerKey: famKey, data: famData } = readArrayFile(ff, ['wordFamilies', 'word_families', 'families', 'data', 'items']);
-        let famChanged = false;
-        const existingFam = famRows.find((r: any) => r && (r.id === familyId || r.wordFamilyId === familyId));
-        if (!existingFam) {
-          famRows.push({
-            id: familyId,
-            wordFamilyId: familyId,
-            conceptId: updated.conceptId || null,
-            concept: updated.conceptId || null,
-            rootIds: rootIds,
-            lexemeIds: [updated.id],
-            source: `Dil Kurasyonu / ${updated.id}`,
-          });
-          createdFamilies.push(familyId);
-          famChanged = true;
-        } else {
-          if (!Array.isArray(existingFam.rootIds)) existingFam.rootIds = [];
-          if (!Array.isArray(existingFam.lexemeIds)) existingFam.lexemeIds = [];
-          for (const rid of rootIds) {
-            if (!existingFam.rootIds.includes(rid)) { existingFam.rootIds.push(rid); famChanged = true; }
-          }
-          if (!existingFam.lexemeIds.includes(updated.id)) { existingFam.lexemeIds.push(updated.id); famChanged = true; }
-        }
-        if (famChanged) writeArrayFile(ff, famData, famKey, famRows);
+        const { rows: famRows } = readArrayFile(ff, ['wordFamilies', 'word_families', 'families', 'data', 'items']);
+        if (!famRows.some((r: any) => r && (r.id === familyId || r.wordFamilyId === familyId))) createdFamilies.push(familyId);
+      }
+      const fidsToSync = [prevFamId, familyId].filter((x): x is string => Boolean(x));
+      if (fidsToSync.length > 0) {
+        // ADR-GOV-018: word_families.json yalnizca syncWordFamiliesFromLexemes ile turetilir
+        syncWordFamiliesFromLexemes(nextRows, fidsToSync, { createMissing: true });
       }
     } catch (e: any) {
       // lexemes.json yazıldı ama kök/aile yazılamadıysa bunu gizleme

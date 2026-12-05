@@ -219,4 +219,33 @@ if (failed) {
   console.error('\nSONUC: BASARISIZ');
   process.exit(1);
 }
+  {
+    const _fs = await import("node:fs");
+    const _path = await import("node:path");
+    const _cwd = process.cwd();
+    const _bad = [];
+    const _scan = (d) => {
+      if (!_fs.existsSync(d)) return;
+      for (const e of _fs.readdirSync(d, { withFileTypes: true })) {
+        if (e.name === "node_modules" || e.name === ".next" || e.name === ".git") continue;
+        const f = _path.join(d, e.name);
+        if (e.isDirectory()) _scan(f);
+        else if (/\.(ts|tsx|js|jsx|mjs)$/.test(e.name) && !/syncWordFamilies|\.(test|spec)\./i.test(e.name)) {
+          const c = _fs.readFileSync(f, "utf8");
+          const directWfWrite = /(?:writeFileSync|writeFile|writeArrayFile)\s*\(\s*(?:famPath|FAM_PATH|ff\b|familiesFile\s*\(|wordFamiliesPath|['"`][^'"`]*word_families\.json)/.test(c) || /saveWordFamily\s*\(/.test(c);
+          if (directWfWrite) _bad.push(_path.relative(_cwd, f).replace(/\\/g, "/"));
+        }
+      }
+    };
+    _scan(_path.join(_cwd, "app"));
+    _scan(_path.join(_cwd, "src"));
+    const _lbl = "ADR-GOV-018 dogrudan WF yazim ihlali".padEnd(47);
+    if (_bad.length > 0) {
+      console.log("  [FAIL] " + _lbl + " : " + _bad.length + " (limit <= 0) -> " + _bad.join(", "));
+      console.log("\nSONUC: KONTROLLER BASARISIZ (ADR-GOV-018)");
+      process.exit(1);
+    } else {
+      console.log("  [PASS] " + _lbl + " : 0 (limit <= 0)");
+    }
+  }
 console.log('\nSONUC: TUM KONTROLLER GECTI');
