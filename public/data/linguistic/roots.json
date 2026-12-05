@@ -13902,6 +13902,12 @@
         "L-FESHCHE",
         "L-FESHCHEN",
         "L-SHYFE",
+        "L-FEGETEDZHAK1UE",
+        "L-FEISHE",
+        "L-FENDAUE",
+        "L-FENDEUAK1UE",
+        "L-FEPYK1A",
+        "L-FETYDZHENYPSHCH",
         "L-FESHCHEKHU",
         "L-SHCH1EFEU",
         "L-BANIFE",
@@ -14165,6 +14171,12 @@
       "L-FESHCHE",
       "L-FESHCHEN",
       "L-SHYFE",
+      "L-FEGETEDZHAK1UE",
+      "L-FEISHE",
+      "L-FENDAUE",
+      "L-FENDEUAK1UE",
+      "L-FEPYK1A",
+      "L-FETYDZHENYPSHCH",
       "L-FESHCHEKHU",
       "L-SHCH1EFEU",
       "L-BANIFE",
@@ -27755,6 +27767,7 @@
         "L-WIKT-KBD-30422",
         "L-ZHYLENSHE",
         "L-ZHYLERILEN",
+        "L-KHASEZHYLAGE",
         "L-KHEKHYGUE-37768",
         "L-KHEKHYGUE-37769"
       ]
@@ -27774,6 +27787,7 @@
       "L-WIKT-KBD-30422",
       "L-ZHYLENSHE",
       "L-ZHYLERILEN",
+      "L-KHASEZHYLAGE",
       "L-KHEKHYGUE-37768",
       "L-KHEKHYGUE-37769"
     ],
@@ -41887,6 +41901,7 @@
         "L-GHEUNEXU",
         "L-XET-ESA",
         "L-TESTIROVANE",
+        "L-TRASA",
         "L-TUCHANTES"
       ],
       "conceptIds": [
@@ -41912,6 +41927,7 @@
       "L-GHEUNEXU",
       "L-XET-ESA",
       "L-TESTIROVANE",
+      "L-TRASA",
       "L-TUCHANTES"
     ],
     "productivity": {
@@ -49081,6 +49097,7 @@
       "L-T1OLKHUANE",
       "L-T1OSHCH1ANEREY",
       "L-T1OSHCH1T1OSHCH1U",
+      "L-T1UUANE",
       "L-KBDNEW-40982",
       "L-APAZHEV-P2-064",
       "L-APAZHEV-P4-028",
@@ -49110,6 +49127,7 @@
         "L-T1OLKHUANE",
         "L-T1OSHCH1ANEREY",
         "L-T1OSHCH1T1OSHCH1U",
+        "L-T1UUANE",
         "L-KBDNEW-40982",
         "L-APAZHEV-P2-064",
         "L-APAZHEV-P4-028",
@@ -56168,6 +56186,7 @@
       "L-WIKT-KBD-37460",
       "L-ZE1UKHA",
       "L-KYSHCH1IKHA",
+      "L-KHAMYKHAUE",
       "L-KBDNEW-40933",
       "L-APAZHEV-XAB-07"
     ],
@@ -56380,6 +56399,7 @@
         "L-WIKT-KBD-37460",
         "L-ZE1UKHA",
         "L-KYSHCH1IKHA",
+        "L-KHAMYKHAUE",
         "L-KBDNEW-40933",
         "L-APAZHEV-XAB-07"
       ]
@@ -56979,6 +56999,7 @@
       "L-P1EZERYT",
       "L-P1EZERYTYGE",
       "L-SHCHYTAT",
+      "L-KHAT1A",
       "L-GUENTET",
       "L-GUARTETET",
       "L-MARDETET",
@@ -57172,6 +57193,7 @@
         "L-P1EZERYT",
         "L-P1EZERYTYGE",
         "L-SHCHYTAT",
+        "L-KHAT1A",
         "L-GUENTET",
         "L-GUARTETET",
         "L-MARDETET",
@@ -156363,7 +156385,8 @@
         "L-WIKT-KBD-30783",
         "L-PL1IMEU",
         "L-NAPIPL1",
-        "L-PL1ASHCHE"
+        "L-PL1ASHCHE",
+        "L-UPL1ESHCH1YN"
       ]
     },
     "lexemeIds": [
@@ -156387,7 +156410,8 @@
       "L-WIKT-KBD-30783",
       "L-PL1IMEU",
       "L-NAPIPL1",
-      "L-PL1ASHCHE"
+      "L-PL1ASHCHE",
+      "L-UPL1ESHCH1YN"
     ]
   },
   {
@@ -194095,6 +194119,244 @@
       "primaryMeaning": "kap, çanak, tabak",
       "lexemeIds": [
         "L-TEPSHECH"
+      ]
+    }
+  },
+  {
+    "id": "R-UDEK1A",
+    "form": "удэкӀа",
+    "primaryMeaning": "çarpım, çarpma sonucu",
+    "ipa": "/wdakʔaː/",
+    "lexemeIds": [
+      "L-UDEK1A"
+    ],
+    "source": "curation-paket3d",
+    "wordFamily": {
+      "id": "WF-UDEK1A",
+      "rootForm": "удэкӀа",
+      "primaryMeaning": "çarpım, çarpma sonucu",
+      "lexemeIds": [
+        "L-UDEK1A"
+      ]
+    }
+  },
+  {
+    "id": "R-UZYGATKHE",
+    "form": "узыгъатхъэ",
+    "primaryMeaning": "eğlence, eğlendirici",
+    "ipa": "/wzəʁaːtχa/",
+    "lexemeIds": [
+      "L-UZYGATKHE"
+    ],
+    "source": "curation-paket3d",
+    "wordFamily": {
+      "id": "WF-UZYGATKHE",
+      "rootForm": "узыгъатхъэ",
+      "primaryMeaning": "eğlence, eğlendirici",
+      "lexemeIds": [
+        "L-UZYGATKHE"
+      ]
+    }
+  },
+  {
+    "id": "R-UFEKUN",
+    "form": "уфэкъун",
+    "primaryMeaning": "budamak",
+    "ipa": "/wfaqʷn/",
+    "lexemeIds": [
+      "L-UFEKUN"
+    ],
+    "source": "curation-paket3d",
+    "wordFamily": {
+      "id": "WF-UFEKUN",
+      "rootForm": "уфэкъун",
+      "primaryMeaning": "budamak",
+      "lexemeIds": [
+        "L-UFEKUN"
+      ]
+    }
+  },
+  {
+    "id": "R-UTSEREBYN",
+    "form": "уцэрэбын",
+    "primaryMeaning": "karıştırmak, altüst etmek",
+    "ipa": "/wtsarabən/",
+    "lexemeIds": [
+      "L-UTSEREBYN"
+    ],
+    "source": "curation-paket3d",
+    "wordFamily": {
+      "id": "WF-UTSEREBYN",
+      "rootForm": "уцэрэбын",
+      "primaryMeaning": "karıştırmak, altüst etmek",
+      "lexemeIds": [
+        "L-UTSEREBYN"
+      ]
+    }
+  },
+  {
+    "id": "R-FAEN",
+    "form": "фаен",
+    "primaryMeaning": "donuklaşmak, soluklaşmak",
+    "ipa": "/faːjen/",
+    "lexemeIds": [
+      "L-FAEN",
+      "L-FAENYGE"
+    ],
+    "source": "curation-paket3d",
+    "wordFamily": {
+      "id": "WF-FAEN",
+      "rootForm": "фаен",
+      "primaryMeaning": "donuklaşmak, soluklaşmak",
+      "lexemeIds": [
+        "L-FAEN",
+        "L-FAENYGE"
+      ]
+    }
+  },
+  {
+    "id": "R-FAKH",
+    "form": "фах",
+    "primaryMeaning": "uzyazım, estetik",
+    "ipa": "/faːx/",
+    "lexemeIds": [
+      "L-FAKH"
+    ],
+    "source": "curation-paket3d",
+    "wordFamily": {
+      "id": "WF-FAKH",
+      "rootForm": "фах",
+      "primaryMeaning": "uzyazım, estetik",
+      "lexemeIds": [
+        "L-FAKH"
+      ]
+    }
+  },
+  {
+    "id": "R-FTYRE",
+    "form": "фтырэ",
+    "primaryMeaning": "tekme",
+    "ipa": "/ftəra/",
+    "lexemeIds": [
+      "L-FTYRE"
+    ],
+    "source": "curation-paket3d",
+    "wordFamily": {
+      "id": "WF-FTYRE",
+      "rootForm": "фтырэ",
+      "primaryMeaning": "tekme",
+      "lexemeIds": [
+        "L-FTYRE"
+      ]
+    }
+  },
+  {
+    "id": "R-FYZDE1E",
+    "form": "фыздеӀэ",
+    "primaryMeaning": "ha gayret!",
+    "ipa": "/fəzdjeʔa/",
+    "lexemeIds": [
+      "L-FYZDE1E"
+    ],
+    "source": "curation-paket3d",
+    "wordFamily": {
+      "id": "WF-FYZDE1E",
+      "rootForm": "фыздеӀэ",
+      "primaryMeaning": "ha gayret!",
+      "lexemeIds": [
+        "L-FYZDE1E"
+      ]
+    }
+  },
+  {
+    "id": "R-FYZLE1UK1",
+    "form": "фызлъэӀукӀ",
+    "primaryMeaning": "savulun!, çekilin!",
+    "ipa": "/fəzɬaʔwkʔ/",
+    "lexemeIds": [
+      "L-FYZLE1UK1"
+    ],
+    "source": "curation-paket3d",
+    "wordFamily": {
+      "id": "WF-FYZLE1UK1",
+      "rootForm": "фызлъэӀукӀ",
+      "primaryMeaning": "savulun!, çekilin!",
+      "lexemeIds": [
+        "L-FYZLE1UK1"
+      ]
+    }
+  },
+  {
+    "id": "R-FEZYKHET",
+    "form": "фэзыхэт",
+    "primaryMeaning": "rengârenk, alacalı",
+    "ipa": "/fazəxat/",
+    "lexemeIds": [
+      "L-FEZYKHET"
+    ],
+    "source": "curation-paket3d",
+    "wordFamily": {
+      "id": "WF-FEZYKHET",
+      "rootForm": "фэзыхэт",
+      "primaryMeaning": "rengârenk, alacalı",
+      "lexemeIds": [
+        "L-FEZYKHET"
+      ]
+    }
+  },
+  {
+    "id": "R-FET1ARP1",
+    "form": "фэтӀарпӀ",
+    "primaryMeaning": "tef, def, trampet",
+    "ipa": "/fatʔaːrpʔ/",
+    "lexemeIds": [
+      "L-FET1ARP1",
+      "L-FET1ERP1AUE"
+    ],
+    "source": "curation-paket3d",
+    "wordFamily": {
+      "id": "WF-FET1ARP1",
+      "rootForm": "фэтӀарпӀ",
+      "primaryMeaning": "tef, def, trampet",
+      "lexemeIds": [
+        "L-FET1ARP1",
+        "L-FET1ERP1AUE"
+      ]
+    }
+  },
+  {
+    "id": "R-F1EKKHU",
+    "form": "фӀэкхъу",
+    "primaryMeaning": "çok, pek fazla",
+    "ipa": "/fʔaqχʷ/",
+    "lexemeIds": [
+      "L-F1EKKHU"
+    ],
+    "source": "curation-paket3d",
+    "wordFamily": {
+      "id": "WF-F1EKKHU",
+      "rootForm": "фӀэкхъу",
+      "primaryMeaning": "çok, pek fazla",
+      "lexemeIds": [
+        "L-F1EKKHU"
+      ]
+    }
+  },
+  {
+    "id": "R-F1EK1YGENSHE",
+    "form": "фӀэкӀыгъэншэ",
+    "primaryMeaning": "çaresiz, güç, zorunlu; şart",
+    "ipa": "/fʔakʔəʁanʃa/",
+    "lexemeIds": [
+      "L-F1EK1YGENSHE"
+    ],
+    "source": "curation-paket3d",
+    "wordFamily": {
+      "id": "WF-F1EK1YGENSHE",
+      "rootForm": "фӀэкӀыгъэншэ",
+      "primaryMeaning": "çaresiz, güç, zorunlu; şart",
+      "lexemeIds": [
+        "L-F1EK1YGENSHE"
       ]
     }
   }

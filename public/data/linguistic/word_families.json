@@ -7884,13 +7884,19 @@
       "L-WIKT-KBD-34869",
       "L-WIKT-KBD-35605",
       "L-EFEGUAF1E",
+      "L-FEGETEDZHAK1UE",
+      "L-FEISHE",
+      "L-FENDAUE",
+      "L-FENDEUAK1UE",
+      "L-FEPYK1A",
+      "L-FETYDZHENYPSHCH",
       "L-SHCH1EFEU",
       "L-FENDYK1E",
       "L-KHEKHYGUE-37713",
       "L-APAZHEV-P1-049"
     ],
     "productivity": {
-      "totalLexemes": 276,
+      "totalLexemes": 282,
       "corpusFrequency": 4572
     },
     "conceptIds": [
@@ -12230,11 +12236,12 @@
       "L-KHAKHYN",
       "L-KHUKHAKHA",
       "L-KHUKHEKHA",
+      "L-KHAMYKHAUE",
       "L-KHEKHUAGE",
       "L-KBDNEW-40895"
     ],
     "productivity": {
-      "totalLexemes": 16,
+      "totalLexemes": 17,
       "corpusFrequency": 100
     },
     "conceptIds": [
@@ -31803,10 +31810,11 @@
       "L-XET-ESA",
       "L-TESABYREN",
       "L-TESTIROVANE",
+      "L-TRASA",
       "L-TUCHANTES"
     ],
     "productivity": {
-      "totalLexemes": 11,
+      "totalLexemes": 12,
       "corpusFrequency": 72
     },
     "rootForm": "тес",
@@ -38040,11 +38048,12 @@
       "L-WIKT-KBD-30422",
       "L-ZHYLENSHE",
       "L-ZHYLERILEN",
+      "L-KHASEZHYLAGE",
       "L-KHEKHYGUE-37768",
       "L-KHEKHYGUE-37769"
     ],
     "productivity": {
-      "totalLexemes": 16,
+      "totalLexemes": 17,
       "corpusFrequency": 161
     },
     "conceptIds": [
@@ -47428,6 +47437,7 @@
       "L-P1EZERYT",
       "L-P1EZERYTYGE",
       "L-SHCHYTAT",
+      "L-KHAT1A",
       "L-GUENTET",
       "L-GUARTETET",
       "L-MARDETET",
@@ -47440,7 +47450,7 @@
     ],
     "notes": "KAZIMAK ailesi (т).",
     "productivity": {
-      "totalLexemes": 138,
+      "totalLexemes": 139,
       "corpusFrequency": 964
     },
     "_source": "lexemes-sync-2026",
@@ -60794,11 +60804,12 @@
       "L-T1OLKHUANE",
       "L-T1OSHCH1ANEREY",
       "L-T1OSHCH1T1OSHCH1U",
+      "L-T1UUANE",
       "L-KBDNEW-40982"
     ],
     "notes": "iki (sayı) ailesi (тӀу).",
     "productivity": {
-      "totalLexemes": 10,
+      "totalLexemes": 11,
       "corpusFrequency": 0
     },
     "_source": "lexemes-sync-2026",
@@ -158926,25 +158937,6 @@
     ]
   },
   {
-    "id": "WF-F1ENAP1",
-    "conceptIds": [
-      "PURUZ_LU"
-    ],
-    "morphemeIds": [],
-    "notes": "karisik govde ailesi - batch 46",
-    "_source": "mixed-batch46-2026-safe",
-    "lexemeIds": [
-      "L-F1ENAP1E"
-    ],
-    "productivity": {
-      "lemmaCount": 1,
-      "totalLexemes": 1,
-      "corpusFrequency": 0
-    },
-    "rootForm": "фІэнапІэ",
-    "rootId": null
-  },
-  {
     "id": "WF-F1EUPSHCH1YN",
     "conceptIds": [
       "KESMEK"
@@ -167805,6 +167797,7 @@
       "L-PL1IMEU",
       "L-NAPIPL1",
       "L-PL1ASHCHE",
+      "L-UPL1ESHCH1YN",
       "L-APAZHEV-G15-04"
     ],
     "productivity": null,
@@ -187999,5 +187992,267 @@
     "rootForm": "тепшэч",
     "rootId": "R-TEPSHECH",
     "primaryMeaning": "kap, çanak, tabak"
+  },
+  {
+    "id": "WF-UDEK1A",
+    "conceptIds": [
+      "PRODUCT"
+    ],
+    "morphemeIds": [],
+    "notes": "Paket 3D yeni aile",
+    "_source": "curation-paket3d",
+    "lexemeIds": [
+      "L-UDEK1A"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "удэкӀа",
+    "rootId": "R-UDEK1A",
+    "primaryMeaning": "çarpım, çarpma sonucu"
+  },
+  {
+    "id": "WF-UZYGATKHE",
+    "conceptIds": [
+      "ENTERTAINMENT"
+    ],
+    "morphemeIds": [],
+    "notes": "Paket 3D yeni aile",
+    "_source": "curation-paket3d",
+    "lexemeIds": [
+      "L-UZYGATKHE"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "узыгъатхъэ",
+    "rootId": "R-UZYGATKHE",
+    "primaryMeaning": "eğlence, eğlendirici"
+  },
+  {
+    "id": "WF-UFEKUN",
+    "conceptIds": [
+      "PRUNE"
+    ],
+    "morphemeIds": [],
+    "notes": "Paket 3D yeni aile",
+    "_source": "curation-paket3d",
+    "lexemeIds": [
+      "L-UFEKUN"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "уфэкъун",
+    "rootId": "R-UFEKUN",
+    "primaryMeaning": "budamak"
+  },
+  {
+    "id": "WF-UTSEREBYN",
+    "conceptIds": [
+      "MIX"
+    ],
+    "morphemeIds": [],
+    "notes": "Paket 3D yeni aile",
+    "_source": "curation-paket3d",
+    "lexemeIds": [
+      "L-UTSEREBYN"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "уцэрэбын",
+    "rootId": "R-UTSEREBYN",
+    "primaryMeaning": "karıştırmak, altüst etmek"
+  },
+  {
+    "id": "WF-FAEN",
+    "conceptIds": [
+      "DULL"
+    ],
+    "morphemeIds": [],
+    "notes": "Paket 3D yeni aile",
+    "_source": "curation-paket3d",
+    "lexemeIds": [
+      "L-FAEN",
+      "L-FAENYGE"
+    ],
+    "productivity": {
+      "lemmaCount": 2,
+      "totalLexemes": 2,
+      "corpusFrequency": 0
+    },
+    "rootForm": "фаен",
+    "rootId": "R-FAEN",
+    "primaryMeaning": "donuklaşmak, soluklaşmak"
+  },
+  {
+    "id": "WF-FAKH",
+    "conceptIds": [
+      "AESTHETICS"
+    ],
+    "morphemeIds": [],
+    "notes": "Paket 3D yeni aile",
+    "_source": "curation-paket3d",
+    "lexemeIds": [
+      "L-FAKH"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "фах",
+    "rootId": "R-FAKH",
+    "primaryMeaning": "uzyazım, estetik"
+  },
+  {
+    "id": "WF-FTYRE",
+    "conceptIds": [
+      "KICK"
+    ],
+    "morphemeIds": [],
+    "notes": "Paket 3D yeni aile",
+    "_source": "curation-paket3d",
+    "lexemeIds": [
+      "L-FTYRE"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "фтырэ",
+    "rootId": "R-FTYRE",
+    "primaryMeaning": "tekme"
+  },
+  {
+    "id": "WF-FYZDE1E",
+    "conceptIds": [
+      "ENCOURAGEMENT"
+    ],
+    "morphemeIds": [],
+    "notes": "Paket 3D yeni aile",
+    "_source": "curation-paket3d",
+    "lexemeIds": [
+      "L-FYZDE1E"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "фыздеӀэ",
+    "rootId": "R-FYZDE1E",
+    "primaryMeaning": "ha gayret!"
+  },
+  {
+    "id": "WF-FYZLE1UK1",
+    "conceptIds": [
+      "WARNING"
+    ],
+    "morphemeIds": [],
+    "notes": "Paket 3D yeni aile",
+    "_source": "curation-paket3d",
+    "lexemeIds": [
+      "L-FYZLE1UK1"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "фызлъэӀукӀ",
+    "rootId": "R-FYZLE1UK1",
+    "primaryMeaning": "savulun!, çekilin!"
+  },
+  {
+    "id": "WF-FEZYKHET",
+    "conceptIds": [
+      "COLORFUL"
+    ],
+    "morphemeIds": [],
+    "notes": "Paket 3D yeni aile",
+    "_source": "curation-paket3d",
+    "lexemeIds": [
+      "L-FEZYKHET"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "фэзыхэт",
+    "rootId": "R-FEZYKHET",
+    "primaryMeaning": "rengârenk, alacalı"
+  },
+  {
+    "id": "WF-FET1ARP1",
+    "conceptIds": [
+      "TAMBOURINE"
+    ],
+    "morphemeIds": [],
+    "notes": "Paket 3D yeni aile",
+    "_source": "curation-paket3d",
+    "lexemeIds": [
+      "L-FET1ARP1",
+      "L-FET1ERP1AUE"
+    ],
+    "productivity": {
+      "lemmaCount": 2,
+      "totalLexemes": 2,
+      "corpusFrequency": 0
+    },
+    "rootForm": "фэтӀарпӀ",
+    "rootId": "R-FET1ARP1",
+    "primaryMeaning": "tef, def, trampet"
+  },
+  {
+    "id": "WF-F1EKKHU",
+    "conceptIds": [
+      "VERY"
+    ],
+    "morphemeIds": [],
+    "notes": "Paket 3D yeni aile",
+    "_source": "curation-paket3d",
+    "lexemeIds": [
+      "L-F1EKKHU"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "фӀэкхъу",
+    "rootId": "R-F1EKKHU",
+    "primaryMeaning": "çok, pek fazla"
+  },
+  {
+    "id": "WF-F1EK1YGENSHE",
+    "conceptIds": [
+      "DIFFICULT"
+    ],
+    "morphemeIds": [],
+    "notes": "Paket 3D yeni aile",
+    "_source": "curation-paket3d",
+    "lexemeIds": [
+      "L-F1EK1YGENSHE"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "фӀэкӀыгъэншэ",
+    "rootId": "R-F1EK1YGENSHE",
+    "primaryMeaning": "çaresiz, güç, zorunlu; şart"
   }
 ]
