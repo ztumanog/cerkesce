@@ -169518,5 +169518,37 @@
     "rootId": "R-UASE-2",
     "rootForm": "уасэ",
     "primaryMeaning": "kalım, başlık parası, mehir"
+  },
+  {
+    "id": "WF-LHE-2",
+    "kind": "root-family",
+    "rootIds": [
+      "R-LHE-2"
+    ],
+    "rootCount": 1,
+    "lexemeCount": 1,
+    "corpusFrequency": 0,
+    "dialects": {
+      "KBD": 1
+    },
+    "lexemeIds": [
+      "L-LHEPQU-2"
+    ]
+  },
+  {
+    "id": "WF-MYSYR-DZHED",
+    "kind": "root-family",
+    "rootIds": [
+      "R-MYSYR-DZHED"
+    ],
+    "rootCount": 1,
+    "lexemeCount": 1,
+    "corpusFrequency": 0,
+    "dialects": {
+      "KBD": 1
+    },
+    "lexemeIds": [
+      "L-MYSYR-DZHED"
+    ]
   }
 ]

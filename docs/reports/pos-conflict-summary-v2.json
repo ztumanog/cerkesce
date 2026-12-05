@@ -1,0 +1,35 @@
+{
+  "input_file": "D:\\projeler\\Cerkesce\\public\\data\\linguistic\\lexemes.json",
+  "total_records": 40841,
+  "conflict_count": 4339,
+  "non_conflict_stats": {
+    "conflict": 4339,
+    "both-filled-same": 36170,
+    "only-one-filled-or-empty": 332
+  },
+  "verdict_distribution": {
+    "low-confidence": 2242,
+    "ambiguous": 2030,
+    "partOfSpeech-canonical": 19,
+    "pos-canonical": 45,
+    "pos-provisional": 2,
+    "partOfSpeech-provisional": 1
+  },
+  "ambiguous_ratio": 0.4678,
+  "thresholds": {
+    "canonical": 0.7,
+    "ambiguous": 0.6,
+    "min_score": 0.4
+  },
+  "signal_weights": {
+    "form": 0.4,
+    "en": 0.4,
+    "concept": 0.2
+  },
+  "kabardeyce_notes": {
+    "cekim_ekleri_kullanilmadi": true,
+    "turetim_ekleri_kullanildi": true,
+    "prefix_temizligi": true,
+    "propn_destegi": true
+  }
+}

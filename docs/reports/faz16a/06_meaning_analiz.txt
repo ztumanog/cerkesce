@@ -1,0 +1,343 @@
+==============================================================================
+MEANING ANALIZI (Faz 16A-1b dry-run)
+==============================================================================
+Toplam lexeme: 28155
+Eksik lexeme: 8848
+
+------------------------------------------------------------------------------
+SINIFLANDIRMA
+------------------------------------------------------------------------------
+
+[temiz] 4066
+
+[TAM_BUYUK_sadece_latin] 3116
+    L-PSYXHUE: 'DERE'
+    L-KHUABZHU: 'HIZLI'
+    L-ANESHYPHUE: 'TEYZE'
+    L-XUEDEU: 'AYNI'
+    L-XUEDE: 'AYNI'
+    L-CORPUS-00009: 'KALIN'
+    L-CORPUS-00032: 'CİLT'
+    L-CORPUS-00035: 'ÂCİZ'
+    L-CORPUS-00040: 'BUNCA'
+    L-CORPUS-00044: 'ODUR'
+
+[karisik_normal] 1620
+
+[TAM_BUYUK_sadece_arapca] 34
+    L-CORPUS-00259: 'دوماً، دائماً، باستمرار'
+    L-CORPUS-01339: 'يفكر بـ وفي (م)'
+    L-CORPUS-01346: 'يضيف إلى، يزيد'
+    L-CORPUS-01484: 'عصير العنب'
+    L-CORPUS-01576: 'مهنة، حرفة، عمل، صنعة'
+    L-CORPUS-01837: 'خطأ، غلط، خطيئة'
+    L-CORPUS-02011: 'المنافسة، المباراة، المسابقة'
+    L-CORPUS-02016: 'يفكر بـ، يبتدع، يستنبط، يخترع/ يتخيل (الخيال)، فنتزيا'
+    L-CORPUS-02240: 'يتنافس، يتبارى، يتسابق'
+    L-CORPUS-02889: 'يخطئ، يغلط'
+
+[cok_kisa] 12
+
+------------------------------------------------------------------------------
+ILK 100 TAM BUYUK HARF MEANING
+------------------------------------------------------------------------------
+
+L-PSYXHUE (псыхъуэ) [L]
+  DERE
+
+L-KHUABZHU (хуабжьу) [L]
+  HIZLI
+
+L-ANESHYPHUE (анэшыпхъу) [L]
+  TEYZE
+
+L-XUEDEU (хуэдэу) [L]
+  AYNI
+
+L-XUEDE (хуэдэ) [L]
+  AYNI
+
+L-CORPUS-00009 (нахь) [L]
+  KALIN
+
+L-CORPUS-00032 (том) [L]
+  CİLT
+
+L-CORPUS-00035 (хъугъэ) [L]
+  ÂCİZ
+
+L-CORPUS-00040 (мыщ) [L]
+  BUNCA
+
+L-CORPUS-00044 (аращ) [L]
+  ODUR
+
+L-CORPUS-00049 (арати) [L]
+  ODUR
+
+L-CORPUS-00060 (джащ) [L]
+  AYNIYLA
+
+L-CORPUS-00068 (аращи) [L]
+  ODUR
+
+L-CORPUS-00073 (къэс) [L]
+  HER NE
+
+L-CORPUS-00074 (арыти) [L]
+  ÖYLEKI
+
+L-CORPUS-00084 (ящыщ) [L]
+  ARASINDA
+
+L-CORPUS-00089 (дэд) [L]
+  BAMBAŞKA
+
+L-CORPUS-00093 (мис) [L]
+  İŞTE
+
+L-CORPUS-00101 (хъунущ) [L]
+  NORMAL
+
+L-CORPUS-00104 (хъу) [L]
+  CINSEL
+
+L-CORPUS-00111 (нахьи) [L]
+  BABACIL
+
+L-CORPUS-00114 (хэта) [L]
+  CEFAKEŞ
+
+L-CORPUS-00123 (мыпхуэдэу) [L]
+  ODUR
+
+L-CORPUS-00126 (непэ) [L]
+  BUGÜN
+
+L-CORPUS-00137 (юсыф) [L]
+  YUSUF
+
+L-CORPUS-00138 (зэрыщыту) [L]
+  TAMAMEN
+
+L-CORPUS-00140 (арти) [L]
+  ODUR
+
+L-CORPUS-00143 (израил) [L]
+  ŞEKEL
+
+L-CORPUS-00154 (джары) [L]
+  HAH
+
+L-CORPUS-00159 (фэд) [L]
+  BENZEŞ
+
+L-CORPUS-00162 (лей) [L]
+  FAZLA
+
+L-CORPUS-00163 (сыдэущтэу) [L]
+  NASIL
+
+L-CORPUS-00169 (уеблэмэ) [L]
+  DÜZ
+
+L-CORPUS-00176 (хымэ) [L]
+  GURBET
+
+L-CORPUS-00177 (хуэдиз) [L]
+  KADAR
+
+L-CORPUS-00178 (хуэдэщ) [L]
+  ÇARŞAF
+
+L-CORPUS-00180 (арэп) [L]
+  DEĞİL
+
+L-CORPUS-00191 (дэдэ) [L]
+  HAYRAN
+
+L-CORPUS-00192 (лъэш) [L]
+  HAS
+
+L-CORPUS-00198 (къэбар) [L]
+  ÖYKÜ
+
+L-CORPUS-00199 (хъунщ) [L]
+  OLUR
+
+L-CORPUS-00207 (мо) [L]
+  HERHANGİ
+
+L-CORPUS-00213 (ара) [L]
+  ACABA
+
+L-CORPUS-00215 (бэу) [L]
+  IÇKICI
+
+L-CORPUS-00216 (япэм) [L]
+  ESKİDEN
+
+L-CORPUS-00224 (хъуныгъэ) [L]
+  INANÇ
+
+L-CORPUS-00232 (арат) [L]
+  ODUR
+
+L-CORPUS-00243 (тетыгъо) [L]
+  HEMHAL
+
+L-CORPUS-00259 (ренэу) [A]
+  دوماً، دائماً، باستمرار
+
+L-CORPUS-00261 (нафэ) [L]
+  BELİRLİ
+
+L-CORPUS-00267 (гори) [L]
+  HIÇBIRI
+
+L-CORPUS-00269 (къурмэн) [L]
+  KURBAN
+
+L-CORPUS-00270 (ари) [L]
+  DA, DE, DAHİ
+
+L-CORPUS-00276 (гъавэ) [L]
+  HUBUBAT
+
+L-CORPUS-00288 (япэу) [L]
+  ÖNCE
+
+L-CORPUS-00298 (фит) [L]
+  BAĞIMSIZ
+
+L-CORPUS-00307 (джырэ) [L]
+  ÇAĞDIŞI
+
+L-CORPUS-00309 (дух) [L]
+  KOLONYA
+
+L-CORPUS-00312 (сэры) [L]
+  BEN
+
+L-CORPUS-00314 (ахърэт) [L]
+  AHRET
+
+L-CORPUS-00318 (оры) [L]
+  SENBEN
+
+L-CORPUS-00330 (щэху) [L]
+  SPEKÜLÂSYON
+
+L-CORPUS-00335 (пчэдыжьым) [L]
+  SABAHLEYIN
+
+L-CORPUS-00336 (пай) [L]
+  AGREGA
+
+L-CORPUS-00338 (жэщым) [L]
+  GECEKONDU
+
+L-CORPUS-00343 (игъусэу) [L]
+  YANI SIRA
+
+L-CORPUS-00345 (зыфаер) [L]
+  EKSILMEYEN
+
+L-CORPUS-00347 (зэрэщытэу) [L]
+  TAMAMEN
+
+L-CORPUS-00352 (мыхъуми) [L]
+  ÂDİL
+
+L-CORPUS-00361 (пашэ) [L]
+  DİREKTÖR
+
+L-CORPUS-00364 (хуэхъун) [L]
+  TANIMAK
+
+L-CORPUS-00365 (мусэ) [L]
+  MUSA
+
+L-CORPUS-00372 (сэращ) [L]
+  BENİM
+
+L-CORPUS-00383 (заулэ) [L]
+  BIRAZ
+
+L-CORPUS-00384 (зэпыт) [L]
+  BİTİŞİK
+
+L-CORPUS-00394 (хъуар) [L]
+  HER NE
+
+L-CORPUS-00407 (тезыр) [L]
+  CEZALI
+
+L-CORPUS-00412 (удын) [L]
+  CADILAŞMAK
+
+L-CORPUS-00417 (тыжьын) [L]
+  GÜMÜŞ
+
+L-CORPUS-00418 (къэхъуащ) [L]
+  OLDU
+
+L-CORPUS-00420 (къудейщ) [L]
+  SADECE
+
+L-CORPUS-00422 (федэ) [L]
+  FAYDALI
+
+L-CORPUS-00426 (хэку) [L]
+  ANAYURT
+
+L-CORPUS-00454 (фэгъэхьыгъэу) [L]
+  DAİR, AİT
+
+L-CORPUS-00455 (тэрэз) [L]
+  DOSDOĞRU
+
+L-CORPUS-00459 (мыпхуэдэ) [L]
+  ODUR
+
+L-CORPUS-00462 (адрэр) [L]
+  ÖBÜRKÜ
+
+L-CORPUS-00466 (хьылъэ) [L]
+  HAMALLIK
+
+L-CORPUS-00470 (сэр) [L]
+  BENCILEYIN
+
+L-CORPUS-00481 (уэр) [L]
+  GÜR
+
+L-CORPUS-00482 (хъурей) [L]
+  BARDAKERİĞİ
+
+L-CORPUS-00494 (ежь-ежьырэу) [L]
+  KENDİ KENDİNE
+
+L-CORPUS-00495 (кхъухьым) [L]
+  GEMICI
+
+L-CORPUS-00498 (пащэ) [L]
+  LİDER
+
+L-CORPUS-00499 (арэу) [L]
+  EĞER
+
+L-CORPUS-00500 (армырмэ) [L]
+  YOKSA
+
+L-CORPUS-00504 (фейдэ) [L]
+  ARTI
+
+L-CORPUS-00510 (баш) [L]
+  DEĞNEK
+
+L-CORPUS-00511 (къэлъытэн) [L]
+  HESAPLAMAK
+
+L-CORPUS-00515 (хуэфащэ) [L]
+  LAYIK

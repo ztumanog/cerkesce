@@ -1,0 +1,685 @@
+==============================================================================
+AILE BAZLI CONCEPT ATAMA ANALIZI
+==============================================================================
+Toplam CORPUS concept'siz: 1586
+BRIDGE-YOK (wf dolu): 1267
+wordFamilyId BOS: 319
+
+AILEDE CONCEPT VAR — OTOMATIK ATAMA ONERISI:
+Toplam aile: 2
+Toplam lexeme: 8
+
+  WF-FE (5 lexeme)
+    concepts: SKIN
+      L-CORPUS-00021  мары
+      L-CORPUS-00033  мафэм
+      L-CORPUS-00125  мафэ
+      L-CORPUS-00421  сыхьат
+      L-CORPUS-00836  мафэхэр
+  WF-ZHY (3 lexeme)
+    concepts: OLD
+      L-CORPUS-03957  жьау
+      L-CORPUS-04341  жьауэр
+      L-CORPUS2-06736  жьакӏуэ
+
+
+AILEDE CONCEPT YOK — MANUEL:
+
+  WF-SHY (126 lexeme)  root=[]
+    L-CORPUS-00019  хуейщ           LAZIM
+    L-CORPUS-00081  хуей            gerekli, lazım, istekli
+    L-CORPUS-00082  шыр             TIRIS
+    L-CORPUS-00122  хуейуэ          conscious
+    L-CORPUS-00172  хьау            HAYIR
+    L-CORPUS-00211  хьалыгъу        ekmek
+    L-CORPUS-00235  шу              atlı, süvari
+    L-CORPUS-00244  хуейр           GEREKEN
+    L-CORPUS-00258  шыхьат          TANIK
+    L-CORPUS-00296  тэрэзэу         alçakgönüllü
+    L-CORPUS-00455  тэрэз           DOSDOĞRU
+    L-CORPUS-00569  шынагъэ         Yağmurlu, rutubetli, nemli
+    L-CORPUS-00571  хьазаб          MUAZZEP
+    L-CORPUS-00629  къишын          AKITMAK
+    L-CORPUS-00765  шылэ            OCAK 2
+    L-CORPUS-00856  хьалэл          cömert
+    L-CORPUS-00868  хьакъулахь      VERGİ
+    L-CORPUS-00938  налшык          Nalçik (şehir)
+    L-CORPUS-00964  хьилагъэ        HILESIZCE
+    L-CORPUS-00976  шыу             Süvari, atlı
+    ... +106
+
+  WF-LHA (109 lexeme)  root=[]
+    L-CORPUS-00238  хьыкум          ADALET
+    L-CORPUS-00253  хэлъ            HUY
+    L-CORPUS-00340  сэлам           greeting
+    L-CORPUS-00466  хьылъэ          HAMALLIK
+    L-CORPUS-00516  къэгъэлъэгъуэн  GÖRÜNTÜLEMEK
+    L-CORPUS-00552  телъ            YATAY
+    L-CORPUS-00557  хэлъкъым        SORMAK
+    L-CORPUS-00587  телъхьэ         like-minded person
+    L-CORPUS-00609  пылъ            İLGİLİ
+    L-CORPUS-00656  хэлъхьан        Fide ekmek, dikmek
+    L-CORPUS-00687  илъэпкъ         HER NE
+    L-CORPUS-00703  телъхьан        BUKAĞILAMAK
+    L-CORPUS-00742  псаоу           unscathed
+    L-CORPUS-00809  фалъэ           Tas, bardak
+    L-CORPUS-00924  залым           Acı
+    L-CORPUS-01007  тегъэувэн       Üstüne koymak
+    L-CORPUS-01015  сэлэт           asker
+    L-CORPUS-01049  елъэгъу         görüyor
+    L-CORPUS-01054  къэгъэлъэгъон   GÖSTERI
+    L-CORPUS-01236  аслъэн          aslan
+    ... +89
+
+  WF-IN (95 lexeme)  root=[]
+    L-CORPUS-00076  дин             din, inanç
+    L-CORPUS-00091  къин            CEFALI
+    L-CORPUS-00250  жин             ruh
+    L-CORPUS-00290  инэу            DOLGUN
+    L-CORPUS-00550  амин            amen!
+    L-CORPUS-00635  сату            iş, mesele
+    L-CORPUS-00679  ярэби           ey Rabbim, aman Allah'ım
+    L-CORPUS-00749  ущие            NASİHAT
+    L-CORPUS-00815  жеин            Uyumak
+    L-CORPUS-00920  хъер            1. benefit, profit; use;
+2. good; II att
+    L-CORPUS-01298  дэпкъ           duvar
+    L-CORPUS-01318  дэпщеин         Binmek, tırmanmak
+    L-CORPUS-01384  къихьан         DÜŞÜNMEK
+    L-CORPUS-01392  сатыу           alış veriş
+    L-CORPUS-01473  къичын          Yolmak
+    L-CORPUS-01527  къигъэжын       AKITMAK
+    L-CORPUS-01546  машин           Mibzer, ekme makinesi
+    L-CORPUS-01679  угъоин          DERLEMEK
+    L-CORPUS-01694  къэгъэхъеин     CANLANDIRMAK 4
+    L-CORPUS-01812  принцип         principle
+    ... +75
+
+  WF-SHHA (92 lexeme)  root=[]
+    L-CORPUS-00098  пащхьэ          ön, huzur
+    L-CORPUS-00195  къыщегъэжьагъэу İTİBAREN
+    L-CORPUS-00575  пщыхьэщхьэм     AKŞAM
+    L-CORPUS-00902  къыздэсым       (sadece gönderme)
+    L-CORPUS-00948  пхъэщхьэмыщхьэ  meyve
+    L-CORPUS-00959  ищхъэрэ         Kuzey
+    L-CORPUS-01194  къыхэдзын       çıkarma, eksiltme (matematik)
+    L-CORPUS-01600  пщыхьэщхьэшхэ   akşam yemeği
+    L-CORPUS-01646  къытеуэн        YIKILMAK
+    L-CORPUS-01658  унагъо          BARKLI
+    L-CORPUS-01770  къыпычын        Koparmak
+    L-CORPUS-01803  къытехьэн       ÇILDIRMAK
+    L-CORPUS-01807  къыхэчын        Süpürüp çıkarmak
+    L-CORPUS-01962  жьыщхьэ         mutlu bir yaşlılığa ermek
+    L-CORPUS-02179  къыхэтхъын      (sadece gönderme)
+    L-CORPUS-02196  мыщхьэпэ        FASAFISO
+    L-CORPUS-02276  ипщхьэн         GİRMEK
+    L-CORPUS-02286  къызэпыудын     Koparmak
+    L-CORPUS-02292  хэпщхьэн        ALEVLENDIRMEK
+    L-CORPUS-02415  къыхэхун        BALTALAMAK
+    ... +72
+
+  WF-GE (80 lexeme)  root=[]
+    L-CORPUS-00539  гъэр            TUTSAK
+    L-CORPUS-00588  гъэсэныгъэ      bilgi, bilim
+    L-CORPUS-00690  гъэбыдэн        KAPAMAK
+    L-CORPUS-00962  гъэвэн          Pişirmek, havlamak
+    L-CORPUS-00983  гъэуцун         durdurmak, koymak, dikmek
+    L-CORPUS-01005  гъэхъагъэ       başarı
+    L-CORPUS-01125  гъэплъын        ısıtmak, kor hale getirmek
+    L-CORPUS-01227  гъэхуэбэн       ISITMAK
+    L-CORPUS-01273  гъэсысын        yönlendirmek
+    L-CORPUS-01328  гъэгъун         pardon
+    L-CORPUS-01428  гъэры           tutsak
+    L-CORPUS-01445  гъэжэн          Sundurma, hangar
+    L-CORPUS-01456  гъэса           CENTİLMEN
+    L-CORPUS-01472  гъэсын          AYAK
+    L-CORPUS-01491  гъэхъун         graze
+    L-CORPUS-01640  гъэва           Pişmiş; haşlama
+    L-CORPUS-01648  гъэхъужын       iyileştirmek, tedavi etmek
+    L-CORPUS-01730  гъэзэн          dönmek, yöneltmek
+    L-CORPUS-01817  гъэуэн          Yıkmak, patlatmak
+    L-CORPUS-01820  гъэхуауэ        smoothly
+    ... +60
+
+  WF-ZHA (58 lexeme)  root=[]
+    L-CORPUS-00310  жыжьэ           hiç de, asla, uzaktan da
+    L-CORPUS-00491  къеджэн         okumak, çağırmak
+    L-CORPUS-00501  чыжьэу          miyop
+    L-CORPUS-00626  ежьэн           İLTİCA, SIĞINMAK
+    L-CORPUS-00662  къемызэгъ       SAKINCALI
+    L-CORPUS-00766  жьэу            eskiden
+    L-CORPUS-00918  мажусий         1. heathen, pagan; magus;
+2.  heathen, p
+    L-CORPUS-00919  гъэжьэн         PİŞİRMEK
+    L-CORPUS-01042  жьэн            AKCİĞER
+    L-CORPUS-01060  егъэжьэн        BAŞLATMAK
+    L-CORPUS-01305  жьэхэуэн        KAZA
+    L-CORPUS-01349  фежьэн          GIRIŞILMEK
+    L-CORPUS-01378  къезэгъ         ilgili
+    L-CORPUS-01418  къелын          GEÇIŞTIRMEK
+    L-CORPUS-01525  ежьэжын         UĞURLAMAK
+    L-CORPUS-01539  чыжьэ           UZAK
+    L-CORPUS-01564  къеуэн          Vurmak
+    L-CORPUS-01687  къегъэжьэн      BAŞLATMAK
+    L-CORPUS-01785  щолэхъу         AT CINSLERI
+    L-CORPUS-01850  зэрылажьэ       ÇALIŞMA
+    ... +38
+
+  WF-KIE (19 lexeme)  root=[]
+    L-CORPUS2-00311  кӏэ             alın
+    L-CORPUS2-00966  кӏэщӏу          HIZLI
+    L-CORPUS2-01032  кӏэлэ           genc
+    L-CORPUS2-01499  кӏэлэцӏыкӏухэр  ETFAL
+    L-CORPUS2-01779  кӏэкӏэу         formül
+    L-CORPUS2-02037  кӏэлэцӏыкӏу     Yemlik
+    L-CORPUS2-02154  кӏэкӏ           DÖNEMEÇ
+    L-CORPUS2-02824  кӏэщӏкӏэ        HIZLI
+    L-CORPUS2-03351  кӏэрахъуэ       Tabanca, revolver
+    L-CORPUS2-05283  кӏэнкӏэ         yumurta
+    L-CORPUS2-05874  кӏэтӏий         Bağırsak
+    L-CORPUS2-06418  кӏэй            ayak tabanı
+    L-CORPUS2-06482  кӏэлэеджакӏу    ogrenci
+    L-CORPUS2-07005  кӏэн            Aşık
+    L-CORPUS2-07494  кӏэзэзын        TIRILDEMEK
+    L-CORPUS2-08691  кӏэракӏ         KÂŞANE
+    L-CORPUS2-09496  кӏэкӏы          sikilmiş
+    L-CORPUS2-09529  кӏэгъэкъон      tezgah
+    L-CORPUS2-09944  кӏэщӏэкӏын      AÇIKTAN
+
+  WF-SHA (17 lexeme)  root=[]
+    L-CORPUS-00595  шэн             Sürmek, gezdirmek
+    L-CORPUS-00926  шэджагъуэ       ÖĞLEN
+    L-CORPUS-00990  шэрхъ           Tekerlek
+    L-CORPUS-01672  шэсы            ŞAHİT
+    L-CORPUS-01976  шэрыуэ          NİŞANCI
+    L-CORPUS-02182  шэчыншэу        İLLE
+    L-CORPUS-02216  шэд             bataklık
+    L-CORPUS-02817  шэдылъэ         SIĞLIK
+    L-CORPUS-02969  шэчыгъуей       ACUZE
+    L-CORPUS-03414  шэмэдж          Tırpan
+    L-CORPUS-03654  шэны            IRA
+    L-CORPUS-03944  шэчыныгъэ       patience
+    L-CORPUS-03975  шэйтан          ŞEYTAN
+    L-CORPUS-04436  шэс             ŞAHİT
+    L-CORPUS-04632  шэфтал          badem
+    L-CORPUS-04778  шэщ             Ahır, tavla
+    L-CORPUS2-01030  шэкӏ            bez
+
+  WF-FA (17 lexeme)  root=[]
+    L-CORPUS-01708  фэбжь           yara
+    L-CORPUS-01929  фэягъэр         KASTOLUNMAK
+    L-CORPUS-02064  фэтэр           ÂDİL
+    L-CORPUS-02067  фэншэ           OVA
+    L-CORPUS-02844  фэндырэ         FIÇI
+    L-CORPUS-03612  фэусын          ADLAMAK
+    L-CORPUS-03959  фэсакъ          DIKKAT
+    L-CORPUS-03961  фэбэнэн         mücadele etmek
+    L-CORPUS-04065  фэмыхъоу        ANİ-DEN
+    L-CORPUS-04074  фэсакъын        dikkat etmek, sakınmak
+    L-CORPUS-04203  фэтыджэн        GAZ YAĞI
+    L-CORPUS-04214  фэнд            Tulum
+    L-CORPUS-04380  фэчэфэу         MAALMEMNUNIYE
+    L-CORPUS-04495  фэпэн           Giymek
+    L-CORPUS-04927  фэмыф           BECERİKSİZ
+    L-CORPUS-04995  фэкъулай        OLÇUM
+    L-CORPUS2-09588  фэузэнкӏын      YÖNELMEK
+
+  WF-ZAU (16 lexeme)  root=[]
+    L-CORPUS-00383  заулэ           BIRAZ
+    L-CORPUS-01126  зауэр           DÖVÜŞEN
+    L-CORPUS-01485  заулэрэ         birkaç kez, bir süre
+    L-CORPUS-01698  хуэгъэзауэ      commemorate
+    L-CORPUS-01928  заул            birkaç
+    L-CORPUS-02169  хэкъузауэ       zorluk, sikinti
+    L-CORPUS-02706  зау             SAVAŞ
+    L-CORPUS-04677  зауэшхуэ        SAVAŞMAK
+    L-CORPUS2-00610  къыщыщӏэдзауэ   itibaren
+    L-CORPUS2-00813  зауэлӏ          asker
+    L-CORPUS2-01646  хэкӏыпӏэ        Çıkış
+    L-CORPUS2-03298  хэкӏын          GELMEK
+    L-CORPUS2-05495  хэкӏэн          dökmek
+    L-CORPUS2-06798  хэкӏодэн        ÖLMEK
+    L-CORPUS2-07387  хэкӏы           ÇÖP
+    L-CORPUS2-09378  хэкӏыгъ         KIRGIN
+
+  WF-KO (12 lexeme)  root=['R-KO']
+    L-CORPUS-00148  къо             bristle
+    L-CORPUS-01218  къодый          SADECE
+    L-CORPUS-01303  къохъу          Yaban domuzu
+    L-CORPUS-01774  къос            kar
+    L-CORPUS-02030  къогъу          Köşe
+    L-CORPUS-02032  къом            çok, bol, epey
+    L-CORPUS-02235  къоу            boşalmak
+    L-CORPUS-02621  къощ            DOMUZLUK
+    L-CORPUS-02899  къопс           KULPLU
+    L-CORPUS-03330  къолэн          AÇIKLI
+    L-CORPUS2-01021  къокӏуэ         hey buraya gel
+    L-CORPUS2-06891  къокӏыпӏэ       ACEMKÜRDI
+
+  WF-QA (10 lexeme)  root=[]
+    L-CORPUS-00374  къабзэу         BENZER
+    L-CORPUS-00954  темыр           Kuzey Batı
+    L-CORPUS-01405  къамыл          Çerkes flütü
+    L-CORPUS-01710  къаруушхуэ      GÜÇLÜ
+    L-CORPUS-01805  къарэ           Yağız at
+    L-CORPUS-02944  къан            LALA
+    L-CORPUS-03742  темыхуэу        isabet etmeden
+    L-CORPUS-04044  къамыщ          Kamçı
+    L-CORPUS-04586  электрокъару    electricity
+    L-CORPUS-04739  къатибл         kainat
+
+  WF-IKI (10 lexeme)  root=['R-IKI']
+    L-CORPUS2-00460  икӏэрыкӏэу      anew
+    L-CORPUS2-00585  икӏэм-икӏэжым   eventually
+    L-CORPUS2-00912  икӏын           gitmek
+    L-CORPUS2-01118  икӏэм           sonra
+    L-CORPUS2-02449  икӏэ            Son, bitim
+    L-CORPUS2-04267  икӏ             BEZIRBENÇ
+    L-CORPUS2-04712  икӏыгъ          ÇIKIK
+    L-CORPUS2-05012  икӏыхьагъэ      MIL
+    L-CORPUS2-05817  икӏауэ          hariç
+    L-CORPUS2-08004  икӏыгъэ         BOĞUK
+
+  WF-SYD (9 lexeme)  root=['R-SYD']
+    L-CORPUS-00008  сыда            Niye, neden, niçin?
+    L-CORPUS-00018  сыд             Ne?
+    L-CORPUS-00163  сыдэущтэу       NASIL
+    L-CORPUS-00241  сыдэу           nasıl, ne kadar
+    L-CORPUS-00436  сыдигъуи        her zaman
+    L-CORPUS-00621  сыдрэ           HER ŞEY
+    L-CORPUS-01591  сыдми           NE İSE
+    L-CORPUS-01838  сыдигъо         NE ZAMAN
+    L-CORPUS-02604  сыдж            İbik
+
+  WF-DZHY (9 lexeme)  root=['R-DZHY']
+    L-CORPUS-00031  джыри           Son
+    L-CORPUS-00307  джырэ           ÇAĞDIŞI
+    L-CORPUS-00698  джыдэдэм        HEMEN
+    L-CORPUS-01344  джырэблагъэ     BU YAKINDA
+    L-CORPUS-02073  джыдэ           balta
+    L-CORPUS-03030  джыныгъэ        EĞITSEL
+    L-CORPUS-04779  джынасу         Cıva
+    L-CORPUS2-05679  джынапцӏэ       şeytan
+    L-CORPUS2-09537  джырэкӏэ        BUGÜNLÜK
+
+  WF-ANA (9 lexeme)  root=[]
+    L-CORPUS-00568  уанэ            Eyer
+    L-CORPUS-00612  банэ            DİKEN 1
+    L-CORPUS-01716  бэлацэ          TÜYLÜ
+    L-CORPUS-01741  бэлахь          FET
+    L-CORPUS-02331  чэщанэ          kule
+    L-CORPUS-03158  щанэ            Üçte bir
+    L-CORPUS-03969  анэгу           Anne kalbi, şefkati
+    L-CORPUS-04004  панэ            Kıymık
+    L-CORPUS-04532  банк            kavanoz
+
+  WF-ARY (8 lexeme)  root=['R-ARY']
+    L-CORPUS-00006  ары             Evet, öyledir
+    L-CORPUS-00074  арыти           ÖYLEKI
+    L-CORPUS-01262  арыгъэ          evet öyleydi
+    L-CORPUS-02023  арымэ           EĞER
+    L-CORPUS-02314  арыххэу         PALANKA
+    L-CORPUS-02529  арыми           ISE DE
+    L-CORPUS-04638  арыкъ           hilly terrain
+    L-CORPUS-04785  арыххэти        PALANKA
+
+  WF-DED (8 lexeme)  root=[]
+    L-CORPUS-00034  дыдэ            HIZLI
+    L-CORPUS-00050  дыдэу           HIZLI
+    L-CORPUS-00089  дэд             BAMBAŞKA
+    L-CORPUS-00191  дэдэ            HAYRAN
+    L-CORPUS-03009  дэдзын          eklemek
+    L-CORPUS-03766  дыд             Biz
+    L-CORPUS-04450  дыджы           Acı
+    L-CORPUS-04812  дыджу           BAHARATLI
+
+  WF-PSHA (8 lexeme)  root=[]
+    L-CORPUS-00382  пщэдджыжьым     sabah
+    L-CORPUS-00794  нобэрей         Vermek
+    L-CORPUS-00946  пщэрылъ         GÖREV
+    L-CORPUS-01680  пщэр            ŞIŞMAN
+    L-CORPUS-01752  пщэры           Kalın
+    L-CORPUS-02830  тепщэч          ÇANAK
+    L-CORPUS-03535  дауэгъу         DAVACI
+    L-CORPUS-04725  пщэдейрей       YARINKI
+
+  WF-WNA (8 lexeme)  root=[]
+    L-CORPUS-00566  гъунэ           TAHDIT
+    L-CORPUS-00674  гъэунэхуныгъэ   experience
+    L-CORPUS-02375  гъэунэфын       DENEMEK, NİŞANLAMAK
+    L-CORPUS-02694  дунай           Tuna
+    L-CORPUS-03372  унэшхо          büyük ev, konak
+    L-CORPUS-03646  икъунэу         YETERINCE
+    L-CORPUS-04542  хэунэхъуэн      BOZULMAK
+    L-CORPUS-04789  зэпэгъунэгъу    YAKLAŞMA
+
+  WF-GHWALH (8 lexeme)  root=[]
+    L-CORPUS-00615  гъур            Kuru, kurumuş
+    L-CORPUS-00874  гъум            Kalın
+    L-CORPUS-01725  гъун            KURUMAK
+    L-CORPUS-01936  гъугъэ          ARMUT
+    L-CORPUS-02213  гъуа            dried up
+    L-CORPUS-03660  гъумы           GEBE
+    L-CORPUS-04053  гъуан           DELIK
+    L-CORPUS-04744  гъуэжьыфэ       SARIMSI
+
+  WF-PSA (7 lexeme)  root=[]
+    L-CORPUS-00092  зыгорэ          Buzdolabı, buzluk
+    L-CORPUS-00334  псалъэмакъ      KONUŞMA
+    L-CORPUS-02357  опсэу           SAĞOL
+    L-CORPUS-02444  псалъэмакъыншэу SESSİZ
+    L-CORPUS-02557  псалъэжь        ATASÖZÜ
+    L-CORPUS-03036  шыпсэ           HİKAYE
+    L-CORPUS-04648  псалъэмакъыншэ  gentle
+
+  WF-KUU (7 lexeme)  root=[]
+    L-CORPUS-00441  куууэ           Derin
+    L-CORPUS-00480  куу             Derin
+    L-CORPUS-01139  куоу            DERINLEŞMEK
+    L-CORPUS-03648  куо-хьау        büyük; buyuk
+    L-CORPUS-04063  куон            BAĞIRMAK
+    L-CORPUS-04356  мыкуу           SIĞ
+    L-CORPUS2-07419  икуупӏэ         deep
+
+  WF-ARA (6 lexeme)  root=['R-ARA']
+    L-CORPUS-00044  аращ            ODUR
+    L-CORPUS-00049  арати           ODUR
+    L-CORPUS-00068  аращи           ODUR
+    L-CORPUS-00213  ара             ACABA
+    L-CORPUS-00232  арат            ODUR
+    L-CORPUS-00432  аракъым         DEĞİL o ~, öyle ~
+
+  WF-TET (6 lexeme)  root=[]
+    L-CORPUS-00150  тет             kocanin babasi
+    L-CORPUS-00243  тетыгъо         HEMHAL
+    L-CORPUS-02736  тетрадь         Defter
+    L-CORPUS-03647  тетэкъон        FIŞKI
+    L-CORPUS-04478  тетхъын         Koparmak
+    L-CORPUS2-08487  тетӏысхьэн      oturmak
+
+  WF-SER (6 lexeme)  root=['R-SER']
+    L-CORPUS-00312  сэры            BEN
+    L-CORPUS-00372  сэращ           BENİM
+    L-CORPUS-00470  сэр             BENCILEYIN
+    L-CORPUS-02417  сэр-сэру        bizzat ben, tek başıma
+    L-CORPUS-02946  сэрей           KÖŞK
+    L-CORPUS-04962  сэрымэ          Nane
+
+  WF-BZA (6 lexeme)  root=[]
+    L-CORPUS-00425  бзэджагъэ       naughtiness
+    L-CORPUS-01214  адырэ           ARABULUCU
+    L-CORPUS-01332  гъэкъэбзэн      TEMİZLEMEK
+    L-CORPUS-02640  убзэ            senin dilin
+    L-CORPUS-03725  гъыбзэ          AĞITÇI
+    L-CORPUS-04546  ибзэн           DÖŞEMEK
+
+  WF-DZA (6 lexeme)  root=[]
+    L-CORPUS-01285  идзэн           koymak
+    L-CORPUS-02910  хэдзын          OYLAMAK
+    L-CORPUS-03153  хидзэн          SINIFLI
+    L-CORPUS-03604  идзын           vurmak, çalmak
+    L-CORPUS-03807  пыджэн          BOYNUZLAMAK
+    L-CORPUS-04191  пыдзэн          iliştirmek
+
+  WF-KIO (6 lexeme)  root=['R-KIO']
+    L-CORPUS2-00589  кӏо             orada
+    L-CORPUS2-00680  кӏон            Gitmek
+    L-CORPUS2-01535  кӏоцӏ           İç organlar
+    L-CORPUS2-02584  кӏоцӏым         içinde
+    L-CORPUS2-02653  кӏодын          KAÇMAK
+    L-CORPUS2-08705  кӏодыпӏэ        kaybolma yeri
+
+  WF-PSHCHI (6 lexeme)  root=[]
+    L-CORPUS2-00905  пщӏэшхуэ        birine özel saygı göstermek
+    L-CORPUS2-01108  пщӏэну          kim bilir, belli olmaz
+    L-CORPUS2-01206  пщӏэншэу        BAĞIMSIZ
+    L-CORPUS2-02601  пщӏэншэ         BAĞIMSIZ
+    L-CORPUS2-08406  пщӏэнтӏэпс      calismak
+    L-CORPUS2-09990  пщӏэгъуалэ      mavi
+
+  WF-KHY_2 (5 lexeme)  root=[]
+    L-CORPUS-00058  хъыбар          HABER
+    L-CORPUS-00898  хъыбархэр       storybook
+    L-CORPUS-04235  хъыбарыжь       EFSANE
+    L-CORPUS2-02726  хъыбарегъащӏэ   HABER
+    L-CORPUS2-07558  хъыбарыщӏэ      HABER
+
+  WF-BEU (5 lexeme)  root=['R-BEU']
+    L-CORPUS-00215  бэу             IÇKICI
+    L-CORPUS-01559  бэуэн           NEFES ALMAK
+    L-CORPUS-04187  бэуэгъуэ        nefes alma zamanı
+    L-CORPUS-04340  бэуэныгъэ       nefes
+    L-CORPUS2-05457  бэуапӏэ         nefes aldırmamak / nefes alma fırsatı
+
+  WF-ZEZ (5 lexeme)  root=['R-ZEZ']
+    L-CORPUS-00623  зэзэмызэ        SEYREKÇE
+    L-CORPUS-00686  зэзэгъыныгъэ    SÖZLEŞMESIZ
+    L-CORPUS-03144  зэзэгъыныгъ     pazarlık
+    L-CORPUS-03868  зэзыпх          connecting, copulative
+    L-CORPUS-04978  зэзэгъын        ateşkes
+
+  WF-PSHCHY (5 lexeme)  root=[]
+    L-CORPUS-01041  пщын            APALAMAK
+    L-CORPUS-02632  гъэпщын         ŞIŞIRMEK
+    L-CORPUS-03679  пщыгъэ          KABARIK
+    L-CORPUS-03786  пщагъэ          Kaynamak
+    L-CORPUS-04920  пщагъо          SİS
+
+  WF-ZYR (5 lexeme)  root=['R-ZYR']
+    L-CORPUS-01095  зырыз           BIRER
+    L-CORPUS-01558  зырызу          BİRER
+    L-CORPUS-01839  зырызэу         BİRER
+    L-CORPUS-04018  зырызхэр        BÁZI
+    L-CORPUS2-04122  зырикӏ          Sıfır
+
+  WF-KHES (5 lexeme)  root=['R-KHES']
+    L-CORPUS-01237  хэсэн           DİKMEK
+    L-CORPUS-01925  хэс             BERBERBALIĞI
+    L-CORPUS-02439  хэсын           PIRELENMEK
+    L-CORPUS-03215  хэсу            Pulluk, saban
+    L-CORPUS-03465  хэсэныгъэ       iniş
+
+  WF-UESHCH (4 lexeme)  root=[]
+    L-CORPUS-00193  жагъуэ          İğrenç, sevimsiz, antipatik
+    L-CORPUS-00527  захуэ           ÂDİL
+    L-CORPUS-00818  дэгъуэщ         PEKİ
+    L-CORPUS-03874  дыуэ            Sülük
+
+  WF-PYT (4 lexeme)  root=['R-PYT']
+    L-CORPUS-00231  пытэ            ZOKA
+    L-CORPUS-00284  пытэу           KISTAK
+    L-CORPUS-00870  пыт             Oturma odası
+    L-CORPUS2-03718  пытагъэ         DEBELENMEK
+
+  WF-GUSCH (4 lexeme)  root=[]
+    L-CORPUS-00248  бзаджэ          ADADIYOZ
+    L-CORPUS-00405  зэрар           kayıp
+    L-CORPUS-00605  зэрэ            FARKOLUNMAK
+    L-CORPUS-01133  зэраныгъэ       YAKALAMAK birden ~; yapışmak
+
+  WF-PKHA (4 lexeme)  root=[]
+    L-CORPUS-00851  жылагъуэ        kamu
+    L-CORPUS-01387  пхъэдз          KUR’A
+    L-CORPUS-02542  шапхъ           Ölçek
+    L-CORPUS-03057  пхъэшыкъу       KAPÇIK
+
+  WF-ZEU (4 lexeme)  root=['R-ZEU']
+    L-CORPUS-01178  зэу             ANI
+    L-CORPUS-03032  зэуэн           SAVAŞMAK
+    L-CORPUS-03545  зэуэрей         DALAŞICI
+    L-CORPUS2-03503  зэуӏу           derli toplu
+
+  WF-DAGHA (4 lexeme)  root=[]
+    L-CORPUS-01244  дагъуэ          KUSUR
+    L-CORPUS-01596  дагъо           AKSA
+    L-CORPUS-04427  дагъыстан       Daghestan
+    L-CORPUS-04476  дагон           HEZİMETE UĞRAMAK
+
+  WF-WA (4 lexeme)  root=[]
+    L-CORPUS-01756  егъэлыягъэу     panik
+    L-CORPUS-03007  еджа            CENTİLMEN
+    L-CORPUS-04472  еджэгъу         eğitim
+    L-CORPUS-04519  егъэтын         KILITLEMEK
+
+  WF-IOF (4 lexeme)  root=['R-IOF']
+    L-CORPUS2-00035  ӏоф             Havan
+    L-CORPUS2-02284  ӏофыгъо         öneri
+    L-CORPUS2-03271  ӏофыгъу         HUSUS
+    L-CORPUS2-05702  ӏофы            ESİN
+
+  WF-IIE (4 lexeme)  root=['R-IIE']
+    L-CORPUS2-00222  иӏэщ            MENFAAT
+    L-CORPUS2-00242  иӏэ             onun var, sahip
+    L-CORPUS2-00407  иӏэн            have
+    L-CORPUS2-09011  иӏэбэн          durmak, bulunmak
+
+  WF-GOR (3 lexeme)  root=['R-GOR']
+    L-CORPUS-00027  горэ            Bir, herhangi bir, falan
+    L-CORPUS-00267  гори            HIÇBIRI
+    L-CORPUS-02238  гор             indefinite someone
+
+  WF-MYR (3 lexeme)  root=['R-MYR']
+    L-CORPUS-00029  мыр             Bu, işte bu
+    L-CORPUS-00127  мырэущтэу       böylece, şöyle, bu şekilde
+    L-CORPUS-00889  мыры            BU
+
+  WF-PRONOUN- (3 lexeme)  root=[]
+    L-CORPUS-00106  адрей           BAŞKA
+    L-CORPUS-00462  адрэр           ÖBÜRKÜ
+    L-CORPUS-00611  адрейр          ÖFKE
+
+  WF-LEY (3 lexeme)  root=['R-LEY']
+    L-CORPUS-00162  лей             FAZLA
+    L-CORPUS-03251  лейзехьэ        KÖTÜLEYICI
+    L-CORPUS-04249  леймыгъэгъу     vengeful (person)- person who does not f
+
+  WF-AUZH (3 lexeme)  root=['R-AUZH']
+    L-CORPUS-00202  ауж             izinde, peşinde, arkasında
+    L-CORPUS-00582  аужыпкъэм       NİHAYET
+    L-CORPUS-00593  аужырэ          Son
+
+  WF-TYN (3 lexeme)  root=['R-TYN']
+    L-CORPUS-00210  тын             ATIYYE
+    L-CORPUS-01590  тыны            zhy gift
+    L-CORPUS-02421  тыныгъэ         lightness, easiness
+
+  WF-UAKH (3 lexeme)  root=[]
+    L-CORPUS-00240  иуан            Yuhanna / İvan (özel isim)
+    L-CORPUS-00320  уахътэ          vakit, zaman
+    L-CORPUS-04039  иуахътэ         VAKTINDE
+
+  WF-KUP (3 lexeme)  root=['R-KUP']
+    L-CORPUS-00319  куп             grup
+    L-CORPUS2-02008  купщӏэ          sense
+    L-CORPUS2-06809  купкӏ           Top güllesi
+
+  WF-ZHAN (3 lexeme)  root=['R-ZHAN']
+    L-CORPUS-00324  жан             keskin, sivri, çevik
+    L-CORPUS-00614  жанхъуэт        Jankot (özel isim)
+    L-CORPUS-02497  жаныгъэ         KIVRAKLIK
+
+  WF-BZHY (3 lexeme)  root=[]
+    L-CORPUS-00370  бжыгъэ          sayı
+    L-CORPUS-00841  бжыгъэхэр       sayılar
+    L-CORPUS-03184  бжыгъэншэу      sayısızca, hesapsızca
+
+  WF-KHEK (3 lexeme)  root=[]
+    L-CORPUS-00426  хэку            ANAYURT
+    L-CORPUS-02416  хэкухьын        devirmek, yuvarlamak
+    L-CORPUS-02615  хэкужь          HARABE
+
+  WF-SYM_1 (3 lexeme)  root=[]
+    L-CORPUS-00473  сымэ            ve diğerleri, -ler (parçacık)
+    L-CORPUS-02385  сымадж          Hasta
+    L-CORPUS-03547  сымэджэн        yüreği sızlamak
+
+  WF-DES (3 lexeme)  root=['R-DES']
+    L-CORPUS-00523  дэс             MESKÜN
+    L-CORPUS-01177  дэсыгъ          orada oturdu, içindeydi
+    L-CORPUS-02434  дэсын           bir şeyin arasında oturmak, bulunmak
+
+  WF-SHCHECH (3 lexeme)  root=[]
+    L-CORPUS-00551  щэч             GERÇEKLI
+    L-CORPUS-00985  щэчын           ACIKLANMAK
+    L-CORPUS-03687  егъэщэчын       INLETMEK
+
+  WF-KUM (3 lexeme)  root=['R-KUM']
+    L-CORPUS-00585  кум             Arabacı
+    L-CORPUS-01334  кумб            goz
+    L-CORPUS-03865  кумбыгъэ        GEMİ
+
+  WF-EUE (3 lexeme)  root=['R-WA']
+    L-CORPUS-00797  еуэ             TEŞYI
+    L-CORPUS-00831  еуэри           derken, ardından
+    L-CORPUS-01998  еуэныгъэ        shelling
+
+  WF-SHTE (3 lexeme)  root=['R-SHTE']
+    L-CORPUS-00905  штэн            ALIM
+    L-CORPUS-02929  штэ             ÇARPI
+    L-CORPUS-02940  штэныр          randevu
+
+  WF-UEN (3 lexeme)  root=['R-UEN']
+    L-CORPUS-00997  уэн             PATLAMAK
+    L-CORPUS-01488  уэндэгъу        HAMİLE
+    L-CORPUS-03744  уэнжакъ         BACA
+
+  WF-LYG (3 lexeme)  root=[]
+    L-CORPUS-01086  алый            al, kırmızı
+    L-CORPUS-02547  алыхь-алыхь     1) expresses mockery;
+2) expresses delig
+    L-CORPUS-03748  алыдж           YUNAN
+
+  WF-TEO (3 lexeme)  root=['R-TEO']
+    L-CORPUS-01213  теон            SALDIRMAK
+    L-CORPUS-03162  теорие          theory
+    L-CORPUS-03974  тео             TAKIRTI
+
+  WF-SEKH (3 lexeme)  root=['R-SEKH']
+    L-CORPUS-01283  сэху            KİREÇ
+    L-CORPUS-01703  сэхуран         ayçiçeği
+    L-CORPUS-02584  сэхусэплъ       KOZMETIK
+
+  WF-TES (3 lexeme)  root=['R-TES']
+    L-CORPUS-01304  тес             HAFAZA
+    L-CORPUS-01968  тесэн           EKMEK 2
+    L-CORPUS-02942  тесын           ATLANMAK
+
+  WF-GY (3 lexeme)  root=['R-GY']
+    L-CORPUS-01356  гъы             ağlama, hıçkırık
+    L-CORPUS-03466  гъыуэ           weeping
+    L-CORPUS-04040  гъыгъэ          ağlamak
+
+  WF-SYS (3 lexeme)  root=['R-SYS']
+    L-CORPUS-01927  сысын           oynamak
+    L-CORPUS-02402  сысейщ          BENİM
+    L-CORPUS-03481  сысей           MAYINLAMA
+
+  WF-DE (3 lexeme)  root=[]
+    L-CORPUS-01931  тэры            BIZ
+    L-CORPUS-03587  ды              Dikmek
+    L-CORPUS-04136  дыдейщ          biz
+
+  WF-LA_1 (3 lexeme)  root=[]
+    L-CORPUS-02380  плъын           KIZMAK
+    L-CORPUS-02492  гъэлъэгъуэныгъэ sergi
+    L-CORPUS-04252  къэлъэгъуэн     GÖZÜKMEK
+
+  WF-KE (3 lexeme)  root=[]
+    L-CORPUS-02401  къэралыгъуэ     ÇİN CUMHURİYETİ
+    L-CORPUS-03383  къэ             Çukur, mezar
+    L-CORPUS-04051  къэралыгъу      HÜKÜMDARLIK
+
+  WF-PKHW (3 lexeme)  root=[]
+    L-CORPUS-04443  ипхъыхьан       SAVRULMAK
+    L-CORPUS-04587  пыпхэ           Bostan korkuluğu
+    L-CORPUS-04992  пхъатэ          AŞAĞI GÖRMEK
+
+  WF-SHCHIA (3 lexeme)  root=[]
+    L-CORPUS2-01083  щӏа             DOLGU
+    L-CORPUS2-04797  щӏалэгъуалэ     genc
+    L-CORPUS2-05114  щӏалэщӏэ        genc
+
+  WF-UVY (3 lexeme)  root=[]
+    L-CORPUS2-03601  увыӏэпӏэ        stay
+    L-CORPUS2-06595  увыӏэгъуэ       dikkat
+    L-CORPUS2-08453  увыӏэн          BAYILMAK

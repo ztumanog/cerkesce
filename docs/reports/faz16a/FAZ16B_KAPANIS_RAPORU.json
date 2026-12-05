@@ -1,0 +1,32 @@
+{
+  "faz": "16B",
+  "tarih": "20261114_210216",
+  "toplam_kayit": 28438,
+  "snapshot": "storage/snapshots/lexemes_post_faz16b_20261114_210216.json",
+  "istatistikler": {
+    "pos_updated": 9936,
+    "roots_remapped": 13,
+    "roots_archived": 29,
+    "wf_recovered": 452,
+    "wf_cleared": 4292
+  },
+  "kalan_kirik_root": 0,
+  "kalan_kirik_wf": 0,
+  "kanonik_pos_dagilimi": {
+    "noun": 17697,
+    "verb": 8700,
+    "adjective": 100,
+    "participle": 1,
+    "proper_noun": 9,
+    "numeral": 38,
+    "pronoun": 49,
+    "adverb": 374,
+    "prefix": 5,
+    "conjunction": 16,
+    "postposition": 17,
+    "particle": 22,
+    "interjection": 40,
+    "phrase": 104,
+    "unknown": 1266
+  }
+}

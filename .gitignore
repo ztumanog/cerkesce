@@ -167,3 +167,29 @@ tmp/
 
 .vercel
 .env*
+
+# Local curation archives, backups & scratch artifacts
+._*
+_inceleme/
+_kabdict/
+_ocr/
+_yedek_neuzh/
+_patch_inflection.ps1
+arsiv/
+curation/
+graphify-out/
+quarantine/
+scratch/
+storage/
+/*.py
+/*.csv
+/*.ps1
+/*.txt
+/*.html
+/batch_*.json
+/ceviriler_temp.json
+/import-rapor.json
+/morph_297.json
+/pos-conflict-summary.json
+/yeni_*.json
+scripts/*.code.mjs

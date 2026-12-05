@@ -196008,7 +196008,13 @@
     "meaning": "olumsuzluk pekiştirme partikülü (hiç, asla)",
     "lexemeIds": [
       "L-LHEPQU-2"
-    ]
+    ],
+    "wordFamily": {
+      "id": "WF-LHE-2",
+      "lexemeIds": [
+        "L-LHEPQU-2"
+      ]
+    }
   },
   {
     "id": "R-MYSYR-DZHED",
@@ -196017,6 +196023,12 @@
     "meaning": "Kafkas tetrası (yaban tavuğu)",
     "lexemeIds": [
       "L-MYSYR-DZHED"
-    ]
+    ],
+    "wordFamily": {
+      "id": "WF-MYSYR-DZHED",
+      "lexemeIds": [
+        "L-MYSYR-DZHED"
+      ]
+    }
   }
 ]

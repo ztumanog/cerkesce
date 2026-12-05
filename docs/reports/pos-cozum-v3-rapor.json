@@ -1,0 +1,304 @@
+{
+  "mod": "dry-run",
+  "toplam_catisma": 4339,
+  "cozulen": 4257,
+  "belirsiz": 82,
+  "detay": {
+    "toplam_catisma": 4339,
+    "pos_kanonik": 3440,
+    "partOfSpeech_kanonik": 126,
+    "phrase_kanonik": 0,
+    "verb_kanonik": 42,
+    "noun_kanonik": 649,
+    "belirsiz": 82
+  },
+  "kural_dagilimi": {
+    "fallback-noun": 3120,
+    "pos-noun-fallback+pos2-adj-adv": 67,
+    "default-pos-canonical": 128,
+    "multi-word-form+pos-phrase": 192,
+    "no-translation-verb-signal": 487,
+    "hal-eki-noun": 24,
+    "pos-noun-fallback+morfoloji": 24,
+    "pos-noun-fallback+pos2-propn": 6,
+    "homonym-noun-whitelist": 4,
+    "noun-fallback-specific-pos2": 29,
+    "ceviride-fiil+mastar": 22,
+    "manual-review-hard": 82,
+    "weak-verb-signal-fallback-noun": 134,
+    "cekimli-fiil+ceviri": 12,
+    "en+tr-fiil": 8
+  },
+  "belirsiz_ornekler": [
+    {
+      "id": "L-IT",
+      "pos": "verb",
+      "partOfSpeech": "adp",
+      "form": "ит",
+      "en": "to be inside",
+      "tr": "içinde duruyor, bulunuyor",
+      "kural": "manual-review-hard"
+    },
+    {
+      "id": "L-SERASHCH",
+      "pos": "verb",
+      "partOfSpeech": "pron",
+      "form": "сэращ",
+      "en": "benim",
+      "tr": "beni̇m",
+      "kural": "manual-review-hard"
+    },
+    {
+      "id": "L-ZERYKHUAR",
+      "pos": "phrase",
+      "partOfSpeech": "noun",
+      "form": "зэрыхъуар",
+      "en": "unexpectedly, unwittingly",
+      "tr": "beklenmedik biçimde, farkına varmadan",
+      "kural": "manual-review-hard"
+    },
+    {
+      "id": "L-SYSHCHOGUGH",
+      "pos": "noun",
+      "partOfSpeech": "phrase",
+      "form": "сыщогугъ",
+      "en": "hopefully",
+      "tr": "umuyorum, ümit ediyorum",
+      "kural": "manual-review-hard"
+    },
+    {
+      "id": "L-TES",
+      "pos": "verb",
+      "partOfSpeech": "adj",
+      "form": "тес",
+      "en": "sitting on, located upon",
+      "tr": "üzerinde oturan, bulunan",
+      "kural": "manual-review-hard"
+    },
+    {
+      "id": "L-EPLHYT",
+      "pos": "noun",
+      "partOfSpeech": "phrase",
+      "form": "еплъыт",
+      "en": "look at you",
+      "tr": "bak hele, bir bak",
+      "kural": "manual-review-hard"
+    },
+    {
+      "id": "L-NERYLHAGHUSHCH",
+      "pos": "noun",
+      "partOfSpeech": "phrase",
+      "form": "нэрылъагъущ",
+      "en": "obviously",
+      "tr": "gözle görülürdür, açıkça ortadadır",
+      "kural": "manual-review-hard"
+    },
+    {
+      "id": "L-XETYGH",
+      "pos": "verb",
+      "partOfSpeech": "adp",
+      "form": "хэтыгъ",
+      "en": "which, who, that; which exactly, who exactly",
+      "tr": "içindeydi, gruptaydı",
+      "kural": "manual-review-hard"
+    },
+    {
+      "id": "L-PSHCH-ENU",
+      "pos": "phrase",
+      "partOfSpeech": "noun",
+      "form": "пщӀэну",
+      "en": "who knows, maybe, it is uncertain",
+      "tr": "kim bilir, belli olmaz",
+      "kural": "manual-review-hard"
+    },
+    {
+      "id": "L-KBD-00164",
+      "pos": "noun",
+      "partOfSpeech": "phrase",
+      "form": "Ӏэлъэдакъэнэ",
+      "en": "resting one's head on the back of the hand",
+      "tr": "başını elin tersine dayama",
+      "kural": "manual-review-hard"
+    },
+    {
+      "id": "L-KBD-00273",
+      "pos": "noun",
+      "partOfSpeech": "phrase",
+      "form": "алмэсты",
+      "en": "almasty, abominable snowman, yeti, big-foot",
+      "tr": "öcü",
+      "kural": "manual-review-hard"
+    },
+    {
+      "id": "L-KBD-00378",
+      "pos": "noun",
+      "partOfSpeech": "phrase",
+      "form": "бжыщхьэзэрынэ",
+      "en": "crossing spear tips",
+      "tr": "mızrak uçlarını çaprazlama",
+      "kural": "manual-review-hard"
+    },
+    {
+      "id": "L-KBD-00564",
+      "pos": "noun",
+      "partOfSpeech": "phrase",
+      "form": "гупэрыдзэ",
+      "en": "hanging down from the front",
+      "tr": "ön taraftan sarkıtma",
+      "kural": "manual-review-hard"
+    },
+    {
+      "id": "L-KBD-00645",
+      "pos": "noun",
+      "partOfSpeech": "phrase",
+      "form": "гъуджэиплъэ",
+      "en": "placed for this purpose at night onto wide flue-ch",
+      "tr": "ayna falı",
+      "kural": "manual-review-hard"
+    },
+    {
+      "id": "L-KBD-03375",
+      "pos": "noun",
+      "partOfSpeech": "phrase",
+      "form": "лъэбакъуэхъу",
+      "en": "wide step when walking; wide placement of legs whe",
+      "tr": "sansli ev",
+      "kural": "manual-review-hard"
+    },
+    {
+      "id": "L-KBD-03474",
+      "pos": "phrase",
+      "partOfSpeech": "noun",
+      "form": "макӀуэ-мэлъей",
+      "en": "look for wind in the field, and that was the last ",
+      "tr": "nasil",
+      "kural": "manual-review-hard"
+    },
+    {
+      "id": "L-KBD-03725",
+      "pos": "noun",
+      "partOfSpeech": "phrase",
+      "form": "нэхукӀэ",
+      "en": "dawn light, early morning glow",
+      "tr": "şafak aydınlığı",
+      "kural": "manual-review-hard"
+    },
+    {
+      "id": "L-KBD-04000",
+      "pos": "noun",
+      "partOfSpeech": "phrase",
+      "form": "пщыхьэщхьэхуегъэзэкӀ",
+      "en": "evening chill, twilight coolness",
+      "tr": "sansli ev",
+      "kural": "manual-review-hard"
+    },
+    {
+      "id": "L-KBD-04851",
+      "pos": "noun",
+      "partOfSpeech": "phrase",
+      "form": "хьэдрыхэегъу",
+      "en": "graveyard, cemetery",
+      "tr": "sansli ev",
+      "kural": "manual-review-hard"
+    },
+    {
+      "id": "L-KBD-04861",
+      "pos": "noun",
+      "partOfSpeech": "phrase",
+      "form": "хьэжьэражьэ",
+      "en": "rabble, noisy crowd",
+      "tr": "sansli ev",
+      "kural": "manual-review-hard"
+    },
+    {
+      "id": "L-KBD-04997",
+      "pos": "noun",
+      "partOfSpeech": "phrase",
+      "form": "чачэ",
+      "en": "spleen; irritability",
+      "tr": "dikkat, ilgi",
+      "kural": "manual-review-hard"
+    },
+    {
+      "id": "L-KBD-05394",
+      "pos": "noun",
+      "partOfSpeech": "phrase",
+      "form": "щтапӀэ",
+      "en": "place of fright, dangerous spot",
+      "tr": "dikkat, ilgi",
+      "kural": "manual-review-hard"
+    },
+    {
+      "id": "L-ZEREGUAK-UESHCH",
+      "pos": "phrase",
+      "partOfSpeech": "noun",
+      "form": "зэрегуакӀуэщ",
+      "en": "as he wants, as he wishes",
+      "tr": "nasıl",
+      "kural": "manual-review-hard"
+    },
+    {
+      "id": "L-AUTO-00130",
+      "pos": "verb",
+      "partOfSpeech": "adv",
+      "form": "гуфӀэж",
+      "en": "rejoice",
+      "tr": "sevinerek, gülümseyerek",
+      "kural": "manual-review-hard"
+    },
+    {
+      "id": "L-AUTO-00365",
+      "pos": "noun",
+      "partOfSpeech": "phrase",
+      "form": "Ӏупэху",
+      "en": "white-lipped; quick-witted",
+      "tr": "ak dudaklı; hazırcevap",
+      "kural": "manual-review-hard"
+    },
+    {
+      "id": "L-AUTO-00368",
+      "pos": "noun",
+      "partOfSpeech": "phrase",
+      "form": "Ӏэ-лъэ",
+      "en": "assist someone in something business. schiaalm ie-",
+      "tr": "el-ayak, uzuvlar",
+      "kural": "manual-review-hard"
+    },
+    {
+      "id": "L-AUTO-00369",
+      "pos": "noun",
+      "partOfSpeech": "phrase",
+      "form": "ӀэбжьанэхэкӀэ",
+      "en": "the nail grew into the body",
+      "tr": "tırnak ucuyla",
+      "kural": "manual-review-hard"
+    },
+    {
+      "id": "L-AUTO-00371",
+      "pos": "noun",
+      "partOfSpeech": "phrase",
+      "form": "Ӏэвлъэв",
+      "en": "there was a thaw, it became warmer. duneir ievl'ev",
+      "tr": "kargaşa, el-ayak gürültüsü",
+      "kural": "manual-review-hard"
+    },
+    {
+      "id": "L-AUTO-00374",
+      "pos": "noun",
+      "partOfSpeech": "phrase",
+      "form": "Ӏэмблъэмб",
+      "en": "crawl on all fours",
+      "tr": "şişmiş, şişkinlik",
+      "kural": "manual-review-hard"
+    },
+    {
+      "id": "L-AUTO-00376",
+      "pos": "noun",
+      "partOfSpeech": "phrase",
+      "form": "Ӏэнауэ",
+      "en": "kubano-zelenyukukskie it was time to harvest hay i",
+      "tr": "sofra başında",
+      "kural": "manual-review-hard"
+    }
+  ]
+}

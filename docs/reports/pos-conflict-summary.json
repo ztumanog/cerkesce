@@ -1,0 +1,28 @@
+{
+  "input_file": "D:\\projeler\\Cerkesce\\public\\data\\linguistic\\lexemes.json",
+  "total_records": 40841,
+  "conflict_count": 4339,
+  "non_conflict_stats": {
+    "conflict": 4339,
+    "both-filled-same": 36170,
+    "only-one-filled-or-empty": 332
+  },
+  "verdict_distribution": {
+    "partOfSpeech-provisional": 808,
+    "ambiguous": 1140,
+    "partOfSpeech-canonical": 1735,
+    "pos-provisional": 453,
+    "pos-canonical": 203
+  },
+  "ambiguous_ratio": 0.2627,
+  "thresholds": {
+    "canonical": 0.7,
+    "ambiguous": 0.6
+  },
+  "signal_weights": {
+    "form": 0.4,
+    "en": 0.4,
+    "concept": 0.2
+  },
+  "decision": "ambiguous <= 30% -> dogrudan kanonik karar uygulanabilir"
+}

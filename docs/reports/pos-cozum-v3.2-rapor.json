@@ -1,0 +1,234 @@
+{
+  "mod": "apply",
+  "stats": {
+    "pos-korundu": 3650,
+    "pos2-kazandi": 607,
+    "manual-review-hard": 82
+  },
+  "kural_dagilimi": {
+    "fallback-noun": 3120,
+    "pos-noun-fallback+pos2-adj": 13,
+    "default-pos-canonical": 128,
+    "pos-noun-fallback+morfoloji": 113,
+    "multi-word-form+pos2-phrase": 192,
+    "weak-verb-signal-fallback-noun": 425,
+    "no-verb-signal": 232,
+    "pos-noun-fallback+pos2-propn": 1,
+    "verb-signals=2": 29,
+    "manual-review-hard": 82,
+    "pos-noun-fallback+pos2-adv": 3,
+    "verb-signals=3": 1
+  },
+  "manual_ornekler": [
+    {
+      "id": "L-IT",
+      "pos": "verb",
+      "partOfSpeech": "adp",
+      "form": "ит",
+      "en": "to be inside"
+    },
+    {
+      "id": "L-SERASHCH",
+      "pos": "verb",
+      "partOfSpeech": "pron",
+      "form": "сэращ",
+      "en": "benim"
+    },
+    {
+      "id": "L-ZERYKHUAR",
+      "pos": "phrase",
+      "partOfSpeech": "noun",
+      "form": "зэрыхъуар",
+      "en": "unexpectedly, unwittingly"
+    },
+    {
+      "id": "L-SYSHCHOGUGH",
+      "pos": "noun",
+      "partOfSpeech": "phrase",
+      "form": "сыщогугъ",
+      "en": "hopefully"
+    },
+    {
+      "id": "L-TES",
+      "pos": "verb",
+      "partOfSpeech": "adj",
+      "form": "тес",
+      "en": "sitting on, located upon"
+    },
+    {
+      "id": "L-EPLHYT",
+      "pos": "noun",
+      "partOfSpeech": "phrase",
+      "form": "еплъыт",
+      "en": "look at you"
+    },
+    {
+      "id": "L-NERYLHAGHUSHCH",
+      "pos": "noun",
+      "partOfSpeech": "phrase",
+      "form": "нэрылъагъущ",
+      "en": "obviously"
+    },
+    {
+      "id": "L-XETYGH",
+      "pos": "verb",
+      "partOfSpeech": "adp",
+      "form": "хэтыгъ",
+      "en": "which, who, that; which exactly, who exactly"
+    },
+    {
+      "id": "L-PSHCH-ENU",
+      "pos": "phrase",
+      "partOfSpeech": "noun",
+      "form": "пщӀэну",
+      "en": "who knows, maybe, it is uncertain"
+    },
+    {
+      "id": "L-KBD-00164",
+      "pos": "noun",
+      "partOfSpeech": "phrase",
+      "form": "Ӏэлъэдакъэнэ",
+      "en": "resting one's head on the back of the hand"
+    },
+    {
+      "id": "L-KBD-00273",
+      "pos": "noun",
+      "partOfSpeech": "phrase",
+      "form": "алмэсты",
+      "en": "almasty, abominable snowman, yeti, big-foot"
+    },
+    {
+      "id": "L-KBD-00378",
+      "pos": "noun",
+      "partOfSpeech": "phrase",
+      "form": "бжыщхьэзэрынэ",
+      "en": "crossing spear tips"
+    },
+    {
+      "id": "L-KBD-00564",
+      "pos": "noun",
+      "partOfSpeech": "phrase",
+      "form": "гупэрыдзэ",
+      "en": "hanging down from the front"
+    },
+    {
+      "id": "L-KBD-00645",
+      "pos": "noun",
+      "partOfSpeech": "phrase",
+      "form": "гъуджэиплъэ",
+      "en": "placed for this purpose at night onto wide flue-ch"
+    },
+    {
+      "id": "L-KBD-03375",
+      "pos": "noun",
+      "partOfSpeech": "phrase",
+      "form": "лъэбакъуэхъу",
+      "en": "wide step when walking; wide placement of legs whe"
+    },
+    {
+      "id": "L-KBD-03474",
+      "pos": "phrase",
+      "partOfSpeech": "noun",
+      "form": "макӀуэ-мэлъей",
+      "en": "look for wind in the field, and that was the last "
+    },
+    {
+      "id": "L-KBD-03725",
+      "pos": "noun",
+      "partOfSpeech": "phrase",
+      "form": "нэхукӀэ",
+      "en": "dawn light, early morning glow"
+    },
+    {
+      "id": "L-KBD-04000",
+      "pos": "noun",
+      "partOfSpeech": "phrase",
+      "form": "пщыхьэщхьэхуегъэзэкӀ",
+      "en": "evening chill, twilight coolness"
+    },
+    {
+      "id": "L-KBD-04851",
+      "pos": "noun",
+      "partOfSpeech": "phrase",
+      "form": "хьэдрыхэегъу",
+      "en": "graveyard, cemetery"
+    },
+    {
+      "id": "L-KBD-04861",
+      "pos": "noun",
+      "partOfSpeech": "phrase",
+      "form": "хьэжьэражьэ",
+      "en": "rabble, noisy crowd"
+    },
+    {
+      "id": "L-KBD-04997",
+      "pos": "noun",
+      "partOfSpeech": "phrase",
+      "form": "чачэ",
+      "en": "spleen; irritability"
+    },
+    {
+      "id": "L-KBD-05394",
+      "pos": "noun",
+      "partOfSpeech": "phrase",
+      "form": "щтапӀэ",
+      "en": "place of fright, dangerous spot"
+    },
+    {
+      "id": "L-ZEREGUAK-UESHCH",
+      "pos": "phrase",
+      "partOfSpeech": "noun",
+      "form": "зэрегуакӀуэщ",
+      "en": "as he wants, as he wishes"
+    },
+    {
+      "id": "L-AUTO-00130",
+      "pos": "verb",
+      "partOfSpeech": "adv",
+      "form": "гуфӀэж",
+      "en": "rejoice"
+    },
+    {
+      "id": "L-AUTO-00365",
+      "pos": "noun",
+      "partOfSpeech": "phrase",
+      "form": "Ӏупэху",
+      "en": "white-lipped; quick-witted"
+    },
+    {
+      "id": "L-AUTO-00368",
+      "pos": "noun",
+      "partOfSpeech": "phrase",
+      "form": "Ӏэ-лъэ",
+      "en": "assist someone in something business. schiaalm ie-"
+    },
+    {
+      "id": "L-AUTO-00369",
+      "pos": "noun",
+      "partOfSpeech": "phrase",
+      "form": "ӀэбжьанэхэкӀэ",
+      "en": "the nail grew into the body"
+    },
+    {
+      "id": "L-AUTO-00371",
+      "pos": "noun",
+      "partOfSpeech": "phrase",
+      "form": "Ӏэвлъэв",
+      "en": "there was a thaw, it became warmer. duneir ievl'ev"
+    },
+    {
+      "id": "L-AUTO-00374",
+      "pos": "noun",
+      "partOfSpeech": "phrase",
+      "form": "Ӏэмблъэмб",
+      "en": "crawl on all fours"
+    },
+    {
+      "id": "L-AUTO-00376",
+      "pos": "noun",
+      "partOfSpeech": "phrase",
+      "form": "Ӏэнауэ",
+      "en": "kubano-zelenyukukskie it was time to harvest hay i"
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+==============================================================================
+TOPLU POS ANALIZI
+==============================================================================
+Toplam: 1506
+
+Tahmin dagilimi:
+  NOUN_VEYA_DIGER: 1437
+  PRONOUN: 27
+  ADVERB: 20
+  POSTPOSITION: 9
+  PROPER_NAME: 8
+  CONJUNCTION: 5
+
+
+Degisim gereken:
+
+  noun -> PRONOUN: 22
+    L-CORPUS-00267 гори = HIÇBIRI
+    L-CORPUS-00372 сэращ = BENİM
+    L-CORPUS-00470 сэр = BENCILEYIN
+
+  noun -> ADVERB: 17
+    L-CORPUS-00241 сыдэу = nasıl, ne kadar
+    L-CORPUS-00383 заулэ = BIRAZ
+    L-CORPUS-00698 джыдэдэм = HEMEN
+
+  noun -> POSTPOSITION: 8
+    L-CORPUS-00119 ит = içinde duruyor, bulunuyor
+    L-CORPUS-00497 ис = içinde
+    L-CORPUS-00946 пщэрылъ = GÖREV
+
+  noun -> PROPER_NAME: 8
+    L-CORPUS-00365 мусэ = MUSA
+    L-CORPUS-00469 истамбыл = Istanbul
+    L-CORPUS-00583 нухь = NUH
+
+  noun -> CONJUNCTION: 3
+    L-CORPUS-00499 арэу = EĞER
+    L-CORPUS-02023 арымэ = EĞER
+    L-CORPUS-02529 арыми = ISE DE
+
+  pronoun -> ADVERB: 2
+    L-CORPUS-00005 тэ = Nerede / Nereye?
+    L-CORPUS-00008 сыда = Niye, neden, niçin?
+
+  verb -> PRONOUN: 2
+    L-CORPUS-04298 зышыхьын = kendini sarmak
+    L-CORPUS-04367 зылэн = kendine sürmek
+
+  particle -> CONJUNCTION: 1
+    L-CORPUS-00473 сымэ = ve diğerleri, -ler (parçacık)
+
+  adverb -> PRONOUN: 1
+    L-CORPUS-02417 сэр-сэру = bizzat ben, tek başıma
+
+  verb -> POSTPOSITION: 1
+    L-CORPUS-04707 дэзэгъэн = içinde

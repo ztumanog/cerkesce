@@ -1,0 +1,464 @@
+==============================================================================
+BRIDGE-YOK ANALIZ
+==============================================================================
+Toplam CORPUS concept'siz: 1586
+BRIDGE-YOK (wf dolu):     1267
+wordFamilyId BOS:          319
+Ailede concept VAR:        109
+Ailede concept YOK:        1158
+
+AILE DAGILIMI (top 50):
+  WF-SHY                       126  L-CORPUS-00019  хуейщ  LAZIM
+  WF-LHA                       109  L-CORPUS-00238  хьыкум  ADALET
+  WF-IN                         95  L-CORPUS-00076  дин  din, inanç
+  WF-SHHA                       92  L-CORPUS-00098  пащхьэ  ön, huzur
+  WF-GE                         80  L-CORPUS-00539  гъэр  TUTSAK
+  WF-ZHA                        58  L-CORPUS-00310  жыжьэ  hiç de, asla, uzaktan da
+  WF-KIE                        19  L-CORPUS2-00311  кӏэ  alın
+  WF-SHA                        17  L-CORPUS-00595  шэн  Sürmek, gezdirmek
+  WF-FA                         17  L-CORPUS-01708  фэбжь  yara
+  WF-ZAU                        16  L-CORPUS-00383  заулэ  BIRAZ
+  WF-KO                         12  L-CORPUS-00148  къо  bristle
+  WF-QA                         10  L-CORPUS-00374  къабзэу  BENZER
+  WF-IKI                        10  L-CORPUS2-00460  икӏэрыкӏэу  anew
+  WF-SYD                         9  L-CORPUS-00008  сыда  Niye, neden, niçin?
+  WF-DZHY                        9  L-CORPUS-00031  джыри  Son
+  WF-ANA                         9  L-CORPUS-00568  уанэ  Eyer
+  WF-ARY                         8  L-CORPUS-00006  ары  Evet, öyledir
+  WF-DED                         8  L-CORPUS-00034  дыдэ  HIZLI
+  WF-PSHA                        8  L-CORPUS-00382  пщэдджыжьым  sabah
+  WF-WNA                         8  L-CORPUS-00566  гъунэ  TAHDIT
+  WF-GHWALH                      8  L-CORPUS-00615  гъур  Kuru, kurumuş
+  WF-PSA                         7  L-CORPUS-00092  зыгорэ  Buzdolabı, buzluk
+  WF-KUU                         7  L-CORPUS-00441  куууэ  Derin
+  WF-ARA                         6  L-CORPUS-00044  аращ  ODUR
+  WF-TET                         6  L-CORPUS-00150  тет  kocanin babasi
+  WF-SER                         6  L-CORPUS-00312  сэры  BEN
+  WF-BZA                         6  L-CORPUS-00425  бзэджагъэ  naughtiness
+  WF-DZA                         6  L-CORPUS-01285  идзэн  koymak
+  WF-KIO                         6  L-CORPUS2-00589  кӏо  orada
+  WF-PSHCHI                      6  L-CORPUS2-00905  пщӏэшхуэ  birine özel saygı göstermek
+  WF-FE                          5  L-CORPUS-00021  мары  işte, burada, işte bu
+  WF-KHY_2                       5  L-CORPUS-00058  хъыбар  HABER
+  WF-BEU                         5  L-CORPUS-00215  бэу  IÇKICI
+  WF-ZEZ                         5  L-CORPUS-00623  зэзэмызэ  SEYREKÇE
+  WF-PSHCHY                      5  L-CORPUS-01041  пщын  APALAMAK
+  WF-ZYR                         5  L-CORPUS-01095  зырыз  BIRER
+  WF-KHES                        5  L-CORPUS-01237  хэсэн  DİKMEK
+  WF-UESHCH                      4  L-CORPUS-00193  жагъуэ  İğrenç, sevimsiz, antipatik
+  WF-PYT                         4  L-CORPUS-00231  пытэ  ZOKA
+  WF-GUSCH                       4  L-CORPUS-00248  бзаджэ  ADADIYOZ
+  WF-PKHA                        4  L-CORPUS-00851  жылагъуэ  kamu
+  WF-ZEU                         4  L-CORPUS-01178  зэу  ANI
+  WF-DAGHA                       4  L-CORPUS-01244  дагъуэ  KUSUR
+  WF-WA                          4  L-CORPUS-01756  егъэлыягъэу  panik
+  WF-IOF                         4  L-CORPUS2-00035  ӏоф  Havan
+  WF-IIE                         4  L-CORPUS2-00222  иӏэщ  MENFAAT
+  WF-GOR                         3  L-CORPUS-00027  горэ  Bir, herhangi bir, falan
+  WF-MYR                         3  L-CORPUS-00029  мыр  Bu, işte bu
+  WF-PRONOUN-                    3  L-CORPUS-00106  адрей  BAŞKA
+  WF-LEY                         3  L-CORPUS-00162  лей  FAZLA
+
+AILEDE CONCEPT YOK (ilk 200):
+  L-CORPUS-00000  ащ  wf=WF-ASHCH  O / Ona / Onun (Ergatif)
+  L-CORPUS-00001  ау  wf=WF-AU  Ama, fakat, lakin
+  L-CORPUS-00003  пае  wf=WF-PAE  İçin
+  L-CORPUS-00005  тэ  wf=WF-TE  Nerede / Nereye?
+  L-CORPUS-00006  ары  wf=WF-ARY  Evet, öyledir
+  L-CORPUS-00008  сыда  wf=WF-SYD  Niye, neden, niçin?
+  L-CORPUS-00010  ежь  wf=WF-EZH  Nakarat / Vokal eşlik
+  L-CORPUS-00018  сыд  wf=WF-SYD  Ne?
+  L-CORPUS-00019  хуейщ  wf=WF-SHY  LAZIM
+  L-CORPUS-00027  горэ  wf=WF-GOR  Bir, herhangi bir, falan
+  L-CORPUS-00029  мыр  wf=WF-MYR  Bu, işte bu
+  L-CORPUS-00031  джыри  wf=WF-DZHY  Son
+  L-CORPUS-00032  том  wf=WF-TOM  CİLT
+  L-CORPUS-00034  дыдэ  wf=WF-DED  HIZLI
+  L-CORPUS-00040  мыщ  wf=WF-MYSHCH  BUNCA
+  L-CORPUS-00044  аращ  wf=WF-ARA  ODUR
+  L-CORPUS-00049  арати  wf=WF-ARA  ODUR
+  L-CORPUS-00050  дыдэу  wf=WF-DED  HIZLI
+  L-CORPUS-00058  хъыбар  wf=WF-KHY_2  HABER
+  L-CORPUS-00068  аращи  wf=WF-ARA  ODUR
+  L-CORPUS-00074  арыти  wf=WF-ARY  ÖYLEKI
+  L-CORPUS-00076  дин  wf=WF-IN  din, inanç
+  L-CORPUS-00081  хуей  wf=WF-SHY  gerekli, lazım, istekli
+  L-CORPUS-00082  шыр  wf=WF-SHY  TIRIS
+  L-CORPUS-00089  дэд  wf=WF-DED  BAMBAŞKA
+  L-CORPUS-00091  къин  wf=WF-IN  CEFALI
+  L-CORPUS-00092  зыгорэ  wf=WF-PSA  Buzdolabı, buzluk
+  L-CORPUS-00093  мис  wf=WF-MIS  İŞTE
+  L-CORPUS-00094  бэ  wf=WF-BE  Oğul
+  L-CORPUS-00103  адрэ  wf=WF-RE  ÖTEKİ
+  L-CORPUS-00104  хъу  wf=WF-KHU  CINSEL
+  L-CORPUS-00114  хэта  wf=WF-KHET  CEFAKEŞ
+  L-CORPUS-00119  ит  wf=WF-IT  içinde duruyor, bulunuyor
+  L-CORPUS-00122  хуейуэ  wf=WF-SHY  conscious
+  L-CORPUS-00127  мырэущтэу  wf=WF-MYR  böylece, şöyle, bu şekilde
+  L-CORPUS-00133  ужь  wf=WF-UZH  art, arka, iz
+  L-CORPUS-00145  ти  wf=WF-TI  our
+  L-CORPUS-00146  теухуа  wf=WF-TEU  AİT
+  L-CORPUS-00148  къо  wf=WF-KO  bristle
+  L-CORPUS-00150  тет  wf=WF-TET  kocanin babasi
+  L-CORPUS-00162  лей  wf=WF-LEY  FAZLA
+  L-CORPUS-00163  сыдэущтэу  wf=WF-SYD  NASIL
+  L-CORPUS-00172  хьау  wf=WF-SHY  HAYIR
+  L-CORPUS-00191  дэдэ  wf=WF-DED  HAYRAN
+  L-CORPUS-00193  жагъуэ  wf=WF-UESHCH  İğrenç, sevimsiz, antipatik
+  L-CORPUS-00202  ауж  wf=WF-AUZH  izinde, peşinde, arkasında
+  L-CORPUS-00207  мо  wf=WF-MO  HERHANGİ
+  L-CORPUS-00210  тын  wf=WF-TYN  ATIYYE
+  L-CORPUS-00211  хьалыгъу  wf=WF-SHY  ekmek
+  L-CORPUS-00213  ара  wf=WF-ARA  ACABA
+  L-CORPUS-00215  бэу  wf=WF-BEU  IÇKICI
+  L-CORPUS-00231  пытэ  wf=WF-PYT  ZOKA
+  L-CORPUS-00232  арат  wf=WF-ARA  ODUR
+  L-CORPUS-00234  бын  wf=WF-BYN  evlat, nesil
+  L-CORPUS-00235  шу  wf=WF-SHY  atlı, süvari
+  L-CORPUS-00238  хьыкум  wf=WF-LHA  ADALET
+  L-CORPUS-00240  иуан  wf=WF-UAKH  Yuhanna / İvan (özel isim)
+  L-CORPUS-00241  сыдэу  wf=WF-SYD  nasıl, ne kadar
+  L-CORPUS-00243  тетыгъо  wf=WF-TET  HEMHAL
+  L-CORPUS-00244  хуейр  wf=WF-SHY  GEREKEN
+  L-CORPUS-00248  бзаджэ  wf=WF-GUSCH  ADADIYOZ
+  L-CORPUS-00250  жин  wf=WF-IN  ruh
+  L-CORPUS-00253  хэлъ  wf=WF-LHA  HUY
+  L-CORPUS-00254  ты  wf=WF-TY  Baba, ata
+  L-CORPUS-00257  жылэ  wf=WF-ZHYL  tohum
+  L-CORPUS-00258  шыхьат  wf=WF-SHY  TANIK
+  L-CORPUS-00267  гори  wf=WF-GOR  HIÇBIRI
+  L-CORPUS-00270  ари  wf=WF-ARI  DA, DE, DAHİ
+  L-CORPUS-00284  пытэу  wf=WF-PYT  KISTAK
+  L-CORPUS-00290  инэу  wf=WF-IN  DOLGUN
+  L-CORPUS-00291  сабый  wf=WF-SABIY  child
+  L-CORPUS-00293  зэгуэрым  wf=WF-ZEG  bir zamanlar
+  L-CORPUS-00296  тэрэзэу  wf=WF-SHY  alçakgönüllü
+  L-CORPUS-00307  джырэ  wf=WF-DZHY  ÇAĞDIŞI
+  L-CORPUS-00309  дух  wf=WF-DUKH  KOLONYA
+  L-CORPUS-00310  жыжьэ  wf=WF-ZHA  hiç de, asla, uzaktan da
+  L-CORPUS-00312  сэры  wf=WF-SER  BEN
+  L-CORPUS-00318  оры  wf=WF-ORY  SENBEN
+  L-CORPUS-00319  куп  wf=WF-KUP  grup
+  L-CORPUS-00320  уахътэ  wf=WF-UAKH  vakit, zaman
+  L-CORPUS-00324  жан  wf=WF-ZHAN  keskin, sivri, çevik
+  L-CORPUS-00334  псалъэмакъ  wf=WF-PSA  KONUŞMA
+  L-CORPUS-00336  пай  wf=WF-PAY  AGREGA
+  L-CORPUS-00340  сэлам  wf=WF-LHA  greeting
+  L-CORPUS-00356  зыхэт  wf=WF-SCHY  PIKAP
+  L-CORPUS-00369  аби  wf=WF-ABI  hatta, bile, -de/da
+  L-CORPUS-00370  бжыгъэ  wf=WF-BZHY  sayı
+  L-CORPUS-00372  сэращ  wf=WF-SER  BENİM
+  L-CORPUS-00374  къабзэу  wf=WF-QA  BENZER
+  L-CORPUS-00382  пщэдджыжьым  wf=WF-PSHA  sabah
+  L-CORPUS-00383  заулэ  wf=WF-ZAU  BIRAZ
+  L-CORPUS-00403  бэлыхь  wf=WF-BEL  zorluklar, cile
+  L-CORPUS-00405  зэрар  wf=WF-GUSCH  kayıp
+  L-CORPUS-00406  уц  wf=WF-UTS  Dereotu, tereotu
+  L-CORPUS-00407  тезыр  wf=WF-TEZ  CEZALI
+  L-CORPUS-00412  удын  wf=WF-DYGHA  CADILAŞMAK
+  L-CORPUS-00425  бзэджагъэ  wf=WF-BZA  naughtiness
+  L-CORPUS-00426  хэку  wf=WF-KHEK  ANAYURT
+  L-CORPUS-00432  аракъым  wf=WF-ARA  DEĞİL o ~, öyle ~
+  L-CORPUS-00436  сыдигъуи  wf=WF-SYD  her zaman
+  L-CORPUS-00441  куууэ  wf=WF-KUU  Derin
+  L-CORPUS-00455  тэрэз  wf=WF-SHY  DOSDOĞRU
+  L-CORPUS-00456  джа  wf=WF-DZHA  işte o, tam da o
+  L-CORPUS-00457  ей  wf=WF-EY  hey
+  L-CORPUS-00458  мэртазэ  wf=WF-MER  Murtaza (özel isim)
+  L-CORPUS-00464  бегъымбар  wf=WF-BEG  peygamber
+  L-CORPUS-00466  хьылъэ  wf=WF-LHA  HAMALLIK
+  L-CORPUS-00470  сэр  wf=WF-SER  BENCILEYIN
+  L-CORPUS-00473  сымэ  wf=WF-SYM_1  ve diğerleri, -ler (parçacık)
+  L-CORPUS-00476  иужьрей  wf=WF-KA  Son
+  L-CORPUS-00479  лые  wf=WF-LYE  fazlalık
+  L-CORPUS-00480  куу  wf=WF-KUU  Derin
+  L-CORPUS-00481  уэр  wf=WF-UER  GÜR
+  L-CORPUS-00484  из  wf=WF-IZ  dolu
+  L-CORPUS-00491  къеджэн  wf=WF-ZHA  okumak, çağırmak
+  L-CORPUS-00497  ис  wf=WF-IS  içinde
+  L-CORPUS-00501  чыжьэу  wf=WF-ZHA  miyop
+  L-CORPUS-00510  баш  wf=WF-BASH  DEĞNEK
+  L-CORPUS-00514  чан  wf=WF-CHAN  keskin, sivri, çevik
+  L-CORPUS-00516  къэгъэлъэгъуэн  wf=WF-LHA  GÖRÜNTÜLEMEK
+  L-CORPUS-00523  дэс  wf=WF-DES  MESKÜN
+  L-CORPUS-00527  захуэ  wf=WF-UESHCH  ÂDİL
+  L-CORPUS-00528  яку  wf=WF-YAKU  MESAFE
+  L-CORPUS-00534  ейщ  wf=WF-EYSHCH  AİT
+  L-CORPUS-00539  гъэр  wf=WF-GE  TUTSAK
+  L-CORPUS-00540  благъэ  wf=WF-BLANE  akraba
+  L-CORPUS-00550  амин  wf=WF-IN  amen!
+  L-CORPUS-00551  щэч  wf=WF-SHCHECH  GERÇEKLI
+  L-CORPUS-00552  телъ  wf=WF-LHA  YATAY
+  L-CORPUS-00557  хэлъкъым  wf=WF-LHA  SORMAK
+  L-CORPUS-00566  гъунэ  wf=WF-WNA  TAHDIT
+  L-CORPUS-00567  дэй  wf=WF-DEY  kötü
+  L-CORPUS-00568  уанэ  wf=WF-ANA  Eyer
+  L-CORPUS-00569  шынагъэ  wf=WF-SHY  Yağmurlu, rutubetli, nemli
+  L-CORPUS-00571  хьазаб  wf=WF-SHY  MUAZZEP
+  L-CORPUS-00582  аужыпкъэм  wf=WF-AUZH  NİHAYET
+  L-CORPUS-00585  кум  wf=WF-KUM  Arabacı
+  L-CORPUS-00587  телъхьэ  wf=WF-LHA  like-minded person
+  L-CORPUS-00588  гъэсэныгъэ  wf=WF-GE  bilgi, bilim
+  L-CORPUS-00593  аужырэ  wf=WF-AUZH  Son
+  L-CORPUS-00595  шэн  wf=WF-SHA  Sürmek, gezdirmek
+  L-CORPUS-00605  зэрэ  wf=WF-GUSCH  FARKOLUNMAK
+  L-CORPUS-00609  пылъ  wf=WF-LHA  İLGİLİ
+  L-CORPUS-00612  банэ  wf=WF-ANA  DİKEN 1
+  L-CORPUS-00614  жанхъуэт  wf=WF-ZHAN  Jankot (özel isim)
+  L-CORPUS-00615  гъур  wf=WF-GHWALH  Kuru, kurumuş
+  L-CORPUS-00621  сыдрэ  wf=WF-SYD  HER ŞEY
+  L-CORPUS-00623  зэзэмызэ  wf=WF-ZEZ  SEYREKÇE
+  L-CORPUS-00626  ежьэн  wf=WF-ZHA  İLTİCA, SIĞINMAK
+  L-CORPUS-00628  моу  wf=WF-MOU  BURASI
+  L-CORPUS-00629  къишын  wf=WF-SHY  AKITMAK
+  L-CORPUS-00635  сату  wf=WF-IN  iş, mesele
+  L-CORPUS-00656  хэлъхьан  wf=WF-LHA  Fide ekmek, dikmek
+  L-CORPUS-00659  ун  wf=WF-UN  yatak odası
+  L-CORPUS-00661  дэи  wf=WF-DEI  Kötü, fena
+  L-CORPUS-00662  къемызэгъ  wf=WF-ZHA  SAKINCALI
+  L-CORPUS-00674  гъэунэхуныгъэ  wf=WF-WNA  experience
+  L-CORPUS-00679  ярэби  wf=WF-IN  ey Rabbim, aman Allah'ım
+  L-CORPUS-00685  ку  wf=WF-KU  Yük/at arabası
+  L-CORPUS-00686  зэзэгъыныгъэ  wf=WF-ZEZ  SÖZLEŞMESIZ
+  L-CORPUS-00687  илъэпкъ  wf=WF-LHA  HER NE
+  L-CORPUS-00690  гъэбыдэн  wf=WF-GE  KAPAMAK
+  L-CORPUS-00694  жей  wf=WF-ZHEY  UYKU
+  L-CORPUS-00698  джыдэдэм  wf=WF-DZHY  HEMEN
+  L-CORPUS-00703  телъхьан  wf=WF-LHA  BUKAĞILAMAK
+  L-CORPUS-00708  хэха  wf=WF-KHEKH  SEÇKİN
+  L-CORPUS-00721  рим  wf=WF-RIM  Roma (özel isim)
+  L-CORPUS-00740  дей  wf=WF-DEY  BASİT
+  L-CORPUS-00742  псаоу  wf=WF-LHA  unscathed
+  L-CORPUS-00749  ущие  wf=WF-IN  NASİHAT
+  L-CORPUS-00750  сом  wf=WF-SOM  RUBLE
+  L-CORPUS-00751  курыт  wf=WF-KUR  LİSE
+  L-CORPUS-00755  еон  wf=WF-EON  Vurmak
+  L-CORPUS-00765  шылэ  wf=WF-SHY  OCAK 2
+  L-CORPUS-00766  жьэу  wf=WF-ZHA  eskiden
+  L-CORPUS-00776  гъ  wf=WF-G  Harf
+  L-CORPUS-00787  сын  wf=WF-SYN  Mezar taşı
+  L-CORPUS-00789  топ  wf=WF-TOP  top (oyun topu); yumak
+  L-CORPUS-00790  гъэшхэн  wf=WF-SHKHA  Yedirmek
+  L-CORPUS-00791  мес  wf=WF-MES  orada
+  L-CORPUS-00794  нобэрей  wf=WF-PSHA  Vermek
+  L-CORPUS-00797  еуэ  wf=WF-EUE  TEŞYI
+  L-CORPUS-00801  бай  wf=WF-BAY  ZENGİN
+  L-CORPUS-00809  фалъэ  wf=WF-LHA  Tas, bardak
+  L-CORPUS-00811  уаз  wf=WF-UAZ  HUTBE
+  L-CORPUS-00815  жеин  wf=WF-IN  Uyumak
+  L-CORPUS-00818  дэгъуэщ  wf=WF-UESHCH  PEKİ
+  L-CORPUS-00825  зэм  wf=WF-ZEM  bir zamanlar
+  L-CORPUS-00826  уей  wf=WF-UEY  FIRTINA
+  L-CORPUS-00829  гъатхэм  wf=WF-GA  YAZA ÇIKMAK
+  L-CORPUS-00831  еуэри  wf=WF-EUE  derken, ardından
+  L-CORPUS-00832  бэв  wf=WF-BEV  MÜMBİT
+  L-CORPUS-00841  бжыгъэхэр  wf=WF-BZHY  sayılar
+  L-CORPUS-00850  ба  wf=WF-BA  BUSE
+  L-CORPUS-00851  жылагъуэ  wf=WF-PKHA  kamu
+  L-CORPUS-00856  хьалэл  wf=WF-SHY  cömert
+  L-CORPUS-00861  ету  wf=WF-ETU  ÜTÜ
+  L-CORPUS-00868  хьакъулахь  wf=WF-SHY  VERGİ
+  L-CORPUS-00870  пыт  wf=WF-PYT  Oturma odası
+  L-CORPUS-00874  гъум  wf=WF-GHWALH  Kalın
+
+wordFamilyId BOS (ilk 200):
+  L-CORPUS-00137  юсыф  YUSUF
+  L-CORPUS-00140  арти  ODUR
+  L-CORPUS-00143  израил  ŞEKEL
+  L-CORPUS-00173  мысыр  kadin
+  L-CORPUS-00180  арэп  DEĞİL
+  L-CORPUS-00222  чристэн  hristiyanlık
+  L-CORPUS-00223  члисэ  kilise
+  L-CORPUS-00365  мусэ  MUSA
+  L-CORPUS-00373  исхьакъ  İshak (kişi adı)
+  L-CORPUS-00469  истамбыл  Istanbul
+  L-CORPUS-00486  иордан  jordan
+  L-CORPUS-00499  арэу  EĞER
+  L-CORPUS-00524  у  U-WU (U-WUI
+  L-CORPUS-00548  дохутыр  doktor
+  L-CORPUS-00583  нухь  NUH
+  L-CORPUS-00869  чыристан  hristiyan
+  L-CORPUS-00958  завод  BÜYÜMEK
+  L-CORPUS-01074  мурид  MÜRIT
+  L-CORPUS-01119  анкара  Ankara (şehir)
+  L-CORPUS-01135  план  plan
+  L-CORPUS-01235  париж  Paris (şehir)
+  L-CORPUS-01239  школ  inceleme
+  L-CORPUS-01263  картоф  KOLALI
+  L-CORPUS-01268  билет  BILETSIZ
+  L-CORPUS-01277  метр  METREKÜP
+  L-CORPUS-01308  кавказ  Kafkas Dağları
+  L-CORPUS-01324  н  N (
+  L-CORPUS-01340  юныс  YUNUS
+  L-CORPUS-01352  светскэ  LAIK
+  L-CORPUS-01367  генерал  TÜMGENERAL
+  L-CORPUS-01397  штат  PRENSES
+  L-CORPUS-01402  п  P (
+  L-CORPUS-01434  акацэ  AKASYA
+  L-CORPUS-01446  предмет  Ölçü olarak kullanılan kumaş parçası
+  L-CORPUS-01505  содом  Sodom (şehir)
+  L-CORPUS-01507  километр  KİLOMETRE
+  L-CORPUS-01535  тара  HANGI, HANGISI
+  L-CORPUS-01537  урам  sokak, cadde
+  L-CORPUS-01542  глагол  fiil
+  L-CORPUS-01545  талант  yetenekli
+  L-CORPUS-01570  колхоз  KOLHOZ
+  L-CORPUS-01626  мамэ  nine
+  L-CORPUS-01758  карт  FOTO
+  L-CORPUS-01777  литературэ  edebi
+  L-CORPUS-01778  урок  Kaligrafi
+  L-CORPUS-01867  т  T (
+  L-CORPUS-01882  библие  i̇ncil
+  L-CORPUS-01899  театр  sahne
+  L-CORPUS-01930  ибрахьим  İbrahim (özel isim)
+  L-CORPUS-01933  якъуб  ISRAIL
+  L-CORPUS-01981  тифлис  tbilisi
+  L-CORPUS-01997  кофе  kahve
+  L-CORPUS-02036  стол  sıra
+  L-CORPUS-02047  анзор  Anzor (özel isim)
+  L-CORPUS-02062  мытэмэм  yanlış, hatalı, eksik
+  L-CORPUS-02070  асыхьэту  PALANKA
+  L-CORPUS-02109  килограмм  ELLI
+  L-CORPUS-02110  ны  Anne, ana
+  L-CORPUS-02111  тамыгъ  ARTI IŞARETI
+  L-CORPUS-02148  асие  ASYA
+  L-CORPUS-02178  женевэ  Cenevre (şehir)
+  L-CORPUS-02184  лагъым  Patlayıcı madde
+  L-CORPUS-02206  пощт  posta
+  L-CORPUS-02263  парт  PARTİ
+  L-CORPUS-02274  бахъсэн  Baksan
+  L-CORPUS-02318  арэзыуэ  pleased
+  L-CORPUS-02335  ахьмакъ  APTALLAŞMAK
+  L-CORPUS-02342  спортсмен  SPORCU
+  L-CORPUS-02344  отэр  Sürü
+  L-CORPUS-02360  с  S (
+  L-CORPUS-02453  артист  AKRTİS
+  L-CORPUS-02458  стэчан  Bardak
+  L-CORPUS-02478  лекцэ  ders
+  L-CORPUS-02479  япон  IKEBANA
+  L-CORPUS-02487  радио  radyo
+  L-CORPUS-02514  мыстхъу  Reçine
+  L-CORPUS-02531  чырбыщ  TUĞLA
+  L-CORPUS-02543  тучан  DÜKKÂN
+  L-CORPUS-02565  монах  RAHIPLIK
+  L-CORPUS-02600  планетэ  gezegen
+  L-CORPUS-02614  тахътэ  bench
+  L-CORPUS-02641  император  kral, hükümdar
+  L-CORPUS-02686  буквэ  HARF
+  L-CORPUS-02710  реты  vermek
+  L-CORPUS-02727  жакъэ  YAMUK
+  L-CORPUS-02739  етэн  Vermek
+  L-CORPUS-02752  мыарэзыуэ  discontentedly
+  L-CORPUS-02755  трактор  TRAKTOR
+  L-CORPUS-02758  пырхъуэ  EKLENTİ
+  L-CORPUS-02773  офицер  memur
+  L-CORPUS-02778  сарыкъ  DALFES
+  L-CORPUS-02782  ержыб  Eski (bir) tüfek türü
+  L-CORPUS-02848  шакъэ  Mürekkep
+  L-CORPUS-02860  тэджын  Kalkmak
+  L-CORPUS-02865  такси  taksi
+  L-CORPUS-02879  тэджэпс  MAYALAMAK
+  L-CORPUS-02895  ливан  LÜBNAN
+  L-CORPUS-02896  такъикъ  dakika
+  L-CORPUS-02903  быяун  SAKINLEŞMEK
+  L-CORPUS-02912  илыягъэу  çift
+  L-CORPUS-02926  тамэ  Omuz
+  L-CORPUS-02964  бетэмал  UĞURSUZ
+  L-CORPUS-02971  орден  takip etmek
+  L-CORPUS-02988  химие  KIMYACI
+  L-CORPUS-03023  бомбэ  bomba
+  L-CORPUS-03033  еууей  NASIL
+  L-CORPUS-03041  прагэ  Prag (şehir)
+  L-CORPUS-03081  хахъо  AVAIT
+  L-CORPUS-03095  быты  slouching
+  L-CORPUS-03107  стын  YANMAK
+  L-CORPUS-03126  зичэзыу  AKTÜEL
+  L-CORPUS-03201  мотор  MOTORLU
+  L-CORPUS-03216  копие  EŞLEM
+  L-CORPUS-03219  ижын  AKMAK
+  L-CORPUS-03257  ихъу-ибжь  (ağrı, yanma) dinmek
+  L-CORPUS-03276  атлетикэ  athletics
+  L-CORPUS-03280  алжир  cezair
+  L-CORPUS-03282  операцэ  operasyon
+  L-CORPUS-03286  уагъэ  TIĞ dantel ~ı
+  L-CORPUS-03288  район  yan, taraf
+  L-CORPUS-03291  спирт  ALKOLLÜ
+  L-CORPUS-03297  отчет  PROTOKOL
+  L-CORPUS-03308  спорт  şampiyonluk
+  L-CORPUS-03339  диктант  dikte
+  L-CORPUS-03359  миллион  Milyon
+  L-CORPUS-03392  быбын  uçmak
+  L-CORPUS-03399  итэкъон  SAÇMAK
+  L-CORPUS-03433  ябгэу  AKURANE
+  L-CORPUS-03446  пу  Kaynayan, coşkulu
+  L-CORPUS-03468  дерт  KUSUR
+  L-CORPUS-03473  ручкэ  tükenmez kalem
+  L-CORPUS-03503  авар  AVARYA
+  L-CORPUS-03539  станц  AYAK
+  L-CORPUS-03555  бэяу  ÇALMAK 2
+  L-CORPUS-03564  станок  TORLUK
+  L-CORPUS-03566  бытырбыху  Petersburg (şehir)
+  L-CORPUS-03571  кассэ  register
+  L-CORPUS-03574  зичын  Koşmak
+  L-CORPUS-03598  бетон  BETONLAMAK
+  L-CORPUS-03643  лекцие  ders
+  L-CORPUS-03669  нефть  petrol
+  L-CORPUS-03699  системэ  SISTEMATIK
+  L-CORPUS-03726  мохэр  those
+  L-CORPUS-03751  революцэ  artistic
+  L-CORPUS-03755  пелуан  obsolete. hero
+  L-CORPUS-03758  цитатэ  alıntılamak
+  L-CORPUS-03760  ууей  SENİN
+  L-CORPUS-03765  джей  Balina
+  L-CORPUS-03767  борш  borç
+  L-CORPUS-03773  таурыхъ  EFSANE
+  L-CORPUS-03785  концерт  konser
+  L-CORPUS-03805  пажэ  evlatlık
+  L-CORPUS-03822  диплом  DIPLOMALI
+  L-CORPUS-03827  мобдеж  orada
+  L-CORPUS-03840  бэяун  DURGUNLAŞMAK
+  L-CORPUS-03872  зэса  geleneksel
+  L-CORPUS-03877  псчэ  ÖKSÜRÜK
+  L-CORPUS-03883  картэ  harita
+  L-CORPUS-03896  серчэ  sirke
+  L-CORPUS-03917  вэгъу  Uyuz
+  L-CORPUS-03919  шхий  Saman çöpü
+  L-CORPUS-03935  ижыхьын  BASMAK
+  L-CORPUS-03952  хэон  SAPLANMAK
+  L-CORPUS-03963  е-о-ой  YAZIK
+  L-CORPUS-03965  чъыгы  Ağızlık imalinde kullanılan ağaç türü
+  L-CORPUS-03973  икон  AZIZ
+  L-CORPUS-04003  мысагъэ  SUÇ
+  L-CORPUS-04043  мытэрэз  HATALI
+  L-CORPUS-04058  ецэкъэн  AĞIZLAMAK
+  L-CORPUS-04067  цако  Kör; küt
+  L-CORPUS-04075  иуцон  DEVLETLEŞMEK
+  L-CORPUS-04088  рейн  Ren (nehir)
+  L-CORPUS-04092  шофер  şoför
+  L-CORPUS-04098  экскурс  gezi
+  L-CORPUS-04122  аджар  kadin
+  L-CORPUS-04131  полк  regiment.
+  L-CORPUS-04134  лэрыгъу  NASIR
+  L-CORPUS-04153  отпуск  tatil, izin
+  L-CORPUS-04156  мыарэзы  dissatisfied
+  L-CORPUS-04165  жумарту  generously
+  L-CORPUS-04193  стэкан  cam, ayna
+  L-CORPUS-04226  куей  MAHALLE
+  L-CORPUS-04228  кандидат  AYAK
+  L-CORPUS-04232  лулэ  Flüt
+  L-CORPUS-04238  пырхъ  HORUL
+  L-CORPUS-04261  испан  ISPANYOL
+  L-CORPUS-04267  тумэ  MELEZ
+  L-CORPUS-04273  отряд  TUĞAMIRAL
+  L-CORPUS-04285  германие  mark
+  L-CORPUS-04296  соку  YELE
+  L-CORPUS-04354  спискэ  liste
+  L-CORPUS-04355  домбеякъ  IRIDYUM
+  L-CORPUS-04387  щтыгъэ  DONDURULMUŞ
+  L-CORPUS-04410  ятын  DAĞITMAK
+  L-CORPUS-04411  социалистическэ  ekonomi
+  L-CORPUS-04482  зандэ  DÜŞEY
+  L-CORPUS-04492  очыл  AVUKAT
+  L-CORPUS-04531  опыт  DENEMEK
+  L-CORPUS-04538  чертеж  DIYAGRAM
+  L-CORPUS-04551  атэлыкъ  hist. tutor at princely court.
