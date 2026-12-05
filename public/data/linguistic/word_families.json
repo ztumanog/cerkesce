@@ -1151,6 +1151,7 @@
       "ADEPELYT",
       "AGRICULTURE",
       "ANIMAL",
+      "BARREL",
       "BUILD",
       "CRAFT",
       "CULTURE",
@@ -1163,7 +1164,6 @@
       "LEAVE",
       "MANNER",
       "RELATIONSHIP",
-      "SMALL",
       "STADIUM",
       "SWORD",
       "TEN",
@@ -2068,10 +2068,10 @@
     "id": "WF-BABYSHCH",
     "conceptIds": [
       "BIRD",
+      "COOT",
       "DUCK",
       "DUCKHERDER",
-      "DUCK_QUACKS",
-      "SMALL"
+      "DUCK_QUACKS"
     ],
     "morphemeIds": [],
     "notes": "Ordek ailesi. psybabyshch (ordek) dahil.",
@@ -4084,6 +4084,7 @@
       "BOWSTRING",
       "BREATHING_SPACE",
       "BRUISE_MOUTH",
+      "CACHE",
       "CHATTER",
       "CHEW_IN_MOUTH",
       "CRAFT",
@@ -4103,7 +4104,6 @@
       "PERSUADE",
       "PUT_IN_MOUTH",
       "RUSSIAN",
-      "SMALL",
       "SPEECH",
       "TEAR_OFF",
       "TONGUE",
@@ -4893,8 +4893,10 @@
       "COTTAGE",
       "COUNTER",
       "DRUM",
+      "DWARF",
       "FOOD",
       "FORT",
+      "FRAGMENTS",
       "GROVE",
       "HUMILIATE",
       "INSIGNIFICANCE_SIZE_DIMENSIONS",
@@ -4902,6 +4904,7 @@
       "LITTLE_YOU_GUYS",
       "MINI_MINI",
       "PENKNIFE",
+      "ROOM",
       "SECOND_NAME_FOR_LADYBUG",
       "SHORT",
       "SLEEP",
@@ -8612,8 +8615,8 @@
       "PALENESS",
       "PERSON",
       "PURPLE",
+      "SIP",
       "SKIN",
-      "SMALL",
       "SPEECH",
       "STRAP",
       "STUBBLE",
@@ -9995,7 +9998,6 @@
       "SITTING_BACK_CART_WAGON",
       "SITTING_LIVING_TOP",
       "SLAM",
-      "SMALL",
       "SMALL_SADDLE",
       "SMART",
       "SMILE",
@@ -10009,6 +10011,7 @@
       "SPACE",
       "SPEECH",
       "SQUEEZE_EACH_OTHER_INTO",
+      "STAKE",
       "STAMP",
       "STATE",
       "STOMACH_APPETITE",
@@ -12165,6 +12168,7 @@
       "MAN",
       "MANNER",
       "MEASURE",
+      "MEDIUM",
       "MOMENT",
       "MOVE",
       "MOVEMENT",
@@ -12721,7 +12725,6 @@
       "SITTING_BEHIND_HORSE",
       "SKIN",
       "SLIT_SKIRT",
-      "SMALL",
       "SMALL_BEADS",
       "SOOT",
       "SPECIAL_KNIFE_CUTTING_ROUND",
@@ -12734,6 +12737,7 @@
       "STICKSEEDS",
       "STOP",
       "STRANDED",
+      "STRAP",
       "STREET",
       "STRETCH",
       "STRING_OF_RIDERS",
@@ -22009,6 +22013,7 @@
       "BODY_PART",
       "BOT",
       "BRIGHT_TOE",
+      "BUNDLE",
       "BUYUK",
       "CAB",
       "CATCH",
@@ -22044,6 +22049,7 @@
       "GLOOMY",
       "GOOD",
       "HARVEST",
+      "HAYSTACK",
       "HEAD",
       "HEDGEHOG",
       "HELL",
@@ -22104,7 +22110,6 @@
       "SEE",
       "SHOOT",
       "SHY",
-      "SMALL",
       "SNOW",
       "SPEAK",
       "STAMP",
@@ -22759,8 +22764,9 @@
       "R-NYP"
     ],
     "conceptIds": [
+      "FLAG",
       "SCHOOL",
-      "SMALL"
+      "STANDARD_BEARER"
     ],
     "morphemeIds": [],
     "notes": "Otomatik onarıldı (lexemes.json referansı)",
@@ -28268,7 +28274,6 @@
       "MYKHUYRYSE",
       "OWNER",
       "SELF",
-      "SMALL",
       "THIS_IS_NOT_THE_CASE",
       "WEAPON"
     ],
@@ -29953,6 +29958,7 @@
       "DOUBT_MOMENT",
       "DOWN",
       "EAT",
+      "EGG",
       "EMPTY",
       "ENGAGE_IN_PROSTITUTION",
       "EQUALITY",
@@ -30048,7 +30054,6 @@
       "SHOVEL",
       "SISTER_IN_LAW",
       "SKIMMED_MILK",
-      "SMALL",
       "SNIP",
       "SOME",
       "SORT",
@@ -30177,6 +30182,7 @@
       "BE_LACKING_VERB",
       "BE_PRESENT",
       "BLOW_THROUGH",
+      "BOAST",
       "BOTTOM",
       "BREAK",
       "BREAK_OFF_VERB",
@@ -30370,7 +30376,6 @@
       "SIT",
       "SITUATION",
       "SLICE_OFF",
-      "SMALL",
       "SMEAR",
       "SOLICIT",
       "SOME",
@@ -33944,7 +33949,6 @@
       "SIT",
       "SKILLFUL",
       "SLED",
-      "SMALL",
       "SMART",
       "SOME",
       "SORREL",
@@ -39647,6 +39651,7 @@
       "BATTLE",
       "BREAK",
       "COME",
+      "FEW",
       "FOR",
       "HARD",
       "LOST",
@@ -39654,7 +39659,6 @@
       "ONE",
       "PRONE_TO_WAR",
       "SAVAS",
-      "SMALL",
       "SOME",
       "TAKE",
       "TAKE_A_POSITION_STANDING_OPPOSIT"
@@ -41104,7 +41108,12 @@
       "corpusFrequency": 80
     },
     "conceptIds": [
+      "BELL",
       "DETAY",
+      "GOOSEBERRY",
+      "PEBBLE",
+      "RING",
+      "SHRILL",
       "SMALL",
       "YEAR"
     ],
@@ -41242,10 +41251,10 @@
       "SCATTER",
       "SEMSIYE",
       "SHOUT",
-      "SMALL",
       "SOME",
       "SORT",
       "SOUND",
+      "SPAN",
       "SPREAD",
       "SURFACE",
       "SWARM_MIDGES",
@@ -44325,23 +44334,18 @@
     "conceptIds": [
       "CAMERA",
       "CAREFREE",
-      "HEEL",
-      "HOOLIGANISM",
-      "WRITE"
+      "HOOLIGANISM"
     ],
     "morphemeIds": [],
     "notes": "Rusca odunc kelimeler. Latince/Fransizca kokenli. документ, доктор, журнал, материал...",
     "lexemeIds": [
       "L-KAMERE",
-      "L-SHPILKE",
-      "L-PARIK",
-      "L-SHTOPOR",
       "L-APAZHEV-G11-02",
       "L-APAZHEV-G11-20",
       "L-APAZHEV-G11-21"
     ],
     "productivity": {
-      "totalLexemes": 7,
+      "totalLexemes": 4,
       "corpusFrequency": 77
     },
     "rootForm": "loan-russian",
@@ -45723,8 +45727,8 @@
       "corpusFrequency": 13
     },
     "conceptIds": [
-      "DOUGH",
-      "SMALL"
+      "BUSH",
+      "DOUGH"
     ],
     "rootForm": "kuatse",
     "rootId": "R-QHUATS"
@@ -46406,17 +46410,21 @@
       "L-EXTRA-00015",
       "L-KBD-03491",
       "L-KLADOVE",
-      "L-VOSTOK"
+      "L-VOSTOK",
+      "L-SHPILKE",
+      "L-PARIK",
+      "L-SHTOPOR"
     ],
     "notes": "Rusca odunc: kladove, vostok.",
     "_source": "kue-temizlik",
     "productivity": {
-      "totalLexemes": 13,
+      "totalLexemes": 16,
       "corpusFrequency": 18
     },
     "conceptIds": [
       "DEGREE",
       "FOR",
+      "HEEL",
       "LAW",
       "MULTICOLOR",
       "ROOF",
@@ -53026,6 +53034,7 @@
       "EXPERIENCE",
       "FACE",
       "FEED_BEETROOT",
+      "FILINGS",
       "FISH",
       "FLY",
       "FOOL",
@@ -53087,7 +53096,6 @@
       "SHARP",
       "SILLY",
       "SLUGGISH",
-      "SMALL",
       "SNIP_OFF",
       "SOLDER_CUTTING_EDGE",
       "SOLDER_WELD",
@@ -54516,6 +54524,7 @@
       "DEATH",
       "DESTROY",
       "DIE_EARLIER_THAN_OTHERS",
+      "DOUGH",
       "DOWN",
       "ESCAPE",
       "FAT",
@@ -54555,7 +54564,6 @@
       "REMAINING_WITHOUT_OFFSPRING",
       "REVOLVE_AWAY",
       "SINNER",
-      "SMALL",
       "SOUP",
       "SQUEAMISH",
       "STICKY",
@@ -55896,10 +55904,11 @@
       "ACTION",
       "A_LITTLE",
       "DIG_ALONG",
+      "FEW",
       "GIVE",
       "JOY",
       "LITTLE_BY_LITTLE",
-      "SMALL",
+      "TINY",
       "VICINITY"
     ],
     "morphemeIds": [],
@@ -57645,6 +57654,7 @@
       "CEILING",
       "CHIP",
       "CHIRPING",
+      "COGWHEEL",
       "COME_OUT",
       "CRACK",
       "CUT_OFF",
@@ -57677,7 +57687,6 @@
       "ROOM",
       "SET",
       "SHRINK",
-      "SMALL",
       "SNAP_SHUT",
       "SOLE",
       "SPECIAL_KNIFE_CUTTING_ROUND",
@@ -59688,6 +59697,7 @@
     "conceptIds": [
       "ABLE_TO_SEW",
       "ALTERNATIVE",
+      "BASKET",
       "BUILD",
       "CAUSATIVE_FOR",
       "CAUSATIVE_FOR_I",
@@ -59722,7 +59732,6 @@
       "SEW_ON_CAUS",
       "SEW_STH_ONTO",
       "SEW_STH_SWH",
-      "SMALL",
       "STITCH",
       "THUS",
       "UNUSUAL",
@@ -65309,14 +65318,15 @@
       "REGRET",
       "ROPE",
       "SADDLE",
+      "SADDLE_BOW",
       "SAY",
       "SEPARATE",
       "SET",
       "SEW_STH_CLOSED",
       "SLOWLY",
-      "SMALL",
       "SOUND",
       "SOUP",
+      "SPOOL",
       "SPURGE",
       "STAND",
       "STIFF",
@@ -70791,12 +70801,12 @@
       "COVER",
       "EMBROIDERED_BODICE",
       "GAME",
+      "HAY",
       "HERE_YOU_GO_HERE_YOU_GO",
       "MOVE",
       "OPEN_CHESTED",
       "PLACE",
       "SHIRT_STRAP",
-      "SMALL",
       "THROW"
     ],
     "morphemeIds": [],
@@ -85434,10 +85444,11 @@
       "KNOTS_WARP_FABRIC",
       "MEND",
       "PLUMBAGO",
+      "POUCH",
       "POUR",
       "POUR_STH_SWH",
-      "SMALL",
-      "TAKE_ROOT"
+      "TAKE_ROOT",
+      "WOODEN_BLOCK"
     ],
     "morphemeIds": [],
     "lexemeIds": [
@@ -93350,7 +93361,6 @@
     "conceptIds": [
       "CAUSATIVE_FOR",
       "CAUSATIVE_FOR_MAKE_OR_HAVE_WASH",
-      "SMALL",
       "WASH",
       "WASH_IN",
       "WASH_OR_LAUNDER"
@@ -97859,8 +97869,8 @@
       "SHAUERSHERKH",
       "SHERKH_KUTAHER_ZERASHCH_YZH_WHEE",
       "SKID",
-      "SMALL",
       "THIRDS",
+      "WHEEL",
       "WHEELWRIGHT",
       "ZHANSHARKH"
     ],
@@ -104159,7 +104169,7 @@
     "id": "WF-MASHCH_1",
     "rootId": "R-MASHCH_1",
     "conceptIds": [
-      "SMALL"
+      "SCARCITY"
     ],
     "morphemeIds": [],
     "lexemeIds": [
@@ -116440,7 +116450,7 @@
   {
     "id": "WF-KILK",
     "conceptIds": [
-      "SMALL"
+      "HERRING"
     ],
     "morphemeIds": [],
     "notes": "alinti govde ailesi - batch 6",
@@ -174296,7 +174306,7 @@
   {
     "id": "WF-YORSH",
     "conceptIds": [
-      "SMALL"
+      "RUFFE"
     ],
     "morphemeIds": [],
     "notes": "karisik govde ailesi - batch 54 final",
@@ -176113,28 +176123,6 @@
     },
     "rootForm": "фэбзын",
     "rootId": null
-  },
-  {
-    "id": "WF-XEZHYSHEN",
-    "conceptIds": [
-      "SMALL"
-    ],
-    "morphemeIds": [],
-    "notes": "auto govde ailesi - formdan uretildi",
-    "_source": "auto-batch-2026-safe",
-    "lexemeIds": [
-      "L-AUTO-01133"
-    ],
-    "productivity": {
-      "lemmaCount": 1,
-      "totalLexemes": 1,
-      "corpusFrequency": 0
-    },
-    "rootForm": "хэжьышӀэн",
-    "rootId": "R-ZHYSHCH",
-    "rootIds": [
-      "R-ZHYSHCH"
-    ]
   },
   {
     "id": "WF-XEZERYXYN",
@@ -186431,7 +186419,7 @@
       "R-QUPESHCHYP"
     ],
     "conceptIds": [
-      "SMALL"
+      "CHORE"
     ],
     "rootForm": "къупэщыпэ",
     "rootId": "R-QUPESHCHYP"

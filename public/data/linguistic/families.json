@@ -68217,7 +68217,7 @@
     "kind": "loan-family",
     "rootIds": [],
     "rootCount": 0,
-    "lexemeCount": 13,
+    "lexemeCount": 16,
     "corpusFrequency": 18,
     "dialects": {
       "COMMON": 4
@@ -68235,7 +68235,10 @@
       "L-EXTRA-00015",
       "L-KBD-03491",
       "L-KLADOVE",
-      "L-VOSTOK"
+      "L-VOSTOK",
+      "L-SHPILKE",
+      "L-PARIK",
+      "L-SHTOPOR"
     ]
   },
   {
@@ -68243,7 +68246,7 @@
     "kind": "loan-family",
     "rootIds": [],
     "rootCount": 0,
-    "lexemeCount": 7,
+    "lexemeCount": 4,
     "corpusFrequency": 77,
     "dialects": {
       "COMMON": 13,
@@ -68251,9 +68254,6 @@
     },
     "lexemeIds": [
       "L-KAMERE",
-      "L-SHPILKE",
-      "L-PARIK",
-      "L-SHTOPOR",
       "L-APAZHEV-G11-02",
       "L-APAZHEV-G11-20",
       "L-APAZHEV-G11-21"
@@ -136947,22 +136947,6 @@
     },
     "lexemeIds": [
       "L-XEZHEIN"
-    ]
-  },
-  {
-    "id": "WF-XEZHYSHEN",
-    "kind": "root-family",
-    "rootIds": [
-      "R-ZHYSHCH"
-    ],
-    "rootCount": 1,
-    "lexemeCount": 1,
-    "corpusFrequency": 0,
-    "dialects": {
-      "COMMON": 1
-    },
-    "lexemeIds": [
-      "L-AUTO-01133"
     ]
   },
   {
