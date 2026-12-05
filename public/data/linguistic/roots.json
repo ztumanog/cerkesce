@@ -66033,7 +66033,9 @@
     "lexemeIds": [
       "L-RADIO",
       "L-RADIOPSALHENYGHE",
-      "L-RADIOSTANTS"
+      "L-RADIOSTANTS",
+      "L-RADYO",
+      "L-RADYOAKTIV"
     ],
     "productivity": {
       "lexemeCount": 3,
@@ -66047,7 +66049,9 @@
       "lexemeIds": [
         "L-RADIO",
         "L-RADIOPSALHENYGHE",
-        "L-RADIOSTANTS"
+        "L-RADIOSTANTS",
+        "L-RADYO",
+        "L-RADYOAKTIV"
       ]
     }
   },
@@ -106209,7 +106213,8 @@
       "CRAFT"
     ],
     "lexemeIds": [
-      "L-DEZHAL"
+      "L-DEZHAL",
+      "L-WIKT-KBD-28345"
     ],
     "productivity": {
       "lexemeCount": 1,
@@ -106221,7 +106226,8 @@
     "wordFamily": {
       "id": "WF-DEZHAL",
       "lexemeIds": [
-        "L-DEZHAL"
+        "L-DEZHAL",
+        "L-WIKT-KBD-28345"
       ]
     }
   },
@@ -131265,7 +131271,9 @@
       "GLYCEROL"
     ],
     "lexemeIds": [
-      "L-GLITSERIN"
+      "L-GLITSERIN",
+      "L-WIKT-KBD-28383",
+      "L-SHCHRINE"
     ],
     "productivity": {
       "lexemeCount": 1,
@@ -131277,7 +131285,9 @@
     "wordFamily": {
       "id": "WF-GLITSYERIN",
       "lexemeIds": [
-        "L-GLITSERIN"
+        "L-GLITSERIN",
+        "L-WIKT-KBD-28383",
+        "L-SHCHRINE"
       ]
     }
   },
@@ -136972,7 +136982,8 @@
       "COGNAC"
     ],
     "lexemeIds": [
-      "L-KONYAK"
+      "L-KONYAK",
+      "L-KONYAK_2"
     ],
     "productivity": {
       "lexemeCount": 1,
@@ -136984,7 +136995,8 @@
     "wordFamily": {
       "id": "WF-KONYAK",
       "lexemeIds": [
-        "L-KONYAK"
+        "L-KONYAK",
+        "L-KONYAK_2"
       ]
     }
   },
@@ -143986,7 +143998,8 @@
       "FACULTY"
     ],
     "lexemeIds": [
-      "L-FAKULTET"
+      "L-FAKULTET",
+      "L-FAKULTET_2"
     ],
     "productivity": {
       "lexemeCount": 1,
@@ -143998,7 +144011,8 @@
     "wordFamily": {
       "id": "WF-FAKULTYET",
       "lexemeIds": [
-        "L-FAKULTET"
+        "L-FAKULTET",
+        "L-FAKULTET_2"
       ]
     }
   },
@@ -146057,7 +146071,8 @@
       "EQUATOR"
     ],
     "lexemeIds": [
-      "L-EKVATOR"
+      "L-EKVATOR",
+      "L-EKVATOR_2"
     ],
     "productivity": {
       "lexemeCount": 1,
@@ -146069,7 +146084,8 @@
     "wordFamily": {
       "id": "WF-EKVATOR",
       "lexemeIds": [
-        "L-EKVATOR"
+        "L-EKVATOR",
+        "L-EKVATOR_2"
       ]
     }
   },
@@ -151972,7 +151988,8 @@
       "ZHY_GENERAL"
     ],
     "lexemeIds": [
-      "L-AUTO-00698"
+      "L-AUTO-00698",
+      "L-WIKT-KBD-29780"
     ],
     "productivity": {
       "lexemeCount": 1,
@@ -151984,7 +152001,8 @@
     "wordFamily": {
       "id": "WF-INERAL",
       "lexemeIds": [
-        "L-AUTO-00698"
+        "L-AUTO-00698",
+        "L-WIKT-KBD-29780"
       ]
     }
   },
@@ -195390,7 +195408,15 @@
     "meaning": "arpa (hordeum)",
     "lexemeIds": [
       "L-KHHE-2"
-    ]
+    ],
+    "wordFamily": {
+      "id": "WF-HAE-2",
+      "rootForm": "хьэ",
+      "primaryMeaning": "arpa (hordeum)",
+      "lexemeIds": [
+        "L-KHHE-2"
+      ]
+    }
   },
   {
     "id": "R-SHCH-2",
@@ -195399,7 +195425,15 @@
     "meaning": "«o zamanda» (zaman anlamı)",
     "lexemeIds": [
       "L-SHCHYGHUE-2"
-    ]
+    ],
+    "wordFamily": {
+      "id": "WF-SHCH-2",
+      "rootForm": "щыгъуэ",
+      "primaryMeaning": "«o zamanda» (zaman anlamı)",
+      "lexemeIds": [
+        "L-SHCHYGHUE-2"
+      ]
+    }
   },
   {
     "id": "R-KA-2",
@@ -195408,7 +195442,15 @@
     "meaning": "ordu (savaş için toplanan büyük silahlı grup)",
     "lexemeIds": [
       "L-KEARU-2"
-    ]
+    ],
+    "wordFamily": {
+      "id": "WF-KA-2",
+      "rootForm": "къару",
+      "primaryMeaning": "ordu (savaş için toplanan büyük silahlı grup)",
+      "lexemeIds": [
+        "L-KEARU-2"
+      ]
+    }
   },
   {
     "id": "R-BE-2",
@@ -195417,7 +195459,15 @@
     "meaning": "çok, çokça",
     "lexemeIds": [
       "L-BE-3"
-    ]
+    ],
+    "wordFamily": {
+      "id": "WF-BE-2",
+      "rootForm": "бэ",
+      "primaryMeaning": "çok, çokça",
+      "lexemeIds": [
+        "L-BE-3"
+      ]
+    }
   },
   {
     "id": "R-LOAN-SHABBAT",
@@ -195456,6 +195506,46 @@
         "L-WIKT-KBD-28197",
         "L-WIKT-KBD-28442",
         "L-KHELECHYGE"
+      ]
+    }
+  },
+  {
+    "id": "R-LOAN-AZBAR",
+    "form": "азбар",
+    "primaryMeaning": "ezber (< Ar./Tr. ezber)",
+    "ipa": "",
+    "lexemeIds": [
+      "L-AZBAR",
+      "L-AZBARGUE"
+    ],
+    "source": "curation-paket6b",
+    "wordFamily": {
+      "id": "WF-LOAN-AZBAR",
+      "rootForm": "азбар",
+      "primaryMeaning": "ezber (< Ar./Tr. ezber)",
+      "lexemeIds": [
+        "L-AZBAR",
+        "L-AZBARGUE"
+      ]
+    }
+  },
+  {
+    "id": "R-LOAN-FASAD",
+    "form": "фэсэд",
+    "primaryMeaning": "fesat, ahlaksızlık (< Ar. fasad)",
+    "ipa": "",
+    "lexemeIds": [
+      "L-WIKT-KBD-29952",
+      "L-WIKT-KBD-29953"
+    ],
+    "source": "curation-paket6b",
+    "wordFamily": {
+      "id": "WF-LOAN-FASAD",
+      "rootForm": "фэсэд",
+      "primaryMeaning": "fesat, ahlaksızlık (< Ar. fasad)",
+      "lexemeIds": [
+        "L-WIKT-KBD-29952",
+        "L-WIKT-KBD-29953"
       ]
     }
   }

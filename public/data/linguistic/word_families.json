@@ -48048,11 +48048,13 @@
     "lexemeIds": [
       "L-RADIO",
       "L-RADIOPSALHENYGHE",
-      "L-RADIOSTANTS"
+      "L-RADIOSTANTS",
+      "L-RADYO",
+      "L-RADYOAKTIV"
     ],
     "notes": "радио 1 ailesi (радио).",
     "productivity": {
-      "totalLexemes": 3,
+      "totalLexemes": 5,
       "corpusFrequency": 16
     },
     "_source": "lexemes-sync-2026",
@@ -83798,11 +83800,13 @@
     ],
     "morphemeIds": [],
     "lexemeIds": [
-      "L-GLITSERIN"
+      "L-GLITSERIN",
+      "L-WIKT-KBD-28383",
+      "L-SHCHRINE"
     ],
     "notes": "glycerin ailesi (глицерин).",
     "productivity": {
-      "totalLexemes": 1,
+      "totalLexemes": 3,
       "corpusFrequency": 0
     },
     "_source": "lexemes-sync-2026",
@@ -87864,11 +87868,12 @@
     ],
     "morphemeIds": [],
     "lexemeIds": [
-      "L-KONYAK"
+      "L-KONYAK",
+      "L-KONYAK_2"
     ],
     "notes": "KANYAK ailesi (коньяк).",
     "productivity": {
-      "totalLexemes": 1,
+      "totalLexemes": 2,
       "corpusFrequency": 0
     },
     "_source": "lexemes-sync-2026",
@@ -92590,11 +92595,12 @@
     ],
     "morphemeIds": [],
     "lexemeIds": [
-      "L-FAKULTET"
+      "L-FAKULTET",
+      "L-FAKULTET_2"
     ],
     "notes": "FAKÜLTE ailesi (факультет).",
     "productivity": {
-      "totalLexemes": 1,
+      "totalLexemes": 2,
       "corpusFrequency": 0
     },
     "_source": "lexemes-sync-2026",
@@ -93907,11 +93913,12 @@
     ],
     "morphemeIds": [],
     "lexemeIds": [
-      "L-EKVATOR"
+      "L-EKVATOR",
+      "L-EKVATOR_2"
     ],
     "notes": "Ekvator ailesi (экватор).",
     "productivity": {
-      "totalLexemes": 1,
+      "totalLexemes": 2,
       "corpusFrequency": 0
     },
     "_source": "lexemes-sync-2026",
@@ -97607,11 +97614,12 @@
     ],
     "morphemeIds": [],
     "lexemeIds": [
-      "L-AUTO-00698"
+      "L-AUTO-00698",
+      "L-WIKT-KBD-29780"
     ],
     "notes": "general ailesi (инэрал).",
     "productivity": {
-      "totalLexemes": 1,
+      "totalLexemes": 2,
       "corpusFrequency": 0
     },
     "_source": "lexemes-sync-2026",
@@ -114349,11 +114357,12 @@
     "notes": "alinti govde ailesi - batch 13",
     "_source": "loan-batch13-2026-safe",
     "lexemeIds": [
-      "L-REVIZIE"
+      "L-REVIZIE",
+      "L-WIKT-KBD-28409"
     ],
     "productivity": {
-      "lemmaCount": 1,
-      "totalLexemes": 1,
+      "lemmaCount": 2,
+      "totalLexemes": 2,
       "corpusFrequency": 0
     },
     "rootForm": "ревизие",
@@ -116417,11 +116426,12 @@
     "_source": "loan-batch16-2026-safe",
     "lexemeIds": [
       "L-TAKTIKE",
-      "L-TAKTICHESKE"
+      "L-TAKTICHESKE",
+      "L-TAKTIKA"
     ],
     "productivity": {
-      "lemmaCount": 2,
-      "totalLexemes": 2,
+      "lemmaCount": 3,
+      "totalLexemes": 3,
       "corpusFrequency": 0
     },
     "rootForm": "тактикэ",
@@ -116837,11 +116847,12 @@
     "lexemeIds": [
       "L-TANKER",
       "L-TANKOVE",
-      "L-TANKIST"
+      "L-TANKIST",
+      "L-TANKER_2"
     ],
     "productivity": {
-      "lemmaCount": 3,
-      "totalLexemes": 3,
+      "lemmaCount": 4,
+      "totalLexemes": 4,
       "corpusFrequency": 0
     },
     "rootForm": "танкер",
@@ -118272,11 +118283,12 @@
     "_source": "loan-batch18-2026-safe",
     "lexemeIds": [
       "L-FOLKLOR",
-      "L-FOLKLORIST"
+      "L-FOLKLORIST",
+      "L-FOLKLOR_2"
     ],
     "productivity": {
-      "lemmaCount": 2,
-      "totalLexemes": 2,
+      "lemmaCount": 3,
+      "totalLexemes": 3,
       "corpusFrequency": 0
     },
     "rootForm": "фольклор",
@@ -118434,11 +118446,12 @@
     "_source": "loan-batch19-2026-safe",
     "lexemeIds": [
       "L-FRANTSUZHENKE",
-      "L-FRANTSIE"
+      "L-FRANTSIE",
+      "L-WIKT-KBD-28419"
     ],
     "productivity": {
-      "lemmaCount": 2,
-      "totalLexemes": 2,
+      "lemmaCount": 3,
+      "totalLexemes": 3,
       "corpusFrequency": 0
     },
     "rootForm": "францие",
@@ -119821,11 +119834,12 @@
     "_source": "loan-batch20-2026-safe",
     "lexemeIds": [
       "L-EVAKUATSIE",
-      "L-EVAKUATOR"
+      "L-EVAKUATOR",
+      "L-WIKT-KBD-28461"
     ],
     "productivity": {
-      "lemmaCount": 2,
-      "totalLexemes": 2,
+      "lemmaCount": 3,
+      "totalLexemes": 3,
       "corpusFrequency": 0
     },
     "rootForm": "эвакуацие",
@@ -137117,11 +137131,12 @@
     "_source": "mixed-batch-2026-safe",
     "lexemeIds": [
       "L-ITALIE",
-      "L-ITALYAN"
+      "L-ITALYAN",
+      "L-ITALYAN_2"
     ],
     "productivity": {
-      "lemmaCount": 2,
-      "totalLexemes": 2,
+      "lemmaCount": 3,
+      "totalLexemes": 3,
       "corpusFrequency": 0
     },
     "rootForm": "италие",
@@ -155507,11 +155522,12 @@
     "notes": "karisik govde ailesi - batch 42",
     "_source": "mixed-batch42-2026-safe",
     "lexemeIds": [
-      "L-TUNDRE"
+      "L-TUNDRE",
+      "L-TUNDRA"
     ],
     "productivity": {
-      "lemmaCount": 1,
-      "totalLexemes": 1,
+      "lemmaCount": 2,
+      "totalLexemes": 2,
       "corpusFrequency": 0
     },
     "rootForm": "тундрэ",
@@ -169930,10 +169946,11 @@
     "notes": "дэжал koku ailesi.",
     "_source": "roots.json",
     "lexemeIds": [
-      "L-DEZHAL"
+      "L-DEZHAL",
+      "L-WIKT-KBD-28345"
     ],
     "productivity": {
-      "totalLexemes": 1,
+      "totalLexemes": 2,
       "corpusFrequency": 0
     },
     "rootForm": "дэжал",
@@ -189649,5 +189666,339 @@
     "rootForm": "ащтырхъан",
     "rootId": null,
     "primaryMeaning": "Astrahan"
+  },
+  {
+    "id": "WF-HAE-2",
+    "conceptIds": [
+      "BARLEY"
+    ],
+    "morphemeIds": [],
+    "notes": "Paket 6B es sesli kok ailesi",
+    "_source": "curation-paket6b",
+    "lexemeIds": [
+      "L-KHHE-2"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "хьэ",
+    "rootId": "R-HAE-2",
+    "primaryMeaning": "arpa (hordeum)"
+  },
+  {
+    "id": "WF-SHCH-2",
+    "conceptIds": [
+      "TIME"
+    ],
+    "morphemeIds": [],
+    "notes": "Paket 6B es sesli kok ailesi",
+    "_source": "curation-paket6b",
+    "lexemeIds": [
+      "L-SHCHYGHUE-2"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "щыгъуэ",
+    "rootId": "R-SHCH-2",
+    "primaryMeaning": "«o zamanda» (zaman anlamı)"
+  },
+  {
+    "id": "WF-KA-2",
+    "conceptIds": [
+      "ARMY"
+    ],
+    "morphemeIds": [],
+    "notes": "Paket 6B es sesli kok ailesi",
+    "_source": "curation-paket6b",
+    "lexemeIds": [
+      "L-KEARU-2"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "къару",
+    "rootId": "R-KA-2",
+    "primaryMeaning": "ordu (savaş için toplanan büyük silahlı grup)"
+  },
+  {
+    "id": "WF-BE-2",
+    "conceptIds": [
+      "MANY"
+    ],
+    "morphemeIds": [],
+    "notes": "Paket 6B es sesli kok ailesi",
+    "_source": "curation-paket6b",
+    "lexemeIds": [
+      "L-BE-3"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "бэ",
+    "rootId": "R-BE-2",
+    "primaryMeaning": "çok, çokça"
+  },
+  {
+    "id": "WF-LOAN-AZBAR",
+    "conceptIds": [
+      "MEMORY"
+    ],
+    "morphemeIds": [],
+    "notes": "Paket 6B yeni odunc kume ailesi",
+    "_source": "curation-paket6b",
+    "lexemeIds": [
+      "L-AZBAR",
+      "L-AZBARGUE"
+    ],
+    "productivity": {
+      "lemmaCount": 2,
+      "totalLexemes": 2,
+      "corpusFrequency": 0
+    },
+    "rootForm": "азбар",
+    "rootId": "R-LOAN-AZBAR",
+    "primaryMeaning": "ezber (< Ar./Tr. ezber)"
+  },
+  {
+    "id": "WF-LOAN-FASAD",
+    "conceptIds": [
+      "DEPRAVITY"
+    ],
+    "morphemeIds": [],
+    "notes": "Paket 6B yeni odunc kume ailesi",
+    "_source": "curation-paket6b",
+    "lexemeIds": [
+      "L-WIKT-KBD-29952",
+      "L-WIKT-KBD-29953"
+    ],
+    "productivity": {
+      "lemmaCount": 2,
+      "totalLexemes": 2,
+      "corpusFrequency": 0
+    },
+    "rootForm": "фэсэд",
+    "rootId": "R-LOAN-FASAD",
+    "primaryMeaning": "fesat, ahlaksızlık (< Ar. fasad)"
+  },
+  {
+    "id": "WF-ZAOCHN",
+    "conceptIds": [
+      "EDUCATION"
+    ],
+    "morphemeIds": [],
+    "notes": "Paket 6B sahipsiz odunc kume",
+    "_source": "curation-paket6b",
+    "lexemeIds": [
+      "L-WIKT-KBD-28505",
+      "L-WIKT-KBD-30194"
+    ],
+    "productivity": {
+      "lemmaCount": 2,
+      "totalLexemes": 2,
+      "corpusFrequency": 0
+    },
+    "rootForm": "заочн",
+    "rootId": null,
+    "primaryMeaning": "dışarıdan / mektupla öğretim (ödünç)"
+  },
+  {
+    "id": "WF-KLORO",
+    "conceptIds": [
+      "CHEMICAL"
+    ],
+    "morphemeIds": [],
+    "notes": "Paket 6B sahipsiz odunc kume",
+    "_source": "curation-paket6b",
+    "lexemeIds": [
+      "L-KLOROFIL",
+      "L-KLOROFORM"
+    ],
+    "productivity": {
+      "lemmaCount": 2,
+      "totalLexemes": 2,
+      "corpusFrequency": 0
+    },
+    "rootForm": "клоро-",
+    "rootId": null,
+    "primaryMeaning": "kloro- / klor (ödünç)"
+  },
+  {
+    "id": "WF-LITOVETS",
+    "conceptIds": [
+      "LITHUANIAN"
+    ],
+    "morphemeIds": [],
+    "notes": "Paket 6B sahipsiz odunc kume",
+    "_source": "curation-paket6b",
+    "lexemeIds": [
+      "L-WIKT-KBD-29002",
+      "L-WIKT-KBD-37471"
+    ],
+    "productivity": {
+      "lemmaCount": 2,
+      "totalLexemes": 2,
+      "corpusFrequency": 0
+    },
+    "rootForm": "литовец",
+    "rootId": null,
+    "primaryMeaning": "Litvan (ödünç)"
+  },
+  {
+    "id": "WF-MOLDOVAN",
+    "conceptIds": [
+      "MOLDOVAN"
+    ],
+    "morphemeIds": [],
+    "notes": "Paket 6B sahipsiz odunc kume",
+    "_source": "curation-paket6b",
+    "lexemeIds": [
+      "L-WIKT-KBD-29011",
+      "L-WIKT-KBD-37472"
+    ],
+    "productivity": {
+      "lemmaCount": 2,
+      "totalLexemes": 2,
+      "corpusFrequency": 0
+    },
+    "rootForm": "молдован",
+    "rootId": null,
+    "primaryMeaning": "Moldovalı (ödünç)"
+  },
+  {
+    "id": "WF-NARKO",
+    "conceptIds": [
+      "NARCOTIC"
+    ],
+    "morphemeIds": [],
+    "notes": "Paket 6B sahipsiz odunc kume",
+    "_source": "curation-paket6b",
+    "lexemeIds": [
+      "L-NARKOZ",
+      "L-NARKOTIK"
+    ],
+    "productivity": {
+      "lemmaCount": 2,
+      "totalLexemes": 2,
+      "corpusFrequency": 0
+    },
+    "rootForm": "нарко-",
+    "rootId": null,
+    "primaryMeaning": "uyuşturucu / narkoz (ödünç)"
+  },
+  {
+    "id": "WF-SANTIGR",
+    "conceptIds": [
+      "UNIT"
+    ],
+    "morphemeIds": [],
+    "notes": "Paket 6B sahipsiz odunc kume",
+    "_source": "curation-paket6b",
+    "lexemeIds": [
+      "L-SANTIGRAM",
+      "L-SANTIGRAT"
+    ],
+    "productivity": {
+      "lemmaCount": 2,
+      "totalLexemes": 2,
+      "corpusFrequency": 0
+    },
+    "rootForm": "сантигр-",
+    "rootId": null,
+    "primaryMeaning": "santigram / santigrat (ödünç)"
+  },
+  {
+    "id": "WF-TERMO",
+    "conceptIds": [
+      "HEAT"
+    ],
+    "morphemeIds": [],
+    "notes": "Paket 6B sahipsiz odunc kume",
+    "_source": "curation-paket6b",
+    "lexemeIds": [
+      "L-TERMOPLAST",
+      "L-TERMOKHIMIE",
+      "L-TERMODINAMIK",
+      "L-TERMONUKLEER",
+      "L-TERMOFOR"
+    ],
+    "productivity": {
+      "lemmaCount": 5,
+      "totalLexemes": 5,
+      "corpusFrequency": 0
+    },
+    "rootForm": "термо-",
+    "rootId": null,
+    "primaryMeaning": "ısı / termo- (ödünç)"
+  },
+  {
+    "id": "WF-UROLOG",
+    "conceptIds": [
+      "UROLOGY"
+    ],
+    "morphemeIds": [],
+    "notes": "Paket 6B sahipsiz odunc kume",
+    "_source": "curation-paket6b",
+    "lexemeIds": [
+      "L-UROLOG",
+      "L-UROLOGI"
+    ],
+    "productivity": {
+      "lemmaCount": 2,
+      "totalLexemes": 2,
+      "corpusFrequency": 0
+    },
+    "rootForm": "уролог",
+    "rootId": null,
+    "primaryMeaning": "üroloji / ürolog (ödünç)"
+  },
+  {
+    "id": "WF-KHEKTO",
+    "conceptIds": [
+      "UNIT"
+    ],
+    "morphemeIds": [],
+    "notes": "Paket 6B sahipsiz odunc kume",
+    "_source": "curation-paket6b",
+    "lexemeIds": [
+      "L-KHEKTOLITRE",
+      "L-KHEKTOMETRE"
+    ],
+    "productivity": {
+      "lemmaCount": 2,
+      "totalLexemes": 2,
+      "corpusFrequency": 0
+    },
+    "rootForm": "хекто-",
+    "rootId": null,
+    "primaryMeaning": "hekto- (100x birim, ödünç)"
+  },
+  {
+    "id": "WF-NEON",
+    "conceptIds": [
+      "NEON"
+    ],
+    "morphemeIds": [],
+    "notes": "Paket 6B sahipsiz odunc kume",
+    "_source": "curation-paket6b",
+    "lexemeIds": [
+      "L-NEON"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "неон",
+    "rootId": null,
+    "primaryMeaning": "neon (ödünç)"
   }
 ]

@@ -19896,13 +19896,14 @@
       "R-DEZHAL"
     ],
     "rootCount": 1,
-    "lexemeCount": 1,
+    "lexemeCount": 2,
     "corpusFrequency": 0,
     "dialects": {
-      "KBD": 1
+      "KBD": 2
     },
     "lexemeIds": [
-      "L-DEZHAL"
+      "L-DEZHAL",
+      "L-WIKT-KBD-28345"
     ]
   },
   {
@@ -25299,13 +25300,14 @@
       "R-EKVATOR"
     ],
     "rootCount": 1,
-    "lexemeCount": 1,
+    "lexemeCount": 2,
     "corpusFrequency": 0,
     "dialects": {
-      "KBD": 1
+      "KBD": 2
     },
     "lexemeIds": [
-      "L-EKVATOR"
+      "L-EKVATOR",
+      "L-EKVATOR_2"
     ]
   },
   {
@@ -27436,14 +27438,15 @@
     "kind": "loan-family",
     "rootIds": [],
     "rootCount": 0,
-    "lexemeCount": 2,
+    "lexemeCount": 3,
     "corpusFrequency": 0,
     "dialects": {
-      "KBD": 2
+      "KBD": 3
     },
     "lexemeIds": [
       "L-EVAKUATSIE",
-      "L-EVAKUATOR"
+      "L-EVAKUATOR",
+      "L-WIKT-KBD-28461"
     ]
   },
   {
@@ -29274,13 +29277,14 @@
       "R-FAKULTYET"
     ],
     "rootCount": 1,
-    "lexemeCount": 1,
+    "lexemeCount": 2,
     "corpusFrequency": 0,
     "dialects": {
-      "KBD": 1
+      "KBD": 2
     },
     "lexemeIds": [
-      "L-FAKULTET"
+      "L-FAKULTET",
+      "L-FAKULTET_2"
     ]
   },
   {
@@ -31005,14 +31009,15 @@
     "kind": "loan-family",
     "rootIds": [],
     "rootCount": 0,
-    "lexemeCount": 2,
+    "lexemeCount": 3,
     "corpusFrequency": 0,
     "dialects": {
-      "KBD": 2
+      "KBD": 3
     },
     "lexemeIds": [
       "L-FOLKLOR",
-      "L-FOLKLORIST"
+      "L-FOLKLORIST",
+      "L-FOLKLOR_2"
     ]
   },
   {
@@ -31654,14 +31659,15 @@
     "kind": "loan-family",
     "rootIds": [],
     "rootCount": 0,
-    "lexemeCount": 2,
+    "lexemeCount": 3,
     "corpusFrequency": 0,
     "dialects": {
-      "KBD": 2
+      "KBD": 3
     },
     "lexemeIds": [
       "L-FRANTSUZHENKE",
-      "L-FRANTSIE"
+      "L-FRANTSIE",
+      "L-WIKT-KBD-28419"
     ]
   },
   {
@@ -36373,13 +36379,16 @@
       "R-GLITSYERIN"
     ],
     "rootCount": 1,
-    "lexemeCount": 1,
+    "lexemeCount": 3,
     "corpusFrequency": 0,
     "dialects": {
-      "KBD": 1
+      "KBD": 2,
+      "ADY": 1
     },
     "lexemeIds": [
-      "L-GLITSERIN"
+      "L-GLITSERIN",
+      "L-WIKT-KBD-28383",
+      "L-SHCHRINE"
     ]
   },
   {
@@ -42792,13 +42801,15 @@
       "R-INERAL"
     ],
     "rootCount": 1,
-    "lexemeCount": 1,
+    "lexemeCount": 2,
     "corpusFrequency": 0,
     "dialects": {
-      "COMMON": 1
+      "COMMON": 1,
+      "KBD": 1
     },
     "lexemeIds": [
-      "L-AUTO-00698"
+      "L-AUTO-00698",
+      "L-WIKT-KBD-29780"
     ]
   },
   {
@@ -43970,14 +43981,15 @@
     "kind": "loan-family",
     "rootIds": [],
     "rootCount": 0,
-    "lexemeCount": 2,
+    "lexemeCount": 3,
     "corpusFrequency": 0,
     "dialects": {
-      "KBD": 2
+      "KBD": 3
     },
     "lexemeIds": [
       "L-ITALIE",
-      "L-ITALYAN"
+      "L-ITALYAN",
+      "L-ITALYAN_2"
     ]
   },
   {
@@ -58222,13 +58234,14 @@
       "R-KONYAK"
     ],
     "rootCount": 1,
-    "lexemeCount": 1,
+    "lexemeCount": 2,
     "corpusFrequency": 0,
     "dialects": {
-      "KBD": 1
+      "KBD": 2
     },
     "lexemeIds": [
-      "L-KONYAK"
+      "L-KONYAK",
+      "L-KONYAK_2"
     ]
   },
   {
@@ -96991,16 +97004,18 @@
       "R-STANTS"
     ],
     "rootCount": 3,
-    "lexemeCount": 3,
+    "lexemeCount": 5,
     "corpusFrequency": 16,
     "dialects": {
       "COMMON": 1,
-      "KBD": 2
+      "KBD": 4
     },
     "lexemeIds": [
       "L-RADIO",
       "L-RADIOPSALHENYGHE",
-      "L-RADIOSTANTS"
+      "L-RADIOSTANTS",
+      "L-RADYO",
+      "L-RADYOAKTIV"
     ]
   },
   {
@@ -98008,13 +98023,14 @@
     "kind": "loan-family",
     "rootIds": [],
     "rootCount": 0,
-    "lexemeCount": 1,
+    "lexemeCount": 2,
     "corpusFrequency": 0,
     "dialects": {
-      "KBD": 1
+      "KBD": 2
     },
     "lexemeIds": [
-      "L-REVIZIE"
+      "L-REVIZIE",
+      "L-WIKT-KBD-28409"
     ]
   },
   {
@@ -116635,14 +116651,15 @@
     "kind": "loan-family",
     "rootIds": [],
     "rootCount": 0,
-    "lexemeCount": 2,
+    "lexemeCount": 3,
     "corpusFrequency": 0,
     "dialects": {
-      "KBD": 2
+      "KBD": 3
     },
     "lexemeIds": [
       "L-TAKTIKE",
-      "L-TAKTICHESKE"
+      "L-TAKTICHESKE",
+      "L-TAKTIKA"
     ]
   },
   {
@@ -116825,15 +116842,16 @@
     "kind": "loan-family",
     "rootIds": [],
     "rootCount": 0,
-    "lexemeCount": 3,
+    "lexemeCount": 4,
     "corpusFrequency": 0,
     "dialects": {
-      "KBD": 3
+      "KBD": 4
     },
     "lexemeIds": [
       "L-TANKER",
       "L-TANKOVE",
-      "L-TANKIST"
+      "L-TANKIST",
+      "L-TANKER_2"
     ]
   },
   {
@@ -123875,13 +123893,14 @@
     "kind": "loan-family",
     "rootIds": [],
     "rootCount": 0,
-    "lexemeCount": 1,
+    "lexemeCount": 2,
     "corpusFrequency": 0,
     "dialects": {
-      "KBD": 1
+      "KBD": 2
     },
     "lexemeIds": [
-      "L-TUNDRE"
+      "L-TUNDRE",
+      "L-TUNDRA"
     ]
   },
   {
@@ -164629,5 +164648,283 @@
       "L-ASHCHTYRKHAN"
     ],
     "primaryMeaning": "Astrahan"
+  },
+  {
+    "id": "WF-HAE-2",
+    "kind": "root-family",
+    "rootIds": [
+      "R-HAE-2"
+    ],
+    "rootCount": 1,
+    "lexemeCount": 1,
+    "corpusFrequency": 0,
+    "dialects": {
+      "KBD": 1
+    },
+    "lexemeIds": [
+      "L-KHHE-2"
+    ],
+    "rootId": "R-HAE-2",
+    "rootForm": "хьэ",
+    "primaryMeaning": "arpa (hordeum)"
+  },
+  {
+    "id": "WF-SHCH-2",
+    "kind": "root-family",
+    "rootIds": [
+      "R-SHCH-2"
+    ],
+    "rootCount": 1,
+    "lexemeCount": 1,
+    "corpusFrequency": 0,
+    "dialects": {
+      "KBD": 1
+    },
+    "lexemeIds": [
+      "L-SHCHYGHUE-2"
+    ],
+    "rootId": "R-SHCH-2",
+    "rootForm": "щыгъуэ",
+    "primaryMeaning": "«o zamanda» (zaman anlamı)"
+  },
+  {
+    "id": "WF-KA-2",
+    "kind": "root-family",
+    "rootIds": [
+      "R-KA-2"
+    ],
+    "rootCount": 1,
+    "lexemeCount": 1,
+    "corpusFrequency": 0,
+    "dialects": {
+      "KBD": 1
+    },
+    "lexemeIds": [
+      "L-KEARU-2"
+    ],
+    "rootId": "R-KA-2",
+    "rootForm": "къару",
+    "primaryMeaning": "ordu (savaş için toplanan büyük silahlı grup)"
+  },
+  {
+    "id": "WF-BE-2",
+    "kind": "root-family",
+    "rootIds": [
+      "R-BE-2"
+    ],
+    "rootCount": 1,
+    "lexemeCount": 1,
+    "corpusFrequency": 0,
+    "dialects": {
+      "KBD": 1
+    },
+    "lexemeIds": [
+      "L-BE-3"
+    ],
+    "rootId": "R-BE-2",
+    "rootForm": "бэ",
+    "primaryMeaning": "çok, çokça"
+  },
+  {
+    "id": "WF-LOAN-AZBAR",
+    "kind": "loan-family",
+    "rootIds": [
+      "R-LOAN-AZBAR"
+    ],
+    "rootCount": 1,
+    "lexemeCount": 2,
+    "corpusFrequency": 0,
+    "dialects": {
+      "ADY": 2
+    },
+    "lexemeIds": [
+      "L-AZBAR",
+      "L-AZBARGUE"
+    ],
+    "rootId": "R-LOAN-AZBAR",
+    "rootForm": "азбар",
+    "primaryMeaning": "ezber (< Ar./Tr. ezber)"
+  },
+  {
+    "id": "WF-LOAN-FASAD",
+    "kind": "loan-family",
+    "rootIds": [
+      "R-LOAN-FASAD"
+    ],
+    "rootCount": 1,
+    "lexemeCount": 2,
+    "corpusFrequency": 0,
+    "dialects": {
+      "KBD": 2
+    },
+    "lexemeIds": [
+      "L-WIKT-KBD-29952",
+      "L-WIKT-KBD-29953"
+    ],
+    "rootId": "R-LOAN-FASAD",
+    "rootForm": "фэсэд",
+    "primaryMeaning": "fesat, ahlaksızlık (< Ar. fasad)"
+  },
+  {
+    "id": "WF-ZAOCHN",
+    "kind": "loan-family",
+    "rootIds": [],
+    "rootCount": 0,
+    "lexemeCount": 2,
+    "corpusFrequency": 0,
+    "dialects": {
+      "KBD": 2
+    },
+    "lexemeIds": [
+      "L-WIKT-KBD-28505",
+      "L-WIKT-KBD-30194"
+    ],
+    "primaryMeaning": "dışarıdan / mektupla öğretim (ödünç)"
+  },
+  {
+    "id": "WF-KLORO",
+    "kind": "loan-family",
+    "rootIds": [],
+    "rootCount": 0,
+    "lexemeCount": 2,
+    "corpusFrequency": 0,
+    "dialects": {
+      "KBD": 2
+    },
+    "lexemeIds": [
+      "L-KLOROFIL",
+      "L-KLOROFORM"
+    ],
+    "primaryMeaning": "kloro- / klor (ödünç)"
+  },
+  {
+    "id": "WF-LITOVETS",
+    "kind": "loan-family",
+    "rootIds": [],
+    "rootCount": 0,
+    "lexemeCount": 2,
+    "corpusFrequency": 0,
+    "dialects": {
+      "KBD": 2
+    },
+    "lexemeIds": [
+      "L-WIKT-KBD-29002",
+      "L-WIKT-KBD-37471"
+    ],
+    "primaryMeaning": "Litvan (ödünç)"
+  },
+  {
+    "id": "WF-MOLDOVAN",
+    "kind": "loan-family",
+    "rootIds": [],
+    "rootCount": 0,
+    "lexemeCount": 2,
+    "corpusFrequency": 0,
+    "dialects": {
+      "KBD": 2
+    },
+    "lexemeIds": [
+      "L-WIKT-KBD-29011",
+      "L-WIKT-KBD-37472"
+    ],
+    "primaryMeaning": "Moldovalı (ödünç)"
+  },
+  {
+    "id": "WF-NARKO",
+    "kind": "loan-family",
+    "rootIds": [],
+    "rootCount": 0,
+    "lexemeCount": 2,
+    "corpusFrequency": 0,
+    "dialects": {
+      "KBD": 2
+    },
+    "lexemeIds": [
+      "L-NARKOZ",
+      "L-NARKOTIK"
+    ],
+    "primaryMeaning": "uyuşturucu / narkoz (ödünç)"
+  },
+  {
+    "id": "WF-SANTIGR",
+    "kind": "loan-family",
+    "rootIds": [],
+    "rootCount": 0,
+    "lexemeCount": 2,
+    "corpusFrequency": 0,
+    "dialects": {
+      "KBD": 2
+    },
+    "lexemeIds": [
+      "L-SANTIGRAM",
+      "L-SANTIGRAT"
+    ],
+    "primaryMeaning": "santigram / santigrat (ödünç)"
+  },
+  {
+    "id": "WF-TERMO",
+    "kind": "loan-family",
+    "rootIds": [],
+    "rootCount": 0,
+    "lexemeCount": 5,
+    "corpusFrequency": 0,
+    "dialects": {
+      "KBD": 5
+    },
+    "lexemeIds": [
+      "L-TERMOPLAST",
+      "L-TERMOKHIMIE",
+      "L-TERMODINAMIK",
+      "L-TERMONUKLEER",
+      "L-TERMOFOR"
+    ],
+    "primaryMeaning": "ısı / termo- (ödünç)"
+  },
+  {
+    "id": "WF-UROLOG",
+    "kind": "loan-family",
+    "rootIds": [],
+    "rootCount": 0,
+    "lexemeCount": 2,
+    "corpusFrequency": 0,
+    "dialects": {
+      "KBD": 2
+    },
+    "lexemeIds": [
+      "L-UROLOG",
+      "L-UROLOGI"
+    ],
+    "primaryMeaning": "üroloji / ürolog (ödünç)"
+  },
+  {
+    "id": "WF-KHEKTO",
+    "kind": "loan-family",
+    "rootIds": [],
+    "rootCount": 0,
+    "lexemeCount": 2,
+    "corpusFrequency": 0,
+    "dialects": {
+      "KBD": 2
+    },
+    "lexemeIds": [
+      "L-KHEKTOLITRE",
+      "L-KHEKTOMETRE"
+    ],
+    "primaryMeaning": "hekto- (100x birim, ödünç)"
+  },
+  {
+    "id": "WF-NEON",
+    "kind": "loan-family",
+    "rootIds": [],
+    "rootCount": 0,
+    "lexemeCount": 1,
+    "corpusFrequency": 0,
+    "dialects": {
+      "KBD": 1
+    },
+    "lexemeIds": [
+      "L-NEON"
+    ],
+    "primaryMeaning": "neon (ödünç)"
   }
 ]
