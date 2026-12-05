@@ -28189,8 +28189,10 @@
   {
     "id": "WF-F-E-KBD",
     "kind": "root-family",
-    "rootIds": [],
-    "rootCount": 0,
+    "rootIds": [
+      "R-F-E"
+    ],
+    "rootCount": 1,
     "lexemeCount": 1,
     "corpusFrequency": 0,
     "dialects": {
@@ -28198,7 +28200,10 @@
     },
     "lexemeIds": [
       "L-F-E-KBD"
-    ]
+    ],
+    "rootId": "R-F-E",
+    "rootForm": "фӀэ-",
+    "primaryMeaning": "üstünde/ucunda olma, ayrılma veya irade dışı eylem belirten fiil öneki"
   },
   {
     "id": "WF-F-SUCK",
@@ -30142,10 +30147,10 @@
       "R-XU_2"
     ],
     "rootCount": 12,
-    "lexemeCount": 33,
+    "lexemeCount": 34,
     "corpusFrequency": 1331,
     "dialects": {
-      "COMMON": 6,
+      "COMMON": 7,
       "KBD": 27
     },
     "lexemeIds": [
@@ -30176,6 +30181,7 @@
       "L-F-ESHCHKHUGHUEY",
       "L-F-ESHCHKHUNYDZHEU",
       "L-AUTO-00682",
+      "L-AUTO-01362",
       "L-AUTO-01595",
       "L-AUTO-01608",
       "L-WIKT-KBD-29456",
@@ -43480,8 +43486,10 @@
   {
     "id": "WF-IRE",
     "kind": "root-family",
-    "rootIds": [],
-    "rootCount": 0,
+    "rootIds": [
+      "R-IRE"
+    ],
+    "rootCount": 1,
     "lexemeCount": 1,
     "corpusFrequency": 0,
     "dialects": {
@@ -43489,13 +43497,18 @@
     },
     "lexemeIds": [
       "L-IRE"
-    ]
+    ],
+    "rootId": "R-IRE",
+    "rootForm": "ире-",
+    "primaryMeaning": "bırak, varsın, olsun (3. tekil şahıs emir/istek öneki)"
   },
   {
     "id": "WF-IRI",
     "kind": "root-family",
-    "rootIds": [],
-    "rootCount": 0,
+    "rootIds": [
+      "R-IRI"
+    ],
+    "rootCount": 1,
     "lexemeCount": 1,
     "corpusFrequency": 0,
     "dialects": {
@@ -43503,7 +43516,10 @@
     },
     "lexemeIds": [
       "L-IRI"
-    ]
+    ],
+    "rootId": "R-IRI",
+    "rootForm": "ири-",
+    "primaryMeaning": "ile, boyunca, vasıtasıyla (fiil öneki)"
   },
   {
     "id": "WF-IRIDZEN",
@@ -53575,8 +53591,10 @@
   {
     "id": "WF-KHUTXEM",
     "kind": "root-family",
-    "rootIds": [],
-    "rootCount": 0,
+    "rootIds": [
+      "R-KHUT"
+    ],
+    "rootCount": 1,
     "lexemeCount": 1,
     "corpusFrequency": 0,
     "dialects": {
@@ -53584,7 +53602,10 @@
     },
     "lexemeIds": [
       "L-KHUTXEM"
-    ]
+    ],
+    "rootId": "R-KHUT",
+    "rootForm": "хъут",
+    "primaryMeaning": "Çinli, Hıtay (etnonim)"
   },
   {
     "id": "WF-KHUZH",
@@ -54697,20 +54718,6 @@
       "L-WIKT-KBD-31119",
       "L-WIKT-KBD-33240",
       "L-APAZHEV-G12-10"
-    ]
-  },
-  {
-    "id": "WF-KH_KHU",
-    "kind": "alphabet",
-    "rootIds": [],
-    "rootCount": 0,
-    "lexemeCount": 1,
-    "corpusFrequency": 0,
-    "dialects": {
-      "ADY": 1
-    },
-    "lexemeIds": [
-      "L-KH-KHU"
     ]
   },
   {
@@ -72216,8 +72223,10 @@
   {
     "id": "WF-MEZHDZHYTAK",
     "kind": "loan-family",
-    "rootIds": [],
-    "rootCount": 0,
+    "rootIds": [
+      "R-LOAN-MASJID"
+    ],
+    "rootCount": 1,
     "lexemeCount": 1,
     "corpusFrequency": 0,
     "dialects": {
@@ -72225,7 +72234,10 @@
     },
     "lexemeIds": [
       "L-MEZHDZHYTAK-UE"
-    ]
+    ],
+    "rootId": "R-LOAN-MASJID",
+    "rootForm": "мэжджыт",
+    "primaryMeaning": "cami, mescit (< Ar. masjid)"
   },
   {
     "id": "WF-MEZHEL",
@@ -82721,10 +82733,10 @@
       "R-ZHYZH"
     ],
     "rootCount": 158,
-    "lexemeCount": 605,
+    "lexemeCount": 606,
     "corpusFrequency": 22221,
     "dialects": {
-      "COMMON": 207,
+      "COMMON": 208,
       "KBD": 319,
       "ADY": 79
     },
@@ -83282,6 +83294,7 @@
       "L-AUTO-00976",
       "L-AUTO-00977",
       "L-AUTO-00978",
+      "L-AUTO-01402",
       "L-AUTO-01405",
       "L-KBD-01780",
       "L-WIKT-KBD-28405",
@@ -88887,13 +88900,14 @@
       "R-PRYEZIDYENT"
     ],
     "rootCount": 1,
-    "lexemeCount": 1,
+    "lexemeCount": 2,
     "corpusFrequency": 0,
     "dialects": {
-      "KBD": 1
+      "KBD": 2
     },
     "lexemeIds": [
-      "L-PREZIDENT"
+      "L-PREZIDENT",
+      "L-AUTO-01509"
     ]
   },
   {
@@ -92628,8 +92642,10 @@
   {
     "id": "WF-PXY",
     "kind": "root-family",
-    "rootIds": [],
-    "rootCount": 0,
+    "rootIds": [
+      "R-PXY"
+    ],
+    "rootCount": 1,
     "lexemeCount": 1,
     "corpusFrequency": 0,
     "dialects": {
@@ -92637,7 +92653,10 @@
     },
     "lexemeIds": [
       "L-PXY"
-    ]
+    ],
+    "rootId": "R-PXY",
+    "rootForm": "пхы-",
+    "primaryMeaning": "içinden, arasından geçme hareketini belirten fiil öneki"
   },
   {
     "id": "WF-PXYK_YP_ENSH",
@@ -93437,8 +93456,10 @@
   {
     "id": "WF-PYRY",
     "kind": "root-family",
-    "rootIds": [],
-    "rootCount": 0,
+    "rootIds": [
+      "R-PYRY"
+    ],
+    "rootCount": 1,
     "lexemeCount": 1,
     "corpusFrequency": 0,
     "dialects": {
@@ -93446,7 +93467,10 @@
     },
     "lexemeIds": [
       "L-PYRY"
-    ]
+    ],
+    "rootId": "R-PYRY",
+    "rootForm": "пыры-",
+    "primaryMeaning": "üstünden, ötesine geçme/aşma belirten fiil öneki"
   },
   {
     "id": "WF-PYRYP",
@@ -99830,13 +99854,14 @@
       "R-LOAN-SAUGHET"
     ],
     "rootCount": 1,
-    "lexemeCount": 1,
+    "lexemeCount": 2,
     "corpusFrequency": 34,
     "dialects": {
-      "COMMON": 1
+      "COMMON": 2
     },
     "lexemeIds": [
-      "L-SAUGHET"
+      "L-SAUGHET",
+      "L-AUTO-01370"
     ]
   },
   {
@@ -103957,10 +103982,10 @@
       "R-ZHESHCH_2"
     ],
     "rootCount": 89,
-    "lexemeCount": 458,
+    "lexemeCount": 459,
     "corpusFrequency": 10130,
     "dialects": {
-      "COMMON": 178,
+      "COMMON": 179,
       "KBD": 194,
       "ADY": 86
     },
@@ -104399,6 +104424,7 @@
       "L-AUTO-01196",
       "L-AUTO-01197",
       "L-AUTO-01215",
+      "L-AUTO-01393",
       "L-AUTO-01662",
       "L-AUTO-01682",
       "L-KBD-04803",
@@ -116260,15 +116286,16 @@
       "R-T1U"
     ],
     "rootCount": 1,
-    "lexemeCount": 11,
+    "lexemeCount": 12,
     "corpusFrequency": 0,
     "dialects": {
       "KBD": 8,
-      "COMMON": 3
+      "COMMON": 4
     },
     "lexemeIds": [
       "L-T-UUE",
       "L-T-UALE",
+      "L-AUTO-01570",
       "L-AUTO-01577",
       "L-AUTO-01681",
       "L-AUTO-01686",
@@ -117881,8 +117908,10 @@
   {
     "id": "WF-TEME",
     "kind": "root-family",
-    "rootIds": [],
-    "rootCount": 0,
+    "rootIds": [
+      "R-TEME"
+    ],
+    "rootCount": 1,
     "lexemeCount": 1,
     "corpusFrequency": 0,
     "dialects": {
@@ -117890,7 +117919,10 @@
     },
     "lexemeIds": [
       "L-TEME"
-    ]
+    ],
+    "rootId": "R-TEME",
+    "rootForm": "-тэмэ",
+    "primaryMeaning": "koşul/şart eki: eğer"
   },
   {
     "id": "WF-TEMEM",
@@ -121170,20 +121202,6 @@
     },
     "lexemeIds": [
       "L-TOVARISHCH"
-    ]
-  },
-  {
-    "id": "WF-TR",
-    "kind": "root-family",
-    "rootIds": [],
-    "rootCount": 0,
-    "lexemeCount": 1,
-    "corpusFrequency": 0,
-    "dialects": {
-      "KBD": 1
-    },
-    "lexemeIds": [
-      "L-TR"
     ]
   },
   {
@@ -143306,11 +143324,11 @@
       "R-ZEM"
     ],
     "rootCount": 3,
-    "lexemeCount": 15,
+    "lexemeCount": 16,
     "corpusFrequency": 529,
     "dialects": {
       "COMMON": 8,
-      "KBD": 7
+      "KBD": 8
     },
     "lexemeIds": [
       "L-ZEMAN",
@@ -143327,7 +143345,8 @@
       "L-KBD-01702",
       "L-ZEMYSHCHHYU",
       "L-ZEMANZEMANK-ERE",
-      "L-AUTO-00657"
+      "L-AUTO-00657",
+      "L-WIKT-KBD-35155"
     ]
   },
   {
@@ -151362,15 +151381,16 @@
       "R-SHCHY1E"
     ],
     "rootCount": 1,
-    "lexemeCount": 8,
+    "lexemeCount": 9,
     "corpusFrequency": 0,
     "dialects": {
       "KBD": 7,
-      "COMMON": 1
+      "COMMON": 2
     },
     "lexemeIds": [
       "L-SHCHY-EIN",
       "L-AUTO-01358",
+      "L-AUTO-01434",
       "L-SHCHY1EULYTE",
       "L-SHCHY1EUULYTEN",
       "L-KBDNEW-41026",
@@ -156178,14 +156198,15 @@
       "R-LOAN-ALAMAT"
     ],
     "rootCount": 1,
-    "lexemeCount": 2,
+    "lexemeCount": 3,
     "corpusFrequency": 0,
     "dialects": {
-      "KBD": 2
+      "KBD": 3
     },
     "lexemeIds": [
       "L-WIKT-KBD-28440",
-      "L-WIKT-KBD-28441"
+      "L-WIKT-KBD-28441",
+      "L-WIKT-KBD-32538"
     ]
   },
   {
@@ -163498,5 +163519,62 @@
     "rootId": "R-SHCH1YFASHCHKHE",
     "rootForm": "щӀыфащхэ",
     "primaryMeaning": "uyuz (hastalığı)"
+  },
+  {
+    "id": "WF-PALH-DURATION",
+    "kind": "root-family",
+    "rootIds": [
+      "R-PALH"
+    ],
+    "rootCount": 1,
+    "lexemeCount": 1,
+    "corpusFrequency": 0,
+    "dialects": {
+      "COMMON": 1
+    },
+    "lexemeIds": [
+      "L-AUTO-01431"
+    ],
+    "rootId": "R-PALH",
+    "rootForm": "пӀалъ",
+    "primaryMeaning": "Süre, mühlet, sıklık"
+  },
+  {
+    "id": "WF-ME-KOKU",
+    "kind": "root-family",
+    "rootIds": [
+      "R-ME"
+    ],
+    "rootCount": 1,
+    "lexemeCount": 1,
+    "corpusFrequency": 0,
+    "dialects": {
+      "COMMON": 1
+    },
+    "lexemeIds": [
+      "L-AUTO-01467"
+    ],
+    "rootId": "R-ME",
+    "rootForm": "мэ",
+    "primaryMeaning": "koku, rayiha"
+  },
+  {
+    "id": "WF-LOAN-QABYL",
+    "kind": "loan-family",
+    "rootIds": [
+      "R-LOAN-QABYL"
+    ],
+    "rootCount": 1,
+    "lexemeCount": 1,
+    "corpusFrequency": 0,
+    "dialects": {
+      "KBD": 1
+    },
+    "lexemeIds": [
+      "L-WIKT-KBD-32504"
+    ],
+    "rootId": "R-LOAN-QABYL",
+    "rootForm": "къабыл",
+    "primaryMeaning": "kabul, uygun görme (< Ar. qabul)"
   }
 ]

@@ -8013,6 +8013,7 @@
       "L-F-ESHCHKHUGHUEY",
       "L-F-ESHCHKHUNYDZHEU",
       "L-AUTO-00682",
+      "L-AUTO-01362",
       "L-AUTO-01595",
       "L-AUTO-01608",
       "L-WIKT-KBD-29456",
@@ -8021,7 +8022,7 @@
       "L-APAZHEV-P2-007"
     ],
     "productivity": {
-      "totalLexemes": 33,
+      "totalLexemes": 34,
       "corpusFrequency": 1331
     },
     "conceptIds": [
@@ -22117,6 +22118,7 @@
       "L-AUTO-00976",
       "L-AUTO-00977",
       "L-AUTO-00978",
+      "L-AUTO-01402",
       "L-AUTO-01405",
       "L-KBD-01780",
       "L-WIKT-KBD-28405",
@@ -22171,7 +22173,7 @@
       "L-APAZHEV-XAB-36"
     ],
     "productivity": {
-      "totalLexemes": 605,
+      "totalLexemes": 606,
       "corpusFrequency": 22221
     },
     "rootForm": "пэ",
@@ -25064,10 +25066,11 @@
     "id": "WF-SAUGHET",
     "_source": "roots.json",
     "lexemeIds": [
-      "L-SAUGHET"
+      "L-SAUGHET",
+      "L-AUTO-01370"
     ],
     "productivity": {
-      "totalLexemes": 1,
+      "totalLexemes": 2,
       "corpusFrequency": 34
     },
     "conceptIds": [
@@ -28069,6 +28072,7 @@
       "L-AUTO-01196",
       "L-AUTO-01197",
       "L-AUTO-01215",
+      "L-AUTO-01393",
       "L-AUTO-01662",
       "L-AUTO-01682",
       "L-KBD-04803",
@@ -28095,7 +28099,7 @@
       "L-CH1EGH-ADY"
     ],
     "productivity": {
-      "totalLexemes": 458,
+      "totalLexemes": 459,
       "corpusFrequency": 10130
     },
     "rootForm": "щы",
@@ -36377,10 +36381,11 @@
       "L-KBD-01702",
       "L-ZEMYSHCHHYU",
       "L-ZEMANZEMANK-ERE",
-      "L-AUTO-00657"
+      "L-AUTO-00657",
+      "L-WIKT-KBD-35155"
     ],
     "productivity": {
-      "totalLexemes": 15,
+      "totalLexemes": 16,
       "corpusFrequency": 529
     },
     "conceptIds": [
@@ -60805,6 +60810,7 @@
     "lexemeIds": [
       "L-T-UUE",
       "L-T-UALE",
+      "L-AUTO-01570",
       "L-AUTO-01577",
       "L-AUTO-01681",
       "L-AUTO-01686",
@@ -60817,7 +60823,7 @@
     ],
     "notes": "iki (sayı) ailesi (тӀу).",
     "productivity": {
-      "totalLexemes": 11,
+      "totalLexemes": 12,
       "corpusFrequency": 0
     },
     "_source": "lexemes-sync-2026",
@@ -72178,11 +72184,12 @@
     ],
     "morphemeIds": [],
     "lexemeIds": [
-      "L-PREZIDENT"
+      "L-PREZIDENT",
+      "L-AUTO-01509"
     ],
     "notes": "başkan ailesi (президент).",
     "productivity": {
-      "totalLexemes": 1,
+      "totalLexemes": 2,
       "corpusFrequency": 0
     },
     "_source": "lexemes-sync-2026",
@@ -139246,25 +139253,6 @@
     "rootId": "R-KUE"
   },
   {
-    "id": "WF-KH_KHU",
-    "conceptIds": [
-      "QI_QU_QHI"
-    ],
-    "morphemeIds": [],
-    "notes": "karisik govde ailesi - batch 21",
-    "_source": "mixed-batch21-2026-safe",
-    "lexemeIds": [
-      "L-KH-KHU"
-    ],
-    "productivity": {
-      "lemmaCount": 1,
-      "totalLexemes": 1,
-      "corpusFrequency": 0
-    },
-    "rootForm": "КХЪ-КХЪУ",
-    "rootId": null
-  },
-  {
     "id": "WF-KHUAK_EPYK",
     "conceptIds": [
       "CONIFEROUS"
@@ -146770,8 +146758,12 @@
       "totalLexemes": 1,
       "corpusFrequency": 0
     },
-    "rootForm": "мэжджытакӀуэ",
-    "rootId": null
+    "rootForm": "мэжджыт",
+    "rootId": "R-LOAN-MASJID",
+    "rootIds": [
+      "R-LOAN-MASJID"
+    ],
+    "primaryMeaning": "cami, mescit (< Ar. masjid)"
   },
   {
     "id": "WF-MEZHEREY",
@@ -160673,8 +160665,12 @@
       "totalLexemes": 1,
       "corpusFrequency": 0
     },
-    "rootForm": "хъутхэм",
-    "rootId": null
+    "rootForm": "хъут",
+    "rootId": "R-KHUT",
+    "rootIds": [
+      "R-KHUT"
+    ],
+    "primaryMeaning": "Çinli, Hıtay (etnonim)"
   },
   {
     "id": "WF-KHUFYNSHCH",
@@ -167222,7 +167218,9 @@
   },
   {
     "id": "WF-PXY",
-    "rootIds": [],
+    "rootIds": [
+      "R-PXY"
+    ],
     "conceptIds": [
       "MOVEMENT"
     ],
@@ -167237,30 +167235,14 @@
       "corpusFrequency": 0
     },
     "rootForm": "пхы-",
-    "rootId": null
-  },
-  {
-    "id": "WF-TR",
-    "rootIds": [],
-    "conceptIds": [
-      "VERB"
-    ],
-    "morphemeIds": [],
-    "notes": "Tekil aile (yetim affix, _236)",
-    "_source": "word_families.json",
-    "lexemeIds": [
-      "L-TR"
-    ],
-    "productivity": {
-      "totalLexemes": 1,
-      "corpusFrequency": 0
-    },
-    "rootForm": "тр-",
-    "rootId": null
+    "rootId": "R-PXY",
+    "primaryMeaning": "içinden, arasından geçme hareketini belirten fiil öneki"
   },
   {
     "id": "WF-F-E-KBD",
-    "rootIds": [],
+    "rootIds": [
+      "R-F-E"
+    ],
     "conceptIds": [
       "VERB"
     ],
@@ -167275,7 +167257,8 @@
       "corpusFrequency": 0
     },
     "rootForm": "фӀэ-",
-    "rootId": null
+    "rootId": "R-F-E",
+    "primaryMeaning": "üstünde/ucunda olma, ayrılma veya irade dışı eylem belirten fiil öneki"
   },
   {
     "id": "WF-RI",
@@ -167300,7 +167283,9 @@
   },
   {
     "id": "WF-TEME",
-    "rootIds": [],
+    "rootIds": [
+      "R-TEME"
+    ],
     "conceptIds": [
       "IF"
     ],
@@ -167315,11 +167300,14 @@
       "corpusFrequency": 0
     },
     "rootForm": "-тэмэ",
-    "rootId": null
+    "rootId": "R-TEME",
+    "primaryMeaning": "koşul/şart eki: eğer"
   },
   {
     "id": "WF-IRE",
-    "rootIds": [],
+    "rootIds": [
+      "R-IRE"
+    ],
     "conceptIds": [
       "LET"
     ],
@@ -167334,11 +167322,14 @@
       "corpusFrequency": 0
     },
     "rootForm": "ире-",
-    "rootId": null
+    "rootId": "R-IRE",
+    "primaryMeaning": "bırak, varsın, olsun (3. tekil şahıs emir/istek öneki)"
   },
   {
     "id": "WF-IRI",
-    "rootIds": [],
+    "rootIds": [
+      "R-IRI"
+    ],
     "conceptIds": [
       "TYPE_PREPOSITION_DEFINITIONS_1_ALONG"
     ],
@@ -167353,11 +167344,14 @@
       "corpusFrequency": 0
     },
     "rootForm": "ири-",
-    "rootId": null
+    "rootId": "R-IRI",
+    "primaryMeaning": "ile, boyunca, vasıtasıyla (fiil öneki)"
   },
   {
     "id": "WF-PYRY",
-    "rootIds": [],
+    "rootIds": [
+      "R-PYRY"
+    ],
     "conceptIds": [
       "OBJECT"
     ],
@@ -167372,7 +167366,8 @@
       "corpusFrequency": 0
     },
     "rootForm": "пыры-",
-    "rootId": null
+    "rootId": "R-PYRY",
+    "primaryMeaning": "üstünden, ötesine geçme/aşma belirten fiil öneki"
   },
   {
     "id": "WF-PSHYNALHE",
@@ -173212,6 +173207,7 @@
     "lexemeIds": [
       "L-SHCHY-EIN",
       "L-AUTO-01358",
+      "L-AUTO-01434",
       "L-SHCHY1EULYTE",
       "L-SHCHY1EUULYTEN",
       "L-KBDNEW-41026",
@@ -173220,7 +173216,7 @@
       "L-APAZHEV-G5-02"
     ],
     "productivity": {
-      "totalLexemes": 8,
+      "totalLexemes": 9,
       "corpusFrequency": 0
     },
     "rootForm": "щыӀэ",
@@ -179002,10 +178998,11 @@
     "notes": "хьэлэмэт = Alamet, harikulade (odunc)",
     "lexemeIds": [
       "L-WIKT-KBD-28440",
-      "L-WIKT-KBD-28441"
+      "L-WIKT-KBD-28441",
+      "L-WIKT-KBD-32538"
     ],
     "productivity": {
-      "totalLexemes": 2,
+      "totalLexemes": 3,
       "corpusFrequency": 0
     },
     "rootForm": "хьэлэмэт",
@@ -188488,5 +188485,65 @@
     "rootForm": "щӀыфащхэ",
     "rootId": "R-SHCH1YFASHCHKHE",
     "primaryMeaning": "uyuz (hastalığı)"
+  },
+  {
+    "id": "WF-PALH-DURATION",
+    "conceptIds": [
+      "FREQUENCY"
+    ],
+    "morphemeIds": [],
+    "notes": "Paket 4A yeni süre/sıklık ailesi (R-PALH)",
+    "_source": "curation-paket4a",
+    "lexemeIds": [
+      "L-AUTO-01431"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "пӀалъ",
+    "rootId": "R-PALH",
+    "primaryMeaning": "Süre, mühlet, sıklık"
+  },
+  {
+    "id": "WF-ME-KOKU",
+    "conceptIds": [
+      "SMELL"
+    ],
+    "morphemeIds": [],
+    "notes": "Paket 4A yeni aile",
+    "_source": "curation-paket4a",
+    "lexemeIds": [
+      "L-AUTO-01467"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "мэ",
+    "rootId": "R-ME",
+    "primaryMeaning": "koku, rayiha"
+  },
+  {
+    "id": "WF-LOAN-QABYL",
+    "conceptIds": [
+      "CONSIDER_STH_RIGHT"
+    ],
+    "morphemeIds": [],
+    "notes": "Paket 4A yeni aile",
+    "_source": "curation-paket4a",
+    "lexemeIds": [
+      "L-WIKT-KBD-32504"
+    ],
+    "productivity": {
+      "lemmaCount": 1,
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "rootForm": "къабыл",
+    "rootId": "R-LOAN-QABYL",
+    "primaryMeaning": "kabul, uygun görme (< Ar. qabul)"
   }
 ]
