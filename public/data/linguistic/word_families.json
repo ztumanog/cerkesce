@@ -1537,9 +1537,11 @@
       "ROTATE_AWAY",
       "SADDLE",
       "SECRET",
+      "SEVERAL",
       "SIBLING",
       "STITCH",
       "SUBSEQUENTLY",
+      "THIRD",
       "THORN",
       "UNCLE_MATERNAL",
       "WASP",
@@ -2987,12 +2989,14 @@
       "BODY_PART",
       "CLOSE",
       "COME",
+      "DETACH",
       "EAGLE",
       "FREEZE",
       "HAPPEN",
       "JUMP",
       "KHEKHYGUE_37936",
       "KUENSHYBEM_HEL_U_SCHYTA_PH_E_P_A",
+      "MARSH",
       "MOVE",
       "ORNAMENT_STAMP",
       "OTHER",
@@ -3010,7 +3014,6 @@
       "THE_LOWER_PART_OF_THE_UNDERARM",
       "THORACIC_VERTEBRAE_BGE_UPSH_EM_I",
       "THROW",
-      "WHERE",
       "XIPHOID_CARTILAGE_OF_THE_BREAST",
       "YEAR"
     ],
@@ -3365,6 +3368,7 @@
       "DISPERSE",
       "DOOR",
       "ENOUGH",
+      "EVEN",
       "FEAR",
       "FLY",
       "FOOT",
@@ -7991,6 +7995,7 @@
       "NONDESCRIPT",
       "NURTURE",
       "OTHER",
+      "PALE",
       "PALENESS",
       "PERSON",
       "PLACE",
@@ -8589,6 +8594,7 @@
       "COLOR",
       "CONSIDER_SUITABLE_YOURSELF",
       "CONTAINER",
+      "COVER",
       "CRAFT",
       "DOCUMENT",
       "DOG",
@@ -8609,7 +8615,6 @@
       "LEATHER_CAFTAN",
       "LIGHT",
       "METER",
-      "MOVE",
       "NATURE",
       "NEWISH",
       "OWL",
@@ -11320,6 +11325,7 @@
       "FOOTWEAR",
       "FOR",
       "FRONT",
+      "FUNERAL",
       "FURNITURE",
       "GIFT",
       "GRAVE",
@@ -11360,6 +11366,7 @@
       "SEE",
       "SHEEP",
       "SHORT",
+      "SOUP",
       "SPECIALLY_FENCED_OFF_PLACE",
       "SWARM_MIDGES",
       "SYCOPHANT_NESS",
@@ -12474,7 +12481,7 @@
       "R-IZ"
     ],
     "conceptIds": [
-      "ANTONYM",
+      "FULL",
       "HANDFUL",
       "STRAIN_STH_INTO"
     ],
@@ -13268,6 +13275,7 @@
       "ANAPA",
       "CITY",
       "DERBENT",
+      "DUTY",
       "FIRE",
       "FORT",
       "FORTRESS",
@@ -14304,6 +14312,7 @@
       "ANT",
       "ARMY",
       "ATTENTION",
+      "AT_LEAST",
       "BACK",
       "BAD",
       "BAG",
@@ -14348,6 +14357,7 @@
       "HORSE",
       "HOWEVER",
       "HOWL",
+      "IF",
       "JUMP",
       "KARINCA",
       "LACK",
@@ -15815,6 +15825,7 @@
       "corpusFrequency": 25
     },
     "conceptIds": [
+      "CARE",
       "CARRY",
       "CATCH",
       "COME",
@@ -16979,6 +16990,7 @@
       "TRAVERSE",
       "TRIUMPH",
       "TROPHY_MAKER",
+      "TROT",
       "UNAPPROACHABLE",
       "UNSEEMLY",
       "VISIT",
@@ -22136,6 +22148,7 @@
       "STRICT",
       "SUCH",
       "SUN",
+      "SURPRISE",
       "SVANS",
       "SWARM_MIDGES",
       "SWAYING",
@@ -22369,7 +22382,7 @@
     ],
     "conceptIds": [
       "BROWBAND",
-      "CH_BUMP_HEADS",
+      "BUMP",
       "GOOD",
       "HIT",
       "LOOK",
@@ -22716,6 +22729,7 @@
       "corpusFrequency": 404
     },
     "conceptIds": [
+      "ARENA",
       "ARGUE",
       "BEND",
       "CARELESS",
@@ -24541,7 +24555,6 @@
       "ACROSS",
       "ATTIC",
       "CATTLE",
-      "DOWN",
       "FIDGETY_RESTLESS",
       "FOOT",
       "INCLUDE",
@@ -24549,6 +24562,7 @@
       "MOVE",
       "NAVY_BLUE",
       "OBJECT",
+      "SNAP",
       "SPREAD"
     ],
     "rootForm": "пкъым",
@@ -24770,6 +24784,7 @@
       "KUENSHYBEM_HEL_U_SCHYTA_PH_E_P_A",
       "LARGE_TWO_MAN_CROSSCUT_SAW",
       "MAN",
+      "MEASURE",
       "MOLD_FOR_CASTING",
       "MOVE",
       "MUZIK",
@@ -25028,6 +25043,7 @@
       "corpusFrequency": 737
     },
     "conceptIds": [
+      "APPEARANCE",
       "DUSUNMEK",
       "FOR",
       "HATE",
@@ -25204,7 +25220,7 @@
       "corpusFrequency": 97
     },
     "conceptIds": [
-      "BASIS",
+      "ACCORDING_TO",
       "PARTS_PIECES"
     ],
     "rootForm": "ипкъ",
@@ -25407,6 +25423,7 @@
       "GARRULITY",
       "GEORGIAN",
       "HAND",
+      "HOMESTEAD",
       "INTERVIEW",
       "IN_THIS_CASE",
       "KONUSMA",
@@ -25427,7 +25444,6 @@
       "PREFIX",
       "PROMISE",
       "RESIDENTS_NOM",
-      "ROOT_FOUNDATION",
       "ROOT_NOMINATIVE",
       "SOMETHING",
       "SOZLUK",
@@ -25920,6 +25936,7 @@
       "FOR",
       "FORGET",
       "GOOD",
+      "HOW",
       "KITCHEN",
       "MORNING",
       "MOVE",
@@ -27101,8 +27118,8 @@
     "conceptIds": [
       "ANIMAL",
       "BIRD",
-      "BOS",
       "BOY",
+      "CLEAN",
       "CLEANLY",
       "CRUELTY",
       "DAGGER",
@@ -27811,6 +27828,7 @@
       "HARDENED",
       "HUSHCHCH_XB",
       "LOOK",
+      "MEDICINE",
       "PHARMACY",
       "PLANT",
       "RUDELY",
@@ -28606,6 +28624,7 @@
       "GREATLY",
       "GROUND",
       "HEAD",
+      "HOLE",
       "IMPUDENT",
       "JOIN",
       "JOY",
@@ -30213,6 +30232,7 @@
       "CH_GROW",
       "CH_TO_DO_SOMETHING_INADVERTENTLY",
       "CLING_HARASS_VERB",
+      "CLOSE",
       "CLOSE_DOOR",
       "CLOTH",
       "CLOTHE",
@@ -30335,6 +30355,7 @@
       "MILK_ANIMAL",
       "MIND",
       "MISS_TARGET",
+      "MOURNING",
       "MOVE",
       "NECKLACE",
       "NEIGH",
@@ -32588,11 +32609,13 @@
       "DOOR_FRAME",
       "DOWN",
       "DRAG",
+      "DUMP",
       "EARTH_GLOBE",
       "EAR_GRAIN",
       "EMERGE",
       "EMPTY",
       "EVENING",
+      "EVERY",
       "EXECUTION",
       "EXIT",
       "EXPEL",
@@ -32882,6 +32905,7 @@
       "EDITOR",
       "EDITORIAL",
       "FALL",
+      "FREE_SELF",
       "FURNITURE",
       "GABILISM",
       "GO_CRAZY",
@@ -34417,6 +34441,7 @@
       "corpusFrequency": 291
     },
     "conceptIds": [
+      "AND_OTHERS",
       "DISPENSARY",
       "FALL_ILL",
       "HOSPITAL",
@@ -34492,6 +34517,7 @@
       "A_FLAT_AND_ROUND_STONE_WITH_TWO",
       "BAHARATLI",
       "CHEESE",
+      "EGYPTIAN",
       "MAN",
       "SARISIN",
       "SEASONING_MAKER",
@@ -35016,7 +35042,6 @@
       "JUSTICE",
       "LOOSEN_UP",
       "MOUTH",
-      "MOVE",
       "NEAT",
       "NOT",
       "PLANT_KINGDOM",
@@ -35028,6 +35053,7 @@
       "STICKY",
       "STRETCH",
       "THAT",
+      "THAW",
       "TO_UNTIE",
       "WOMAN",
       "ZEKIERETIETYKI"
@@ -36972,6 +36998,7 @@
     ],
     "conceptIds": [
       "ANTONYM",
+      "INTERJECTION",
       "NOT",
       "TAKE"
     ],
@@ -39025,6 +39052,7 @@
       "MOVE",
       "NAIL",
       "NAMESAKE",
+      "NEARBY",
       "NEGLECT",
       "NEWLYWED",
       "NOT",
@@ -41882,6 +41910,7 @@
       "TIME",
       "UKRAINIAN",
       "UPPER_PARTS_VILLAGE_SETTLEMENT",
+      "VILLAGE",
       "ZHYLEM_AND_BYNZHEM_KYIK_YK_A_TS"
     ],
     "rootForm": "жылэ",
@@ -50208,6 +50237,8 @@
       "COME",
       "COMPASSION",
       "CONTAINER",
+      "CUNNING",
+      "DAMAGE",
       "DEFECT",
       "DESCENDANTS",
       "ENTWINE_BOTTOM_TWIGS",
@@ -56124,6 +56155,7 @@
       "PEOPLE",
       "PLACE",
       "PUT",
+      "PUT_IN_MOUTH",
       "RESIDENT",
       "SIT",
       "SIT_BEFORE",
@@ -62040,7 +62072,6 @@
       "CAUSATIVE_FOR",
       "CAUSATIVE_FOR_I",
       "CH_AGAIN_MERGE",
-      "CH_CONNECTING",
       "CLIMB_DOWN_AGAIN_FOR_SB",
       "COME",
       "COME_CLOSE_TO",
@@ -62079,6 +62110,7 @@
       "GROOM",
       "HAVE",
       "HURRY",
+      "JOIN",
       "JOY",
       "LAY",
       "LET",
@@ -62108,6 +62140,7 @@
       "PULLING_YOURSELF_UP",
       "PUT",
       "REACH",
+      "RUSH",
       "SCHEDULE",
       "SEE",
       "SEND_EACH_OTHER",
@@ -64069,6 +64102,7 @@
       "GREEN",
       "MOVE",
       "SINIF",
+      "SMEAR",
       "WHITEWASH"
     ],
     "morphemeIds": [],
@@ -66443,8 +66477,8 @@
       "COLOR",
       "CRAFT",
       "FAIRHAIRED",
+      "FEATHER",
       "FEATHER_GRASS",
-      "FEATHER_OF_THE_FEATHER",
       "FLUFF",
       "FORTY",
       "FRINGE_FROM_MOROCCO",
@@ -67215,7 +67249,6 @@
       "CERVICAL_VERTEBRA",
       "CH_BLOW_THROUGH",
       "CH_CM_BZHE_BYNHEM_TEPSCHIYKIASCH",
-      "CH_CRAWL",
       "CH_SLIDE",
       "COLLAR",
       "COME_OUT",
@@ -69479,6 +69512,7 @@
       "PERSON_OCCUPATION",
       "PLACE",
       "PULL",
+      "RECOVER",
       "SEIZE_EACH_OTHER",
       "SHOOT",
       "SLAUGHTER",
@@ -69698,7 +69732,7 @@
       "CH_AGAIN_WEAKEN",
       "LOOSEN",
       "MOVE",
-      "STRONG"
+      "WEAKEN"
     ],
     "morphemeIds": [],
     "lexemeIds": [
@@ -70257,6 +70291,7 @@
     "conceptIds": [
       "BENEFIT",
       "BE_ALONE",
+      "BREAK",
       "CH_BLEND",
       "CH_CLIMB",
       "COMPASSION",
@@ -71430,6 +71465,7 @@
       "DOWN",
       "GO_DOWN",
       "HUMILIATION",
+      "LOWER",
       "LOWERING",
       "LOWER_THAN",
       "MOVE"
@@ -71906,6 +71942,7 @@
       "LEAVE_SB_SECRETLY",
       "QUIETLY",
       "SLIP_AWAY",
+      "SNEAK",
       "STEAL"
     ],
     "morphemeIds": [],
@@ -73688,6 +73725,7 @@
       "MOD_DIALECT",
       "MOVE",
       "PART",
+      "PICK",
       "PLACE",
       "PRECIPITATION",
       "SIDE_DISH",
@@ -74793,13 +74831,13 @@
     "conceptIds": [
       "ACTION",
       "BE_LOOSELY_TIED",
-      "CH_BE_IRREGULARLY_FOLDED",
       "CH_HANG",
       "COME",
       "DANGLE",
       "DOWN",
       "DROOP_HANG_OVER_ONE",
       "FLOPPY",
+      "FOLD",
       "FOR",
       "FREELY",
       "GRIMACE",
@@ -76387,9 +76425,9 @@
     "rootId": "R-YH",
     "conceptIds": [
       "ADJ",
-      "AHI",
       "COOWNERS",
       "DISORDER",
+      "GROAN",
       "JOY",
       "KRAVI_INFECTION",
       "SPOIL"
@@ -78706,9 +78744,9 @@
     "rootId": "R-BLEBL",
     "conceptIds": [
       "CAUSATIVE_FOR",
-      "CH_OVERHANG",
       "DANGLE",
       "HANG",
+      "OVERHANG",
       "WHERE"
     ],
     "morphemeIds": [],
@@ -80329,9 +80367,9 @@
     "rootId": "R-THEL",
     "conceptIds": [
       "CHOKE",
+      "DROWN",
       "STRANGLE",
-      "SUFFOCATE",
-      "WHAT"
+      "SUFFOCATE"
     ],
     "morphemeIds": [],
     "lexemeIds": [
@@ -81263,7 +81301,6 @@
     "rootId": "R-SHCHEX",
     "conceptIds": [
       "COLLAPSE",
-      "DROP",
       "FALL",
       "MOVE",
       "PLACE_OF_IS_NOT_A_GOOD_ONE_CH_TO",
@@ -82800,7 +82837,7 @@
     "id": "WF-MEKHCHEME",
     "rootId": "R-MEKHCHEME",
     "conceptIds": [
-      "WORLD"
+      "COURT"
     ],
     "morphemeIds": [],
     "lexemeIds": [
@@ -94899,6 +94936,7 @@
       "GAME",
       "OTHER",
       "PLACE",
+      "PRISONER",
       "YEAR"
     ],
     "morphemeIds": [],
@@ -177238,6 +177276,7 @@
   {
     "id": "WF-DETKHENE",
     "conceptIds": [
+      "EVERY",
       "WRITE"
     ],
     "morphemeIds": [],
@@ -206738,7 +206777,7 @@
   {
     "id": "WF-XUEY-2",
     "conceptIds": [
-      "SPACE"
+      "CLEARING"
     ],
     "morphemeIds": [],
     "notes": "Paket 7 KARAR-17 es sesli kok ailesi",
@@ -206818,7 +206857,7 @@
   {
     "id": "WF-LEY-2",
     "conceptIds": [
-      "CRUELTY"
+      "INJUSTICE"
     ],
     "morphemeIds": [],
     "notes": "Paket 7 KARAR-17 es sesli kok ailesi",

@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-06T00:26:28.652Z",
+  "generatedAt": "2026-12-06T07:25:09.486Z",
   "posDistribution": {
     "noun": 19202,
-    "verb": 15986,
+    "verb": 15987,
     "adj": 3125,
     "num": 121,
     "part": 94,
@@ -19,8 +19,8 @@
   "posEmpty": 0,
   "invalidPos": 0,
   "posMismatch": 0,
-  "formDuplicateGroups": 38,
-  "formDuplicateRecords": 84,
+  "formDuplicateGroups": 39,
+  "formDuplicateRecords": 86,
   "duplicateGroups": [
     {
       "form": "тырку",
@@ -238,6 +238,13 @@
       "ids": [
         "L-TYGHE",
         "L-TYGHE-SUN-ADY"
+      ]
+    },
+    {
+      "form": "къеджэн",
+      "ids": [
+        "L-KEEDZHEN",
+        "L-KEEDZHEN-2"
       ]
     },
     {
