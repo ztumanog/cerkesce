@@ -76,6 +76,22 @@ L-PSYF (MIND→WET? — tanım: ıslak/sulu), L-TEREZ (CORRECT→SCALE? — tan�
 L-ILHHEN (LEG_FOOT→PUT_IN? — tanım: içine koymak), L-XUEMYDEU (NOT→DIFFERENT?),
 L-IPKE (BASIS→ACCORDING_TO? — tanım: -e göre), L-SHCHHEZH (SELF→ANYONE?).
 
+**Concept düzeltme kuyruğu KAPANDI (2026-12-06, Amaltus KR-40k teyitli + kullanıcı
+native speaker onayı; toplam 23 düzeltme + 5 yeni kavram):** Batch 1 (`054066ff`):
+псыф `MIND→WET`, илъхьэн `LEG_FOOT→PUT`, хуэмыдэу `NOT→DIFFERENT`. Batch 2
+(`7527ce05` içinde): фае `FOR→PALE` (бледный — "beyaz" değil "solgun"), дауэ
+`MORNING→HOW`, щыгъуэ `TIME→MOURNING`, мысыр `MAN→EGYPTIAN`, зэран
+`LOVE→DAMAGE` (вред — eski "ayrı/farklı" notu yanlıştı), уеблэмэ
+`WATER_SNAKE→EVEN`, теплъэ `WAIT→APPEARANCE`, къабзэ `BOS→CLEAN`, къалэн
+`CITY→DUTY`, щапхъэ `PLANT_KINGDOM→MEASURE`, хъумэ `SPARE→IF`, на
+`CONE→SURPRISE`, гъунэгъуу `HOUSEWIFE→NEARBY`, бзаджагъэ `LOVE→CUNNING`,
+мыхъуми `SPARE→AT_LEAST`, кӀуэр `GO→TROT`, ипкъ `BASIS→ACCORDING_TO`, щхьэж
+`SELF→EVERY`, L-XUEY-2 `SPACE→CLEARING`, L-LEY-2 `CRUELTY→INJUSTICE`. Kalan
+yaklaşıklar teyitli: шхэн III `SCRATCH` (чесаться), уасэ II `DOWRY` (калым),
+L-TEREZ `CORRECT` (тэрэз I см. тэмэм). concept-tr.json'ye eklenen kavramlar:
+`HOW`, `MOURNING`, `AT_LEAST`, `ACCORDING_TO`, `CLEARING` (teyit aracı:
+`_scripts/Almatus_Sozlukleri.py` — AJAX ucundan 9 Amaltus sözlüğü + yerel sorgu).
+
 **Batch 36 düzeltmesi — тэрэз homonim ayrımı (2026-12-06, kullanıcı kaynak
 teyitli — native speaker; дыгэ-урыс + Адыгэбзэ псалъалъэ):** тэрэз **I** =
 см. тэмэм (doğru/tam) → L-TEREZ concept `CORRECT` **doğru çıktı**, Batch 36'da
