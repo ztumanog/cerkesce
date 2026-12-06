@@ -63,6 +63,7 @@
       "CRASH",
       "CRAWLING",
       "CRIPPLED",
+      "CROWD",
       "DEXTERITY",
       "DRESS",
       "DROP",
@@ -3380,6 +3381,7 @@
       "GO_PAST",
       "GUEST",
       "HANG",
+      "HERB",
       "IMPASSABLE",
       "IN_TANDEM",
       "LACK",
@@ -5347,7 +5349,6 @@
       "FOR",
       "IN_OTHER_WORDS",
       "MOVE",
-      "NAME",
       "OPEN",
       "PART",
       "RUN_UNDER",
@@ -5356,6 +5357,7 @@
       "TEAR_APART",
       "THIS_IS_THE_CAPITULATION_OPTION",
       "TOP",
+      "TRIBE",
       "WEATHERCOCK_MAKER",
       "YIELD"
     ],
@@ -8757,6 +8759,7 @@
       "SERIOUSLY",
       "SOCALLED",
       "TAKE",
+      "TITLE",
       "UNSEEMLY",
       "VERB",
       "YEAR"
@@ -11358,7 +11361,6 @@
       "MILL",
       "MONGREL",
       "MUSLIM",
-      "NAME",
       "NICKNAME",
       "NOT",
       "OVEN",
@@ -11374,6 +11376,8 @@
       "PROFESSION",
       "RAW_DOG_FOOD",
       "READY",
+      "RELIGION",
+      "RELIGIOUS_BOOK",
       "RUIN",
       "SCHOOL",
       "SCOLD",
@@ -12623,7 +12627,6 @@
       "CH_PIERCE",
       "CH_POUR_IN_IN_SMTH_TO_SMB",
       "CH_TURN_AROUND",
-      "CH_WHICH_GROW_ALONGL",
       "CIRCULATION",
       "CLEAN_YOURSELF_OF",
       "CLOUDY",
@@ -12706,6 +12709,7 @@
       "MOVE",
       "MOVE_AWAY",
       "MOVE_AWAY_BREAK_OFF",
+      "NEPEREH_CH_WHICH_GROW_ALONGL",
       "NOT",
       "NOT_GROW",
       "NO_LATER_THAN",
@@ -20201,7 +20205,7 @@
       "SHEEP_PEN",
       "SHEEP_WITH_SHEEPPOX",
       "SHEPHERDS_PARTNER",
-      "TOOL",
+      "SHEPHERD_DISEASE",
       "WEANING_LAMBS_EWES",
       "WEBBED_POUCH_MEMBRANE_FILLED",
       "WOOL"
@@ -24863,6 +24867,7 @@
       "R-PKHE"
     ],
     "conceptIds": [
+      "ANTIQUE_FIREARM",
       "BAGLAMAK",
       "BODY_PART",
       "CRADLE",
@@ -24871,7 +24876,6 @@
       "ILISKILI",
       "KALCA",
       "KICK",
-      "NAME",
       "NOT",
       "SHOES",
       "UNBOUND",
@@ -27155,6 +27159,7 @@
     },
     "conceptIds": [
       "ANIMAL",
+      "ANTIQUE_FIREARM",
       "BIRD",
       "BOY",
       "CLEAN",
@@ -30265,6 +30270,7 @@
       "BREAK",
       "BREAK_OFF_VERB",
       "BUILD",
+      "BUILD_AROUND",
       "CALCULATION",
       "CALM",
       "CAULDRON",
@@ -30371,7 +30377,6 @@
       "KESCHIYLIASCH",
       "KNOWLEDGE",
       "KOSCH",
-      "KRESCHIEKI",
       "LACK",
       "LAMB",
       "LAMB_TOOTH",
@@ -31271,6 +31276,7 @@
   {
     "id": "WF-SHE",
     "conceptIds": [
+      "ABSORB",
       "ACTION",
       "ADD",
       "ANTONYM",
@@ -31282,6 +31288,7 @@
       "BEAUTY",
       "BE_FORGIVEN",
       "BODY_PART",
+      "BREAD",
       "BREAK",
       "BREED",
       "CALCULATION",
@@ -31308,6 +31315,8 @@
       "DRAG",
       "DRESS",
       "ENEMY",
+      "EXCESS",
+      "EXCITING",
       "FALL",
       "FAST",
       "FAT",
@@ -31317,12 +31326,14 @@
       "FOOD",
       "FOR",
       "FOX",
+      "FRIEND",
       "FURNITURE",
       "GAME",
       "GATHER",
       "GELDING",
       "GOLD",
       "GRAVE",
+      "HEAT",
       "HOLE",
       "HOPE",
       "ING",
@@ -31334,6 +31345,7 @@
       "LAZY",
       "LEAD",
       "LEAD_AWAY",
+      "LIFT",
       "LOOK",
       "MANNER",
       "MARK",
@@ -31344,9 +31356,11 @@
       "MUCH",
       "NEED",
       "NOT",
+      "OFTEN",
       "ONCE",
       "ONE",
       "ONGOING",
+      "ORGANIZE",
       "PLACE",
       "PLANT",
       "PLOUGH_BOIL",
@@ -31376,6 +31390,7 @@
       "THIRTY",
       "THREE",
       "THROW",
+      "TRIANGLE",
       "TRY_LOOK_IMPORTANT",
       "VALLEY",
       "VEGETABLES_JPT",
@@ -31387,6 +31402,7 @@
       "WELL",
       "WHO",
       "WISELY",
+      "WITHER",
       "WOMAN",
       "YEAR"
     ],
@@ -32602,6 +32618,7 @@
       "BEGINNING",
       "BEND",
       "BETWEEN",
+      "BE_INDIRECT",
       "BIG_HEAD",
       "BIRD",
       "BLOW",
@@ -35650,7 +35667,6 @@
       "FREE",
       "GREY_STREAK",
       "HAVE",
-      "KETHUEKIASCH",
       "KNOW",
       "LEAP_JUMP_OVER",
       "MARK",
@@ -35660,6 +35676,7 @@
       "POUR",
       "PRAISE",
       "RAKE",
+      "RAKE_OR_SHOVEL",
       "SCATTER",
       "SCRAPE",
       "SEASONING_MELTED_BUTTER_PEPPER",
@@ -51937,6 +51954,7 @@
       "DEADWOOD",
       "DEGREE",
       "DEVICE",
+      "DIG_AROUND",
       "DIG_RANDOMLY_PLACES",
       "EXAMPLE",
       "FACE",
@@ -53731,7 +53749,7 @@
       "ASIAN",
       "DEFECT",
       "MAN",
-      "MOVE",
+      "SMEAR",
       "VERB"
     ],
     "morphemeIds": [],
@@ -59903,6 +59921,7 @@
       "CHOOSING_PARTNER_DRAWING_LOTS",
       "FOR",
       "FRILL",
+      "GAME",
       "HALF_PATCHED",
       "HAVE",
       "HENCEFORTH",
@@ -59914,7 +59933,6 @@
       "KIND_PATTERN_NATIONAL_MAT",
       "MEND",
       "MOVE",
-      "NAME",
       "OAK",
       "ODUL",
       "ONE",
@@ -60953,7 +60971,6 @@
       "MELT",
       "MELT_OR_THAW",
       "MELT_THROUGH_BLOW",
-      "MOVE",
       "NEGLECT",
       "NOISE",
       "ONCE",
@@ -65466,6 +65483,7 @@
       "FOOT",
       "FOR",
       "FRONT",
+      "GAME",
       "GET_EXCESSIVELY",
       "GIRTH",
       "GIVE_RIDE_ATTRACT",
@@ -65503,7 +65521,6 @@
       "MOLEST_HARASS",
       "MOVE",
       "MUSICIAN_PLAYING_IN_SHIKAPSHIN",
-      "NAME",
       "NARRATE",
       "NEWLYWEDS",
       "NOT",
@@ -66253,6 +66270,7 @@
       "STEP_OVER",
       "STICK",
       "STOP",
+      "SURROUND_YOURSELF_WITH",
       "TAKE",
       "TAKE_A_POSITION",
       "THE_STIRRUP_ITSELF",
@@ -67298,6 +67316,7 @@
       "BOOTY_CAPTIVE_BROUGHT_WITHERS",
       "BOT",
       "BOW_MUSIC",
+      "BREAD",
       "BROAD_CERVICAL_LIGAMENT",
       "CADASTRE",
       "CAROTID_ARTERIES",
@@ -67334,7 +67353,6 @@
       "MORNING",
       "MOVE",
       "MUSICAL_INSTRUMENTS",
-      "NAME",
       "NECK",
       "NECKLINE",
       "NECK_CREST",
@@ -69369,6 +69387,7 @@
       "CAUSATIVE_FOR",
       "CLAMP",
       "CLOSE",
+      "ENCLOSE",
       "FASTEN",
       "FIRMLY",
       "FLEXIBLE_AND_RIGID_METERS",
@@ -71003,7 +71022,6 @@
       "GAME",
       "HAY",
       "HERE_YOU_GO_HERE_YOU_GO",
-      "MOVE",
       "OPEN_CHESTED",
       "PLACE",
       "SHIRT_STRAP",
@@ -72937,6 +72955,7 @@
       "SOME",
       "STROKE",
       "WIPE",
+      "WIPE_OR_RUB",
       "WIPE_YOURSELF",
       "WORK"
     ],
@@ -74965,6 +74984,7 @@
     "conceptIds": [
       "LEAVE",
       "MOVE",
+      "PROWL_AROUND",
       "PROWL_AROUND_ROAM_OVER",
       "WASH"
     ],
@@ -75289,8 +75309,8 @@
     "id": "WF-KHURYEY",
     "rootId": "R-KHURYEY",
     "conceptIds": [
-      "ADVERB",
       "ALL_AROUND",
+      "AROUND",
       "CIRCLE_AROUND",
       "CIRCULAR",
       "GO_ROUND",
@@ -82437,7 +82457,7 @@
     "id": "WF-MYD",
     "rootId": "R-MYD",
     "conceptIds": [
-      "NAME"
+      "HERB"
     ],
     "morphemeIds": [],
     "lexemeIds": [
@@ -82627,6 +82647,7 @@
       "CARRY",
       "CH_WAIT",
       "FIDGET",
+      "GAME",
       "GAP_FORMED_BY_THE_FLAP_OF_A_CAP",
       "GET_CARRIED_AWAY",
       "HATTER",
@@ -86175,7 +86196,7 @@
       "GANDER",
       "GOOSE",
       "GOOSE_HOUSE",
-      "NAME"
+      "ORNAMENT"
     ],
     "morphemeIds": [],
     "lexemeIds": [
@@ -88982,7 +89003,7 @@
     "id": "WF-SELECHYEY",
     "rootId": "R-SELECHYEY",
     "conceptIds": [
-      "NAME"
+      "BOVINE_DISEASE"
     ],
     "morphemeIds": [],
     "lexemeIds": [
@@ -96802,7 +96823,7 @@
     "id": "WF-QHUYEYDAN",
     "rootId": "R-QHUYEYDAN",
     "conceptIds": [
-      "NAME"
+      "FABRIC"
     ],
     "morphemeIds": [],
     "lexemeIds": [
@@ -99898,7 +99919,7 @@
     "id": "WF-SATYRESH",
     "rootId": "R-SATYRESH",
     "conceptIds": [
-      "NAME"
+      "GAME"
     ],
     "morphemeIds": [],
     "lexemeIds": [
@@ -106281,12 +106302,12 @@
     "id": "WF-UPESHCH",
     "rootId": "R-UPESHCH",
     "conceptIds": [
+      "BREAD",
       "CRUSH",
       "FLATTEN",
       "FLATTENED",
       "LAYER_OR_STRATIFY",
-      "LOW",
-      "NAME"
+      "LOW"
     ],
     "morphemeIds": [],
     "lexemeIds": [
@@ -106837,7 +106858,7 @@
     "id": "WF-MALYCHIY",
     "rootId": "R-MALYCHIY",
     "conceptIds": [
-      "NAME"
+      "RELIGION"
     ],
     "morphemeIds": [],
     "lexemeIds": [
