@@ -3373,6 +3373,7 @@
       "CROSSING",
       "DEVICE",
       "DISPERSE",
+      "DISPERSE_OR_SCATTER",
       "DOOR",
       "ENOUGH",
       "EVEN",
@@ -6809,6 +6810,7 @@
       "FOR",
       "GRAIN",
       "GUM_DENTAL",
+      "HANG",
       "KIRALIK",
       "MOVE",
       "RIB",
@@ -7761,7 +7763,7 @@
       "R-YETU"
     ],
     "conceptIds": [
-      "FOR"
+      "IRON"
     ],
     "morphemeIds": [],
     "notes": "Otomatik onarıldı (lexemes.json referansı)",
@@ -8615,14 +8617,20 @@
       "CLEAR",
       "CLOTHING",
       "COLOR",
+      "COMPOSE",
+      "CONSIDER_DESERVING",
       "CONSIDER_SUITABLE_YOURSELF",
       "CONTAINER",
+      "CONTEND",
       "COVER",
       "CRAFT",
+      "DEFINE_STH_SPECIFICALLY",
+      "DIRECT",
       "DOCUMENT",
       "DOG",
       "DRINK",
       "DRINKABLE",
+      "DRUM",
       "DRUMMER",
       "DRUMMING",
       "ENDURE",
@@ -8644,14 +8652,19 @@
       "PALENESS",
       "PERSON",
       "PURPLE",
+      "REJOICE",
+      "RIPEN",
       "SIP",
       "SKIN",
       "SMOOTH",
       "SPEECH",
       "STRAP",
       "STUBBLE",
+      "SUDDENLY",
       "SUITABLE",
+      "THREEFOLD",
       "TIRED",
+      "TWOFOLD",
       "WHO",
       "WORTHY_EACH_OTHER",
       "YOU"
@@ -8921,11 +8934,11 @@
       "COLOUR",
       "CORRECT",
       "DARKEN_MOUTH",
+      "EMPTY_PASTIME",
       "ENEMIES",
       "EXCELLENT",
       "EXPEL",
       "FAVOR",
-      "FEED",
       "FINGER_PHALANGES",
       "FIT",
       "FOOD",
@@ -12190,6 +12203,7 @@
       "ANTONYM",
       "ATTRACT_NOTICE",
       "BECOME_ARROGANT",
+      "BENEFIT",
       "BE_SAD",
       "BIG",
       "BIGHEAD",
@@ -12215,7 +12229,6 @@
       "GATHER",
       "GEOGRAPHY",
       "GIANT",
-      "GOOD",
       "GRAB",
       "GREATLY",
       "GROUP",
@@ -15076,6 +15089,7 @@
       "EXPEL",
       "FACE_DOWN",
       "FALL",
+      "FATE",
       "FEED",
       "FIGHT",
       "FINISH",
@@ -15089,7 +15103,6 @@
       "GEOGRAPHY",
       "GORUSMEK",
       "GRAZE",
-      "GREEN",
       "GROUND",
       "GROUP",
       "GULMEK",
@@ -17420,6 +17433,7 @@
       "CONSIDER_YOURSELF_YOUNG",
       "CRAFT",
       "FOR",
+      "PAINT",
       "PAINTED_SOME_COULOUR",
       "RESUME",
       "SMEAR",
@@ -17836,6 +17850,7 @@
       "BLOOD_TIME",
       "BLOW_YOUR_NOSE",
       "BODY_PART",
+      "BOOT",
       "BORROWER",
       "BREAK",
       "BRIDE",
@@ -17896,6 +17911,7 @@
       "DEGREE",
       "DEITY",
       "DELAY",
+      "DENSE",
       "DESIRE",
       "DESTROY_COMPLETELY",
       "DESTRUCTION",
@@ -17922,6 +17938,7 @@
       "EXCITED",
       "EXPENSE",
       "EXPENSIVE",
+      "EXTERMINATION",
       "FALL",
       "FARMING",
       "FEED",
@@ -17931,6 +17948,7 @@
       "FETTER_VERB",
       "FIELD_ROLLER",
       "FIND_FAULT_WITH",
+      "FINGERPRINT",
       "FINGERS_AND_THEIR_PHALANGES",
       "FIT_YOUR_FEET",
       "FLATFOOT",
@@ -18000,6 +18018,7 @@
       "HOLES_SHOELACES_BOOTSTRAPS",
       "HOMELAND",
       "HOOPOE",
+      "HOPELESSNESS",
       "HORSE",
       "IDLENESS",
       "IMPASSABLE_ABOUT_A_CITY",
@@ -18064,6 +18083,7 @@
       "MELODY",
       "MEMORIZER",
       "METHOD",
+      "MILL_WATER",
       "MISFORTUNE",
       "MONTH",
       "MORALITY",
@@ -18137,6 +18157,7 @@
       "REACH_PORTION",
       "READY",
       "REASON",
+      "REIN_IN",
       "RELATIVELY",
       "RELIGION",
       "REQUEST",
@@ -18153,6 +18174,7 @@
       "ROOT_HAIR",
       "ROPE",
       "RUB",
+      "RUG",
       "RUN",
       "RUNNING",
       "RUN_IN",
@@ -18194,6 +18216,7 @@
       "SIDE",
       "SIMULTANEOUSLY_BOTH_LEGS",
       "SINCE",
+      "SINGLE_FILE",
       "SKATE",
       "SKILLFUL",
       "SKILLFULLY",
@@ -18224,6 +18247,7 @@
       "STRIKE",
       "STRONG",
       "STRONGLY",
+      "STRONG_POWERFUL",
       "STRUCTURE",
       "STUFFED_PASTRY",
       "STUMBLE",
@@ -18268,10 +18292,12 @@
       "TWO",
       "UCUS",
       "UEDYKUAG_EM_KYYEK_YU_E_WEAKNESS",
+      "UNABLE",
       "UNDERWEAR",
       "VALUE_WORTH",
       "VERB",
       "VERY",
+      "VIOLENTLY",
       "VISIT",
       "VISIT_PERM",
       "WASH",
@@ -25567,6 +25593,7 @@
       "GEORGIAN",
       "HAND",
       "HOMESTEAD",
+      "INDOLENCE",
       "INTERVIEW",
       "IN_THIS_CASE",
       "KONUSMA",
@@ -27678,7 +27705,8 @@
     },
     "conceptIds": [
       "BABY",
-      "CHILD"
+      "CHILD",
+      "DUST"
     ],
     "rootForm": "саби",
     "rootId": "R-SABIY"
@@ -36766,6 +36794,7 @@
       "corpusFrequency": 458
     },
     "conceptIds": [
+      "BOAT",
       "NATURE",
       "SKY",
       "TROUGH"
@@ -48274,6 +48303,7 @@
     "rootForm": "къызэщӀэукъубиен",
     "rootId": "R-KY",
     "conceptIds": [
+      "ASSEMBLE",
       "BACK",
       "BEND",
       "BE_STUCK",
@@ -49353,19 +49383,24 @@
       "CHARACTER",
       "CHEST",
       "CHIEF",
+      "CHUNKY",
       "CLOTHES",
       "CLOTHING_FABRIC",
+      "CLUMSINESS",
       "COLLECTION",
+      "CRAFT",
       "CULTURE_DANCE",
       "DEGREE",
       "DOWN",
       "EMOTION",
+      "EMPTY_PASTIME",
       "EVEN",
       "EXISTING",
       "EXPRESSION",
       "FEED",
       "FOOD_DRINK",
       "FOR",
+      "FULL",
       "GOLD",
       "GRAIN",
       "GRASS",
@@ -49374,11 +49409,13 @@
       "HAND",
       "HERD",
       "HUMILITY",
+      "INK",
       "INSECT",
       "INSTANT",
       "KITCHEN",
       "LIE_NEAR",
       "LIMP",
+      "MASS",
       "MINUTE",
       "MOIST",
       "MUSIC",
@@ -49420,6 +49457,7 @@
       "VICE",
       "WHITEBEARDED",
       "WISE",
+      "WORK_SKILLS",
       "WORRY"
     ],
     "productivity": {
@@ -56347,6 +56385,7 @@
     "rootId": "R-S",
     "conceptIds": [
       "ARCHED_ROD_OVER_HEAD",
+      "ASSEMBLE",
       "BETWEEN",
       "BODY_PART",
       "CASUALLY",
@@ -56361,7 +56400,6 @@
       "FRONT",
       "GET_ON",
       "GLASS",
-      "GO",
       "HOUSE",
       "INSIDE",
       "KALMYK",
@@ -58010,6 +58048,7 @@
       "BE_BYPASSED",
       "BLOOD_RELATION",
       "CARRY_THROUGH_PRESSED",
+      "CATERPILLAR",
       "CAUSATIVE_FOR",
       "CAUSATIVE_FOR_I",
       "CAUSATIVE_TO_I",
@@ -58050,7 +58089,6 @@
       "SET",
       "SHRINK",
       "SNAP_SHUT",
-      "SOLE",
       "SPECIAL_KNIFE_CUTTING_ROUND",
       "SPRING",
       "STATE",
@@ -61406,6 +61444,7 @@
       "RUN_THROUGH",
       "RUSH",
       "RUSSIAN_ARMY",
+      "SCATTER",
       "SCATTERED",
       "SECRETLY_GIVE",
       "SECTION",
@@ -66804,9 +66843,9 @@
       "COMPLAIN_MOURNFUL",
       "CRY",
       "EPILEPSY",
-      "FEED",
       "HENPECKED",
       "INFINITY",
+      "LIVESTOCK",
       "MUCH",
       "NAKED",
       "ONE",
@@ -68783,7 +68822,6 @@
     "conceptIds": [
       "AROUSING",
       "BAD",
-      "CAUSATIVE_FOR",
       "SICK",
       "START_CHIRPING",
       "TO_BE_AWAKENED",
@@ -82421,7 +82459,7 @@
       "COME",
       "COUPLE",
       "DEWLAP",
-      "DISPERSE",
+      "DISPERSE_OR_SCATTER",
       "INVITED",
       "KINSHIP",
       "NOT",
@@ -88820,8 +88858,8 @@
       "BOW_MUSIC",
       "CH_LIFT_UP",
       "ENDS_OF_SADDLE_SHELVES",
-      "EPIC_SONG",
       "FLAT_FEET",
+      "HEIGHT",
       "HIGHER_TALLER_THAN",
       "LOWER_PART_OF_ARCHAK",
       "TO_EXALT"
@@ -109104,7 +109142,7 @@
   {
     "id": "WF-PSHCHANT",
     "conceptIds": [
-      "FEED",
+      "EMPTY_PASTIME",
       "GLASS",
       "PART",
       "SERVANT",
@@ -111359,9 +111397,7 @@
     "morphemeIds": [],
     "notes": "alinti govde ailesi - batch 2",
     "_source": "loan-batch2-2026-safe",
-    "lexemeIds": [
-      "L-AVANSOVE"
-    ],
+    "lexemeIds": [],
     "productivity": {
       "lemmaCount": 1,
       "totalLexemes": 1,
@@ -111551,9 +111587,7 @@
     "morphemeIds": [],
     "notes": "alinti govde ailesi - batch 2",
     "_source": "loan-batch2-2026-safe",
-    "lexemeIds": [
-      "L-AVTOMATCHIK"
-    ],
+    "lexemeIds": [],
     "productivity": {
       "lemmaCount": 1,
       "totalLexemes": 1,
@@ -111859,9 +111893,7 @@
     "morphemeIds": [],
     "notes": "alinti govde ailesi - batch 2",
     "_source": "loan-batch2-2026-safe",
-    "lexemeIds": [
-      "L-ASPIRANTURE"
-    ],
+    "lexemeIds": [],
     "productivity": {
       "lemmaCount": 1,
       "totalLexemes": 1,
@@ -112838,9 +112870,7 @@
     "morphemeIds": [],
     "notes": "alinti govde ailesi - batch 3",
     "_source": "loan-batch3-2026-safe",
-    "lexemeIds": [
-      "L-VIOLONCHEL"
-    ],
+    "lexemeIds": [],
     "productivity": {
       "lemmaCount": 1,
       "totalLexemes": 1,
@@ -112934,9 +112964,7 @@
     "morphemeIds": [],
     "notes": "alinti govde ailesi - batch 3",
     "_source": "loan-batch3-2026-safe",
-    "lexemeIds": [
-      "L-VOZHD"
-    ],
+    "lexemeIds": [],
     "productivity": {
       "lemmaCount": 1,
       "totalLexemes": 1,
@@ -113850,9 +113878,7 @@
     "morphemeIds": [],
     "notes": "alinti govde ailesi - batch 3",
     "_source": "loan-batch3-2026-safe",
-    "lexemeIds": [
-      "L-DEZINFEKTSIE"
-    ],
+    "lexemeIds": [],
     "productivity": {
       "lemmaCount": 1,
       "totalLexemes": 1,
@@ -114820,15 +114846,13 @@
   {
     "id": "WF-DRUZHI",
     "conceptIds": [
-      "DRUZHINNIK",
       "SQUAD"
     ],
     "morphemeIds": [],
     "notes": "alinti govde ailesi - batch 4",
     "_source": "loan-batch4-2026-safe",
     "lexemeIds": [
-      "L-DRUZHINE",
-      "L-AUTO-00539"
+      "L-DRUZHINE"
     ],
     "productivity": {
       "lemmaCount": 2,
@@ -115171,9 +115195,7 @@
     "morphemeIds": [],
     "notes": "alinti govde ailesi - batch 4",
     "_source": "loan-batch4-2026-safe",
-    "lexemeIds": [
-      "L-ZATVOR"
-    ],
+    "lexemeIds": [],
     "productivity": {
       "lemmaCount": 1,
       "totalLexemes": 1,
@@ -115247,9 +115269,7 @@
     "morphemeIds": [],
     "notes": "alinti govde ailesi - batch 4",
     "_source": "loan-batch4-2026-safe",
-    "lexemeIds": [
-      "L-ZEMLECHERPALKA"
-    ],
+    "lexemeIds": [],
     "productivity": {
       "lemmaCount": 1,
       "totalLexemes": 1,
@@ -116265,9 +116285,7 @@
     "morphemeIds": [],
     "notes": "alinti govde ailesi - batch 5",
     "_source": "loan-batch5-2026-safe",
-    "lexemeIds": [
-      "L-KABACHOK"
-    ],
+    "lexemeIds": [],
     "productivity": {
       "lemmaCount": 1,
       "totalLexemes": 1,
@@ -116457,9 +116475,7 @@
     "morphemeIds": [],
     "notes": "alinti govde ailesi - batch 5",
     "_source": "loan-batch5-2026-safe",
-    "lexemeIds": [
-      "L-KANDIDATSKE"
-    ],
+    "lexemeIds": [],
     "productivity": {
       "lemmaCount": 1,
       "totalLexemes": 1,
@@ -117087,9 +117103,7 @@
     "morphemeIds": [],
     "notes": "alinti govde ailesi - batch 6",
     "_source": "loan-batch6-2026-safe",
-    "lexemeIds": [
-      "L-KLASSOVE"
-    ],
+    "lexemeIds": [],
     "productivity": {
       "lemmaCount": 1,
       "totalLexemes": 1,
@@ -117543,9 +117557,7 @@
     "morphemeIds": [],
     "notes": "alinti govde ailesi - batch 7",
     "_source": "loan-batch7-2026-safe",
-    "lexemeIds": [
-      "L-KOMISSIE"
-    ],
+    "lexemeIds": [],
     "productivity": {
       "lemmaCount": 1,
       "totalLexemes": 1,
@@ -117894,9 +117906,7 @@
     "morphemeIds": [],
     "notes": "alinti govde ailesi - batch 7",
     "_source": "loan-batch7-2026-safe",
-    "lexemeIds": [
-      "L-KONSTRUKTSE"
-    ],
+    "lexemeIds": [],
     "productivity": {
       "lemmaCount": 1,
       "totalLexemes": 1,
@@ -118391,7 +118401,7 @@
   {
     "id": "WF-KOTLYAREVSK",
     "conceptIds": [
-      "MELODY"
+      "PLACE_NAME"
     ],
     "morphemeIds": [],
     "notes": "alinti govde ailesi - batch 8",
@@ -118453,9 +118463,7 @@
     "morphemeIds": [],
     "notes": "alinti govde ailesi - batch 8",
     "_source": "loan-batch8-2026-safe",
-    "lexemeIds": [
-      "L-KOEFFITSIENT"
-    ],
+    "lexemeIds": [],
     "productivity": {
       "lemmaCount": 1,
       "totalLexemes": 1,
@@ -119080,14 +119088,12 @@
   {
     "id": "WF-LITEY",
     "conceptIds": [
-      "FOUNDING",
       "WORKER"
     ],
     "morphemeIds": [],
     "notes": "alinti govde ailesi - batch 9",
     "_source": "loan-batch9-2026-safe",
     "lexemeIds": [
-      "L-LITEYNE",
       "L-LITEYSHCHIK"
     ],
     "productivity": {
@@ -119546,15 +119552,13 @@
   {
     "id": "WF-MASHINK",
     "conceptIds": [
-      "GIRL",
       "MACHINE"
     ],
     "morphemeIds": [],
     "notes": "alinti govde ailesi - batch 9",
     "_source": "loan-batch9-2026-safe",
     "lexemeIds": [
-      "L-MASHINKE",
-      "L-MASHINISTKE"
+      "L-MASHINKE"
     ],
     "productivity": {
       "lemmaCount": 2,
@@ -119624,15 +119628,13 @@
   {
     "id": "WF-MEDITSIN",
     "conceptIds": [
-      "MEDICAL",
       "MEDICINE"
     ],
     "morphemeIds": [],
     "notes": "alinti govde ailesi - batch 9",
     "_source": "loan-batch9-2026-safe",
     "lexemeIds": [
-      "L-MEDITSIKAMENT",
-      "L-MEDITSINSKE"
+      "L-MEDITSIKAMENT"
     ],
     "productivity": {
       "lemmaCount": 2,
@@ -120802,9 +120804,7 @@
     "morphemeIds": [],
     "notes": "alinti govde ailesi - batch 11",
     "_source": "loan-batch11-2026-safe",
-    "lexemeIds": [
-      "L-OLIVKE"
-    ],
+    "lexemeIds": [],
     "productivity": {
       "lemmaCount": 1,
       "totalLexemes": 1,
@@ -121340,9 +121340,7 @@
     "morphemeIds": [],
     "notes": "alinti govde ailesi - batch 11",
     "_source": "loan-batch11-2026-safe",
-    "lexemeIds": [
-      "L-PESETS"
-    ],
+    "lexemeIds": [],
     "productivity": {
       "lemmaCount": 1,
       "totalLexemes": 1,
@@ -121629,9 +121627,7 @@
     "morphemeIds": [],
     "notes": "alinti govde ailesi - batch 12",
     "_source": "loan-batch12-2026-safe",
-    "lexemeIds": [
-      "L-PLOTINE"
-    ],
+    "lexemeIds": [],
     "productivity": {
       "lemmaCount": 1,
       "totalLexemes": 1,
@@ -121781,9 +121777,7 @@
     "morphemeIds": [],
     "notes": "alinti govde ailesi - batch 12",
     "_source": "loan-batch12-2026-safe",
-    "lexemeIds": [
-      "L-POEZD"
-    ],
+    "lexemeIds": [],
     "productivity": {
       "lemmaCount": 1,
       "totalLexemes": 1,
@@ -122030,9 +122024,7 @@
     "morphemeIds": [],
     "notes": "alinti govde ailesi - batch 12",
     "_source": "loan-batch12-2026-safe",
-    "lexemeIds": [
-      "L-POLSKE"
-    ],
+    "lexemeIds": [],
     "productivity": {
       "lemmaCount": 1,
       "totalLexemes": 1,
@@ -122049,9 +122041,7 @@
     "morphemeIds": [],
     "notes": "alinti govde ailesi - batch 12",
     "_source": "loan-batch12-2026-safe",
-    "lexemeIds": [
-      "L-POLYARNE"
-    ],
+    "lexemeIds": [],
     "productivity": {
       "lemmaCount": 1,
       "totalLexemes": 1,
@@ -123162,9 +123152,7 @@
     "morphemeIds": [],
     "notes": "alinti govde ailesi - batch 13",
     "_source": "loan-batch13-2026-safe",
-    "lexemeIds": [
-      "L-PRUZHINNE"
-    ],
+    "lexemeIds": [],
     "productivity": {
       "lemmaCount": 1,
       "totalLexemes": 1,
@@ -123275,15 +123263,13 @@
   {
     "id": "WF-PUNKTIR",
     "conceptIds": [
-      "ATTRACT_NOTICE",
       "DOTTED_LINE"
     ],
     "morphemeIds": [],
     "notes": "alinti govde ailesi - batch 13",
     "_source": "loan-batch13-2026-safe",
     "lexemeIds": [
-      "L-PUNKTIR",
-      "L-PUNKTIRNE"
+      "L-PUNKTIR"
     ],
     "productivity": {
       "lemmaCount": 2,
@@ -123359,9 +123345,7 @@
     "morphemeIds": [],
     "notes": "alinti govde ailesi - batch 13",
     "_source": "loan-batch13-2026-safe",
-    "lexemeIds": [
-      "L-RAVENSTVE"
-    ],
+    "lexemeIds": [],
     "productivity": {
       "lemmaCount": 1,
       "totalLexemes": 1,
@@ -123985,9 +123969,7 @@
     "morphemeIds": [],
     "notes": "alinti govde ailesi - batch 14",
     "_source": "loan-batch14-2026-safe",
-    "lexemeIds": [
-      "L-REMESLENNIK"
-    ],
+    "lexemeIds": [],
     "productivity": {
       "lemmaCount": 1,
       "totalLexemes": 1,
@@ -124080,9 +124062,7 @@
     "morphemeIds": [],
     "notes": "alinti govde ailesi - batch 14",
     "_source": "loan-batch14-2026-safe",
-    "lexemeIds": [
-      "L-REPETITOR"
-    ],
+    "lexemeIds": [],
     "productivity": {
       "lemmaCount": 1,
       "totalLexemes": 1,
@@ -124175,9 +124155,7 @@
     "morphemeIds": [],
     "notes": "alinti govde ailesi - batch 14",
     "_source": "loan-batch14-2026-safe",
-    "lexemeIds": [
-      "L-RESURS"
-    ],
+    "lexemeIds": [],
     "productivity": {
       "lemmaCount": 1,
       "totalLexemes": 1,
@@ -124386,9 +124364,7 @@
     "morphemeIds": [],
     "notes": "alinti govde ailesi - batch 14",
     "_source": "loan-batch14-2026-safe",
-    "lexemeIds": [
-      "L-RUDNIK"
-    ],
+    "lexemeIds": [],
     "productivity": {
       "lemmaCount": 1,
       "totalLexemes": 1,
@@ -124541,9 +124517,7 @@
     "morphemeIds": [],
     "notes": "alinti govde ailesi - batch 14",
     "_source": "loan-batch14-2026-safe",
-    "lexemeIds": [
-      "L-SVOD"
-    ],
+    "lexemeIds": [],
     "productivity": {
       "lemmaCount": 1,
       "totalLexemes": 1,
@@ -124697,9 +124671,7 @@
     "morphemeIds": [],
     "notes": "alinti govde ailesi - batch 15",
     "_source": "loan-batch15-2026-safe",
-    "lexemeIds": [
-      "L-SELEKTSIONNE"
-    ],
+    "lexemeIds": [],
     "productivity": {
       "lemmaCount": 1,
       "totalLexemes": 1,
@@ -124887,9 +124859,7 @@
     "morphemeIds": [],
     "notes": "alinti govde ailesi - batch 15",
     "_source": "loan-batch15-2026-safe",
-    "lexemeIds": [
-      "L-SIMMETRIE"
-    ],
+    "lexemeIds": [],
     "productivity": {
       "lemmaCount": 1,
       "totalLexemes": 1,
@@ -125683,9 +125653,7 @@
     "morphemeIds": [],
     "notes": "alinti govde ailesi - batch 16",
     "_source": "loan-batch16-2026-safe",
-    "lexemeIds": [
-      "L-SYVOROTKE"
-    ],
+    "lexemeIds": [],
     "productivity": {
       "lemmaCount": 1,
       "totalLexemes": 1,
@@ -126591,9 +126559,7 @@
     "morphemeIds": [],
     "notes": "alinti govde ailesi - batch 17",
     "_source": "loan-batch17-2026-safe",
-    "lexemeIds": [
-      "L-TRUDODEN"
-    ],
+    "lexemeIds": [],
     "productivity": {
       "lemmaCount": 1,
       "totalLexemes": 1,
@@ -127150,9 +127116,7 @@
     "morphemeIds": [],
     "notes": "alinti govde ailesi - batch 18",
     "_source": "loan-batch18-2026-safe",
-    "lexemeIds": [
-      "L-FANER"
-    ],
+    "lexemeIds": [],
     "productivity": {
       "lemmaCount": 1,
       "totalLexemes": 1,
@@ -127211,9 +127175,7 @@
     "morphemeIds": [],
     "notes": "alinti govde ailesi - batch 18",
     "_source": "loan-batch18-2026-safe",
-    "lexemeIds": [
-      "L-FARFOROVE"
-    ],
+    "lexemeIds": [],
     "productivity": {
       "lemmaCount": 1,
       "totalLexemes": 1,
@@ -127364,9 +127326,7 @@
     "morphemeIds": [],
     "notes": "alinti govde ailesi - batch 18",
     "_source": "loan-batch18-2026-safe",
-    "lexemeIds": [
-      "L-FILOSOFSKE"
-    ],
+    "lexemeIds": [],
     "productivity": {
       "lemmaCount": 1,
       "totalLexemes": 1,
@@ -127466,9 +127426,7 @@
     "morphemeIds": [],
     "notes": "alinti govde ailesi - batch 18",
     "_source": "loan-batch18-2026-safe",
-    "lexemeIds": [
-      "L-FLANEL"
-    ],
+    "lexemeIds": [],
     "productivity": {
       "lemmaCount": 1,
       "totalLexemes": 1,
@@ -127717,15 +127675,13 @@
   {
     "id": "WF-FRAKTS",
     "conceptIds": [
-      "IN_PARLIAMENT",
-      "POLIT_FACTIONARY"
+      "IN_PARLIAMENT"
     ],
     "morphemeIds": [],
     "notes": "alinti govde ailesi - batch 19",
     "_source": "loan-batch19-2026-safe",
     "lexemeIds": [
-      "L-FRAKTSIE",
-      "L-FRAKTSIONER"
+      "L-FRAKTSIE"
     ],
     "productivity": {
       "lemmaCount": 2,
@@ -128031,9 +127987,7 @@
     "morphemeIds": [],
     "notes": "alinti govde ailesi - batch 19",
     "_source": "loan-batch19-2026-safe",
-    "lexemeIds": [
-      "L-XLOR"
-    ],
+    "lexemeIds": [],
     "productivity": {
       "lemmaCount": 1,
       "totalLexemes": 1,
@@ -128145,9 +128099,7 @@
     "morphemeIds": [],
     "notes": "alinti govde ailesi - batch 19",
     "_source": "loan-batch19-2026-safe",
-    "lexemeIds": [
-      "L-XOROVOY"
-    ],
+    "lexemeIds": [],
     "productivity": {
       "lemmaCount": 1,
       "totalLexemes": 1,
@@ -128261,9 +128213,7 @@
     "morphemeIds": [],
     "notes": "alinti govde ailesi - batch 19",
     "_source": "loan-batch19-2026-safe",
-    "lexemeIds": [
-      "L-XRUSTAL-KBD"
-    ],
+    "lexemeIds": [],
     "productivity": {
       "lemmaCount": 1,
       "totalLexemes": 1,
@@ -128400,9 +128350,7 @@
     "morphemeIds": [],
     "notes": "alinti govde ailesi - batch 19",
     "_source": "loan-batch19-2026-safe",
-    "lexemeIds": [
-      "L-TSEP"
-    ],
+    "lexemeIds": [],
     "productivity": {
       "lemmaCount": 1,
       "totalLexemes": 1,
@@ -128493,14 +128441,12 @@
     "id": "WF-CHERTYOZH",
     "conceptIds": [
       "DRAFTSMAN",
-      "DRAFTSWOMAN",
-      "FRONT"
+      "DRAFTSWOMAN"
     ],
     "morphemeIds": [],
     "notes": "alinti govde ailesi - batch 19",
     "_source": "loan-batch19-2026-safe",
     "lexemeIds": [
-      "L-CHERTYOZH",
       "L-CHERTYOZHNIK",
       "L-CHERTYOZHNITSE"
     ],
@@ -128748,9 +128694,7 @@
     "morphemeIds": [],
     "notes": "alinti govde ailesi - batch 20",
     "_source": "loan-batch20-2026-safe",
-    "lexemeIds": [
-      "L-SHEFSTVE"
-    ],
+    "lexemeIds": [],
     "productivity": {
       "lemmaCount": 1,
       "totalLexemes": 1,
@@ -129016,9 +128960,7 @@
     "morphemeIds": [],
     "notes": "alinti govde ailesi - batch 20",
     "_source": "loan-batch20-2026-safe",
-    "lexemeIds": [
-      "L-SHTUKATURKE"
-    ],
+    "lexemeIds": [],
     "productivity": {
       "lemmaCount": 1,
       "totalLexemes": 1,
@@ -129312,9 +129254,7 @@
     "morphemeIds": [],
     "notes": "alinti govde ailesi - batch 21 final",
     "_source": "loan-batch21-2026-safe",
-    "lexemeIds": [
-      "L-EKSPERT"
-    ],
+    "lexemeIds": [],
     "productivity": {
       "lemmaCount": 1,
       "totalLexemes": 1,
@@ -134937,7 +134877,7 @@
   {
     "id": "WF-GHEZHB",
     "conceptIds": [
-      "MELODY"
+      "EPIC"
     ],
     "morphemeIds": [],
     "notes": "karisik govde ailesi",
@@ -138446,9 +138386,7 @@
     "morphemeIds": [],
     "notes": "karisik govde ailesi",
     "_source": "mixed-batch-2026-safe",
-    "lexemeIds": [
-      "L-ZHELEZA"
-    ],
+    "lexemeIds": [],
     "productivity": {
       "lemmaCount": 1,
       "totalLexemes": 1,
@@ -139058,9 +138996,7 @@
     "morphemeIds": [],
     "notes": "karisik govde ailesi",
     "_source": "mixed-batch-2026-safe",
-    "lexemeIds": [
-      "L-ZAKAZNOY"
-    ],
+    "lexemeIds": [],
     "productivity": {
       "lemmaCount": 1,
       "totalLexemes": 1,
@@ -139222,9 +139158,7 @@
     "morphemeIds": [],
     "notes": "karisik govde ailesi",
     "_source": "mixed-batch-2026-safe",
-    "lexemeIds": [
-      "L-ZASLUGE"
-    ],
+    "lexemeIds": [],
     "productivity": {
       "lemmaCount": 1,
       "totalLexemes": 1,
@@ -139258,14 +139192,12 @@
   {
     "id": "WF-ZACHYOT",
     "conceptIds": [
-      "LIST",
       "ZACHYOT"
     ],
     "morphemeIds": [],
     "notes": "karisik govde ailesi",
     "_source": "mixed-batch-2026-safe",
     "lexemeIds": [
-      "L-ZACHYOTNE",
       "L-WIKT-KBD-29056"
     ],
     "productivity": {
@@ -139479,9 +139411,7 @@
     "morphemeIds": [],
     "notes": "karisik govde ailesi - batch 11",
     "_source": "mixed-batch11-2026-safe",
-    "lexemeIds": [
-      "L-ZEMSNARYAD"
-    ],
+    "lexemeIds": [],
     "productivity": {
       "lemmaCount": 1,
       "totalLexemes": 1,
@@ -146005,9 +145935,7 @@
     "morphemeIds": [],
     "notes": "karisik govde ailesi",
     "_source": "mixed-batch-2026-safe",
-    "lexemeIds": [
-      "L-INTENSIVNE"
-    ],
+    "lexemeIds": [],
     "productivity": {
       "lemmaCount": 1,
       "totalLexemes": 1,
@@ -147218,9 +147146,7 @@
     "morphemeIds": [],
     "notes": "karisik govde ailesi - batch 19",
     "_source": "mixed-batch19-2026-safe",
-    "lexemeIds": [
-      "L-KATAR"
-    ],
+    "lexemeIds": [],
     "productivity": {
       "lemmaCount": 1,
       "totalLexemes": 1,
@@ -147238,7 +147164,6 @@
     "notes": "karisik govde ailesi - batch 19",
     "_source": "mixed-batch19-2026-safe",
     "lexemeIds": [
-      "L-KATASTROFA",
       "L-KATASTROFE"
     ],
     "productivity": {
@@ -147333,9 +147258,7 @@
     "morphemeIds": [],
     "notes": "karisik govde ailesi - batch 19",
     "_source": "mixed-batch19-2026-safe",
-    "lexemeIds": [
-      "L-KASHEMYR"
-    ],
+    "lexemeIds": [],
     "productivity": {
       "lemmaCount": 1,
       "totalLexemes": 1,
@@ -147390,9 +147313,7 @@
     "morphemeIds": [],
     "notes": "karisik govde ailesi",
     "_source": "mixed-batch-2026-safe",
-    "lexemeIds": [
-      "L-KEKS"
-    ],
+    "lexemeIds": [],
     "productivity": {
       "lemmaCount": 1,
       "totalLexemes": 1,
@@ -147734,9 +147655,7 @@
     "morphemeIds": [],
     "notes": "karisik govde ailesi",
     "_source": "mixed-batch-2026-safe",
-    "lexemeIds": [
-      "L-KOMANDNE"
-    ],
+    "lexemeIds": [],
     "productivity": {
       "lemmaCount": 1,
       "totalLexemes": 1,
@@ -147886,9 +147805,7 @@
     "morphemeIds": [],
     "notes": "karisik govde ailesi",
     "_source": "mixed-batch-2026-safe",
-    "lexemeIds": [
-      "L-KOMSORG"
-    ],
+    "lexemeIds": [],
     "productivity": {
       "lemmaCount": 1,
       "totalLexemes": 1,
@@ -147905,9 +147822,7 @@
     "morphemeIds": [],
     "notes": "karisik govde ailesi",
     "_source": "mixed-batch-2026-safe",
-    "lexemeIds": [
-      "L-KOMSOSTAV"
-    ],
+    "lexemeIds": [],
     "productivity": {
       "lemmaCount": 1,
       "totalLexemes": 1,
@@ -148000,9 +147915,7 @@
     "morphemeIds": [],
     "notes": "karisik govde ailesi",
     "_source": "mixed-batch-2026-safe",
-    "lexemeIds": [
-      "L-KONTEKST"
-    ],
+    "lexemeIds": [],
     "productivity": {
       "lemmaCount": 1,
       "totalLexemes": 1,
@@ -153183,9 +153096,7 @@
     "morphemeIds": [],
     "notes": "karisik govde ailesi - batch 27",
     "_source": "mixed-batch27-2026-safe",
-    "lexemeIds": [
-      "L-LATEKS"
-    ],
+    "lexemeIds": [],
     "productivity": {
       "lemmaCount": 1,
       "totalLexemes": 1,
@@ -153356,9 +153267,7 @@
     "morphemeIds": [],
     "notes": "karisik govde ailesi - batch 27",
     "_source": "mixed-batch27-2026-safe",
-    "lexemeIds": [
-      "L-LOTOS"
-    ],
+    "lexemeIds": [],
     "productivity": {
       "lemmaCount": 1,
       "totalLexemes": 1,
@@ -156506,9 +156415,7 @@
     "morphemeIds": [],
     "notes": "karisik govde ailesi",
     "_source": "mixed-batch-2026-safe",
-    "lexemeIds": [
-      "L-NARODNOXOZYAYSTVENNE"
-    ],
+    "lexemeIds": [],
     "productivity": {
       "lemmaCount": 1,
       "totalLexemes": 1,
@@ -156906,9 +156813,7 @@
     "morphemeIds": [],
     "notes": "karisik govde ailesi",
     "_source": "mixed-batch-2026-safe",
-    "lexemeIds": [
-      "L-OBOZ"
-    ],
+    "lexemeIds": [],
     "productivity": {
       "lemmaCount": 1,
       "totalLexemes": 1,
@@ -156965,9 +156870,7 @@
     "morphemeIds": [],
     "notes": "karisik govde ailesi - batch 32",
     "_source": "mixed-batch32-2026-safe",
-    "lexemeIds": [
-      "L-OBRAZETS"
-    ],
+    "lexemeIds": [],
     "productivity": {
       "lemmaCount": 1,
       "totalLexemes": 1,
@@ -157022,9 +156925,7 @@
     "morphemeIds": [],
     "notes": "karisik govde ailesi - batch 32",
     "_source": "mixed-batch32-2026-safe",
-    "lexemeIds": [
-      "L-OBSHCHEOBRAZOVATELNE"
-    ],
+    "lexemeIds": [],
     "productivity": {
       "lemmaCount": 1,
       "totalLexemes": 1,
@@ -157041,9 +156942,7 @@
     "morphemeIds": [],
     "notes": "karisik govde ailesi - batch 32",
     "_source": "mixed-batch32-2026-safe",
-    "lexemeIds": [
-      "L-OBSHCHESOYUZNE"
-    ],
+    "lexemeIds": [],
     "productivity": {
       "lemmaCount": 1,
       "totalLexemes": 1,
@@ -157426,9 +157325,7 @@
     "morphemeIds": [],
     "notes": "karisik govde ailesi - batch 32",
     "_source": "mixed-batch32-2026-safe",
-    "lexemeIds": [
-      "L-ORXIDEYA"
-    ],
+    "lexemeIds": [],
     "productivity": {
       "lemmaCount": 1,
       "totalLexemes": 1,
@@ -157913,9 +157810,7 @@
     "morphemeIds": [],
     "notes": "karisik govde ailesi",
     "_source": "mixed-batch-2026-safe",
-    "lexemeIds": [
-      "L-PARTORG"
-    ],
+    "lexemeIds": [],
     "productivity": {
       "lemmaCount": 1,
       "totalLexemes": 1,
@@ -158892,9 +158787,7 @@
     "morphemeIds": [],
     "notes": "karisik govde ailesi - batch 34",
     "_source": "mixed-batch34-2026-safe",
-    "lexemeIds": [
-      "L-POSHCHTASHYK"
-    ],
+    "lexemeIds": [],
     "productivity": {
       "lemmaCount": 1,
       "totalLexemes": 1,
@@ -159220,9 +159113,7 @@
     "morphemeIds": [],
     "notes": "karisik govde ailesi",
     "_source": "mixed-batch-2026-safe",
-    "lexemeIds": [
-      "L-PROXLADNE"
-    ],
+    "lexemeIds": [],
     "productivity": {
       "lemmaCount": 1,
       "totalLexemes": 1,
@@ -161440,9 +161331,7 @@
     "morphemeIds": [],
     "notes": "karisik govde ailesi",
     "_source": "mixed-batch-2026-safe",
-    "lexemeIds": [
-      "L-RYCHAG"
-    ],
+    "lexemeIds": [],
     "productivity": {
       "lemmaCount": 1,
       "totalLexemes": 1,
@@ -161910,9 +161799,7 @@
     "morphemeIds": [],
     "notes": "karisik govde ailesi - batch 38",
     "_source": "mixed-batch38-2026-safe",
-    "lexemeIds": [
-      "L-SAXARE"
-    ],
+    "lexemeIds": [],
     "productivity": {
       "lemmaCount": 1,
       "totalLexemes": 1,
@@ -162434,14 +162321,12 @@
   {
     "id": "WF-SNOUBORD",
     "conceptIds": [
-      "SNOWBOARD",
       "SNOWBOARDING"
     ],
     "morphemeIds": [],
     "notes": "karisik govde ailesi",
     "_source": "mixed-batch-2026-safe",
     "lexemeIds": [
-      "L-SNOUBORD",
       "L-SNOUBORDING"
     ],
     "productivity": {
@@ -162694,9 +162579,7 @@
     "morphemeIds": [],
     "notes": "karisik govde ailesi",
     "_source": "mixed-batch-2026-safe",
-    "lexemeIds": [
-      "L-SPORTIVNE"
-    ],
+    "lexemeIds": [],
     "productivity": {
       "lemmaCount": 1,
       "totalLexemes": 1,
@@ -162713,9 +162596,7 @@
     "morphemeIds": [],
     "notes": "karisik govde ailesi",
     "_source": "mixed-batch-2026-safe",
-    "lexemeIds": [
-      "L-SPOSOB"
-    ],
+    "lexemeIds": [],
     "productivity": {
       "lemmaCount": 1,
       "totalLexemes": 1,
@@ -162906,9 +162787,7 @@
     "morphemeIds": [],
     "notes": "karisik govde ailesi",
     "_source": "mixed-batch-2026-safe",
-    "lexemeIds": [
-      "L-STVOL"
-    ],
+    "lexemeIds": [],
     "productivity": {
       "lemmaCount": 1,
       "totalLexemes": 1,
@@ -164728,8 +164607,7 @@
     "notes": "karisik govde ailesi - batch 42",
     "_source": "mixed-batch42-2026-safe",
     "lexemeIds": [
-      "L-TRANZIT",
-      "L-TRANZITNE"
+      "L-TRANZIT"
     ],
     "productivity": {
       "lemmaCount": 2,
@@ -164842,9 +164720,7 @@
     "morphemeIds": [],
     "notes": "karisik govde ailesi - batch 42",
     "_source": "mixed-batch42-2026-safe",
-    "lexemeIds": [
-      "L-TUKAN"
-    ],
+    "lexemeIds": [],
     "productivity": {
       "lemmaCount": 1,
       "totalLexemes": 1,
@@ -166139,9 +166015,7 @@
     "morphemeIds": [],
     "notes": "karisik govde ailesi - batch 43",
     "_source": "mixed-batch43-2026-safe",
-    "lexemeIds": [
-      "L-UKAZ"
-    ],
+    "lexemeIds": [],
     "productivity": {
       "lemmaCount": 1,
       "totalLexemes": 1,
@@ -167740,9 +167614,7 @@
     "morphemeIds": [],
     "notes": "karisik govde ailesi",
     "_source": "mixed-batch-2026-safe",
-    "lexemeIds": [
-      "L-FOTOGRAFIE"
-    ],
+    "lexemeIds": [],
     "productivity": {
       "lemmaCount": 1,
       "totalLexemes": 1,
@@ -168844,14 +168716,12 @@
   {
     "id": "WF-XIMIKAT",
     "conceptIds": [
-      "CHEMICAL",
-      "PLANT"
+      "CHEMICAL"
     ],
     "morphemeIds": [],
     "notes": "karisik govde ailesi",
     "_source": "mixed-batch-2026-safe",
     "lexemeIds": [
-      "L-XIMKOMBINAT",
       "L-XIMIKAT"
     ],
     "productivity": {
@@ -169025,9 +168895,7 @@
     "morphemeIds": [],
     "notes": "karisik govde ailesi",
     "_source": "mixed-batch-2026-safe",
-    "lexemeIds": [
-      "L-XROMOSOME"
-    ],
+    "lexemeIds": [],
     "productivity": {
       "lemmaCount": 1,
       "totalLexemes": 1,
@@ -171541,9 +171409,7 @@
     "morphemeIds": [],
     "notes": "karisik govde ailesi - batch 50",
     "_source": "mixed-batch50-2026-safe",
-    "lexemeIds": [
-      "L-CHASOVOY"
-    ],
+    "lexemeIds": [],
     "productivity": {
       "lemmaCount": 1,
       "totalLexemes": 1,
@@ -171942,9 +171808,7 @@
     "morphemeIds": [],
     "notes": "karisik govde ailesi",
     "_source": "mixed-batch-2026-safe",
-    "lexemeIds": [
-      "L-SHEDEVR"
-    ],
+    "lexemeIds": [],
     "productivity": {
       "lemmaCount": 1,
       "totalLexemes": 1,
@@ -172152,15 +172016,13 @@
   {
     "id": "WF-SHLYUZ",
     "conceptIds": [
-      "GATE",
       "SLUICE"
     ],
     "morphemeIds": [],
     "notes": "karisik govde ailesi",
     "_source": "mixed-batch-2026-safe",
     "lexemeIds": [
-      "L-SHLYUZ",
-      "L-SHLYUZNE"
+      "L-SHLYUZ"
     ],
     "productivity": {
       "lemmaCount": 2,
@@ -174029,14 +173891,12 @@
     "id": "WF-ELEKTROMONTYOR",
     "conceptIds": [
       "ELECTRIC_WELDER",
-      "FITTER",
       "POWER"
     ],
     "morphemeIds": [],
     "notes": "karisik govde ailesi",
     "_source": "mixed-batch-2026-safe",
     "lexemeIds": [
-      "L-ELEKTROMONTYOR",
       "L-ELEKTROENERGIE",
       "L-ELEKTROSVARSHCHIK"
     ],
@@ -176027,9 +175887,7 @@
     "morphemeIds": [],
     "notes": "auto govde ailesi - formdan uretildi",
     "_source": "auto-batch-2026-safe",
-    "lexemeIds": [
-      "L-AUTO-00596"
-    ],
+    "lexemeIds": [],
     "productivity": {
       "lemmaCount": 1,
       "totalLexemes": 1,
@@ -176087,9 +175945,7 @@
     "morphemeIds": [],
     "notes": "auto govde ailesi - formdan uretildi",
     "_source": "auto-batch-2026-safe",
-    "lexemeIds": [
-      "L-AUTO-00623"
-    ],
+    "lexemeIds": [],
     "productivity": {
       "lemmaCount": 1,
       "totalLexemes": 1,
@@ -176883,17 +176739,23 @@
       "CATTLE",
       "CLEAR",
       "COMB",
+      "ERA",
       "FOOTPRINT",
+      "HANG",
       "HEAVY",
+      "HEIGHT",
       "ICERMEK",
       "ICINDEKI",
       "INHERENT",
       "JUMP",
       "KIRISIKLIK",
+      "LAYER",
+      "LIE_DOWN",
       "MELODY",
       "NEED",
       "PAPER",
       "PLACE",
+      "REQUEST",
       "ROPE",
       "SEPARATE",
       "SHOVEL",
@@ -177006,6 +176868,7 @@
       "MOUNT",
       "ONCE",
       "OVERTURN",
+      "PUT",
       "SAY",
       "SEAT",
       "SHIELD",
@@ -177029,7 +176892,8 @@
     ],
     "conceptIds": [
       "MELODY",
-      "PLANT"
+      "PLANT",
+      "PROPER_NAME"
     ],
     "rootForm": "аслъэн"
   },
@@ -178671,7 +178535,7 @@
   {
     "id": "WF-BESLHEN",
     "conceptIds": [
-      "MELODY"
+      "PLACE_NAME"
     ],
     "morphemeIds": [],
     "notes": "беслъэн koku ailesi.",
@@ -178784,7 +178648,7 @@
   {
     "id": "WF-MALHE",
     "conceptIds": [
-      "MELODY"
+      "JUMP"
     ],
     "morphemeIds": [],
     "notes": "малъэ koku ailesi.",
@@ -202002,9 +201866,7 @@
     "morphemeIds": [],
     "notes": "Paket 6C tekil odunc aile",
     "_source": "curation-paket6c",
-    "lexemeIds": [
-      "L-WIKT-KBD-29537"
-    ],
+    "lexemeIds": [],
     "productivity": {
       "lemmaCount": 1,
       "totalLexemes": 1,

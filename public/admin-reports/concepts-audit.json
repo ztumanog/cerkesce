@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-06T10:19:06.495Z",
+  "generatedAt": "2026-12-06T11:29:20.197Z",
   "emptyConceptIds": 0,
   "legacyConceptIdRecords": 30,
   "legacyConceptIdValues": 89,
   "conceptIdMismatch": 0,
-  "conceptFieldMismatch": 67,
-  "wfDanglingConceptRefs": 0,
-  "wfDanglingConceptValues": 0,
+  "conceptFieldMismatch": 74,
+  "wfDanglingConceptRefs": 31,
+  "wfDanglingConceptValues": 31,
   "emptyConceptSamples": [],
   "legacyRecordSamples": [
     {
@@ -279,5 +279,186 @@
       ]
     }
   ],
-  "wfDanglingSamples": []
+  "wfDanglingSamples": [
+    {
+      "wfId": "WF-VIOLONCHEL",
+      "dangling": [
+        "CELLO"
+      ]
+    },
+    {
+      "wfId": "WF-KLASSOV",
+      "dangling": [
+        "CLASS"
+      ]
+    },
+    {
+      "wfId": "WF-KOEFFITSIENT",
+      "dangling": [
+        "COEFFICIENT"
+      ]
+    },
+    {
+      "wfId": "WF-OLIVK",
+      "dangling": [
+        "OLIVE"
+      ]
+    },
+    {
+      "wfId": "WF-RAVENSTV",
+      "dangling": [
+        "MATH_EQUALITY"
+      ]
+    },
+    {
+      "wfId": "WF-RUDNIK",
+      "dangling": [
+        "MINE"
+      ]
+    },
+    {
+      "wfId": "WF-SELEKTSION",
+      "dangling": [
+        "AGRIC_SELECTION"
+      ]
+    },
+    {
+      "wfId": "WF-SYVOROTK",
+      "dangling": [
+        "SERUM"
+      ]
+    },
+    {
+      "wfId": "WF-FARFOROV",
+      "dangling": [
+        "OF_I_2"
+      ]
+    },
+    {
+      "wfId": "WF-XLOR",
+      "dangling": [
+        "CHEM_CHLORINE"
+      ]
+    },
+    {
+      "wfId": "WF-TSEP",
+      "dangling": [
+        "CIRCUIT"
+      ]
+    },
+    {
+      "wfId": "WF-SHEFSTV",
+      "dangling": [
+        "PATRONAGE"
+      ]
+    },
+    {
+      "wfId": "WF-EKSPERT",
+      "dangling": [
+        "EXPERT"
+      ]
+    },
+    {
+      "wfId": "WF-ZHELEZ",
+      "dangling": [
+        "ANAT_GLAND"
+      ]
+    },
+    {
+      "wfId": "WF-INTENSIV",
+      "dangling": [
+        "INTENSIVE"
+      ]
+    },
+    {
+      "wfId": "WF-KATAR",
+      "dangling": [
+        "CATARRH"
+      ]
+    },
+    {
+      "wfId": "WF-KEKS",
+      "dangling": [
+        "CUPCAKE"
+      ]
+    },
+    {
+      "wfId": "WF-KOMAND",
+      "dangling": [
+        "CORNMAND"
+      ]
+    },
+    {
+      "wfId": "WF-KOMSOSTAV",
+      "dangling": [
+        "THE_OFFICERS"
+      ]
+    },
+    {
+      "wfId": "WF-KONTEKST",
+      "dangling": [
+        "CONTEXT"
+      ]
+    },
+    {
+      "wfId": "WF-LATEKS",
+      "dangling": [
+        "LATEX"
+      ]
+    },
+    {
+      "wfId": "WF-ORXIDEY",
+      "dangling": [
+        "ORCHID"
+      ]
+    },
+    {
+      "wfId": "WF-POSHCHTASHYK",
+      "dangling": [
+        "MAILBOX"
+      ]
+    },
+    {
+      "wfId": "WF-SAXAR",
+      "dangling": [
+        "DESERTS_OLULER"
+      ]
+    },
+    {
+      "wfId": "WF-TUKAN",
+      "dangling": [
+        "TOUCAN"
+      ]
+    },
+    {
+      "wfId": "WF-UKAZ",
+      "dangling": [
+        "DECREE"
+      ]
+    },
+    {
+      "wfId": "WF-XROMOSOM",
+      "dangling": [
+        "CHROMOSOME"
+      ]
+    },
+    {
+      "wfId": "WF-CHASOVOY",
+      "dangling": [
+        "SENTRY"
+      ]
+    },
+    {
+      "wfId": "WF-SHEDEVR",
+      "dangling": [
+        "MASTERPIECE"
+      ]
+    },
+    {
+      "wfId": "WF-ZONTYK",
+      "dangling": [
+        "VISOR"
+      ]
+    }
+  ]
 }
