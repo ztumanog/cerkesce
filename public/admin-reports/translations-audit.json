@@ -1,69 +1,25 @@
 {
-  "generatedAt": "2026-12-06T19:39:31.942Z",
+  "generatedAt": "2026-12-06T20:25:14.749Z",
   "trCyrillic": 0,
   "trArabic": 0,
   "enCyrillic": 0,
   "enArabic": 0,
   "ruLatinWords": 0,
-  "trEnglishFull": 5,
-  "trEnglishMixed": 1,
+  "trEnglishFull": 0,
+  "trEnglishMixed": 0,
   "trEqualsEn": 94,
   "trEmpty": 0,
-  "enEmpty": 1,
+  "enEmpty": 0,
   "arEmpty": 0,
-  "ruEmpty": 1,
+  "ruEmpty": 0,
   "samples": {
     "trCyrillic": [],
     "trArabic": [],
     "enCyrillic": [],
     "enArabic": [],
     "ruLatinWords": [],
-    "trEnglishFull": [
-      {
-        "id": "L-KBD-02612",
-        "value": "Kur'an",
-        "hits": [
-          "an"
-        ]
-      },
-      {
-        "id": "L-KBD-02613",
-        "value": "Kur'an okuyan kimse; Kur'an hatmi meclisi",
-        "hits": [
-          "an"
-        ]
-      },
-      {
-        "id": "L-ZRATXE",
-        "value": "not defteri ile ilgili, notluk",
-        "hits": [
-          "not"
-        ]
-      },
-      {
-        "id": "L-AUTO-00396",
-        "value": "ayet (Kur'an ayeti)",
-        "hits": [
-          "an"
-        ]
-      },
-      {
-        "id": "L-N1AP1EZYP1E",
-        "value": "an, lahza",
-        "hits": [
-          "an"
-        ]
-      }
-    ],
-    "trEnglishMixed": [
-      {
-        "id": "L-KBD-05488",
-        "value": "yemin etmek, and içmek",
-        "hits": [
-          "and"
-        ]
-      }
-    ],
+    "trEnglishFull": [],
+    "trEnglishMixed": [],
     "trEqualsEn": [
       {
         "id": "L-PSYXUABE",
