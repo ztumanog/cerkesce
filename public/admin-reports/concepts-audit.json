@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-06T13:53:56.651Z",
+  "generatedAt": "2026-12-06T15:04:46.477Z",
   "emptyConceptIds": 0,
   "legacyConceptIdRecords": 30,
   "legacyConceptIdValues": 89,
   "conceptIdMismatch": 0,
-  "conceptFieldMismatch": 82,
-  "wfDanglingConceptRefs": 31,
-  "wfDanglingConceptValues": 31,
+  "conceptFieldMismatch": 94,
+  "wfDanglingConceptRefs": 41,
+  "wfDanglingConceptValues": 41,
   "emptyConceptSamples": [],
   "legacyRecordSamples": [
     {
@@ -281,9 +281,21 @@
   ],
   "wfDanglingSamples": [
     {
+      "wfId": "WF-AERO-EZH",
+      "dangling": [
+        "AEROSLEIGH"
+      ]
+    },
+    {
       "wfId": "WF-VIOLONCHEL",
       "dangling": [
         "CELLO"
+      ]
+    },
+    {
+      "wfId": "WF-GHUYSY",
+      "dangling": [
+        "DUYGULAR"
       ]
     },
     {
@@ -359,6 +371,12 @@
       ]
     },
     {
+      "wfId": "WF-BESHTO",
+      "dangling": [
+        "BESHTAU_WIND"
+      ]
+    },
+    {
       "wfId": "WF-ZHELEZ",
       "dangling": [
         "ANAT_GLAND"
@@ -407,6 +425,12 @@
       ]
     },
     {
+      "wfId": "WF-MOTOTSIKLZEX",
+      "dangling": [
+        "MOTORCYCLIST"
+      ]
+    },
+    {
       "wfId": "WF-ORXIDEY",
       "dangling": [
         "ORCHID"
@@ -431,33 +455,9 @@
       ]
     },
     {
-      "wfId": "WF-UKAZ",
+      "wfId": "WF-TYRKUE_TYRKU",
       "dangling": [
-        "DECREE"
-      ]
-    },
-    {
-      "wfId": "WF-XROMOSOM",
-      "dangling": [
-        "CHROMOSOME"
-      ]
-    },
-    {
-      "wfId": "WF-CHASOVOY",
-      "dangling": [
-        "SENTRY"
-      ]
-    },
-    {
-      "wfId": "WF-SHEDEVR",
-      "dangling": [
-        "MASTERPIECE"
-      ]
-    },
-    {
-      "wfId": "WF-ZONTYK",
-      "dangling": [
-        "VISOR"
+        "LYMPH_NODES"
       ]
     }
   ]

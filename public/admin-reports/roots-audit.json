@@ -1,14 +1,18 @@
 {
-  "generatedAt": "2026-12-06T13:53:56.651Z",
-  "rootIdMissing": 152,
-  "rootIdsMissing": 171,
+  "generatedAt": "2026-12-06T15:04:46.477Z",
+  "rootIdMissing": 0,
+  "rootIdsMissing": 20,
   "rootIdMissingWhenRootIdsPresent": 0,
   "rootIdMismatch": 0,
   "brokenRootRefs": 0,
   "unusedRoots": 0,
   "orphanRoots": [],
-  "unusedWordFamilies": 79,
+  "unusedWordFamilies": 104,
   "orphanWordFamilies": [
+    {
+      "id": "WF-AERO-EZH",
+      "rootForm": "аэроӀэжьэ"
+    },
     {
       "id": "WF-AVANSOV",
       "rootForm": "авансовэ"
@@ -28,6 +32,10 @@
     {
       "id": "WF-VOZHD",
       "rootForm": "вождь"
+    },
+    {
+      "id": "WF-GHUYSY",
+      "rootForm": "гъуйсый"
     },
     {
       "id": "WF-DEZINFEKTS",
@@ -88,6 +96,10 @@
     {
       "id": "WF-POLYAR",
       "rootForm": "полярнэ"
+    },
+    {
+      "id": "WF-PRISTAVK",
+      "rootForm": "приставкэ"
     },
     {
       "id": "WF-PRUZHIN",
@@ -162,8 +174,16 @@
       "rootForm": "хрустал"
     },
     {
+      "id": "WF-KHEREUR",
+      "rootForm": "хъэрэурэ"
+    },
+    {
       "id": "WF-TSEP",
       "rootForm": "цепь"
+    },
+    {
+      "id": "WF-CHELEP",
+      "rootForm": "чэлэп"
     },
     {
       "id": "WF-SHEFSTV",
@@ -174,8 +194,24 @@
       "rootForm": "штукатуркэ"
     },
     {
+      "id": "WF-SHEMP_AL",
+      "rootForm": "шэмпӀал"
+    },
+    {
       "id": "WF-EKSPERT",
       "rootForm": "эксперт"
+    },
+    {
+      "id": "WF-ANDZHYREF",
+      "rootForm": "анджырэф"
+    },
+    {
+      "id": "WF-ANTRAKH",
+      "rootForm": "антрахъуэ"
+    },
+    {
+      "id": "WF-BESHTO",
+      "rootForm": "бешто"
     },
     {
       "id": "WF-ZHELEZ",
@@ -234,6 +270,10 @@
       "rootForm": "лотос"
     },
     {
+      "id": "WF-MOTOTSIKLZEX",
+      "rootForm": "мотоциклзехуэ"
+    },
+    {
       "id": "WF-NARODNOXOZYAYSTVEN",
       "rootForm": "народнохозяйственнэ"
     },
@@ -260,6 +300,10 @@
     {
       "id": "WF-PARTORG",
       "rootForm": "парторг"
+    },
+    {
+      "id": "WF-PIVEEFAP",
+      "rootForm": "пивэефапӀэ"
     },
     {
       "id": "WF-POSHCHTASHYK",
@@ -294,6 +338,10 @@
       "rootForm": "тукан"
     },
     {
+      "id": "WF-TYRKUE_TYRKU",
+      "rootForm": "тыркуэ/тырку"
+    },
+    {
       "id": "WF-UKAZ",
       "rootForm": "указ"
     },
@@ -310,6 +358,10 @@
       "rootForm": "часовой"
     },
     {
+      "id": "WF-SHAYFALH",
+      "rootForm": "шайфалъэ"
+    },
+    {
       "id": "WF-SHEDEVR",
       "rootForm": "шедевр"
     },
@@ -322,60 +374,57 @@
       "rootForm": "зонтӀык"
     },
     {
+      "id": "WF-AVREKII",
+      "rootForm": "аврекии"
+    },
+    {
       "id": "WF-DOMBAZ",
       "rootForm": "домбаз"
+    },
+    {
+      "id": "WF-K1UMP1ETS",
+      "rootForm": "кӀумпӀец"
+    },
+    {
+      "id": "WF-NARTSANE",
+      "rootForm": "нарцанэ"
+    },
+    {
+      "id": "WF-GUL_HALK",
+      "rootForm": "гул"
+    },
+    {
+      "id": "WF-ZERDUSH",
+      "rootForm": "зердуш"
+    },
+    {
+      "id": "WF-TSERA",
+      "rootForm": "цэра"
+    },
+    {
+      "id": "WF-DANYSTE",
+      "rootForm": "даныстэ"
+    },
+    {
+      "id": "WF-SHCHERMET",
+      "rootForm": "щэрмэт"
+    },
+    {
+      "id": "WF-STS1YFKHEM",
+      "rootForm": "сцӀыфхэм"
+    },
+    {
+      "id": "WF-KURZE",
+      "rootForm": "курзэ"
+    },
+    {
+      "id": "WF-DUBAK",
+      "rootForm": "дубакъ"
+    },
+    {
+      "id": "WF-ETAPK1E",
+      "rootForm": "етапкӀэ"
     }
   ],
-  "rootIdMissingSamples": [
-    "L-KHYTYDZH",
-    "L-XORVAT",
-    "L-BESHCHTOUZH",
-    "L-SHEMP-AL",
-    "L-ANT-RAKHUE",
-    "L-KHEREURE",
-    "L-DZHYL",
-    "L-EGIPTYAN",
-    "L-KARAKALPAK",
-    "L-PIVEEFAP-E",
-    "L-URAL",
-    "L-KRAY",
-    "L-AZERBAYDZHANKE",
-    "L-ALLEY",
-    "L-AMERIKANKE",
-    "L-ANGLICHANKE",
-    "L-AFGANKE",
-    "L-ISPANKE",
-    "L-KAZASHKE",
-    "L-KITAYANKE",
-    "L-KOF",
-    "L-BESHTO",
-    "L-ANTRAKHUE",
-    "L-FRANTSUZHENKE",
-    "L-CHESHKE",
-    "L-CHUVASHKE",
-    "L-TYL",
-    "L-AVSTRALIE",
-    "L-AZIAT",
-    "L-AMERIKANETS",
-    "L-AMERIKE",
-    "L-ENDZHYLYZ",
-    "L-INDZHLYZ",
-    "L-AFRIKA",
-    "L-AFRIKE",
-    "L-BELORUSSKE",
-    "L-GOLLANDSKE",
-    "L-EVRAZIE",
-    "L-EVROPEYSKE",
-    "L-EGIPETSKE",
-    "L-INDIYSKE",
-    "L-ISPANSKE",
-    "L-IZRA-IL",
-    "L-ISRE-IL",
-    "L-ITALIE",
-    "L-ITALYAN",
-    "L-ITALYANSKE",
-    "L-KANADE",
-    "L-KITAETS",
-    "L-MINIY"
-  ]
+  "rootIdMissingSamples": []
 }
