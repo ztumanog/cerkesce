@@ -102,6 +102,27 @@ Batch 37'de ayrıca yeni homonim kaydı: **L-KEEDZHEN-2** (къеджэн II, `R
 parent L-KEEDZHEN `CALL`/позвать doğru kaldı; Apashev tek tanımı homonim II'ye
 aitti).
 
+**Batch 38–40 + Concept Batch 4–6 (2026-12-06, Amaltus on-teyitli seri):**
+Batch 38 (`64e69b2d`, 20 kayıt): делагъэ `GREEN→STUPIDITY` (глупость), зинэ
+`CONE→ADULTERY` (прелюбодеяние), гъунэ `CALCULATION→EDGE` (край), ерыщу
+`COMPASSION→PERSISTENTLY` (упрямо), джанэ `LAKE_POND→SHIRT` (рубашка),
+зэзэмызэ `PEACE→SOMETIMES` (иногда), чэнджэщ `CHERRY→ADVICE` (совет),
+тепсэлъыхьын `SUITOR→DISCUSS` (обсудить) — Concept Batch 4: `00667743`,
+yeni kavramlar `ADVICE`, `DISCUSS`. Batch 39 (`6e8d019c`, 20 kayıt): джафэ
+`SKIN→SMOOTH`, ерыскъы `COMPASSION→PROVISIONS`, псыгъуэ `MIND→THIN`, ажал
+`BILLY_GOAT→DEATH`, хуэмурэ `MILK→SLOWLY`, къэгъэсэбэпын `SOMURMEK→USE`,
+илъэпкъ `MELODY→ALL` (MELODY etiketi yanlış kayittaydı), макъамэ
+`KALMYK→MELODY` (мелодия!), нахуэ `NOT→CLEAR`, хъуху `STATE→UNTIL`, сату
+`ONE→TRADE`, елъытауэ `LEG_FOOT→RELATIVELY`, егъэлея `BIG_WORK→EXCESSIVE`,
+ярэби `WELL→I_WONDER`, къэбэрдей `MAN→KABARDIAN` — Concept Batch 5:
+`8a394e84`, yeni kavramlar `UNTIL`, `TRADE`, `RELATIVELY`, `EXCESSIVE`,
+`I_WONDER`, `KABARDIAN`. Batch 40 (`93aa9868`, 20 kayıt): напэншэ
+`DECEIT→SHAMELESS`, тепщэ `MORNING→MONARCH` (повелитель!), зэтес `WELL→EVEN`,
+гъуэгуанэ `GRANDMOTHER→ROAD`, узыншэ `FEELING→HEALTHY`, мыдэ `JOY→HERE`,
+гъуанэ `GRANDMOTHER→HOLE` — Concept Batch 6: `35b34912`. Teyitli doğru
+etiketler: шэтыр `CADIR` (палатка), хьэжыгъэ `FLOUR` (мука), шынагъэ `FEAR`
+(страх), бэнэныгъэ `BATTLE` (бэнэн II бороться).
+
 **Batch 36 düzeltmesi — тэрэз homonim ayrımı (2026-12-06, kullanıcı kaynak
 teyitli — native speaker; дыгэ-урыс + Адыгэбзэ псалъалъэ):** тэрэз **I** =
 см. тэмэм (doğru/tam) → L-TEREZ concept `CORRECT` **doğru çıktı**, Batch 36'da
