@@ -123,6 +123,17 @@ yeni kavramlar `ADVICE`, `DISCUSS`. Batch 39 (`6e8d019c`, 20 kayıt): джафэ
 etiketler: шэтыр `CADIR` (палатка), хьэжыгъэ `FLOUR` (мука), шынагъэ `FEAR`
 (страх), бэнэныгъэ `BATTLE` (бэнэн II бороться).
 
+**Batch 41 + Concept Batch 7 (2026-12-06, `10de05ef`/`47b879e1`, Amaltus
+on-teyitli):** жьыбгъэ `EAGLE→WIND` (слабый ветер), мыхъумэ `SPARE→EXCEPT`
+(кроме как), зэгъэгъуэтын `JOY→FIND` (найти/овладеть), гъуэзэджэ
+`YELLOW→EXCELLENT` (превосходный), пкъыгъуэ `PARTIKUL→OBJECT` (предмет),
+нэсауэ `LIMIT→REAL` (настоящий), фалъэ `KITCHEN→CUP` (чаша), насыпыншагъэ
+`JOY→MISFORTUNE` (несчастье), зыкъом `LOVE→SEVERAL` (несколько), уэлэхьи
+`GRANDMOTHER→I_SWEAR` (ей-богу), еуэри `LONG→SUDDENLY` (взял и). Teyitli
+doğru etiketler: зэв `SIKI` (узкий), мес `THERE` (вон). **Seri toplamı
+(2026-12-06):** Batch 35–41 = `140` kayıt, KARAR-16 concept = `79` düzeltme +
+`17` yeni kavram.
+
 **Batch 36 düzeltmesi — тэрэз homonim ayrımı (2026-12-06, kullanıcı kaynak
 teyitli — native speaker; дыгэ-урыс + Адыгэбзэ псалъалъэ):** тэрэз **I** =
 см. тэмэм (doğru/tam) → L-TEREZ concept `CORRECT` **doğru çıktı**, Batch 36'da

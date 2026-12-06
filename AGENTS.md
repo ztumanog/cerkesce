@@ -16,7 +16,7 @@
 | MVP-1.1 — Öneriler | CLOSED (KARAR-14, 2026-11-08) |
 | MVP-2 — Latin Arama | CLOSED (KARAR-15, 2026-11-11) |
 | Kürasyon | lexemes.json'a doğrudan yazım (KARAR-16, 2026-11-14) |
-| Veri & Yönetişim (ADR-GOV-016/017/018, ROOTS-007) | 41.821 lexeme · 4.683 kök · 8.089 WF/family · `validate:data` 22/22 PASS (`0` senkron sapması · `0` köksüz `borrowed` · `%100` `wordFamilyId` doluluğu · KARAR-17 30/30 + Paket 7 KAPANDI) |
+| Veri & Yönetişim (ADR-GOV-016/017/018, ROOTS-007) | 41.824 lexeme · 4.689 kök · 8.091 WF/family · `validate:data` 22/22 PASS (`0` senkron sapması · `0` köksüz `borrowed` · kök kapsama `%97,13` · KARAR-17 30/30 + KARAR-16 concept kuyruğu (`79` düzeltme + `17` yeni kavram, Amaltus teyitli) · Apashev Batch 35–41 = `140` kayıt) |
 
 **Test:** Ana 1120/1120 + Cert 92/92 = **1212/1212 PASS** (2026-12-06)
 
