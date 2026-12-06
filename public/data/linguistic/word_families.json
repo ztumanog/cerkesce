@@ -64,6 +64,7 @@
       "CRAWLING",
       "CRIPPLED",
       "CROWD",
+      "DECEIT",
       "DEXTERITY",
       "DRESS",
       "DROP",
@@ -76,6 +77,7 @@
       "EMOTION",
       "EMPTY",
       "EMPTY_HANDED",
+      "EMPTY_PASTIME",
       "EXHAUSTED",
       "EXIT",
       "EYE",
@@ -88,11 +90,14 @@
       "FINGER_STRING",
       "FISH",
       "FIST",
+      "FISTFIGHT",
       "FOOD",
       "FOOT",
       "FORCE",
       "FOREHEAD_DUTY",
+      "FRACTURE",
       "FREELY",
+      "FROST",
       "GESTURE",
       "GOBLET",
       "GRASP",
@@ -104,6 +109,7 @@
       "HANDCUFF",
       "HANDFUL",
       "HANDLE",
+      "HANDMADE",
       "HAND_BACK",
       "HAND_HELD",
       "HAND_REST",
@@ -189,6 +195,7 @@
       "ROBUST",
       "RUDENESS",
       "SAY",
+      "SCULPTOR",
       "SEE",
       "SEVERE_WOUND",
       "SHORT",
@@ -208,6 +215,7 @@
       "SPOTTED",
       "SPOUSE",
       "SQUEEZE",
+      "STATUE",
       "STONE",
       "STRICT",
       "STRONG",
@@ -221,6 +229,7 @@
       "TAKE",
       "TASTE",
       "THAT",
+      "THAW",
       "THERE",
       "THUMB",
       "TIMID",
@@ -240,10 +249,12 @@
       "VERB",
       "VERY",
       "VERY_SWEET",
+      "VOLEYBOL",
       "VUCUT",
       "WAVE",
       "WEATHER",
       "WHO",
+      "WHOLE",
       "WILL",
       "WINDFALL",
       "WITHDRAW",
@@ -7423,6 +7434,7 @@
       "R-EL"
     ],
     "conceptIds": [
+      "ANATOMY_ARM",
       "CAUSATIVE_FOR_ANGER",
       "COME",
       "HAND",
@@ -7533,9 +7545,9 @@
       "CAUSATIVE_FOR",
       "CAUSATIVE_FOR_I",
       "COLD_OR_FRIGID",
-      "EMOTION",
       "GET_USED_TO",
       "GUEGURYK_UEHEM_E_GUBGUERYLAZHEHE",
+      "HAVE",
       "INJURE",
       "LIVE",
       "PLANT",
@@ -7965,6 +7977,7 @@
       "CLOTHES",
       "COLOR_COMPARISON",
       "COME",
+      "COMPOSE",
       "CUP",
       "CURLY",
       "CUT",
@@ -7973,6 +7986,8 @@
       "DANCER",
       "DEAD_DRUNK",
       "DECAY",
+      "DEFEAT",
+      "DENY",
       "DOUBLE_DEALER",
       "DRINK",
       "DRINKING_BOWL",
@@ -7985,11 +8000,14 @@
       "FEED",
       "FEEL",
       "FILM",
+      "FINNISH",
       "FLY",
       "FOOD",
       "FOR",
+      "FORGIVE_SB_FOR",
       "FORTY",
       "FREE",
+      "FREEDOM",
       "FURRIER",
       "GOOD",
       "GOODNESS",
@@ -8610,6 +8628,7 @@
       "BADLY",
       "BALD",
       "BARREL",
+      "BE_BORN",
       "BIRTH",
       "BLOOD_VESSEL",
       "BROWN",
@@ -8624,17 +8643,20 @@
       "CONTEND",
       "COVER",
       "CRAFT",
+      "DAYTIME",
       "DEFINE_STH_SPECIFICALLY",
       "DIRECT",
       "DOCUMENT",
       "DOG",
       "DRINK",
       "DRINKABLE",
+      "DROP",
       "DRUM",
       "DRUMMER",
       "DRUMMING",
       "ENDURE",
       "FALL",
+      "FLATTER",
       "FROWN",
       "FURRIER",
       "GAS",
@@ -8645,6 +8667,7 @@
       "KITCHEN",
       "LEATHER_CAFTAN",
       "LIGHT",
+      "MANIFEST",
       "METER",
       "NATURE",
       "NEWISH",
@@ -8652,10 +8675,12 @@
       "PALENESS",
       "PERSON",
       "PURPLE",
+      "REASON",
       "REJOICE",
       "RIPEN",
       "SIP",
       "SKIN",
+      "SMEAR",
       "SMOOTH",
       "SPEECH",
       "STRAP",
@@ -8665,6 +8690,7 @@
       "THREEFOLD",
       "TIRED",
       "TWOFOLD",
+      "UNIFORM",
       "WHO",
       "WORTHY_EACH_OTHER",
       "YOU"
@@ -9821,6 +9847,7 @@
       "AGRICULTURE",
       "ANATOMY",
       "ANGER",
+      "ANGRY",
       "ANNOYING",
       "ANXIETY",
       "ARROGANT",
@@ -9850,6 +9877,7 @@
       "CARPENTER",
       "CARRIAGE",
       "CART",
+      "CART_SHAFT",
       "CAUSATIVE_FOR",
       "CAUSATIVE_FOR_GREATLY_DISTURB",
       "CAUSTIVE_FOR_HAVE",
@@ -10034,6 +10062,7 @@
       "RUDE",
       "RUDELY",
       "RUDENESS",
+      "SADNESS",
       "SATISFACTION",
       "SCREAM",
       "SEE",
@@ -24957,6 +24986,7 @@
       "MOLD_FOR_CASTING",
       "MOVE",
       "MUZIK",
+      "NAIL",
       "NAIL_TREE",
       "ONE",
       "PEN",
@@ -24968,6 +24998,7 @@
       "PLOW_CRAWL",
       "PLUMRED",
       "RAILING",
+      "RAKE",
       "RUUBANK_KNIFE",
       "SCATTER",
       "SCHOOL",
@@ -24978,12 +25009,14 @@
       "STUD",
       "TABLE",
       "THAT",
+      "TIMBER",
       "TOOL",
       "TOOTH",
       "TORCH",
       "TREE",
       "VARIOUS_TEMPLATES",
       "WHERE",
+      "WILD_PLANT",
       "WOOD",
       "WOODEN_RINGS_OR_FORKS_USED_TO_HO",
       "WOODPECKER",
@@ -25736,20 +25769,29 @@
     "conceptIds": [
       "ADJ",
       "BOTTOM",
+      "COVER",
       "CUT",
+      "DILIGENT",
       "DISCUSS",
       "EXHAUSTED",
       "FALL",
       "FOR",
       "FOREWORD",
+      "HAVE",
+      "LEAN",
       "MOVE",
+      "RIPPED",
       "SAY",
       "SPEAK",
       "SPEECH",
       "SUITOR",
+      "TANGLE",
       "THREAD",
+      "TORN",
+      "UNIFORM",
       "USELESS",
-      "WHO"
+      "WHO",
+      "WITHER"
     ],
     "rootForm": "псэл",
     "rootId": "R-PSEL"
@@ -34665,8 +34707,8 @@
       "FALL_ILL",
       "HOSPITAL",
       "LOOK_AFTER_WITH_CARE",
-      "SICK",
-      "SKIN"
+      "PRETEND",
+      "SICK"
     ],
     "rootForm": "сымаджэ",
     "rootId": "R-SYM_1"
@@ -43974,6 +44016,8 @@
       "HERE",
       "HUMOR",
       "HUNGER",
+      "ILLNESS",
+      "INDECISION",
       "INSECT",
       "INSERT",
       "INSPECT",
@@ -44007,6 +44051,7 @@
       "PRINCESS",
       "PRONOUN",
       "PUNISHMENT",
+      "RADISH",
       "REAPER",
       "RELATION",
       "RELATIONS",
@@ -63973,7 +64018,6 @@
       "COMPETE_WITH",
       "COMPLETELY",
       "CONCEITED",
-      "DECAY",
       "DO",
       "DOUGH",
       "DRIVE",
@@ -64002,6 +64046,7 @@
       "FOOT",
       "FOR",
       "FORCE_TO_ABANDON",
+      "FREEDOM",
       "GET_AFTER",
       "GET_S_MOUTH",
       "GO",
@@ -66120,7 +66165,7 @@
     "id": "WF-OPYLIT",
     "rootId": "R-OPYLIT",
     "conceptIds": [
-      "PLANT_KINGDOM"
+      "POLLINATE"
     ],
     "morphemeIds": [],
     "lexemeIds": [
@@ -67983,13 +68028,13 @@
       "ADVERB",
       "BRAID",
       "DECENCY",
+      "DISEASE",
       "ETHICS",
       "KNOW",
       "MAKE",
       "MOVE",
       "NEGLECTED_SL_POTBELLIED",
       "SELL",
-      "SKIN",
       "TACTFUL"
     ],
     "morphemeIds": [],
@@ -90578,7 +90623,6 @@
     "conceptIds": [
       "FLOWER",
       "IN_OTHER_WORDS",
-      "PLANT_KINGDOM",
       "RADISH"
     ],
     "morphemeIds": [],
@@ -109417,7 +109461,6 @@
       "SHOVEL",
       "STORM",
       "STRIKE_OUT",
-      "SUITOR",
       "TEAR",
       "TEAR_APART_SEPARATE",
       "TEAR_OFF",
@@ -129010,7 +129053,7 @@
   {
     "id": "WF-SHEFGAL",
     "conceptIds": [
-      "PLANT_KINGDOM"
+      "PEACH"
     ],
     "morphemeIds": [],
     "notes": "alinti govde ailesi - batch 20",
@@ -130315,7 +130358,7 @@
   {
     "id": "WF-ADYGEKEON",
     "conceptIds": [
-      "PLANT_KINGDOM"
+      "CORIANDER"
     ],
     "morphemeIds": [],
     "notes": "native govde ailesi - batch 1",
@@ -138866,7 +138909,7 @@
   {
     "id": "WF-ZHEGHURMA_UU",
     "conceptIds": [
-      "EMOTION"
+      "UGLY"
     ],
     "morphemeIds": [],
     "notes": "karisik govde ailesi",
@@ -144821,7 +144864,7 @@
   {
     "id": "WF-ZESHCH_ET_EP_YK",
     "conceptIds": [
-      "SUITOR"
+      "RIPPED"
     ],
     "morphemeIds": [],
     "notes": "karisik govde ailesi",
@@ -148637,7 +148680,7 @@
   {
     "id": "WF-KHUAFESHCHY",
     "conceptIds": [
-      "SKIN"
+      "BOATMAN"
     ],
     "morphemeIds": [],
     "notes": "karisik govde ailesi - batch 21",
@@ -153916,7 +153959,7 @@
   {
     "id": "WF-MAZEY",
     "conceptIds": [
-      "DECAY"
+      "FEBRUARY"
     ],
     "morphemeIds": [],
     "notes": "karisik govde ailesi - batch 27",
@@ -159170,8 +159213,8 @@
   {
     "id": "WF-PSANTXUEUZ",
     "conceptIds": [
-      "MELODY",
-      "SKIN"
+      "DISEASE",
+      "MELODY"
     ],
     "morphemeIds": [],
     "notes": "karisik govde ailesi",
@@ -165799,7 +165842,7 @@
   {
     "id": "WF-UZK_YH",
     "conceptIds": [
-      "SKIN"
+      "GRIEF"
     ],
     "morphemeIds": [],
     "notes": "karisik govde ailesi - batch 43",
@@ -167667,7 +167710,7 @@
   {
     "id": "WF-FRANDZHEY",
     "conceptIds": [
-      "DECAY"
+      "FRANCE"
     ],
     "morphemeIds": [],
     "notes": "karisik govde ailesi",
@@ -176326,7 +176369,7 @@
   {
     "id": "WF-FEBZYN",
     "conceptIds": [
-      "DECAY"
+      "CUT"
     ],
     "morphemeIds": [],
     "notes": "auto govde ailesi - formdan uretildi",
