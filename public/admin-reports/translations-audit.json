@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-06T17:54:19.808Z",
+  "generatedAt": "2026-12-06T18:15:44.402Z",
   "trCyrillic": 0,
   "trArabic": 0,
   "enCyrillic": 0,
   "enArabic": 0,
   "ruLatinWords": 0,
   "trEnglishFull": 5,
-  "trEnglishMixed": 0,
+  "trEnglishMixed": 1,
   "trEqualsEn": 94,
   "trEmpty": 0,
   "enEmpty": 1,
-  "arEmpty": 3479,
+  "arEmpty": 2919,
   "ruEmpty": 1,
   "samples": {
     "trCyrillic": [],
@@ -55,7 +55,15 @@
         ]
       }
     ],
-    "trEnglishMixed": [],
+    "trEnglishMixed": [
+      {
+        "id": "L-KBD-05488",
+        "value": "yemin etmek, and içmek",
+        "hits": [
+          "and"
+        ]
+      }
+    ],
     "trEqualsEn": [
       {
         "id": "L-PSYXUABE",
