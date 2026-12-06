@@ -92,6 +92,16 @@ L-TEREZ `CORRECT` (тэрэз I см. тэмэм). concept-tr.json'ye eklenen ka
 `HOW`, `MOURNING`, `AT_LEAST`, `ACCORDING_TO`, `CLEARING` (teyit aracı:
 `_scripts/Almatus_Sozlukleri.py` — AJAX ucundan 9 Amaltus sözlüğü + yerel sorgu).
 
+**Batch 3 (2026-12-06, commit `657eb1b2` — Batch 37 konsept notları, Amaltus
+teyitli):** сымэ `FALL_ILL→AND_OTHERS` (и другие), из `ANTONYM→FULL` (полный),
+дэтхэнэри `WRITE→EVERY` (каждый), ещанэ `GRANDMOTHER→THIRD` (третий),
+хущхъуэ `BLUE→MEDICINE` (лекарство), зыбжанэ `GRANDMOTHER→SEVERAL`
+(несколько), гъэр `YEAR→PRISONER` (пленник), лъапсэ `ROOT_FOUNDATION→HOMESTEAD`
+(усадьба). Yeni kavramlar: `AND_OTHERS`, `THIRD`, `SEVERAL`, `HOMESTEAD`.
+Batch 37'de ayrıca yeni homonim kaydı: **L-KEEDZHEN-2** (къеджэн II, `READ` —
+parent L-KEEDZHEN `CALL`/позвать doğru kaldı; Apashev tek tanımı homonim II'ye
+aitti).
+
 **Batch 36 düzeltmesi — тэрэз homonim ayrımı (2026-12-06, kullanıcı kaynak
 teyitli — native speaker; дыгэ-урыс + Адыгэбзэ псалъалъэ):** тэрэз **I** =
 см. тэмэм (doğru/tam) → L-TEREZ concept `CORRECT` **doğru çıktı**, Batch 36'da
