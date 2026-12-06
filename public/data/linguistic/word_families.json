@@ -4110,6 +4110,7 @@
       "GOSSIP",
       "KEY",
       "KIND_WORDS",
+      "LICK",
       "MAKE",
       "NOT",
       "OLD",
@@ -12239,6 +12240,7 @@
       "MEASURE",
       "MEDIUM",
       "MOMENT",
+      "MOTIVATE",
       "MOVE",
       "MOVEMENT",
       "NAME",
@@ -12271,6 +12273,7 @@
       "SHOUT",
       "SHOVEL",
       "SIRA",
+      "SLANDER",
       "SLEEP",
       "SLIDE_DOWN",
       "SMALL",
@@ -12298,7 +12301,6 @@
       "WALL",
       "WANT",
       "WOMAN",
-      "WORK",
       "WORRY"
     ],
     "rootForm": "ин",
@@ -12673,7 +12675,6 @@
       "COAL_SLAG",
       "COME",
       "COMPLIANT",
-      "CONE",
       "CORNERS_LIPS_MOUTH",
       "CRAFT",
       "CROSS",
@@ -12763,6 +12764,7 @@
       "PART",
       "PASS",
       "PASSAGE",
+      "PASS_THROUGH",
       "PLACE",
       "PLANT_KINGDOM",
       "POSTPOSITION_EXCEPT",
@@ -14430,6 +14432,7 @@
       "FEAR",
       "FOOD",
       "FOR",
+      "FRIGHTEN",
       "GLASS",
       "GROW",
       "GUARD",
@@ -14437,7 +14440,6 @@
       "HAPPEN",
       "HARVEST",
       "HERD",
-      "HORSE",
       "HOWEVER",
       "HOWL",
       "IF",
@@ -14455,7 +14457,6 @@
       "MONEY",
       "MOVE",
       "NATURE",
-      "NEW",
       "NOT",
       "ONCE",
       "OTHER",
@@ -14477,6 +14478,7 @@
       "RED",
       "RESUME",
       "RETURN",
+      "REVIVE",
       "RUFFLE",
       "RUN",
       "SAFETY",
@@ -19492,6 +19494,7 @@
       "DIE_WITH_WORD",
       "DIRE_NEED",
       "DROP",
+      "ENSLAVE",
       "ENVOYSHIP",
       "EXHAUSTED",
       "EXPLOITER",
@@ -22178,9 +22181,11 @@
       "DRESS",
       "EMPTY",
       "EVEN_WORSE",
+      "EXPENSE",
       "FEAR",
       "FEELING",
       "FIGHT_WRESTLE_AT",
+      "FISH",
       "FOOD",
       "FOOT",
       "FOR",
@@ -22188,6 +22193,7 @@
       "GIRL",
       "GLOOMY",
       "GOOD",
+      "GRAPE_JUICE",
       "HARVEST",
       "HAYSTACK",
       "HEAD",
@@ -22197,6 +22203,7 @@
       "HOT_TEMPERED",
       "HUMILIATED",
       "HUSBAND",
+      "IMPOSSIBLE_NESS",
       "JUG",
       "KICK",
       "KIVIRCIK",
@@ -22207,6 +22214,7 @@
       "LEFT",
       "LIMIT",
       "LOOK",
+      "MAKE_A_MISTAKE",
       "MAN",
       "MATURE",
       "MEASURE",
@@ -22227,6 +22235,7 @@
       "OTHER",
       "OTOBUS",
       "OWNER",
+      "PARENTS",
       "PARTS_PIECES",
       "PATTERN",
       "PERSON",
@@ -22240,18 +22249,22 @@
       "RAGMEN",
       "RAISE",
       "REAL",
+      "REMAIN",
       "REQUEST",
       "RICE",
       "RIVER",
       "RUB",
+      "RUIN",
       "RUN",
       "RUNNING",
+      "SATISFACTORY",
       "SCHOOL",
       "SEA",
       "SEE",
       "SHAMELESS",
       "SHOOT",
       "SHY",
+      "SINCE",
       "SNOW",
       "SPEAK",
       "STAMP",
@@ -22290,7 +22303,8 @@
       "WORK",
       "YAZILIM",
       "YEAR",
-      "YELLOW"
+      "YELLOW",
+      "YOUNGEST"
     ],
     "rootForm": "нэ"
   },
@@ -26077,6 +26091,7 @@
       "NECK",
       "OPPONENT",
       "PERCEIVE_NOTICE",
+      "PUT",
       "QUESTION",
       "RELATIVE",
       "REMOVE",
@@ -28747,6 +28762,7 @@
       "EAT",
       "EAT_UNDER",
       "ECHO",
+      "ENTER_QUICKLY",
       "ESCAPE",
       "EXAGGERATE_STH_OR_FIB",
       "FALL",
@@ -30357,6 +30373,7 @@
       "BAD",
       "BECOME",
       "BECOME_WISE",
+      "BELONG_TO",
       "BEND",
       "BETRAY",
       "BE_AFRAID_OF",
@@ -30552,6 +30569,7 @@
       "SEEM",
       "SEE_PERCEIVE_AT",
       "SENSUALLY",
+      "SEPARATE",
       "SHAME",
       "SHATTERED",
       "SHEAR",
@@ -30588,6 +30606,7 @@
       "TIME",
       "TOMORROW",
       "TRIPLE",
+      "TROT",
       "TRUE_PRED",
       "TRUTH",
       "TURN_SIDE_VERB",
@@ -34066,6 +34085,7 @@
       "BEND",
       "BIRD",
       "BLUE",
+      "BORE",
       "BOREDOM",
       "BREAD",
       "BROTHER",
@@ -38978,7 +38998,9 @@
       "STUDENT",
       "SUN",
       "SUPERFLUOUS",
+      "TEACH",
       "TEACHER",
+      "TRAIN",
       "VERY",
       "WORKER",
       "WRITER"
@@ -40479,11 +40501,12 @@
       "PRIEST",
       "PRIVATE_OWNER",
       "PUT",
+      "RESCUE",
       "RETURN",
       "RUDE",
       "RUN",
       "SAY",
-      "SEE",
+      "SEE_OFF",
       "SLOW",
       "SNOW",
       "SOME",
@@ -44710,9 +44733,9 @@
       "CAST_MOULD",
       "CAUSATIVE_FOR",
       "COME_OUT",
-      "CONE",
       "DISPATCH",
       "DRY_SWH",
+      "EXCLAMATION",
       "FALL",
       "GO",
       "HAVE",
@@ -48260,6 +48283,7 @@
       "COME",
       "CURL",
       "DANGLE",
+      "DETACH",
       "DOWN",
       "EARTH",
       "FALL",
@@ -48622,6 +48646,7 @@
       "MEASURED",
       "MESSENGER",
       "MOVE",
+      "NEARBY_ADV",
       "PROMISE",
       "REGISTRATION",
       "SETTING",
@@ -66074,7 +66099,7 @@
     "id": "WF-YEKOMYENDOVAT",
     "rootId": "R-YEKOMYENDOVAT",
     "conceptIds": [
-      "YEAR"
+      "RECOMMENDATION"
     ],
     "morphemeIds": [],
     "lexemeIds": [
@@ -66092,7 +66117,7 @@
     "id": "WF-TRAXOVAT",
     "rootId": "R-TRAXOVAT",
     "conceptIds": [
-      "YEAR"
+      "INSURE"
     ],
     "morphemeIds": [],
     "lexemeIds": [
@@ -67649,7 +67674,6 @@
       "COPY",
       "CORRESPONDENCE",
       "CROOKED",
-      "DIRECTION_SPEAKER",
       "DISCHARGE_DEREGISTER",
       "ELIMINATE_REMOVE_LIST_ROLL",
       "ENTER",
@@ -70222,6 +70246,7 @@
       "TEAR",
       "TEAR_APART",
       "THROW_OFF",
+      "TUMBLE",
       "WANDER_SWH"
     ],
     "morphemeIds": [],
@@ -74760,8 +74785,7 @@
       "OBJECT",
       "OVERTURN",
       "SWAY",
-      "THROW",
-      "YEAR"
+      "THROW"
     ],
     "morphemeIds": [],
     "lexemeIds": [
@@ -79077,7 +79101,6 @@
       "GOSSIP",
       "LAUNCH",
       "MISS",
-      "MONEY",
       "MOVE",
       "OPPORTUNITY",
       "OUT",
@@ -79237,7 +79260,7 @@
     "id": "WF-UFER",
     "rootId": "R-UFER",
     "conceptIds": [
-      "ACTION"
+      "OVERTURN"
     ],
     "morphemeIds": [],
     "lexemeIds": [
@@ -80730,6 +80753,7 @@
       "DRIVE",
       "DRIVING_OR_RUNNING",
       "EAGLE",
+      "ENTER_QUICKLY",
       "EYEBROW",
       "FOR",
       "FORK",
@@ -84436,8 +84460,7 @@
       "TRUDGE_TOGETHER_UPWARDS",
       "UNWRAP_STH_CARELESSLY",
       "WALK",
-      "WOODEN_TRAVOIS_SLEDGE",
-      "YEAR"
+      "WOODEN_TRAVOIS_SLEDGE"
     ],
     "morphemeIds": [],
     "lexemeIds": [
@@ -93492,7 +93515,6 @@
     "rootId": "R-EPKHU",
     "conceptIds": [
       "CAUSATIAVE_FOR",
-      "CAUSATIVE_FOR",
       "FINGERPRINT",
       "MOVE",
       "SEPARATE",
@@ -111619,7 +111641,7 @@
   {
     "id": "WF-AVTOSTRADA",
     "conceptIds": [
-      "CONE"
+      "HIGHWAY"
     ],
     "morphemeIds": [],
     "notes": "alinti govde ailesi - batch 2",
@@ -123625,7 +123647,7 @@
   {
     "id": "WF-REVIZ",
     "conceptIds": [
-      "CARRY",
+      "AUDIT",
       "INSPECTION"
     ],
     "morphemeIds": [],
@@ -150617,7 +150639,7 @@
   {
     "id": "WF-KEYPXYRYSHYN",
     "conceptIds": [
-      "MOVE"
+      "PASS_THROUGH"
     ],
     "morphemeIds": [],
     "notes": "karisik govde ailesi",
@@ -161214,9 +161236,9 @@
   {
     "id": "WF-REKLAM",
     "conceptIds": [
+      "ADVERTISE",
       "ADVERTISING",
-      "JUNK_MAIL",
-      "YEAR"
+      "JUNK_MAIL"
     ],
     "morphemeIds": [],
     "notes": "karisik govde ailesi",
@@ -164939,7 +164961,6 @@
   {
     "id": "WF-TKHYTX",
     "conceptIds": [
-      "CONE",
       "RULER"
     ],
     "morphemeIds": [],
@@ -167692,7 +167713,7 @@
   {
     "id": "WF-FORYPSHCH",
     "conceptIds": [
-      "CONE"
+      "COOKIE"
     ],
     "morphemeIds": [],
     "notes": "karisik govde ailesi",
@@ -173406,7 +173427,7 @@
   {
     "id": "WF-SHCHYMYSHYN",
     "conceptIds": [
-      "YEAR"
+      "SACRIFICE"
     ],
     "morphemeIds": [],
     "notes": "karisik govde ailesi - batch 52",
@@ -176980,16 +177001,16 @@
       "FALL",
       "FOR",
       "FOREHEAD",
-      "HORSE",
       "KEEP_ON",
       "MELODY",
+      "MOUNT",
       "ONCE",
       "OVERTURN",
       "SAY",
+      "SEAT",
       "SHIELD",
       "STUN",
       "SURFACE",
-      "TAKE",
       "TOP",
       "YERLESTIRMEK"
     ],
@@ -177145,7 +177166,6 @@
       "CARELESS",
       "CAUSATIVE_FOR",
       "CHATTER",
-      "CONE",
       "CONTENT",
       "DO_STH_INADVERTENTLY",
       "ENCIRCLE_FRONT",
@@ -177179,6 +177199,7 @@
       "THE_SMELL_OF_GELDINGS_AND_STALLI",
       "TIME_ON_DUTY",
       "TRAMPLE_UNDERFOOT",
+      "UNSUITABLE",
       "WALK_ALONG_GRAZING",
       "WEAPON"
     ],
