@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T20:18:27.561Z",
+  "generatedAt": "2026-12-07T20:20:46.877Z",
   "trCyrillic": 0,
   "trArabic": 0,
   "enCyrillic": 0,
@@ -7,7 +7,7 @@
   "ruLatinWords": 0,
   "trEnglishFull": 0,
   "trEnglishMixed": 0,
-  "trEqualsEn": 93,
+  "trEqualsEn": 92,
   "trEmpty": 0,
   "enEmpty": 0,
   "arEmpty": 0,
@@ -44,10 +44,6 @@
       {
         "id": "L-ATOM",
         "value": "atom"
-      },
-      {
-        "id": "L-VERIFIED-00817",
-        "value": "park"
       },
       {
         "id": "L-VERIFIED-00835",
@@ -220,6 +216,10 @@
       {
         "id": "L-MUTANT",
         "value": "mutant"
+      },
+      {
+        "id": "L-PANDA",
+        "value": "panda"
       }
     ]
   }
