@@ -320,6 +320,30 @@ UNWILLING'den düzeltildi), хьэпшыр `DOG→PUPPY` (щенок), къэр�
 `EAGLE→COWARD` (трус). **Amaltus teyidiyle düşen (concept doğru):**
 тегушхуэн `CURET_ETMEK` (осмелиться, решиться).
 
+**Batch 58 (2026-12-08):** 20 tek-tanımlı kayıt (L-TEGHEGUSHXUEN …
+L-TEPLHADZHE), 20 açıklama; havuz `16.288`. Yazım `validate:data` PASS.
+**Yarış notu:** lexemes değişikliği paralel V-paketiyle birlikte git
+geçmişine girdi (desen aynı), kayıt bu dokümanda.
+
+**Batch 58 concept notları (KARAR-16 ikinci onayı bekler):**
+
+| Kayıt | Mevcut | Önerilen | Tanım (Apashev) |
+|---|---|---|---|
+| L-TEGHEGUSHXUEN (тегъэгушхуэн) | JOY | →ENCOURAGE? | тегушхуэн causativi |
+| L-HELYNSHE (хьэлыншэ) | CHARACTER | →IMPOLITE? | хьэл-щэн, нэмыс taşımayan kaba |
+| L-MEZYSH (мэзыш) | MATERIAL | →? | koyu ağaç türünden çıkan yenecek (bulanık) |
+| L-KEABZIY (къабзий) | KALMYK | →FEATHER? | kanat/kuyruktaki en iri tüy? |
+| L-TEGHETYN (тегъэтын) | KEEP_ON | →? | тетын causativi (dikmek; sınırda) |
+| L-HEREMYGHE (хьэрэмыгъэ) | MORALITY | →HEARTLESS? | gönlünde iyilik olmaması |
+| L-KEYXEGHESHCHYN (къыхэгъэщын) | STAND_OUT | →? | къыхэщын causativi (açığa çıkarmak; sınırda) |
+| L-ZYSHCHYKHUMEN (зыщыхъумэн) | AVOID | →? | tanım bulanık |
+| L-SHCHAY (щай) | TEA | →FIVE_KOPEK? | beş kopek (eski para!) |
+
+Teyitli doğru etiketler: нэмысыншэ `RUDENESS`, щыгъэ `NECKLACE`, къум
+`DESERT`, тхьэгъуш `RING`, пэгъунэгъуу `NEIGHBOR`, нэз `LIMIT`, къом
+`MUCH`, дарий `ATLAS`, ехыжын `DOWN`, теплъаджэ `UGLY`, чыцэ `BUSH`
+(küçük orman bitkisi — sınırda).
+
 **Batch 36 düzeltmesi — тэрэз homonim ayrımı (2026-12-06, kullanıcı kaynak
 teyitli — native speaker; дыгэ-урыс + Адыгэбзэ псалъалъэ):** тэрэз **I** =
 см. тэмэм (doğru/tam) → L-TEREZ concept `CORRECT` **doğru çıktı**, Batch 36'da
