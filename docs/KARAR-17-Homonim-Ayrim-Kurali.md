@@ -226,6 +226,34 @@ Teyitli doğru etiketler: щхьэхынэ `LAZY`, лъэпкъыгъуэ `SPECI
 `HARVEST` (orakla biçmek), пэмыжыжьэу `NEARBY`, къэзакъ `ETHNONYM` (Kazak),
 щызу `FULLY_ADV`, лъынтхуэ `BLOOD_VESSEL_VEIN`, джэ `CALL` (çağrı sesi).
 
+**Batch 56 (2026-12-08):** 20 tek-tanımlı kayıt (L-PSYHE … L-GHEGHUA), 20
+açıklama; havuz `16.328`. Yazım `validate:data` PASS. **Yarış notu:** yazım
+anında lexemes.json'da paralel oturumun commit'lenmemiş V-paketi de
+beklemedeydi (fark 92 kayıt: 20 Batch 56 + ~72 V-serisi); ayrı commit
+atılamadı, sıradaki V-paketi commit'ine karışacak — kayıt bu dokümanda
+tutuldu.
+
+**Batch 56 concept notları (KARAR-16 ikinci onayı bekler):**
+
+| Kayıt | Mevcut | Önerilen | Tanım (Apashev) |
+|---|---|---|---|
+| L-PSYHE (псыхьэ) | MIND | →WATER_CARRIER? | su taşıyan kişi |
+| L-KEEPSELHENYGHE (къэпсэлъэныгъэ) | SUITOR | →SPEAKING? | konuşmadan türeyen isim |
+| L-THEPELHYTE (тхьэпэлъытэ) | GODLIKE | →DEITY? | pagan dönemde tapınılanlar (sınırda) |
+| L-SAXUE (сахуэ) | FAIR_COLOR | →REDDENED? | ateşte kızarmış |
+| L-PESHEGHU (пэшэгъу) | ROOMMATE | →COMPANION? | dost/komşu/arkadaş (sınırda) |
+| L-KEEUSHYN (къэушын) | AWAKE | →? | uykuyla ilgili, tanım bulanık |
+| L-KEEUAT (къэуат) | SPARE | →UNRIPE_FRUIT? | asılı duran, olgunlaşmamış |
+| L-XUR (хур) | ENOUGH | →HOURI? | cennette hizmet eden huri |
+| L-KHUZHYR (хъужыр) | OTHER | →ABUSIVE_WORD? | söyleyeni çileden çıkaran söz |
+| L-HEFE (хьэфэ) | DOG | →SOFT_LEATHER? | yumuşak deriden yapılan (sınırda) |
+| L-UEZDYGHEY (уэздыгъей) | PLANT_KINGDOM | →BLUEBERRY? | yazın mavi meyveli ağaç |
+| L-GHEGHUA (гъэгъуа) | YEAR | →BOILED? | güneşle/ateşle ısıtılmış |
+
+Teyitli doğru etiketler: хужьу `WHITE`, т `LETTER` (alfabenin 25. harfi),
+экзамен `SINAV`, газет `NEWSPAPER`, къеблагъэ `WELCOME`, шахмат `GAME`,
+лэкъум `TRADITIONAL_FOOD`, пщалъэ `UNIT_OF_MEASURE`.
+
 **Batch 36 düzeltmesi — тэрэз homonim ayrımı (2026-12-06, kullanıcı kaynak
 teyitli — native speaker; дыгэ-урыс + Адыгэбзэ псалъалъэ):** тэрэз **I** =
 см. тэмэм (doğru/tam) → L-TEREZ concept `CORRECT` **doğru çıktı**, Batch 36'da
