@@ -308,6 +308,18 @@ Teyitli doğru etiketler: зыужьыныгъэ `GELISME`, нэжэгужэу `
 заул `FEW`, зыбжанэрэ `SEVERAL`, хьэблэ `NEIGHBORHOOD` (köyün parçası),
 тесэн `PLANT` (asma dikmek), мажьэ `COMB`.
 
+**KARAR-16 Concept Batch 19 (2026-12-08, kullanıcı onaylı + Amaltus KR-40k
+on-teyitli):** Batch 57 concept notlarından **8 düzeltme** + registry'ye
+**2 yeni kavram** (THIGH=uyluk, PUPPY=köpek yavrusu). `validate:data`
+PASS. Düzeltmeler: фабрикэ `DECAY→FACTORY` (фабрика), къэгъэхъун
+`SPARE→RAISE` (растить, вырастить — causative II), хьилэшы `DEER→CUNNING`
+(хитрый, изворотливый), губжьын `JOY→ANGRY` (гневаться, злиться — öneri
+JOY'dan düzeltildi), куэ `HIP→THIGH` (бедро — uyluk; öneri LEG'den
+düzeltildi), гурымыхь `EMOTION→UNPLEASANT` (неприятный; öneri
+UNWILLING'den düzeltildi), хьэпшыр `DOG→PUPPY` (щенок), къэрабгъэ
+`EAGLE→COWARD` (трус). **Amaltus teyidiyle düşen (concept doğru):**
+тегушхуэн `CURET_ETMEK` (осмелиться, решиться).
+
 **Batch 36 düzeltmesi — тэрэз homonim ayrımı (2026-12-06, kullanıcı kaynak
 teyitli — native speaker; дыгэ-урыс + Адыгэбзэ псалъалъэ):** тэрэз **I** =
 см. тэмэм (doğru/tam) → L-TEREZ concept `CORRECT` **doğru çıktı**, Batch 36'da
