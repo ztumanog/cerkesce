@@ -198,6 +198,34 @@ Teyitli doğru etiketler: сабыр `CALM`, щхьэмыж `EAR_GRAIN` (tarlada
 sınırda), гупсэ `BELOVED`, ефэ-ешхэ `FEAST`, аркъым `PARTICLE_INTERJECTION`,
 урок `LESSON`.
 
+**Batch 55 (2026-12-07):** 20 tek-tanımlı kayıt (L-SHCHOLEKHU … L-BGYRYS), 20
+açıklama; havuz `16.348`. Yazım `validate:data` PASS. **Yarış notu:** yazım
+anında lexemes.json'da paralel oturumun commit'lenmemiş V-paketi de
+beklemedeydi (fark 225 kayıt: 20 Batch 55 + ~205 V-serisi); Batch 55
+değişikliği bu nedenle ayrı commit atılamadı, sıradaki V-paketi commit'ine
+karışacak — kayıt bu dokümanda tutuldu.
+
+**Batch 55 concept notları (KARAR-16 ikinci onayı bekler):**
+
+| Kayıt | Mevcut | Önerilen | Tanım (Apashev) |
+|---|---|---|---|
+| L-SHCHOLEKHU (щолэхъу) | CRAFT | →CATTLE_BREED? | en iyi Adiğe büyükbaş ırklarından |
+| L-KHUZHAUE (хъужауэ) | WORD | →HARSH_WORD? | söyleyene uygun şeyi açığa çıkaran söz |
+| L-MEREM-2 (мэрем) | BERRY | →WEDNESDAY? | haftanın ortasındaki 4. gün |
+| L-PETASHCH (пэтащ) | STOOD_FORWARD | →BARELY? | az kalsın geçmemek (güçbela zarfı) |
+| L-KEYXEDZEN (къыхэдзэн) | EYEBROW | →BEGIN? | şarkıyı/sözü söyleyip başlatmak |
+| L-KEAYGHE (къайгъэ) | SCANDAL | →GRIEF? | dert, keder |
+| L-GHEXUAUE (гъэхуауэ) | CLEARLY | →FITTINGLY? | yerinde/olgunca (sınırda) |
+| L-LHXUEN (лъхуэн) | GIVE_BIRTH | →MARRY? | kadınla yaşam kurmak (evlenmek) |
+| L-LEDEX (лэдэх) | STREAM | →SAW? | uzunlamasına derin kesen alet |
+| L-UFEN (уфэн) | COVER | →TOUCH? | değmek, dokunmak |
+| L-UKEEBZYN (укъэбзын) | MIND | →BLEACH? | rengini ağartmak (ağaç, ceviz, patates) |
+| L-BGYRYS (бгырыс) | MOUNTAIN | →HIGHLANDER? | dağda/kayalıkta yaşayan kişi |
+
+Teyitli doğru etiketler: щхьэхынэ `LAZY`, лъэпкъыгъуэ `SPECIES`, къэхын
+`HARVEST` (orakla biçmek), пэмыжыжьэу `NEARBY`, къэзакъ `ETHNONYM` (Kazak),
+щызу `FULLY_ADV`, лъынтхуэ `BLOOD_VESSEL_VEIN`, джэ `CALL` (çağrı sesi).
+
 **Batch 36 düzeltmesi — тэрэз homonim ayrımı (2026-12-06, kullanıcı kaynak
 teyitli — native speaker; дыгэ-урыс + Адыгэбзэ псалъалъэ):** тэрэз **I** =
 см. тэмэм (doğru/tam) → L-TEREZ concept `CORRECT` **doğru çıktı**, Batch 36'da
