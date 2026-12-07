@@ -86,7 +86,7 @@
     "ipa": "/gʷǝ'fʹɐn/",
     "literalMeaning": "Зыгуэр нэщхъыфӀагъэ къыпщыхъун.",
     "dialectVariants": {
-      "adyghe": "гушӀон",
+      "adyghe": "гушӏон",
       "kabardian": "гуфӀэн"
     },
     "notes": "Eylem formu. Diyalekt: гушӀон гуфӀэн",
@@ -7656,7 +7656,7 @@
     "ipa": "/'mɑ:fʹɐ/",
     "literalMeaning": "Зыгуэр зыс лыгъей.",
     "dialectVariants": {
-      "adyghe": "машӀо",
+      "adyghe": "машӏо",
       "kabardian": "мафӀэ"
     },
     "dictionaryEvidence": {
@@ -45703,7 +45703,7 @@
     "rootId": "R-PSHCHI",
     "dialect": "COMMON",
     "dialectVariants": {
-      "adyghe": "пкӀэ",
+      "adyghe": "пкӏэ",
       "kabardian": "пщӀэ"
     },
     "concept": "RESPECT_HONOR",
@@ -53166,7 +53166,7 @@
     "status": "VERIFIED",
     "rootId": "R-GU",
     "dialectVariants": {
-      "adyghe": "гукӀэгъу",
+      "adyghe": "гукӏэгъу",
       "kabardian": "гущӀэгъу"
     },
     "concept": "COMPASSION",
@@ -54109,8 +54109,8 @@
     "partOfSpeech": "verb",
     "dialect": "COMMON",
     "dialectVariants": {
-      "adyghe": "упчӀэн",
-      "kabardian": "упщӀэн"
+      "kabardian": "упщӀэн",
+      "adyghe": "упкӏэн"
     },
     "concept": "LOVE",
     "conceptId": "LOVE",
@@ -89577,7 +89577,7 @@
     "partOfSpeech": "adj",
     "corpusFrequency": 103,
     "dialectVariants": {
-      "adyghe": "шъхьаӀэ",
+      "adyghe": "шъхьаӏэ",
       "kabardian": "нэхъыщхьэ"
     },
     "notes": "R-NE kok yanilgisi: R-NE | 11 kritik: COMPARISON -> PRIMARY",
@@ -114876,7 +114876,7 @@
       "adyghe": "уей",
       "kabardian": "уей"
     },
-    "notes": "Corpus v1.0 (freq: 48, lang: kbd, source: 1.Ady-Ady_AP)",
+    "notes": "Corpus v1.0 (freq: 48, lang: kbd, source: 1.Ady-Ady_AP) | KARAR-16 concept düzeltmesi (2026-12-06): STORM -> FROST (Amaltus KR-40k teyitli, duplikasyon denetimi)",
     "ipa": "/we:j/",
     "examples": [
       "ЩIыгум и цIыху икIабэ гущэмэ зыщыхъумэ уей,",
@@ -114900,7 +114900,7 @@
     "translations": {
       "ru": "уае. м",
       "en": "cold, cold spell",
-      "tr": "firtina",
+      "tr": "ayaz, şiddetli soğuk",
       "ar": "برد قارس، عاصفة ثلجية"
     },
     "rootIds": [
@@ -114923,7 +114923,7 @@
       "L-CORPUS-00826"
     ],
     "concept": "STORM",
-    "conceptId": "STORM",
+    "conceptId": "FROST",
     "pos": "noun",
     "senses": [
       {
@@ -212882,7 +212882,7 @@
     "literalMeaning": "досадовать на кого-что-л",
     "corpusFrequency": 15,
     "dialectVariants": {
-      "adyghe": "къызэкӀэплъэн",
+      "adyghe": "къызэкӏэплъэн",
       "kabardian": "зэгуэпын"
     },
     "notes": "Corpus v1.0 (freq: 15, lang: kbd, source: 1.Ady-Ady_AP)",
@@ -351039,7 +351039,7 @@
     "partOfSpeech": "adv",
     "corpusFrequency": 65,
     "dialectVariants": {
-      "adyghe": "пкӀэнчъэу",
+      "adyghe": "пкӏэнчъэу",
       "kabardian": "пщӀэншэу"
     },
     "notes": "Corpus v1.0 batch-2 (freq: 65, lang: kbd, source: none)",
@@ -358655,8 +358655,8 @@
     "partOfSpeech": "adj",
     "corpusFrequency": 35,
     "dialectVariants": {
-      "adyghe": "пкӀэнчъ",
-      "kabardian": "пщӀэншэ"
+      "kabardian": "пщӀэншэ",
+      "adyghe": "пкӀэнчъ"
     },
     "notes": "Corpus v1.0 batch-2 (freq: 35, lang: kbd, source: none)",
     "ipa": "/'pʹɕʹɐnʂɐ/",
@@ -358703,7 +358703,7 @@
     "en": "in vain, futile, useless, free, complementary",
     "ru": "Сэбэпагъ къэзымышэ",
     "ar": "بلا جدوى، مجاني، غير نافع",
-    "ady": "пкӏэнычъ"
+    "ady": "пкӀэнчъ"
   },
   {
     "id": "L-EGHEZYP-E",
@@ -364921,7 +364921,7 @@
     "form": "зэгурыӀуэн",
     "corpusFrequency": 26,
     "dialectVariants": {
-      "adyghe": "зэгурыӀон",
+      "adyghe": "зэгурыӏон",
       "kabardian": "зэгурыӀуэн"
     },
     "notes": "Corpus v1.0 batch-2 (freq: 26, lang: kbd, source: none)",
@@ -384565,7 +384565,7 @@
     "form": "щӀэгъэуэн",
     "corpusFrequency": 14,
     "dialectVariants": {
-      "adyghe": "чӀэгъэон",
+      "adyghe": "чӏэгъэон",
       "kabardian": "щӀэгъэуэн"
     },
     "notes": "Corpus v1.0 batch-2 (freq: 14, lang: kbd, source: none) | conceptId=EAT_UNDER miras oldugu icin temizlendi (WF=WF-SH1E).",
@@ -483439,7 +483439,7 @@
       "adyghe": "жагъын",
       "kabardian": "жагъын"
     },
-    "notes": "Verified (freq: 5, 1.Ady-Ady_AP)",
+    "notes": "Verified (freq: 5, 1.Ady-Ady_AP) | KARAR-16 concept düzeltmesi (2026-12-06): JUSTICE -> DISPOSITION (Amaltus KR-40k teyitli, duplikasyon denetimi)",
     "isLemma": true,
     "translations": {
       "ru": "нрав, характер, норов (о лошади)",
@@ -483470,7 +483470,7 @@
     "partOfSpeech": "noun",
     "dialect": "COMMON",
     "concept": "JUSTICE",
-    "conceptId": "JUSTICE",
+    "conceptId": "DISPOSITION",
     "pos": "noun",
     "senses": [
       {
@@ -542813,7 +542813,7 @@
       "rule": "compound"
     },
     "dialectVariants": {
-      "adyghe": "Ӏоин",
+      "adyghe": "ӏоин",
       "kabardian": "Ӏуеин"
     },
     "isLemma": false,
@@ -543052,7 +543052,7 @@
       "rule": "compound"
     },
     "dialectVariants": {
-      "adyghe": "ӀукӀотын",
+      "adyghe": "ӏукӏотын",
       "kabardian": "ӀукӀуэтын"
     },
     "isLemma": false,
@@ -547603,7 +547603,7 @@
       "rule": "compound"
     },
     "dialectVariants": {
-      "adyghe": "Ӏотэн",
+      "adyghe": "ӏотэн",
       "kabardian": "Ӏуэтэн"
     },
     "isLemma": false,
@@ -554427,7 +554427,7 @@
       "R-SH1Y"
     ],
     "dialectVariants": {
-      "adyghe": "адрычӀ",
+      "adyghe": "адрычӏ",
       "kabardian": "адрыщӀ"
     },
     "isLemma": false,
@@ -592578,7 +592578,7 @@
       "rule": "compound"
     },
     "dialectVariants": {
-      "adyghe": "тыгъапӀэ",
+      "adyghe": "тыгъапӏэ",
       "kabardian": "дыгъапӀэ"
     },
     "isLemma": false,
@@ -592640,7 +592640,7 @@
       "rule": "compound"
     },
     "dialectVariants": {
-      "adyghe": "тыгъашӀо",
+      "adyghe": "тыгъашӏо",
       "kabardian": "дыгъафӀэ"
     },
     "isLemma": false,
@@ -597942,7 +597942,7 @@
       "rule": "compound"
     },
     "dialectVariants": {
-      "adyghe": "еӀокӀын",
+      "adyghe": "еӏокӏын",
       "kabardian": "еӀуэкӀын"
     },
     "isLemma": false,
@@ -604767,7 +604767,7 @@
       "rule": "compound"
     },
     "dialectVariants": {
-      "adyghe": "еплъэкӀон",
+      "adyghe": "еплъэкӏон",
       "kabardian": "еплъэкӀуэн"
     },
     "isLemma": false,
@@ -605428,7 +605428,7 @@
       "rule": "compound"
     },
     "dialectVariants": {
-      "adyghe": "епшылӀэн",
+      "adyghe": "епшылӏэн",
       "kabardian": "епщылӀэн"
     },
     "isLemma": false,
@@ -618025,7 +618025,7 @@
       "rule": "compound"
     },
     "dialectVariants": {
-      "adyghe": "зэгокӀын",
+      "adyghe": "зэгокӏын",
       "kabardian": "зэгуэкӀын"
     },
     "isLemma": false,
@@ -642673,7 +642673,7 @@
       "rule": "compound"
     },
     "dialectVariants": {
-      "adyghe": "зэшӀогъэнэн",
+      "adyghe": "зэшӏогъэнэн",
       "kabardian": "зэфӀэгъэнэн"
     },
     "isLemma": false,
@@ -643106,7 +643106,7 @@
       "rule": "compound"
     },
     "dialectVariants": {
-      "adyghe": "зэшӀокӀодын",
+      "adyghe": "зэшӏокӏодын",
       "kabardian": "зэфӀэкӀуэдын"
     },
     "isLemma": false,
@@ -648703,7 +648703,7 @@
       "rule": "compound"
     },
     "dialectVariants": {
-      "adyghe": "кӀодыпӀэ",
+      "adyghe": "кӏодыпӏэ",
       "kabardian": "кӀуэдыпӀэ"
     },
     "isLemma": false,
@@ -665274,7 +665274,7 @@
       "rule": "compound"
     },
     "dialectVariants": {
-      "adyghe": "къикӀотын",
+      "adyghe": "къикӏотын",
       "kabardian": "къикӀуэтын"
     },
     "isLemma": false,
@@ -668863,7 +668863,7 @@
     ],
     "wordFamilyId": "WF-KWE-VALLEY",
     "dialectVariants": {
-      "adyghe": "къокӀий",
+      "adyghe": "къокӏий",
       "kabardian": "къуэкӀий"
     },
     "isLemma": false,
@@ -687339,7 +687339,7 @@
       "rule": "compound"
     },
     "dialectVariants": {
-      "adyghe": "къычӀэдзын",
+      "adyghe": "къычӏэдзын",
       "kabardian": "къыщӀэдзын"
     },
     "isLemma": false,
@@ -697130,7 +697130,7 @@
       "rule": "compound"
     },
     "dialectVariants": {
-      "adyghe": "лӀакъо",
+      "adyghe": "лӏакъо",
       "kabardian": "лӀакъуэ"
     },
     "isLemma": false,
@@ -720517,7 +720517,7 @@
     ],
     "wordFamilyId": "WF-P1E",
     "dialectVariants": {
-      "adyghe": "пӀэскӀон",
+      "adyghe": "пӏэскӏон",
       "kabardian": "пӀэскӀуэн"
     },
     "isLemma": false,
@@ -726366,7 +726366,7 @@
     ],
     "wordFamilyId": "WF-PSE",
     "dialectVariants": {
-      "adyghe": "псэкӀод",
+      "adyghe": "псэкӏод",
       "kabardian": "псэкӀуэд"
     },
     "isLemma": false,
@@ -729230,7 +729230,7 @@
     ],
     "wordFamilyId": "WF-P1C1",
     "dialectVariants": {
-      "adyghe": "пцӀэгъоплъ",
+      "adyghe": "пцӏэгъоплъ",
       "kabardian": "пцӀэгъуэплъ"
     },
     "isLemma": false,
@@ -734044,7 +734044,7 @@
     ],
     "wordFamilyId": "WF-PE",
     "dialectVariants": {
-      "adyghe": "пэгъокӀын",
+      "adyghe": "пэгъокӏын",
       "kabardian": "пэгъуэкӀын"
     },
     "isLemma": false,
@@ -756217,7 +756217,7 @@
     ],
     "wordFamilyId": "WF-F",
     "dialectVariants": {
-      "adyghe": "шӀогъэчъын",
+      "adyghe": "шӏогъэчъын",
       "kabardian": "фӀэгъэжын"
     },
     "isLemma": false,
@@ -756908,7 +756908,7 @@
     ],
     "wordFamilyId": "WF-F",
     "dialectVariants": {
-      "adyghe": "шӀолӀыкӀын",
+      "adyghe": "шӏолӏыкӏын",
       "kabardian": "фӀэлӀыкӀын"
     },
     "isLemma": false,
@@ -766319,7 +766319,7 @@
       "rule": "compound"
     },
     "dialectVariants": {
-      "adyghe": "хъунышӀо",
+      "adyghe": "хъунышӏо",
       "kabardian": "хъуныфӀэ"
     },
     "isLemma": false,
@@ -786472,7 +786472,7 @@
     ],
     "wordFamilyId": "WF-SH1E",
     "dialectVariants": {
-      "adyghe": "чӀэӀэн",
+      "adyghe": "чӏэӏэн",
       "kabardian": "щӀэӀэн"
     },
     "isLemma": false,
@@ -826372,7 +826372,7 @@
       "KAV-КЪЫГУРЫӀУЭН"
     ],
     "dialectVariants": {
-      "adyghe": "къыгурыӀон",
+      "adyghe": "къыгурыӏон",
       "kabardian": "къыгурыӀуэн"
     },
     "concept": "UNDERSTAND",
@@ -830144,7 +830144,7 @@
       "KAV-ПӀЫЩӀЭН"
     ],
     "dialectVariants": {
-      "adyghe": "пӀыкӀэн",
+      "adyghe": "пӏыкӏэн",
       "kabardian": "пӀыщӀэн"
     },
     "concept": "FREEZE",
@@ -833111,7 +833111,7 @@
       "KAV-ЛЪЭЩЫГЪЭКӀЭ"
     ],
     "dialectVariants": {
-      "adyghe": "лъэшыгъэкӀэ",
+      "adyghe": "лъэшыгъэкӏэ",
       "kabardian": "лъэщыгъэкӀэ"
     },
     "concept": "COMPEL",
@@ -855537,7 +855537,7 @@
       "KAV-ИКӀУЭТЫН"
     ],
     "dialectVariants": {
-      "adyghe": "икӀотын",
+      "adyghe": "икӏотын",
       "kabardian": "икӀуэтын"
     },
     "concept": "BACK",
@@ -859317,7 +859317,7 @@
       "KAV-ЩӀЫХУЭ"
     ],
     "dialectVariants": {
-      "adyghe": "чӀыфэ",
+      "adyghe": "чӏыфэ",
       "kabardian": "щӀыхуэ"
     },
     "concept": "TEN",
@@ -862125,7 +862125,7 @@
       "KAV-ӀУПЭФӀЭГЪУ"
     ],
     "dialectVariants": {
-      "adyghe": "ӀупэшӀогъу",
+      "adyghe": "ӏупэшӏогъу",
       "kabardian": "ӀупэфӀэгъу"
     },
     "concept": "FRIEND",
@@ -887816,7 +887816,7 @@
       "KAV-ӀУГЪЭКӀУЭТЫН"
     ],
     "dialectVariants": {
-      "adyghe": "ӀугъэкӀотын",
+      "adyghe": "ӏугъэкӏотын",
       "kabardian": "ӀугъэкӀуэтын"
     },
     "concept": "MOVE",
@@ -898126,7 +898126,7 @@
       "KAV-ГЪУЩӀЫЧ"
     ],
     "dialectVariants": {
-      "adyghe": "гъучӀыч",
+      "adyghe": "гъучӏыч",
       "kabardian": "гъущӀыч"
     },
     "concept": "IRON",
@@ -907571,7 +907571,7 @@
       "KAV-ЗЫЩӀЭГЪЭКЪУЭН"
     ],
     "dialectVariants": {
-      "adyghe": "зычӀэгъэкъон",
+      "adyghe": "зычӏэгъэкъон",
       "kabardian": "зыщӀэгъэкъуэн"
     },
     "concept": "MOVE",
@@ -909902,7 +909902,7 @@
       "KAV-ЗЭФӀЭХЫН"
     ],
     "dialectVariants": {
-      "adyghe": "зэшӀохын",
+      "adyghe": "зэшӏохын",
       "kabardian": "зэфӀэхын"
     },
     "concept": "MOVE",
@@ -913022,7 +913022,7 @@
       "KAV-ЩХЬЭКУЦӀ"
     ],
     "dialectVariants": {
-      "adyghe": "шъхьэкуцӀ",
+      "adyghe": "шъхьэкуцӏ",
       "kabardian": "щхьэкуцӀ"
     },
     "concept": "BODY_PART",
@@ -914204,7 +914204,7 @@
       "KAV-КЪЕКӀУЭКӀЫН"
     ],
     "dialectVariants": {
-      "adyghe": "къекӀокӀын",
+      "adyghe": "къекӏокӏын",
       "kabardian": "къекӀуэкӀын"
     },
     "concept": "CH_BYPASS",
@@ -915399,7 +915399,7 @@
       "KAV-КЪЫЩӀЭДЗЭН"
     ],
     "dialectVariants": {
-      "adyghe": "къычӀэдзэн",
+      "adyghe": "къычӏэдзэн",
       "kabardian": "къыщӀэдзэн"
     },
     "concept": "MOVE",
@@ -915558,7 +915558,7 @@
       "KAV-ФӀЭКӀЫПӀЭ"
     ],
     "dialectVariants": {
-      "adyghe": "шӀокӀыпӀэ",
+      "adyghe": "шӏокӏыпӏэ",
       "kabardian": "фӀэкӀыпӀэ"
     },
     "concept": "UNPLEASANT",
@@ -925221,7 +925221,7 @@
       "KAV-ТКӀУЭПС"
     ],
     "dialectVariants": {
-      "adyghe": "ткӀопс",
+      "adyghe": "ткӏопс",
       "kabardian": "ткӀуэпс"
     },
     "concept": "DROP",
@@ -931497,7 +931497,7 @@
       "KAV-ЩӀЭБЗЭН"
     ],
     "dialectVariants": {
-      "adyghe": "чӀэбзэн",
+      "adyghe": "чӏэбзэн",
       "kabardian": "щӀэбзэн"
     },
     "concept": "KNOW",
@@ -934992,7 +934992,7 @@
       "KAV-ЗЭӀУЩЭН"
     ],
     "dialectVariants": {
-      "adyghe": "зэӀушъэн",
+      "adyghe": "зэӏушъэн",
       "kabardian": "зэӀущэн"
     },
     "concept": "INFER",
@@ -935047,7 +935047,7 @@
       "KAV-ЗЭӀУЩЭЩЭН"
     ],
     "dialectVariants": {
-      "adyghe": "зэӀушъэшъэн",
+      "adyghe": "зэӏушъэшъэн",
       "kabardian": "зэӀущэщэн"
     },
     "concept": "ONE",
@@ -938335,7 +938335,7 @@
       "KAV-ФӀЭГЪЭНЭН"
     ],
     "dialectVariants": {
-      "adyghe": "шӀогъэнэн",
+      "adyghe": "шӏогъэнэн",
       "kabardian": "фӀэгъэнэн"
     },
     "concept": "CATCH",
@@ -938998,7 +938998,7 @@
       "KAV-ЩӀЫДЭ"
     ],
     "dialectVariants": {
-      "adyghe": "чӀыдэ",
+      "adyghe": "чӏыдэ",
       "kabardian": "щӀыдэ"
     },
     "concept": "GROUND",
@@ -1026786,7 +1026786,7 @@
     ],
     "wordFamilyId": "WF-PSALHAK",
     "dialectVariants": {
-      "adyghe": "гущыӀашъо",
+      "adyghe": "гущыӏашъо",
       "kabardian": "псалъафэ"
     },
     "concept": "WORD",
@@ -1064802,7 +1064802,7 @@
       "KAV-ӀУЕГЪЭХУН"
     ],
     "dialectVariants": {
-      "adyghe": "Ӏуегъэфын",
+      "adyghe": "ӏуегъэфын",
       "kabardian": "Ӏуегъэхун"
     },
     "concept": "DRIVE_AWAY",
@@ -1107208,7 +1107208,7 @@
       "KAV-ГЪЭДЭӀУЭН"
     ],
     "dialectVariants": {
-      "adyghe": "гъэдэӀон",
+      "adyghe": "гъэдэӏон",
       "kabardian": "гъэдэӀуэн"
     },
     "concept": "YEAR",
@@ -1136842,7 +1136842,7 @@
       "KAV-ЗЫГУРЫГЪЭӀУЭН"
     ],
     "dialectVariants": {
-      "adyghe": "зыгурыгъэӀон",
+      "adyghe": "зыгурыгъэӏон",
       "kabardian": "зыгурыгъэӀуэн"
     },
     "concept": "MOVE",
@@ -1143581,7 +1143581,7 @@
       "KAV-ЩӀЭЩЭЩЭН"
     ],
     "dialectVariants": {
-      "adyghe": "чӀэшъэшъэн",
+      "adyghe": "чӏэшъэшъэн",
       "kabardian": "щӀэщэщэн"
     },
     "concept": "POUR",
@@ -1174758,7 +1174758,7 @@
       "KAV-КЪЕГЪЭКӀЭРЭХЪУЭ"
     ],
     "dialectVariants": {
-      "adyghe": "къегъэкӀэрэхъокӀын",
+      "adyghe": "къегъэкӏэрэхъокӏын",
       "kabardian": "къегъэкӀэрэхъуэкӀын"
     },
     "concept": "MOVE",
@@ -1247941,7 +1247941,7 @@
       "KAV-ХЭЩХЬЭЖ"
     ],
     "dialectVariants": {
-      "adyghe": "хэӀэжь",
+      "adyghe": "хэӏэжь",
       "kabardian": "хэщхьэж"
     },
     "concept": "DAY",
@@ -1255800,7 +1255800,7 @@
       "KAV-ЩӀЭГЪЭДЭӀУН"
     ],
     "dialectVariants": {
-      "adyghe": "чӀэгъэдэӀун",
+      "adyghe": "чӏэгъэдэӏун",
       "kabardian": "щӀэгъэдэӀун"
     },
     "concept": "KNOW",
@@ -1261113,7 +1261113,7 @@
       "KAV-ЩЫНЭЖЫН"
     ],
     "dialectVariants": {
-      "adyghe": "кӀэдзыжьын",
+      "adyghe": "кӏэдзыжьын",
       "kabardian": "щынэжын"
     },
     "concept": "NOT",
@@ -1288544,7 +1288544,7 @@
     ],
     "wordFamilyId": "WF-E_UEK",
     "dialectVariants": {
-      "adyghe": "еӀокӀ",
+      "adyghe": "еӏокӏ",
       "kabardian": "еӀуэкӀ"
     },
     "concept": "HINT",
@@ -1321942,7 +1321942,7 @@
       "KAV-ПЭЩӀЭТ"
     ],
     "dialectVariants": {
-      "adyghe": "пэчӀэт",
+      "adyghe": "пэчӏэт",
       "kabardian": "пэщӀэт"
     },
     "concept": "BODY_PART",
@@ -1373269,7 +1373269,7 @@
       "KAV-ЩӀЫПӀЭРЫС"
     ],
     "dialectVariants": {
-      "adyghe": "чӀыпӀэрыс",
+      "adyghe": "чӏыпӏэрыс",
       "kabardian": "щӀыпӀэрыс"
     },
     "concept": "TEN",
@@ -1375725,7 +1375725,7 @@
       "KAV-ЩЫКЪУАДЭ"
     ],
     "dialectVariants": {
-      "adyghe": "шӀупщ",
+      "adyghe": "шӏупщ",
       "kabardian": "щыкъуадэ"
     },
     "concept": "WIFE_FATHER",
@@ -1378761,7 +1378761,7 @@
       "KAV-ГЪЭФӀЭН"
     ],
     "dialectVariants": {
-      "adyghe": "гъэшӀон",
+      "adyghe": "гъэшӏон",
       "kabardian": "гъэфӀэн"
     },
     "concept": "NURTURE",
@@ -1403507,7 +1403507,7 @@
     ],
     "wordFamilyId": "WF-ZE_UPEF_EGHU",
     "dialectVariants": {
-      "adyghe": "зэӀупэшӀогъу",
+      "adyghe": "зэӏупэшӏогъу",
       "kabardian": "зэӀупэфӀэгъу"
     },
     "concept": "ACCOMPLICES",
@@ -1570622,7 +1570622,7 @@
     "partOfSpeech": "verb",
     "isLemma": true,
     "dialectVariants": {
-      "adyghe": "зыӀушӀыхьан",
+      "adyghe": "зыӏушӏыхьан",
       "kabardian": "зыӀущӀыхьэн"
     },
     "translations": {
@@ -1570715,7 +1570715,7 @@
     "partOfSpeech": "verb",
     "isLemma": true,
     "dialectVariants": {
-      "adyghe": "пышӀэн",
+      "adyghe": "пышӏэн",
       "kabardian": "пыщӀэн"
     },
     "translations": {
@@ -1571195,7 +1571195,7 @@
     "partOfSpeech": "adv",
     "isLemma": true,
     "dialectVariants": {
-      "adyghe": "пкӀэнчъэу",
+      "adyghe": "пкӏэнчъэу",
       "kabardian": "пщӀэншэуэ"
     },
     "translations": {
@@ -1571286,7 +1571286,7 @@
     "partOfSpeech": "verb",
     "isLemma": true,
     "dialectVariants": {
-      "adyghe": "зыӀушӀыхьан",
+      "adyghe": "зыӏушӏыхьан",
       "kabardian": "зыӀуыщӀыхьын"
     },
     "translations": {
@@ -1571331,7 +1571331,7 @@
     "partOfSpeech": "verb",
     "isLemma": true,
     "dialectVariants": {
-      "adyghe": "чӀэгъэон",
+      "adyghe": "чӏэгъэон",
       "kabardian": "щӀэгъэмбырыуэн"
     },
     "translations": {
@@ -1571522,7 +1571522,7 @@
     "partOfSpeech": "verb",
     "isLemma": true,
     "dialectVariants": {
-      "adyghe": "чӀэгъэкъон",
+      "adyghe": "чӏэгъэкъон",
       "kabardian": "щӀэгъэкъуэн"
     },
     "translations": {
@@ -1571616,7 +1571616,7 @@
     "partOfSpeech": "verb",
     "isLemma": true,
     "dialectVariants": {
-      "adyghe": "егъэкӀылӀэн",
+      "adyghe": "егъэкӏылӏэн",
       "kabardian": "егъэщӀылӀэн"
     },
     "translations": {
@@ -1575082,7 +1575082,7 @@
     "wordFamilyId": "WF-SURET_2",
     "dialectVariants": {
       "kabardian": "сурэтыщӀ",
-      "adyghe": "сурэтышӀ"
+      "adyghe": "сурэтышӏ"
     },
     "tr": "sanatçı",
     "en": "painter, artist, sculptor",
@@ -1575409,7 +1575409,7 @@
     "wordFamilyId": "WF-TS1U",
     "dialectVariants": {
       "kabardian": "цӀу",
-      "adyghe": "цӀыу"
+      "adyghe": "цӏыу"
     },
     "tr": "parlak",
     "en": "shine",
@@ -1575460,7 +1575460,7 @@
     "rootForm": "папщӀ",
     "dialectVariants": {
       "kabardian": "цӀэпапщӀэ",
-      "adyghe": "цӀэпапкӀ"
+      "adyghe": "цӏэпапкӏ"
     },
     "tr": "adil (zamir)",
     "en": "pronoun",
@@ -1580938,7 +1580938,7 @@
     "rootId": "R-LHAG",
     "dialectVariants": {
       "kabardian": "лъагапӀэ",
-      "adyghe": "лъэгапӀэ"
+      "adyghe": "лъэгапӏэ"
     },
     "tr": "Yüksek",
     "en": "a high, elevated place, rise, knoll, plateau",
@@ -1585518,7 +1585518,7 @@
     "wordFamilyId": "WF-P1E",
     "dialectVariants": {
       "kabardian": "ӀуэхущӀапӀэ",
-      "adyghe": "ӀофшӀапӀ"
+      "adyghe": "ӏофшӏапӏ"
     },
     "tr": "organizasyon",
     "en": "organisation, institution",
@@ -1595469,7 +1595469,7 @@
     "rootId": "R-XESHCH1",
     "dialectVariants": {
       "kabardian": "хьэщӀэщ",
-      "adyghe": "хьакӀэщ"
+      "adyghe": "хьакӏэщ"
     },
     "tr": "yurt, pansiyon, konukevi",
     "en": "1. guest room; living-room 2. hotel, hostel, guesthouse, inn",
@@ -1602149,7 +1602149,7 @@
     "wordFamilyId": "WF-KIY",
     "dialectVariants": {
       "kabardian": "кӀиин",
-      "adyghe": "кӀыин"
+      "adyghe": "кӏыин"
     },
     "tr": "bağırmak, haykırmak, feryat etmek",
     "en": "shout, scream, yell, cry out",
@@ -1602249,7 +1602249,7 @@
     "rootId": "R-D",
     "dialectVariants": {
       "kabardian": "кӀуэдын",
-      "adyghe": "кӀодын"
+      "adyghe": "кӏодын"
     },
     "tr": "kaybolmak, yok olmak",
     "en": "1.to disappear, vanish, be lost 2. spoil, go off, become unusable 3. perish, to die 4. be absent, missing, not be present (for an indefinite period) 5. be in vain",
@@ -1604396,7 +1604396,7 @@
     "rootId": "R-LHEU",
     "dialectVariants": {
       "kabardian": "лъэӀуэн",
-      "adyghe": "лъэӀон"
+      "adyghe": "лъэӏон"
     },
     "tr": "istemek, talep etmek",
     "en": "request, ask, petition, beseech, plead, entreat, implore",
@@ -1604854,7 +1604854,7 @@
     "wordFamilyId": "WF-UKURIY",
     "dialectVariants": {
       "kabardian": "укӀуриин",
-      "adyghe": "укӀорэин"
+      "adyghe": "укӏорэин"
     },
     "tr": "düşmek, azalmak",
     "en": "1. fall, drop 2. fall fatally ill 3. die",
@@ -1606071,7 +1606071,7 @@
     "rootId": "R-SHCHYH",
     "dialectVariants": {
       "kabardian": "щӀыхьэн",
-      "adyghe": "чӀэхьан"
+      "adyghe": "чӏэхьан"
     },
     "tr": "girmek, giriş yapmak",
     "en": "enter, go in",
@@ -1711281,7 +1711281,7 @@
     "wordFamilyId": "WF-GU",
     "dialectVariants": {
       "kabardian": "гурыгъэӀуэн",
-      "adyghe": "гурыгъэӀон"
+      "adyghe": "гурыгъэӏон"
     },
     "tr": "anlatmak, açıklamak, izah etmek",
     "en": "explain, clarify sth to sb",
@@ -1716142,7 +1716142,7 @@
     "rootId": "R-KEREKH",
     "dialectVariants": {
       "kabardian": "гъэкӀэрэхъуэн",
-      "adyghe": "гъэкӀэрэхъон"
+      "adyghe": "гъэкӏэрэхъон"
     },
     "tr": "döndürmek, çevirmek",
     "en": "spin, make turn 2. turn sharply to one side",
@@ -1739542,7 +1739542,7 @@
     "wordFamilyId": "WF-SCHY",
     "dialectVariants": {
       "kabardian": "егъэщӀэн",
-      "adyghe": "егъэшӀэн"
+      "adyghe": "егъэшӏэн"
     },
     "tr": "çalıştırıp yaptırmak, iş yaptırmak",
     "en": "in the garden",
@@ -1747403,7 +1747403,7 @@
     "wordFamilyId": "WF-KHUEK",
     "dialectVariants": {
       "kabardian": "зэхъуэкӀын",
-      "adyghe": "зэхъокӀын"
+      "adyghe": "зэхъокӏын"
     },
     "tr": "değiştirmek, takas etmek, yerine koymak",
     "en": "change sth for sth, exchange, trade, replace sb or sth",
@@ -1778422,7 +1778422,7 @@
     "wordFamilyId": "WF-KWA",
     "dialectVariants": {
       "kabardian": "текӀуэн",
-      "adyghe": "текӀон"
+      "adyghe": "текӏон"
     },
     "tr": "yenmek, galip gelmek, üstün gelmek",
     "en": "win, vanquish, conquer, defeat, triumph, beat, prevail, be victorious",
@@ -1779623,7 +1779623,7 @@
     "rootId": "R-UPSHCHET",
     "dialectVariants": {
       "kabardian": "упщӀэтэн",
-      "adyghe": "упкӀэтэн"
+      "adyghe": "упкӏэтэн"
     },
     "tr": "parçalara, dilimlere kesmek",
     "en": "cut up, slice (into pieces, parts, slices)",
@@ -1779764,7 +1779764,7 @@
     "rootId": "R-UTXYPSHCH",
     "dialectVariants": {
       "kabardian": "утхыпщӀын",
-      "adyghe": "утхыпкӀын"
+      "adyghe": "утхыпкӏын"
     },
     "tr": "silkelemek, çırpmak; titretmek",
     "en": "1. shake sth, shake sth out 2. make sb shake",
@@ -1780031,7 +1780031,7 @@
     "rootId": "R-UFYTS",
     "dialectVariants": {
       "kabardian": "уфӀыцӀын",
-      "adyghe": "ушӀуцӀын"
+      "adyghe": "ушӏуцӏын"
     },
     "tr": "kararmak, morarmak (darbeden)",
     "en": "blacken, become black; become black and blue (from a blow)",
@@ -1805687,7 +1805687,7 @@
     "rootId": "R-SHCHEGHU",
     "dialectVariants": {
       "kabardian": "щӀэгъэнэн",
-      "adyghe": "кӀэгъэнэн"
+      "adyghe": "кӏэгъэнэн"
     },
     "tr": "yakmak, açmak (ışık), çalıştırmak (motor)",
     "en": "light, turn on, start",
@@ -1809850,7 +1809850,7 @@
     "rootId": "R-IWO",
     "dialectVariants": {
       "kabardian": "Ӏухун",
-      "adyghe": "Ӏуфын"
+      "adyghe": "ӏуфын"
     },
     "tr": "uzaklaştırmak, kovmak; işten çıkarmak",
     "en": "1. chase or drive sb or sth away from sb or sth 2. dismiss or fire sb from their job",
@@ -1810316,7 +1810316,7 @@
     "rootId": "R-1USHCH",
     "dialectVariants": {
       "kabardian": "ӀущӀэн",
-      "adyghe": "ӀукӀэн"
+      "adyghe": "ӏукӏэн"
     },
     "tr": "karşılaşmak, rastlamak",
     "en": "meet or encounter sb or sth",
@@ -1810365,7 +1810365,7 @@
     "rootId": "R-IWO",
     "dialectVariants": {
       "kabardian": "Ӏуэн",
-      "adyghe": "Ӏон"
+      "adyghe": "ӏон"
     },
     "tr": "harman dövmek",
     "en": "thresh",
@@ -1827169,7 +1827169,7 @@
     "rootId": "R-LHH",
     "dialectVariants": {
       "kabardian": "щӀэлъхьэн",
-      "adyghe": "чӀэлъхьан"
+      "adyghe": "чӏэлъхьан"
     },
     "tr": "bir yere veya bir şeyin altına koymak, sermek; gömmek, defnetmek",
     "en": "1. put sth swh, under sth, lay sth 2. bury or inter sb",
@@ -1832597,7 +1832597,7 @@
     "rootId": "R-KUED",
     "dialectVariants": {
       "kabardian": "тегъэкӀуэдэн",
-      "adyghe": "тегъэкӀодэн"
+      "adyghe": "тегъэкӏодэн"
     },
     "tr": "biri veya bir şey uğruna harcamak, tüketmek",
     "en": "for example, about a service rendered to sb",
@@ -1888292,7 +1888292,7 @@
     "wordFamilyId": "WF-SH1Y",
     "dialectVariants": {
       "kabardian": "зэхуэщӀын",
-      "adyghe": "зэфэшӀын"
+      "adyghe": "зэфэшӏын"
     },
     "tr": "kapatmak",
     "en": "close sth",
@@ -1908754,7 +1908754,7 @@
     "rootId": "R-KHUEK",
     "dialectVariants": {
       "kabardian": "зызэхъуэкӀын",
-      "adyghe": "зызэхъокӀын"
+      "adyghe": "зызэхъокӏын"
     },
     "tr": "başkalaşmak, değişmek",
     "en": "become different, change, be altered",
