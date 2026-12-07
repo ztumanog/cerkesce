@@ -169,6 +169,35 @@ yapılmadan yazıldı, kullanıcı native teyidi bekleniyor):**
 Teyitli doğru etiketler: пэблагъэ `NEARBY`, мыарэзыныгъэ `DISSATISFACTION`,
 ижь-ижьыж `ANCIENT`, сытри `EVERY`, хьэлывэ `DUMPLING`, тыхь `SACRIFICE`.
 
+**Batch 54 (2026-12-07):** 20 tek-tanımlı kayıt (L-SYRYXU … L-YAMYLEYUE), 20
+açıklama; havuz `16.368`. Yazım `validate:data` PASS. **Yarış notu:** lexemes
+değişikliği paralel oturumun Paket V80 commit'ine (`3c0a344f`) girdi (aynı
+günde üçüncü yarış — V65, V72, V80; validate sonrası anında commit bile V
+serisinin hızına yetmiyor, kayıp yok).
+
+**Batch 54 concept notları (KARAR-16 ikinci onayı bekler):**
+
+| Kayıt | Mevcut | Önerilen | Tanım (Apashev) |
+|---|---|---|---|
+| L-SYRYXU (сырыху) | SARISIN | →OLD_WOMAN? | sakalı/bıyığı sarı-beyaz olan |
+| L-PKHEXUEY (пхъэхуей) | PLANT_KINGDOM | →BIRCH? | beyaz kabuklu ağaç türü |
+| L-BELATSE (бэлацэ) | CROWN_OF_HEAD | →CURLY? | yoğun uzun tüylü; kıvırcık |
+| L-UEM-2 (уэм) | CLOSE | →WARM? | rüzgârsız, ılık (hava) |
+| L-TEHEGHUE (техьэгъуэ) | SEA | →MALARIA? | ateşli sıtma hastalığı |
+| L-ZESHYGHUE (зэшыгъуэ) | SUGAR | →SULLEN? | yüzü gülmeyen, oturmayan |
+| L-ITKHEN (итхъэн) | WRITE | →SCABIES? | uyuz bulaştırmak |
+| L-LHYN (лъын) | SHARPEN | →POUR? | dökmek (bıçak ağzında ısıtıp) |
+| L-ZEGUEGHEPYN (зэгуэгъэпын) | JOY | →CHEER_UP? | зэгуэпын causativi (sınırda) |
+| L-ZEGHEUBGHUN (зегъэубгъун) | SPREAD | →MOISTEN? | зыубгъун causativi |
+| L-KHURME (хъурмэ) | PLANT_JUICE | →PUMPKIN? | kabakgiller |
+| L-SHYGU (шыгу) | CRAFT | →HORSEMAN? | at yapan/yeten kişi |
+| L-SAKE (сакъ) | MIND | →UNRIPE? | ham, olgunlaşmamış |
+| L-YAMYLEYUE (ямылейуэ) | FOR | →UNMATCHED? | hiçbir şeye benzemeyen |
+
+Teyitli doğru etiketler: сабыр `CALM`, щхьэмыж `EAR_GRAIN` (tarladaki ekin —
+sınırda), гупсэ `BELOVED`, ефэ-ешхэ `FEAST`, аркъым `PARTICLE_INTERJECTION`,
+урок `LESSON`.
+
 **Batch 36 düzeltmesi — тэрэз homonim ayrımı (2026-12-06, kullanıcı kaynak
 teyitli — native speaker; дыгэ-урыс + Адыгэбзэ псалъалъэ):** тэрэз **I** =
 см. тэмэм (doğru/tam) → L-TEREZ concept `CORRECT` **doğru çıktı**, Batch 36'da
