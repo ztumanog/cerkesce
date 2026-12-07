@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T22:28:49.723Z",
+  "generatedAt": "2026-12-07T22:33:01.575Z",
   "trCyrillic": 0,
   "trArabic": 0,
   "enCyrillic": 0,
@@ -7,7 +7,7 @@
   "ruLatinWords": 0,
   "trEnglishFull": 0,
   "trEnglishMixed": 0,
-  "trEqualsEn": 89,
+  "trEqualsEn": 90,
   "trEmpty": 0,
   "enEmpty": 0,
   "arEmpty": 0,
@@ -32,6 +32,10 @@
       {
         "id": "L-REFORME",
         "value": "reform"
+      },
+      {
+        "id": "L-KILOGRAMM",
+        "value": "kilogram"
       },
       {
         "id": "L-BAKHSEN",
@@ -216,10 +220,6 @@
       {
         "id": "L-PANEL",
         "value": "panel"
-      },
-      {
-        "id": "L-PAPAYYA",
-        "value": "papaya"
       }
     ]
   }
