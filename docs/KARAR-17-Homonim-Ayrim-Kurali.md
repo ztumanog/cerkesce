@@ -134,6 +134,41 @@ doğru etiketler: зэв `SIKI` (узкий), мес `THERE` (вон). **Seri to
 (2026-12-06):** Batch 35–41 = `140` kayıt, KARAR-16 concept = `79` düzeltme +
 `17` yeni kavram.
 
+**Batch 42–52 (2026-12-06/07):** seri devam etti — kayıtlar commit geçmişinde
+(`data: Apashev Batch N` mesajlarıyla, her biri 20 kayıt + Amaltus on-teyitli
+concept notları).
+
+**Batch 53 (2026-12-07):** 20 tek-tanımlı kayıt (L-GHUSHCHE … L-BAZ), 20 açıklama.
+Aday taraması `_inceleme/klos_literal_batch53_aday.py` (havuz `16.388`); kuyruk
+formu filtresi bu batch'te genişletildi: KARAR-17 30 kuyruk formu **+ тэрэз/къеджэн
+parent kayıtları** aday havuzundan hariç tutuldu (L-XUEY/L-KEEDZHEN parent'larına
+homonim II tanımı yazılma riski). Yazım `validate:data` PASS. **Yarış notu:**
+lexemes.json değişikliği paralel oturumun Paket V65 commit'i (`15f30e85`) içinde
+git'e girdi — geçmiş yeniden yazılmaz, kayıt burada tutuldu.
+
+**Batch 53 concept notları (KARAR-16 ikinci onayı bekler — Amaltus on-teyidi
+yapılmadan yazıldı, kullanıcı native teyidi bekleniyor):**
+
+| Kayıt | Mevcut | Önerilen | Tanım (Apashev) |
+|---|---|---|---|
+| L-GHUSHCHE (гъущэ) | FURNITURE | →METAL? | sert, erimeyen (demir) |
+| L-IXYN (ихын) | UNDERSTAND | →SPEND_TIME? | zaman geçirmek |
+| L-ZEMYSHCHH (зэмыщхь) | CESITLI | →DIFFER? | bir özellikle farklılaşmak (sınırda) |
+| L-GHEKHUZHYN (гъэхъужын) | YEAR | →MAKE_OLD? | хъужын causativi |
+| L-ETYNYGHE (етыныгъэ) | ATIS | →GIVING? | «vermek»ten isim |
+| L-CHENZH (чэнж) | CHERRY | →SHALLOW? | sığ |
+| L-PKEYUE (пкъыуэ) | PLANT_JUICE | →DISEASE? | organ tutan hastalık |
+| L-KEEGHEKHEIN (къэгъэхъеин) | STIR | →WAKE_UP? | къэхъеин causativi |
+| L-PSHCHYMAXUE (пщымахуэ) | HOLIDAY | →HERB_TEA? | çaylık ot |
+| L-ABRAGHUE (абрагъуэ) | STONE | →HUGE? | çok büyük |
+| L-BZAGUE (бзагуэ) | SPEAK | →MUTE? | dilsiz |
+| L-UEXU (уэху) | VALLEY | →INTERJECTION? | ünlem |
+| L-EGHEZYXYGHUE (егъэзыхыгъуэ) | SEA | →RIDGE? | yüksek yer/sırt |
+| L-BAZ (баз) | BET | →FIELD? | tarla |
+
+Teyitli doğru etiketler: пэблагъэ `NEARBY`, мыарэзыныгъэ `DISSATISFACTION`,
+ижь-ижьыж `ANCIENT`, сытри `EVERY`, хьэлывэ `DUMPLING`, тыхь `SACRIFICE`.
+
 **Batch 36 düzeltmesi — тэрэз homonim ayrımı (2026-12-06, kullanıcı kaynak
 teyitli — native speaker; дыгэ-урыс + Адыгэбзэ псалъалъэ):** тэрэз **I** =
 см. тэмэм (doğru/tam) → L-TEREZ concept `CORRECT` **doğru çıktı**, Batch 36'da
