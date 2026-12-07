@@ -284,6 +284,30 @@ commit atılamadı, sıradaki V-paketi commit'ine karıştı. concept-tr.json
 **Registry bozuk değer bulgusu (ayrı iş — GOV):** `BEGIN='ımzalamak'`,
 `BLEACH='bleach'`, `BOILED='adj boiled'` — Türkçe karşılıkları hatalı/eksik.
 
+**Batch 57 (2026-12-08):** 20 tek-tanımlı kayıt (L-FABRIKE … L-MAZHE), 20
+açıklama; havuz `16.308`. Yazım `validate:data` PASS. **Yarış notu:** fark
+91 kayıt (20 Batch 57 + ~71 paralel V-paketi) — ayrı commit atılamadı,
+sıradaki V-paketi commit'ine karıştı, kayıt bu dokümanda.
+
+**Batch 57 concept notları (KARAR-16 ikinci onayı bekler):**
+
+| Kayıt | Mevcut | Önerilen | Tanım (Apashev) |
+|---|---|---|---|
+| L-FABRIKE (фабрикэ) | DECAY | →FACTORY? | üretim kuruluşu |
+| L-KEEGHEKHUN (къэгъэхъун) | SPARE | →MAKE? | къэхъун causativi (bulanık) |
+| L-HILESHY (хьилэшы) | DEER | →CUNNING? | çok çıkış yolu bilen, iş ustası |
+| L-TEGUSHXUEN (тегушхуэн) | CURET_ETMEK | →DECISIVE? | быть решительным (sınırda) |
+| L-GUBZHYN (губжьын) | JOY | →? | sevinç çığlığı atmak (sınırda) |
+| L-KUE (куэ) | HIP | →LEG? | baldırdan uyluk kemiğine kadar |
+| L-GURYMYH (гурымыхь) | EMOTION | →UNWILLING? | gönlü istemeyen |
+| L-HEPSHYR (хьэпшыр) | DOG | →PUPPY? | köpeğin yavrusu |
+| L-KEERABGHE (къэрабгъэ) | EAGLE | →COWARD? | kuvvetsiz, korkak |
+
+Teyitli doğru etiketler: зыужьыныгъэ `GELISME`, нэжэгужэу `CHEERFUL`, чей
+`BARREL`, хъарзынэу `GOOD`, щыгугъын `HOPE_VERB`, яз `ONE` (ikiden biri),
+заул `FEW`, зыбжанэрэ `SEVERAL`, хьэблэ `NEIGHBORHOOD` (köyün parçası),
+тесэн `PLANT` (asma dikmek), мажьэ `COMB`.
+
 **Batch 36 düzeltmesi — тэрэз homonim ayrımı (2026-12-06, kullanıcı kaynak
 teyitli — native speaker; дыгэ-урыс + Адыгэбзэ псалъалъэ):** тэрэз **I** =
 см. тэмэм (doğru/tam) → L-TEREZ concept `CORRECT` **doğru çıktı**, Batch 36'da
