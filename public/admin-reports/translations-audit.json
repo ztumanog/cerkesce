@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T22:33:01.575Z",
+  "generatedAt": "2026-12-07T22:36:26.612Z",
   "trCyrillic": 0,
   "trArabic": 0,
   "enCyrillic": 0,
@@ -7,7 +7,7 @@
   "ruLatinWords": 0,
   "trEnglishFull": 0,
   "trEnglishMixed": 0,
-  "trEqualsEn": 90,
+  "trEqualsEn": 88,
   "trEmpty": 0,
   "enEmpty": 0,
   "arEmpty": 0,
@@ -104,10 +104,6 @@
       {
         "id": "L-REVOLVER",
         "value": "revolver"
-      },
-      {
-        "id": "L-KINOFILM",
-        "value": "film"
       },
       {
         "id": "L-LOZUNG",
@@ -220,6 +216,10 @@
       {
         "id": "L-PANEL",
         "value": "panel"
+      },
+      {
+        "id": "L-PAPAYYA",
+        "value": "papaya"
       }
     ]
   }
