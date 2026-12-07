@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T21:17:18.502Z",
+  "generatedAt": "2026-12-07T21:19:54.276Z",
   "trCyrillic": 0,
   "trArabic": 0,
   "enCyrillic": 0,
@@ -7,7 +7,7 @@
   "ruLatinWords": 0,
   "trEnglishFull": 0,
   "trEnglishMixed": 0,
-  "trEqualsEn": 92,
+  "trEqualsEn": 90,
   "trEmpty": 0,
   "enEmpty": 0,
   "arEmpty": 0,
@@ -118,10 +118,6 @@
         "value": "manifesto"
       },
       {
-        "id": "L-OPERE",
-        "value": "opera"
-      },
-      {
         "id": "L-PILOT",
         "value": "pilot"
       },
@@ -220,6 +216,10 @@
       {
         "id": "L-PANDA",
         "value": "panda"
+      },
+      {
+        "id": "L-PANEL",
+        "value": "panel"
       }
     ]
   }
