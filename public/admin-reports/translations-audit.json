@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T23:24:52.085Z",
+  "generatedAt": "2026-12-07T23:33:49.096Z",
   "trCyrillic": 0,
   "trArabic": 0,
   "enCyrillic": 0,
@@ -7,7 +7,7 @@
   "ruLatinWords": 0,
   "trEnglishFull": 0,
   "trEnglishMixed": 0,
-  "trEqualsEn": 88,
+  "trEqualsEn": 87,
   "trEmpty": 0,
   "enEmpty": 0,
   "arEmpty": 0,
@@ -122,10 +122,6 @@
         "value": "trio"
       },
       {
-        "id": "L-TUNDRE",
-        "value": "tundra"
-      },
-      {
         "id": "L-FORMAT",
         "value": "format"
       },
@@ -220,6 +216,10 @@
       {
         "id": "L-PAPAYYA",
         "value": "papaya"
+      },
+      {
+        "id": "L-PEDAL",
+        "value": "pedal"
       }
     ]
   }
