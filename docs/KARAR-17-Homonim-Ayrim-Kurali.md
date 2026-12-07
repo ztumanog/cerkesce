@@ -254,6 +254,36 @@ Teyitli doğru etiketler: хужьу `WHITE`, т `LETTER` (alfabenin 25. harfi),
 экзамен `SINAV`, газет `NEWSPAPER`, къеблагъэ `WELCOME`, шахмат `GAME`,
 лэкъум `TRADITIONAL_FOOD`, пщалъэ `UNIT_OF_MEASURE`.
 
+**KARAR-16 Concept Batch 18 (2026-12-08, kullanıcı onaylı + Amaltus KR-40k
+on-teyitli):** Batch 53–56 concept notlarından **13 düzeltme** + registry'ye
+**5 yeni kavram** (SHALLOW=sığ, PERSIMMON=hurma, FRIDAY=Cuma, PINE=çam,
+HOURI=huri). `validate:data` PASS. Düzeltmeler: гъущэ `FURNITURE→DRY`
+(сухой — kaydın çevirisi zaten "kuru"), чэнж `CHERRY→SHALLOW`,
+къэгъэхъеин `STIR→RAISE` (поднять), абрагъуэ `STONE→HUGE`, бзагуэ
+`SPEAK→MUTE`, уэху `VALLEY→INTERJECTION`, техьэгъуэ `SEA→MALARIA`,
+хъурмэ `PLANT_JUICE→PERSIMMON` (хурма — hurma!), сакъ `MIND→CAREFUL`
+(осторожный), мэрем `BERRY→FRIDAY` (пятница — Cuma, Çarşamba değil!),
+хур `ENOUGH→HOURI` (гурия), уэздыгъей `PLANT_KINGDOM→PINE` (сосна — çam),
+бэлацэ `CROWN_OF_HEAD→SHAGGY` (косматый).
+
+**Amaltus teyidiyle düzeltilen öneriler (not tutuldu):** гъущэ için ilk
+öneri METAL idi → Amaltus "сухой" gösterdi, DRY oldu; пкъыуэ için DISEASE
+önerilmişti → паралич = `PARALYSIS`; шыгу için HORSEMAN → телега =
+`CART`; укъэбзын için BLEACH → очищать от кожуры = `PEEL`. Bu 3 kayıt
+(L-PKEYUE, L-SHYGU, L-UKEEBZYN) paralel oturum tarafından aynı hedeflerle
+zaten düzeltilmişti — convergence, çakışma yok. **Teyitle listeden düşenler
+(mevcut concept doğru):** сырыху `SARISIN` (белокурый), къайгъэ `SCANDAL`
+(скандал — Türkçe "kaygı" false friend), лъхуэн `GIVE_BIRTH` (рожать),
+уфэн `COVER` (крыть).
+
+**Yarış notu:** lexemes.json'daki 13 düzeltme yazım anında paralel
+oturumun commit'lenmemiş V-paketiyle birlikteydi (fark 85 kayıt); ayrı
+commit atılamadı, sıradaki V-paketi commit'ine karıştı. concept-tr.json
+(+5 kavram) ayrı commit'lendi.
+
+**Registry bozuk değer bulgusu (ayrı iş — GOV):** `BEGIN='ımzalamak'`,
+`BLEACH='bleach'`, `BOILED='adj boiled'` — Türkçe karşılıkları hatalı/eksik.
+
 **Batch 36 düzeltmesi — тэрэз homonim ayrımı (2026-12-06, kullanıcı kaynak
 teyitli — native speaker; дыгэ-урыс + Адыгэбзэ псалъалъэ):** тэрэз **I** =
 см. тэмэм (doğru/tam) → L-TEREZ concept `CORRECT` **doğru çıktı**, Batch 36'da
