@@ -461749,7 +461749,7 @@
     },
     "root": "фошы",
     "etymologyType": "native",
-    "meaning": "Arka avlu",
+    "meaning": "Унэ щӀыбагъ.",
     "rootId": "R-GU_1",
     "dialect": "COMMON",
     "concept": "SUGAR",
@@ -461771,7 +461771,15 @@
     "tr": "Arka avlu",
     "en": "the back side of a house",
     "ru": "тыльная сторона дома",
-    "ar": "الجانب الخلفي من البيت، فناء خلفي"
+    "ar": "الجانب الخلفي من البيت، فناء خلفي",
+    "literalMeaning": "Унэ щӀыбагъ.",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Унэ щӀыбагъ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-00998",
@@ -461940,7 +461948,7 @@
     ],
     "root": "псы",
     "etymologyType": "native",
-    "meaning": "İyice suda ıslatılan kenevir lifleri",
+    "meaning": "Мыухуэна, мыджа Ӏуданэ, вакъэнжей, щэкӀ къызыхащӀыкӀ налъэ.",
     "rootId": "R-PSY",
     "dialect": "COMMON",
     "concept": "AGRICULTURE",
@@ -461962,12 +461970,20 @@
     "tr": "İyice suda ıslatılan kenevir lifleri",
     "en": "fibre, filament",
     "ru": "волокно",
-    "ar": "ليف، خيط نباتي منقوع"
+    "ar": "ليف، خيط نباتي منقوع",
+    "literalMeaning": "Мыухуэна, мыджа Ӏуданэ, вакъэнжей, щэкӀ къызыхащӀыкӀ налъэ.",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Мыухуэна, мыджа Ӏуданэ, вакъэнжей, щэкӀ къызыхащӀыкӀ налъэ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-01002",
     "form": "гуэувэн",
-    "literalMeaning": "стать рядом с кем-чем-л",
+    "literalMeaning": "Зыгуэрым бгъурыувэн.",
     "corpusFrequency": 6,
     "dialectVariants": {
       "adyghe": "гуаовэн",
@@ -462002,7 +462018,7 @@
     ],
     "root": "гу",
     "etymologyType": "native",
-    "meaning": "yanına yanaşmak; birine katılmak",
+    "meaning": "Зыгуэрым бгъурыувэн.",
     "dialect": "KBD",
     "dialectNote": "Kbd kaynakli",
     "frequency": 6,
@@ -462035,6 +462051,13 @@
     "synonyms": [
       "БГЪУРЫУВЭН",
       "ГУХЬЭН"
+    ],
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Зыгуэрым бгъурыувэн.",
+        "source": "Apaşev 2008"
+      }
     ]
   },
   {
@@ -462163,7 +462186,7 @@
   {
     "id": "L-VERIFIED-01006",
     "form": "бу",
-    "literalMeaning": "dikkat, ilgi",
+    "literalMeaning": "Ӏэщ пӀащэхэм я джэ макъ.",
     "partOfSpeech": "noun",
     "corpusFrequency": 6,
     "dialectVariants": {
@@ -462199,7 +462222,7 @@
     "literalMeaningSource": "translations.ru->tr (orta)",
     "tr_status": "fixed_manual",
     "etymologyType": "native",
-    "meaning": "böğürme (sığır)",
+    "meaning": "Ӏэщ пӀащэхэм я джэ макъ.",
     "rootId": "R-BU",
     "dialect": "COMMON",
     "concept": "MOO",
@@ -462219,7 +462242,14 @@
     "tr": "böğürme (sığır)",
     "en": "mooing, bellowing (of cattle)",
     "ru": "бу: См.",
-    "ar": "خُوار البقر"
+    "ar": "خُوار البقر",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Ӏэщ пӀащэхэм я джэ макъ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-01007",
@@ -462399,7 +462429,7 @@
   {
     "id": "L-VERIFIED-01012",
     "form": "теужын",
-    "literalMeaning": "пройти, прекратиться",
+    "literalMeaning": "Щигъэтыжын (уэшхыр), зэпыун (жейр).",
     "corpusFrequency": 6,
     "dialectVariants": {
       "adyghe": "теужын",
@@ -462432,7 +462462,7 @@
     },
     "root": "?",
     "etymologyType": "native",
-    "meaning": "durmak, kesilmek, dinmek (yağmur, uyku vb.)",
+    "meaning": "Щигъэтыжын (уэшхыр), зэпыун (жейр).",
     "rootId": "R-UZH_2",
     "partOfSpeech": "verb",
     "dialect": "COMMON",
@@ -462453,7 +462483,14 @@
     "tr": "durmak, kesilmek, dinmek (yağmur, uyku vb.)",
     "en": "stop, cease, subside (rain, sleep, etc.)",
     "ru": "пройти, прекратиться (о дожде, сне)",
-    "ar": "توقّف، انقطع (المطر أو النوم)"
+    "ar": "توقّف، انقطع (المطر أو النوم)",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Щигъэтыжын (уэшхыр), зэпыун (жейр).",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-01013",
@@ -462578,7 +462615,7 @@
   {
     "id": "L-VERIFIED-01015",
     "form": "уащхъуэ",
-    "literalMeaning": "уафэ. ◊ Бгъащхъуэр уа",
+    "literalMeaning": "Пасэрей адыгэхэм я тхьэ.",
     "partOfSpeech": "noun",
     "corpusFrequency": 6,
     "dialectVariants": {
@@ -462610,7 +462647,7 @@
     },
     "root": "щхъу",
     "etymologyType": "native",
-    "meaning": "gök tanrısı (mitoloji); gök mavisi",
+    "meaning": "Пасэрей адыгэхэм я тхьэ.",
     "rootId": "R-U",
     "dialect": "COMMON",
     "concept": "BLUE",
@@ -462633,6 +462670,13 @@
     "ar": "أزرق سماوي / إله السماء في الميثولوجيا الشركسية",
     "synonyms": [
       "УАФЭ"
+    ],
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Пасэрей адыгэхэм я тхьэ.",
+        "source": "Apaşev 2008"
+      }
     ]
   },
   {
@@ -462733,7 +462777,7 @@
     },
     "root": "къал",
     "etymologyType": "native",
-    "meaning": "kanlı, zalim, gaddar",
+    "meaning": "Залым, фӀэкӀыпӀэншэ, бзаджэ. ЦӀыху къанлы.",
     "rootId": "R-QHANLY",
     "dialect": "COMMON",
     "concept": "CRUEL",
@@ -462762,6 +462806,14 @@
     "ar": "قاسٍ، متوحّش، غليظ القلب",
     "synonyms": [
       "ЗАЛЫМ"
+    ],
+    "literalMeaning": "Залым, фӀэкӀыпӀэншэ, бзаджэ. ЦӀыху къанлы.",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Залым, фӀэкӀыпӀэншэ, бзаджэ. ЦӀыху къанлы.",
+        "source": "Apaşev 2008"
+      }
     ]
   },
   {
@@ -462920,7 +462972,7 @@
     ],
     "root": "адэ",
     "etymologyType": "native",
-    "meaning": "matematik problemi, mesele, ödev",
+    "meaning": "ЩӀын хуей хьисэп.",
     "rootId": "R-ADE",
     "dialect": "COMMON",
     "concept": "MATH_PROBLEM",
@@ -462946,6 +462998,14 @@
     "ar": "مسألة (رياضية)، مهمّة",
     "synonyms": [
       "ХЬИСЭП"
+    ],
+    "literalMeaning": "ЩӀын хуей хьисэп.",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "ЩӀын хуей хьисэп.",
+        "source": "Apaşev 2008"
+      }
     ]
   },
   {
@@ -463009,7 +463069,7 @@
   {
     "id": "L-VERIFIED-01022",
     "form": "репетицэ",
-    "literalMeaning": "репетиция / Драматическэ, музыкальнэ, н",
+    "literalMeaning": "Драматическэ, музыкальнэ, н. къ. произведенэхэр къагъэлъэгъуэну щагъэхьэзыркӀэ ирагъэкӀуэкӀ лэжьыгъэ, ахэр къагъэлъэгъуэн ипэкӀэ зэрыхъум еплъыныгъэ.",
     "partOfSpeech": "noun",
     "corpusFrequency": 6,
     "dialectVariants": {
@@ -463029,7 +463089,7 @@
       "*Репетицэ егъэкӀуэкӀын."
     ],
     "etymologyType": "loanword",
-    "meaning": "prova (tiyatro, müzik)",
+    "meaning": "Драматическэ, музыкальнэ, н. къ. произведенэхэр къагъэлъэгъуэну щагъэхьэзыркӀэ ирагъэкӀуэкӀ лэжьыгъэ, ахэр къагъэлъэгъуэн ипэкӀэ зэрыхъум еплъыныгъэ.",
     "wordFamilyId": "WF-RYEPYETITS",
     "rootId": "R-RYEPYETITS",
     "rootIds": [
@@ -463057,12 +463117,19 @@
     "ru": "репетиция / Драматическэ, музыкальнэ, н",
     "ar": "بروفة، تدريب تمهيدي",
     "integrationPeriod": "post_diaspora_regional",
-    "donorLanguage": "ru"
+    "donorLanguage": "ru",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Драматическэ, музыкальнэ, н. къ. произведенэхэр къагъэлъэгъуэну щагъэхьэзыркӀэ ирагъэкӀуэкӀ лэжьыгъэ, ахэр къагъэлъэгъуэн ипэкӀэ зэрыхъум еплъыныгъэ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-01023",
     "form": "нэщыпхъуэ",
-    "literalMeaning": "рубашка , в которой иногда рождается ребёнок ( по суеверным представлениям…",
+    "literalMeaning": "Языныкъуэхэм къазэрыщыхъумкӀэ, удыгъэ гуэрхэр плъэзыгъэкӀыу сабийр къыщалъхукӀэ къешэкӀа гуэр.",
     "partOfSpeech": "noun",
     "corpusFrequency": 6,
     "dialectVariants": {
@@ -463099,7 +463166,7 @@
     ],
     "root": "нэ",
     "etymologyType": "native",
-    "meaning": "doğum zarı, duvak (halk inancında tılsımlı zar)",
+    "meaning": "Языныкъуэхэм къазэрыщыхъумкӀэ, удыгъэ гуэрхэр плъэзыгъэкӀыу сабийр къыщалъхукӀэ къешэкӀа гуэр.",
     "dialect": "KBD",
     "dialectNote": "Kbd kaynakli",
     "kesisen": "KOK_DISI",
@@ -463122,7 +463189,14 @@
     "tr": "doğum zarı, duvak (halk inancında tılsımlı zar)",
     "en": "caul, amniotic membrane at birth (folk superstition)",
     "ru": "рубашка , в которой иногда рождается ребёнок ( по суеверным представлениям…",
-    "ar": "سلى الجنين (الغشاء الذي يولد به الطفل أحياناً)"
+    "ar": "سلى الجنين (الغشاء الذي يولد به الطفل أحياناً)",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Языныкъуэхэм къазэрыщыхъумкӀэ, удыгъэ гуэрхэр плъэзыгъэкӀыу сабийр къыщалъхукӀэ къешэкӀа гуэр.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-01024",
@@ -463189,7 +463263,7 @@
   {
     "id": "L-VERIFIED-01025",
     "form": "делэжь",
-    "literalMeaning": "просторечие дурак, дурачина, дуралей / Делэ",
+    "literalMeaning": "Делэ.",
     "partOfSpeech": "noun",
     "corpusFrequency": 6,
     "dialectVariants": {
@@ -463218,7 +463292,7 @@
     },
     "root": "лэжь",
     "etymologyType": "native",
-    "meaning": "aptal, koca sersem, budala",
+    "meaning": "Делэ.",
     "rootId": "R-LEZH",
     "dialect": "COMMON",
     "concept": "FOOL",
@@ -463241,12 +463315,19 @@
     "tr": "aptal, koca sersem, budala",
     "en": "fool, idiot, imbecile",
     "ru": "дурак, дурачина, дуралей",
-    "ar": "مجنون قديم، مجنون جنوناً تاماً"
+    "ar": "مجنون قديم، مجنون جنوناً تاماً",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Делэ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-01026",
     "form": "елэлэхын",
-    "literalMeaning": "свисать",
+    "literalMeaning": "Зыгуэрым кӀэрылэлын.",
     "corpusFrequency": 6,
     "dialectVariants": {
       "adyghe": "елэлэхын",
@@ -463278,7 +463359,7 @@
     "audioUrl": "https://upload.wikimedia.org/wikipedia/commons/0/01/%D0%950431%D0%B5%D0%BB%D1%8D%D0%BB%D1%8D%D1%85%D1%8B%D0%BD.ogg",
     "root": "хы",
     "etymologyType": "native",
-    "meaning": "sarkmak, gevşeyip aşağı sarkmak (ip vb.)",
+    "meaning": "Зыгуэрым кӀэрылэлын.",
     "rootId": "R-KHY",
     "partOfSpeech": "verb",
     "dialect": "COMMON",
@@ -463299,12 +463380,19 @@
     "tr": "sarkmak, gevşeyip aşağı sarkmak (ip vb.)",
     "en": "hang; sag, become slack (for example, about a rope)",
     "ru": "свисать, провисать, провиснуть",
-    "ar": "يتدلى نحو الأسفل"
+    "ar": "يتدلى نحو الأسفل",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Зыгуэрым кӀэрылэлын.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-01027",
     "form": "эстон",
-    "literalMeaning": "эстонхэр эстонец, эстонка",
+    "literalMeaning": "Эстонием нэхъыбэу щыпсэу лъэпкъ, а лъэпкъым щыщ цӀыху.",
     "corpusFrequency": 6,
     "dialectVariants": {
       "adyghe": "эстон",
@@ -463320,7 +463408,7 @@
       "ar": "إستوني"
     },
     "etymologyType": "proper_noun",
-    "meaning": "Estonyalı, Eston (erkek/kadın/halk)",
+    "meaning": "Эстонием нэхъыбэу щыпсэу лъэпкъ, а лъэпкъым щыщ цӀыху.",
     "wordFamilyId": "WF-ESTON",
     "rootId": "R-ESTON",
     "partOfSpeech": "noun",
@@ -463353,7 +463441,14 @@
     "tr": "Estonyalı, Eston (erkek/kadın/halk)",
     "en": "Estonian (man, woman, nation)",
     "ru": "эстонхэр эстонец, эстонка",
-    "ar": "إستوني"
+    "ar": "إستوني",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Эстонием нэхъыбэу щыпсэу лъэпкъ, а лъэпкъым щыщ цӀыху.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-01028",
@@ -463422,7 +463517,7 @@
   {
     "id": "L-VERIFIED-01029",
     "form": "щихын",
-    "literalMeaning": "сорваться вниз /",
+    "literalMeaning": "Ирихьэжьэу, щӀихуэу зыщӀыпӀэ ехуэхын, щыхун.",
     "corpusFrequency": 6,
     "dialectVariants": {
       "adyghe": "щихын",
@@ -463453,7 +463548,7 @@
     ],
     "root": "хы",
     "etymologyType": "native",
-    "meaning": "uçurumdan/dağdan aşağı yuvarlanıp düşmek; kibirlenmek",
+    "meaning": "Ирихьэжьэу, щӀихуэу зыщӀыпӀэ ехуэхын, щыхун.",
     "rootId": "R-KHY",
     "partOfSpeech": "verb",
     "dialect": "COMMON",
@@ -463474,12 +463569,19 @@
     "tr": "uçurumdan/dağdan aşağı yuvarlanıp düşmek; kibirlenmek",
     "en": "fall or plunge down from a steep slope; get carried away",
     "ru": "сорваться вниз /",
-    "ar": "سقط من أعلى منحدر أو جبل"
+    "ar": "سقط من أعلى منحدر أو جبل",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Ирихьэжьэу, щӀихуэу зыщӀыпӀэ ехуэхын, щыхун.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-01030",
     "form": "щыгъэтыжын",
-    "literalMeaning": "снова перестать, прекратить делать что-л",
+    "literalMeaning": "Псалъэмакъ е Ӏуэхугъуэ гуэр гъэувыӀэжын.",
     "corpusFrequency": 6,
     "dialectVariants": {
       "adyghe": "щыгъэтыжьын",
@@ -463504,7 +463606,7 @@
     "root": "щы",
     "wordFamilyId": "WF-SHCH",
     "etymologyType": "native",
-    "meaning": "yeniden durdurmak, yaptığı şeye tekrar son vermek",
+    "meaning": "Псалъэмакъ е Ӏуэхугъуэ гуэр гъэувыӀэжын.",
     "rootId": "R-SHCH",
     "partOfSpeech": "verb",
     "dialect": "COMMON",
@@ -463532,7 +463634,14 @@
     "synonyms": [
       "ЩЫГЪЭТЫН"
     ],
-    "ady": "щыгъэтыжьын"
+    "ady": "щыгъэтыжьын",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Псалъэмакъ е Ӏуэхугъуэ гуэр гъэувыӀэжын.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-01032",
@@ -463569,7 +463678,7 @@
     "audioUrl": "https://upload.wikimedia.org/wikipedia/commons/4/40/%D0%90328%D0%B0%D1%80%D1%85%D1%8A%D1%83%D0%B0%D0%BD%D1%8D.ogg",
     "root": "анэш",
     "etymologyType": "native",
-    "meaning": "girdap, anafor, burgaç",
+    "meaning": "Псы ежэхым и кууупӀэ, псым зыщриӀуэнтӀыхь щӀыпӀэ.",
     "rootId": "R-ANA",
     "dialect": "COMMON",
     "concept": "GRANDMOTHER",
@@ -463592,12 +463701,20 @@
     "tr": "girdap, anafor, burgaç",
     "en": "whirlpool, maelstrom, swirl, eddy, vortex",
     "ru": "водоворот, омут",
-    "ar": "دوّامة مائية، لُجّة"
+    "ar": "دوّامة مائية، لُجّة",
+    "literalMeaning": "Псы ежэхым и кууупӀэ, псым зыщриӀуэнтӀыхь щӀыпӀэ.",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Псы ежэхым и кууупӀэ, псым зыщриӀуэнтӀыхь щӀыпӀэ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-01033",
     "form": "щымын",
-    "literalMeaning": "SESSİZLEŞMEK",
+    "literalMeaning": "Ӏэуэлъауэ, макъ гуэр мыщӀын, щэхуу щытын.",
     "corpusFrequency": 6,
     "dialectVariants": {
       "adyghe": "щымын",
@@ -463627,7 +463744,7 @@
     "root": "щы",
     "wordFamilyId": "WF-SHCH",
     "etymologyType": "native",
-    "meaning": "sessizleşmek",
+    "meaning": "Ӏэуэлъауэ, макъ гуэр мыщӀын, щэхуу щытын.",
     "rootId": "R-SHCH",
     "partOfSpeech": "verb",
     "dialect": "COMMON",
@@ -463648,7 +463765,14 @@
     "tr": "sessizleşmek",
     "en": "remain silent, stay quiet, observe silence, say nothing",
     "ru": "молчать; сохранять, соблюдать тишину",
-    "ar": "صمت، التزم الهدوء، سكت"
+    "ar": "صمت، التزم الهدوء، سكت",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Ӏэуэлъауэ, макъ гуэр мыщӀын, щэхуу щытын.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-01034",
@@ -463772,7 +463896,7 @@
   {
     "id": "L-VERIFIED-01036",
     "form": "хуэгъэуфэфэн",
-    "literalMeaning": "махать чем-л",
+    "literalMeaning": "Зыгуэрым хуэгъэзауэ зыгуэр гъэуфэфэн.",
     "corpusFrequency": 6,
     "dialectVariants": {
       "adyghe": "хуэгъэуфэфэн",
@@ -463800,7 +463924,7 @@
     },
     "root": "фэ",
     "etymologyType": "loanword",
-    "meaning": "birinin önünde bir şey sallamak; el sallamak",
+    "meaning": "Зыгуэрым хуэгъэзауэ зыгуэр гъэуфэфэн.",
     "rootId": "R-FE",
     "partOfSpeech": "verb",
     "dialect": "COMMON",
@@ -463824,7 +463948,14 @@
     "tr": "birinin önünde bir şey sallamak; el sallamak",
     "en": "wave sth in front of sb; wave to sb",
     "ru": "махать чем-л. перед кем-л.",
-    "ar": "لوّح بيده أو بشيء أمام شخص"
+    "ar": "لوّح بيده أو بشيء أمام شخص",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Зыгуэрым хуэгъэзауэ зыгуэр гъэуфэфэн.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-01037",
@@ -463887,7 +464018,7 @@
   {
     "id": "L-VERIFIED-01038",
     "form": "арджэн",
-    "literalMeaning": "еплъ >",
+    "literalMeaning": "Алэрыбгъум ещхьу, къамыл щабэ зэӀуща.",
     "corpusFrequency": 6,
     "dialectVariants": {
       "adyghe": "арджэн",
@@ -463911,7 +464042,7 @@
       "sukunov-1998"
     ],
     "etymologyType": "native",
-    "meaning": "kamış veya sazdan örülmüş hasır",
+    "meaning": "Алэрыбгъум ещхьу, къамыл щабэ зэӀуща.",
     "wordFamilyId": "WF-GUSHE",
     "rootId": "R-ARJEN",
     "partOfSpeech": "noun",
@@ -463939,7 +464070,14 @@
     "tr": "kamış veya sazdan örülmüş hasır",
     "en": "arjen mat (woven from bulrush)",
     "ru": "еплъ >",
-    "ar": "الحصيرة"
+    "ar": "الحصيرة",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Алэрыбгъум ещхьу, къамыл щабэ зэӀуща.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-01039",
@@ -464006,7 +464144,7 @@
   {
     "id": "L-VERIFIED-01040",
     "form": "зэтедэн",
-    "literalMeaning": "сшить что-л",
+    "literalMeaning": "зэтелъу дыурэ зэтегъэбыдэн.",
     "corpusFrequency": 6,
     "dialectVariants": {
       "adyghe": "зэтедэн",
@@ -464037,7 +464175,7 @@
     ],
     "root": "хы",
     "etymologyType": "native",
-    "meaning": "iki veya daha çok katı üst üste dikmek",
+    "meaning": "зэтелъу дыурэ зэтегъэбыдэн.",
     "rootId": "R-KHY",
     "partOfSpeech": "verb",
     "dialect": "COMMON",
@@ -464058,7 +464196,14 @@
     "tr": "iki veya daha çok katı üst üste dikmek",
     "en": "sew or stitch together sth in two or several layeres",
     "ru": "сшить что-л",
-    "ar": "يخيط بعضه على بعض"
+    "ar": "يخيط بعضه على بعض",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "зэтелъу дыурэ зэтегъэбыдэн.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-01041",
