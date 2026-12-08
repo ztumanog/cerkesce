@@ -344,6 +344,44 @@ Teyitli doğru etiketler: нэмысыншэ `RUDENESS`, щыгъэ `NECKLACE`, 
 `MUCH`, дарий `ATLAS`, ехыжын `DOWN`, теплъаджэ `UGLY`, чыцэ `BUSH`
 (küçük orman bitkisi — sınırda).
 
+**KARAR-16 Concept Batch 20 (2026-12-08, kullanıcı blanket onayı + Amaltus
+KR-40k on-teyidi — 4 grup ~37 sorgu):** Batch 53–58 concept notlarından
+**27 düzeltme** + registry'ye **10 yeni kavram** (SPEND_TIME, FURY,
+ST_JOHNS_WORT, BIRCH, STIFLING, HIGHLANDER, WATER_CARRIER, RUBBER, RESIN,
+FIVE_KOPEK) + **5 registry değer düzeltmesi** (PARTICLE, NUTRITIOUS,
+DEITY, FEATHER, DISHONESTY — bozuk/eksik Türkçe karşılıklar) + **L-BAZ
+homonim geri alması**. `validate:data` PASS.
+
+Öne çıkan düzeltmeler: ихын `UNDERSTAND→SPEND_TIME`, гъэхъужын `YEAR→TREAT`
+(лечить), етыныгъэ `ATIS→FURY` (буйство), пщымахуэ `HOLIDAY→ST_JOHNS_WORT`
+(зверобой — kantaron!), пхъэхуей `PLANT_KINGDOM→BIRCH`, уэм `CLOSE→STIFLING`
+(душный), щолэхъу `CRAFT→HORSE`, хъужауэ `WORD→PARTICLE`, пэтащ
+`STOOD_FORWARD→BARELY`, къыхэдзэн `EYEBROW→BEGIN`, лэдэх `STREAM→GROOVE`,
+бгырыс `MOUNTAIN→HIGHLANDER`, псыхьэ `MIND→WATER_CARRIER`, сахуэ
+`FAIR_COLOR→ASH`, къэуат `SPARE→NUTRITIOUS`, хьэфэ `DOG→RUBBER` (резина!),
+тхьэпэлъытэ `GODLIKE→DEITY`, мэзыш `MATERIAL→RESIN`, къабзий `KALMYK→FEATHER`,
+щай `TEA→FIVE_KOPEK`, тегъэтын `KEEP_ON→PUT`, хьэрэмыгъэ `MORALITY→DISHONESTY`.
+
+**L-BAZ homonim düzeltmesi (KARAR-17 ihlali giderimi):** Batch 53'te баз
+kaydına (concept `BET` — bahis, homonim II) yazılan avlu tanımı (homonim I:
+колхозный двор) geri alındı (meaning→'bahis', literalMeaning→'база',
+explanations kaldırıldı). **Kuyruk:** баз I (avlu/`FARMYARD`) ayrı kayıt
+olarak açılacak — tanım Apashev'de ve Batch 53 snapshot'ında mevcut.
+
+**Convergence (paralel oturum, 8 kayıt):** зэшыгъуэ→`BOREDOM`, итхъэн→`DRAW`,
+егъэзыхыгъуэ→`SLOPE`, ямылейуэ→`EXCEPTIONALLY`, щолэхъу→`HORSE`,
+хъужыр→`SELF`, къэпсэлъэныгъэ→`SPEAK`, гъэгъуа→`DRY` — paralel oturum bu
+dokümandaki tabloları işleyerek bizimle eşzamanlı düzeltti; farklı hedef
+seçtiklerinde (BOREDOM/EXCEPTIONALLY/HORSE/SELF/SPEAK/DRY) çakışma
+yaratmamak için onların tercihi kabul edildi.
+
+**Amaltus teyidiyle düşenler (concept doğru):** лъын `SHARPEN` (точить),
+зегъэубгъун `SPREAD` (расстилаться causativi), зыщыхъумэн `AVOID`
+(остерегаться), къэушын `AWAKE` (просыпаться).
+
+**Sınırda kalan (değişiklik yok, not):** къыхэгъэщын `STAND_OUT` (выделить
+causativi), чыцэ `BUSH`.
+
 **Batch 36 düzeltmesi — тэрэз homonim ayrımı (2026-12-06, kullanıcı kaynak
 teyitli — native speaker; дыгэ-урыс + Адыгэбзэ псалъалъэ):** тэрэз **I** =
 см. тэмэм (doğru/tam) → L-TEREZ concept `CORRECT` **doğru çıktı**, Batch 36'da
