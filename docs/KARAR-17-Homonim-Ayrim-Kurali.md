@@ -594,6 +594,23 @@ düşenler: зыгуэшын `BRANCH` (разветвиться), лъэкӀын
 гъэзуун `RING`. **Denetim ilerlemesi:** ~430/2.875 (tur 1–8; 133
 düzeltme).
 
+**KARAR-16 Concept Batch 30 (2026-12-08, UYGULANDI — denetim turu 9,
+kayıt 431–485, Amaltus KR-40k on-teyitli):** **12 düzeltme** + **1 yeni
+kavram** (SCIENTIST) + **4 registry değer düzeltmesi** (SELF
+'Ben…/Bıçak…'→'kendisi, kendi'; SHARP 'Kan'→'keskin, sivri';
+DISAGREEMENT 'nıza'→'anlaşmazlık, niza'; INDIFFERENTLY
+'indifferently'→'kayıtsızca, aldırış etmeden'). `validate:data` PASS.
+Düzeltmeler: щӀэныгъэлӀ `KNOW→SCIENTIST` (ученый — bilim insanı!),
+ищхьэкӀэ `ABOVE→SELF` (сам — kendi), хъумапӀэ `SPARE→STORAGE` (depo),
+щӀэдзапӀэ `KNOW→BEGINNING` (начало), папцӀэ `LOVE→SHARP` (острый —
+sivri!), итӀысхьэн `GRANDMOTHER→SIT_DOWN` (oturmak!), ӀэнатӀэ
+`FOREHEAD_DUTY→DUTY` (görev), зэгурымыӀуэныгъэ `SPEECH→DISAGREEMENT`
+(anlaşmazlık), тӀысыпӀэ `ANIMAL→SEAT` (oturak), къыфӀэмыӀуэхуу
+`ALL→INDIFFERENTLY`, игъащӀэм `LONG→ALWAYS` (ezelden beri), щӀыкӀэу
+`NAVY_BLUE→SIMILARLY` (gibi). Amaltus teyidiyle düşenler:
+хьэгъуэлӀыгъуэ `WEDDING`, пӀын `RAISE`. Bulanık: къэгъэкӀыжын
+(homonim). **Denetim ilerlemesi:** ~485/2.875 (tur 1–9; 145 düzeltme).
+
 **Batch 36 düzeltmesi — тэрэз homonim ayrımı (2026-12-06, kullanıcı kaynak
 teyitli — native speaker; дыгэ-урыс + Адыгэбзэ псалъалъэ):** тэрэз **I** =
 см. тэмэм (doğru/tam) → L-TEREZ concept `CORRECT` **doğru çıktı**, Batch 36'da
