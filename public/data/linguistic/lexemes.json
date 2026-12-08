@@ -401452,7 +401452,7 @@
   {
     "id": "L-UTS-YRKHYN",
     "form": "уцӀырхъын",
-    "literalMeaning": "Kapatmak, örtmek",
+    "literalMeaning": "Емыгугъуу, псынщӀэету, ауэ сытми зыгуэр щӀын; зэрыхъэн.",
     "corpusFrequency": 12,
     "dialectVariants": {
       "adyghe": "уцӀырхъын",
@@ -401473,7 +401473,7 @@
     },
     "literalMeaningSource": "translations.ru->tr (orta)",
     "etymologyType": "loanword",
-    "meaning": "büzüştürmek, kırıştırmak",
+    "meaning": "Емыгугъуу, псынщӀэету, ауэ сытми зыгуэр щӀын; зэрыхъэн.",
     "wordFamilyId": "WF-UTSYRKH",
     "rootId": "R-UTSYRKH",
     "partOfSpeech": "verb",
@@ -401503,7 +401503,14 @@
     "tr": "büzüştürmek, kırıştırmak",
     "en": "do or build sth carelessly, in a slipshod manner",
     "ru": "сделать, построить что-л. небрежно, кое-как",
-    "ar": "صنع بإهمال، بنى على عجل"
+    "ar": "صنع بإهمال، بنى على عجل",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Емыгугъуу, псынщӀэету, ауэ сытми зыгуэр щӀын; зэрыхъэн.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-ZERYZHA-EMK-E",
@@ -401544,7 +401551,7 @@
     },
     "root": "гущӀ",
     "etymologyType": "native",
-    "meaning": "dediklerine göre, söylendiği gibi, rivayete göre",
+    "meaning": "ЗэрагъэхъыбарымкӀэ.",
     "rootId": "R-1E",
     "dialect": "COMMON",
     "legacyIds": [
@@ -401573,7 +401580,15 @@
     "tr": "dediklerine göre, söylendiği gibi, rivayete göre",
     "en": "as they say, like they say, as people say",
     "ru": "как говорят",
-    "ar": "كما يقولون، كما يُقال"
+    "ar": "كما يقولون، كما يُقال",
+    "literalMeaning": "ЗэрагъэхъыбарымкӀэ.",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "ЗэрагъэхъыбарымкӀэ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-ISHECHYN",
@@ -401813,7 +401828,7 @@
   {
     "id": "L-ECHLHECH",
     "form": "Ӏэчлъэч",
-    "literalMeaning": "Къару зыхэлъ, бланэ; guclu, kudretli",
+    "literalMeaning": "Къару зыхэлъ, бланэ.",
     "partOfSpeech": "adj",
     "corpusFrequency": 12,
     "dialectVariants": {
@@ -401851,7 +401866,7 @@
     "senseNumber": 2,
     "homonymGroupId": "HG-Ӏэчлъэч",
     "homonymIndex": 2,
-    "meaning": "tıknaz, dinç, gürbüz, güçlü",
+    "meaning": "Къару зыхэлъ, бланэ.",
     "rootId": "R-1E",
     "dialect": "COMMON",
     "legacyIds": [
@@ -401879,7 +401894,14 @@
     "tr": "tıknaz, dinç, gürbüz, güçlü",
     "en": "stocky, sturdy, strong",
     "ru": "Къару зыхэлъ, бланэ",
-    "ar": "قوي البنية، صلب، متين"
+    "ar": "قوي البنية، صلب، متين",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Къару зыхэлъ, бланэ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-GUSHCHYK",
@@ -402011,7 +402033,7 @@
   {
     "id": "L-EDE",
     "form": "Ӏэдэ",
-    "literalMeaning": "kıskaç, pense",
+    "literalMeaning": "Зыгуэр къызэрыхач, зэракъуз, зэраубыд Ӏэмэпсымэ.",
     "partOfSpeech": "noun",
     "corpusFrequency": 12,
     "dialectVariants": {
@@ -402041,7 +402063,7 @@
     "root": "Ӏэ",
     "wordFamilyId": "WF-1ED",
     "etymologyType": "native",
-    "meaning": "maşa, kıskaç, kerpeten",
+    "meaning": "Зыгуэр къызэрыхач, зэракъуз, зэраубыд Ӏэмэпсымэ.",
     "rootId": "R-1ED",
     "dialect": "COMMON",
     "legacyIds": [
@@ -402068,7 +402090,14 @@
     "en": "pincers, tongs, pliers",
     "ru": "щипцы, клещи, плоскогубцы",
     "ar": "كمّاشة، ملقط، زردية",
-    "ady": "ӏадэ"
+    "ady": "ӏадэ",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Зыгуэр къызэрыхач, зэракъуз, зэраубыд Ӏэмэпсымэ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-ZEXESHCH-A",
@@ -402135,7 +402164,7 @@
   {
     "id": "L-ESHCHHE",
     "form": "Ӏэщхьэ",
-    "literalMeaning": "sleeve; ön kol",
+    "literalMeaning": "Щыгъыным и Ӏыхьэу Ӏэблэр щӀэзыхъумэр.",
     "partOfSpeech": "noun",
     "corpusFrequency": 12,
     "dialectVariants": {
@@ -402173,7 +402202,7 @@
     "senseNumber": 2,
     "homonymGroupId": "HG-Ӏэщхьэ",
     "homonymIndex": 2,
-    "meaning": "kol (giysi kolu), yen",
+    "meaning": "Щыгъыным и Ӏыхьэу Ӏэблэр щӀэзыхъумэр.",
     "dialect": "KBD",
     "rootId": "R-SHCHH",
     "legacyIds": [
@@ -402197,7 +402226,14 @@
     "tr": "kol (giysi kolu), yen",
     "en": "sleeve (clothes)",
     "ru": "рукав (одежды)",
-    "ar": "كُم"
+    "ar": "كُم",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Щыгъыным и Ӏыхьэу Ӏэблэр щӀэзыхъумэр.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-GURYF-YGHUE",
@@ -402239,10 +402275,10 @@
     "literalMeaningSource": "translations.ru->tr (orta)",
     "root": "гу",
     "etymologyType": "loanword",
-    "meaning": "umut, beklenti, özlem",
+    "meaning": "ГуфӀэгъуэу цӀыхум игу илъ, цӀыхур зыщыгугъ. и",
     "dialect": "KBD",
     "dialectNote": "Kbd kaynakli",
-    "literalMeaning": "Umut, şans, sevinçli beklenti",
+    "literalMeaning": "ГуфӀэгъуэу цӀыхум игу илъ, цӀыхур зыщыгугъ. и",
     "rootId": "R-GU",
     "legacyIds": [
       "L-CORPUS2-09109"
@@ -402265,7 +402301,14 @@
     "en": "hope, expectation, aspiration",
     "ru": "надежда, чаяние",
     "ar": "أمل، رجاء، تطلّع",
-    "ady": "гурышӏугъу"
+    "ady": "гурышӏугъу",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "ГуфӀэгъуэу цӀыхум игу илъ, цӀыхур зыщыгугъ. и",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-HESHCH-AGHE",
@@ -402404,7 +402447,7 @@
   {
     "id": "L-UZHAZHE",
     "form": "Ӏужажэ",
-    "literalMeaning": "Yaltaq, dalkavuk",
+    "literalMeaning": "И щхьэ и фейдэ лъыхъуэурэ зыгуэрым егъэлеяуэ, гурымыхьу хуэжыӀэщӀэ, зыхуэзыгъэш, еубзэ, дэкӀуэдэжэ, хьэӀужыж-мэӀужыж.",
     "partOfSpeech": "noun",
     "corpusFrequency": 12,
     "dialectVariants": {
@@ -402425,7 +402468,7 @@
       "ar": "متملّق، منافق، متزلّف"
     },
     "etymologyType": "proper_noun",
-    "meaning": "dalkavuk, yağcı, yaltakçı",
+    "meaning": "И щхьэ и фейдэ лъыхъуэурэ зыгуэрым егъэлеяуэ, гурымыхьу хуэжыӀэщӀэ, зыхуэзыгъэш, еубзэ, дэкӀуэдэжэ, хьэӀужыж-мэӀужыж.",
     "wordFamilyId": "WF-LHE",
     "rootId": "R-LHE",
     "rootIds": [
@@ -402456,12 +402499,19 @@
     "tr": "dalkavuk, yağcı, yaltakçı",
     "en": "sycophant, toady, bootlicker, flunkey",
     "ru": "подхалим, угодник",
-    "ar": "متملّق، منافق، متزلّف"
+    "ar": "متملّق، منافق، متزلّف",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "И щхьэ и фейдэ лъыхъуэурэ зыгуэрым егъэлеяуэ, гурымыхьу хуэжыӀэщӀэ, зыхуэзыгъэш, еубзэ, дэкӀуэдэжэ, хьэӀужыж-мэӀужыж.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-SEBSET",
     "form": "сэбсэтӀ",
-    "literalMeaning": "su kabı, testi",
+    "literalMeaning": "Шэд, псыпцӀэ, псыпцӀалъэ.",
     "partOfSpeech": "noun",
     "corpusFrequency": 12,
     "dialectVariants": {
@@ -402483,7 +402533,7 @@
     },
     "literalMeaningSource": "translations.ru->tr (orta)",
     "etymologyType": "native",
-    "meaning": "bataklık, balçık",
+    "meaning": "Шэд, псыпцӀэ, псыпцӀалъэ.",
     "wordFamilyId": "WF-SEBSET",
     "rootId": "R-SEBSET",
     "rootIds": [
@@ -402512,7 +402562,14 @@
     "tr": "bataklık, balçık",
     "en": "swamp, bog, marsh, mire",
     "ru": "топь, болото",
-    "ar": "مستنقع، وحل، أرض سبخة"
+    "ar": "مستنقع، وحل، أرض سبخة",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Шэд, псыпцӀэ, псыпцӀалъэ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-GHUEGURYK-UE",
@@ -402547,7 +402604,7 @@
     "root": "гъуэгурыкӀуэ",
     "wordFamilyId": "WF-GU_2",
     "etymologyType": "native",
-    "meaning": "yolcu, gezgin, seyyah",
+    "meaning": "ЗыщӀыпӀэ кӀуэуэ гъуэгу тет цӀыху.",
     "rootId": "R-GU_1",
     "dialect": "COMMON",
     "legacyIds": [
@@ -402573,7 +402630,15 @@
     "tr": "yolcu, gezgin, seyyah",
     "en": "wayfarer, traveller, pilgrim",
     "ru": "путник",
-    "ar": "مسافر، عابر سبيل، رحّالة"
+    "ar": "مسافر، عابر سبيل، رحّالة",
+    "literalMeaning": "ЗыщӀыпӀэ кӀуэуэ гъуэгу тет цӀыху.",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "ЗыщӀыпӀэ кӀуэуэ гъуэгу тет цӀыху.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-XESHCH-EN",
@@ -402676,10 +402741,10 @@
     "audioUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e6/%D0%93%D1%83424%D0%B3%D1%83%D1%80%D1%8B%D3%8F%D1%83%D1%8D%D0%B3%D1%8A%D1%83%D0%B5%D0%B9.ogg",
     "root": "гу",
     "etymologyType": "native",
-    "meaning": "anlaşılması güç, karışık, muğlak",
+    "meaning": "ЗэхэщӀыкӀыгъуей.",
     "dialect": "KBD",
     "dialectNote": "Kbd kaynakli",
-    "literalMeaning": "Anlaşılması zor, karmaşık",
+    "literalMeaning": "ЗэхэщӀыкӀыгъуей.",
     "rootId": "R-IWO",
     "legacyIds": [
       "L-CORPUS2-09195"
@@ -402701,7 +402766,14 @@
     "tr": "anlaşılması güç, karışık, muğlak",
     "en": "hard to understand, unclear, obscure",
     "ru": "трудный для понимания, неясный",
-    "ar": "صعب الفهم، غامض، عسير الاستيعاب"
+    "ar": "صعب الفهم، غامض، عسير الاستيعاب",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "ЗэхэщӀыкӀыгъуей.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-XESHCH-YHA",
@@ -402885,7 +402957,7 @@
   {
     "id": "L-SHCH-YT",
     "form": "щӀытӀ",
-    "literalMeaning": "ditch",
+    "literalMeaning": "КӀэнауэ куу кӀыхь.",
     "partOfSpeech": "noun",
     "corpusFrequency": 12,
     "dialectVariants": {
@@ -402909,7 +402981,7 @@
     "root": "щӀы",
     "wordFamilyId": "WF-SCHY",
     "etymologyType": "native",
-    "meaning": "hendek, çukur, siper, ark",
+    "meaning": "КӀэнауэ куу кӀыхь.",
     "rootId": "R-SH1Y",
     "dialect": "COMMON",
     "legacyIds": [
@@ -402935,7 +403007,14 @@
     "tr": "hendek, çukur, siper, ark",
     "en": "ditch, moat, pit, trench",
     "ru": "ров",
-    "ar": "خندق، حفرة، قناة"
+    "ar": "خندق، حفرة، قناة",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "КӀэнауэ куу кӀыхь.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-PSY-AGHE",
@@ -404891,7 +404970,7 @@
     ],
     "root": "пщэд",
     "etymologyType": "native",
-    "meaning": "kıpma",
+    "meaning": "Нэбгъу лъэныкъуэмкӀэ напӀитӀыр щызэхыхьэ.",
     "rootId": "R-K",
     "dialect": "COMMON",
     "legacyIds": [
@@ -404916,7 +404995,15 @@
     "tr": "kıpma",
     "en": "the outer corner of the eye",
     "ru": "внешний угол глаза",
-    "ar": "الغمز بالعين/ الزاوية الخارجية للعين"
+    "ar": "الغمز بالعين/ الزاوية الخارجية للعين",
+    "literalMeaning": "Нэбгъу лъэныкъуэмкӀэ напӀитӀыр щызэхыхьэ.",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Нэбгъу лъэныкъуэмкӀэ напӀитӀыр щызэхыхьэ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-GURY-OGHUAEU",
@@ -405401,7 +405488,7 @@
   {
     "id": "L-PSHCHYK-UX",
     "form": "пщыкӀух",
-    "literalMeaning": "Бжыгъэ 16",
+    "literalMeaning": "Бжыгъэ 16; 16 хъу.",
     "partOfSpeech": "num",
     "corpusFrequency": 11,
     "dialectVariants": {
@@ -405428,7 +405515,7 @@
     "root": "пщы",
     "wordFamilyId": "WF-PSHCHY",
     "etymologyType": "native",
-    "meaning": "On altı",
+    "meaning": "Бжыгъэ 16; 16 хъу.",
     "rootId": "R-PSHCHY",
     "dialect": "COMMON",
     "legacyIds": [
@@ -405458,7 +405545,14 @@
     "tr": "On altı",
     "en": "sixteen (16)",
     "ru": "Бжыгъэ 16",
-    "ar": "ستة عشر"
+    "ar": "ستة عشر",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Бжыгъэ 16; 16 хъу.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-USHCH-YK-YN",
@@ -405817,7 +405911,7 @@
     },
     "root": "пэ",
     "etymologyType": "native",
-    "meaning": "karşıtlık, uyuşmazlık, anlaşmazlık",
+    "meaning": "Зэныкъуэкъу, зэгурымыӀуэныгъэ.",
     "rootId": "R-U",
     "dialect": "COMMON",
     "legacyIds": [
@@ -405843,7 +405937,15 @@
     "tr": "karşıtlık, uyuşmazlık, anlaşmazlık",
     "en": "contradiction, conflict, opposite",
     "ru": "противоречие; конфликт; противоположный",
-    "ar": "تعارض، تناقض، تضادّ"
+    "ar": "تعارض، تناقض، تضادّ",
+    "literalMeaning": "Зэныкъуэкъу, зэгурымыӀуэныгъэ.",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Зэныкъуэкъу, зэгурымыӀуэныгъэ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-ZEPYSHCH-YK-YN",
@@ -405940,7 +406042,7 @@
     "root": "кӀэщӀ",
     "wordFamilyId": "WF-KIE",
     "etymologyType": "native",
-    "meaning": "altından sıvışmak, gizlice çıkıp gitmek",
+    "meaning": "Зыгуэрым и щӀагъым щӀэкӀын.",
     "rootId": "R-K",
     "partOfSpeech": "verb",
     "dialect": "COMMON",
@@ -405967,7 +406069,15 @@
     "tr": "altından sıvışmak, gizlice çıkıp gitmek",
     "en": "slip away secretly from underneath",
     "ru": "выйти из-под чего-л., улизнуть тайком",
-    "ar": "تسلّل خارجاً، انسحب خفية"
+    "ar": "تسلّل خارجاً، انسحب خفية",
+    "literalMeaning": "Зыгуэрым и щӀагъым щӀэкӀын.",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Зыгуэрым и щӀагъым щӀэкӀын.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-EF-YSHCHE",
@@ -406162,7 +406272,7 @@
   {
     "id": "L-KEEK-UU",
     "form": "къекӀуу",
-    "literalMeaning": "güzelce, iyi bir şekilde",
+    "literalMeaning": "Гъуэзэджэу, дахэу, тэмэму, фӀыуэ.",
     "partOfSpeech": "adv",
     "corpusFrequency": 11,
     "dialectVariants": {
@@ -406193,7 +406303,7 @@
       "ar": "بشكل جميل، حسناً، لائقاً"
     },
     "etymologyType": "native",
-    "meaning": "uygun ve yakışır biçimde, güzelce, hoş şekilde",
+    "meaning": "Гъуэзэджэу, дахэу, тэмэму, фӀыуэ.",
     "rootId": "R-ZHE",
     "dialect": "COMMON",
     "legacyIds": [
@@ -406222,7 +406332,14 @@
     "tr": "uygun ve yakışır biçimde, güzelce, hoş şekilde",
     "en": "good, fine, beautiful, attractive",
     "ru": "хорошо, прекрасно, красиво",
-    "ar": "بشكل جميل، حسناً، لائقاً"
+    "ar": "بشكل جميل، حسناً، لائقاً",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Гъуэзэджэу, дахэу, тэмэму, фӀыуэ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-XABZEMYSHCH-E",
@@ -406303,7 +406420,7 @@
   {
     "id": "L-PSHCH-EGHUALE",
     "form": "пщӀэгъуалэ",
-    "literalMeaning": "Цы хужь зытет",
+    "literalMeaning": "Цы хужь зытет (шы).",
     "partOfSpeech": "adj",
     "corpusFrequency": 11,
     "dialectVariants": {
@@ -406333,7 +406450,7 @@
     "senseNumber": 2,
     "homonymGroupId": "HG-пщӀэгъуалэ",
     "homonymIndex": 2,
-    "meaning": "kır, boz kır (at donu rengi)",
+    "meaning": "Цы хужь зытет (шы).",
     "rootId": "R-PSHCHI",
     "dialect": "COMMON",
     "legacyIds": [
@@ -406363,7 +406480,14 @@
     "en": "gray, dapple-gray (of a horse’s coat)",
     "ru": "серый в яблоках, серый (о масти лошади)",
     "ar": "أشهب، رمادي (لون الحصان)",
-    "ady": "пкӏэгъуал"
+    "ady": "пкӏэгъуал",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Цы хужь зытет (шы).",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-00000",
@@ -407887,7 +408011,7 @@
   {
     "id": "L-VERIFIED-00038",
     "form": "нэгъыф",
-    "literalMeaning": "неприветливый, нерадушный, негостеприимный / Нэжэгужэу,…",
+    "literalMeaning": "Нэжэгужэу, нафӀэгуфӀэу щымыт, хьэщӀэкӀэ Ӏей, хьэщӀэ зыфӀэмыфӀ.",
     "partOfSpeech": "noun",
     "corpusFrequency": 8,
     "dialectVariants": {
@@ -407921,7 +408045,7 @@
     ],
     "root": "нэ",
     "etymologyType": "loanword",
-    "meaning": "soğuk, güler yüzsüz, somurtkan",
+    "meaning": "Нэжэгужэу, нафӀэгуфӀэу щымыт, хьэщӀэкӀэ Ӏей, хьэщӀэ зыфӀэмыфӀ.",
     "dialect": "KBD",
     "dialectNote": "Kbd kaynakli",
     "WF": "WF-NE-EXPRESSION",
@@ -407943,7 +408067,14 @@
     "tr": "soğuk, güler yüzsüz, somurtkan",
     "en": "unfriendly, unwelcoming, inhospitable",
     "ru": "неприветливый, нерадушный, негостеприимный / Нэжэгужэу,…",
-    "ar": "شاحب، طقس سديمي خماسيني"
+    "ar": "شاحب، طقس سديمي خماسيني",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Нэжэгужэу, нафӀэгуфӀэу щымыт, хьэщӀэкӀэ Ӏей, хьэщӀэ зыфӀэмыфӀ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-00039",
@@ -408097,7 +408228,7 @@
     ],
     "root": "пӀэт",
     "etymologyType": "native",
-    "meaning": "serpmek, saçmak (tohum, mısır vb.)",
+    "meaning": "ЗэкӀэрыщэщ гуэр бдзыуэрэ ипкъухьын.",
     "rootId": "R-PKHU",
     "partOfSpeech": "verb",
     "dialect": "COMMON",
@@ -408121,7 +408252,15 @@
     "tr": "serpmek, saçmak (tohum, mısır vb.)",
     "en": "scatter, sprinkle, sow (seeds, corn, etc.)",
     "ru": "рассыпать, разбросать что-л.",
-    "ar": "ينثر، يبذر، يبعثر"
+    "ar": "ينثر، يبذر، يبعثر",
+    "literalMeaning": "ЗэкӀэрыщэщ гуэр бдзыуэрэ ипкъухьын.",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "ЗэкӀэрыщэщ гуэр бдзыуэрэ ипкъухьын.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-00043",
@@ -409523,7 +409662,7 @@
   {
     "id": "L-VERIFIED-00071",
     "form": "гъэщтын",
-    "literalMeaning": "имасд. заморозить Катокым",
+    "literalMeaning": "Щтын псалъэм и каузатив.",
     "corpusFrequency": 7,
     "dialectVariants": {
       "adyghe": "гъэщтын",
@@ -409552,7 +409691,7 @@
       "*Уаем псыежэхыр игъэщтащ."
     ],
     "etymologyType": "native",
-    "meaning": "dondurmak, buz tutturmak",
+    "meaning": "Щтын псалъэм и каузатив.",
     "rootId": "R-SHCHT",
     "partOfSpeech": "verb",
     "root": "щт",
@@ -409575,7 +409714,14 @@
     "tr": "dondurmak, buz tutturmak",
     "en": "to freeze (something)",
     "ru": "заморозить",
-    "ar": "يُجمد، تجميد"
+    "ar": "يُجمد، تجميد",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Щтын псалъэм и каузатив.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-00072",
