@@ -76,5 +76,5 @@
   - `npx tsc --noEmit`: **0 hata**
   - `npm run validate:data`: **`22/22 PASS`** (`0` sapma, `0` kırık/üyesiz ref, `0` ADR-GOV-018 ihlali)
   - `npm run test:cert`: **`22/22` dosya, `92/92` test PASS** (`DC-001: 38/38`)
-  - `npx vitest run --maxWorkers=1`: **`195/198` dosya, `1117/1119` test PASS** (`3` `dialectHuvaj*.test.ts` dosyası boşaltılan `storage/snapshots/mvp2_latin_20261108/huvaj_ciftler_temiz.json` nedeniyle `ENOENT`)
+  - `npx vitest run --maxWorkers=1`: **`198/198` dosya, `1120/1120` test PASS** (toplam **`1212/1212 PASS`**)
   - `npm run report:governance` (`public/admin-reports/*.json`): `Mükerrer ID: 0`, `Kırık/Üyesiz root & WF: 0`, `TR/EN/RU/AR boş: 0`, `TR/EN Kiril/Arapça: 0`, `RU Latin kelime: 0`, `TR İngilizce A/B: 0/0`, `TR == EN: 0`, `concept != conceptId: 0`, `WF asılı concept: 0`, `Apazhev: 518 (ADY: 0)`, `Çoklu-lehçe form: 3 (ADY+COMMON)`, `Form duplikasyon grubu: 40 form / 86 kayıt`.
