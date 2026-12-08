@@ -201956,7 +201956,7 @@
   {
     "id": "L-BGYLHE",
     "form": "бгылъэ",
-    "literalMeaning": "холмистый, -ая, -ое Бгыбэ",
+    "literalMeaning": "Бгы щыкуэд, щӀыпэ, къуакӀэбгыкӀэу щыт.",
     "partOfSpeech": "adj",
     "corpusFrequency": 17,
     "dialectVariants": {
@@ -202016,7 +202016,14 @@
     "tr": "dağlık",
     "en": "mountainous (about the terrain)",
     "ru": "холмистый, -ая, -ое Бгыбэ",
-    "ar": "صخري"
+    "ar": "صخري",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Бгы щыкуэд, щӀыпэ, къуакӀэбгыкӀэу щыт.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-MYKHUA",
@@ -202383,7 +202390,7 @@
   {
     "id": "L-PSEUALHE",
     "form": "псэуалъэ",
-    "literalMeaning": "хозяйственные, домашние постройки",
+    "literalMeaning": "Гуэщ, джэдэщ, бэкхъ сыт хуэдэхэр.",
     "partOfSpeech": "noun",
     "corpusFrequency": 17,
     "dialectVariants": {
@@ -202447,7 +202454,14 @@
     "tr": "yapı, bina, inşaat",
     "en": "farm or household buildings (barn, shed, etc.)",
     "ru": "хозяйственные, домашние постройки",
-    "ar": "مبانٍ ومنشآت منزلية (حظيرة، مخزن، إلخ)"
+    "ar": "مبانٍ ومنشآت منزلية (حظيرة، مخزن، إلخ)",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Гуэщ, джэдэщ, бэкхъ сыт хуэдэхэр.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-GUAKHUE",
@@ -202950,7 +202964,15 @@
     "tr": "fi̇ki̇r",
     "en": "advisor, counselor, counsellor, counsel, guide",
     "ru": "советчик",
-    "ar": "مستشار"
+    "ar": "مستشار",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Чэнджэщ зрахьэлӀэ; чэнджэщакӀуэ.",
+        "source": "Apaşev 2008"
+      }
+    ],
+    "literalMeaning": "Чэнджэщ зрахьэлӀэ; чэнджэщакӀуэ."
   },
   {
     "id": "L-CHESHCHANE",
@@ -203264,7 +203286,15 @@
     "tr": "ahmak, aptal, budala kimse",
     "en": "fool, silly person, simpleton",
     "ru": "глупец, дуралей",
-    "ar": "أحمق، غبي، ساذج"
+    "ar": "أحمق، غبي، ساذج",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Делэ, делэӀуделафэ, акъылыншэ.",
+        "source": "Apaşev 2008"
+      }
+    ],
+    "literalMeaning": "Делэ, делэӀуделафэ, акъылыншэ."
   },
   {
     "id": "L-UD-2",
@@ -203328,12 +203358,20 @@
     "tr": "witch",
     "en": "sorcerer, wizard, magician, witch",
     "ru": "колдун, ведьма",
-    "ar": "ساحر، مشعوذ، ساحرة"
+    "ar": "ساحر، مشعوذ، ساحرة",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "ЦӀыхухэм къазэрыфӀэщӀу щытамкӀэ, джэду, хьэ с. ху. зищӀыфу щхъухьпсыхьзехьэ бзаджащӀэ.",
+        "source": "Apaşev 2008"
+      }
+    ],
+    "literalMeaning": "ЦӀыхухэм къазэрыфӀэщӀу щытамкӀэ, джэду, хьэ с. ху. зищӀыфу щхъухьпсыхьзехьэ бзаджащӀэ."
   },
   {
     "id": "L-SHCHYSHYNEN",
     "form": "щышынэн",
-    "literalMeaning": "бояться, пугаться кого-чего-л",
+    "literalMeaning": "ФӀэлӀыкӀын, зыгуэрым и шынагъэ Ӏыгъын.",
     "corpusFrequency": 17,
     "dialectVariants": {
       "adyghe": "щышынэн",
@@ -203385,7 +203423,14 @@
     "tr": "birinden veya bir şeyden korkmak, çekinmek",
     "en": "be afraid or scared of someone or something",
     "ru": "бояться, пугаться кого-чего-л.",
-    "ar": "خاف، فزع، هاب"
+    "ar": "خاف، فزع، هاب",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "ФӀэлӀыкӀын, зыгуэрым и шынагъэ Ӏыгъын.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-ZYDEGHEHEXYN",
@@ -203515,7 +203560,7 @@
   {
     "id": "L-ZYXUEGHESHECHYN",
     "form": "зыхуэгъэшэчын",
-    "literalMeaning": "вытерпеть, вынести, перенести ч",
+    "literalMeaning": "ЗыхуэгъэшыӀэн, шыӀэныгъэ пхэлъу зыгуэр уи къарум, уи фэм дэгъэхуэн.",
     "corpusFrequency": 17,
     "dialectVariants": {
       "adyghe": "зыфэгъэщэчын",
@@ -203576,7 +203621,14 @@
     "en": "endure, tolerate, suffer sth (for example, pain)",
     "ru": "вытерпеть, вынести, перенести ч",
     "ar": "يتحمل",
-    "ady": "зыфэгъэщэчын"
+    "ady": "зыфэгъэщэчын",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "ЗыхуэгъэшыӀэн, шыӀэныгъэ пхэлъу зыгуэр уи къарум, уи фэм дэгъэхуэн.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-MER",
@@ -203700,7 +203752,15 @@
     "ru": "спортсмен",
     "ar": "رياضي، لاعب رياضي",
     "integrationPeriod": "post_diaspora_regional",
-    "donorLanguage": "ru"
+    "donorLanguage": "ru",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Спортым хэт, дихьэхауэ физкультурэм елэжь.",
+        "source": "Apaşev 2008"
+      }
+    ],
+    "literalMeaning": "Спортым хэт, дихьэхауэ физкультурэм елэжь."
   },
   {
     "id": "L-HALEMET",
@@ -205653,7 +205713,7 @@
   {
     "id": "L-ZENYBZH",
     "form": "зэныбжь",
-    "literalMeaning": "ровно, одинаковый, по уровню Зэщиз",
+    "literalMeaning": "НыбжькӀэ зэхуэдэ, зы зэманым къалъхуа.",
     "partOfSpeech": "noun",
     "corpusFrequency": 17,
     "dialectVariants": {
@@ -205709,7 +205769,14 @@
     "tr": "yaşıt, akran",
     "en": "peers, contemporaries",
     "ru": "ровно, одинаковый, по уровню Зэщиз",
-    "ar": "من عمر واحد/ مسطح، مستو، سهل منبسط"
+    "ar": "من عمر واحد/ مسطح، مستو، سهل منبسط",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "НыбжькӀэ зэхуэдэ, зы зэманым къалъхуа.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-ZEXEZEXUEN",
@@ -205957,12 +206024,20 @@
     "tr": "precaution",
     "en": "be careful, vigilant, watchful",
     "ru": "быть осторожным, бдительным, осмотрительным",
-    "ar": "يحذَر، يحتاط"
+    "ar": "يحذَر، يحتاط",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Мыбэлэрыгъын, зыгуэрым темыплъыкъукӀын.",
+        "source": "Apaşev 2008"
+      }
+    ],
+    "literalMeaning": "Мыбэлэрыгъын, зыгуэрым темыплъыкъукӀын."
   },
   {
     "id": "L-DYGHUEPSHYH",
     "form": "дыгъуэпшыхь",
-    "literalMeaning": "вчера вечером / Дыгъуасэ пщыхьэщхьэ",
+    "literalMeaning": "Дыгъуасэ пщыхьэщхьэ.",
     "partOfSpeech": "adv",
     "corpusFrequency": 16,
     "dialectVariants": {
@@ -206013,7 +206088,14 @@
     "tr": "dün akşam (Ortak)",
     "en": "yesterday evening (Common)",
     "ru": "вчера вечером / Дыгъуасэ пщыхьэщхьэ",
-    "ar": "مساء أمس، البارحة مساءً"
+    "ar": "مساء أمس، البارحة مساءً",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Дыгъуасэ пщыхьэщхьэ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-BLER",
@@ -206074,7 +206156,7 @@
   {
     "id": "L-SONDEDZHER",
     "form": "сондэджэр",
-    "literalMeaning": "спекулянт / Хьэпшып н",
+    "literalMeaning": "Хьэпшып н. къэзыщэху, зыщэж, ар фейдэхэкӀыпӀэ зыщӀ цӀыху.",
     "partOfSpeech": "noun",
     "corpusFrequency": 16,
     "dialectVariants": {
@@ -206133,12 +206215,19 @@
     "tr": "vurgunucu, karaborsacı",
     "en": "speculator, profiteer, scalper, marketeer",
     "ru": "спекулянт / Хьэпшып н",
-    "ar": "مضارب، محتكر، تاجر جشع"
+    "ar": "مضارب، محتكر، تاجر جشع",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Хьэпшып н. къэзыщэху, зыщэж, ар фейдэхэкӀыпӀэ зыщӀ цӀыху.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-DAUERE",
     "form": "дауэрэ",
-    "literalMeaning": "как, каким образом / Сыт хуэдэурэ",
+    "literalMeaning": "Сыт хуэдэурэ.",
     "partOfSpeech": "adv",
     "corpusFrequency": 16,
     "dialectVariants": {
@@ -206195,7 +206284,14 @@
     "tr": "nasıl, ne türlü, hangi yolla",
     "en": "how, in what way, manner or fashion",
     "ru": "как, каким образом",
-    "ar": "كيف، بأي طريقة"
+    "ar": "كيف، بأي طريقة",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Сыт хуэдэурэ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-KEERALYGHUE",
@@ -206377,7 +206473,15 @@
     "tr": "swearing",
     "en": "profanity, swearing, curses",
     "ru": "сквернословие, ругань, ругательство",
-    "ar": "شتم، سبّ، لعن، بذاءة"
+    "ar": "شتم، سبّ، لعن، بذاءة",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "ЦӀапӀагъэ къызэрыкӀ псалъэ гурыуэ.",
+        "source": "Apaşev 2008"
+      }
+    ],
+    "literalMeaning": "ЦӀапӀагъэ къызэрыкӀ псалъэ гурыуэ."
   },
   {
     "id": "L-EPLHYNYGHE",
@@ -206567,7 +206671,7 @@
   {
     "id": "L-SHCHYGU-2",
     "form": "щыгу",
-    "literalMeaning": "вершина",
+    "literalMeaning": "Зыгуэрым и щӀыӀу дыдэ лъэныкъуэ; лъагапӀэ.",
     "partOfSpeech": "noun",
     "corpusFrequency": 16,
     "dialectVariants": {
@@ -206620,12 +206724,19 @@
     "en": "summit, peek, vertex, crown, top",
     "ru": "вершина",
     "ar": "قمة",
-    "ady": "шыгу"
+    "ady": "шыгу",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Зыгуэрым и щӀыӀу дыдэ лъэныкъуэ; лъагапӀэ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-NEGHUEY",
     "form": "нэгъуей",
-    "literalMeaning": "нэгъуейхэр ногаец, ногайка",
+    "literalMeaning": "Къэрэшей-Шэрджэсым, Дагъыстаным, Шэшэным щыпсэу лъэпкъхэм языхэз.",
     "partOfSpeech": "noun",
     "corpusFrequency": 16,
     "dialectVariants": {
@@ -206686,7 +206797,14 @@
     "tr": "Nogay (erkek/kadın/halk)",
     "en": "Nogai (man, woman, nation)",
     "ru": "нэгъуейхэр ногаец, ногайка",
-    "ar": "نوغاي (قومية من شعوب القوقاز)"
+    "ar": "نوغاي (قومية من شعوب القوقاز)",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Къэрэшей-Шэрджэсым, Дагъыстаным, Шэшэным щыпсэу лъэпкъхэм языхэз.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-KEENZHAL",
@@ -206749,7 +206867,15 @@
     "en": "sheet iron, tin",
     "ru": "листовое железо, жесть",
     "ar": "صفيح، تنك، حديد رقيق",
-    "ady": "сарч"
+    "ady": "сарч",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "ГъущӀ пӀащӀэ.",
+        "source": "Apaşev 2008"
+      }
+    ],
+    "literalMeaning": "ГъущӀ пӀащӀэ."
   },
   {
     "id": "L-KHUEN",
@@ -206878,7 +207004,15 @@
     "tr": "çocukluk",
     "en": "childhood",
     "ru": "детство",
-    "ar": "طفولة"
+    "ar": "طفولة",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "ЦӀыхур сабийуэ щыщыт зэман.",
+        "source": "Apaşev 2008"
+      }
+    ],
+    "literalMeaning": "ЦӀыхур сабийуэ щыщыт зэман."
   },
   {
     "id": "L-GUEREN",
@@ -207030,7 +207164,7 @@
   {
     "id": "L-KUEARGH",
     "form": "къуаргъ",
-    "literalMeaning": "karga",
+    "literalMeaning": "Къуалэбзу пӀащэхэм ящыщ лъэпкъ, цы фӀыцӀэ цӀу тету.",
     "partOfSpeech": "noun",
     "corpusFrequency": 16,
     "dialectVariants": {
@@ -207098,7 +207232,14 @@
       "R-KUEARGH"
     ],
     "rootId": "R-KUEARGH",
-    "ady": "къолэжъ"
+    "ady": "къолэжъ",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Къуалэбзу пӀащэхэм ящыщ лъэпкъ, цы фӀыцӀэ цӀу тету.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-KEYXEXUN",
@@ -207222,7 +207363,7 @@
   {
     "id": "L-SER-SERU",
     "form": "сэр-сэру",
-    "literalMeaning": "{я} сам, {я} один, {я} самостоятельно / Си",
+    "literalMeaning": "Си закъуэ, сэ езым.",
     "partOfSpeech": "adv",
     "corpusFrequency": 16,
     "dialectVariants": {
@@ -207277,12 +207418,19 @@
     "en": "I myself, I alone, only I, I independently",
     "ru": "{я} сам, {я} один, {я} самостоятельно / Си",
     "ar": "بنفسي، وحدي، بمفردي",
-    "rootId": "R-SER_2"
+    "rootId": "R-SER_2",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Си закъуэ, сэ езым.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-FOCHAUE",
     "form": "фочауэ",
-    "literalMeaning": "ni̇şanci",
+    "literalMeaning": "Фоч зыгъауэ, фоч гъэуэкӀэ зыщӀэ.",
     "partOfSpeech": "noun",
     "corpusFrequency": 16,
     "dialectVariants": {
@@ -207342,7 +207490,14 @@
     "tr": "atıcı, silahşor, nişancı",
     "en": "shooter, rifleman",
     "ru": "стрелок, стрельба",
-    "ar": "إطلاق نار; إطلاق نار"
+    "ar": "إطلاق نار; إطلاق نار",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Фоч зыгъауэ, фоч гъэуэкӀэ зыщӀэ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-GRAZHDAN",
@@ -207410,7 +207565,15 @@
     "tr": "vatandaş; iç savaş",
     "en": "civil war",
     "ru": "граждан: См.",
-    "ar": "مدني"
+    "ar": "مدني",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "ӀэщэкӀэ зэщӀэузэдауэ къэрал кӀуэцӀым щекӀуэкӀ классовэ бэнэныгъэ.",
+        "source": "Apaşev 2008"
+      }
+    ],
+    "literalMeaning": "ӀэщэкӀэ зэщӀэузэдауэ къэрал кӀуэцӀым щекӀуэкӀ классовэ бэнэныгъэ."
   },
   {
     "id": "L-SHCHEDZHASHCHE",
@@ -207533,7 +207696,7 @@
   {
     "id": "L-ZEXUESYN",
     "form": "зэхуэсын",
-    "literalMeaning": "собраться, съехаться / Псор",
+    "literalMeaning": "Псори зыуэ зэхыхьэн, зэуӀу хъун.",
     "corpusFrequency": 16,
     "dialectVariants": {
       "adyghe": "зэфэсын",
@@ -207592,7 +207755,14 @@
     "en": "gather together, get together, meet, assemble",
     "ru": "собраться, съехаться / Псор",
     "ar": "يتلاقى، يجتمع",
-    "ady": "зэфэсын"
+    "ady": "зэфэсын",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Псори зыуэ зэхыхьэн, зэуӀу хъун.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-XUABZH",
@@ -207655,7 +207825,7 @@
   {
     "id": "L-KHY-2",
     "form": "хъы",
-    "literalMeaning": "DANTEL",
+    "literalMeaning": "КӀапсэ псыгъуэ зэӀуща, бдзэжьей, бзу, хьэкӀэкхъуэкӀэ къызэраубыд Ӏэмэпсымэ.",
     "partOfSpeech": "noun",
     "corpusFrequency": 16,
     "dialectVariants": {
@@ -207716,7 +207886,14 @@
     "en": "a net (to catch fish, birds and animals)",
     "ru": "сеть (для ловли рыбы, птиц, зверей)",
     "ar": "شبكة صيد، شبكة",
-    "ady": "хъагъэ"
+    "ady": "хъагъэ",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "КӀапсэ псыгъуэ зэӀуща, бдзэжьей, бзу, хьэкӀэкхъуэкӀэ къызэраубыд Ӏэмэпсымэ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-IUEN",
@@ -208451,7 +208628,7 @@
   {
     "id": "L-PLHYR",
     "form": "плъыр",
-    "literalMeaning": "караульный",
+    "literalMeaning": "Жэщым Ӏэщ сыт хуэдэхэм япэрыт; жэщ хъумакӀуэ.",
     "partOfSpeech": "noun",
     "corpusFrequency": 16,
     "dialectVariants": {
@@ -208506,7 +208683,14 @@
     "tr": "bekçi, nöbetçi, gözcü (Doğu); sıcak, hararet, yangı (Batı)",
     "en": "guard, sentry, watchman, guardsman",
     "ru": "караульный",
-    "ar": "حام، ساخن/ حمى، سخونة، حرارة المريض"
+    "ar": "حام، ساخن/ حمى، سخونة، حرارة المريض",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Жэщым Ӏэщ сыт хуэдэхэм япэрыт; жэщ хъумакӀуэ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-XESYN",
