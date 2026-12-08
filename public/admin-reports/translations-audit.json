@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T01:24:16.291Z",
+  "generatedAt": "2026-12-08T01:28:24.421Z",
   "trCyrillic": 0,
   "trArabic": 0,
   "enCyrillic": 0,
@@ -7,7 +7,7 @@
   "ruLatinWords": 0,
   "trEnglishFull": 0,
   "trEnglishMixed": 0,
-  "trEqualsEn": 82,
+  "trEqualsEn": 81,
   "trEmpty": 0,
   "enEmpty": 0,
   "arEmpty": 0,
@@ -68,10 +68,6 @@
       {
         "id": "L-VERIFIED-02291",
         "value": "tank"
-      },
-      {
-        "id": "L-VERIFIED-02617",
-        "value": "gram"
       },
       {
         "id": "L-VERIFIED-02709",
@@ -220,6 +216,10 @@
       {
         "id": "L-PEDAL",
         "value": "pedal"
+      },
+      {
+        "id": "L-PITSTSE",
+        "value": "pizza"
       }
     ]
   }
