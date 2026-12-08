@@ -402,6 +402,16 @@ bekler): дэрбзэр `TONGUE→BEE?`, зэкъуэтыныгъэ `RELATIVE→
 `DEFEAT`, псэф `PREGNANT_ANIMAL`, гъэулъиин `SLANDER`, килограмм
 `KILOGRAM`.
 
+**Batch 60 (2026-12-08, otonom):** 20 kayıt (L-PSEF … L-APXUEDIZRE), 20
+açıklama; havuz `16.248`. `validate:data` PASS. Concept notları: ут
+`BACK→ASSEMBLY?`, пыл `ANIMAL→ELEPHANT?`, иджыблагъэ `NOW→SOON?`, псыдзэ
+`EYEBROW→COLD_WATER?`, хъуржын `BAG→CUSHION?`, тафэ `SKIN→FIELD?`,
+апхуэдизрэ `DEGREE→ALWAYS?`, къэджэдыхьын `MOVE→LOITER?`, лэпс
+`MIND→BROTH?`. Teyitli doğru: пэжыжьэ `FAR`, хьэуазэ `STRAW`, ерэхъу
+`OK_LET_IT_BE`, ифын `EXPEL`, егъэсэн `TRAIN`, хьэпщхупщ `WORM`, шыгуху
+`DRIVER`, къупхъэ `SHOE_LAST`, псэф `PREGNANT_ANIMAL`, гъэулъиин `SLANDER`,
+килограмм `KILOGRAM`.
+
 **Batch 36 düzeltmesi — тэрэз homonim ayrımı (2026-12-06, kullanıcı kaynak
 teyitli — native speaker; дыгэ-урыс + Адыгэбзэ псалъалъэ):** тэрэз **I** =
 см. тэмэм (doğru/tam) → L-TEREZ concept `CORRECT` **doğru çıktı**, Batch 36'da
