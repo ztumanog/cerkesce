@@ -578487,13 +578487,13 @@
     "translations": {
       "en": "flute player, musician who plays the bzhami",
       "ru": "музыкант, играющий на бжами",
-      "tr": "kamış kaval (bжами) çalan müzisyen",
+      "tr": "kamış kaval (Çerkes kavalı) çalan müzisyen",
       "ar": "عازف البجامي (الناي الشركسي)"
     },
     "audioUrl": "https://upload.wikimedia.org/wikipedia/commons/3/38/%D0%91552%D0%B1%D0%B6%D1%8C%D0%B0%D0%BC%D0%B8%D1%8F%D0%BF%D1%89%D1%8D.ogg",
     "root": "щэ",
     "etymologyType": "loanword",
-    "meaning": "kamış kaval (bжами) çalan müzisyen",
+    "meaning": "kamış kaval (Çerkes kavalı) çalan müzisyen",
     "rootId": "R-SHE",
     "dialect": "KBD",
     "concept": "WHO",
@@ -578501,7 +578501,7 @@
     "pos": "noun",
     "senses": [
       {
-        "tr": "kamış kaval (bжами) çalan müzisyen",
+        "tr": "kamış kaval (Çerkes kavalı) çalan müzisyen",
         "en": "flute player, musician who plays the bzhami",
         "ru": "музыкант, играющий на бжами",
         "ar": "عازف البجامي (الناي الشركسي)",
@@ -578510,7 +578510,7 @@
         }
       }
     ],
-    "tr": "kamış kaval (bжами) çalan müzisyen",
+    "tr": "kamış kaval (Çerkes kavalı) çalan müzisyen",
     "en": "flute player, musician who plays the bzhami",
     "ru": "музыкант, играющий на бжами",
     "ar": "عازف البجامي (الناي الشركسي)",
@@ -1001153,7 +1001153,7 @@
     "translations": {
       "ru": "послушание",
       "en": "obedience, diligence",
-      "tr": "1. obedience; 2. assiduity, diligence, industriousness, carefulness",
+      "tr": "itaatkârlık, söz dinleme; çalışkanlık, gayret",
       "ar": "طاعة، امتثال، اجتهاد ومواظبة"
     },
     "ipa": "/ʒǝʔɐɕʼaʁɐ/",
@@ -1001165,7 +1001165,7 @@
     "notes": "Kaynak: 1.Ady-Ady_AP.json",
     "etymologyType": "native",
     "conceptNorm": "ПОСЛУШАНИЕ",
-    "meaning": "1. obedience; 2. assiduity, diligence, industriousness, carefulness",
+    "meaning": "itaatkârlık, söz dinleme; çalışkanlık, gayret",
     "wordFamilyId": "WF-ZHYI",
     "rootId": "R-ZHYI",
     "dialect": "KBD",
@@ -1001186,13 +1001186,14 @@
         "ar": "طاعة، امتثال، اجتهاد ومواظبة",
         "translations": {
           "ar": "طاعة، امتثال، اجتهاد ومواظبة"
-        }
+        },
+        "tr": "itaatkârlık, söz dinleme; çalışkanlık, gayret"
       }
     ],
     "sources": [
       "Wiktionary (2023)"
     ],
-    "tr": "1. obedience; 2. assiduity, diligence, industriousness, carefulness",
+    "tr": "itaatkârlık, söz dinleme; çalışkanlık, gayret",
     "en": "obedience, diligence",
     "ru": "послушание",
     "ar": "طاعة، امتثال، اجتهاد ومواظبة"
@@ -1010888,7 +1010889,7 @@
     "translations": {
       "ru": "косой",
       "en": "slanting, skew, oblique; wedge-shaped",
-      "tr": "slanting, skew, oblique; wedge-shaped.",
+      "tr": "eğik, çarpık, yan duran, kama biçimli",
       "ar": "مائل، منحرف، وتديّ الشكل"
     },
     "ipa": "/qiq/",
@@ -1010900,7 +1010901,7 @@
     "literalMeaningSource": "ru->tr (KAVRAM_ etiketi) (orta)",
     "etymologyType": "native",
     "conceptNorm": "QUALITY_ADJ",
-    "meaning": "slanting, skew, oblique; wedge-shaped.",
+    "meaning": "eğik, çarpık, yan duran, kama biçimli",
     "wordFamilyId": "WF-QHIQH",
     "rootId": "R-QHIQH",
     "dialect": "KBD",
@@ -1010923,7 +1010924,7 @@
     "pos": "noun",
     "senses": [
       {
-        "tr": "slanting, skew, oblique; wedge-shaped.",
+        "tr": "eğik, çarpık, yan duran, kama biçimli",
         "en": "slanting, skew, oblique; wedge-shaped",
         "ru": "косой",
         "ar": "مائل، منحرف، وتديّ الشكل",
@@ -1010932,7 +1010933,7 @@
         }
       }
     ],
-    "tr": "slanting, skew, oblique; wedge-shaped.",
+    "tr": "eğik, çarpık, yan duran, kama biçimli",
     "en": "slanting, skew, oblique; wedge-shaped",
     "ru": "косой",
     "ar": "مائل، منحرف، وتديّ الشكل"
@@ -1013879,7 +1013880,7 @@
     "translations": {
       "ru": "безмен",
       "en": "steelyard",
-      "tr": "Spring-balance",
+      "tr": "el kantarı, yaylı terazi (bezmen)",
       "ar": "قَبّان (ميزان يدويّ ذو ذراع)"
     },
     "ipa": "/bɐzmɐn/",
@@ -1013893,7 +1013894,7 @@
     ],
     "etymologyType": "loanword",
     "conceptNorm": "БЕЗМЕН",
-    "meaning": "Spring-balance",
+    "meaning": "el kantarı, yaylı terazi (bezmen)",
     "wordFamilyId": "WF-BEZMEN",
     "rootId": "R-BEZMEN",
     "partOfSpeech": "noun",
@@ -1013917,7 +1013918,8 @@
         "ar": "قَبّان (ميزان يدويّ ذو ذراع)",
         "translations": {
           "ar": "قَبّان (ميزان يدويّ ذو ذراع)"
-        }
+        },
+        "tr": "el kantarı, yaylı terazi (bezmen)"
       }
     ],
     "sources": [
@@ -1013926,7 +1013928,7 @@
     "posConflict": "weak-verb-signal-fallback-noun",
     "posConflictRule": "weak-verb-signal-fallback-noun",
     "posConflictConfidence": "low",
-    "tr": "Spring-balance",
+    "tr": "el kantarı, yaylı terazi (bezmen)",
     "en": "steelyard",
     "ru": "безмен",
     "ar": "قَبّان (ميزان يدويّ ذو ذراع)",
@@ -1014498,7 +1014500,7 @@
     "translations": {
       "ru": "взнос",
       "en": "contribution",
-      "tr": "payment; fee; due; installment",
+      "tr": "aidat, ödenti, taksit, katkı payı",
       "ar": "قسط، اشتراك ماليّ، مساهمة"
     },
     "ipa": "/vznos/",
@@ -1014512,7 +1014514,7 @@
     ],
     "etymologyType": "native",
     "conceptNorm": "ВЗНОС",
-    "meaning": "payment; fee; due; installment",
+    "meaning": "aidat, ödenti, taksit, katkı payı",
     "wordFamilyId": "WF-VZNOS",
     "rootId": "R-VZNOS",
     "root": "взнос",
@@ -1014535,13 +1014537,14 @@
         "ar": "قسط، اشتراك ماليّ، مساهمة",
         "translations": {
           "ar": "قسط، اشتراك ماليّ، مساهمة"
-        }
+        },
+        "tr": "aidat, ödenti, taksit, katkı payı"
       }
     ],
     "sources": [
       "Wiktionary (2023)"
     ],
-    "tr": "payment; fee; due; installment",
+    "tr": "aidat, ödenti, taksit, katkı payı",
     "en": "contribution",
     "ru": "взнос",
     "ar": "قسط، اشتراك ماليّ، مساهمة"
@@ -1014661,7 +1014664,7 @@
     "translations": {
       "ru": "выставка",
       "en": "exhibition",
-      "tr": "exhibition, show",
+      "tr": "sergi, fuar, gösterim",
       "ar": "مَعرِض"
     },
     "ipa": "/vǝstavkɐ/",
@@ -1014675,7 +1014678,7 @@
     ],
     "etymologyType": "loanword",
     "conceptNorm": "ВЫСТАВКА",
-    "meaning": "exhibition, show",
+    "meaning": "sergi, fuar, gösterim",
     "wordFamilyId": "WF-VYSTAVK",
     "rootId": "R-VYSTAVK",
     "root": "выставк",
@@ -1014698,13 +1014701,14 @@
         "ar": "مَعرِض",
         "translations": {
           "ar": "مَعرِض"
-        }
+        },
+        "tr": "sergi, fuar, gösterim"
       }
     ],
     "sources": [
       "Wiktionary (2023)"
     ],
-    "tr": "exhibition, show",
+    "tr": "sergi, fuar, gösterim",
     "en": "exhibition",
     "ru": "выставка",
     "ar": "مَعرِض",
@@ -1017159,7 +1017163,7 @@
     "partOfSpeech": "noun",
     "translations": {
       "ru": "компания",
-      "tr": "holding",
+      "tr": "şirket, kumpanya, ortaklık",
       "ar": "رفقة، صحبة، شركة",
       "en": "company"
     },
@@ -1017173,7 +1017177,7 @@
     ],
     "etymologyType": "native",
     "conceptNorm": "КОМПАНИЯ",
-    "meaning": "holding",
+    "meaning": "şirket, kumpanya, ortaklık",
     "wordFamilyId": "WF-KOMPANIY",
     "rootId": "R-KOMPANIY",
     "root": "компаний",
@@ -1017196,13 +1017200,14 @@
         "ar": "رفقة، صحبة، شركة",
         "translations": {
           "ar": "رفقة، صحبة، شركة"
-        }
+        },
+        "tr": "şirket, kumpanya, ortaklık"
       }
     ],
     "sources": [
       "Wiktionary (2023)"
     ],
-    "tr": "holding",
+    "tr": "şirket, kumpanya, ortaklık",
     "en": "company",
     "ru": "компания",
     "ar": "رفقة، صحبة، شركة"
@@ -1028822,7 +1028827,7 @@
     "translations": {
       "ru": "инициатор",
       "en": "the initiator, the initiator",
-      "tr": "initiator, driving force",
+      "tr": "öncü, girişimci, başlatıcı, önayak olan",
       "ar": "مُبادر، رائد، صاحب المبادرة"
     },
     "ipa": "/ʒɐrdɐmɕʼakʷʼɐ/",
@@ -1028835,7 +1028840,7 @@
     "notes": "Kaynak: 1.Ady-Ady_AP.json",
     "etymologyType": "native",
     "conceptNorm": "ИНИЦИАТОР",
-    "meaning": "initiator, driving force",
+    "meaning": "öncü, girişimci, başlatıcı, önayak olan",
     "wordFamilyId": "WF-ZHER",
     "rootId": "R-ZHER",
     "dialect": "KBD",
@@ -1028856,7 +1028861,8 @@
         "ar": "مُبادر، رائد، صاحب المبادرة",
         "translations": {
           "ar": "مُبادر، رائد، صاحب المبادرة"
-        }
+        },
+        "tr": "öncü, girişimci, başlatıcı, önayak olan"
       }
     ],
     "sources": [
@@ -1028865,7 +1028871,7 @@
     "examples": [
       "А жэрдэмщӀакӀуэхэм ялэжьхэм псалъэмакъ куэд къагъэхъейт."
     ],
-    "tr": "initiator, driving force",
+    "tr": "öncü, girişimci, başlatıcı, önayak olan",
     "en": "the initiator, the initiator",
     "ru": "инициатор",
     "ar": "مُبادر، رائد، صاحب المبادرة"
@@ -1033072,7 +1033078,7 @@
     "translations": {
       "ru": "наблюдательный пункт",
       "en": "observation post, observation tower",
-      "tr": "observation post, observation tower.",
+      "tr": "gözetleme noktası, tarassut kulesi",
       "ar": "نقطة مراقبة، برج رصد"
     },
     "ipa": "/qɐpɬapʼɐ/",
@@ -1033080,7 +1033086,7 @@
     "etymologyType": "native",
     "conceptNorm": "НАБЛЮДАТЕЛЬНЫЙ ПУНКТ",
     "wordFamilyId": "WF-PLHYZH",
-    "meaning": "observation post, observation tower.",
+    "meaning": "gözetleme noktası, tarassut kulesi",
     "dialect": "KBD",
     "legacyIds": [
       "KAV-КЪЭПЛЪАПӀЭ"
@@ -1033097,7 +1033103,7 @@
     ],
     "senses": [
       {
-        "tr": "observation post, observation tower.",
+        "tr": "gözetleme noktası, tarassut kulesi",
         "en": "observation post, observation tower",
         "ru": "наблюдательный пункт",
         "ar": "نقطة مراقبة، برج رصد",
@@ -1033106,7 +1033112,7 @@
         }
       }
     ],
-    "tr": "observation post, observation tower.",
+    "tr": "gözetleme noktası, tarassut kulesi",
     "en": "observation post, observation tower",
     "ru": "наблюдательный пункт",
     "ar": "نقطة مراقبة، برج رصد",
@@ -1051672,7 +1051678,7 @@
     "translations": {
       "ru": "произношение",
       "en": "pronunciation, accent",
-      "tr": "pronunciation",
+      "tr": "telaffuz, söyleyiş tarzı, şive",
       "ar": "نُطق، لفظ، لكنة"
     },
     "ipa": "/qɐpsɐɬǝkʼɐ/",
@@ -1051687,7 +1051693,7 @@
     "etymologyType": "native",
     "wordFamilyId": "WF-PSALH",
     "conceptNorm": "ПРОИЗНОШЕНИЕ",
-    "meaning": "pronunciation",
+    "meaning": "telaffuz, söyleyiş tarzı, şive",
     "rootId": "R-PSEL",
     "dialect": "KBD",
     "legacyIds": [
@@ -1051707,13 +1051713,14 @@
         "ar": "نُطق، لفظ، لكنة",
         "translations": {
           "ar": "نُطق، لفظ، لكنة"
-        }
+        },
+        "tr": "telaffuz, söyleyiş tarzı, şive"
       }
     ],
     "sources": [
       "Wiktionary (2023)"
     ],
-    "tr": "pronunciation",
+    "tr": "telaffuz, söyleyiş tarzı, şive",
     "en": "pronunciation, accent",
     "ru": "произношение",
     "ar": "نُطق، لفظ، لكنة"
@@ -1052531,7 +1052538,7 @@
     "translations": {
       "ru": "незамужняя женщина",
       "en": "girl; unmarried woman (lit.: girl sitting at home)",
-      "tr": "girl; unmarried woman (lit.: girl sitting at home).",
+      "tr": "evlenmemiş genç kız, evde oturmuş kız",
       "ar": "عانس، فتاة غير متزوّجة"
     },
     "ipa": "/pɕaɕɐdɐs/",
@@ -1052544,7 +1052551,7 @@
     "etymologyType": "native",
     "wordFamilyId": "WF-PSHCHA",
     "conceptNorm": "НЕЗАМУЖНЯЯ ЖЕНЩИНА",
-    "meaning": "girl; unmarried woman (lit.: girl sitting at home).",
+    "meaning": "evlenmemiş genç kız, evde oturmuş kız",
     "rootId": "R-PSHCHA",
     "dialect": "KBD",
     "legacyIds": [
@@ -1052563,7 +1052570,7 @@
     ],
     "senses": [
       {
-        "tr": "girl; unmarried woman (lit.: girl sitting at home).",
+        "tr": "evlenmemiş genç kız, evde oturmuş kız",
         "en": "girl; unmarried woman (lit.: girl sitting at home)",
         "ru": "незамужняя женщина",
         "ar": "عانس، فتاة غير متزوّجة",
@@ -1052572,7 +1052579,7 @@
         }
       }
     ],
-    "tr": "girl; unmarried woman (lit.: girl sitting at home).",
+    "tr": "evlenmemiş genç kız, evde oturmuş kız",
     "en": "girl; unmarried woman (lit.: girl sitting at home)",
     "ru": "незамужняя женщина",
     "ar": "عانس، فتاة غير متزوّجة"
@@ -1060555,7 +1060562,7 @@
     "translations": {
       "ru": "короткошеий",
       "en": "korotkoshey",
-      "tr": "having a short neck.",
+      "tr": "kısa boyunlu",
       "ar": "قصير العنق"
     },
     "ipa": "/pɕagʷɐ/",
@@ -1060568,7 +1060575,7 @@
     ],
     "etymologyType": "native",
     "conceptNorm": "QUALITY_ADJ",
-    "meaning": "having a short neck.",
+    "meaning": "kısa boyunlu",
     "wordFamilyId": "WF-PSHCH",
     "rootId": "R-PSHCH",
     "root": "пщ",
@@ -1060591,7 +1060598,8 @@
         "ar": "قصير العنق",
         "translations": {
           "ar": "قصير العنق"
-        }
+        },
+        "tr": "kısa boyunlu"
       }
     ],
     "sources": [
@@ -1060600,7 +1060608,7 @@
     "posConflict": "fallback-noun",
     "posConflictRule": "fallback-noun",
     "posConflictConfidence": "high",
-    "tr": "having a short neck.",
+    "tr": "kısa boyunlu",
     "en": "korotkoshey",
     "ru": "короткошеий",
     "ar": "قصير العنق"
@@ -1071512,14 +1071520,14 @@
     "translations": {
       "ru": "хорошая",
       "en": "good/noble purpose/end/intention",
-      "tr": "good/noble purpose/end/intention.",
+      "tr": "iyi ve asil maksat, hayırlı niyet",
       "ar": "مقصد نبيل، غاية حسنة"
     },
     "ipa": "/mwradǝfʼ/",
     "notes": "Kaynak: 5.Ady-Rus_Qarden.json",
     "etymologyType": "loanword",
     "conceptNorm": "QUALITY_ADJ",
-    "meaning": "good/noble purpose/end/intention.",
+    "meaning": "iyi ve asil maksat, hayırlı niyet",
     "wordFamilyId": "WF-LOAN-GOAL",
     "dialect": "COMMON",
     "legacyIds": [
@@ -1071538,7 +1071546,7 @@
     "pos": "noun",
     "senses": [
       {
-        "tr": "good/noble purpose/end/intention.",
+        "tr": "iyi ve asil maksat, hayırlı niyet",
         "en": "good/noble purpose/end/intention",
         "ru": "хорошая",
         "ar": "مقصد نبيل، غاية حسنة",
@@ -1071552,7 +1071560,7 @@
       "R-LOAN-GOAL"
     ],
     "root": "мурад",
-    "tr": "good/noble purpose/end/intention.",
+    "tr": "iyi ve asil maksat, hayırlı niyet",
     "en": "good/noble purpose/end/intention",
     "ru": "хорошая",
     "ar": "مقصد نبيل، غاية حسنة"
@@ -1071725,7 +1071733,7 @@
     "translations": {
       "ru": "чаепитие",
       "en": "tea party",
-      "tr": "tea-drinking",
+      "tr": "çay sohbeti, çay içme meclisi",
       "ar": "جلسة شرب الشاي"
     },
     "ipa": "/ʃejafɐ/",
@@ -1071739,7 +1071747,7 @@
     ],
     "etymologyType": "loanword",
     "conceptNorm": "ЧАЕПИТИЕ",
-    "meaning": "tea-drinking",
+    "meaning": "çay sohbeti, çay içme meclisi",
     "wordFamilyId": "WF-SHYEY",
     "rootId": "R-SHYEY",
     "root": "шей",
@@ -1071762,13 +1071770,14 @@
         "ar": "جلسة شرب الشاي",
         "translations": {
           "ar": "جلسة شرب الشاي"
-        }
+        },
+        "tr": "çay sohbeti, çay içme meclisi"
       }
     ],
     "sources": [
       "Wiktionary (2023)"
     ],
-    "tr": "tea-drinking",
+    "tr": "çay sohbeti, çay içme meclisi",
     "en": "tea party",
     "ru": "чаепитие",
     "ar": "جلسة شرب الشاي"
@@ -1084443,7 +1084452,7 @@
     "translations": {
       "ru": "изобретательность",
       "en": "finesse, artfulness; resourcefulness; inventiveness; ingenuity",
-      "tr": "finesse, artfulness; resourcefulness; inventiveness; ingenuity.",
+      "tr": "maharet, hüner, beceriklilik, yaratıcılık",
       "ar": "براعة، دهاء، حسن تدبير"
     },
     "ipa": "/amalʃǝʁɐ/",
@@ -1084454,7 +1084463,7 @@
     "etymologyType": "native",
     "wordFamilyId": "WF-AMAL",
     "conceptNorm": "ACTION_VERB",
-    "meaning": "finesse, artfulness; resourcefulness; inventiveness; ingenuity.",
+    "meaning": "maharet, hüner, beceriklilik, yaratıcılık",
     "rootId": "R-AMAL",
     "dialect": "KBD",
     "legacyIds": [
@@ -1084469,7 +1084478,7 @@
     "pos": "noun",
     "senses": [
       {
-        "tr": "finesse, artfulness; resourcefulness; inventiveness; ingenuity.",
+        "tr": "maharet, hüner, beceriklilik, yaratıcılık",
         "en": "finesse, artfulness; resourcefulness; inventiveness; ingenuity",
         "ru": "изобретательность",
         "ar": "براعة، دهاء، حسن تدبير",
@@ -1084478,7 +1084487,7 @@
         }
       }
     ],
-    "tr": "finesse, artfulness; resourcefulness; inventiveness; ingenuity.",
+    "tr": "maharet, hüner, beceriklilik, yaratıcılık",
     "en": "finesse, artfulness; resourcefulness; inventiveness; ingenuity",
     "ru": "изобретательность",
     "ar": "براعة، دهاء، حسن تدبير"
@@ -1113889,7 +1113898,7 @@
     "translations": {
       "ru": "альпинизм",
       "en": "mountaineering",
-      "tr": "climbing",
+      "tr": "dağcılık, alpinizm sporu",
       "ar": "تسلق الجبال / رياضة التسلق"
     },
     "ipa": "/alpinizm/",
@@ -1113903,7 +1113912,7 @@
     ],
     "etymologyType": "loanword",
     "conceptNorm": "АЛЬПИНИЗМ",
-    "meaning": "climbing",
+    "meaning": "dağcılık, alpinizm sporu",
     "wordFamilyId": "WF-ALPINIZM",
     "rootId": "R-ALPINIZM",
     "root": "альпинизм",
@@ -1113926,13 +1113935,14 @@
         "ar": "تسلق الجبال / رياضة التسلق",
         "translations": {
           "ar": "تسلق الجبال / رياضة التسلق"
-        }
+        },
+        "tr": "dağcılık, alpinizm sporu"
       }
     ],
     "sources": [
       "Wiktionary (2023)"
     ],
-    "tr": "climbing",
+    "tr": "dağcılık, alpinizm sporu",
     "en": "mountaineering",
     "ru": "альпинизм",
     "ar": "تسلق الجبال / رياضة التسلق",
@@ -1118877,7 +1118887,7 @@
     "translations": {
       "ru": "бастион",
       "en": "bastion",
-      "tr": "mil. bastion",
+      "tr": "ask. tabya, burç, kale siperi (bastion)",
       "ar": "حصن / معقل / برج دفاعي"
     },
     "ipa": "/bastion/",
@@ -1118891,7 +1118901,7 @@
     ],
     "etymologyType": "native",
     "conceptNorm": "БАСТИОН",
-    "meaning": "mil. bastion",
+    "meaning": "ask. tabya, burç, kale siperi (bastion)",
     "wordFamilyId": "WF-BASTION",
     "rootId": "R-BASTION",
     "partOfSpeech": "noun",
@@ -1118915,7 +1118925,8 @@
         "ar": "حصن / معقل / برج دفاعي",
         "translations": {
           "ar": "حصن / معقل / برج دفاعي"
-        }
+        },
+        "tr": "ask. tabya, burç, kale siperi (bastion)"
       }
     ],
     "sources": [
@@ -1118924,7 +1118935,7 @@
     "posConflict": "weak-verb-signal-fallback-noun",
     "posConflictRule": "weak-verb-signal-fallback-noun",
     "posConflictConfidence": "low",
-    "tr": "mil. bastion",
+    "tr": "ask. tabya, burç, kale siperi (bastion)",
     "en": "bastion",
     "ru": "бастион",
     "ar": "حصن / معقل / برج دفاعي"
@@ -1132273,7 +1132284,7 @@
     "translations": {
       "ru": "сердечность",
       "en": "zhy tenderness, warmth",
-      "tr": "affection",
+      "tr": "içtenlik, şefkat, gönül sıcaklığı",
       "ar": "حنان / مودة / رقة"
     },
     "ipa": "/qʷmalɐ/",
@@ -1132284,7 +1132295,7 @@
     "literalMeaningSource": "ru->tr (KAVRAM_ etiketi) (orta)",
     "etymologyType": "native",
     "conceptNorm": "ACTION_VERB",
-    "meaning": "affection",
+    "meaning": "içtenlik, şefkat, gönül sıcaklığı",
     "dialect": "KBD",
     "dialectNote": "Kbd kaynakli",
     "frequency": 3,
@@ -1132303,7 +1132314,7 @@
     "pos": "noun",
     "senses": [
       {
-        "tr": "affection",
+        "tr": "içtenlik, şefkat, gönül sıcaklığı",
         "en": "zhy tenderness, warmth",
         "ru": "сердечность",
         "ar": "حنان / مودة / رقة",
@@ -1132312,7 +1132323,7 @@
         }
       }
     ],
-    "tr": "affection",
+    "tr": "içtenlik, şefkat, gönül sıcaklığı",
     "en": "zhy tenderness, warmth",
     "ru": "сердечность",
     "ar": "حنان / مودة / رقة"
@@ -1146489,7 +1146500,7 @@
     "translations": {
       "ru": "диссертация",
       "en": "thesis",
-      "tr": "dissertation",
+      "tr": "doktora tezi, bilimsel tez (disertasyon)",
       "ar": "أطروحة / رسالة علمية"
     },
     "ipa": "/dissertatsɐ/",
@@ -1146503,7 +1146514,7 @@
     ],
     "etymologyType": "loanword",
     "conceptNorm": "ДИССЕРТАЦИЯ",
-    "meaning": "dissertation",
+    "meaning": "doktora tezi, bilimsel tez (disertasyon)",
     "wordFamilyId": "WF-DISSYERTATS",
     "rootId": "R-DISSYERTATS",
     "root": "диссертац",
@@ -1146526,13 +1146537,14 @@
         "ar": "أطروحة / رسالة علمية",
         "translations": {
           "ar": "أطروحة / رسالة علمية"
-        }
+        },
+        "tr": "doktora tezi, bilimsel tez (disertasyon)"
       }
     ],
     "sources": [
       "Wiktionary (2023)"
     ],
-    "tr": "dissertation",
+    "tr": "doktora tezi, bilimsel tez (disertasyon)",
     "en": "thesis",
     "ru": "диссертация",
     "ar": "أطروحة / رسالة علمية",
@@ -1161420,7 +1161432,7 @@
     "translations": {
       "ru": "сонливость",
       "en": "drowsiness",
-      "tr": "sleepiness, drowsiness",
+      "tr": "uyku basması, uyuklama, mahmurluk",
       "ar": "نعاس / ميل للنوم"
     },
     "ipa": "/ʒejnɐdǝʁɐ/",
@@ -1161434,7 +1161446,7 @@
     ],
     "etymologyType": "native",
     "conceptNorm": "ACTION_VERB",
-    "meaning": "sleepiness, drowsiness",
+    "meaning": "uyku basması, uyuklama, mahmurluk",
     "wordFamilyId": "WF-ZHEY",
     "rootId": "R-ZHEY",
     "dialect": "KBD",
@@ -1161455,13 +1161467,14 @@
         "ar": "نعاس / ميل للنوم",
         "translations": {
           "ar": "نعاس / ميل للنوم"
-        }
+        },
+        "tr": "uyku basması, uyuklama, mahmurluk"
       }
     ],
     "sources": [
       "Wiktionary (2023)"
     ],
-    "tr": "sleepiness, drowsiness",
+    "tr": "uyku basması, uyuklama, mahmurluk",
     "en": "drowsiness",
     "ru": "сонливость",
     "ar": "نعاس / ميل للنوم"
@@ -1162867,7 +1162880,7 @@
     "translations": {
       "ru": "дальновидный",
       "en": "visionary",
-      "tr": "1. seeing far things; 2. fig far-sighted, far-seeing, pres­cient",
+      "tr": "ileri görüşlü, uzağı gören, basiretli",
       "ar": "بعيد النظر / ثاقب البصيرة"
     },
     "ipa": "/ʒǝʑapɬɐ/",
@@ -1162878,7 +1162891,7 @@
     "notes": "Kaynak: 1.Ady-Ady_AP.json",
     "etymologyType": "native",
     "conceptNorm": "QUALITY_ADJ",
-    "meaning": "1. seeing far things; 2. fig far-sighted, far-seeing, pres­cient",
+    "meaning": "ileri görüşlü, uzağı gören, basiretli",
     "wordFamilyId": "WF-ZHYZH",
     "rootId": "R-ZHYZH",
     "root": "жыжь",
@@ -1162901,7 +1162914,8 @@
         "ar": "بعيد النظر / ثاقب البصيرة",
         "translations": {
           "ar": "بعيد النظر / ثاقب البصيرة"
-        }
+        },
+        "tr": "ileri görüşlü, uzağı gören, basiretli"
       }
     ],
     "sources": [
@@ -1162915,7 +1162929,7 @@
     "posConflict": "fallback-noun",
     "posConflictRule": "fallback-noun",
     "posConflictConfidence": "high",
-    "tr": "1. seeing far things; 2. fig far-sighted, far-seeing, pres­cient",
+    "tr": "ileri görüşlü, uzağı gören, basiretli",
     "en": "visionary",
     "ru": "дальновидный",
     "ar": "بعيد النظر / ثاقب البصيرة"
@@ -1163253,7 +1163267,7 @@
     "translations": {
       "ru": "без карманов",
       "en": "no pockets",
-      "tr": "pocket less, having no pockets",
+      "tr": "cepsiz, cebi olmayan",
       "ar": "بلا جيوب / عديم الجيوب"
     },
     "ipa": "/ʒǝpǝnʃɐ/",
@@ -1163263,7 +1163277,7 @@
     "notes": "Kaynak: 1.Ady-Ady_AP.json",
     "etymologyType": "native",
     "conceptNorm": "БЕЗ КАРМАНОВ",
-    "meaning": "pocket less, having no pockets",
+    "meaning": "cepsiz, cebi olmayan",
     "wordFamilyId": "WF-ZHYP",
     "rootId": "R-ZHYP",
     "dialect": "KBD",
@@ -1163283,7 +1163297,8 @@
         "ar": "بلا جيوب / عديم الجيوب",
         "translations": {
           "ar": "بلا جيوب / عديم الجيوب"
-        }
+        },
+        "tr": "cepsiz, cebi olmayan"
       }
     ],
     "sources": [
@@ -1163292,7 +1163307,7 @@
     "posConflict": "fallback-noun",
     "posConflictRule": "fallback-noun",
     "posConflictConfidence": "high",
-    "tr": "pocket less, having no pockets",
+    "tr": "cepsiz, cebi olmayan",
     "en": "no pockets",
     "ru": "без карманов",
     "ar": "بلا جيوب / عديم الجيوب"
@@ -1180786,7 +1180801,7 @@
     "translations": {
       "ru": "продольный стык",
       "en": "longitudinal seam",
-      "tr": "junction, joint",
+      "tr": "ek yeri, birleşme yeri, boyuna dikiş",
       "ar": "وصلة طولية / ملتقى / مفصل"
     },
     "ipa": "/zɐgʷɐtǝpʼɐ/",
@@ -1180797,7 +1180812,7 @@
     "notes": "Kaynak: 1.Ady-Ady_AP.json",
     "etymologyType": "native",
     "conceptNorm": "ПРОДОЛЬНЫЙ СТЫК",
-    "meaning": "junction, joint",
+    "meaning": "ek yeri, birleşme yeri, boyuna dikiş",
     "wordFamilyId": "WF-T",
     "rootId": "R-T",
     "root": "т",
@@ -1180820,13 +1180835,14 @@
         "ar": "وصلة طولية / ملتقى / مفصل",
         "translations": {
           "ar": "وصلة طولية / ملتقى / مفصل"
-        }
+        },
+        "tr": "ek yeri, birleşme yeri, boyuna dikiş"
       }
     ],
     "sources": [
       "Wiktionary (2023)"
     ],
-    "tr": "junction, joint",
+    "tr": "ek yeri, birleşme yeri, boyuna dikiş",
     "en": "longitudinal seam",
     "ru": "продольный стык",
     "ar": "وصلة طولية / ملتقى / مفصل"
@@ -1181645,14 +1181661,14 @@
     "translations": {
       "ru": "перевод",
       "en": "translation",
-      "tr": "translation.",
+      "tr": "çeviri, tercüme edilen metin",
       "ar": "ترجمة / نص مترجم"
     },
     "ipa": "/zɐdzɐkʼar/",
     "notes": "Kaynak: 5.Ady-Rus_Qarden.json",
     "etymologyType": "native",
     "conceptNorm": "ПЕРЕВОД",
-    "meaning": "translation.",
+    "meaning": "çeviri, tercüme edilen metin",
     "dialect": "KBD",
     "legacyIds": [
       "KAV-ЗЭДЗЭКӀАР"
@@ -1181667,7 +1181683,7 @@
     "pos": "noun",
     "senses": [
       {
-        "tr": "translation.",
+        "tr": "çeviri, tercüme edilen metin",
         "en": "translation",
         "ru": "перевод",
         "ar": "ترجمة / نص مترجم",
@@ -1181676,7 +1181692,7 @@
         }
       }
     ],
-    "tr": "translation.",
+    "tr": "çeviri, tercüme edilen metin",
     "en": "translation",
     "ru": "перевод",
     "ar": "ترجمة / نص مترجم",
@@ -1201407,7 +1201423,7 @@
     "translations": {
       "ru": "кавычки",
       "en": "quotes",
-      "tr": "inverted commas; quotation marks",
+      "tr": "tırnak işareti, tırnak imi",
       "ar": "علامة تنصيص / مزدوجة"
     },
     "ipa": "/kavǝtʃkɐ/",
@@ -1201421,7 +1201437,7 @@
     ],
     "etymologyType": "loanword",
     "conceptNorm": "КАВЫЧКИ",
-    "meaning": "inverted commas; quotation marks",
+    "meaning": "tırnak işareti, tırnak imi",
     "wordFamilyId": "WF-KAVYCHK",
     "rootId": "R-KAVYCHK",
     "root": "кавычк",
@@ -1201444,13 +1201460,14 @@
         "ar": "علامة تنصيص / مزدوجة",
         "translations": {
           "ar": "علامة تنصيص / مزدوجة"
-        }
+        },
+        "tr": "tırnak işareti, tırnak imi"
       }
     ],
     "sources": [
       "Wiktionary (2023)"
     ],
-    "tr": "inverted commas; quotation marks",
+    "tr": "tırnak işareti, tırnak imi",
     "en": "quotes",
     "ru": "кавычки",
     "ar": "علامة تنصيص / مزدوجة",
@@ -1203535,7 +1203552,7 @@
     "translations": {
       "ru": "командировка",
       "en": "trip",
-      "tr": "business trip",
+      "tr": "resmî görev yolculuğu, iş seyahati",
       "ar": "مهمة عمل / رحلة رسمية"
     },
     "ipa": "/komandirovkɐ/",
@@ -1203549,7 +1203566,7 @@
     ],
     "etymologyType": "loanword",
     "conceptNorm": "КОМАНДИРОВКА",
-    "meaning": "business trip",
+    "meaning": "resmî görev yolculuğu, iş seyahati",
     "wordFamilyId": "WF-KOMANDIROVK",
     "rootId": "R-KOMANDIROVK",
     "root": "командировк",
@@ -1203572,13 +1203589,14 @@
         "ar": "مهمة عمل / رحلة رسمية",
         "translations": {
           "ar": "مهمة عمل / رحلة رسمية"
-        }
+        },
+        "tr": "resmî görev yolculuğu, iş seyahati"
       }
     ],
     "sources": [
       "Wiktionary (2023)"
     ],
-    "tr": "business trip",
+    "tr": "resmî görev yolculuğu, iş seyahati",
     "en": "trip",
     "ru": "командировка",
     "ar": "مهمة عمل / رحلة رسمية",
@@ -1204696,7 +1204714,7 @@
     "translations": {
       "ru": "консультант",
       "en": "consultant",
-      "tr": "consultant; tutor; consulting physician",
+      "tr": "danışman, uzman müşavir, rehber",
       "ar": "مستشار / استشاري"
     },
     "ipa": "/konswltant/",
@@ -1204706,7 +1204724,7 @@
     "notes": "Kaynak: 1.Ady-Ady_AP.json",
     "etymologyType": "loanword",
     "conceptNorm": "КОНСУЛЬТАНТ",
-    "meaning": "consultant; tutor; consulting physician",
+    "meaning": "danışman, uzman müşavir, rehber",
     "wordFamilyId": "WF-KONSULTANT",
     "rootId": "R-KONSULTANT",
     "root": "консультант",
@@ -1204732,13 +1204750,14 @@
         "ar": "مستشار / استشاري",
         "translations": {
           "ar": "مستشار / استشاري"
-        }
+        },
+        "tr": "danışman, uzman müşavir, rehber"
       }
     ],
     "sources": [
       "Wiktionary (2023)"
     ],
-    "tr": "consultant; tutor; consulting physician",
+    "tr": "danışman, uzman müşavir, rehber",
     "en": "consultant",
     "ru": "консультант",
     "ar": "مستشار / استشاري",
@@ -1225249,7 +1225268,7 @@
     "translations": {
       "ru": "лексика",
       "en": "vocabulary",
-      "tr": "ling. vocabulary",
+      "tr": "dilb. söz varlığı, kelime hazinesi, leksik",
       "ar": "مفردات اللغة / معجم"
     },
     "ipa": "/leksikɐ/",
@@ -1225260,7 +1225279,7 @@
     ],
     "etymologyType": "loanword",
     "conceptNorm": "ЛЕКСИКА",
-    "meaning": "ling. vocabulary",
+    "meaning": "dilb. söz varlığı, kelime hazinesi, leksik",
     "dialect": "KBD",
     "legacyIds": [
       "KAV-ЛЕКСИКЭ"
@@ -1225280,13 +1225299,14 @@
         "ar": "مفردات اللغة / معجم",
         "translations": {
           "ar": "مفردات اللغة / معجم"
-        }
+        },
+        "tr": "dilb. söz varlığı, kelime hazinesi, leksik"
       }
     ],
     "sources": [
       "Wiktionary (2023)"
     ],
-    "tr": "ling. vocabulary",
+    "tr": "dilb. söz varlığı, kelime hazinesi, leksik",
     "en": "vocabulary",
     "ru": "лексика",
     "ar": "مفردات اللغة / معجم",
@@ -1229457,7 +1229477,7 @@
     "translations": {
       "ru": "олифа",
       "en": "linseed oil",
-      "tr": "drying oil",
+      "tr": "bezir yağı (ahşap ve boya cilası)",
       "ar": "زيت بذر الكتان المغلي (زيت الطلاء)"
     },
     "ipa": "/olifɐ/",
@@ -1229471,7 +1229491,7 @@
     ],
     "etymologyType": "loanword",
     "conceptNorm": "ОЛИФА",
-    "meaning": "drying oil",
+    "meaning": "bezir yağı (ahşap ve boya cilası)",
     "wordFamilyId": "WF-OLIF",
     "rootId": "R-OLIF",
     "root": "олиф",
@@ -1229494,13 +1229514,14 @@
         "ar": "زيت بذر الكتان المغلي (زيت الطلاء)",
         "translations": {
           "ar": "زيت بذر الكتان المغلي (زيت الطلاء)"
-        }
+        },
+        "tr": "bezir yağı (ahşap ve boya cilası)"
       }
     ],
     "sources": [
       "Wiktionary (2023)"
     ],
-    "tr": "drying oil",
+    "tr": "bezir yağı (ahşap ve boya cilası)",
     "en": "linseed oil",
     "ru": "олифа",
     "ar": "زيت بذر الكتان المغلي (زيت الطلاء)",
@@ -1234497,7 +1234518,7 @@
     "translations": {
       "ru": "кровяная двуустка",
       "en": "blood fluke",
-      "tr": "zool. blood flatworm (parasite that causes sickness).",
+      "tr": "zool. karaciğer/kan kelebeği paraziti (distom)",
       "ar": "دودة البلهارسيا (مثقوبة الدم)"
     },
     "ipa": "/mǝɬkʷsǝn/",
@@ -1234508,7 +1234529,7 @@
     "notes": "Kaynak: 1.Ady-Ady_AP.json",
     "etymologyType": "native",
     "conceptNorm": "КРОВЯНАЯ ДВУУСТКА",
-    "meaning": "zool. blood flatworm (parasite that causes sickness).",
+    "meaning": "zool. karaciğer/kan kelebeği paraziti (distom)",
     "wordFamilyId": "WF-MYLHKU",
     "rootId": "R-MYLHKU",
     "partOfSpeech": "noun",
@@ -1234532,7 +1234553,8 @@
         "ar": "دودة البلهارسيا (مثقوبة الدم)",
         "translations": {
           "ar": "دودة البلهارسيا (مثقوبة الدم)"
-        }
+        },
+        "tr": "zool. karaciğer/kan kelebeği paraziti (distom)"
       }
     ],
     "sources": [
@@ -1234545,7 +1234567,7 @@
     "posConflict": "weak-verb-signal-fallback-noun",
     "posConflictRule": "weak-verb-signal-fallback-noun",
     "posConflictConfidence": "low",
-    "tr": "zool. blood flatworm (parasite that causes sickness).",
+    "tr": "zool. karaciğer/kan kelebeği paraziti (distom)",
     "en": "blood fluke",
     "ru": "кровяная двуустка",
     "ar": "دودة البلهارسيا (مثقوبة الدم)"
@@ -1235832,7 +1235854,7 @@
     "translations": {
       "ru": "ягодник",
       "en": "berry-picker",
-      "tr": "berry-field; berry plantation.",
+      "tr": "çilek/meyve bahçesi; çilek toplayıcısı",
       "ar": "حقل التوت / مزرعة توت"
     },
     "ipa": "/mɐrakʷʼaɬɐ/",
@@ -1235846,7 +1235868,7 @@
     ],
     "etymologyType": "native",
     "conceptNorm": "ЯГОДНИК",
-    "meaning": "berry-field; berry plantation.",
+    "meaning": "çilek/meyve bahçesi; çilek toplayıcısı",
     "wordFamilyId": "WF-MERAKU",
     "rootId": "R-MERAKU",
     "root": "мэракӀу",
@@ -1235869,13 +1235891,14 @@
         "ar": "حقل التوت / مزرعة توت",
         "translations": {
           "ar": "حقل التوت / مزرعة توت"
-        }
+        },
+        "tr": "çilek/meyve bahçesi; çilek toplayıcısı"
       }
     ],
     "sources": [
       "Wiktionary (2023)"
     ],
-    "tr": "berry-field; berry plantation.",
+    "tr": "çilek/meyve bahçesi; çilek toplayıcısı",
     "en": "berry-picker",
     "ru": "ягодник",
     "ar": "حقل التوت / مزرعة توت"
@@ -1236526,7 +1236549,7 @@
     "translations": {
       "ru": "миг",
       "en": "noun Definitions: 1. moment",
-      "tr": "moment",
+      "tr": "an, göz açıp kapama süresi, lahza",
       "ar": "لحظة / لمحة بصر / برهة"
     },
     "ipa": "/napʼɐdɐħeiʁʷɐ/",
@@ -1236536,7 +1236559,7 @@
     "notes": "Kaynak: 20.Kbd-Ru-Jonty.json",
     "etymologyType": "native",
     "conceptNorm": "МИГ",
-    "meaning": "moment",
+    "meaning": "an, göz açıp kapama süresi, lahza",
     "wordFamilyId": "WF-ZESH",
     "rootId": "R-ZESH",
     "dialect": "KBD",
@@ -1236556,7 +1236579,7 @@
     ],
     "senses": [
       {
-        "tr": "moment",
+        "tr": "an, göz açıp kapama süresi, lahza",
         "en": "noun Definitions: 1. moment",
         "ru": "миг",
         "ar": "لحظة / لمحة بصر / برهة",
@@ -1236565,7 +1236588,7 @@
         }
       }
     ],
-    "tr": "moment",
+    "tr": "an, göz açıp kapama süresi, lahza",
     "en": "noun Definitions: 1. moment",
     "ru": "миг",
     "ar": "لحظة / لمحة بصر / برهة"
@@ -1246327,7 +1246350,7 @@
     "translations": {
       "ru": "водопой",
       "en": "watering",
-      "tr": "watering-place; pond; horse-pond.",
+      "tr": "hayvan suvarma yeri, su yalağı, gölet",
       "ar": "مورد ماء / مسقاة للدواب"
     },
     "ipa": "/psafapʼɐ/",
@@ -1246342,7 +1246365,7 @@
     ],
     "etymologyType": "loanword",
     "conceptNorm": "QUALITY_ADJ",
-    "meaning": "watering-place; pond; horse-pond.",
+    "meaning": "hayvan suvarma yeri, su yalağı, gölet",
     "wordFamilyId": "WF-PS",
     "rootId": "R-PS",
     "root": "пс",
@@ -1246365,13 +1246388,14 @@
         "ar": "مورد ماء / مسقاة للدواب",
         "translations": {
           "ar": "مورد ماء / مسقاة للدواب"
-        }
+        },
+        "tr": "hayvan suvarma yeri, su yalağı, gölet"
       }
     ],
     "sources": [
       "Wiktionary (2023)"
     ],
-    "tr": "watering-place; pond; horse-pond.",
+    "tr": "hayvan suvarma yeri, su yalağı, gölet",
     "en": "watering",
     "ru": "водопой",
     "ar": "مورد ماء / مسقاة للدواب"
@@ -1251873,7 +1251897,7 @@
     "translations": {
       "ru": "скирдовальщик",
       "en": "stackers",
-      "tr": "1. stacking; 2. stacker.",
+      "tr": "ot yığma işi; ot yığıcı, tınazcı",
       "ar": "مركّم التبن / عامل تكديس القش"
     },
     "ipa": "/pǝpχʷɐɕʼ/",
@@ -1251884,7 +1251908,7 @@
     "notes": "Kaynak: 1.Ady-Ady_AP.json",
     "etymologyType": "native",
     "conceptNorm": "СКИРДОВАЛЬЩИК",
-    "meaning": "1. stacking; 2. stacker.",
+    "meaning": "ot yığma işi; ot yığıcı, tınazcı",
     "wordFamilyId": "WF-PKHU",
     "rootId": "R-PKHU",
     "root": "пхъу",
@@ -1251907,13 +1251931,14 @@
         "ar": "مركّم التبن / عامل تكديس القش",
         "translations": {
           "ar": "مركّم التبن / عامل تكديس القش"
-        }
+        },
+        "tr": "ot yığma işi; ot yığıcı, tınazcı"
       }
     ],
     "sources": [
       "Wiktionary (2023)"
     ],
-    "tr": "1. stacking; 2. stacker.",
+    "tr": "ot yığma işi; ot yığıcı, tınazcı",
     "en": "stackers",
     "ru": "скирдовальщик",
     "ar": "مركّم التبن / عامل تكديس القش"
@@ -1252032,14 +1252057,14 @@
     "translations": {
       "ru": "обломок",
       "en": "fragment",
-      "tr": "fragment.",
+      "tr": "kırık parça, kopup ayrılmış parça",
       "ar": "شظية / كِسرة"
     },
     "ipa": "/qǝgʷɐɕʼǝkʼaxwɐ/",
     "notes": "Kaynak: 5.Ady-Rus_Qarden.json",
     "etymologyType": "native",
     "conceptNorm": "ОБЛОМОК",
-    "meaning": "fragment.",
+    "meaning": "kırık parça, kopup ayrılmış parça",
     "dialect": "KBD",
     "legacyIds": [
       "KAV-КЪЫГУЭЩӀЫКӀАХУЭ"
@@ -1252054,7 +1252079,7 @@
     "pos": "noun",
     "senses": [
       {
-        "tr": "fragment.",
+        "tr": "kırık parça, kopup ayrılmış parça",
         "en": "fragment",
         "ru": "обломок",
         "ar": "شظية / كِسرة",
@@ -1252063,7 +1252088,7 @@
         }
       }
     ],
-    "tr": "fragment.",
+    "tr": "kırık parça, kopup ayrılmış parça",
     "en": "fragment",
     "ru": "обломок",
     "ar": "شظية / كِسرة",
@@ -1252080,14 +1252105,14 @@
     "translations": {
       "ru": "обломок",
       "en": "fragment (broken off)",
-      "tr": "fragment (broken off).",
+      "tr": "kopuk parça, ucundan kırılmış kısım",
       "ar": "قطعة مكسورة / شظية"
     },
     "ipa": "/qǝpǝɕʼǝkʼaxwɐ/",
     "notes": "Kaynak: 5.Ady-Rus_Qarden.json",
     "etymologyType": "native",
     "conceptNorm": "ОБЛОМОК",
-    "meaning": "fragment (broken off).",
+    "meaning": "kopuk parça, ucundan kırılmış kısım",
     "dialect": "KBD",
     "legacyIds": [
       "KAV-КЪЫПЫЩӀЫКӀАХУЭ"
@@ -1252105,7 +1252130,7 @@
     ],
     "senses": [
       {
-        "tr": "fragment (broken off).",
+        "tr": "kopuk parça, ucundan kırılmış kısım",
         "en": "fragment (broken off)",
         "ru": "обломок",
         "ar": "قطعة مكسورة / شظية",
@@ -1252114,7 +1252139,7 @@
         }
       }
     ],
-    "tr": "fragment (broken off).",
+    "tr": "kopuk parça, ucundan kırılmış kısım",
     "en": "fragment (broken off)",
     "ru": "обломок",
     "ar": "قطعة مكسورة / شظية",
@@ -1262749,7 +1262774,7 @@
     "translations": {
       "ru": "безбожие",
       "en": "godlessness",
-      "tr": "atheism, godlessness",
+      "tr": "tanrıtanımazlık, dinsizlik, ateizm",
       "ar": "إلحاد / كفر"
     },
     "ipa": "/tħɐnʃaʁɐ/",
@@ -1262761,7 +1262786,7 @@
     "etymologyType": "native",
     "wordFamilyId": "WF-TKH",
     "conceptNorm": "БЕЗБОЖИЕ",
-    "meaning": "atheism, godlessness",
+    "meaning": "tanrıtanımazlık, dinsizlik, ateizm",
     "rootId": "R-TH",
     "dialect": "KBD",
     "legacyIds": [
@@ -1262781,7 +1262806,8 @@
         "ar": "إلحاد / كفر",
         "translations": {
           "ar": "إلحاد / كفر"
-        }
+        },
+        "tr": "tanrıtanımazlık, dinsizlik, ateizm"
       }
     ],
     "sources": [
@@ -1262791,7 +1262817,7 @@
       "Дин гъэсакӀуэхэм я ущиехэм тхьэншагъэм, спиритизмым бжэр хузэӀуахащ икӀи Тхьэм и Унафэ лъапӀэр цӀыхухэм ялъагъу мыхъуу ящӀащ.",
       "Хущхуэгъуэ яхуэхъуну щыта Инджылыр щимыдам, Францием тхьэншагъэмрэ зэтекъутэжынымрэ бжэхэр яхузэӀуихащ."
     ],
-    "tr": "atheism, godlessness",
+    "tr": "tanrıtanımazlık, dinsizlik, ateizm",
     "en": "godlessness",
     "ru": "безбожие",
     "ar": "إلحاد / كفر"
@@ -1264126,7 +1264152,7 @@
     "translations": {
       "ru": "начинать чего-л",
       "en": "start something",
-      "tr": "1. pioneer, initiator, pace-setter; 2. (disapproving) instigator, ringleader",
+      "tr": "kurucu öncü, başlatıcı; elebaşı",
       "ar": "رائد / مؤسس / بادئ / محرض"
     },
     "ipa": "/wblakʷʼɐ/",
@@ -1264139,7 +1264165,7 @@
     ],
     "etymologyType": "native",
     "conceptNorm": "GRAMMAR_SPATIAL",
-    "meaning": "1. pioneer, initiator, pace-setter; 2. (disapproving) instigator, ringleader",
+    "meaning": "kurucu öncü, başlatıcı; elebaşı",
     "wordFamilyId": "WF-UBL",
     "rootId": "R-UBL",
     "root": "убл",
@@ -1264162,13 +1264188,14 @@
         "ar": "رائد / مؤسس / بادئ / محرض",
         "translations": {
           "ar": "رائد / مؤسس / بادئ / محرض"
-        }
+        },
+        "tr": "kurucu öncü, başlatıcı; elebaşı"
       }
     ],
     "sources": [
       "Wiktionary (2023)"
     ],
-    "tr": "1. pioneer, initiator, pace-setter; 2. (disapproving) instigator, ringleader",
+    "tr": "kurucu öncü, başlatıcı; elebaşı",
     "en": "start something",
     "ru": "начинать чего-л",
     "ar": "رائد / مؤسس / بادئ / محرض"
@@ -1282937,7 +1282964,7 @@
     "translations": {
       "ru": "избирательный",
       "en": "ballot",
-      "tr": "electoral; election",
+      "tr": "seçimle ilgili, seçme, seçim pusulası",
       "ar": "انتخابي / خاص بالانتخابات"
     },
     "ipa": "/zɐrǝxax/",
@@ -1282947,7 +1282974,7 @@
     "notes": "Kaynak: 5.Ady-Rus_Qarden.json",
     "etymologyType": "native",
     "conceptNorm": "QUALITY_ADJ",
-    "meaning": "electoral; election",
+    "meaning": "seçimle ilgili, seçme, seçim pusulası",
     "wordFamilyId": "WF-X",
     "rootId": "R-X",
     "root": "х",
@@ -1282970,7 +1282997,8 @@
         "ar": "انتخابي / خاص بالانتخابات",
         "translations": {
           "ar": "انتخابي / خاص بالانتخابات"
-        }
+        },
+        "tr": "seçimle ilgili, seçme, seçim pusulası"
       }
     ],
     "sources": [
@@ -1282984,7 +1283012,7 @@
     "posConflict": "fallback-noun",
     "posConflictRule": "fallback-noun",
     "posConflictConfidence": "high",
-    "tr": "electoral; election",
+    "tr": "seçimle ilgili, seçme, seçim pusulası",
     "en": "ballot",
     "ru": "избирательный",
     "ar": "انتخابي / خاص بالانتخابات"
@@ -1300978,7 +1301006,7 @@
     "translations": {
       "ru": "переезд",
       "en": "noun Definitions: 1. relocation",
-      "tr": "relocation",
+      "tr": "taşınma, göç etme, yer değiştirme",
       "ar": "انتقال / ترحيل / تغيير السكن"
     },
     "ipa": "/ʔɐpχʷɐnǝʁɐ/",
@@ -1300990,7 +1301018,7 @@
     "wordFamilyId": "WF-1E",
     "etymologyType": "native",
     "conceptNorm": "ПЕРЕЕЗД",
-    "meaning": "relocation",
+    "meaning": "taşınma, göç etme, yer değiştirme",
     "rootId": "R-1E",
     "dialect": "KBD",
     "legacyIds": [
@@ -1301009,7 +1301037,7 @@
     ],
     "senses": [
       {
-        "tr": "relocation",
+        "tr": "taşınma, göç etme, yer değiştirme",
         "en": "noun Definitions: 1. relocation",
         "ru": "переезд",
         "ar": "انتقال / ترحيل / تغيير السكن",
@@ -1301021,7 +1301049,7 @@
     "posConflict": "fallback-noun",
     "posConflictRule": "fallback-noun",
     "posConflictConfidence": "high",
-    "tr": "relocation",
+    "tr": "taşınma, göç etme, yer değiştirme",
     "en": "noun Definitions: 1. relocation",
     "ru": "переезд",
     "ar": "انتقال / ترحيل / تغيير السكن"
@@ -1306043,7 +1306071,7 @@
     "translations": {
       "ru": "учёт",
       "en": "noun Definitions: 1. accounting",
-      "tr": "accounting",
+      "tr": "sayım, hesap tutma, muhasebe",
       "ar": "إحصاء / عدّ / محاسبة"
     },
     "ipa": "/bʒǝnǝʁɐ/",
@@ -1306053,7 +1306081,7 @@
     "notes": "Kaynak: 20.Kbd-Ru-Jonty.json",
     "etymologyType": "native",
     "conceptNorm": "УЧЁТ",
-    "meaning": "accounting",
+    "meaning": "sayım, hesap tutma, muhasebe",
     "rootId": "R-BZHY",
     "dialect": "KBD",
     "legacyIds": [
@@ -1306069,7 +1306097,7 @@
     "pos": "noun",
     "senses": [
       {
-        "tr": "accounting",
+        "tr": "sayım, hesap tutma, muhasebe",
         "en": "noun Definitions: 1. accounting",
         "ru": "учёт",
         "ar": "إحصاء / عدّ / محاسبة",
@@ -1306078,7 +1306106,7 @@
         }
       }
     ],
-    "tr": "accounting",
+    "tr": "sayım, hesap tutma, muhasebe",
     "en": "noun Definitions: 1. accounting",
     "ru": "учёт",
     "ar": "إحصاء / عدّ / محاسبة"
@@ -1326153,14 +1326181,14 @@
     "translations": {
       "ru": "допрос",
       "en": "noun Definitions: 1. interrogation",
-      "tr": "interrogation",
+      "tr": "sorgulama, sorgu, sual sorma",
       "ar": "استجواب / تحقيق"
     },
     "ipa": "/ewpɕʼǝnǝʁɐ/",
     "notes": "Kaynak: 20.Kbd-Ru-Jonty.json",
     "etymologyType": "native",
     "conceptNorm": "ДОПРОС",
-    "meaning": "interrogation",
+    "meaning": "sorgulama, sorgu, sual sorma",
     "dialect": "KBD",
     "legacyIds": [
       "KAV-ЕУПЩӀЫНЫГЪЭ"
@@ -1326175,7 +1326203,7 @@
     "pos": "noun",
     "senses": [
       {
-        "tr": "interrogation",
+        "tr": "sorgulama, sorgu, sual sorma",
         "en": "noun Definitions: 1. interrogation",
         "ru": "допрос",
         "ar": "استجواب / تحقيق",
@@ -1326184,7 +1326212,7 @@
         }
       }
     ],
-    "tr": "interrogation",
+    "tr": "sorgulama, sorgu, sual sorma",
     "en": "noun Definitions: 1. interrogation",
     "ru": "допрос",
     "ar": "استجواب / تحقيق",
@@ -1330551,7 +1330579,7 @@
     "translations": {
       "ru": "активизация",
       "en": "revive, rouse oneself, perk up",
-      "tr": "revitalization",
+      "tr": "canlanmak, dirilmek, yeniden hareketlenmek",
       "ar": "تنشيط / إحياء / انتعاش"
     },
     "ipa": "/zǝqǝzɐɕʼɐwʑɐn/",
@@ -1330561,7 +1330589,7 @@
     "notes": "Kaynak: 19.Kbd-Ru-2-Jonty.json",
     "etymologyType": "native",
     "conceptNorm": "АКТИВИЗАЦИЯ",
-    "meaning": "revitalization",
+    "meaning": "canlanmak, dirilmek, yeniden hareketlenmek",
     "wordFamilyId": "WF-UZH",
     "rootId": "R-UZH",
     "partOfSpeech": "verb",
@@ -1330585,13 +1330613,14 @@
         "ar": "تنشيط / إحياء / انتعاش",
         "translations": {
           "ar": "تنشيط / إحياء / انتعاش"
-        }
+        },
+        "tr": "canlanmak, dirilmek, yeniden hareketlenmek"
       }
     ],
     "sources": [
       "Wiktionary (2023)"
     ],
-    "tr": "revitalization",
+    "tr": "canlanmak, dirilmek, yeniden hareketlenmek",
     "en": "revive, rouse oneself, perk up",
     "ru": "активизация",
     "ar": "تنشيط / إحياء / انتعاش"
@@ -1338292,14 +1338321,14 @@
     "translations": {
       "ru": "завершение",
       "en": "noun Definitions: 1. completion",
-      "tr": "completion",
+      "tr": "tamamlama, sona erdirme, ikmal",
       "ar": "إتمام / إنجاز / استكمال"
     },
     "ipa": "/zɐfʼɐʁɐkʼǝnǝʁɐ/",
     "notes": "Kaynak: 20.Kbd-Ru-Jonty.json",
     "etymologyType": "native",
     "conceptNorm": "ЗАВЕРШЕНИЕ",
-    "meaning": "completion",
+    "meaning": "tamamlama, sona erdirme, ikmal",
     "dialect": "KBD",
     "legacyIds": [
       "KAV-ЗЭФӀЭГЪЭКӀЫНЫГЪ"
@@ -1338314,7 +1338343,7 @@
     "pos": "noun",
     "senses": [
       {
-        "tr": "completion",
+        "tr": "tamamlama, sona erdirme, ikmal",
         "en": "noun Definitions: 1. completion",
         "ru": "завершение",
         "ar": "إتمام / إنجاز / استكمال",
@@ -1338323,7 +1338352,7 @@
         }
       }
     ],
-    "tr": "completion",
+    "tr": "tamamlama, sona erdirme, ikmal",
     "en": "noun Definitions: 1. completion",
     "ru": "завершение",
     "ar": "إتمام / إنجاز / استكمال",
@@ -1342197,7 +1342226,7 @@
     "translations": {
       "ru": "инженерный",
       "en": "engineering",
-      "tr": "engineering.",
+      "tr": "mühendislikle ilgili, teknik",
       "ar": "هندسي"
     },
     "ipa": "/inʒenernɐ/",
@@ -1342207,7 +1342236,7 @@
     "notes": "Kaynak: 5.Ady-Rus_Qarden.json",
     "etymologyType": "native",
     "conceptNorm": "QUALITY_ADJ",
-    "meaning": "engineering.",
+    "meaning": "mühendislikle ilgili, teknik",
     "wordFamilyId": "WF-IN",
     "rootId": "R-IN",
     "dialect": "KBD",
@@ -1342223,7 +1342252,7 @@
     "pos": "adj",
     "senses": [
       {
-        "tr": "engineering.",
+        "tr": "mühendislikle ilgili, teknik",
         "en": "engineering",
         "ru": "инженерный",
         "ar": "هندسي",
@@ -1342232,7 +1342261,7 @@
         }
       }
     ],
-    "tr": "engineering.",
+    "tr": "mühendislikle ilgili, teknik",
     "en": "engineering",
     "ru": "инженерный",
     "ar": "هندسي"
@@ -1355597,14 +1355626,14 @@
     "translations": {
       "ru": "выделение",
       "en": "noun Definitions: 1. secretion",
-      "tr": "secretion",
+      "tr": "salgı, ifraz, salgılama (biyoloji)",
       "ar": "إفراز"
     },
     "ipa": "/sekretsija/",
     "notes": "Kaynak: 20.Kbd-Ru-Jonty.json",
     "etymologyType": "loanword",
     "conceptNorm": "ВЫДЕЛЕНИЕ",
-    "meaning": "secretion",
+    "meaning": "salgı, ifraz, salgılama (biyoloji)",
     "dialect": "KBD",
     "legacyIds": [
       "KAV-СЕКРЕЦИЯ"
@@ -1355619,7 +1355648,7 @@
     "pos": "noun",
     "senses": [
       {
-        "tr": "secretion",
+        "tr": "salgı, ifraz, salgılama (biyoloji)",
         "en": "noun Definitions: 1. secretion",
         "ru": "выделение",
         "ar": "إفراز",
@@ -1355628,7 +1355657,7 @@
         }
       }
     ],
-    "tr": "secretion",
+    "tr": "salgı, ifraz, salgılama (biyoloji)",
     "en": "noun Definitions: 1. secretion",
     "ru": "выделение",
     "ar": "إفراز",
@@ -1358077,14 +1358106,14 @@
     "translations": {
       "ru": "встречный",
       "en": "adjective Definitions: 1. oncoming",
-      "tr": "oncoming",
+      "tr": "karşıdan gelen, mukabil, karşılaşma",
       "ar": "مُقبِل / مواجه"
     },
     "ipa": "/qǝxwɐzɐnǝʁɐ/",
     "notes": "Kaynak: 20.Kbd-Ru-Jonty.json",
     "etymologyType": "native",
     "conceptNorm": "QUALITY_ADJ",
-    "meaning": "oncoming",
+    "meaning": "karşıdan gelen, mukabil, karşılaşma",
     "dialect": "KBD",
     "legacyIds": [
       "KAV-КЪЫХУЭЗЭНЫГЪЭ"
@@ -1358103,7 +1358132,7 @@
     ],
     "senses": [
       {
-        "tr": "oncoming",
+        "tr": "karşıdan gelen, mukabil, karşılaşma",
         "en": "adjective Definitions: 1. oncoming",
         "ru": "встречный",
         "ar": "مُقبِل / مواجه",
@@ -1358112,7 +1358141,7 @@
         }
       }
     ],
-    "tr": "oncoming",
+    "tr": "karşıdan gelen, mukabil, karşılaşma",
     "en": "adjective Definitions: 1. oncoming",
     "ru": "встречный",
     "ar": "مُقبِل / مواجه",
@@ -1359123,8 +1359152,8 @@
     "form": "къэгъэнэхуэн",
     "translations": {
       "ru": "ошибочное толкование",
-      "en": "clarify an error",
-      "tr": "misinterpretation",
+      "en": "clarify, reveal, bring an error to light",
+      "tr": "açığa çıkarmak, aydınlatmak, ortaya koymak (hata vb.)",
       "ar": "يُظهر حقيقة، يبين، يوضح/ يَسِم، يُعلم بشارة ما"
     },
     "ipa": "/qɐʁɐnɐxwɐn/",
@@ -1359138,7 +1359167,7 @@
     ],
     "etymologyType": "native",
     "conceptNorm": "ОШИБОЧНОЕ ТОЛКОВАНИЕ",
-    "meaning": "misinterpretation",
+    "meaning": "açığa çıkarmak, aydınlatmak, ortaya koymak (hata vb.)",
     "wordFamilyId": "WF-NEXU",
     "rootId": "R-NEXU",
     "partOfSpeech": "verb",
@@ -1359157,19 +1359186,20 @@
     "pos": "verb",
     "senses": [
       {
-        "en": "causative for къэнэхуэн: clarify, find out; Щыуагъэр къэгъэнэхуэн: clarify an error.",
+        "en": "clarify, reveal, bring an error to light",
         "ru": "каузатив к къэнэхуэн: прояснить, выяснить; Щыуагъэр къэгъэнэхуэн: выяснить ошибку.",
         "ar": "يُظهر حقيقة، يبين، يوضح/ يَسِم، يُعلم بشارة ما",
         "translations": {
           "ar": "يُظهر حقيقة، يبين، يوضح/ يَسِم، يُعلم بشارة ما"
-        }
+        },
+        "tr": "açığa çıkarmak, aydınlatmak, ortaya koymak (hata vb.)"
       }
     ],
     "sources": [
       "Wiktionary (2023)"
     ],
-    "tr": "misinterpretation",
-    "en": "clarify an error",
+    "tr": "açığa çıkarmak, aydınlatmak, ortaya koymak (hata vb.)",
+    "en": "clarify, reveal, bring an error to light",
     "ru": "ошибочное толкование",
     "ar": "يُظهر حقيقة، يبين، يوضح/ يَسِم، يُعلم بشارة ما",
     "ady": "къэгъэнэфэн"
@@ -1359385,7 +1359415,7 @@
     "translations": {
       "ru": "освежающий",
       "en": "to cool, to refresh",
-      "tr": "refreshing",
+      "tr": "serinletmek, ferahlatmak, tazelemek",
       "ar": "منعش / مبرّد"
     },
     "ipa": "/qɐʁɐɕʼǝʔɐtǝʔɐn/",
@@ -1359400,7 +1359430,7 @@
     ],
     "etymologyType": "native",
     "conceptNorm": "QUALITY_ADJ",
-    "meaning": "refreshing",
+    "meaning": "serinletmek, ferahlatmak, tazelemek",
     "wordFamilyId": "WF-SHCHY",
     "rootId": "R-TY1",
     "partOfSpeech": "verb",
@@ -1359424,13 +1359454,14 @@
         "ar": "منعش / مبرّد",
         "translations": {
           "ar": "منعش / مبرّد"
-        }
+        },
+        "tr": "serinletmek, ferahlatmak, tazelemek"
       }
     ],
     "sources": [
       "Wiktionary (2023)"
     ],
-    "tr": "refreshing",
+    "tr": "serinletmek, ferahlatmak, tazelemek",
     "en": "to cool, to refresh",
     "ru": "освежающий",
     "ar": "منعش / مبرّد"
@@ -1368560,7 +1368591,7 @@
     "translations": {
       "ru": "моторный",
       "en": "motor; driving",
-      "tr": "motor; driving.",
+      "tr": "motorlu, motorla çalışan",
       "ar": "آلي / محرّكي"
     },
     "ipa": "/motornɐ/",
@@ -1368571,7 +1368602,7 @@
     "notes": "Kaynak: 5.Ady-Rus_Qarden.json",
     "etymologyType": "loanword",
     "conceptNorm": "QUALITY_ADJ",
-    "meaning": "motor; driving.",
+    "meaning": "motorlu, motorla çalışan",
     "rootId": "R-MOTOR",
     "dialect": "KBD",
     "legacyIds": [
@@ -1368587,7 +1368618,7 @@
     "pos": "adj",
     "senses": [
       {
-        "tr": "motor; driving.",
+        "tr": "motorlu, motorla çalışan",
         "en": "motor; driving",
         "ru": "моторный",
         "ar": "آلي / محرّكي",
@@ -1368596,7 +1368627,7 @@
         }
       }
     ],
-    "tr": "motor; driving.",
+    "tr": "motorlu, motorla çalışan",
     "en": "motor; driving",
     "ru": "моторный",
     "ar": "آلي / محرّكي",
@@ -1370106,14 +1370137,14 @@
     "translations": {
       "ru": "невозможность",
       "en": "noun Definitions: 1. impossibility",
-      "tr": "impossibility",
+      "tr": "başaramamak, elinden gelmemek, imkânsızlık",
       "ar": "استحالة / عدم إمكانية"
     },
     "ipa": "/xwzɐfʼɐmǝkʼǝn/",
     "notes": "Kaynak: 20.Kbd-Ru-Jonty.json",
     "etymologyType": "native",
     "conceptNorm": "ACTION_VERB",
-    "meaning": "impossibility",
+    "meaning": "başaramamak, elinden gelmemek, imkânsızlık",
     "partOfSpeech": "verb",
     "dialect": "KBD",
     "legacyIds": [
@@ -1370133,7 +1370164,7 @@
     ],
     "senses": [
       {
-        "tr": "impossibility",
+        "tr": "başaramamak, elinden gelmemek, imkânsızlık",
         "en": "noun Definitions: 1. impossibility",
         "ru": "невозможность",
         "ar": "استحالة / عدم إمكانية",
@@ -1370142,7 +1370173,7 @@
         }
       }
     ],
-    "tr": "impossibility",
+    "tr": "başaramamak, elinden gelmemek, imkânsızlık",
     "en": "noun Definitions: 1. impossibility",
     "ru": "невозможность",
     "ar": "استحالة / عدم إمكانية",
@@ -1371944,14 +1371975,14 @@
     "translations": {
       "ru": "инвалидность",
       "en": "disablement, disability",
-      "tr": "disablement, disability.",
+      "tr": "maluliyet, sakatlık, engellilik hâli",
       "ar": "إعاقة / عجز"
     },
     "ipa": "/invalidǝʁɐ/",
     "notes": "Kaynak: 5.Ady-Rus_Qarden.json",
     "etymologyType": "loanword",
     "conceptNorm": "ACTION_VERB",
-    "meaning": "disablement, disability.",
+    "meaning": "maluliyet, sakatlık, engellilik hâli",
     "dialect": "KBD",
     "legacyIds": [
       "KAV-ИНВАЛИДЫГЪЭ"
@@ -1371966,7 +1371997,7 @@
     "pos": "noun",
     "senses": [
       {
-        "tr": "disablement, disability.",
+        "tr": "maluliyet, sakatlık, engellilik hâli",
         "en": "disablement, disability",
         "ru": "инвалидность",
         "ar": "إعاقة / عجز",
@@ -1371975,7 +1372006,7 @@
         }
       }
     ],
-    "tr": "disablement, disability.",
+    "tr": "maluliyet, sakatlık, engellilik hâli",
     "en": "disablement, disability",
     "ru": "инвалидность",
     "ar": "إعاقة / عجز",
@@ -1377422,14 +1377453,14 @@
     "translations": {
       "ru": "правительственный",
       "en": "governmental; government",
-      "tr": "governmental; government.",
+      "tr": "hükûmete ait, resmî, devletle ilgili",
       "ar": "حكومي"
     },
     "ipa": "/pravitelstvennɐ/",
     "notes": "Kaynak: 5.Ady-Rus_Qarden.json",
     "etymologyType": "loanword",
     "conceptNorm": "QUALITY_ADJ",
-    "meaning": "governmental; government.",
+    "meaning": "hükûmete ait, resmî, devletle ilgili",
     "dialect": "KBD",
     "legacyIds": [
       "KAV-ПРАВИТЕЛЬСТВЕНН"
@@ -1377444,7 +1377475,7 @@
     "pos": "adj",
     "senses": [
       {
-        "tr": "governmental; government.",
+        "tr": "hükûmete ait, resmî, devletle ilgili",
         "en": "governmental; government",
         "ru": "правительственный",
         "ar": "حكومي",
@@ -1377453,7 +1377484,7 @@
         }
       }
     ],
-    "tr": "governmental; government.",
+    "tr": "hükûmete ait, resmî, devletle ilgili",
     "en": "governmental; government",
     "ru": "правительственный",
     "ar": "حكومي",
@@ -1394685,7 +1394716,7 @@
     "translations": {
       "ru": "некурящий",
       "en": "non-smoking",
-      "tr": "non-smoking.",
+      "tr": "sigara içmeyen, tütün kullanmayan",
       "ar": "غير مدخّن"
     },
     "ipa": "/mǝtwtǝnafɐ/",
@@ -1394695,7 +1394726,7 @@
     "notes": "Kaynak: 5.Ady-Rus_Qarden.json",
     "etymologyType": "loanword",
     "conceptNorm": "QUALITY_ADJ",
-    "meaning": "non-smoking.",
+    "meaning": "sigara içmeyen, tütün kullanmayan",
     "wordFamilyId": "WF-FA",
     "rootId": "R-FE",
     "dialect": "KBD",
@@ -1394711,7 +1394742,7 @@
     "pos": "adj",
     "senses": [
       {
-        "tr": "non-smoking.",
+        "tr": "sigara içmeyen, tütün kullanmayan",
         "en": "non-smoking",
         "ru": "некурящий",
         "ar": "غير مدخّن",
@@ -1394720,7 +1394751,7 @@
         }
       }
     ],
-    "tr": "non-smoking.",
+    "tr": "sigara içmeyen, tütün kullanmayan",
     "en": "non-smoking",
     "ru": "некурящий",
     "ar": "غير مدخّن"
@@ -1396309,14 +1396340,14 @@
     "translations": {
       "ru": "непроходимый",
       "en": "impassable, impenetrable, having no passageway",
-      "tr": "impassable, impenetrable, having no passageway.",
+      "tr": "geçilmez, aşılmaz, geçit vermeyen",
       "ar": "مسدود / غير قابل للعبور"
     },
     "ipa": "/pxǝkʼǝpʼɐnʃɐ/",
     "notes": "Kaynak: 5.Ady-Rus_Qarden.json",
     "etymologyType": "native",
     "conceptNorm": "QUALITY_ADJ",
-    "meaning": "impassable, impenetrable, having no passageway.",
+    "meaning": "geçilmez, aşılmaz, geçit vermeyen",
     "dialect": "KBD",
     "legacyIds": [
       "KAV-ПХЫКӀЫПӀЭНШЭ"
@@ -1396331,7 +1396362,7 @@
     "pos": "adj",
     "senses": [
       {
-        "tr": "impassable, impenetrable, having no passageway.",
+        "tr": "geçilmez, aşılmaz, geçit vermeyen",
         "en": "impassable, impenetrable, having no passageway",
         "ru": "непроходимый",
         "ar": "مسدود / غير قابل للعبور",
@@ -1396343,7 +1396374,7 @@
     "posConflict": "fallback-noun",
     "posConflictRule": "fallback-noun",
     "posConflictConfidence": "high",
-    "tr": "impassable, impenetrable, having no passageway.",
+    "tr": "geçilmez, aşılmaz, geçit vermeyen",
     "en": "impassable, impenetrable, having no passageway",
     "ru": "непроходимый",
     "ar": "مسدود / غير قابل للعبور",
@@ -1402611,7 +1402642,7 @@
     "translations": {
       "ru": "освободительный",
       "en": "adjective Definitions: 1. liberating",
-      "tr": "liberating",
+      "tr": "kurtarıcı biçimde, özgürleştirici olarak",
       "ar": "تحريري / تحرّري"
     },
     "ipa": "/xwitɕʼǝʒakʷʼɐw/",
@@ -1402622,7 +1402653,7 @@
     "etymologyType": "native",
     "wordFamilyId": "WF-XWIT",
     "conceptNorm": "QUALITY_ADJ",
-    "meaning": "liberating",
+    "meaning": "kurtarıcı biçimde, özgürleştirici olarak",
     "rootId": "R-XWIT",
     "dialect": "KBD",
     "legacyIds": [
@@ -1402637,7 +1402668,7 @@
     "pos": "adv",
     "senses": [
       {
-        "tr": "liberating",
+        "tr": "kurtarıcı biçimde, özgürleştirici olarak",
         "en": "adjective Definitions: 1. liberating",
         "ru": "освободительный",
         "ar": "تحريري / تحرّري",
@@ -1402649,7 +1402680,7 @@
     "posConflict": "fallback-noun",
     "posConflictRule": "fallback-noun",
     "posConflictConfidence": "high",
-    "tr": "liberating",
+    "tr": "kurtarıcı biçimde, özgürleştirici olarak",
     "en": "adjective Definitions: 1. liberating",
     "ru": "освободительный",
     "ar": "تحريري / تحرّري"
@@ -1405442,7 +1405473,7 @@
     "translations": {
       "ru": "вычислительный",
       "en": "adjective Definitions: 1. computing",
-      "tr": "computing",
+      "tr": "hesaplayıcı olarak, sayısal, bilişimsel",
       "ar": "حوسبي / حسابي"
     },
     "ipa": "/xɐxǝnǝʁɐw/",
@@ -1405452,7 +1405483,7 @@
     "notes": "Kaynak: 19.Kbd-Ru-2-Jonty.json",
     "etymologyType": "native",
     "conceptNorm": "QUALITY_ADJ",
-    "meaning": "computing",
+    "meaning": "hesaplayıcı olarak, sayısal, bilişimsel",
     "wordFamilyId": "WF-KHY",
     "rootId": "R-KHY",
     "dialect": "KBD",
@@ -1405468,7 +1405499,7 @@
     "pos": "adv",
     "senses": [
       {
-        "tr": "computing",
+        "tr": "hesaplayıcı olarak, sayısal, bilişimsel",
         "en": "adjective Definitions: 1. computing",
         "ru": "вычислительный",
         "ar": "حوسبي / حسابي",
@@ -1405480,7 +1405511,7 @@
     "posConflict": "fallback-noun",
     "posConflictRule": "fallback-noun",
     "posConflictConfidence": "high",
-    "tr": "computing",
+    "tr": "hesaplayıcı olarak, sayısal, bilişimsel",
     "en": "adjective Definitions: 1. computing",
     "ru": "вычислительный",
     "ar": "حوسبي / حسابي"
@@ -1407461,14 +1407492,14 @@
     "translations": {
       "ru": "паёк",
       "en": "ration",
-      "tr": "ration.",
+      "tr": "tayın, istihkak, günlük erzak payı",
       "ar": "حصة تموينية / مخصصات غذائية"
     },
     "ipa": "/pajok/",
     "notes": "Kaynak: 5.Ady-Rus_Qarden.json",
     "etymologyType": "loanword",
     "conceptNorm": "ПАЁК",
-    "meaning": "ration.",
+    "meaning": "tayın, istihkak, günlük erzak payı",
     "dialect": "KBD",
     "legacyIds": [
       "KAV-ПАЁК"
@@ -1407486,7 +1407517,7 @@
     "pos": "noun",
     "senses": [
       {
-        "tr": "ration.",
+        "tr": "tayın, istihkak, günlük erzak payı",
         "en": "ration",
         "ru": "паёк",
         "ar": "حصة تموينية / مخصصات غذائية",
@@ -1407495,7 +1407526,7 @@
         }
       }
     ],
-    "tr": "ration.",
+    "tr": "tayın, istihkak, günlük erzak payı",
     "en": "ration",
     "ru": "паёк",
     "ar": "حصة تموينية / مخصصات غذائية",
@@ -1409390,7 +1409421,7 @@
     "translations": {
       "ru": "усиление",
       "en": "noun Definitions: 1. strengthening",
-      "tr": "acceleration",
+      "tr": "hızlandırma, güçlendirme, şiddetlendirme",
       "ar": "تسريع / تعزيز"
     },
     "ipa": "/ɕʼɐʁɐxwɐbʑɐnǝʁɐ/",
@@ -1409400,7 +1409431,7 @@
     "notes": "Kaynak: 20.Kbd-Ru-Jonty.json",
     "etymologyType": "native",
     "conceptNorm": "УСИЛЕНИЕ",
-    "meaning": "acceleration",
+    "meaning": "hızlandırma, güçlendirme, şiddetlendirme",
     "wordFamilyId": "WF-SH1E",
     "rootId": "R-SH1E",
     "dialect": "KBD",
@@ -1409416,7 +1409447,7 @@
     "pos": "noun",
     "senses": [
       {
-        "tr": "acceleration",
+        "tr": "hızlandırma, güçlendirme, şiddetlendirme",
         "en": "noun Definitions: 1. strengthening",
         "ru": "усиление",
         "ar": "تسريع / تعزيز",
@@ -1409425,7 +1409456,7 @@
         }
       }
     ],
-    "tr": "acceleration",
+    "tr": "hızlandırma, güçlendirme, şiddetlendirme",
     "en": "noun Definitions: 1. strengthening",
     "ru": "усиление",
     "ar": "تسريع / تعزيز"
@@ -1413968,14 +1413999,14 @@
     "translations": {
       "ru": "азарт",
       "en": "noun Definitions: 1. excitement",
-      "tr": "excitement",
+      "tr": "aşırı şevk, tutku, kumar veya oyun heyecanı",
       "ar": "حماس / شغف / إثارة"
     },
     "ipa": "/azart/",
     "notes": "Kaynak: 20.Kbd-Ru-Jonty.json",
     "etymologyType": "loanword",
     "conceptNorm": "АЗАРТ",
-    "meaning": "excitement",
+    "meaning": "aşırı şevk, tutku, kumar veya oyun heyecanı",
     "dialect": "KBD",
     "legacyIds": [
       "KAV-АЗАРТ"
@@ -1413990,7 +1414021,7 @@
     "pos": "noun",
     "senses": [
       {
-        "tr": "excitement",
+        "tr": "aşırı şevk, tutku, kumar veya oyun heyecanı",
         "en": "noun Definitions: 1. excitement",
         "ru": "азарт",
         "ar": "حماس / شغف / إثارة",
@@ -1413999,7 +1414030,7 @@
         }
       }
     ],
-    "tr": "excitement",
+    "tr": "aşırı şevk, tutku, kumar veya oyun heyecanı",
     "en": "noun Definitions: 1. excitement",
     "ru": "азарт",
     "ar": "حماس / شغف / إثارة",
@@ -1416330,14 +1416361,14 @@
     "translations": {
       "ru": "осмотр",
       "en": "noun Definitions: 1. examination",
-      "tr": "inspection",
+      "tr": "muayene, inceleme, teftiş, gözden geçirme",
       "ar": "فحص / معاينة / تفتيش"
     },
     "ipa": "/qepɬǝnǝʁɐ/",
     "notes": "Kaynak: 20.Kbd-Ru-Jonty.json",
     "etymologyType": "native",
     "conceptNorm": "ОСМОТР",
-    "meaning": "inspection",
+    "meaning": "muayene, inceleme, teftiş, gözden geçirme",
     "dialect": "KBD",
     "legacyIds": [
       "KAV-КЪЕПЛЪЫНЫГЪЭ"
@@ -1416352,7 +1416383,7 @@
     "pos": "noun",
     "senses": [
       {
-        "tr": "inspection",
+        "tr": "muayene, inceleme, teftiş, gözden geçirme",
         "en": "noun Definitions: 1. examination",
         "ru": "осмотр",
         "ar": "فحص / معاينة / تفتيش",
@@ -1416361,7 +1416392,7 @@
         }
       }
     ],
-    "tr": "inspection",
+    "tr": "muayene, inceleme, teftiş, gözden geçirme",
     "en": "noun Definitions: 1. examination",
     "ru": "осмотр",
     "ar": "فحص / معاينة / تفتيش",
@@ -1417277,7 +1417308,7 @@
     "translations": {
       "ru": "неинтересный",
       "en": "adjective Definitions: 1. uninteresting",
-      "tr": "uninteresting",
+      "tr": "ilgi çekici olmayan, sıkıcı, sıradan",
       "ar": "غير مثير للاهتمام / ممل"
     },
     "ipa": "/mǝteɬǝdʒɐ/",
@@ -1417287,7 +1417318,7 @@
     "notes": "Kaynak: 20.Kbd-Ru-Jonty.json",
     "etymologyType": "native",
     "conceptNorm": "QUALITY_ADJ",
-    "meaning": "uninteresting",
+    "meaning": "ilgi çekici olmayan, sıkıcı, sıradan",
     "wordFamilyId": "WF-LHE1",
     "rootId": "R-LHE",
     "dialect": "KBD",
@@ -1417306,7 +1417337,7 @@
     ],
     "senses": [
       {
-        "tr": "uninteresting",
+        "tr": "ilgi çekici olmayan, sıkıcı, sıradan",
         "en": "adjective Definitions: 1. uninteresting",
         "ru": "неинтересный",
         "ar": "غير مثير للاهتمام / ممل",
@@ -1417315,7 +1417346,7 @@
         }
       }
     ],
-    "tr": "uninteresting",
+    "tr": "ilgi çekici olmayan, sıkıcı, sıradan",
     "en": "adjective Definitions: 1. uninteresting",
     "ru": "неинтересный",
     "ar": "غير مثير للاهتمام / ممل"
@@ -1420672,14 +1420703,14 @@
     "translations": {
       "ru": "слюнтяй",
       "en": "slobbery, driveling",
-      "tr": "1. ditherer; 2. slobbery, driveling",
+      "tr": "ağzı sulu, sümüklü; mızmız, pısırık kimse",
       "ar": "مُتلعثم / يسيل لعابه"
     },
     "ipa": "/ʔʷpsǝvɐ/",
     "notes": "Kaynak: 5.Ady-Rus_Qarden.json",
     "etymologyType": "native",
     "conceptNorm": "СЛЮНТЯЙ",
-    "meaning": "1. ditherer; 2. slobbery, driveling",
+    "meaning": "ağzı sulu, sümüklü; mızmız, pısırık kimse",
     "dialect": "KBD",
     "legacyIds": [
       "KAV-ӀУПСЫВЭ"
@@ -1420694,7 +1420725,7 @@
     "pos": "noun",
     "senses": [
       {
-        "tr": "1. ditherer; 2. slobbery, driveling",
+        "tr": "ağzı sulu, sümüklü; mızmız, pısırık kimse",
         "en": "slobbery, driveling",
         "ru": "слюнтяй",
         "ar": "مُتلعثم / يسيل لعابه",
@@ -1420706,7 +1420737,7 @@
     "posConflict": "fallback-noun",
     "posConflictRule": "fallback-noun",
     "posConflictConfidence": "high",
-    "tr": "1. ditherer; 2. slobbery, driveling",
+    "tr": "ağzı sulu, sümüklü; mızmız, pısırık kimse",
     "en": "slobbery, driveling",
     "ru": "слюнтяй",
     "ar": "مُتلعثم / يسيل لعابه",
@@ -1421814,7 +1421845,7 @@
     "translations": {
       "ru": "абонементный",
       "en": "subscription",
-      "tr": "subscription.",
+      "tr": "abonelikle ilgili, abonmana mahsus",
       "ar": "خاص بالاشتراك"
     },
     "ipa": "/abonementnɐ/",
@@ -1421825,7 +1421856,7 @@
     "notes": "Kaynak: 5.Ady-Rus_Qarden.json",
     "etymologyType": "native",
     "conceptNorm": "QUALITY_ADJ",
-    "meaning": "subscription.",
+    "meaning": "abonelikle ilgili, abonmana mahsus",
     "rootId": "R-ABONYEMYENT",
     "dialect": "KBD",
     "legacyIds": [
@@ -1421841,7 +1421872,7 @@
     "pos": "noun",
     "senses": [
       {
-        "tr": "subscription.",
+        "tr": "abonelikle ilgili, abonmana mahsus",
         "en": "subscription",
         "ru": "абонементный",
         "ar": "خاص بالاشتراك",
@@ -1421850,7 +1421881,7 @@
         }
       }
     ],
-    "tr": "subscription.",
+    "tr": "abonelikle ilgili, abonmana mahsus",
     "en": "subscription",
     "ru": "абонементный",
     "ar": "خاص بالاشتراك"
@@ -1422011,14 +1422042,14 @@
     "translations": {
       "ru": "авиадесант",
       "en": "airborne landing",
-      "tr": "airborne landing.",
+      "tr": "hava indirme birliği, paraşütçü çıkartması",
       "ar": "إنزال جوي"
     },
     "ipa": "/aviadesant/",
     "notes": "Kaynak: 5.Ady-Rus_Qarden.json",
     "etymologyType": "loan_compound",
     "conceptNorm": "АВИАДЕСАНТ",
-    "meaning": "airborne landing.",
+    "meaning": "hava indirme birliği, paraşütçü çıkartması",
     "dialect": "KBD",
     "legacyIds": [
       "KAV-АВИАДЕСАНТ"
@@ -1422033,7 +1422064,7 @@
     "pos": "noun",
     "senses": [
       {
-        "tr": "airborne landing.",
+        "tr": "hava indirme birliği, paraşütçü çıkartması",
         "en": "airborne landing",
         "ru": "авиадесант",
         "ar": "إنزال جوي",
@@ -1422042,7 +1422073,7 @@
         }
       }
     ],
-    "tr": "airborne landing.",
+    "tr": "hava indirme birliği, paraşütçü çıkartması",
     "en": "airborne landing",
     "ru": "авиадесант",
     "ar": "إنزال جوي",
@@ -1422461,14 +1422492,14 @@
     "translations": {
       "ru": "авторство",
       "en": "authorship",
-      "tr": "authorship.",
+      "tr": "yazarlık, müelliflik, telif hakkı",
       "ar": "تأليف / ملكية فكرية"
     },
     "ipa": "/avtorǝʁɐ/",
     "notes": "Kaynak: 5.Ady-Rus_Qarden.json",
     "etymologyType": "loanword",
     "conceptNorm": "АВТОРСТВО",
-    "meaning": "authorship.",
+    "meaning": "yazarlık, müelliflik, telif hakkı",
     "dialect": "KBD",
     "legacyIds": [
       "KAV-АВТОРЫГЪЭ"
@@ -1422483,7 +1422514,7 @@
     "pos": "noun",
     "senses": [
       {
-        "tr": "authorship.",
+        "tr": "yazarlık, müelliflik, telif hakkı",
         "en": "authorship",
         "ru": "авторство",
         "ar": "تأليف / ملكية فكرية",
@@ -1422492,7 +1422523,7 @@
         }
       }
     ],
-    "tr": "authorship.",
+    "tr": "yazarlık, müelliflik, telif hakkı",
     "en": "authorship",
     "ru": "авторство",
     "ar": "تأليف / ملكية فكرية",
@@ -1425375,14 +1425406,14 @@
     "translations": {
       "ru": "ассимиляция",
       "en": "assimilation",
-      "tr": "assimilation.",
+      "tr": "özümseme, benzeştirme, asimilasyon",
       "ar": "استيعاب / اندماج / تمثّل"
     },
     "ipa": "/assimiljatsie/",
     "notes": "Kaynak: 5.Ady-Rus_Qarden.json",
     "etymologyType": "loanword",
     "conceptNorm": "АССИМИЛЯЦИЯ",
-    "meaning": "assimilation.",
+    "meaning": "özümseme, benzeştirme, asimilasyon",
     "dialect": "KBD",
     "legacyIds": [
       "KAV-АССИМИЛЯЦИЕ"
@@ -1425397,7 +1425428,7 @@
     "pos": "noun",
     "senses": [
       {
-        "tr": "assimilation.",
+        "tr": "özümseme, benzeştirme, asimilasyon",
         "en": "assimilation",
         "ru": "ассимиляция",
         "ar": "استيعاب / اندماج / تمثّل",
@@ -1425406,7 +1425437,7 @@
         }
       }
     ],
-    "tr": "assimilation.",
+    "tr": "özümseme, benzeştirme, asimilasyon",
     "en": "assimilation",
     "ru": "ассимиляция",
     "ar": "استيعاب / اندماج / تمثّل",
@@ -1425630,14 +1425661,14 @@
     "translations": {
       "ru": "аэроклуб",
       "en": "flying club",
-      "tr": "flying club.",
+      "tr": "havacılık kulübü, aeroklub",
       "ar": "نادي طيران"
     },
     "ipa": "/aɐroklwb/",
     "notes": "Kaynak: 5.Ady-Rus_Qarden.json",
     "etymologyType": "loanword",
     "conceptNorm": "АЭРОКЛУБ",
-    "meaning": "flying club.",
+    "meaning": "havacılık kulübü, aeroklub",
     "dialect": "KBD",
     "legacyIds": [
       "KAV-АЭРОКЛУБ"
@@ -1425652,7 +1425683,7 @@
     "pos": "noun",
     "senses": [
       {
-        "tr": "flying club.",
+        "tr": "havacılık kulübü, aeroklub",
         "en": "flying club",
         "ru": "аэроклуб",
         "ar": "نادي طيران",
@@ -1425661,7 +1425692,7 @@
         }
       }
     ],
-    "tr": "flying club.",
+    "tr": "havacılık kulübü, aeroklub",
     "en": "flying club",
     "ru": "аэроклуб",
     "ar": "نادي طيران",
@@ -1425680,14 +1425711,14 @@
     "translations": {
       "ru": "аэронавигация",
       "en": "aeronavigation, air navigation",
-      "tr": "aeronavigation, air navigation.",
+      "tr": "hava seyrüseferi, aeronavigasyon",
       "ar": "ملاحة جوية"
     },
     "ipa": "/aɐronavigatsie/",
     "notes": "Kaynak: 5.Ady-Rus_Qarden.json",
     "etymologyType": "loanword",
     "conceptNorm": "АЭРОНАВИГАЦИЯ",
-    "meaning": "aeronavigation, air navigation.",
+    "meaning": "hava seyrüseferi, aeronavigasyon",
     "dialect": "KBD",
     "legacyIds": [
       "KAV-АЭРОНАВИГАЦИЕ"
@@ -1425702,7 +1425733,7 @@
     "pos": "noun",
     "senses": [
       {
-        "tr": "aeronavigation, air navigation.",
+        "tr": "hava seyrüseferi, aeronavigasyon",
         "en": "aeronavigation, air navigation",
         "ru": "аэронавигация",
         "ar": "ملاحة جوية",
@@ -1425711,7 +1425742,7 @@
         }
       }
     ],
-    "tr": "aeronavigation, air navigation.",
+    "tr": "hava seyrüseferi, aeronavigasyon",
     "en": "aeronavigation, air navigation",
     "ru": "аэронавигация",
     "ar": "ملاحة جوية",
@@ -1429724,7 +1429755,7 @@
     "translations": {
       "ru": "внимательность",
       "en": "considerateness, consideration, thoughtfullness, kindness; attentiveness",
-      "tr": "considerateness, consideration, thoughtfullness, kindness; attentiveness.",
+      "tr": "dikkatlilik, özen, incelik, hatırnazlık",
       "ar": "انتباه / مراعاة / لباقة"
     },
     "ipa": "/gʷɬǝtaʁɐ/",
@@ -1429736,7 +1429767,7 @@
     "wordFamilyId": "WF-GU",
     "etymologyType": "native",
     "conceptNorm": "ACTION_VERB",
-    "meaning": "considerateness, consideration, thoughtfullness, kindness; attentiveness.",
+    "meaning": "dikkatlilik, özen, incelik, hatırnazlık",
     "dialect": "KBD",
     "dialectNote": "Kbd kaynakli",
     "frequency": 2,
@@ -1429754,7 +1429785,7 @@
     "pos": "noun",
     "senses": [
       {
-        "tr": "considerateness, consideration, thoughtfullness, kindness; attentiveness.",
+        "tr": "dikkatlilik, özen, incelik, hatırnazlık",
         "en": "considerateness, consideration, thoughtfullness, kindness; attentiveness",
         "ru": "внимательность",
         "ar": "انتباه / مراعاة / لباقة",
@@ -1429763,7 +1429794,7 @@
         }
       }
     ],
-    "tr": "considerateness, consideration, thoughtfullness, kindness; attentiveness.",
+    "tr": "dikkatlilik, özen, incelik, hatırnazlık",
     "en": "considerateness, consideration, thoughtfullness, kindness; attentiveness",
     "ru": "внимательность",
     "ar": "انتباه / مراعاة / لباقة"
@@ -1437326,7 +1437357,7 @@
     "translations": {
       "ru": "отёл",
       "en": "calving in cows",
-      "tr": "calving",
+      "tr": "ineğin buzağılaması, yavrulama",
       "ar": "ولادة البقرة"
     },
     "ipa": "/ʒɐmǝɬxwɐ/",
@@ -1437336,7 +1437367,7 @@
     "notes": "Kaynak: 5.Ady-Rus_Qarden.json",
     "etymologyType": "native",
     "conceptNorm": "ОТЁЛ",
-    "meaning": "calving",
+    "meaning": "ineğin buzağılaması, yavrulama",
     "wordFamilyId": "WF-ZHAM",
     "rootId": "R-ZHAM",
     "dialect": "KBD",
@@ -1437355,14 +1437386,15 @@
         "ar": "ولادة البقرة",
         "translations": {
           "ar": "ولادة البقرة"
-        }
+        },
+        "tr": "ineğin buzağılaması, yavrulama"
       }
     ],
     "sources": [
       "36_lsd"
     ],
     "pos": "noun",
-    "tr": "calving",
+    "tr": "ineğin buzağılaması, yavrulama",
     "en": "calving in cows",
     "ru": "отёл",
     "ar": "ولادة البقرة"
@@ -1452770,14 +1452802,14 @@
     "translations": {
       "ru": "медленнорастущий",
       "en": "slow-growing",
-      "tr": "slow-growing.",
+      "tr": "yavaş büyüyen, geç yetişen (bitki vb.)",
       "ar": "بطيء النمو"
     },
     "ipa": "/qɐkʼǝʁʷej/",
     "notes": "Kaynak: 5.Ady-Rus_Qarden.json",
     "etymologyType": "native",
     "conceptNorm": "QUALITY_ADJ",
-    "meaning": "slow-growing.",
+    "meaning": "yavaş büyüyen, geç yetişen (bitki vb.)",
     "dialect": "KBD",
     "legacyIds": [
       "KAV-КЪЭКӀЫГЪУЕЙ"
@@ -1452792,7 +1452824,7 @@
     "pos": "noun",
     "senses": [
       {
-        "tr": "slow-growing.",
+        "tr": "yavaş büyüyen, geç yetişen (bitki vb.)",
         "en": "slow-growing",
         "ru": "медленнорастущий",
         "ar": "بطيء النمو",
@@ -1452805,7 +1452837,7 @@
     "rootIds": [
       "R-KYGH"
     ],
-    "tr": "slow-growing.",
+    "tr": "yavaş büyüyen, geç yetişen (bitki vb.)",
     "en": "slow-growing",
     "ru": "медленнорастущий",
     "ar": "بطيء النمو"
@@ -1456835,14 +1456867,14 @@
     "translations": {
       "ru": "моторизация",
       "en": "motorization",
-      "tr": "motorization.",
+      "tr": "motorizasyon, motorlu araçlarla donatma",
       "ar": "تزويد بالمحركات / مكننة"
     },
     "ipa": "/motorizatsie/",
     "notes": "Kaynak: 5.Ady-Rus_Qarden.json",
     "etymologyType": "loanword",
     "conceptNorm": "МОТОРИЗАЦИЯ",
-    "meaning": "motorization.",
+    "meaning": "motorizasyon, motorlu araçlarla donatma",
     "dialect": "KBD",
     "legacyIds": [
       "KAV-МОТОРИЗАЦИЕ"
@@ -1456857,7 +1456889,7 @@
     "pos": "noun",
     "senses": [
       {
-        "tr": "motorization.",
+        "tr": "motorizasyon, motorlu araçlarla donatma",
         "en": "motorization",
         "ru": "моторизация",
         "ar": "تزويد بالمحركات / مكننة",
@@ -1456866,7 +1456898,7 @@
         }
       }
     ],
-    "tr": "motorization.",
+    "tr": "motorizasyon, motorlu araçlarla donatma",
     "en": "motorization",
     "ru": "моторизация",
     "ar": "تزويد بالمحركات / مكننة",
@@ -1457607,7 +1457639,7 @@
     "translations": {
       "ru": "неглупый",
       "en": "sensible, having common sense",
-      "tr": "sensible, having common sense.",
+      "tr": "akıllı, aklı başında, sağduyulu",
       "ar": "عاقل / غير أحمق"
     },
     "ipa": "/mǝdelɐ/",
@@ -1457617,7 +1457649,7 @@
     "notes": "Kaynak: 5.Ady-Rus_Qarden.json",
     "etymologyType": "native",
     "conceptNorm": "QUALITY_ADJ",
-    "meaning": "sensible, having common sense.",
+    "meaning": "akıllı, aklı başında, sağduyulu",
     "wordFamilyId": "WF-FE",
     "rootId": "R-FE",
     "dialect": "KBD",
@@ -1457636,7 +1457668,7 @@
     ],
     "senses": [
       {
-        "tr": "sensible, having common sense.",
+        "tr": "akıllı, aklı başında, sağduyulu",
         "en": "sensible, having common sense",
         "ru": "неглупый",
         "ar": "عاقل / غير أحمق",
@@ -1457645,7 +1457677,7 @@
         }
       }
     ],
-    "tr": "sensible, having common sense.",
+    "tr": "akıllı, aklı başında, sağduyulu",
     "en": "sensible, having common sense",
     "ru": "неглупый",
     "ar": "عاقل / غير أحمق"
@@ -1457803,14 +1457835,14 @@
     "translations": {
       "ru": "нечистоплотность",
       "en": "untidiness, slovenliness",
-      "tr": "untidiness, slovenliness.",
+      "tr": "pislik, temizliğe dikkat etmeme, pasaklılık",
       "ar": "قذارة / إهمال النظافة"
     },
     "ipa": "/mǝqabzɐɬabzaʁɐ/",
     "notes": "Kaynak: 5.Ady-Rus_Qarden.json",
     "etymologyType": "native",
     "conceptNorm": "ACTION_VERB",
-    "meaning": "untidiness, slovenliness.",
+    "meaning": "pislik, temizliğe dikkat etmeme, pasaklılık",
     "dialect": "KBD",
     "legacyIds": [
       "KAV-МЫКЪАБЗЭЛЪАБЗАГ"
@@ -1457825,7 +1457857,7 @@
     "pos": "noun",
     "senses": [
       {
-        "tr": "untidiness, slovenliness.",
+        "tr": "pislik, temizliğe dikkat etmeme, pasaklılık",
         "en": "untidiness, slovenliness",
         "ru": "нечистоплотность",
         "ar": "قذارة / إهمال النظافة",
@@ -1457834,7 +1457866,7 @@
         }
       }
     ],
-    "tr": "untidiness, slovenliness.",
+    "tr": "pislik, temizliğe dikkat etmeme, pasaklılık",
     "en": "untidiness, slovenliness",
     "ru": "нечистоплотность",
     "ar": "قذارة / إهمال النظافة",
@@ -1459246,7 +1459278,7 @@
     "translations": {
       "ru": "сеноуборка",
       "en": "haymaking, hay harvesting",
-      "tr": "haymaking, hay harvesting.",
+      "tr": "ot biçme ve toplama, ot hasadı",
       "ar": "حصد التبن / جمع العلف"
     },
     "ipa": "/mɐqʷʔɐnaɕtɐ/",
@@ -1459257,7 +1459289,7 @@
     "etymologyType": "native",
     "wordFamilyId": "WF-MYL",
     "conceptNorm": "СЕНОУБОРКА",
-    "meaning": "haymaking, hay harvesting.",
+    "meaning": "ot biçme ve toplama, ot hasadı",
     "rootId": "R-MYL_2",
     "dialect": "KBD",
     "legacyIds": [
@@ -1459272,7 +1459304,7 @@
     "pos": "noun",
     "senses": [
       {
-        "tr": "haymaking, hay harvesting.",
+        "tr": "ot biçme ve toplama, ot hasadı",
         "en": "haymaking, hay harvesting",
         "ru": "сеноуборка",
         "ar": "حصد التبن / جمع العلف",
@@ -1459281,7 +1459313,7 @@
         }
       }
     ],
-    "tr": "haymaking, hay harvesting.",
+    "tr": "ot biçme ve toplama, ot hasadı",
     "en": "haymaking, hay harvesting",
     "ru": "сеноуборка",
     "ar": "حصد التبن / جمع العلف"
@@ -1459485,7 +1459517,7 @@
     "translations": {
       "ru": "сенокоса",
       "en": "lacking meadows/hayfields",
-      "tr": "lacking meadows/hayfields.",
+      "tr": "otlağı ve çayırı olmayan",
       "ar": "خلوّ من المراعي وحقول التبن"
     },
     "ipa": "/mɐqʷpʼɐnʃɐ/",
@@ -1459496,7 +1459528,7 @@
     "etymologyType": "native",
     "wordFamilyId": "WF-MYL",
     "conceptNorm": "СЕНОКОСА",
-    "meaning": "lacking meadows/hayfields.",
+    "meaning": "otlağı ve çayırı olmayan",
     "rootId": "R-MYL_2",
     "dialect": "KBD",
     "legacyIds": [
@@ -1459511,7 +1459543,7 @@
     "pos": "adj",
     "senses": [
       {
-        "tr": "lacking meadows/hayfields.",
+        "tr": "otlağı ve çayırı olmayan",
         "en": "lacking meadows/hayfields",
         "ru": "сенокоса",
         "ar": "خلوّ من المراعي وحقول التبن",
@@ -1459523,7 +1459555,7 @@
     "posConflict": "fallback-noun",
     "posConflictRule": "fallback-noun",
     "posConflictConfidence": "high",
-    "tr": "lacking meadows/hayfields.",
+    "tr": "otlağı ve çayırı olmayan",
     "en": "lacking meadows/hayfields",
     "ru": "сенокоса",
     "ar": "خلوّ من المراعي وحقول التبن"
@@ -1463187,7 +1463219,7 @@
     "translations": {
       "ru": "партбилет",
       "en": "Party-membership card",
-      "tr": "Party-membership card.",
+      "tr": "parti kimlik kartı, üyelik cüzdanı",
       "ar": "بطاقة عضوية الحزب"
     },
     "ipa": "/partbilet/",
@@ -1463201,7 +1463233,7 @@
     "examples": [
       "Партым пу нэлат езыхыжа Саусэлимэт  митинг гуэрым и партбилетыр щызэфӀитхъыжат."
     ],
-    "meaning": "Party-membership card.",
+    "meaning": "parti kimlik kartı, üyelik cüzdanı",
     "wordFamilyId": "WF-PART",
     "rootId": "R-PART",
     "dialect": "KBD",
@@ -1463217,7 +1463249,7 @@
     "pos": "noun",
     "senses": [
       {
-        "tr": "Party-membership card.",
+        "tr": "parti kimlik kartı, üyelik cüzdanı",
         "en": "Party-membership card",
         "ru": "партбилет",
         "ar": "بطاقة عضوية الحزب",
@@ -1463226,7 +1463258,7 @@
         }
       }
     ],
-    "tr": "Party-membership card.",
+    "tr": "parti kimlik kartı, üyelik cüzdanı",
     "en": "Party-membership card",
     "ru": "партбилет",
     "ar": "بطاقة عضوية الحزب"
@@ -1463604,14 +1463636,14 @@
     "translations": {
       "ru": "патронташ",
       "en": "mil. bandolier, ammunition belt",
-      "tr": "mil. bandolier, ammunition belt.",
+      "tr": "fişeklik, palaska, cephanelik kemeri",
       "ar": "حزام ذخيرة / جعبة رصاص"
     },
     "ipa": "/patrontaɕ/",
     "notes": "Kaynak: 5.Ady-Rus_Qarden.json",
     "etymologyType": "loanword",
     "conceptNorm": "ПАТРОНТАШ",
-    "meaning": "mil. bandolier, ammunition belt.",
+    "meaning": "fişeklik, palaska, cephanelik kemeri",
     "dialect": "KBD",
     "legacyIds": [
       "KAV-ПАТРОНТАЩ"
@@ -1463626,7 +1463658,7 @@
     "pos": "noun",
     "senses": [
       {
-        "tr": "mil. bandolier, ammunition belt.",
+        "tr": "fişeklik, palaska, cephanelik kemeri",
         "en": "mil. bandolier, ammunition belt",
         "ru": "патронташ",
         "ar": "حزام ذخيرة / جعبة رصاص",
@@ -1463638,7 +1463670,7 @@
     "posConflict": "no-verb-signal",
     "posConflictRule": "no-verb-signal",
     "posConflictConfidence": "medium",
-    "tr": "mil. bandolier, ammunition belt.",
+    "tr": "fişeklik, palaska, cephanelik kemeri",
     "en": "mil. bandolier, ammunition belt",
     "ru": "патронташ",
     "ar": "حزام ذخيرة / جعبة رصاص",
@@ -1463655,7 +1463687,7 @@
     "translations": {
       "ru": "рыжие усы",
       "en": "red usy|s red mustache",
-      "tr": "1. red moustache; 2. having a red moustache, red-moustached.",
+      "tr": "kızıl bıyık; kızıl bıyıklı",
       "ar": "شارب أصهب / ذو شارب أحمر"
     },
     "ipa": "/paɕʼaʁʷɐ/",
@@ -1463666,7 +1463698,7 @@
     "notes": "Kaynak: 5.Ady-Rus_Qarden.json",
     "etymologyType": "native",
     "conceptNorm": "РЫЖИЕ УСЫ",
-    "meaning": "1. red moustache; 2. having a red moustache, red-moustached.",
+    "meaning": "kızıl bıyık; kızıl bıyıklı",
     "wordFamilyId": "WF-P",
     "rootId": "R-P",
     "root": "п",
@@ -1463689,7 +1463721,8 @@
         "ar": "شارب أصهب / ذو شارب أحمر",
         "translations": {
           "ar": "شارب أصهب / ذو شارب أحمر"
-        }
+        },
+        "tr": "kızıl bıyık; kızıl bıyıklı"
       }
     ],
     "sources": [
@@ -1463698,7 +1463731,7 @@
     "examples": [
       "Пщы гуащэ Елизаветэ Исаверьевнэ генерал пащӀагъуэ хьэщӀэр Ӏэнэм пэрешэ."
     ],
-    "tr": "1. red moustache; 2. having a red moustache, red-moustached.",
+    "tr": "kızıl bıyık; kızıl bıyıklı",
     "en": "red usy|s red mustache",
     "ru": "рыжие усы",
     "ar": "شارب أصهب / ذو شارب أحمر"
@@ -1463757,14 +1463790,14 @@
     "translations": {
       "ru": "безусый",
       "en": "wearing no moustache",
-      "tr": "wearing no moustache.",
+      "tr": "bıyıksız, köse",
       "ar": "أمرد / بلا شارب"
     },
     "ipa": "/paɕʼɐnʃɐ/",
     "notes": "Kaynak: 5.Ady-Rus_Qarden.json",
     "etymologyType": "native",
     "conceptNorm": "QUALITY_ADJ",
-    "meaning": "wearing no moustache.",
+    "meaning": "bıyıksız, köse",
     "dialect": "KBD",
     "legacyIds": [
       "KAV-ПАЩӀЭНШЭ"
@@ -1463779,7 +1463812,7 @@
     "pos": "adj",
     "senses": [
       {
-        "tr": "wearing no moustache.",
+        "tr": "bıyıksız, köse",
         "en": "wearing no moustache",
         "ru": "безусый",
         "ar": "أمرد / بلا شارب",
@@ -1463795,7 +1463828,7 @@
     "rootIds": [
       "R-PASHCHE"
     ],
-    "tr": "wearing no moustache.",
+    "tr": "bıyıksız, köse",
     "en": "wearing no moustache",
     "ru": "безусый",
     "ar": "أمرد / بلا شارب"
@@ -1464583,14 +1464616,14 @@
     "translations": {
       "ru": "сидящий развалившись",
       "en": "sprawling, lounging",
-      "tr": "sprawling, lounging.",
+      "tr": "yayılıp oturan, tembelce uzanmış",
       "ar": "مسترخٍ / جالس بتراخٍ"
     },
     "ipa": "/pɬʼapɬʼɐ/",
     "notes": "Kaynak: 5.Ady-Rus_Qarden.json",
     "etymologyType": "native",
     "conceptNorm": "СИДЯЩИЙ РАЗВАЛИВШИСЬ",
-    "meaning": "sprawling, lounging.",
+    "meaning": "yayılıp oturan, tembelce uzanmış",
     "dialect": "KBD",
     "legacyIds": [
       "KAV-ПЛӀАПЛӀЭ"
@@ -1464605,7 +1464638,7 @@
     "pos": "noun",
     "senses": [
       {
-        "tr": "sprawling, lounging.",
+        "tr": "yayılıp oturan, tembelce uzanmış",
         "en": "sprawling, lounging",
         "ru": "сидящий развалившись",
         "ar": "مسترخٍ / جالس بتراخٍ",
@@ -1464614,7 +1464647,7 @@
         }
       }
     ],
-    "tr": "sprawling, lounging.",
+    "tr": "yayılıp oturan, tembelce uzanmış",
     "en": "sprawling, lounging",
     "ru": "сидящий развалившись",
     "ar": "مسترخٍ / جالس بتراخٍ",
@@ -1464885,14 +1464918,14 @@
     "translations": {
       "ru": "подстанция",
       "en": "substation",
-      "tr": "substation.",
+      "tr": "trafo merkezi, elektrik alt istasyonu",
       "ar": "محطة فرعية (كهرباء أو اتصالات)"
     },
     "ipa": "/podstantsie/",
     "notes": "Kaynak: 5.Ady-Rus_Qarden.json",
     "etymologyType": "loan_compound",
     "conceptNorm": "ПОДСТАНЦИЯ",
-    "meaning": "substation.",
+    "meaning": "trafo merkezi, elektrik alt istasyonu",
     "dialect": "KBD",
     "legacyIds": [
       "KAV-ПОДСТАНЦИЕ"
@@ -1464907,7 +1464940,7 @@
     "pos": "noun",
     "senses": [
       {
-        "tr": "substation.",
+        "tr": "trafo merkezi, elektrik alt istasyonu",
         "en": "substation",
         "ru": "подстанция",
         "ar": "محطة فرعية (كهرباء أو اتصالات)",
@@ -1464916,7 +1464949,7 @@
         }
       }
     ],
-    "tr": "substation.",
+    "tr": "trafo merkezi, elektrik alt istasyonu",
     "en": "substation",
     "ru": "подстанция",
     "ar": "محطة فرعية (كهرباء أو اتصالات)",
@@ -1465087,14 +1465120,14 @@
     "translations": {
       "ru": "полиграфия",
       "en": "polygraphy, printing trades",
-      "tr": "polygraphy, printing trades.",
+      "tr": "matbaacılık, basım sanayii (poligrafi)",
       "ar": "طباعة / فنون الطباعة"
     },
     "ipa": "/poligrafie/",
     "notes": "Kaynak: 5.Ady-Rus_Qarden.json",
     "etymologyType": "loan_compound",
     "conceptNorm": "ПОЛИГРАФИЯ",
-    "meaning": "polygraphy, printing trades.",
+    "meaning": "matbaacılık, basım sanayii (poligrafi)",
     "dialect": "KBD",
     "legacyIds": [
       "KAV-ПОЛИГРАФИЕ"
@@ -1465109,7 +1465142,7 @@
     "pos": "noun",
     "senses": [
       {
-        "tr": "polygraphy, printing trades.",
+        "tr": "matbaacılık, basım sanayii (poligrafi)",
         "en": "polygraphy, printing trades",
         "ru": "полиграфия",
         "ar": "طباعة / فنون الطباعة",
@@ -1465118,7 +1465151,7 @@
         }
       }
     ],
-    "tr": "polygraphy, printing trades.",
+    "tr": "matbaacılık, basım sanayii (poligrafi)",
     "en": "polygraphy, printing trades",
     "ru": "полиграфия",
     "ar": "طباعة / فنون الطباعة",
@@ -1465191,14 +1465224,14 @@
     "translations": {
       "ru": "политотдел",
       "en": "political department/section/division",
-      "tr": "political department/section/division.",
+      "tr": "siyasi şube, siyaset dairesi",
       "ar": "قسم سياسي"
     },
     "ipa": "/politotdel/",
     "notes": "Kaynak: 5.Ady-Rus_Qarden.json",
     "etymologyType": "loan_compound",
     "conceptNorm": "ПОЛИТОТДЕЛ",
-    "meaning": "political department/section/division.",
+    "meaning": "siyasi şube, siyaset dairesi",
     "dialect": "KBD",
     "legacyIds": [
       "KAV-ПОЛИТОТДЕЛ"
@@ -1465213,7 +1465246,7 @@
     "pos": "noun",
     "senses": [
       {
-        "tr": "political department/section/division.",
+        "tr": "siyasi şube, siyaset dairesi",
         "en": "political department/section/division",
         "ru": "политотдел",
         "ar": "قسم سياسي",
@@ -1465222,7 +1465255,7 @@
         }
       }
     ],
-    "tr": "political department/section/division.",
+    "tr": "siyasi şube, siyaset dairesi",
     "en": "political department/section/division",
     "ru": "политотдел",
     "ar": "قسم سياسي",
@@ -1465541,14 +1465574,14 @@
     "translations": {
       "ru": "полпредство",
       "en": "plenipotentiary representation, embassy",
-      "tr": "plenipotentiary representation, embassy.",
+      "tr": "yetkili temsilcilik, büyükelçilik heyeti",
       "ar": "سفارة / بعثة دبلوماسية مفوّضة"
     },
     "ipa": "/polpredstvɐ/",
     "notes": "Kaynak: 5.Ady-Rus_Qarden.json",
     "etymologyType": "loan_compound",
     "conceptNorm": "ПОЛПРЕДСТВО",
-    "meaning": "plenipotentiary representation, embassy.",
+    "meaning": "yetkili temsilcilik, büyükelçilik heyeti",
     "dialect": "KBD",
     "legacyIds": [
       "KAV-ПОЛПРЕДСТВЭ"
@@ -1465563,7 +1465596,7 @@
     "pos": "noun",
     "senses": [
       {
-        "tr": "plenipotentiary representation, embassy.",
+        "tr": "yetkili temsilcilik, büyükelçilik heyeti",
         "en": "plenipotentiary representation, embassy",
         "ru": "полпредство",
         "ar": "سفارة / بعثة دبلوماسية مفوّضة",
@@ -1465572,7 +1465605,7 @@
         }
       }
     ],
-    "tr": "plenipotentiary representation, embassy.",
+    "tr": "yetkili temsilcilik, büyükelçilik heyeti",
     "en": "plenipotentiary representation, embassy",
     "ru": "полпредство",
     "ar": "سفارة / بعثة دبلوماسية مفوّضة",
@@ -1465894,14 +1465927,14 @@
     "translations": {
       "ru": "походный",
       "en": "1. march; marching; route; 2. field; camp",
-      "tr": "1. march; marching; route; 2. field; camp.",
+      "tr": "sefer, yürüyüş; arazi, sahra",
       "ar": "ميداني / خاص بالمسير أو الرحلات"
     },
     "ipa": "/poxodnɐ/",
     "notes": "Kaynak: 5.Ady-Rus_Qarden.json",
     "etymologyType": "loanword",
     "conceptNorm": "QUALITY_ADJ",
-    "meaning": "1. march; marching; route; 2. field; camp.",
+    "meaning": "sefer, yürüyüş; arazi, sahra",
     "dialect": "KBD",
     "legacyIds": [
       "KAV-ПОХОДНЭ"
@@ -1465916,7 +1465949,7 @@
     "pos": "noun",
     "senses": [
       {
-        "tr": "1. march; marching; route; 2. field; camp.",
+        "tr": "sefer, yürüyüş; arazi, sahra",
         "en": "1. march; marching; route; 2. field; camp",
         "ru": "походный",
         "ar": "ميداني / خاص بالمسير أو الرحلات",
@@ -1465925,7 +1465958,7 @@
         }
       }
     ],
-    "tr": "1. march; marching; route; 2. field; camp.",
+    "tr": "sefer, yürüyüş; arazi, sahra",
     "en": "1. march; marching; route; 2. field; camp",
     "ru": "походный",
     "ar": "ميداني / خاص بالمسير أو الرحلات",
@@ -1466095,14 +1466128,14 @@
     "translations": {
       "ru": "препарат",
       "en": "preparation",
-      "tr": "preparation.",
+      "tr": "tıbbi veya kimyasal müstahzar, ilaç",
       "ar": "مستحضَر / دواء / عيّنة"
     },
     "ipa": "/preparat/",
     "notes": "Kaynak: 5.Ady-Rus_Qarden.json",
     "etymologyType": "loanword",
     "conceptNorm": "ПРЕПАРАТ",
-    "meaning": "preparation.",
+    "meaning": "tıbbi veya kimyasal müstahzar, ilaç",
     "dialect": "KBD",
     "legacyIds": [
       "KAV-ПРЕПАРАТ"
@@ -1466120,7 +1466153,7 @@
     ],
     "senses": [
       {
-        "tr": "preparation.",
+        "tr": "tıbbi veya kimyasal müstahzar, ilaç",
         "en": "preparation",
         "ru": "препарат",
         "ar": "مستحضَر / دواء / عيّنة",
@@ -1466132,7 +1466165,7 @@
     "posConflict": "no-verb-signal",
     "posConflictRule": "no-verb-signal",
     "posConflictConfidence": "medium",
-    "tr": "preparation.",
+    "tr": "tıbbi veya kimyasal müstahzar, ilaç",
     "en": "preparation",
     "ru": "препарат",
     "ar": "مستحضَر / دواء / عيّنة",
@@ -1467138,7 +1467171,7 @@
     "translations": {
       "ru": "водоочистительный",
       "en": "water-purifying, water-purification",
-      "tr": "water-purifying, water-purification.",
+      "tr": "su arıtıcı, su temizleyen",
       "ar": "منقٍّ للمياه / خاص بتصفية المياه"
     },
     "ipa": "/psǝʁɐqabzɐ/",
@@ -1467150,7 +1467183,7 @@
     "wordFamilyId": "WF-PSY",
     "etymologyType": "native",
     "conceptNorm": "QUALITY_ADJ",
-    "meaning": "water-purifying, water-purification.",
+    "meaning": "su arıtıcı, su temizleyen",
     "rootId": "R-PSY",
     "dialect": "KBD",
     "legacyIds": [
@@ -1467165,7 +1467198,7 @@
     "pos": "adj",
     "senses": [
       {
-        "tr": "water-purifying, water-purification.",
+        "tr": "su arıtıcı, su temizleyen",
         "en": "water-purifying, water-purification",
         "ru": "водоочистительный",
         "ar": "منقٍّ للمياه / خاص بتصفية المياه",
@@ -1467177,7 +1467210,7 @@
     "posConflict": "fallback-noun",
     "posConflictRule": "fallback-noun",
     "posConflictConfidence": "high",
-    "tr": "water-purifying, water-purification.",
+    "tr": "su arıtıcı, su temizleyen",
     "en": "water-purifying, water-purification",
     "ru": "водоочистительный",
     "ar": "منقٍّ للمياه / خاص بتصفية المياه"
@@ -1467387,8 +1467420,8 @@
     "partOfSpeech": "noun",
     "translations": {
       "ru": "легковой автомобиль",
-      "en": "1. carrying/conveying light things; 2. (motor) car; aut bile",
-      "tr": "1. carrying/conveying light things; 2. (motor) car; aut bile.",
+      "en": "passenger car; conveying light things",
+      "tr": "hafif yük taşıyan; binek otomobili",
       "ar": "سيارة ركاب خفيفة"
     },
     "ipa": "/psǝnɕʼɐzeʃɐ/",
@@ -1467400,7 +1467433,7 @@
     "wordFamilyId": "WF-PSY",
     "etymologyType": "native",
     "conceptNorm": "ЛЕГКОВОЙ АВТОМОБИЛЬ",
-    "meaning": "1. carrying/conveying light things; 2. (motor) car; aut bile.",
+    "meaning": "hafif yük taşıyan; binek otomobili",
     "rootId": "R-PSY",
     "dialect": "KBD",
     "legacyIds": [
@@ -1467415,8 +1467448,8 @@
     "pos": "noun",
     "senses": [
       {
-        "tr": "1. carrying/conveying light things; 2. (motor) car; aut bile.",
-        "en": "1. carrying/conveying light things; 2. (motor) car; aut bile",
+        "tr": "hafif yük taşıyan; binek otomobili",
+        "en": "passenger car; conveying light things",
         "ru": "легковой автомобиль",
         "ar": "سيارة ركاب خفيفة",
         "translations": {
@@ -1467424,8 +1467457,8 @@
         }
       }
     ],
-    "tr": "1. carrying/conveying light things; 2. (motor) car; aut bile.",
-    "en": "1. carrying/conveying light things; 2. (motor) car; aut bile",
+    "tr": "hafif yük taşıyan; binek otomobili",
+    "en": "passenger car; conveying light things",
     "ru": "легковой автомобиль",
     "ar": "سيارة ركاب خفيفة"
   },
@@ -1467634,7 +1467667,7 @@
     "translations": {
       "ru": "скорострельный",
       "en": "rapid-firing, quick-firing",
-      "tr": "rapid-firing, quick-firing.",
+      "tr": "seri atışlı, hızlı ateş eden (silah)",
       "ar": "سريع الطلقات (سلاح)"
     },
     "ipa": "/psǝnɕʼɐrǝwɐ/",
@@ -1467646,7 +1467679,7 @@
     "wordFamilyId": "WF-PSY",
     "etymologyType": "native",
     "conceptNorm": "QUALITY_ADJ",
-    "meaning": "rapid-firing, quick-firing.",
+    "meaning": "seri atışlı, hızlı ateş eden (silah)",
     "rootId": "R-PSY",
     "dialect": "KBD",
     "legacyIds": [
@@ -1467661,7 +1467694,7 @@
     "pos": "adv",
     "senses": [
       {
-        "tr": "rapid-firing, quick-firing.",
+        "tr": "seri atışlı, hızlı ateş eden (silah)",
         "en": "rapid-firing, quick-firing",
         "ru": "скорострельный",
         "ar": "سريع الطلقات (سلاح)",
@@ -1467673,7 +1467706,7 @@
     "posConflict": "fallback-noun",
     "posConflictRule": "fallback-noun",
     "posConflictConfidence": "high",
-    "tr": "rapid-firing, quick-firing.",
+    "tr": "seri atışlı, hızlı ateş eden (silah)",
     "en": "rapid-firing, quick-firing",
     "ru": "скорострельный",
     "ar": "سريع الطلقات (سلاح)"
@@ -1467733,7 +1467766,7 @@
     "translations": {
       "ru": "ключевая вода",
       "en": "spring water",
-      "tr": "spring water.",
+      "tr": "kaynak suyu, pınar suyu",
       "ar": "ماء النبع / ماء الينبوع"
     },
     "ipa": "/psǝnɐʒ/",
@@ -1467745,7 +1467778,7 @@
     "wordFamilyId": "WF-PSY",
     "etymologyType": "native",
     "conceptNorm": "КЛЮЧЕВАЯ ВОДА",
-    "meaning": "spring water.",
+    "meaning": "kaynak suyu, pınar suyu",
     "rootId": "R-PSY",
     "dialect": "KBD",
     "legacyIds": [
@@ -1467760,7 +1467793,7 @@
     "pos": "noun",
     "senses": [
       {
-        "tr": "spring water.",
+        "tr": "kaynak suyu, pınar suyu",
         "en": "spring water",
         "ru": "ключевая вода",
         "ar": "ماء النبع / ماء الينبوع",
@@ -1467769,7 +1467802,7 @@
         }
       }
     ],
-    "tr": "spring water.",
+    "tr": "kaynak suyu, pınar suyu",
     "en": "spring water",
     "ru": "ключевая вода",
     "ar": "ماء النبع / ماء الينبوع"
@@ -1469416,7 +1469449,7 @@
     "translations": {
       "ru": "согнутая шея",
       "en": "1. bent neck; 2. as having a bent neck",
-      "tr": "1. bent neck; 2. as having a bent neck.",
+      "tr": "eğik boyunlu, boynu bükülmüş",
       "ar": "رقبة منحنية / ذو رقبة مقوّسة"
     },
     "ipa": "/pɕɐdǝqǝwxwɐ/",
@@ -1469427,7 +1469460,7 @@
     "etymologyType": "native",
     "wordFamilyId": "WF-PSHA",
     "conceptNorm": "СОГНУТАЯ ШЕЯ",
-    "meaning": "1. bent neck; 2. as having a bent neck.",
+    "meaning": "eğik boyunlu, boynu bükülmüş",
     "rootId": "R-PSHCHA",
     "dialect": "KBD",
     "legacyIds": [
@@ -1469442,7 +1469475,7 @@
     "pos": "noun",
     "senses": [
       {
-        "tr": "1. bent neck; 2. as having a bent neck.",
+        "tr": "eğik boyunlu, boynu bükülmüş",
         "en": "1. bent neck; 2. as having a bent neck",
         "ru": "согнутая шея",
         "ar": "رقبة منحنية / ذو رقبة مقوّسة",
@@ -1469451,7 +1469484,7 @@
         }
       }
     ],
-    "tr": "1. bent neck; 2. as having a bent neck.",
+    "tr": "eğik boyunlu, boynu bükülmüş",
     "en": "1. bent neck; 2. as having a bent neck",
     "ru": "согнутая шея",
     "ar": "رقبة منحنية / ذو رقبة مقوّسة"
@@ -1469463,14 +1469496,14 @@
     "translations": {
       "ru": "длинношеий",
       "en": "long-necked, having a long neck",
-      "tr": "long-necked, having a long neck.",
+      "tr": "uzun boyunlu",
       "ar": "طويل العنق / ذو رقبة طويلة"
     },
     "ipa": "/pɕɐkʼǝħ/",
     "notes": "Kaynak: 5.Ady-Rus_Qarden.json",
     "etymologyType": "native",
     "conceptNorm": "QUALITY_ADJ",
-    "meaning": "long-necked, having a long neck.",
+    "meaning": "uzun boyunlu",
     "dialect": "KBD",
     "legacyIds": [
       "KAV-ПЩЭКӀЫХЬ"
@@ -1469485,7 +1469518,7 @@
     "pos": "noun",
     "senses": [
       {
-        "tr": "long-necked, having a long neck.",
+        "tr": "uzun boyunlu",
         "en": "long-necked, having a long neck",
         "ru": "длинношеий",
         "ar": "طويل العنق / ذو رقبة طويلة",
@@ -1469494,7 +1469527,7 @@
         }
       }
     ],
-    "tr": "long-necked, having a long neck.",
+    "tr": "uzun boyunlu",
     "en": "long-necked, having a long neck",
     "ru": "длинношеий",
     "ar": "طويل العنق / ذو رقبة طويلة",
@@ -1469511,14 +1469544,14 @@
     "translations": {
       "ru": "кривая шея",
       "en": "1. crooked neck; 2. having a crooked neck",
-      "tr": "1. crooked neck; 2. having a crooked neck.",
+      "tr": "çarpık boyun, eğri boyunlu",
       "ar": "رقبة معوجّة / ذو رقبة ملتوية"
     },
     "ipa": "/pɕɐqʷanʃɐ/",
     "notes": "Kaynak: 5.Ady-Rus_Qarden.json",
     "etymologyType": "native",
     "conceptNorm": "КРИВАЯ ШЕЯ",
-    "meaning": "1. crooked neck; 2. having a crooked neck.",
+    "meaning": "çarpık boyun, eğri boyunlu",
     "dialect": "KBD",
     "legacyIds": [
       "KAV-ПЩЭКЪУАНШЭ"
@@ -1469533,7 +1469566,7 @@
     "pos": "adj",
     "senses": [
       {
-        "tr": "1. crooked neck; 2. having a crooked neck.",
+        "tr": "çarpık boyun, eğri boyunlu",
         "en": "1. crooked neck; 2. having a crooked neck",
         "ru": "кривая шея",
         "ar": "رقبة معوجّة / ذو رقبة ملتوية",
@@ -1469545,7 +1469578,7 @@
     "posConflict": "fallback-noun",
     "posConflictRule": "fallback-noun",
     "posConflictConfidence": "high",
-    "tr": "1. crooked neck; 2. having a crooked neck.",
+    "tr": "çarpık boyun, eğri boyunlu",
     "en": "1. crooked neck; 2. having a crooked neck",
     "ru": "кривая шея",
     "ar": "رقبة معوجّة / ذو رقبة ملتوية",
@@ -1469659,14 +1469692,14 @@
     "translations": {
       "ru": "тонкая шея",
       "en": "1. thin neck; 2. having a thin neck",
-      "tr": "1. thin neck; 2. having a thin neck.",
+      "tr": "ince boyun, ince boyunlu",
       "ar": "رقبة نحيلة / ذو عنق دقيق"
     },
     "ipa": "/pɕɐpsǝʁʷɐ/",
     "notes": "Kaynak: 5.Ady-Rus_Qarden.json",
     "etymologyType": "native",
     "conceptNorm": "ТОНКАЯ ШЕЯ",
-    "meaning": "1. thin neck; 2. having a thin neck.",
+    "meaning": "ince boyun, ince boyunlu",
     "dialect": "KBD",
     "legacyIds": [
       "KAV-ПЩЭПСЫГЪУЭ"
@@ -1469681,7 +1469714,7 @@
     "pos": "noun",
     "senses": [
       {
-        "tr": "1. thin neck; 2. having a thin neck.",
+        "tr": "ince boyun, ince boyunlu",
         "en": "1. thin neck; 2. having a thin neck",
         "ru": "тонкая шея",
         "ar": "رقبة نحيلة / ذو عنق دقيق",
@@ -1469690,7 +1469723,7 @@
         }
       }
     ],
-    "tr": "1. thin neck; 2. having a thin neck.",
+    "tr": "ince boyun, ince boyunlu",
     "en": "1. thin neck; 2. having a thin neck",
     "ru": "тонкая шея",
     "ar": "رقبة نحيلة / ذو عنق دقيق",
@@ -1481174,7 +1481207,7 @@
     "translations": {
       "ru": "бесквартирный",
       "en": "having no apartment/flat",
-      "tr": "having no flats/apartments",
+      "tr": "dairesiz, evi ve meskeni olmayan",
       "ar": "بلا سكن / لا يملك شقة"
     },
     "ipa": "/fɐtɐrǝnʃɐ/",
@@ -1481184,7 +1481217,7 @@
     "notes": "Kaynak: 5.Ady-Rus_Qarden.json",
     "etymologyType": "native",
     "conceptNorm": "QUALITY_ADJ",
-    "meaning": "having no flats/apartments",
+    "meaning": "dairesiz, evi ve meskeni olmayan",
     "dialect": "KBD",
     "legacyIds": [
       "KAV-ФЭТЭРЫНШЭ"
@@ -1481200,7 +1481233,7 @@
     "rootId": "R-FETER",
     "senses": [
       {
-        "tr": "having no flats/apartments",
+        "tr": "dairesiz, evi ve meskeni olmayan",
         "en": "having no apartment/flat",
         "ru": "бесквартирный",
         "ar": "بلا سكن / لا يملك شقة",
@@ -1481212,7 +1481245,7 @@
     "posConflict": "fallback-noun",
     "posConflictRule": "fallback-noun",
     "posConflictConfidence": "high",
-    "tr": "having no flats/apartments",
+    "tr": "dairesiz, evi ve meskeni olmayan",
     "en": "having no apartment/flat",
     "ru": "бесквартирный",
     "ar": "بلا سكن / لا يملك شقة"
@@ -1490065,8 +1490098,8 @@
     "partOfSpeech": "adj",
     "translations": {
       "ru": "раздетый разг",
-      "en": "clothed",
-      "tr": "having no clothes; naked, undressed",
+      "en": "unclothed, undressed, naked, having no clothes",
+      "tr": "giysisiz, çıplak, soyunmuş, üryan",
       "ar": "عارٍ / بلا ملابس"
     },
     "ipa": "/ɕǝʁǝnǝnʃɐ/",
@@ -1490076,7 +1490109,7 @@
     "notes": "Kaynak: 5.Ady-Rus_Qarden.json",
     "etymologyType": "native",
     "conceptNorm": "РАЗДЕТЫЙ РАЗГ",
-    "meaning": "having no clothes; naked, undressed",
+    "meaning": "giysisiz, çıplak, soyunmuş, üryan",
     "wordFamilyId": "WF-GH",
     "rootId": "R-GH",
     "root": "гъ",
@@ -1490094,12 +1490127,13 @@
     "pos": "adj",
     "senses": [
       {
-        "en": "having no clothes",
+        "en": "unclothed, undressed, naked, having no clothes",
         "ru": "не имеющий одежды",
         "ar": "عارٍ / بلا ملابس",
         "translations": {
           "ar": "عارٍ / بلا ملابس"
-        }
+        },
+        "tr": "giysisiz, çıplak, soyunmuş, üryan"
       }
     ],
     "sources": [
@@ -1490112,8 +1490146,8 @@
     "posConflict": "fallback-noun",
     "posConflictRule": "fallback-noun",
     "posConflictConfidence": "high",
-    "tr": "having no clothes; naked, undressed",
-    "en": "clothed",
+    "tr": "giysisiz, çıplak, soyunmuş, üryan",
+    "en": "unclothed, undressed, naked, having no clothes",
     "ru": "раздетый разг",
     "ar": "عارٍ / بلا ملابس"
   },
@@ -1616385,7 +1616419,7 @@
     "partOfSpeech": "noun",
     "isLemma": true,
     "translations": {
-      "tr": "moving",
+      "tr": "hareketlenme, devinim, kitle hareketi",
       "ru": "движение (напр. революционное)",
       "en": "movement (for example, revolutionary)",
       "ar": "حركة / حركة متحركة / حركة ثورية"
@@ -1616405,13 +1616439,14 @@
         "ar": "حركة / حركة متحركة / حركة ثورية",
         "translations": {
           "ar": "حركة / حركة متحركة / حركة ثورية"
-        }
+        },
+        "tr": "hareketlenme, devinim, kitle hareketi"
       }
     ],
     "sources": [
       "Wiktionary (2023)"
     ],
-    "meaning": "moving",
+    "meaning": "hareketlenme, devinim, kitle hareketi",
     "rootIds": [
       "R-KHYEY"
     ],
@@ -1616419,7 +1616454,7 @@
     "root": "хъей",
     "rootForm": "хъей",
     "wordFamilyId": "WF-KHYEY",
-    "tr": "moving",
+    "tr": "hareketlenme, devinim, kitle hareketi",
     "en": "movement (for example, revolutionary)",
     "ru": "движение (напр. революционное)",
     "ar": "حركة / حركة متحركة / حركة ثورية"
