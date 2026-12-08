@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T02:17:21.175Z",
+  "generatedAt": "2026-12-08T02:22:19.819Z",
   "trCyrillic": 0,
   "trArabic": 0,
   "enCyrillic": 0,
@@ -7,7 +7,7 @@
   "ruLatinWords": 0,
   "trEnglishFull": 0,
   "trEnglishMixed": 0,
-  "trEqualsEn": 81,
+  "trEqualsEn": 80,
   "trEmpty": 0,
   "enEmpty": 0,
   "arEmpty": 0,
@@ -72,10 +72,6 @@
       {
         "id": "L-VERIFIED-02709",
         "value": "Balkar"
-      },
-      {
-        "id": "L-PSHCH1ENT1AP1E",
-        "value": "sauna"
       },
       {
         "id": "L-TXYPKHE-K1YPKHE",
@@ -220,6 +216,10 @@
       {
         "id": "L-PROTEIN",
         "value": "protein"
+      },
+      {
+        "id": "L-PROTON",
+        "value": "proton"
       }
     ]
   }
