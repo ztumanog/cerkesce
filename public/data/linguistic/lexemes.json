@@ -723399,7 +723399,7 @@
   {
     "id": "L-KBD-03250",
     "form": "къэунэтӀыжын",
-    "literalMeaning": "(къеунэтӀыж) неперех. гл. направиться обратно (сюда ) ((keunetiyzh) nepereh. ch. to go back to (here))",
+    "literalMeaning": "Къэгъэзэжын, къэкӀуэжын (зыгуэрым укъыхуеӀэу).",
     "examples": [
       "Абы {Линэ} къиунэтӀыжащ бэзэрым къэкӀуэжыну. Къ. Хь."
     ],
@@ -723453,12 +723453,19 @@
     "tr": "bu tarafa geri yönelmek",
     "en": "head back (in the direction of the speaker)",
     "ru": "направиться обратно (сюда)",
-    "ar": "اتّجه عائداً نحو هذه الجهة"
+    "ar": "اتّجه عائداً نحو هذه الجهة",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Къэгъэзэжын, къэкӀуэжын (зыгуэрым укъыхуеӀэу).",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-KBD-03251",
     "form": "къэунэтӀын",
-    "literalMeaning": "(къеунэтӀ) неперех. гл. направиться (сюда ) ((keuneti) nepereh. ch. right (here))",
+    "literalMeaning": "Къежьэн (зыгуэрым къыхуэкӀуэу).",
     "examples": [
       "Серго и дзэм КъалэкӀыхьымкӀэ къаунэтӀащ. Сов. Къэб. ифольк. ЦӀыхубзыр, куэбжэр Ӏуихри пщӀантӀэм къыдыхьащ, унэмкӀэ къиунэтӀащ. Ӏуащхь."
     ],
@@ -723512,7 +723519,14 @@
     "tr": "bu yana yönelmek, doğruca gelmek",
     "en": "head toward or direct oneself toward speaker",
     "ru": "направиться (сюда)",
-    "ar": "توجّه وقصد نحو هذه الجهة"
+    "ar": "توجّه وقصد نحو هذه الجهة",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Къежьэн (зыгуэрым къыхуэкӀуэу).",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-KBD-03252",
@@ -723753,7 +723767,7 @@
   {
     "id": "L-KBD-03256",
     "form": "къэуцӀынын",
-    "literalMeaning": "(къоуцӀын) неперех. гл. отсыреть, отмокнуть ((koutsiyn) nepereh. ch. dampen, soak)",
+    "literalMeaning": "КъэпсыӀэн, цӀынэ къэхъун.",
     "examples": [
       "ЩӀыгур къэуцӀынати, лъэр хэнэну ятӀэт. Т. Хь."
     ],
@@ -723806,12 +723820,19 @@
     "tr": "nemlenmek, ıslanıp yumuşamak",
     "en": "get wet, soak",
     "ru": "отсыреть, отмокнуть",
-    "ar": "تندّى وابتلّ بالرطوبة"
+    "ar": "تندّى وابتلّ بالرطوبة",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "КъэпсыӀэн, цӀынэ къэхъун.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-KBD-03257",
     "form": "къэуцӀыплъын",
-    "literalMeaning": "(къоуцӀыплъ) неперех. гл. покраснеть, разрумяниться (от стыда, гнева, мороза и т.п.) ((koutsiypl) nepereh. ch. blush, blush (shame, anger, frost and the like))",
+    "literalMeaning": "Плъыжь къэхъун (укӀытэм, губжьым, щӀыӀэм къыхэкӀыу).",
     "examples": [
       "Дзу сом миних ипшынын хуейуэ къыщыжраӀэм зэуэ къэуцӀыплъащ, хужь хъужащ. Къэб."
     ],
@@ -723864,12 +723885,19 @@
     "tr": "utanç veya öfkeden yüzü kızarmak",
     "en": "blush, flush (from shame, anger, frost)",
     "ru": "покраснеть, разрумяниться (от стыда, гнева, мороза и т.п.)",
-    "ar": "احمرّ وجهه (من الخجل أو الغضب أو البرد)"
+    "ar": "احمرّ وجهه (من الخجل أو الغضب أو البرد)",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Плъыжь къэхъун (укӀытэм, губжьым, щӀыӀэм къыхэкӀыу).",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-KBD-03259",
     "form": "къэущын",
-    "literalMeaning": "(къоущ) неперех. гл. бежать рысцой (сюда ) ((kousch) nepereh. ch. run trot (here))",
+    "literalMeaning": "Ущу къэжэн.",
     "examples": [
       "Нартыр губгъуэшхуэкӀэ къокӀуэжыр.. Къэущащ, къэлъэхъуащ. Ад. фольк."
     ],
@@ -723922,7 +723950,14 @@
     "tr": "tırıs koşarak gelmek (bu tarafa doğru)",
     "en": "run at a trot (in the direction of the speaker)",
     "ru": "бежать рысцой (сюда)",
-    "ar": "يستيقظ من النوم، يصحو"
+    "ar": "يستيقظ من النوم، يصحو",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Ущу къэжэн.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-KBD-03260",
@@ -724036,7 +724071,7 @@
   {
     "id": "L-KBD-03262",
     "form": "къэфэгъу",
-    "literalMeaning": "partner, partner in the dance",
+    "literalMeaning": "Къызыдэфэ, къагъафэ.",
     "partOfSpeech": "noun",
     "examples": [
       "Хъыджэбзым и къэфэгъу щӀалэм и гур лъагъуныгъэ мафӀэкӀэ къызэщӀэнати, зэпахулыкӀыу яутӀыпща чыным хуэдэу, пщащэр абы къеджэрэзыхь. КӀ. Т."
@@ -724088,12 +724123,19 @@
     "tr": "kavalye",
     "en": "dance partner",
     "ru": "партнёр, партнёрша в танце",
-    "ar": "شريك أو شريكة في الرقص"
+    "ar": "شريك أو شريكة في الرقص",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Къызыдэфэ, къагъафэ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-KBD-03263",
     "form": "къэфэгъуэ",
-    "literalMeaning": "all dancing",
+    "literalMeaning": "Зыгуэрыр къыщыфэну зэман, чэзу.",
     "partOfSpeech": "noun",
     "examples": [
       "Сэлэт шырыкъум сфӀэфӀщ сэ лъысым япэ къэфэгъуэр мис адрей. КӀ. А."
@@ -724145,12 +724187,19 @@
     "tr": "dansa dön",
     "en": "dance queue, line to dance",
     "ru": "очередь танцевать",
-    "ar": "الدور في الرقص"
+    "ar": "الدور في الرقص",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Зыгуэрыр къыщыфэну зэман, чэзу.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-KBD-03264",
     "form": "къэфэкӀэ",
-    "literalMeaning": "style of dance",
+    "literalMeaning": "Къызэрыфэ щӀыкӀэ.",
     "partOfSpeech": "noun",
     "examples": [
       "Абы {Мухьэрбий} зы къэфэкӀэ иӀэт, абы зы къэфэкӀэ иӀэти! М. П."
@@ -724205,7 +724254,14 @@
     "tr": "dans etme tarzı, oyun üslubu",
     "en": "manner or way of dancing",
     "ru": "манера танцевать",
-    "ar": "أسلوب وطريقة الرقص"
+    "ar": "أسلوب وطريقة الرقص",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Къызэрыфэ щӀыкӀэ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-KBD-03265",
@@ -724333,7 +724389,7 @@
   {
     "id": "L-KBD-03267",
     "form": "къэхъункъэщӀэн",
-    "literalMeaning": "future coming",
+    "literalMeaning": "КъэкӀуэнур, къэунэхунур, екӀуэкӀынур.",
     "examples": [
       "ТIалэ къэхъури Исуф зигъэпсэхужащ",
       "Зи фыз изыгъэкIыжынум къэхьпэ фIещ",
@@ -724394,12 +724450,19 @@
     "tr": "future coming",
     "en": "future",
     "ru": "будущее, грядущее",
-    "ar": "المستقبل، الآتي، الغد"
+    "ar": "المستقبل، الآتي، الغد",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "КъэкӀуэнур, къэунэхунур, екӀуэкӀынур.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-KBD-03268",
     "form": "къэхъухьын",
-    "literalMeaning": "(къехъухь) перех. гл. пастись вокруг чего-л. ((kehuh) move. ch. around which the feed-l.)",
+    "literalMeaning": "ХъуакӀуэурэ щӀыпӀэ гуэр къызэхэкӀухьын.",
     "examples": [
       "ТIалэ къэхъури Исуф зигъэпсэхужащ",
       "Зи фыз изыгъэкIыжынум къэхьпэ фIещ",
@@ -724454,12 +724517,19 @@
     "tr": "bir şeyin çevresinde otlamak",
     "en": "graze round sth",
     "ru": "пастись вокруг чего-л.",
-    "ar": "رعت الماشية حول المكان"
+    "ar": "رعت الماشية حول المكان",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "ХъуакӀуэурэ щӀыпӀэ гуэр къызэхэкӀухьын.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-KBD-03272",
     "form": "къэхыжын",
-    "literalMeaning": "(къехыж) перех. гл. жать (напр. пшеницу ) ((kehyzh) move. ch. harvesting (eg. wheat))",
+    "literalMeaning": "КъехьэлӀэжын, зэщӀэкъуэжын, пыупщӀыжын, Ӏухыжын (гуэдз).",
     "examples": [
       "ТIалэ къэхъури Исуф зигъэпсэхужащ",
       "Зи фыз изыгъэкIыжынум къэхьпэ фIещ",
@@ -724513,7 +724583,14 @@
     "tr": "ekin biçmek, buğday hasadını kaldırmak",
     "en": "reap, harvest grain (e.g. wheat)",
     "ru": "жать, убирать (напр. пшеницу)",
-    "ar": "حصد وجمع المحصول (كالقمح)"
+    "ar": "حصد وجمع المحصول (كالقمح)",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "КъехьэлӀэжын, зэщӀэкъуэжын, пыупщӀыжын, Ӏухыжын (гуэдз).",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-KBD-03273",
@@ -724574,7 +724651,7 @@
   {
     "id": "L-KBD-03274",
     "form": "къэцӀуун",
-    "literalMeaning": "(къоцӀу) неперех. гл. заблестеть, засветиться (откуда-л. сюда ) ((kotsiu) nepereh. ch. shine, light up (from l. here))",
+    "literalMeaning": "ЗыщӀыпӀэкӀэ къыщынэхун, къыщыблэн, къилыдыкӀын.",
     "examples": [
       "Жэналъкъы и щӀыбкӀэ къыдэкӀыу асыхьэтым къитӀысхьа фӀэкӀа умыщӀэну, вагъуэхэр къэцӀууащ. Хь. Хь."
     ],
@@ -724627,12 +724704,19 @@
     "tr": "bu tarafa parlamak, birden ışıldamak",
     "en": "shine, sparkle, light up toward speaker",
     "ru": "заблестеть, засветиться (откуда-л. сюда)",
-    "ar": "برق ولمع وأضاء من مكان نحو هنا"
+    "ar": "برق ولمع وأضاء من مكان نحو هنا",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "ЗыщӀыпӀэкӀэ къыщынэхун, къыщыблэн, къилыдыкӀын.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-KBD-03275",
     "form": "къэшиин",
-    "literalMeaning": "(къеший) перех. гл. протянуть что-л. (сюда ) ((keshy) move. ch. lend smth. (here))",
+    "literalMeaning": "Зыгуэр шияуэ мыдэкӀэ къэукъуэдиин, къэгъэпӀиин.",
     "examples": [
       "Фыз къэшэныр гъащIэ зэхэгъэкIыпIэщ",
       "Унэ щIынри фыз къэшэнри зэлъытащ",
@@ -724686,12 +724770,19 @@
     "tr": "uzatmak, germek (konuşana doğru)",
     "en": "extend, stretch out sth (in the direction of the speaker)",
     "ru": "протянуть что-л. (сюда)",
-    "ar": "مدّ وبسط الشيء نحو المتكلّم"
+    "ar": "مدّ وبسط الشيء نحو المتكلّم",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Зыгуэр шияуэ мыдэкӀэ къэукъуэдиин, къэгъэпӀиин.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-KBD-03276",
     "form": "къэшынэжын",
-    "literalMeaning": "(къошынэж) неперех. гл. вновь почувствовать страх, боязнь ((koshynezh) nepereh. ch. again feel the fear, the fear of)",
+    "literalMeaning": "Къэгузэвэжын, аргуэру шынэ къэщтэн.",
     "examples": [
       "Фыз къэшэныр гъащIэ зэхэгъэкIыпIэщ",
       "Унэ щIынри фыз къэшэнри зэлъытащ",
@@ -724747,7 +724838,14 @@
     "tr": "tekrar korkmak, yeniden ürküp dehşete kapılmak",
     "en": "feel fright or fear once again",
     "ru": "вновь почувствовать страх, боязнь",
-    "ar": "شعر بالخوف والوجل مرّةً ثانيةً"
+    "ar": "شعر بالخوف والوجل مرّةً ثانيةً",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Къэгузэвэжын, аргуэру шынэ къэщтэн.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-KBD-03277",
@@ -724992,7 +725090,7 @@
   {
     "id": "L-KBD-03283",
     "form": "къэщӀэрэщӀэн",
-    "literalMeaning": "(къощӀэращӀэ) неперех. гл. украситься, преоб-разиться ((koschieraschie) nepereh. ch. decorate transformations-razitsya)",
+    "literalMeaning": "Къэдэхэн, къэбжьыфӀэн.",
     "examples": [
       "Дахэнагъуэ Нарт хэкум къихьэмэ, Нарт хэкур умыцӀыхужын хуэдизкӀэ къэщӀэрэщӀэнут, псоми фӀыгъуэр ябэу псэунут. Нарт. Нэхъри нэхъ дахэу Линэ къощӀэращӀэ. Щ. А."
     ],
@@ -725047,7 +725145,14 @@
     "tr": "süslenip bezenmek, güzelleşip bambaşka bir hâl almak",
     "en": "adorn oneself, become beautified or transformed",
     "ru": "украситься, нарядиться, преобразиться",
-    "ar": "تزيّن وتجمّل، تبدّلت هيئته للأحسن"
+    "ar": "تزيّن وتجمّل، تبدّلت هيئته للأحسن",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Къэдэхэн, къэбжьыфӀэн.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-KBD-03284",
@@ -725112,7 +725217,7 @@
   {
     "id": "L-KBD-03285",
     "form": "къэщхьэлъэжын",
-    "literalMeaning": "(къощхьэлъэж) неперех. гл. ожить, воспрянуть ((koschhelezh) nepereh. ch. come to life, rise)",
+    "literalMeaning": "Къызэрыгъуэтыжын, къэгушхуэжын.",
     "examples": [
       "Зауэм къыщӀидзащ, цӀыхухъухэри нэхъ мащӀэ хъури Хьэждал нэхъ къэщхьэлъэжат: щхьэусыгъуэ гуэрхэр ищӀурэ КӀулинэ къыхуеблагъэу, абы къепсэлъылӀэу щӀидзэжащ. Къ. Хь."
     ],
@@ -725166,12 +725271,19 @@
     "tr": "canlanmak, dirilmek, neşesi yerine gelmek",
     "en": "come alive, rise up, perk or cheer up",
     "ru": "ожить, воспрянуть",
-    "ar": "انتعش ودبّت فيه الحياة، نهض ونشط"
+    "ar": "انتعش ودبّت فيه الحياة، نهض ونشط",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Къызэрыгъуэтыжын, къэгушхуэжын.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-KBD-03286",
     "form": "къэщхьэлъэн",
-    "literalMeaning": "(къощхьэлъэ) неперех. гл. выбросить колос, заколоситься ((koschhele) nepereh. ch. throw the ear, zakolositsya)",
+    "literalMeaning": "Щхьэмыж къищӀын, къэгъэгъэн.",
     "examples": [
       "Сэтэнейр къэщхьэлъэмэ, гъунэ иумылъыж. (погов. )"
     ],
@@ -725224,7 +725336,14 @@
     "tr": "başaklanmak, başak tutmak (tahıl)",
     "en": "form ears or spikes (about cereal grains)",
     "ru": "выбросить колос, заколоситься",
-    "ar": "سنبل الزرع وأخرج سنابله"
+    "ar": "سنبل الزرع وأخرج سنابله",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Щхьэмыж къищӀын, къэгъэгъэн.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-KBD-03289",
@@ -725287,7 +725406,7 @@
   {
     "id": "L-KBD-03290",
     "form": "лӀакъуэ",
-    "literalMeaning": "blood relations",
+    "literalMeaning": "ЗылӀ къытехъукӀа зэшхэр; къуэш зэрыщӀа цӀыхухэр.",
     "partOfSpeech": "noun",
     "examples": [
       "УлIмэ, улIакъуэщ",
@@ -725342,12 +725461,19 @@
     "en": "blood relation, consanguinity, blood kinship",
     "ru": "кровное родство",
     "ar": "قرابة الدم، نسب، عشيرة",
-    "ady": "лӏакъо"
+    "ady": "лӏакъо",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "ЗылӀ къытехъукӀа зэшхэр; къуэш зэрыщӀа цӀыхухэр.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-KBD-03293",
     "form": "лӀакъуэлӀэш",
-    "literalMeaning": "zhy representative kabardian nobility, standing in second place after the princes",
+    "literalMeaning": "Я тепщэныгъэкӀэ къэбэрдеипщхэм къакӀэлъыкӀуэу щыта уэркъ лъэпкъым къыхэкӀа цӀыху.",
     "partOfSpeech": "noun",
     "examples": [
       "Пэжщ, ар уей"
@@ -725403,12 +725529,19 @@
     "tr": "tlakotleş (Kabardey soylu sınıfı)",
     "en": "a representative of the Kabardian noble class, which was in second place after the princes",
     "ru": "представитель кабардинского дворянского сословия, стоявшего на втором месте после князей",
-    "ar": "طبقة النبلاء والفرسان في المجتمع القبردي (تلي الأمراء مرتبةً)"
+    "ar": "طبقة النبلاء والفرسان في المجتمع القبردي (تلي الأمراء مرتبةً)",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Я тепщэныгъэкӀэ къэбэрдеипщхэм къакӀэлъыкӀуэу щыта уэркъ лъэпкъым къыхэкӀа цӀыху.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-KBD-03294",
     "form": "лӀакъуэцӀэ",
-    "literalMeaning": "zhy surname",
+    "literalMeaning": "ЗылӀ къытехъукӀа унагъуэхэм зэрахьэ цӀэ, унэцӀэ.",
     "partOfSpeech": "noun",
     "examples": [
       "Къэбэрдеипщхэр Иналрэ и къуэхэмрэ къатехъукӀри иужькӀэ абыхэм лӀакъуэцӀэ зырыз ягъуэтыжащ. Н. Ш."
@@ -725465,7 +725598,14 @@
     "en": "last name, surname, family name",
     "ru": "фамилия",
     "ar": "اسم العائلة، اللقب، الكنية",
-    "ady": "лӏэкъуацӏэ"
+    "ady": "лӏэкъуацӏэ",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "ЗылӀ къытехъукӀа унагъуэхэм зэрахьэ цӀэ, унэцӀэ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-KBD-03295",
@@ -725589,7 +725729,7 @@
   {
     "id": "L-KBD-03297",
     "form": "лӀыӀэдэ",
-    "literalMeaning": "little cab. strict man",
+    "literalMeaning": "ФӀэлӀыкӀ зиӀэ, хьэл-щэн быдэ зыхэлъ лӀы ткӀий.",
     "partOfSpeech": "noun",
     "examples": [
       "ЛӀыӀэдэ и унагъуэ нэмыс илъщ. (погов. )"
@@ -725638,7 +725778,14 @@
     "tr": "sert, haşin ve disiplinli erkek",
     "en": "strict, severe, austere man",
     "ru": "строгий, суровый мужчина",
-    "ar": "رجل صارم وقاسٍ وشديد"
+    "ar": "رجل صارم وقاسٍ وشديد",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "ФӀэлӀыкӀ зиӀэ, хьэл-щэн быдэ зыхэлъ лӀы ткӀий.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-KBD-03298",
@@ -725697,7 +725844,7 @@
   {
     "id": "L-KBD-03299",
     "form": "лӀыгъэншэ",
-    "literalMeaning": "not having the courage; cowardly; Korkaklık",
+    "literalMeaning": "Къэрабгъэ, зэфӀэгъэкӀыншэ.",
     "partOfSpeech": "adj",
     "examples": [
       "ЛӀыгъэншэ пэшэгъу умыщӀ. (погов. )"
@@ -725752,12 +725899,19 @@
     "tr": "lacking courage/fortitude, coward, cowardly, cowish.",
     "en": "without courage or bravery, cowardly",
     "ru": "не имеющий мужества; трусливый",
-    "ar": "عديم الشجاعة، جبان، رعديد"
+    "ar": "عديم الشجاعة، جبان، رعديد",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Къэрабгъэ, зэфӀэгъэкӀыншэ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-KBD-03300",
     "form": "лӀыку",
-    "literalMeaning": "middle aged man",
+    "literalMeaning": "ЩӀалэгъуэмрэ жьыгъуэмрэ яку къриубыдэ ныбжь зиӀэ лӀы.",
     "partOfSpeech": "noun",
     "examples": [
       "Нахъуэ.. и ныбжькӀэ лӀыку хъупатэкъым. Къэб."
@@ -725806,12 +725960,19 @@
     "tr": "middle aged man",
     "en": "a man of middle age; a middle-aged man",
     "ru": "мужчина средних лет",
-    "ar": "رجل متقدم بالسن، مُسنّ"
+    "ar": "رجل متقدم بالسن، مُسنّ",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "ЩӀалэгъуэмрэ жьыгъуэмрэ яку къриубыдэ ныбжь зиӀэ лӀы.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-KBD-03301",
     "form": "лӀын",
-    "literalMeaning": "(елӀ) перех. гл. умертвить, задушить кого-л. ((eli) move. ch. kill, strangle smb.); Ölmek",
+    "literalMeaning": "Къурмакъейр щыудын; тхьэлэн.",
     "examples": [
       "ЛIыр лIыуэ мэлIэж",
       "ЛIым зигъэгусэркъым",
@@ -725876,7 +726037,14 @@
     "tr": "dürtmek",
     "en": "kill, strangle, suffocate, choke, smother, throttle, asphyxiate",
     "ru": "умертвить, задушить кого-л.",
-    "ar": "يكون شجاعاً، يكون رجلاً"
+    "ar": "يكون شجاعاً، يكون رجلاً",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Къурмакъейр щыудын; тхьэлэн.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-KBD-03302",
@@ -726046,7 +726214,7 @@
   {
     "id": "L-KBD-03305",
     "form": "лӀыукӀыпӀэ",
-    "literalMeaning": "zhy place of execution, the gallows",
+    "literalMeaning": "УкӀкӀэ зи суд ящӀар щаукӀ щӀыпӀэ.",
     "partOfSpeech": "noun",
     "examples": [
       "Нэху зыдэщым лӀыукӀыпӀэр Мэлыхъуэм хуагъэпс, насыпыншэм сыт и кӀуапӀэт",
@@ -726097,7 +726265,14 @@
     "tr": "idam sehpası, darağacı",
     "en": "place of execution, scaffold",
     "ru": "место казни, эшафот",
-    "ar": "ساحة الإعدام، منصّة المشنقة"
+    "ar": "ساحة الإعدام، منصّة المشنقة",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "УкӀкӀэ зи суд ящӀар щаукӀ щӀыпӀэ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-KBD-03306",
