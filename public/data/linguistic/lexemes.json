@@ -329631,7 +329631,7 @@
       "adyghe": "куэпэч",
       "kabardian": "куэпэч"
     },
-    "notes": "Corpus v1.0 (freq: 8, lang: kbd, source: 1.Ady-Ady_AP)",
+    "notes": "Corpus v1.0 (freq: 8, lang: kbd, source: 1.Ady-Ady_AP) | KARAR-16 concept düzeltmesi (2026-12-08): BODY_PART -> PROSTITUTE (Amaltus KR-40k teyitli, Batch 59-61 notları)",
     "ipa": "/kʷɐ'pɐtʂ/",
     "examples": [
       "— Мо куэпэч хьэулейм си къуэ закъуэр сфӀигъэкӀуздащ, — [мэтхьэусыхэ Къэннэху]."
@@ -329662,8 +329662,8 @@
     "legacyIds": [
       "L-CORPUS-04641"
     ],
-    "concept": "BODY_PART",
-    "conceptId": "BODY_PART",
+    "concept": "PROSTITUTE",
+    "conceptId": "PROSTITUTE",
     "pos": "noun",
     "senses": [
       {
@@ -329762,7 +329762,7 @@
       "adyghe": "урысыбзэ",
       "kabardian": "урысыбзэ"
     },
-    "notes": "Corpus v1.0 (freq: 8, lang: kbd, source: 1.Ady-Ady_AP)",
+    "notes": "Corpus v1.0 (freq: 8, lang: kbd, source: 1.Ady-Ady_AP) | KARAR-16 concept düzeltmesi (2026-12-08): TONGUE -> RUSSIAN_LANGUAGE (Amaltus KR-40k teyitli, Batch 59-61 notları)",
     "ipa": "/wǝrǝ'sǝbzɐ/",
     "rootIds": [
       "R-BZE",
@@ -329793,8 +329793,8 @@
     "legacyIds": [
       "L-CORPUS-04643"
     ],
-    "concept": "TONGUE",
-    "conceptId": "TONGUE",
+    "concept": "RUSSIAN_LANGUAGE",
+    "conceptId": "RUSSIAN_LANGUAGE",
     "pos": "noun",
     "senses": [
       {
@@ -329889,7 +329889,7 @@
       "adyghe": "цэкъэгъу",
       "kabardian": "дзэкъэгъуэ"
     },
-    "notes": "Corpus v1.0 (freq: 8, lang: kbd, source: 1.Ady-Ady_AP)",
+    "notes": "Corpus v1.0 (freq: 8, lang: kbd, source: 1.Ady-Ady_AP) | KARAR-16 concept düzeltmesi (2026-12-08): EYEBROW -> MOUTHFUL (Amaltus KR-40k teyitli, Batch 59-61 notları)",
     "ipa": "/dzɐ'qʹɐʁʷɐ/",
     "rootIds": [
       "R-DZEQH",
@@ -329922,8 +329922,8 @@
     "legacyIds": [
       "L-CORPUS-04645"
     ],
-    "concept": "EYEBROW",
-    "conceptId": "EYEBROW",
+    "concept": "MOUTHFUL",
+    "conceptId": "MOUTHFUL",
     "pos": "noun",
     "senses": [
       {
@@ -330226,7 +330226,7 @@
       "adyghe": "хьэлыгъуанэ",
       "kabardian": "хьэлыгъуанэ"
     },
-    "notes": "Corpus v1.0 (freq: 8, lang: kbd, source: 1.Ady-Ady_AP) | Kaynak: sukunov-1998",
+    "notes": "Corpus v1.0 (freq: 8, lang: kbd, source: 1.Ady-Ady_AP) | Kaynak: sukunov-1998 | KARAR-16 concept düzeltmesi (2026-12-08): FOOD -> BAGEL (Amaltus KR-40k teyitli, Batch 59-61 notları)",
     "ipa": "/ħɐɮǝ'ʁʷɑ:nɐ/",
     "rootIds": [
       "R-ANA",
@@ -330264,8 +330264,8 @@
     "legacyIds": [
       "L-CORPUS-04651"
     ],
-    "concept": "FOOD",
-    "conceptId": "FOOD",
+    "concept": "BAGEL",
+    "conceptId": "BAGEL",
     "pos": "noun",
     "senses": [
       {
@@ -330377,7 +330377,7 @@
       "adyghe": "жъэжъый",
       "kabardian": "жьэжьей"
     },
-    "notes": "Corpus v1.0 (freq: 8, lang: kbd, source: 1.Ady-Ady_AP) | Kaynak: sukunov-1998",
+    "notes": "Corpus v1.0 (freq: 8, lang: kbd, source: 1.Ady-Ady_AP) | Kaynak: sukunov-1998 | KARAR-16 concept düzeltmesi (2026-12-08): BODY_PART -> KIDNEY (Amaltus KR-40k teyitli, Batch 59-61 notları)",
     "ipa": "/ʑɐ'ʑe:j/",
     "rootIds": [
       "R-ZHEZHYEY"
@@ -330414,8 +330414,8 @@
     "legacyIds": [
       "L-CORPUS-04653"
     ],
-    "concept": "BODY_PART",
-    "conceptId": "BODY_PART",
+    "concept": "KIDNEY",
+    "conceptId": "KIDNEY",
     "pos": "noun",
     "senses": [
       {
@@ -330644,7 +330644,7 @@
       "adyghe": "амыщ",
       "kabardian": "амыщ"
     },
-    "notes": "Corpus v1.0 (freq: 8, lang: kbd, source: 1.Ady-Ady_AP)",
+    "notes": "Corpus v1.0 (freq: 8, lang: kbd, source: 1.Ady-Ady_AP) | KARAR-16 concept düzeltmesi (2026-12-08): GOD -> DEITY (Amaltus KR-40k teyitli, Batch 59-61 notları)",
     "ipa": "/ɐ'mǝɕ/",
     "examples": [
       "Тэхъуанэбжэм ӀуокӀыж Ахумыди дапхъэ лъахъшэм зыщрегъэщӀ, и куэщӀми Амыщ щелъагъу.",
@@ -330675,8 +330675,8 @@
     "legacyIds": [
       "L-CORPUS-04658"
     ],
-    "concept": "GOD",
-    "conceptId": "GOD",
+    "concept": "DEITY",
+    "conceptId": "DEITY",
     "senses": [
       {
         "ru": "( хьэрфышхуэкӀэ кърагъажьэ ) миф. бог животных и покровитель пастухов",
@@ -330773,7 +330773,7 @@
       "adyghe": "рифмэ",
       "kabardian": "рифмэ"
     },
-    "notes": "Corpus v1.0 (freq: 8, lang: kbd, source: 1.Ady-Ady_AP)",
+    "notes": "Corpus v1.0 (freq: 8, lang: kbd, source: 1.Ady-Ady_AP) | KARAR-16 concept düzeltmesi (2026-12-08): RHYTHM -> RHYME (Amaltus KR-40k teyitli, Batch 59-61 notları)",
     "ipa": "/ˈrʲifmɐ/",
     "literalMeaningAdy": "рифма / Усэ сатырхэр зэриух псалъэхэр я кӀэухымкӀэ зэщӀэжьыуэу щытыныгъэ",
     "isLemma": true,
@@ -330800,8 +330800,8 @@
     "legacyIds": [
       "L-CORPUS-04661"
     ],
-    "concept": "RHYTHM",
-    "conceptId": "RHYTHM",
+    "concept": "RHYME",
+    "conceptId": "RHYME",
     "pos": "noun",
     "senses": [
       {
@@ -331087,7 +331087,7 @@
       "adyghe": "хъуэрыбзэ",
       "kabardian": "хъуэрыбзэ"
     },
-    "notes": "Corpus v1.0 (freq: 8, lang: kbd, source: 1.Ady-Ady_AP)",
+    "notes": "Corpus v1.0 (freq: 8, lang: kbd, source: 1.Ady-Ady_AP) | KARAR-16 concept düzeltmesi (2026-12-08): TONGUE -> ALLEGORY (Amaltus KR-40k teyitli, Batch 59-61 notları)",
     "ipa": "/χʷɐˈrǝbzɐ/",
     "rootIds": [
       "R-KHUER",
@@ -331121,8 +331121,8 @@
     "legacyIds": [
       "L-CORPUS-04666"
     ],
-    "concept": "TONGUE",
-    "conceptId": "TONGUE",
+    "concept": "ALLEGORY",
+    "conceptId": "ALLEGORY",
     "pos": "noun",
     "senses": [
       {
@@ -331157,7 +331157,7 @@
       "adyghe": "шхынхэлъхьэ",
       "kabardian": "шхынхэлъхьэ"
     },
-    "notes": "Corpus v1.0 (freq: 8, lang: kbd, source: 1.Ady-Ady_AP) | Kaynak: sukunov-1998",
+    "notes": "Corpus v1.0 (freq: 8, lang: kbd, source: 1.Ady-Ady_AP) | Kaynak: sukunov-1998 | KARAR-16 concept düzeltmesi (2026-12-08): FOOD -> SPICE (Amaltus KR-40k teyitli, Batch 59-61 notları)",
     "ipa": "/ʂxǝn'xɐɬħɐ/",
     "literalMeaningAdy": "приправа, специи / Шхыным мэ дахэ щыун, ӀэфӀ, гурыхь хъун папщӀэ абы халъхьэ…",
     "isLemma": true,
@@ -331192,8 +331192,8 @@
     "legacyIds": [
       "L-CORPUS-04667"
     ],
-    "concept": "FOOD",
-    "conceptId": "FOOD",
+    "concept": "SPICE",
+    "conceptId": "SPICE",
     "pos": "noun",
     "examples": [
       "Ахэр шхэну тӀысауэ плъэри, къалъэгъуащ исмэхьил цӀыхухэм я чэруаныр Гилеад къикӀыу; абыхэм я махъшэхэм ятелъщ мэ дахэ къызыпих удзхэри, пхъэхэри, шхынхэлъхьэхэри: макӀуэ ахэр, а псори Мысырым яшэн папщӀэ."
@@ -331230,7 +331230,7 @@
       "adyghe": "узэфын",
       "kabardian": "узэхун"
     },
-    "notes": "Corpus v1.0 (freq: 8, lang: kbd, source: 1.Ady-Ady_AP)",
+    "notes": "Corpus v1.0 (freq: 8, lang: kbd, source: 1.Ady-Ady_AP) | KARAR-16 concept düzeltmesi (2026-12-08): WOLF -> STRAIGHTEN (Amaltus KR-40k teyitli, Batch 59-61 notları)",
     "ipa": "/wǝzɐˈxʷǝn/",
     "isLemma": true,
     "translations": {
@@ -331262,8 +331262,8 @@
     "legacyIds": [
       "L-CORPUS-04668"
     ],
-    "concept": "WOLF",
-    "conceptId": "WOLF",
+    "concept": "STRAIGHTEN",
+    "conceptId": "STRAIGHTEN",
     "pos": "verb",
     "senses": [
       {
@@ -331299,7 +331299,7 @@
       "adyghe": "зэакъылэгъуу",
       "kabardian": "зэакъылэгъуу"
     },
-    "notes": "Corpus v1.0 (freq: 8, lang: kbd, source: 1.Ady-Ady_AP)",
+    "notes": "Corpus v1.0 (freq: 8, lang: kbd, source: 1.Ady-Ady_AP) | KARAR-16 concept düzeltmesi (2026-12-08): MIND -> LIKE_MINDED (Amaltus KR-40k teyitli, Batch 59-61 notları)",
     "ipa": "/zɐɐqʹǝ'ɮɐʁʷu:/",
     "examples": [
       "Дэгъуэтлъыкъуэ и телъхьэу комсомолецхэм зэакъылэгъуу унафэ къащтащ. КӀ. Т. Советскэ народыр зэакъылэгъуу, быдэу зэкъуэту тетщ Ленин иным и партым иубзыхуа гъуэгу захуэм. Ӏуащхь."
@@ -331330,8 +331330,8 @@
     "legacyIds": [
       "L-CORPUS-04669"
     ],
-    "concept": "MIND",
-    "conceptId": "MIND",
+    "concept": "LIKE_MINDED",
+    "conceptId": "LIKE_MINDED",
     "pos": "adv",
     "senses": [
       {
@@ -331620,7 +331620,7 @@
       "adyghe": "мыкхъэмывэ",
       "kabardian": "мыкхъэмывэ"
     },
-    "notes": "Corpus v1.0 (freq: 8, lang: kbd, source: 1.Ady-Ady_AP)",
+    "notes": "Corpus v1.0 (freq: 8, lang: kbd, source: 1.Ady-Ady_AP) | KARAR-16 concept düzeltmesi (2026-12-08): STONE -> FOOL (Amaltus KR-40k teyitli, Batch 59-61 notları)",
     "ipa": "/mǝqʹχɐˈmǝvɐ/",
     "rootIds": [
       "R-V",
@@ -331654,8 +331654,8 @@
     "legacyIds": [
       "L-CORPUS-04674"
     ],
-    "concept": "STONE",
-    "conceptId": "STONE",
+    "concept": "FOOL",
+    "conceptId": "FOOL",
     "pos": "adj",
     "senses": [
       {
@@ -333420,7 +333420,7 @@
       "adyghe": "вагъэ",
       "kabardian": "вагъэ"
     },
-    "notes": "Corpus v1.0 (freq: 8, lang: kbd, source: 1.Ady-Ady_AP)",
+    "notes": "Corpus v1.0 (freq: 8, lang: kbd, source: 1.Ady-Ady_AP) | KARAR-16 concept düzeltmesi (2026-12-08): LAND -> FIELD (Amaltus KR-40k teyitli, Batch 59-61 notları)",
     "ipa": "/'vɑ:ʁɐ/",
     "examples": [
       "ЩӀакӀуэ фӀыцӀэ убгъуа хуэдэ, вагъэр ди пащхьэм щигъуэлъыкӀат."
@@ -333453,8 +333453,8 @@
     "legacyIds": [
       "L-CORPUS-04705"
     ],
-    "concept": "LAND",
-    "conceptId": "LAND",
+    "concept": "FIELD",
+    "conceptId": "FIELD",
     "pos": "noun",
     "senses": [
       {
@@ -334893,7 +334893,7 @@
       "adyghe": "къауц",
       "kabardian": "къауц"
     },
-    "notes": "Corpus v1.0 (freq: 8, lang: kbd, source: 1.Ady-Ady_AP)",
+    "notes": "Corpus v1.0 (freq: 8, lang: kbd, source: 1.Ady-Ady_AP) | KARAR-16 concept düzeltmesi (2026-12-08): KALMYK -> DOWN_FEATHERS (Amaltus KR-40k teyitli, Batch 59-61 notları)",
     "ipa": "/qʹɐ'wǝts/",
     "rootIds": [
       "R-TS"
@@ -334923,8 +334923,8 @@
     "legacyIds": [
       "L-CORPUS-04728"
     ],
-    "concept": "KALMYK",
-    "conceptId": "KALMYK",
+    "concept": "DOWN_FEATHERS",
+    "conceptId": "DOWN_FEATHERS",
     "pos": "noun",
     "senses": [
       {
@@ -335301,7 +335301,7 @@
       "adyghe": "нагъо",
       "kabardian": "нагъуэ"
     },
-    "notes": "Corpus v1.0 (freq: 8, lang: kbd, source: 1.Ady-Ady_AP)",
+    "notes": "Corpus v1.0 (freq: 8, lang: kbd, source: 1.Ady-Ady_AP) | KARAR-16 concept düzeltmesi (2026-12-08): VEGETABLES_JPT -> HAZEL_EYED (Amaltus KR-40k teyitli, Batch 59-61 notları)",
     "ipa": "/'nɑ:ʁʷɐ/",
     "examples": [
       "ЩӀалэ нагъуэм удихьэхмэ, Уи гум  илъ жумыӀэ."
@@ -335334,8 +335334,8 @@
     "legacyIds": [
       "L-CORPUS-04734"
     ],
-    "concept": "VEGETABLES_JPT",
-    "conceptId": "VEGETABLES_JPT",
+    "concept": "HAZEL_EYED",
+    "conceptId": "HAZEL_EYED",
     "pos": "adj",
     "senses": [
       {
@@ -335509,7 +335509,7 @@
       "adyghe": "гъуагъуэ",
       "kabardian": "гъуагъуэ"
     },
-    "notes": "Corpus v1.0 (freq: 8, lang: kbd, source: 1.Ady-Ady_AP)",
+    "notes": "Corpus v1.0 (freq: 8, lang: kbd, source: 1.Ady-Ady_AP) | KARAR-16 concept düzeltmesi (2026-12-08): NATURE -> BASS_KEYS (Amaltus KR-40k teyitli, Batch 59-61 notları)",
     "ipa": "/'ʁʷɑ:ʁʷɐ/",
     "examples": [
       "Анэм и джанэр пхъум и гъуапэщ",
@@ -335543,8 +335543,8 @@
     "legacyIds": [
       "L-CORPUS-04737"
     ],
-    "concept": "NATURE",
-    "conceptId": "NATURE",
+    "concept": "BASS_KEYS",
+    "conceptId": "BASS_KEYS",
     "pos": "noun",
     "senses": [
       {
