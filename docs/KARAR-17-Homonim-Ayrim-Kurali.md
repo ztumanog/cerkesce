@@ -500,6 +500,30 @@ Düzeltmeler: егъун `BIG_WORK→GNAW` (грызть — kemirmek), жьэр
 Amaltus teyidiyle düşen: шынагъуэншэ `SECURE` (безопасный). **Denetim
 ilerlemesi:** ~155/2.875 (tur 1–3; 45 düzeltme).
 
+**KARAR-16 Concept Batch 25 (2026-12-08, UYGULANDI — denetim turu 4,
+kayıt 156–210, Amaltus KR-40k on-teyitli):** **20 düzeltme** + **9 yeni
+kavram** (CITY_DWELLER, PINK, READING, LIKE_MINDED, QUARRELSOME, PHARAOH,
+SICKLE, HARROW, SPEAK_OUT) + **2 registry değer düzeltmesi** (BACHELOR
+'bachelor'→'bekâr'; SPANIARD 'Spaniard'→'İspanyol'). `validate:data` PASS.
+Düzeltmeler: къалэдэс `KALMYK→CITY_DWELLER` (городской житель), фызкъэмышэ
+`MARITAL_STATUS→BACHELOR` (холостяк — bekâr), къэвын `THAW→CHATTER`
+(homonim II: выболтать), леймыгъэгъу `NOT→VINDICTIVE` (kindar),
+къыхэпсэлъыхьын `SUITOR→SPEAK_OUT`, нэшэсын `LIMIT→DELIVER`, тхьэмбылыфэ
+`COLOR→PINK` (розовый — pembe!), удзыжь `GREEN→WEED` (сорняк),
+къеджэныгъэ `MOUTH→READING`, гъуэтэн `YELLOW→MOLD` (заплесневеть —
+küflenmek!), зэакъылэгъу `MIND→LIKE_MINDED` (единомышленники), гие-2
+`EMOTION→REPROACH` (упрек), къелъыхын `ANTONYM→JUMP` (спрыгнуть),
+къаугъэшы `CHARACTER→QUARRELSOME` (скандалист), испан `MAN→SPANIARD`,
+фирхьэун `DECAY→PHARAOH` (firavun!), гъубжэ `WINDOW→SICKLE` (orak!),
+къитхъ `ONE→HARROW` (борона — tırmık), бэдрэжан `EYEBROW→TOMATO`
+(domates!!), бэуэныгъэ `ONE→BREATH`. Amaltus teyidiyle düşenler:
+щхьэузыхь `SACRIFICE` (жертвовать собой), мэгъу `MAGICIAN` (маг).
+**Yarış notu:** ilk yazım Windows dosya kilidine takıldı (registry
+yazıldı, lexemes yazılamadı); tekrar koşuldu, validate geçici olarak
+başarısız göründü (paralel yazım anı), sonraki kontrol PASS — değişiklikler
+paralel oturum commit'lerine karıştı, teyitli. **Denetim ilerlemesi:**
+~210/2.875 (tur 1–4; 65 düzeltme).
+
 **Batch 36 düzeltmesi — тэрэз homonim ayrımı (2026-12-06, kullanıcı kaynak
 teyitli — native speaker; дыгэ-урыс + Адыгэбзэ псалъалъэ):** тэрэз **I** =
 см. тэмэм (doğru/tam) → L-TEREZ concept `CORRECT` **doğru çıktı**, Batch 36'da
