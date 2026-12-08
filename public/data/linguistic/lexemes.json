@@ -737523,7 +737523,7 @@
   {
     "id": "L-KBD-03524",
     "form": "муслъымэныгъэ",
-    "literalMeaning": "devotion to the muslim religion",
+    "literalMeaning": "Муслъымэн диныр уи фӀэщ хъуныгъэ, абы хуэпэжу щытыныгъэ.",
     "partOfSpeech": "noun",
     "examples": [
       "Муслъымэныгъэ ин зыхэлъ."
@@ -737569,7 +737569,14 @@
     "tr": "İslam’a bağlılık, İslamiyet inancı",
     "en": "devotion to the Moslem religion, Islam",
     "ru": "преданность мусульманской религии",
-    "ar": "الإخلاص والتمسّك بالدين الإسلامي"
+    "ar": "الإخلاص والتمسّك بالدين الإسلامي",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Муслъымэн диныр уи фӀэщ хъуныгъэ, абы хуэпэжу щытыныгъэ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-KBD-03526",
@@ -737625,7 +737632,7 @@
   {
     "id": "L-KBD-03527",
     "form": "мывэкӀэкъалэ",
-    "literalMeaning": "low dam of stones and gravel for catching fish",
+    "literalMeaning": "Бдзэжьей щещэкӀэ псыежэх чэнжыр зэрыӀуащӀэ мывэ зэтелъхьа.",
     "partOfSpeech": "noun",
     "examples": [
       "Псым къыхэщ мывэкӀэкъалэм бдзэжьейр щыщхьэпрыкӀкӀэ уолъагъу, къэбубыдынуи тыншщ."
@@ -737670,12 +737677,19 @@
     "tr": "balık tutmak için taş ve çakıldan yapılan alçak su bendi",
     "en": "low dam made of stones and gravel for fishing",
     "ru": "невысокая запруда из камней и гравия для ловли рыб",
-    "ar": "سدّ منخفض من الحجارة والحصى لصيد الأسماك"
+    "ar": "سدّ منخفض من الحجارة والحصى لصيد الأسماك",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Бдзэжьей щещэкӀэ псыежэх чэнжыр зэрыӀуащӀэ мывэ зэтелъхьа.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-KBD-03528",
     "form": "мывэсэху",
-    "literalMeaning": "limestone",
+    "literalMeaning": "Сэху мыгъэсар къызыхащӀыкӀ мывэ хужь щабэ.",
     "partOfSpeech": "noun",
     "examples": [
       "Мывэсэху унэ."
@@ -737721,7 +737735,14 @@
     "tr": "kireç taşı (mıvesehu)",
     "en": "limestone, lime",
     "ru": "известняк",
-    "ar": "حجر جيريّ، كلس"
+    "ar": "حجر جيريّ، كلس",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Сэху мыгъэсар къызыхащӀыкӀ мывэ хужь щабэ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-KBD-03529",
@@ -737866,7 +737887,7 @@
     "dialectNote": "Kbd kaynakli",
     "frequency": 3,
     "wordFamilyId": "WF-BORROWING",
-    "literalMeaning": "Sakar, beceriksiz, hantal",
+    "literalMeaning": "МыкӀуэмытэ, жьажьэ.",
     "rootId": "R-GU",
     "concept": "TRAIT",
     "conceptId": "TRAIT",
@@ -737888,12 +737909,19 @@
     "tr": "hantal, beceriksiz, uyuşuk",
     "en": "clumsy, awkward, ungainly, bumbling",
     "ru": "неуклюжий, неповоротливый, нескладный",
-    "ar": "أخرق، ثقيل الحركة، غير رشيق"
+    "ar": "أخرق، ثقيل الحركة، غير رشيق",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "МыкӀуэмытэ, жьажьэ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-KBD-03532",
     "form": "мыгъуапцӀэ",
-    "literalMeaning": "unfortunate, neschastlivets",
+    "literalMeaning": "Мыгъуагъэ куэд зи нэгу щӀэкӀ (къызыщыщӀ) цӀыху.",
     "partOfSpeech": "noun",
     "examples": [
       "ЗэгурымыIуэ бынунэм я мыгъуэщ",
@@ -737952,12 +737980,19 @@
     "tr": "kara talihli, bahtsız kimse",
     "en": "unfortunate person, hapless wretch",
     "ru": "горемыка, несчастливец",
-    "ar": "تعيس الحظّ، بائس، منكود"
+    "ar": "تعيس الحظّ، بائس، منكود",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Мыгъуагъэ куэд зи нэгу щӀэкӀ (къызыщыщӀ) цӀыху.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-KBD-03533",
     "form": "мыгъуэ-махуэми",
-    "literalMeaning": "somehow; hastily; with grief in half",
+    "literalMeaning": "Зыгуэрурэ, Ӏей-фӀыми зэрыхъуу, хъу-мыхъуми.",
     "partOfSpeech": "adv",
     "examples": [
       "Адыгэ мыгъуэ – шыгъурэ пIастэрэ",
@@ -738022,7 +738057,14 @@
     "tr": "şöyle böyle, üstünkörü, zar zor, binbir güçlükle",
     "en": "somehow, hastily, barely, with great difficulty",
     "ru": "как-нибудь, на скорую руку, с горем пополам",
-    "ar": "كيفما اتّفق، على عجل، بشقّ الأنفس"
+    "ar": "كيفما اتّفق، على عجل، بشقّ الأنفس",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Зыгуэрурэ, Ӏей-фӀыми зэрыхъуу, хъу-мыхъуми.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-KBD-03534",
@@ -738091,7 +738133,7 @@
   {
     "id": "L-KBD-03535",
     "form": "мыгъуэмышхэ",
-    "literalMeaning": "poor, meager, miserable",
+    "literalMeaning": "Къулейсызу псэу, хуэмыщӀа, ерыскъыкӀэ мыфӀ.",
     "partOfSpeech": "adj",
     "examples": [
       "ЗэгурымыIуэ бынунэм я мыгъуэщ",
@@ -738150,12 +738192,19 @@
     "tr": "darlık içindeki, yoksul, kıt geçinen",
     "en": "poor, meager, destitute",
     "ru": "бедный, скудный, убогий",
-    "ar": "فقير، معوز، بائس الحال"
+    "ar": "فقير، معوز، بائس الحال",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Къулейсызу псэу, хуэмыщӀа, ерыскъыкӀэ мыфӀ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-KBD-03536",
     "form": "мыгъэрегъэм",
-    "literalMeaning": "this year, all this year",
+    "literalMeaning": "Зэрыт илъэсыр икӀыху, илъэс псом.",
     "partOfSpeech": "adv",
     "examples": [
       "ЗэгурымыIуэ бынунэм я мыгъуэщ",
@@ -738217,7 +738266,14 @@
     "tr": "bu yıl boyunca, bütün bu sene içinde",
     "en": "throughout this year, all year long",
     "ru": "в течение этого года, весь этот год",
-    "ar": "طوال هذا العام، خلال هذه السنة"
+    "ar": "طوال هذا العام، خلال هذه السنة",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Зэрыт илъэсыр икӀыху, илъэс псом.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-KBD-03537",
@@ -738258,7 +738314,7 @@
     "dialectNote": "Kbd kaynakli",
     "frequency": 3,
     "wordFamilyId": "WF-GU",
-    "literalMeaning": "Orta zekalı, ne aptal ne çok zeki",
+    "literalMeaning": "Акъыл зыхущыщӀэ (цӀыху).",
     "rootId": "R-DYEL",
     "concept": "TRAIT",
     "conceptId": "TRAIT",
@@ -738280,12 +738336,19 @@
     "tr": "zihnen",
     "en": "mentally retarded, moronic",
     "ru": "умственно недоразвитый, дебильный",
-    "ar": "متخلّف عقليّاً، أبله"
+    "ar": "متخلّف عقليّاً، أبله",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Акъыл зыхущыщӀэ (цӀыху).",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-KBD-03538",
     "form": "мыдрыщӀ",
-    "literalMeaning": "the shore side",
+    "literalMeaning": "Псым (къуэм) и мыдрей лъэныкъуэм.",
     "partOfSpeech": "noun",
     "examples": [
       "Къанщауэ ехщ лъэгум нэскӀи псы Ӏуфэ мыдрыщӀыр иӀыгъыурэ епщыхащ. Ж. Б."
@@ -738341,12 +738404,19 @@
     "tr": "beriki kıyı, bu taraf",
     "en": "on this shore, this side (of the river)",
     "ru": "этот берег, сторона",
-    "ar": "الضفّة القريبة، هذا الجانب من النهر"
+    "ar": "الضفّة القريبة، هذا الجانب من النهر",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Псым (къуэм) и мыдрей лъэныкъуэм.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-KBD-03539",
     "form": "мыжурэпэ",
-    "literalMeaning": "the tip of the bayonet",
+    "literalMeaning": "Мыжурэм и кӀэух папцӀэр.",
     "partOfSpeech": "noun",
     "examples": [
       "Мыжурэпэр зэдзэпкъауэу.. Зауэ гуащӀэм дыщытокӀуэ. Щ. А."
@@ -738402,12 +738472,19 @@
     "tr": "süngü ucu, sivri bıçak ucu",
     "en": "point of a bayonet",
     "ru": "остриё штыка",
-    "ar": "نصل الحربة، رأس السونكي"
+    "ar": "نصل الحربة، رأس السونكي",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Мыжурэм и кӀэух папцӀэр.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-KBD-03540",
     "form": "мызагъэу",
-    "literalMeaning": "adv. impatient, restless",
+    "literalMeaning": "ПӀейтеягъ хэлъу, темыпыӀэу.",
     "partOfSpeech": "adv",
     "examples": [
       "Дадий и джэшым къикӀари, ПщӀыхьэпӀэу и къуэм теплъами, Къепсэлъыр псори мызагъэу. Къэб."
@@ -738462,12 +738539,19 @@
     "ar": "بقلق ونفاد صبر، دون راحة",
     "synonyms": [
       "ПӀЕЙТЕЙУЭ"
+    ],
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "ПӀейтеягъ хэлъу, темыпыӀэу.",
+        "source": "Apaşev 2008"
+      }
     ]
   },
   {
     "id": "L-KBD-03542",
     "form": "мыкъут",
-    "literalMeaning": "миф. название породы очень крепкого дерева (встречается в нартском эпосе ) (myth. name of the breed is very strong wood (found in the nart epic))",
+    "literalMeaning": "Зи цӀэр нарт хъыбарыжьхэм къыхэщ жыг быдэ лъэпкъ.",
     "partOfSpeech": "noun",
     "examples": [
       "Уи ныбжьэгъур гъэпэж, удзыхэу и закъуэу утыку къыумынэ, зыщIэгъакъуэ, жыхуиIэщ. Ар цIыхугъэмрэ лIыгъэмрэ и зы хабзэ мыкъутэщ.",
@@ -738523,7 +738607,14 @@
     "tr": "obs. stiff black moustache.",
     "en": "the name of the kind of a very strong tree (found in the Nart epic)",
     "ru": "название породы очень крепкого дерева (встречается в нартском эпосе)",
-    "ar": "اسم شجرة شديدة الصلابة وردت في ملحمة النارت"
+    "ar": "اسم شجرة شديدة الصلابة وردت في ملحمة النارت",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Зи цӀэр нарт хъыбарыжьхэм къыхэщ жыг быдэ лъэпкъ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-KBD-03544",
@@ -738594,7 +738685,7 @@
   {
     "id": "L-KBD-03545",
     "form": "мылӀэжын",
-    "literalMeaning": "deathless, durable",
+    "literalMeaning": "Уахътыншэ, гъащӀэ кӀыхь зиӀэ.",
     "examples": [
       "МылIэжын щыIэкъым",
       "А щӀыналъэ дахэр уэ усакӀуэм МылӀэжын уэрэдкӀэ бгъэбжьыфӀащ. Хь. Хь."
@@ -738652,7 +738743,14 @@
     "tr": "ölümsüz, ebedî, uzun ömürlü (mıl'ejın)",
     "en": "immortal, eternal, long-living",
     "ru": "бессмертный, долговечный",
-    "ar": "خالد، أبديّ، لا يموت"
+    "ar": "خالد، أبديّ، لا يموت",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Уахътыншэ, гъащӀэ кӀыхь зиӀэ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-KBD-03546",
@@ -738718,7 +738816,7 @@
   {
     "id": "L-KBD-03547",
     "form": "мылпыж",
-    "literalMeaning": "icicle",
+    "literalMeaning": "Псы къыпыжыпӀэм пищӀэ мыл кӀыхь цӀыкӀухэр.",
     "partOfSpeech": "noun",
     "examples": [
       ".. Хъерлы и пащхьэ къитт мылпыж абрагъуэхэр цыпхыдзэу зыӀужыхьа бгъуэнщӀагъ. Ж. Б."
@@ -738772,12 +738870,19 @@
     "tr": "buz sarkıtı",
     "en": "icicle",
     "ru": "сосулька",
-    "ar": "مُعلّق جليديّ، إبرة جليد متدلّية"
+    "ar": "مُعلّق جليديّ، إبرة جليد متدلّية",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Псы къыпыжыпӀэм пищӀэ мыл кӀыхь цӀыкӀухэр.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-KBD-03548",
     "form": "мылъхупхъу",
-    "literalMeaning": "stepdaughter",
+    "literalMeaning": "ЗэлӀзэфызым язым къимылъхуа пхъу.",
     "partOfSpeech": "noun",
     "examples": [
       "Фыз мылъхуэ нэхърэ, бжэн лъхуэн",
@@ -738839,12 +738944,19 @@
     "en": "stepdaughter",
     "ru": "падчерица",
     "ar": "ربيبة (ابنة الزوج أو الزوجة من زواج سابق)",
-    "ady": "мылъфыпхъу"
+    "ady": "мылъфыпхъу",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "ЗэлӀзэфызым язым къимылъхуа пхъу.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-KBD-03549",
     "form": "мылъхуэс",
-    "literalMeaning": "slink",
+    "literalMeaning": "Игъуэ нэмысу къалъхуа.",
     "partOfSpeech": "noun",
     "examples": [
       "Фыз мылъхуэ нэхърэ, бжэн лъхуэн",
@@ -738901,12 +739013,19 @@
     "tr": "slink",
     "en": "a premature child",
     "ru": "недоносок",
-    "ar": "طفل خديج (مولود قبل أوانه)"
+    "ar": "طفل خديج (مولود قبل أوانه)",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Игъуэ нэмысу къалъхуа.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-KBD-03550",
     "form": "мылыф",
-    "literalMeaning": "last year's grass",
+    "literalMeaning": "ПамыупщӀу гъэ ежьа (техьа) удз.",
     "partOfSpeech": "noun",
     "examples": [
       "ТхьэкӀумэкӀыхьми мылыф щыӀэу шхын щхьэкӀэ зигъэлӀэнкъым. Дыщэ кӀ. ДыгъапӀэхэм удзыщӀэ цӀыкӀухэр мылыфым къыщыпхыжахэщ. Къ. Хь."
@@ -738963,7 +739082,14 @@
     "tr": "Geçen yılki ot",
     "en": "last year's grass",
     "ru": "прошлогодняя трава",
-    "ar": "عشب العام الماضي اليابس"
+    "ar": "عشب العام الماضي اليابس",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "ПамыупщӀу гъэ ежьа (техьа) удз.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-KBD-03551",
@@ -739030,7 +739156,7 @@
   {
     "id": "L-KBD-03552",
     "form": "мырамысэ",
-    "literalMeaning": "hominy",
+    "literalMeaning": "Нартыху хьэжыгъэм къыхэщӀыкӀа пӀастэ лъэпкъ.",
     "partOfSpeech": "noun",
     "examples": [
       "Гъатхэ унэр гъуанэщ, щыжаӀэм, мырамысэ дэупцӀэ жиӀащ пасэрейм. Ӏуащхь."
@@ -739081,12 +739207,19 @@
     "tr": "mısır lapası, mamalıga",
     "en": "hominy, cornmeal mush",
     "ru": "мамалыга",
-    "ar": "عصيدة الذرة (الماماليغا)"
+    "ar": "عصيدة الذرة (الماماليغا)",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Нартыху хьэжыгъэм къыхэщӀыкӀа пӀастэ лъэпкъ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-KBD-03554",
     "form": "мыст",
-    "literalMeaning": "it is the vernacular",
+    "literalMeaning": "Зи цӀэр ящыгъупщэжа дэтхэнэми щхьэкӀэ жаӀэ.",
     "partOfSpeech": "noun",
     "examples": [
       "Мыст.. къэкӀуэжа си гугъэщ.. Ӏэуес,"
@@ -739132,7 +739265,14 @@
     "tr": "falan",
     "en": "exactly this, precisely this",
     "ru": "это самое",
-    "ar": "إيه/ ما/ فلان"
+    "ar": "إيه/ ما/ فلان",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Зи цӀэр ящыгъупщэжа дэтхэнэми щхьэкӀэ жаӀэ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-KBD-03555",
@@ -739197,7 +739337,7 @@
   {
     "id": "L-KBD-03556",
     "form": "мыукӀытэ",
-    "literalMeaning": "shameless, shameless, unceremonious",
+    "literalMeaning": "УкӀытэ зимыӀэ, нэмыс зыхэмылъ.",
     "partOfSpeech": "adj",
     "examples": [
       "ЖызыIэн мыукIытэр ищIэни укIытэркъым",
@@ -739255,12 +739395,19 @@
     "tr": "utanmaz, arlanmaz, yüzsüz",
     "en": "shameless, unabashed, brazen",
     "ru": "бессовестный, беззастенчивый, бесцеремонный",
-    "ar": "وقح/ عديم الحياء/ صفيق/ لئيم"
+    "ar": "وقح/ عديم الحياء/ صفيق/ لئيم",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "УкӀытэ зимыӀэ, нэмыс зыхэмылъ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-KBD-03558",
     "form": "мыункӀыфӀ",
-    "literalMeaning": "inextinguishable",
+    "literalMeaning": "МыкӀуэдыж, зи лъэужь куэдрэ зекӀуэ.",
     "partOfSpeech": "adj",
     "examples": [
       "МыункӀыф мафӀэр къихьыну ди Сосрыкъуэу лӀы къуапцӀэм и Тхъуэжьейм зыредз... Нарт."
@@ -739315,7 +739462,14 @@
     "tr": "kararmaz, sönüp solmayan",
     "en": "unquenchable inextinguishable",
     "ru": "неугасимый",
-    "ar": "خالد النور، لا يخبو ولا ينطفئ"
+    "ar": "خالد النور، لا يخبو ولا ينطفئ",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "МыкӀуэдыж, зи лъэужь куэдрэ зекӀуэ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-KBD-03559",
@@ -739385,7 +739539,7 @@
   {
     "id": "L-KBD-03560",
     "form": "мышкӀур",
-    "literalMeaning": "некалорийный, несытный (о жидкой пище ) (noncaloric, nesytny (for liquid food))",
+    "literalMeaning": "Къэуат, асу зыщӀэмылъ.",
     "partOfSpeech": "adj",
     "examples": [
       "Хьэнтхъупс мышкӀур тӀэкӀу ирагъафэри ягъэтэджыжащ. фольк."
@@ -739441,12 +739595,19 @@
     "tr": "besleyici olmayan sulu yemek, yavan ve kalorisiz çorba",
     "en": "low-calorie, thin, watery (of liquid food)",
     "ru": "некалорийный, несытный, жидкий (о пище)",
-    "ar": "قليل الدسم والسعرات، مائيّ غير مشبع (عن الحساء)"
+    "ar": "قليل الدسم والسعرات، مائيّ غير مشبع (عن الحساء)",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Къэуат, асу зыщӀэмылъ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-KBD-03561",
     "form": "мышынэ-мыукӀытэ",
-    "literalMeaning": "brazen, shameless",
+    "literalMeaning": "Шыни укӀыти зимыӀэ (цӀыху).",
     "partOfSpeech": "adj",
     "examples": [
       "ЖызыIэн мыукIытэр ищIэни укIытэркъым",
@@ -739507,12 +739668,19 @@
     "tr": "korkusuz ve yüzsüz, küstah, arsız",
     "en": "brazen, insolent, shameless",
     "ru": "наглый, бессовестный",
-    "ar": "وقح، عديم الحياء، جريء على الباطل"
+    "ar": "وقح، عديم الحياء، جريء على الباطل",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Шыни укӀыти зимыӀэ (цӀыху).",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-KBD-03562",
     "form": "мыщӀэ",
-    "literalMeaning": "gem in a ring",
+    "literalMeaning": "Ӏэлъын, тхьэгъу хуэдэ хьэпшыпхэм ирагъэтӀысхьэ мывэ лъапӀэ.",
     "partOfSpeech": "noun",
     "examples": [
       "Хабзэ мыщIэр щхьэщытхъущ",
@@ -739570,7 +739738,14 @@
     "tr": "yüzük taşı, değerli taş",
     "en": "precious stone or jewel in a ring",
     "ru": "драгоценный камень в перстне",
-    "ar": "محظور/ ممنوع"
+    "ar": "محظور/ ممنوع",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Ӏэлъын, тхьэгъу хуэдэ хьэпшыпхэм ирагъэтӀысхьэ мывэ лъапӀэ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-KBD-03563",
