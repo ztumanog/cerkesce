@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T02:07:33.282Z",
+  "generatedAt": "2026-12-08T02:13:13.621Z",
   "trCyrillic": 0,
   "trArabic": 0,
   "enCyrillic": 0,
@@ -7,7 +7,7 @@
   "ruLatinWords": 0,
   "trEnglishFull": 0,
   "trEnglishMixed": 0,
-  "trEqualsEn": 82,
+  "trEqualsEn": 81,
   "trEmpty": 0,
   "enEmpty": 0,
   "arEmpty": 0,
@@ -206,10 +206,6 @@
         "value": "panda"
       },
       {
-        "id": "L-PANEL",
-        "value": "panel"
-      },
-      {
         "id": "L-PAPAYYA",
         "value": "papaya"
       },
@@ -220,6 +216,10 @@
       {
         "id": "L-PITSTSE",
         "value": "pizza"
+      },
+      {
+        "id": "L-PROTEIN",
+        "value": "protein"
       }
     ]
   }
