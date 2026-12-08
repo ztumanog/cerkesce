@@ -1,4 +1,25 @@
-﻿import verbConjugationsData from '../../../public/data/linguistic/verb-conjugations.json';
+import fs from 'fs';
+import path from 'path';
+
+function loadVerbConjugations(): Record<string, unknown> {
+  const candidates = [
+    path.join(process.cwd(), 'public', 'data', 'linguistic', 'verb-conjugations.json'),
+    path.resolve(__dirname, '../../../public/data/linguistic/verb-conjugations.json'),
+  ];
+  for (const filePath of candidates) {
+    try {
+      if (fs.existsSync(filePath)) {
+        const raw = fs.readFileSync(filePath, 'utf-8').replace(/^\uFEFF/, '');
+        return JSON.parse(raw) as Record<string, unknown>;
+      }
+    } catch {
+      // Fallback to next candidate or empty object
+    }
+  }
+  return {};
+}
+
+const verbConjugationsData = loadVerbConjugations();
 
 /**
  * P4-005: InflectionHandler
