@@ -388,6 +388,20 @@ yaratmamak için onların tercihi kabul edildi.
 **Sınırda kalan (değişiklik yok, not):** къыхэгъэщын `STAND_OUT` (выделить
 causativi), чыцэ `BUSH`.
 
+**Batch 59 (2026-12-08, blanket onay — otonom seri başlangıcı):** 20
+tek-tanımlı kayıt (L-SHCHYTKHUN … L-PSEEMYBLEZHU), 20 açıklama; havuz
+`16.268`. `validate:data` PASS. Concept notları (KARAR-16 ikinci onayı
+bekler): дэрбзэр `TONGUE→BEE?`, зэкъуэтыныгъэ `RELATIVE→UNITY?`, асыхьэту
+`AT_THAT_HOUR→SUDDENLY?`, хьэлу `FOOD→PORRIDGE?`, къегъэлын `RESCUE→?`,
+гъэхъеин `MOVE→WAKE_UP?`, уэзджынэ `PLANT→BELL?`, аркъэ
+`FOOD_DRINK→BOZA?`, къэджэдыхьын `MOVE→LOITER?`, псэемыблэжу
+`SELFLESSLY→BRAVELY?` (sınırda), лэпс `MIND→BROTH?`. Teyitli doğru:
+щытхъун `PRAISE`, бжэгъу `DOOR_FRAME`, ауз `VALLEY`, тхъэгъуэ `PROSPERITY`,
+хьэрып `ARAB`, адэжьхэр `ANCESTOR`, ныкъуэкъуэгъу `OPPONENT`, теплъэгъуэ
+`THEATER_ACT`, тхьэусыхэ `COMPLAINT`, зэчий `ABSTRACT_TALENT`, пэлъэщын
+`DEFEAT`, псэф `PREGNANT_ANIMAL`, гъэулъиин `SLANDER`, килограмм
+`KILOGRAM`.
+
 **Batch 36 düzeltmesi — тэрэз homonim ayrımı (2026-12-06, kullanıcı kaynak
 teyitli — native speaker; дыгэ-урыс + Адыгэбзэ псалъалъэ):** тэрэз **I** =
 см. тэмэм (doğru/tam) → L-TEREZ concept `CORRECT` **doğru çıktı**, Batch 36'da
