@@ -405,12 +405,39 @@ bekler): дэрбзэр `TONGUE→BEE?`, зэкъуэтыныгъэ `RELATIVE→
 **Batch 60 (2026-12-08, otonom):** 20 kayıt (L-PSEF … L-APXUEDIZRE), 20
 açıklama; havuz `16.248`. `validate:data` PASS. Concept notları: ут
 `BACK→ASSEMBLY?`, пыл `ANIMAL→ELEPHANT?`, иджыблагъэ `NOW→SOON?`, псыдзэ
-`EYEBROW→COLD_WATER?`, хъуржын `BAG→CUSHION?`, тафэ `SKIN→FIELD?`,
-апхуэдизрэ `DEGREE→ALWAYS?`, къэджэдыхьын `MOVE→LOITER?`, лэпс
-`MIND→BROTH?`. Teyitli doğru: пэжыжьэ `FAR`, хьэуазэ `STRAW`, ерэхъу
-`OK_LET_IT_BE`, ифын `EXPEL`, егъэсэн `TRAIN`, хьэпщхупщ `WORM`, шыгуху
-`DRIVER`, къупхъэ `SHOE_LAST`, псэф `PREGNANT_ANIMAL`, гъэулъиин `SLANDER`,
-килограмм `KILOGRAM`.
+`EYEBROW→FLOOD?`, хъуржын `BAG→CUSHION?`, тафэ `SKIN→PLAIN?`,
+апхуэдизрэ `DEGREE→?`, къэджэдыхьын `MOVE→LOITER?`, лэпс `MIND→BROTH?`.
+Teyitli doğru: пэжыжьэ `FAR`, хьэуазэ `STRAW`, ерэхъу `OK_LET_IT_BE`,
+ифын `EXPEL`, егъэсэн `TRAIN`, хьэпщхупщ `WORM`, шыгуху `DRIVER`, къупхъэ
+`SHOE_LAST`, псэф `PREGNANT_ANIMAL`, гъэулъиин `SLANDER`, килограмм
+`KILOGRAM`.
+
+**Batch 61 (2026-12-08):** adayların tamamı yazım anında paralel oturum
+tarafından zaten açıklamalandırılmıştı (0 kayıt yazıldı, çakışma yok).
+Concept notları Batch 21'e aktarıldı.
+
+**OTOMATİK SERİ (2026-12-08'ten itibaren):** Batch 62+ `auto_batch.py`
+(zırhlı döngü: round-trip format koruması + yazım-sonrası çakışma
+doğrulaması + HEAD-fark commit kontrolü) ile çalışır — batch başına 20
+kayıt, her batch kendi commit'iyle. Kullanıcı blanket onayı verdi
+(Amaltus teyidi concept şeridinde sürer).
+
+**KARAR-16 Concept Batch 21 (hazır, döngü sonrası uygulanacak — Amaltus
+KR-40k on-teyitli, Batch 59–61 notlarından):** 23 düzeltme önerisi + 9
+yeni kavram (UNITY, BROTH, ELEPHANT, MANY_TIMES, WIND_INSTRUMENT,
+UNDOUBTEDLY, VICTIM, ENGINEER, AMAZING) + VODKA registry değer düzeltmesi
+('duzıko'→'votka'). Öne çıkanlar: дэрбзэр `TONGUE→TAILOR`, хьэлу
+`FOOD→FLATBREAD`, уэзджынэ `PLANT→BELL`, аркъэ `FOOD_DRINK→VODKA`, ут
+`BACK→ASSEMBLY`, пыл `ANIMAL→ELEPHANT`, псыдзэ `EYEBROW→FLOOD`, тафэ
+`SKIN→PLAIN`, мэш-2 `RED→MILLET`, накъырэ `MORNING→WIND_INSTRUMENT`, щимэ
+`VESSEL→TRIANGLE`, шэчыншэу `PLANT_JUICE→UNDOUBTEDLY`, къэхьпэ
+`BRING_VERB→PROSTITUTE`, псэдзыгъэ `SELF_SACRIFICE→VICTIM`, задэ
+`GRANDFATHER→STEEP`, инженер `ONE→ENGINEER`, телъыджэлажьэ
+`MOUTH→AMAZING`, зыумысыжын `COME→CONFESS`, лэпс `MIND→BROTH`,
+къэджэдыхьын `MOVE→LOITER`, зэкъуэтыныгъэ `RELATIVE→UNITY`,
+иджыблагъэ `NOW→SOON`, апхуэдизрэ `DEGREE→MANY_TIMES`. Amaltus teyidiyle
+düşenler (concept doğru): асыхьэту `AT_THAT_HOUR`, къегъэлын `RESCUE`,
+гъэхъеин `MOVE`, псэемыблэжу `SELFLESSLY`, хъуржын `BAG`.
 
 **Batch 36 düzeltmesi — тэрэз homonim ayrımı (2026-12-06, kullanıcı kaynak
 teyitli — native speaker; дыгэ-урыс + Адыгэбзэ псалъалъэ):** тэрэз **I** =
