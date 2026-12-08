@@ -423313,7 +423313,7 @@
   {
     "id": "L-VERIFIED-00307",
     "form": "мыващхъуэ",
-    "literalMeaning": "купорос / Чазэп шыгъу лъэпкъыгъуэ",
+    "literalMeaning": "Чазэп шыгъу лъэпкъыгъуэ.",
     "partOfSpeech": "noun",
     "corpusFrequency": 7,
     "dialectVariants": {
@@ -423345,7 +423345,7 @@
     ],
     "root": "щхъу",
     "etymologyType": "native",
-    "meaning": "Göztaşı",
+    "meaning": "Чазэп шыгъу лъэпкъыгъуэ.",
     "rootId": "R-SCHKHWA",
     "dialect": "COMMON",
     "concept": "BLUE",
@@ -423368,7 +423368,14 @@
     "tr": "Göztaşı",
     "en": "vitriol, sulphate, copperas",
     "ru": "купорос / Чазэп шыгъу лъэпкъыгъуэ",
-    "ar": "زاج، كبريتات النحاس"
+    "ar": "زاج، كبريتات النحاس",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Чазэп шыгъу лъэпкъыгъуэ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-00308",
@@ -423408,7 +423415,7 @@
     ],
     "root": "бзэ",
     "etymologyType": "native",
-    "meaning": "tertemiz, pak, düzenli ve derli toplu",
+    "meaning": "Сыт щыгъуи къабзэу щыт, къабзэныр щытыкӀэу зыбгъэдэлъ.",
     "rootId": "R-QHABZ",
     "dialect": "COMMON",
     "concept": "NEAT",
@@ -423437,12 +423444,20 @@
     "ar": "نظيف وأنيق، طاهر",
     "synonyms": [
       "КЪАБЗЭ"
+    ],
+    "literalMeaning": "Сыт щыгъуи къабзэу щыт, къабзэныр щытыкӀэу зыбгъэдэлъ.",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Сыт щыгъуи къабзэу щыт, къабзэныр щытыкӀэу зыбгъэдэлъ.",
+        "source": "Apaşev 2008"
+      }
     ]
   },
   {
     "id": "L-VERIFIED-00309",
     "form": "хьэдзыгъуанэ",
-    "literalMeaning": "ARI",
+    "literalMeaning": "Жыг кугъуанэхэм ису шэрэзкӀэ уэ хьэдзэба-дзэ лъэпкъ.",
     "partOfSpeech": "noun",
     "corpusFrequency": 7,
     "dialectVariants": {
@@ -423477,7 +423492,7 @@
     "literalMeaningSource": "translations.tr (yuksek)",
     "root": "анэш",
     "etymologyType": "native",
-    "meaning": "yaban arısı, eşek arısı",
+    "meaning": "Жыг кугъуанэхэм ису шэрэзкӀэ уэ хьэдзэба-дзэ лъэпкъ.",
     "rootId": "R-ANA",
     "dialect": "COMMON",
     "concept": "WASP",
@@ -423502,7 +423517,14 @@
     "en": "wasp (insect)",
     "ru": "оса",
     "ar": "دبور",
-    "ady": "къэцыгъуан"
+    "ady": "къэцыгъуан",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Жыг кугъуанэхэм ису шэрэзкӀэ уэ хьэдзэба-дзэ лъэпкъ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-00310",
@@ -423565,7 +423587,7 @@
   {
     "id": "L-VERIFIED-00311",
     "form": "зыщыгъэгъупщэн",
-    "literalMeaning": "предать что-л",
+    "literalMeaning": "Уигу игъэхун, зэрыпщыгъупщэным хэтын.",
     "corpusFrequency": 7,
     "dialectVariants": {
       "adyghe": "зыщыгъэгъупщэн",
@@ -423596,7 +423618,7 @@
     ],
     "root": "пщэд",
     "etymologyType": "native",
-    "meaning": "unutmaya çalışmak, unutkanlığa bırakmak",
+    "meaning": "Уигу игъэхун, зэрыпщыгъупщэным хэтын.",
     "rootId": "R-GHUPSHCH",
     "partOfSpeech": "verb",
     "dialect": "COMMON",
@@ -423617,7 +423639,14 @@
     "tr": "unutmaya çalışmak, unutkanlığa bırakmak",
     "en": "put out of mind, consign to oblivion, forget",
     "ru": "предать что-л. забвению, забыть кого-что-л.",
-    "ar": "طوى في النسيان، نسي تماماً"
+    "ar": "طوى في النسيان، نسي تماماً",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Уигу игъэхун, зэрыпщыгъупщэным хэтын.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-00312",
@@ -423686,7 +423715,7 @@
   {
     "id": "L-VERIFIED-00313",
     "form": "бжьыхьэсэ",
-    "literalMeaning": "осенний сев / Бжьыхьэу яса",
+    "literalMeaning": "Бжьыхьэу яса; бжьыхьэм яса гъавэ, къэкӀыгъэ.",
     "partOfSpeech": "noun",
     "corpusFrequency": 7,
     "dialectVariants": {
@@ -423723,7 +423752,7 @@
     ],
     "root": "жьы",
     "etymologyType": "native",
-    "meaning": "winter",
+    "meaning": "Бжьыхьэу яса; бжьыхьэм яса гъавэ, къэкӀыгъэ.",
     "rootId": "R-ZHY",
     "dialect": "COMMON",
     "concept": "AUTUMN",
@@ -423743,12 +423772,19 @@
     "tr": "winter",
     "en": "autumn sowing, planting",
     "ru": "осенний сев / Бжьыхьэу яса",
-    "ar": "بذر خريفي، زراعة الخريف"
+    "ar": "بذر خريفي، زراعة الخريف",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Бжьыхьэу яса; бжьыхьэм яса гъавэ, къэкӀыгъэ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-00314",
     "form": "къихутэн",
-    "literalMeaning": "появиться, оказаться, очутиться внезапно внутри чего-л",
+    "literalMeaning": "ЗыщӀыпӀэ къыщыщӀидзын.",
     "corpusFrequency": 7,
     "dialectVariants": {
       "adyghe": "къихутэн",
@@ -423781,7 +423817,7 @@
     },
     "root": "ин",
     "etymologyType": "native",
-    "meaning": "ansızın ortaya çıkmak, kendini birden içinde bulmak",
+    "meaning": "ЗыщӀыпӀэ къыщыщӀидзын.",
     "rootId": "R-IN",
     "partOfSpeech": "verb",
     "dialect": "COMMON",
@@ -423802,7 +423838,14 @@
     "tr": "ansızın ortaya çıkmak, kendini birden içinde bulmak",
     "en": "suddenly appear, unexpectedly find oneself inside",
     "ru": "появиться, оказаться, очутиться внезапно внутри чего-л",
-    "ar": "ظهر فجأة في الداخل، وقع وسط"
+    "ar": "ظهر فجأة في الداخل، وقع وسط",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "ЗыщӀыпӀэ къыщыщӀидзын.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-00315",
@@ -423867,7 +423910,7 @@
   {
     "id": "L-VERIFIED-00316",
     "form": "абэ",
-    "literalMeaning": "верхняя одежда в виде ризы у мусульманских священников Ефэндхэм, хьаджэхэм…",
+    "literalMeaning": "Теубгъуа щӀыкӀэу муслъымэн динщӀакӀуэхэм ящыгъыу щыта щыгъын щӀыӀутелъ.",
     "partOfSpeech": "noun",
     "corpusFrequency": 7,
     "dialectVariants": {
@@ -423897,7 +423940,7 @@
     },
     "audioUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e7/%D0%90005%D0%B0%D0%B1%D1%8D.ogg",
     "etymologyType": "native",
-    "meaning": "cübbe, aba (din bilginlerinin giydiği üst giysi)",
+    "meaning": "Теубгъуа щӀыкӀэу муслъымэн динщӀакӀуэхэм ящыгъыу щыта щыгъын щӀыӀутелъ.",
     "rootId": "R-AB",
     "root": "аб",
     "rootForm": "аб",
@@ -423919,12 +423962,19 @@
     "tr": "cübbe, aba (din bilginlerinin giydiği üst giysi)",
     "en": "A tunic or robe worn above other clothing by Islamic clergy",
     "ru": "верхняя одежда в виде ризы у мусульманских священников Ефэндхэм, хьаджэхэм…",
-    "ar": "عباءة، جُبّة (رداء علماء الدين)"
+    "ar": "عباءة، جُبّة (رداء علماء الدين)",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Теубгъуа щӀыкӀэу муслъымэн динщӀакӀуэхэм ящыгъыу щыта щыгъын щӀыӀутелъ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-00318",
     "form": "елъыхын",
-    "literalMeaning": "спрыгнуть с чего-л",
+    "literalMeaning": "Лъэуэ, зыгуэрым епкӀыхын.",
     "corpusFrequency": 7,
     "dialectVariants": {
       "adyghe": "елъыхын",
@@ -423958,7 +424008,7 @@
     "root": "хы",
     "tr_status": "fixed_manual",
     "etymologyType": "native",
-    "meaning": "bir şeyden aşağı atlamak",
+    "meaning": "Лъэуэ, зыгуэрым епкӀыхын.",
     "rootId": "R-KHY",
     "partOfSpeech": "verb",
     "dialect": "COMMON",
@@ -423979,7 +424029,14 @@
     "tr": "bir şeyden aşağı atlamak",
     "en": "temperature",
     "ru": "спрыгнуть с чего-л",
-    "ar": "قفز من فوق إلى الأسفل"
+    "ar": "قفز من فوق إلى الأسفل",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Лъэуэ, зыгуэрым епкӀыхын.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-00319",
@@ -424015,7 +424072,7 @@
     },
     "root": "мэкъ",
     "etymologyType": "loanword",
-    "meaning": "nefret edilen, tiksinilen, yüzüne bakılmayan",
+    "meaning": "Жагъуэу ялъагъу, гум имыщӀасэ.",
     "rootId": "R-MYL_2",
     "partOfSpeech": "adj",
     "dialect": "COMMON",
@@ -424042,12 +424099,20 @@
     "tr": "nefret edilen, tiksinilen, yüzüne bakılmayan",
     "en": "hated, detested, loathed, odious",
     "ru": "ненавистный, противный",
-    "ar": "مكروه، بغيض، ممقوت"
+    "ar": "مكروه، بغيض، ممقوت",
+    "literalMeaning": "Жагъуэу ялъагъу, гум имыщӀасэ.",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Жагъуэу ялъагъу, гум имыщӀасэ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-00320",
     "form": "утхъуэн",
-    "literalMeaning": "замутиться / И къабзагъэ",
+    "literalMeaning": "И къабзагъэр фӀэкӀуэдын (ткӀуаткӀуэм).",
     "corpusFrequency": 7,
     "dialectVariants": {
       "adyghe": "утхъуэн",
@@ -424079,7 +424144,7 @@
     ],
     "root": "тхьэ",
     "etymologyType": "native",
-    "meaning": "bulanmak (su vb.), bulanıklaşmak",
+    "meaning": "И къабзагъэр фӀэкӀуэдын (ткӀуаткӀуэм).",
     "rootId": "R-UTKHU",
     "partOfSpeech": "verb",
     "dialect": "COMMON",
@@ -424100,7 +424165,14 @@
     "tr": "bulanmak (su vb.), bulanıklaşmak",
     "en": "become muddy, turbid, clouded or murky",
     "ru": "замутиться, помутнеть (о воде)",
-    "ar": "تكدّر، تعكّر، أصبح غامضاً"
+    "ar": "تكدّر، تعكّر، أصبح غامضاً",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "И къабзагъэр фӀэкӀуэдын (ткӀуаткӀуэм).",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-00321",
@@ -424130,7 +424202,7 @@
     "root": "хьэрэм",
     "wordFamilyId": "WF-KHE_3",
     "etymologyType": "native",
-    "meaning": "yumuşak huyluluk, uysallık",
+    "meaning": "Хьэрэмыгъэншэ псалъэм къытекӀа щыӀэцӀэ.",
     "rootId": "R-KHE_3",
     "dialect": "COMMON",
     "concept": "MORALITY",
@@ -424157,12 +424229,20 @@
     "tr": "yumuşak huyluluk, uysallık",
     "en": "gentleness, mildness",
     "ru": "незлобивость",
-    "ar": "وداعة، لين الطبع، عدم الأذى"
+    "ar": "وداعة، لين الطبع، عدم الأذى",
+    "literalMeaning": "Хьэрэмыгъэншэ псалъэм къытекӀа щыӀэцӀэ.",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Хьэрэмыгъэншэ псалъэм къытекӀа щыӀэцӀэ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-00322",
     "form": "епэсын",
-    "literalMeaning": "считать кого-л",
+    "literalMeaning": "Зыгуэрым зыгуэр хуэгъэфэщэн.",
     "corpusFrequency": 7,
     "dialectVariants": {
       "adyghe": "епэсын",
@@ -424195,7 +424275,7 @@
     "audioUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9c/%D0%950536%D0%B5%D0%BF%D1%8D%D1%81%D1%8B%D0%BD.ogg",
     "root": "пэ",
     "etymologyType": "native",
-    "meaning": "hakketmek",
+    "meaning": "Зыгуэрым зыгуэр хуэгъэфэщэн.",
     "rootId": "R-PES",
     "partOfSpeech": "verb",
     "dialect": "COMMON",
@@ -424216,12 +424296,19 @@
     "tr": "hakketmek",
     "en": "consider sb worthy of sth",
     "ru": "считать кого-л",
-    "ar": "يُكرم، يمنح، ينعم على بـ، يجده لائقاً بـ/ يفترض لـ"
+    "ar": "يُكرم، يمنح، ينعم على بـ، يجده لائقاً بـ/ يفترض لـ",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Зыгуэрым зыгуэр хуэгъэфэщэн.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-00323",
     "form": "лъэрыгъ",
-    "literalMeaning": "Üzengi",
+    "literalMeaning": "Уанэм и бгъуитӀымкӀэ фэ кӀапсэкӀэ бгъурыщӀа лъакъуэ игъэувапӀэ.",
     "partOfSpeech": "noun",
     "corpusFrequency": 7,
     "dialectVariants": {
@@ -424259,7 +424346,7 @@
     "literalMeaningSource": "translations.tr (yuksek)",
     "root": "лъэ",
     "etymologyType": "native",
-    "meaning": "Üzengi",
+    "meaning": "Уанэм и бгъуитӀымкӀэ фэ кӀапсэкӀэ бгъурыщӀа лъакъуэ игъэувапӀэ.",
     "rootId": "R-LHE",
     "dialect": "COMMON",
     "concept": "CRAFT",
@@ -424279,7 +424366,14 @@
     "tr": "Üzengi",
     "en": "stirrup",
     "ru": "стремя",
-    "ar": "الرِكاب (من أجزاء السرج)"
+    "ar": "الرِكاب (من أجزاء السرج)",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Уанэм и бгъуитӀымкӀэ фэ кӀапсэкӀэ бгъурыщӀа лъакъуэ игъэувапӀэ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-00324",
@@ -424342,7 +424436,7 @@
   {
     "id": "L-VERIFIED-00325",
     "form": "асфальт",
-    "literalMeaning": "asfaltlamak",
+    "literalMeaning": "Гъуэгу, уэрам, зекӀуапӀэ сытхэр зэрытрагъэжыкӀыу сагъызкӀэ гъэнщӀа пщагъэ фӀыцӀэщ.",
     "partOfSpeech": "noun",
     "corpusFrequency": 7,
     "dialectVariants": {
@@ -424365,7 +424459,7 @@
       "*Уэрамым асфальт телъхьэн."
     ],
     "etymologyType": "loanword",
-    "meaning": "asfaltlamak",
+    "meaning": "Гъуэгу, уэрам, зекӀуапӀэ сытхэр зэрытрагъэжыкӀыу сагъызкӀэ гъэнщӀа пщагъэ фӀыцӀэщ.",
     "wordFamilyId": "WF-ASFALT",
     "rootId": "R-ASFALT",
     "rootIds": [
@@ -424393,12 +424487,19 @@
     "ru": "асфальт || асфальтовый",
     "ar": "اسفلت، زفت",
     "integrationPeriod": "post_diaspora_regional",
-    "donorLanguage": "ru"
+    "donorLanguage": "ru",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Гъуэгу, уэрам, зекӀуапӀэ сытхэр зэрытрагъэжыкӀыу сагъызкӀэ гъэнщӀа пщагъэ фӀыцӀэщ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-00327",
     "form": "зэз",
-    "literalMeaning": "Öd, safra",
+    "literalMeaning": "Сэхураныр {тхьэмщӀыгъум къиутӀыпщ, къыхэкӀ ткӀуаткӀуэр} зэрыт шэрыб.",
     "partOfSpeech": "noun",
     "corpusFrequency": 7,
     "dialectVariants": {
@@ -424435,7 +424536,7 @@
       "АнэнэпIэсыр уэсым нэхърэ нэхъ щIыIэщ, зэзым нэхърэ нэхъ дыджщ",
       "Хьэбашэ  кӀэлъагъэплъри Къыдырхъан и кӀуэцӀым гум и пӀэкӀэ зэз зыб- жанэ илъу къегъуэт (хъаным и зэзыр куэдым ятрикъутэн ху- ейщ, абы гу зэрищӀын щыӀэкъым)."
     ],
-    "meaning": "Öd, safra",
+    "meaning": "Сэхураныр {тхьэмщӀыгъум къиутӀыпщ, къыхэкӀ ткӀуаткӀуэр} зэрыт шэрыб.",
     "rootId": "R-ZEZ",
     "dialect": "COMMON",
     "concept": "BODY_PART",
@@ -424455,7 +424556,14 @@
     "tr": "Öd, safra",
     "en": "gallbladder, bile, painful condition accompanied by vomiting with bile, biliary reflux, gastritis",
     "ru": "жёлчный пузырь, жёлчь, болезненное состояние, сопровождающееся рвотой с жёлчью",
-    "ar": "المرارة (في الإنسان وغيره)"
+    "ar": "المرارة (في الإنسان وغيره)",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Сэхураныр {тхьэмщӀыгъум къиутӀыпщ, къыхэкӀ ткӀуаткӀуэр} зэрыт шэрыб.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-00328",
@@ -424493,7 +424601,7 @@
     ],
     "root": "шы",
     "etymologyType": "native",
-    "meaning": "fearlessly, intrepidly",
+    "meaning": "Шынэ имыщӀэу.",
     "rootId": "R-SHY",
     "dialect": "COMMON",
     "concept": "FEAR",
@@ -424515,12 +424623,20 @@
     "tr": "fearlessly, intrepidly",
     "en": "fearlessly, without fear",
     "ru": "бесстрашно",
-    "ar": "بشجاعة، بلا خوف، بجسارة"
+    "ar": "بشجاعة، بلا خوف، بجسارة",
+    "literalMeaning": "Шынэ имыщӀэу.",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Шынэ имыщӀэу.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-00329",
     "form": "къыщыхутэн",
-    "literalMeaning": "оказаться, очутиться где-л",
+    "literalMeaning": "ЗанщӀэу зыщӀыпӀэ нэсын, къыщыщӀидзын.",
     "corpusFrequency": 7,
     "dialectVariants": {
       "adyghe": "къыщыхутэн",
@@ -424553,7 +424669,7 @@
     },
     "root": "щы",
     "etymologyType": "native",
-    "meaning": "Rastlamak",
+    "meaning": "ЗанщӀэу зыщӀыпӀэ нэсын, къыщыщӀидзын.",
     "rootId": "R-SHCH",
     "partOfSpeech": "verb",
     "dialect": "COMMON",
@@ -424574,7 +424690,14 @@
     "tr": "Rastlamak",
     "en": "find yourself swh, end up swh, be swh",
     "ru": "оказаться, очутиться где-л",
-    "ar": "وجد نفسه في، صادف وجوده في"
+    "ar": "وجد نفسه في، صادف وجوده في",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "ЗанщӀэу зыщӀыпӀэ нэсын, къыщыщӀидзын.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-00330",
@@ -424599,7 +424722,7 @@
       "*Штукатурыр къыкӀэрылъэлъыжащ."
     ],
     "etymologyType": "loanword",
-    "meaning": "fresk",
+    "meaning": "Блыным щахуэн папщӀэ къагъэсэбэп пшахъуэ, цемент, сэху зэхэщӀа, апхуэдэу зэхэщӀауэ блыным щахуэу кӀэрыжыхьа.",
     "wordFamilyId": "WF-SHTUKATUR",
     "rootId": "R-SHTUKATUR",
     "rootIds": [
@@ -424627,7 +424750,15 @@
     "tr": "fresk",
     "en": "plaster (mortar, layer)",
     "ru": "штукатурка (раствор, слой)",
-    "ar": "جصّ، ملاط، طبقة طلاء"
+    "ar": "جصّ، ملاط، طبقة طلاء",
+    "literalMeaning": "Блыным щахуэн папщӀэ къагъэсэбэп пшахъуэ, цемент, сэху зэхэщӀа, апхуэдэу зэхэщӀауэ блыным щахуэу кӀэрыжыхьа.",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Блыным щахуэн папщӀэ къагъэсэбэп пшахъуэ, цемент, сэху зэхэщӀа, апхуэдэу зэхэщӀауэ блыным щахуэу кӀэрыжыхьа.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-00331",
@@ -424872,7 +425003,7 @@
   {
     "id": "L-VERIFIED-00335",
     "form": "зэшын",
-    "literalMeaning": "скучать, тосковать по кому-чему-л",
+    "literalMeaning": "И нэгу зимыужьын.",
     "corpusFrequency": 7,
     "dialectVariants": {
       "adyghe": "зэщын",
@@ -424904,7 +425035,7 @@
     ],
     "root": "шы",
     "etymologyType": "native",
-    "meaning": "özlemek, hasret çekmek; sıkılmak",
+    "meaning": "И нэгу зимыужьын.",
     "rootId": "R-SHY",
     "partOfSpeech": "verb",
     "dialect": "COMMON",
@@ -424926,7 +425057,14 @@
     "en": "miss sb or sth, yearn for; be bored",
     "ru": "скучать, тосковать по кому-чему-л.",
     "ar": "مؤاخاة، تآخ",
-    "ady": "зэщын"
+    "ady": "зэщын",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "И нэгу зимыужьын.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-00336",
@@ -425084,7 +425222,7 @@
     },
     "root": "псалъэ",
     "etymologyType": "native",
-    "meaning": "geçim aracı, yaşamı sürdürmek için gereken imkân",
+    "meaning": "Псэун папщӀэ зыхуей, зыхэпсэукӀын (мылъку).",
     "rootId": "R-PSA",
     "partOfSpeech": "noun",
     "dialect": "COMMON",
@@ -425111,7 +425249,15 @@
     "tr": "geçim aracı, yaşamı sürdürmek için gereken imkân",
     "en": "necessary means of livelihood",
     "ru": "необходимые средства к существованию",
-    "ar": "وسائل العيش الضرورية، قوت الحياة"
+    "ar": "وسائل العيش الضرورية، قوت الحياة",
+    "literalMeaning": "Псэун папщӀэ зыхуей, зыхэпсэукӀын (мылъку).",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Псэун папщӀэ зыхуей, зыхэпсэукӀын (мылъку).",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-00339",
