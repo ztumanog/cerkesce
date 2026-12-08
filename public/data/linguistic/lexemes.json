@@ -361928,7 +361928,7 @@
       "adyghe": "тӀысыпӀэ",
       "kabardian": "тӀысыпӀэ"
     },
-    "notes": "Corpus v1.0 batch-2 (freq: 51, lang: ady, source: none) | anlam kopyalandi: KAV-ТӀЫСЫПӀЭ",
+    "notes": "Corpus v1.0 batch-2 (freq: 51, lang: ady, source: none) | anlam kopyalandi: KAV-ТӀЫСЫПӀЭ | KARAR-16 concept düzeltmesi (2026-12-08): ANIMAL -> SEAT (Amaltus KR-40k teyitli, Batch 59-61 notları)",
     "ipa": "/tʹǝ'sǝpʹɐ/",
     "examples": [
       "Нэмыс-къэмыс (е къэмыс-нэмыс) тIысыпIэ щIэкъущ",
@@ -361964,7 +361964,7 @@
       "L-CORPUS2-01687"
     ],
     "concept": "ANIMAL",
-    "conceptId": "ANIMAL",
+    "conceptId": "SEAT",
     "pos": "noun",
     "senses": [
       {
@@ -364176,7 +364176,7 @@
       "adyghe": "щӀэныгъэлӀ",
       "kabardian": "щӀэныгъэлӀ"
     },
-    "notes": "Corpus v1.0 batch-2 (freq: 42, lang: kbd, source: none) | anlam kopyalandi: KAV-ЩӀЭНЫГЪЭЛӀ | conceptId=EAT_UNDER miras oldugu icin temizlendi (WF=WF-SH1E).",
+    "notes": "Corpus v1.0 batch-2 (freq: 42, lang: kbd, source: none) | anlam kopyalandi: KAV-ЩӀЭНЫГЪЭЛӀ | conceptId=EAT_UNDER miras oldugu icin temizlendi (WF=WF-SH1E). | KARAR-16 concept düzeltmesi (2026-12-08): KNOW -> SCIENTIST (Amaltus KR-40k teyitli, Batch 59-61 notları)",
     "ipa": "/ɕʹɐnǝ'ʁɐɬʹ/",
     "examples": [
       "[Инал йогупсыс:] Мыпхуэдизу цӀэрыӀуэ хъуа, пщӀэшхуэ къызыхуащӀ щӀэныгъэлӀым Мэзкуу къыдэкӀыу ди хэкум нэкӀуэжыну щхьэ и нэ къикӀрэ, жиӀэу."
@@ -364204,7 +364204,7 @@
       "L-CORPUS2-02123"
     ],
     "concept": "KNOW",
-    "conceptId": "KNOW",
+    "conceptId": "SCIENTIST",
     "pos": "noun",
     "senses": [
       {
@@ -364427,7 +364427,7 @@
       "adyghe": "щӀыкӀэу",
       "kabardian": "щӀыкӀэу"
     },
-    "notes": "Corpus v1.0 batch-2 (freq: 41, lang: kbd, source: none) | homonim (anlam 2)",
+    "notes": "Corpus v1.0 batch-2 (freq: 41, lang: kbd, source: none) | homonim (anlam 2) | KARAR-16 concept düzeltmesi (2026-12-08): NAVY_BLUE -> SIMILARLY (Amaltus KR-40k teyitli, Batch 59-61 notları)",
     "ipa": "/'ɕʹǝtʹʂɐw/",
     "examples": [
       "[Фызабэм] и щхьэгъусэр пащтыхь зауэм пшэрыхь щӀыкӀэу хэкӀуэдащ."
@@ -364456,7 +364456,7 @@
       "L-CORPUS2-02168"
     ],
     "concept": "NAVY_BLUE",
-    "conceptId": "NAVY_BLUE",
+    "conceptId": "SIMILARLY",
     "pos": "conj",
     "senses": [
       {
@@ -364494,7 +364494,7 @@
       "adyghe": "игъащӀэм",
       "kabardian": "игъащӀэм"
     },
-    "notes": "Corpus v1.0 batch-2 (freq: 41, lang: kbd, source: none)",
+    "notes": "Corpus v1.0 batch-2 (freq: 41, lang: kbd, source: none) | KARAR-16 concept düzeltmesi (2026-12-08): LONG -> ALWAYS (Amaltus KR-40k teyitli, Batch 59-61 notları)",
     "ipa": "/jǝ'ʁɑ:ɕʹɐm/",
     "examples": [
       "ИгъащӀэм тхыгъэ зимыӀа лъэпкъым дежкӀэ ӀуэрыӀуатэр икъукӀэ лъапӀэщ. Ӏуашхь. Мусэ игъащӀэм жьакӀуэт, псэлъэн къригъажьэмэ, псэлъэфырт, жиӀэм удихьэхыу."
@@ -364529,7 +364529,7 @@
       "L-CORPUS2-02177"
     ],
     "concept": "LONG",
-    "conceptId": "LONG",
+    "conceptId": "ALWAYS",
     "pos": "adv",
     "senses": [
       {
@@ -365160,7 +365160,7 @@
       "adyghe": "ишъхьэкӀэ",
       "kabardian": "ищхьэкӀэ"
     },
-    "notes": "Corpus v1.0 batch-2 (freq: 40, lang: kbd, source: none)",
+    "notes": "Corpus v1.0 batch-2 (freq: 40, lang: kbd, source: none) | KARAR-16 concept düzeltmesi (2026-12-08): ABOVE -> SELF (Amaltus KR-40k teyitli, Batch 59-61 notları)",
     "ipa": "/jǝɕħɐtʹʂɐ/",
     "rootIds": [
       "R-SHCHH",
@@ -365189,7 +365189,7 @@
       "L-CORPUS2-02261"
     ],
     "concept": "ABOVE",
-    "conceptId": "ABOVE",
+    "conceptId": "SELF",
     "pos": "adv",
     "examples": [
       "Тхьэм и лӀыкӀуэ Екъуб жеӀэр, «ищхьэкӀэ къикӀ Ӏущыгъэр\", псом я нэхъапэу зэрыкъабзэр.",
@@ -366846,7 +366846,7 @@
       "adyghe": "хъумапӀэ",
       "kabardian": "хъумапӀэ"
     },
-    "notes": "Corpus v1.0 batch-2 (freq: 36, lang: kbd, source: none) | anlam kopyalandi: KAV-ХЪУМАПӀЭ",
+    "notes": "Corpus v1.0 batch-2 (freq: 36, lang: kbd, source: none) | anlam kopyalandi: KAV-ХЪУМАПӀЭ | KARAR-16 concept düzeltmesi (2026-12-08): SPARE -> STORAGE (Amaltus KR-40k teyitli, Batch 59-61 notları)",
     "ipa": "/χʷǝˈmɑ:pʹɐ/",
     "literalMeaningAdy": "Зыгуэр щахъумэ щӀапӀэ, псэуалъэ",
     "isLemma": true,
@@ -366874,7 +366874,7 @@
       "L-CORPUS2-02542"
     ],
     "concept": "SPARE",
-    "conceptId": "SPARE",
+    "conceptId": "STORAGE",
     "pos": "noun",
     "senses": [
       {
@@ -369766,7 +369766,7 @@
       "adyghe": "кӏэдзапӏ",
       "kabardian": "щӀэдзапӀэ"
     },
-    "notes": "Corpus v1.0 batch-2 (freq: 30, lang: kbd, source: none) | anlam kopyalandi: KAV-ЩӀЭДЗАПӀЭ | conceptId=EAT_UNDER miras oldugu icin temizlendi (WF=WF-SH1E).",
+    "notes": "Corpus v1.0 batch-2 (freq: 30, lang: kbd, source: none) | anlam kopyalandi: KAV-ЩӀЭДЗАПӀЭ | conceptId=EAT_UNDER miras oldugu icin temizlendi (WF=WF-SH1E). | KARAR-16 concept düzeltmesi (2026-12-08): KNOW -> BEGINNING (Amaltus KR-40k teyitli, Batch 59-61 notları)",
     "ipa": "/ɕʹɐ'dzɑ:pʹɐ/",
     "literalMeaningAdy": "Зыгуэрым и къегъэжьапӀэ, ублапӀэ",
     "isLemma": true,
@@ -369791,7 +369791,7 @@
       "L-CORPUS2-03185"
     ],
     "concept": "KNOW",
-    "conceptId": "KNOW",
+    "conceptId": "BEGINNING",
     "examples": [
       "Тхылъым и щӀэдзапӀэ."
     ],
@@ -372350,7 +372350,7 @@
       "adyghe": "папцӀэ",
       "kabardian": "папцӀэ"
     },
-    "notes": "Corpus v1.0 batch-2 (freq: 27, lang: kbd, source: none) | Kaynak: sukunov-1998 | homonim (anlam 2)",
+    "notes": "Corpus v1.0 batch-2 (freq: 27, lang: kbd, source: none) | Kaynak: sukunov-1998 | homonim (anlam 2) | KARAR-16 concept düzeltmesi (2026-12-08): LOVE -> SHARP (Amaltus KR-40k teyitli, Batch 59-61 notları)",
     "ipa": "/'pɑ:pʹtʹsɐ/",
     "examples": [
       "ЩӀихъауэ бгым къех иныжьым и бгъэм бжы папцӀэр [Япэнэс] пэщӀесэ."
@@ -372394,7 +372394,7 @@
       "L-CORPUS2-03635"
     ],
     "concept": "LOVE",
-    "conceptId": "LOVE",
+    "conceptId": "SHARP",
     "pos": "noun",
     "senses": [
       {
@@ -372428,7 +372428,7 @@
       "adyghe": "итӏысхьан",
       "kabardian": "итӀысхьэн"
     },
-    "notes": "Corpus v1.0 batch-2 (freq: 27, lang: kbd, source: none) | anlam kopyalandi: KAV-ИТӀЫСХЬЭН",
+    "notes": "Corpus v1.0 batch-2 (freq: 27, lang: kbd, source: none) | anlam kopyalandi: KAV-ИТӀЫСХЬЭН | KARAR-16 concept düzeltmesi (2026-12-08): GRANDMOTHER -> SIT_DOWN (Amaltus KR-40k teyitli, Batch 59-61 notları)",
     "ipa": "/jǝtʹǝs'ħɐn/",
     "literalMeaningAdy": "Зыгуэрым и кӀуэцӀым, и пащхьэм щытӀысын",
     "isLemma": true,
@@ -372459,7 +372459,7 @@
       "L-CORPUS2-03636"
     ],
     "concept": "GRANDMOTHER",
-    "conceptId": "GRANDMOTHER",
+    "conceptId": "SIT_DOWN",
     "examples": [
       "Гум итӀысхьэн.",
       "Сабийр анэм и куэщӀым итӀысхьащ."
@@ -372885,7 +372885,7 @@
       "adyghe": "ӏанатӏ",
       "kabardian": "ӀэнатӀэ"
     },
-    "notes": "Corpus v1.0 batch-2 (freq: 26, lang: kbd, source: none)",
+    "notes": "Corpus v1.0 batch-2 (freq: 26, lang: kbd, source: none) | KARAR-16 concept düzeltmesi (2026-12-08): FOREHEAD_DUTY -> DUTY (Amaltus KR-40k teyitli, Batch 59-61 notları)",
     "ipa": "/ʔɐ'nɑ:tʹɐ/",
     "examples": [
       "Тхьэмадэр къыщыдбгъэдыхьам ӀэнатӀэ ӀутщӀауэ екъуу дылажьэрт. Къэб."
@@ -372915,7 +372915,7 @@
       "L-CORPUS2-03753"
     ],
     "concept": "FOREHEAD_DUTY",
-    "conceptId": "FOREHEAD_DUTY",
+    "conceptId": "DUTY",
     "pos": "noun",
     "senses": [
       {
@@ -374515,7 +374515,7 @@
       "adyghe": "зэгурымыӀоныгъэ",
       "kabardian": "зэгурымыӀуэныгъэ"
     },
-    "notes": "Corpus v1.0 batch-2 (freq: 25, lang: kbd, source: none)",
+    "notes": "Corpus v1.0 batch-2 (freq: 25, lang: kbd, source: none) | KARAR-16 concept düzeltmesi (2026-12-08): SPEECH -> DISAGREEMENT (Amaltus KR-40k teyitli, Batch 59-61 notları)",
     "ipa": "/zɐgʷǝrǝmǝgʷɐ'nǝʁɐ/",
     "literalMeaningAdy": "Зэхэмызэгъэныгъэ, я Ӏуэху еплъыкӀэр зэтемыхуэныгъэ",
     "isLemma": true,
@@ -374549,7 +374549,7 @@
       "L-CORPUS2-04019"
     ],
     "concept": "SPEECH",
-    "conceptId": "SPEECH",
+    "conceptId": "DISAGREEMENT",
     "examples": [
       "ЦIыхухъу губзыгъэр и щхьэгъусэм нэмыскIэ бгъэдэтщи, я зэхуаку зэгурыIуэ дэлъщ. Мыхьэнэншэр",
       "ЗэгурымыIуэ бынунэм я мыгъуэщ",
@@ -374589,7 +374589,7 @@
       "adyghe": "къыфӀэмыӀуэхуу",
       "kabardian": "къыфӀэмыӀуэхуу"
     },
-    "notes": "Corpus v1.0 batch-2 (freq: 25, lang: kbd, source: none)",
+    "notes": "Corpus v1.0 batch-2 (freq: 25, lang: kbd, source: none) | KARAR-16 concept düzeltmesi (2026-12-08): ALL -> INDIFFERENTLY (Amaltus KR-40k teyitli, Batch 59-61 notları)",
     "ipa": "/qʹǝfʹɐmǝ'ʔʷɐxʷu:/",
     "examples": [
       "Хъыджэбзым къэхъуар къыфӀэмыӀуэхуу щыст."
@@ -374624,7 +374624,7 @@
       "L-CORPUS2-04021"
     ],
     "concept": "ALL",
-    "conceptId": "ALL",
+    "conceptId": "INDIFFERENTLY",
     "pos": "adv",
     "senses": [
       {
