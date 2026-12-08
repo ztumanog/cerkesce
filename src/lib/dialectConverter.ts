@@ -238,8 +238,12 @@ export function convertAdyToKbd(word: string): string {
   c = c.replace(/къухьэ/g, "кхъухь");
   c = c.replace(/къо/g, "къуэ");
   c = c.replace(/ао/g, "эу");
-  c = c.replace(/о(?=[ндбгтпзсжкщш])/g, "уэ");
-  c = c.replace(/о$/g, "уэ");
+  c = c.replace(/тӀо(?=[щч][Ӏӏ]|щы[щч])/g, "___MASK_T1O___");
+  const isRussianLoan = /(?:[ёю]|^обшъ|^фдож|ственн|технолог|ци[еяи]|пропаганд|ионер$)/i.test(c);
+  if (!isRussianLoan) {
+    c = c.replace(/о(?=[ндбгтпзсжкщш])/g, "уэ");
+    c = c.replace(/о$/g, "уэ");
+  }
   c = c.replace(/офы$/, "уэху");
 
   // 'ф' ezici kuralı. (Maskelediğimiz yeni 'ф'ler ve фӀ korunacak)
@@ -265,6 +269,7 @@ export function convertAdyToKbd(word: string): string {
   c = c.replace(/___MASK_FY___/g, "фы");
   c = c.replace(/___MASK_F___/g, "ф");       // Çözüm: шъу -> ф
   c = c.replace(/___MASK_TY___/g, "ды");
+  c = c.replace(/___MASK_T1O___/g, "тӀо");
 
   c = c.replace(/хуы(?=[нмзстдкпбг]|$)/g, "ху");
    c = c.replace(/уы/g, "у");
