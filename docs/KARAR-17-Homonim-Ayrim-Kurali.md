@@ -564,6 +564,21 @@ dili), урысыбзэ `TONGUE→RUSSIAN_LANGUAGE`, нагъуэ
 `CUT` (остричь). **Denetim ilerlemesi:** ~320/2.875 (tur 1–6; 108
 düzeltme).
 
+**KARAR-16 Concept Batch 28 (2026-12-08, UYGULANDI — denetim turu 7,
+kayıt 321–375, Amaltus KR-40k on-teyitli):** **14 düzeltme** + **7 yeni
+kavram** (DIARRHEA, NINTH, GREYHOUND, POULTRY, DISCIPLINE, BOXWOOD,
+LAG_BEHIND). `validate:data` PASS. Düzeltmeler: ныбажэ `FOX→DIARRHEA`
+(понос — ishal!), хьэджафэ `SPEECH→GREYHOUND` (борзая — tazı!),
+джэдкъаз `ANIMAL→POULTRY` (домашняя птица), чэщей `PLANT_KINGDOM→BOXWOOD`
+(самшит — şimşir), ебгъуанэ `SURFACE→NINTH` (девятый — dokuzuncu),
+дисциплинэ `CONE→DISCIPLINE`, къыщыгъупщэн `MORNING→FORGET` (забыть),
+щыуагъэншэ `COMPASSION→CORRECT` (безошибочный — tam zıttı!), акъмыкъ
+`SLOW→FOOL`, лалэ `NOT→WEAK` (вялый), къэгъэлэлэн `VERB→LOOSEN`,
+зегъэлэлэхын `SEA→SAG` (свешиваться), зыгъэлъэгъуэн `MELODY→SHOW_OFF`,
+къуэзэрыхьын `HOUSE→LAG_BEHIND`. Amaltus teyidiyle düşen: къегъэшэн
+`MARRY` (женить). **Denetim ilerlemesi:** ~375/2.875 (tur 1–7; 122
+düzeltme).
+
 **Batch 36 düzeltmesi — тэрэз homonim ayrımı (2026-12-06, kullanıcı kaynak
 teyitli — native speaker; дыгэ-урыс + Адыгэбзэ псалъалъэ):** тэрэз **I** =
 см. тэмэм (doğru/tam) → L-TEREZ concept `CORRECT` **doğru çıktı**, Batch 36'da
