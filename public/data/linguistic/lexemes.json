@@ -353930,19 +353930,21 @@
     "corpusFrequency": 124,
     "dialectVariants": {
       "kabardian": "упщӀэ",
-      "adyghe": "упкӏэ"
+      "adyghe": "упкӀэ"
     },
-    "notes": "Corpus v1.0 batch-2 (freq: 124, lang: kbd, source: none) | Kaynak: sukunov-1998",
+    "notes": "Corpus v1.0 batch-2 | Багъы П.М., Fahri Huvaj, Abaze İbrahim Alhas ve Murat Topçu (упщӀэ II / keçe, Doğu) kaynaklarıyla Doğu/KBD lehçesi kesinleştirildi; Batı karşılığı упкӀэ (L-UPK-E). Soru anlamındaki L-UPSHCH1E-SORU'dan ayrıdır.",
     "ipa": "/'wǝpʹɕʹɐ/",
     "examples": [
-      "Абы [Идархэ Темрыкъуэпщым] упщӀэр и щӀэлъынт, уафэр и тепӀэнт."
+      "Абы [Идархэ Темрыкъуэпщым] упщӀэр и щӀэлъынт, уафэр и тепӀэнт. (Нэгумэ Шорэ / Багъы П.М.)",
+      "Ущыджэлэнур пщӀэтэмэ, упщӀэ бгъэтӀылъынт. (Псалъэжьхэр / Багъы П.М.)",
+      "УпщӀэ вакъэкӀэ унэм щӀэтын. (Багъы П.М.)"
     ],
-    "literalMeaningAdy": "Мэлыц зэгущу гъэпцӀа щӀакӀуэ с",
+    "literalMeaningAdy": "Мэлыц зэгущу гъэпцӀа щӀакӀуэ с. ху. къызыхащӀыкӀ хьэпшып.",
     "isLemma": true,
     "rootIds": [
       "R-UPSHCH"
     ],
-    "wordFamilyId": "WF-GUSCH",
+    "wordFamilyId": "WF-UPSHCH",
     "derivation": {
       "rootIds": [
         "R-UPSHCH"
@@ -353960,11 +353962,11 @@
       "sukunov-1998"
     ],
     "literalMeaningSource": "translations.tr (yuksek)",
-    "root": "гущӀ",
+    "root": "упщӀ",
     "etymologyType": "native",
     "meaning": "keçe (Doğu)",
     "rootId": "R-UPSHCH",
-    "dialect": "COMMON",
+    "dialect": "KBD",
     "legacyIds": [
       "L-CORPUS2-00522"
     ],
@@ -353986,7 +353988,14 @@
     "en": "felt",
     "ru": "войлок",
     "ar": "لباد",
-    "ady": "упкӏэ"
+    "ady": "упкӀэ",
+    "sources": [
+      "Адыгэбзэ Псалъалъэ (Багъы П.М.)",
+      "Fahri Huvaj",
+      "Abaze İbrahim Alhas",
+      "Murat Topçu (cerkessozluk.com)",
+      "sukunov-1998"
+    ]
   },
   {
     "id": "L-O",
@@ -400802,11 +400811,11 @@
     "corpusFrequency": 13,
     "dialectVariants": {
       "adyghe": "упкӀэ",
-      "kabardian": "упкӀэ"
+      "kabardian": "упщӀэ"
     },
-    "notes": "Corpus v1.0 batch-2 (freq: 13, lang: ady, source: none)",
-    "isLemma": false,
-    "ipa": "/pʹtʹʂɐn/",
+    "notes": "Batı ADY 'keçe' kaydı (Fahri Huvaj ve Murat Topçu /wpt͡ʃa/ teyitli); Doğu/KBD karşılığı упщӀэ (L-UPSHCH-E).",
+    "isLemma": true,
+    "ipa": "/wpt͡ʃa/",
     "translations": {
       "tr": "keçe, kalın dövme yün (Batı)",
       "ar": "اللبّاد",
@@ -400847,7 +400856,12 @@
     "tr": "keçe, kalın dövme yün (Batı)",
     "en": "felt, thick wool felt",
     "ru": "войлок",
-    "ar": "اللبّاد"
+    "ar": "اللبّاد",
+    "sources": [
+      "Fahri Huvaj",
+      "Murat Topçu (cerkessozluk.com)",
+      "0.Ady-Ady_AIG.json"
+    ]
   },
   {
     "id": "L-UGHEK-OTYN",
@@ -2245592,34 +2245606,35 @@
   {
     "id": "L-UPSHCH1E-SORU",
     "form": "упщӀэ",
-    "dialect": "COMMON",
+    "dialect": "KBD",
     "pos": "noun",
     "partOfSpeech": "noun",
-    "meaning": "soru, sual (öz Çerkesçe)",
-    "tr": "soru, sual (öz Çerkesçe)",
-    "en": "question",
-    "ru": "вопрос",
+    "meaning": "soru, sual (Doğu)",
+    "tr": "soru, sual (Doğu)",
+    "en": "question (East Circassian)",
+    "ru": "вопрос (каб.)",
     "ady": "упчӀэ",
     "translations": {
-      "tr": "soru, sual (öz Çerkesçe)",
-      "en": "question",
-      "ru": "вопрос",
+      "tr": "soru, sual (Doğu)",
+      "en": "question (East Circassian)",
+      "ru": "вопрос (каб.)",
       "ar": "سؤال"
     },
     "senses": [
       {
-        "tr": "soru, sual (öz Çerkesçe)",
-        "en": "question",
-        "ru": "вопрос",
-        "ar": "سؤال",
+        "tr": "soru, sual (Doğu)",
+        "en": "question (East Circassian)",
+        "ru": "вопрос (каб.)",
         "translations": {
           "ar": "سؤال"
         }
       }
     ],
     "examples": [
-      "упщӀэ хуэгъэувын: to ask/put a question",
-      "упщӀэ гъэувын: to pose/raise a question"
+      "УпщӀэ щӀэщхъуркъым, щӀэщхъу щӀэнэркъым. (Псалъэжьхэр / Багъы П.М.)",
+      "УпщӀэ ехьэлӀэн — akıl danışmak, tavsiye almak. (Багъы П.М.; cerkessozluk.com)",
+      "УпщӀэ тын — задавать вопрос; упщӀэ хуэгъэувын — soru yöneltmek.",
+      "УпщӀэ къыущаткӀи, зыгуэр къыуатынщ. (БищӀо Б.Ч. — МелыӀыч, 456)"
     ],
     "dialectVariants": {
       "kabardian": "упщӀэ",
@@ -2245636,10 +2245651,17 @@
     "conceptId": "QUESTION",
     "etymologyType": "native",
     "isLemma": true,
-    "notes": "Kullanıcı kürasyonu (Açık Mektep): 'soru / question' anlamında KBD isim kaydı (keçe anlamlı L-UPSHCH-E'den ayrı). ADY lehçe kaydı: упчӀэ.",
+    "notes": "Doğu/KBD isim kaydı (упщӀэ I): Fahri Huvaj, Багъы П.М., БищӀо Б.Ч., Abaze İbrahim Alhas ve Murat Topçu (cerkessozluk.com) teyitli. Batı/ADY karşılığı упчӀэ (L-UPCH1E); keçe anlamlı eşsesli L-UPSHCH-E'den ayrıdır.",
     "_source": "user-curation-2026-adim26",
     "ipa": "/'wǝpʹɕʹɐ/",
-    "ar": "سؤال"
+    "ar": "سؤال",
+    "sources": [
+      "Адыгэбзэ Псалъалъэ (Багъы П.М.)",
+      "КӀыщокъуэ Алим и Бзэм и Псалъалъэ (БищӀо Б.Ч.)",
+      "Fahri Huvaj",
+      "Abaze İbrahim Alhas",
+      "Murat Topçu (cerkessozluk.com)"
+    ]
   },
   {
     "id": "L-SAMOKRITIK",
@@ -2248026,5 +2248048,60 @@
     "en": "to read, read out",
     "ru": "читать, прочитывать",
     "wordFamilyId": "WF-J"
+  },
+  {
+    "id": "L-UPCH1E",
+    "form": "упчӀэ",
+    "dialect": "ADY",
+    "pos": "noun",
+    "partOfSpeech": "noun",
+    "isLemma": true,
+    "ipa": "/wptʂʼa/",
+    "ipaSource": "cerkessozluk.com (Murat Topçu)",
+    "rootId": "R-UPCH1E",
+    "rootIds": [
+      "R-UPCH1E"
+    ],
+    "root": "упчӀэ",
+    "rootForm": "упчӀэ",
+    "wordFamilyId": "WF-UPCH1E",
+    "etymologyType": "native",
+    "concept": "QUESTION",
+    "conceptId": "QUESTION",
+    "tr": "soru, sual (Batı Adığece)",
+    "meaning": "soru, sual (Batı Adığece)",
+    "en": "question, inquiry (West Circassian)",
+    "ru": "вопрос, запрос (адыг.)",
+    "ar": "سؤالٌ، استفسارٌ",
+    "translations": {
+      "tr": "soru, sual (Batı Adığece)",
+      "en": "question, inquiry (West Circassian)",
+      "ru": "вопрос, запрос (адыг.)",
+      "ar": "سؤالٌ، استفسارٌ"
+    },
+    "senses": [
+      {
+        "tr": "soru, sual (Batı Adığece)",
+        "en": "question, inquiry (West Circassian)",
+        "ru": "вопрос, запрос (адыг.)",
+        "ar": "سؤالٌ، استفسارٌ",
+        "translations": {
+          "ar": "سؤالٌ، استفسارٌ"
+        }
+      }
+    ],
+    "dialectVariants": {
+      "adyghe": "упчӀэ",
+      "kabardian": "упщӀэ"
+    },
+    "examples": [
+      "УпчӀэ тамыгъ — soru işareti. (Murat Topçu / cerkessozluk.com)",
+      "УпчӀэжь ехьылӀэн — danışmak; упчӀэ фэгъэуцун — soru yöneltmek. (cerkessozluk.com)"
+    ],
+    "sources": [
+      "Fahri Huvaj (Türkçe-Adıgece Sözlük)",
+      "Murat Topçu (cerkessozluk.com)"
+    ],
+    "notes": "Batı/ADY temel isim maddesi; Fahri Huvaj (soru: Doğu упщӀэ / Batı упчӀэ) ve Murat Topçu (/wptʂʼa/) üzerinden R-UPCH1E / WF-UPCH1E kök ailesine eklendi."
   }
 ]
