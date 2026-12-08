@@ -507471,7 +507471,7 @@
   {
     "id": "L-VERIFIED-01834",
     "form": "убэ",
-    "literalMeaning": "scandal",
+    "literalMeaning": "НэгъуэщӀ зыгуэрым мыхъумыщӀагъэ хужыӀэныгъэ.",
     "partOfSpeech": "noun",
     "corpusFrequency": 5,
     "dialectVariants": {
@@ -507506,7 +507506,7 @@
     ],
     "homonymGroupId": "HG-убэ",
     "homonymIndex": 2,
-    "meaning": "dedikodu, kötüleme",
+    "meaning": "НэгъуэщӀ зыгуэрым мыхъумыщӀагъэ хужыӀэныгъэ.",
     "rootId": "R-UBE",
     "dialect": "COMMON",
     "concept": "POOR",
@@ -507526,7 +507526,14 @@
     "tr": "dedikodu, kötüleme",
     "en": "slander, gossip, rumours",
     "ru": "злословие, пересуды",
-    "ar": "نميمة، قيل وقال، اغتياب"
+    "ar": "نميمة، قيل وقال، اغتياب",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "НэгъуэщӀ зыгуэрым мыхъумыщӀагъэ хужыӀэныгъэ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-01835",
@@ -507616,12 +507623,12 @@
     ],
     "root": "гу",
     "etymologyType": "native",
-    "meaning": "güler yüz göstermek, konuksever ve sıcak davranmak",
+    "meaning": "Гуапэу зыгуэрым хущытын.",
     "dialect": "KBD",
     "dialectNote": "Kbd kaynakli",
     "frequency": 5,
     "wordFamilyId": "WF-BORROWING",
-    "literalMeaning": "sevecen davranmak",
+    "literalMeaning": "Гуапэу зыгуэрым хущытын.",
     "rootId": "R-GU",
     "partOfSpeech": "verb",
     "concept": "FAVOR",
@@ -507641,7 +507648,14 @@
     "tr": "güler yüz göstermek, konuksever ve sıcak davranmak",
     "en": "be cordial or kind to someone, show hospitality to sb",
     "ru": "быть радушным, добрым по отношению к кому-л.",
-    "ar": "أحسن وفادته، أكرمه، تلطف معه"
+    "ar": "أحسن وفادته، أكرمه، تلطف معه",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Гуапэу зыгуэрым хущытын.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-01837",
@@ -507677,11 +507691,11 @@
     ],
     "root": "гу",
     "etymologyType": "native",
-    "meaning": "anlaşma, sözleşme, antlaşma",
+    "meaning": "ЗэгурыӀуэныгъэ, зэрыгъэбыдэу Ӏуэхугъуэ гуэркӀэ зэкъуэувэныгъэ (тхыгъэкӀэ е псалъэкӀэ).",
     "dialect": "COMMON",
     "dialectNote": "Ady kaynakli",
     "wordFamilyId": "WF-BORROWING",
-    "literalMeaning": "anlaşma",
+    "literalMeaning": "ЗэгурыӀуэныгъэ, зэрыгъэбыдэу Ӏуэхугъуэ гуэркӀэ зэкъуэувэныгъэ (тхыгъэкӀэ е псалъэкӀэ).",
     "rootId": "R-GU",
     "concept": "DOCUMENT",
     "conceptId": "DOCUMENT",
@@ -507703,12 +507717,19 @@
     "ar": "عقد، اتفاقية، معاهدة",
     "synonyms": [
       "ЗЭГУРЫӀУЭНЫГЪЭ"
+    ],
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "ЗэгурыӀуэныгъэ, зэрыгъэбыдэу Ӏуэхугъуэ гуэркӀэ зэкъуэувэныгъэ (тхыгъэкӀэ е псалъэкӀэ).",
+        "source": "Apaşev 2008"
+      }
     ]
   },
   {
     "id": "L-VERIFIED-01838",
     "form": "зэтеуэн",
-    "literalMeaning": "къызэтеуэн",
+    "literalMeaning": "ЩхьэтепӀэр теуэу зэтепӀа хъун (пхъуантэр). Пхъуантэр зэтеуащ.",
     "corpusFrequency": 5,
     "dialectVariants": {
       "adyghe": "зэтеуэн",
@@ -507736,7 +507757,7 @@
     "ipa": "/zɐte:'wɐn/",
     "root": "хы",
     "etymologyType": "native",
-    "meaning": "üst üste vurmak",
+    "meaning": "ЩхьэтепӀэр теуэу зэтепӀа хъун (пхъуантэр). Пхъуантэр зэтеуащ.",
     "rootId": "R-KHY",
     "partOfSpeech": "verb",
     "dialect": "COMMON",
@@ -507757,7 +507778,14 @@
     "tr": "üst üste vurmak",
     "en": "fall apart, collapse, close, slam (about a chest, a suitcase, etc.)",
     "ru": "къызэтеуэн",
-    "ar": "انطبق، أُغلق بقوة (كالصندوق أو الحقيبة)"
+    "ar": "انطبق، أُغلق بقوة (كالصندوق أو الحقيبة)",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "ЩхьэтепӀэр теуэу зэтепӀа хъун (пхъуантэр). Пхъуантэр зэтеуащ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-01839",
@@ -507819,7 +507847,7 @@
   {
     "id": "L-VERIFIED-01840",
     "form": "къыхуэхьын",
-    "literalMeaning": "хуэхьын",
+    "literalMeaning": "Зыгуэрым зыгуэр къегъэхъулӀэн (гуауэ, гуфӀэгъуэ). Мыгъуагъэ къыхуэхьын.",
     "corpusFrequency": 5,
     "dialectVariants": {
       "adyghe": "къыхуэхьын",
@@ -507855,7 +507883,7 @@
     ],
     "root": "щхьэ",
     "etymologyType": "native",
-    "meaning": "birine getirip götürmek; birinin adına sunmak, kaçırmak; kaldırmak; yormak",
+    "meaning": "Зыгуэрым зыгуэр къегъэхъулӀэн (гуауэ, гуфӀэгъуэ). Мыгъуагъэ къыхуэхьын.",
     "rootId": "R-SHHYE",
     "partOfSpeech": "verb",
     "dialect": "COMMON",
@@ -507876,7 +507904,14 @@
     "tr": "birine getirip götürmek; birinin adına sunmak, kaçırmak; kaldırmak; yormak",
     "en": "bring or take sth to sb swh, or on sb's behalf; kidnap for sb; raise, lift sth; interpret as",
     "ru": "принести, отнести кому-л. что-л.; поднести (пищу ко рту, очки к глазам)",
-    "ar": "يربط"
+    "ar": "يربط",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Зыгуэрым зыгуэр къегъэхъулӀэн (гуауэ, гуфӀэгъуэ). Мыгъуагъэ къыхуэхьын.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-01841",
@@ -507915,7 +507950,7 @@
     },
     "root": "фэ",
     "etymologyType": "loanword",
-    "meaning": "baştan sona, aralıksız, bütünüyle",
+    "meaning": "ДэнэкӀи зэлъэӀэсу, зэрыщыту, зыри къэмынэу.",
     "rootId": "R-Z",
     "dialect": "COMMON",
     "concept": "WHOLLY",
@@ -507938,12 +507973,20 @@
     "tr": "baştan sona, aralıksız, bütünüyle",
     "en": "completely, uniformly, all over",
     "ru": "сплошь, целиком, полностью",
-    "ar": "بالكامل، كلياً، برمّته"
+    "ar": "بالكامل، كلياً، برمّته",
+    "literalMeaning": "ДэнэкӀи зэлъэӀэсу, зэрыщыту, зыри къэмынэу.",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "ДэнэкӀи зэлъэӀэсу, зэрыщыту, зыри къэмынэу.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-01842",
     "form": "дэгуэшын",
-    "literalMeaning": "разделить, распределить что-л",
+    "literalMeaning": "Зыгуэрым щӀыгъуу зыгуэр гуэшын.",
     "corpusFrequency": 5,
     "dialectVariants": {
       "adyghe": "дэгуэшын",
@@ -507970,7 +508013,7 @@
     },
     "root": "гу",
     "etymologyType": "native",
-    "meaning": "biriyle birlikte bölüşmek, paylaştırmak, dağıtmak",
+    "meaning": "Зыгуэрым щӀыгъуу зыгуэр гуэшын.",
     "dialect": "KBD",
     "dialectNote": "Kbd kaynakli",
     "frequency": 5,
@@ -507998,7 +508041,14 @@
     "tr": "biriyle birlikte bölüşmek, paylaştırmak, dağıtmak",
     "en": "divide, share or distribute something together with someone",
     "ru": "разделить, распределить что-л",
-    "ar": "تقاسم، وزّع مع شخص"
+    "ar": "تقاسم، وزّع مع شخص",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Зыгуэрым щӀыгъуу зыгуэр гуэшын.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-01843",
@@ -508061,7 +508111,7 @@
   {
     "id": "L-VERIFIED-01844",
     "form": "щытхъын",
-    "literalMeaning": "çekmek, istemek",
+    "literalMeaning": "Щылъэфын, зэфӀэптхъыурэ щыгъэкӀын (щыгъын сытхэм хужаӀэ).",
     "corpusFrequency": 5,
     "dialectVariants": {
       "adyghe": "щытхъын",
@@ -508091,7 +508141,7 @@
     "root": "щы",
     "wordFamilyId": "WF-SHCH",
     "etymologyType": "native",
-    "meaning": "çekip çıkarmak, sıyırıp çıkarmak (giysi)",
+    "meaning": "Щылъэфын, зэфӀэптхъыурэ щыгъэкӀын (щыгъын сытхэм хужаӀэ).",
     "rootId": "R-SHCH",
     "partOfSpeech": "verb",
     "dialect": "COMMON",
@@ -508112,12 +508162,19 @@
     "tr": "çekip çıkarmak, sıyırıp çıkarmak (giysi)",
     "en": "pull off, tear off (clothes)",
     "ru": "сорвать, содрать (одежду)",
-    "ar": "يَنْزَع عن .. بالعنف، يخلع عن .. بقوة"
+    "ar": "يَنْزَع عن .. بالعنف، يخلع عن .. بقوة",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Щылъэфын, зэфӀэптхъыурэ щыгъэкӀын (щыгъын сытхэм хужаӀэ).",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-01845",
     "form": "щхьэпрылъэтын",
-    "literalMeaning": "перелететь через что-л",
+    "literalMeaning": "Лъэтауэ укӀуэурэ зыгуэрым и щӀыӀукӀэ щхьэпрыкӀын.",
     "corpusFrequency": 5,
     "dialectVariants": {
       "adyghe": "щхьэпрылъэтын",
@@ -508154,7 +508211,7 @@
     ],
     "root": "щхьэ",
     "etymologyType": "native",
-    "meaning": "üzerinden uçup geçmek",
+    "meaning": "Лъэтауэ укӀуэурэ зыгуэрым и щӀыӀукӀэ щхьэпрыкӀын.",
     "rootId": "R-LHET",
     "partOfSpeech": "verb",
     "dialect": "COMMON",
@@ -508175,7 +508232,14 @@
     "tr": "üzerinden uçup geçmek",
     "en": "fly over or across sth, fly above sth",
     "ru": "перелететь через что-л",
-    "ar": "حلّق فوق، طار عابراً"
+    "ar": "حلّق فوق، طار عابراً",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Лъэтауэ укӀуэурэ зыгуэрым и щӀыӀукӀэ щхьэпрыкӀын.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-01846",
@@ -508213,7 +508277,7 @@
     ],
     "root": "нэ",
     "etymologyType": "native",
-    "meaning": "liyakat madalyası",
+    "meaning": "ЕхъулӀэныгъэ гуэрым е лӀыхъужьыгъэм папщӀэ ят, металл цӀухэм хъурей пӀащӀэу къыхэщӀыкӀа дамыгъэ.",
     "dialect": "COMMON",
     "dialectNote": "Ady kaynakli",
     "rootId": "R-NE",
@@ -508236,12 +508300,20 @@
     "tr": "liyakat madalyası",
     "en": "medal",
     "ru": "медаль",
-    "ar": "ميدالية، وسام"
+    "ar": "ميدالية، وسام",
+    "literalMeaning": "ЕхъулӀэныгъэ гуэрым е лӀыхъужьыгъэм папщӀэ ят, металл цӀухэм хъурей пӀащӀэу къыхэщӀыкӀа дамыгъэ.",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "ЕхъулӀэныгъэ гуэрым е лӀыхъужьыгъэм папщӀэ ят, металл цӀухэм хъурей пӀащӀэу къыхэщӀыкӀа дамыгъэ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-01847",
     "form": "мэлыжьыхь",
-    "literalMeaning": "NİSAN",
+    "literalMeaning": "Илъэсым и еплӀанэ мазэ.",
     "partOfSpeech": "noun",
     "corpusFrequency": 5,
     "dialectVariants": {
@@ -508280,7 +508352,7 @@
     "literalMeaningSource": "translations.tr (yuksek)",
     "root": "жьы",
     "etymologyType": "native",
-    "meaning": "nisan ayı",
+    "meaning": "Илъэсым и еплӀанэ мазэ.",
     "rootId": "R-ZH",
     "dialect": "COMMON",
     "concept": "TIME",
@@ -508301,7 +508373,14 @@
     "en": "April",
     "ru": "мэлыжьыхь: см.",
     "ar": "أبريل",
-    "ady": "мэлыжъыхь"
+    "ady": "мэлыжъыхь",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Илъэсым и еплӀанэ мазэ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-01848",
@@ -508340,7 +508419,7 @@
     },
     "root": "щхьэ",
     "etymologyType": "native",
-    "meaning": "serbest çalışan, girişimci",
+    "meaning": "ДэӀэпыкъуэгъуи имыӀэу, езыри зыми дэмыӀэпыкъуу, зи щхьэ закъуэм хуэлажьэ.",
     "rootId": "R-SHCHH",
     "dialect": "COMMON",
     "concept": "FREELANCER",
@@ -508366,7 +508445,15 @@
     "tr": "serbest çalışan, girişimci",
     "en": "private owner, sole proprietor",
     "ru": "частник, единоличник",
-    "ar": "عامل لحسابه الخاص، مالك فردي"
+    "ar": "عامل لحسابه الخاص، مالك فردي",
+    "literalMeaning": "ДэӀэпыкъуэгъуи имыӀэу, езыри зыми дэмыӀэпыкъуу, зи щхьэ закъуэм хуэлажьэ.",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "ДэӀэпыкъуэгъуи имыӀэу, езыри зыми дэмыӀэпыкъуу, зи щхьэ закъуэм хуэлажьэ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-01849",
@@ -508608,7 +508695,7 @@
   {
     "id": "L-VERIFIED-01853",
     "form": "молэ",
-    "literalMeaning": "molla (молэ — din adamı, Arapça ödünç)",
+    "literalMeaning": "Муслъымэн диным и лэжьакӀуэ.",
     "partOfSpeech": "noun",
     "corpusFrequency": 5,
     "dialectVariants": {
@@ -508647,7 +508734,7 @@
     "literalMeaningSource": "translations.tr (yuksek)",
     "root": "ныкъуэ",
     "etymologyType": "native",
-    "meaning": "molla, din hocası",
+    "meaning": "Муслъымэн диным и лэжьакӀуэ.",
     "rootId": "R-NYK",
     "dialect": "COMMON",
     "concept": "MULLAH",
@@ -508667,7 +508754,14 @@
     "tr": "molla, din hocası",
     "en": "mullah",
     "ru": "мулла",
-    "ar": "المُّلا، رجل دين إسلامي"
+    "ar": "المُّلا، رجل دين إسلامي",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Муслъымэн диным и лэжьакӀуэ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-01855",
@@ -508704,7 +508798,7 @@
     ],
     "root": "хъум",
     "etymologyType": "native",
-    "meaning": "Bulanmak",
+    "meaning": "ФӀей хъун, жэбзауэ щымытыжын.",
     "rootId": "R-UTKHU",
     "partOfSpeech": "verb",
     "dialect": "COMMON",
@@ -508727,12 +508821,20 @@
     "tr": "Bulanmak",
     "en": "grow muddy, clouded (for example, about water)",
     "ru": "замутиться (напр. о воде)",
-    "ar": "تعكّر، تكدّر (الماء)"
+    "ar": "تعكّر، تكدّر (الماء)",
+    "literalMeaning": "ФӀей хъун, жэбзауэ щымытыжын.",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "ФӀей хъун, жэбзауэ щымытыжын.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-01856",
     "form": "лъапсей",
-    "literalMeaning": "род, семья, причиняющая вред кому-л",
+    "literalMeaning": "Лъэпкъ угъурсыз.",
     "partOfSpeech": "noun",
     "corpusFrequency": 5,
     "dialectVariants": {
@@ -508770,7 +508872,7 @@
     ],
     "root": "лъэ",
     "etymologyType": "native",
-    "meaning": "bela getiren soy, uğursuz veya zararlı aile",
+    "meaning": "Лъэпкъ угъурсыз.",
     "rootId": "R-LHE",
     "dialect": "COMMON",
     "concept": "CLAN_LINEAGE",
@@ -508793,12 +508895,19 @@
     "ar": "عشيرة أو أسرة تجلب الأذى",
     "synonyms": [
       "ЛЪАПӀЭ"
+    ],
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Лъэпкъ угъурсыз.",
+        "source": "Apaşev 2008"
+      }
     ]
   },
   {
     "id": "L-VERIFIED-01857",
     "form": "тхьэмбылей",
-    "literalMeaning": "мед. туберкулез легких / Жьэн уз .",
+    "literalMeaning": "Жьэн уз (тхьэмбылыр а узым щиӀыгъым деж жаӀэ).",
     "partOfSpeech": "noun",
     "corpusFrequency": 5,
     "dialectVariants": {
@@ -508834,7 +508943,7 @@
     ],
     "root": "тхьэ",
     "etymologyType": "native",
-    "meaning": "akciğer veremi, tüberküloz",
+    "meaning": "Жьэн уз (тхьэмбылыр а узым щиӀыгъым деж жаӀэ).",
     "rootId": "R-TKHEMBYL",
     "dialect": "COMMON",
     "concept": "DISEASE",
@@ -508854,7 +508963,14 @@
     "tr": "akciğer veremi, tüberküloz",
     "en": "tuberculosis of the lungs",
     "ru": "мед. туберкулез легких / Жьэн уз .",
-    "ar": "سلّ رئوي، تدرّن الرئة"
+    "ar": "سلّ رئوي، تدرّن الرئة",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Жьэн уз (тхьэмбылыр а узым щиӀыгъым деж жаӀэ).",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-01858",
@@ -508973,7 +509089,7 @@
   {
     "id": "L-VERIFIED-01860",
     "form": "пхэнжу",
-    "literalMeaning": "так, как нужно, наоборот, неправильно / Зэрыщытын хуейм хуэмыдэу,…",
+    "literalMeaning": "Зэрыщытын хуейм хуэмыдэу, зэгъэдзэкӀауэ, ӀуэнтӀауэ, Ӏушэу.",
     "partOfSpeech": "adv",
     "corpusFrequency": 5,
     "dialectVariants": {
@@ -509006,7 +509122,7 @@
       "rule": "compound"
     },
     "etymologyType": "native",
-    "meaning": "aksine",
+    "meaning": "Зэрыщытын хуейм хуэмыдэу, зэгъэдзэкӀауэ, ӀуэнтӀауэ, Ӏушэу.",
     "rootId": "R-PKHE",
     "dialect": "COMMON",
     "concept": "NOT",
@@ -509026,7 +509142,14 @@
     "tr": "aksine",
     "en": "not in the right way; to the contrary, wrong",
     "ru": "так, как нужно, наоборот, неправильно / Зэрыщытын хуейм хуэмыдэу,…",
-    "ar": "على العكس، خطأً، بصورة معكوسة"
+    "ar": "على العكس، خطأً، بصورة معكوسة",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Зэрыщытын хуейм хуэмыдэу, зэгъэдзэкӀауэ, ӀуэнтӀауэ, Ӏушэу.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-01861",
@@ -509110,7 +509233,7 @@
     },
     "audioUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ed/%D0%91001%D0%B1.ogg",
     "etymologyType": "noise",
-    "meaning": "b (",
+    "meaning": "Адыгэ алфавитым и ещанэ хьэрф.",
     "wordFamilyId": "WF-B",
     "rootId": "R-B",
     "rootIds": [
@@ -509144,7 +509267,15 @@
     "tr": "b (",
     "en": "Circassian; alphabet",
     "ru": "б: третья буква кабардино-черкесского алфавита",
-    "ar": "الحرف الثاني من الألفباء الشركسية ويعني (كثير)"
+    "ar": "الحرف الثاني من الألفباء الشركسية ويعني (كثير)",
+    "literalMeaning": "Адыгэ алфавитым и ещанэ хьэрф.",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Адыгэ алфавитым и ещанэ хьэрф.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-01863",
@@ -509208,7 +509339,7 @@
   {
     "id": "L-VERIFIED-01864",
     "form": "нэрыгъ",
-    "literalMeaning": "sharp-tongued",
+    "literalMeaning": "Ерыщ (цӀыхум ехьэлӀа-уэ).",
     "partOfSpeech": "adj",
     "corpusFrequency": 5,
     "dialectVariants": {
@@ -509245,7 +509376,7 @@
     "literalMeaningSource": "translations.ru->tr (orta)",
     "root": "нэ",
     "etymologyType": "native",
-    "meaning": "inatçı, dik kafalı, söz geçmez (kişi)",
+    "meaning": "Ерыщ (цӀыхум ехьэлӀа-уэ).",
     "dialect": "COMMON",
     "dialectNote": "Ady kaynakli",
     "rootId": "R-NE",
@@ -509269,12 +509400,19 @@
     "tr": "inatçı, dik kafalı, söz geçmez (kişi)",
     "en": "stubborn, obstinate (of a person)",
     "ru": "упрямый (о человеке)",
-    "ar": "مضايقة، إزعاج، معاندة"
+    "ar": "مضايقة، إزعاج، معاندة",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Ерыщ (цӀыхум ехьэлӀа-уэ).",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-01865",
     "form": "псыкъелъэ",
-    "literalMeaning": "Şelale",
+    "literalMeaning": "ЛъэгапӀэ гуэрым къехуэх псы; псыкъехуэх.",
     "partOfSpeech": "noun",
     "corpusFrequency": 5,
     "dialectVariants": {
@@ -509313,7 +509451,7 @@
     "literalMeaningSource": "translations.tr (yuksek)",
     "root": "псы",
     "etymologyType": "native",
-    "meaning": "şelale, çağlayan",
+    "meaning": "ЛъэгапӀэ гуэрым къехуэх псы; псыкъехуэх.",
     "rootId": "R-PSY",
     "dialect": "COMMON",
     "concept": "EARTH_GLOBE",
@@ -509334,7 +509472,14 @@
     "en": "waterfall",
     "ru": "водопад",
     "ar": "شلّال، مسقط ماء",
-    "ady": "псыкъефэх"
+    "ady": "псыкъефэх",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "ЛъэгапӀэ гуэрым къехуэх псы; псыкъехуэх.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-01866",
