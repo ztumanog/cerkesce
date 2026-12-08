@@ -365,8 +365,14 @@ homonim geri alması**. `validate:data` PASS.
 **L-BAZ homonim düzeltmesi (KARAR-17 ihlali giderimi):** Batch 53'te баз
 kaydına (concept `BET` — bahis, homonim II) yazılan avlu tanımı (homonim I:
 колхозный двор) geri alındı (meaning→'bahis', literalMeaning→'база',
-explanations kaldırıldı). **Kuyruk:** баз I (avlu/`FARMYARD`) ayrı kayıt
-olarak açılacak — tanım Apashev'de ve Batch 53 snapshot'ında mevcut.
+explanations kaldırıldı). **Güncelleme (aynı gün):** paralel oturumun
+kendi literal hattı revert'ten sonra kaydı yeniden yazdı ve anlamları
+birleştirdi (meaning: 'bahis, iddia; çiftlik avlusu/üs' — iki homonim tek
+kayıtta, çeviriler zaten corpus'tan birleşik geliyordu). Ping-pong riski
+nedeniyle birleştirilmiş hal kabul edildi; **L-BAZ-2 açılışı iptal
+edildi**. Kayıt, KARAR-17'nin katı ayrım kuralının bilinen istisnası
+olarak burada tutulur (GOV ileride ayrıştırmak isterse snapshot'ta
+pre-batch53 hali mevcut).
 
 **Convergence (paralel oturum, 8 kayıt):** зэшыгъуэ→`BOREDOM`, итхъэн→`DRAW`,
 егъэзыхыгъуэ→`SLOPE`, ямылейуэ→`EXCEPTIONALLY`, щолэхъу→`HORSE`,
