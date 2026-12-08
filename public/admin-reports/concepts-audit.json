@@ -1,20 +1,13 @@
 {
-  "generatedAt": "2026-12-08T03:25:15.376Z",
+  "generatedAt": "2026-12-08T03:38:55.407Z",
   "emptyConceptIds": 0,
   "legacyConceptIdRecords": 0,
   "legacyConceptIdValues": 0,
   "conceptIdMismatch": 0,
-  "conceptFieldMismatch": 72,
-  "wfDanglingConceptRefs": 1,
-  "wfDanglingConceptValues": 1,
+  "conceptFieldMismatch": 0,
+  "wfDanglingConceptRefs": 0,
+  "wfDanglingConceptValues": 0,
   "emptyConceptSamples": [],
   "legacyRecordSamples": [],
-  "wfDanglingSamples": [
-    {
-      "wfId": "WF-PSE",
-      "dangling": [
-        "SELF_SACRIFICE"
-      ]
-    }
-  ]
+  "wfDanglingSamples": []
 }
