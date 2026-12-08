@@ -641,6 +641,21 @@ CONTRADICTION). `validate:data` PASS. Düzeltmeler: куцӀ `BODY_PART→BRAIN`
 кӀантӀэ `SLIM_FIGURE`. **Denetim ilerlemesi:** ~595/2.875 (tur 1–12; 172
 düzeltme).
 
+**KARAR-16 Concept Batch 33 (2026-12-08, UYGULANDI — denetim turu 12,
+kayıt 596–650, VERIFIED serisi, Amaltus KR-40k on-teyitli):** **16
+düzeltme** + **11 yeni kavram** (UNFRIENDLY, MADAPOLAM, NOT_ONLY, ONE_EACH,
+GRAYING, SCALD, HORSE_THIEF, PELLET, FERTILIZE, LEZGIN, TOUSLE) + ARROW
+değer düzeltmesi ('Yay'→'ok'). `validate:data` PASS. Öne çıkanlar: шыдыгъу
+`HORSE→HORSE_THIEF` (конокрад — at hırsızı!), лезгин `MAN→LEZGIN`, щыкъун
+`BREAK_OFF_VERB→FODDER` (kümes yemi), шабзэшэ `TONGUE→ARROW` (ok), бру
+`AGRICULTURE→DRILL` (бурав — matkap), чэсей `CHERRY→MADAPOLAM` (kumaş!),
+тхъугъэ `BLUE→GRAYING` (седина — ak saç), гъэвэпхъын `WATER→SCALD`
+(haşlamak), гъэпшэрын `CLOUD→FERTILIZE` (gübrelemek), шэпхъ `FOR→PELLET`
+(saçma), гъэделэн `YEAR→DECEIVE` (kandırmak), нэгъыф `FACE→UNFRIENDLY`,
+лъаджэ `LAME→SHORT`, къыщымынэу `NOT→NOT_ONLY`, зэрызэ `ONE→ONE_EACH`,
+къэгъэубэлэцын `SPARE→TOUSLE`. Amaltus teyidiyle düşen: пылъхьэн `PLACE`.
+**Denetim ilerlemesi:** ~650/2.875 (tur 1–13; 188 düzeltme).
+
 **Batch 36 düzeltmesi — тэрэз homonim ayrımı (2026-12-06, kullanıcı kaynak
 teyitli — native speaker; дыгэ-урыс + Адыгэбзэ псалъалъэ):** тэрэз **I** =
 см. тэмэм (doğru/tam) → L-TEREZ concept `CORRECT` **doğru çıktı**, Batch 36'da
