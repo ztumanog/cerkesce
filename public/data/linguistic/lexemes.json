@@ -280007,7 +280007,7 @@
   {
     "id": "L-KEEUNEXUN",
     "form": "къэунэхун",
-    "literalMeaning": "возникнуть, появиться / Щ",
+    "literalMeaning": "ЩӀэуэ дунейм къытехъуэн, къежьэн.",
     "corpusFrequency": 10,
     "dialectVariants": {
       "adyghe": "къэунэхун",
@@ -280038,7 +280038,7 @@
     },
     "root": "унэг",
     "etymologyType": "native",
-    "meaning": "ortaya çıkmak, meydana gelmek, doğmak (yıldız, olay vb.)",
+    "meaning": "ЩӀэуэ дунейм къытехъуэн, къежьэн.",
     "rootId": "R-UNE",
     "partOfSpeech": "verb",
     "dialect": "COMMON",
@@ -280062,7 +280062,14 @@
     "tr": "ortaya çıkmak, meydana gelmek, doğmak (yıldız, olay vb.)",
     "en": "arise, appear, come into existence",
     "ru": "возникнуть, появиться",
-    "ar": "يظهر"
+    "ar": "يظهر",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "ЩӀэуэ дунейм къытехъуэн, къежьэн.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-HEREMYGHENSHEU",
@@ -280127,7 +280134,7 @@
   {
     "id": "L-BOKHSHE",
     "form": "бохъшэ",
-    "literalMeaning": "кошелек / Ахъшалъэ",
+    "literalMeaning": "Ахъшалъэ.",
     "partOfSpeech": "noun",
     "corpusFrequency": 10,
     "dialectVariants": {
@@ -280162,7 +280169,7 @@
     ],
     "root": "шэ",
     "etymologyType": "native",
-    "meaning": "cüzdan, para kesesi, bohça",
+    "meaning": "Ахъшалъэ.",
     "rootId": "R-SHE2",
     "dialect": "COMMON",
     "legacyIds": [
@@ -280185,7 +280192,14 @@
     "tr": "cüzdan, para kesesi, bohça",
     "en": "purse, wallet, money pouch",
     "ru": "кошелёк",
-    "ar": "محفظة"
+    "ar": "محفظة",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Ахъшалъэ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-TEMYXUEU",
@@ -280322,7 +280336,7 @@
     },
     "root": "ин",
     "etymologyType": "native",
-    "meaning": "discord",
+    "meaning": "Зэбиин псалъэм къытекӀа щыӀэцӀэщ.",
     "rootId": "R-IN",
     "dialect": "COMMON",
     "legacyIds": [
@@ -280351,12 +280365,20 @@
     "tr": "discord",
     "en": "enmity, animosity",
     "ru": "вражда",
-    "ar": "عداوة، خصومة، بغضاء"
+    "ar": "عداوة، خصومة، بغضاء",
+    "literalMeaning": "Зэбиин псалъэм къытекӀа щыӀэцӀэщ.",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Зэбиин псалъэм къытекӀа щыӀэцӀэщ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-UENZHAKE",
     "form": "уэнжакъ",
-    "literalMeaning": "baca",
+    "literalMeaning": "Жьэгухэм, хьэкухэм кунэщӀ лъагэу тращӀыхь Ӏугъуэ икӀыпӀэ.",
     "partOfSpeech": "noun",
     "corpusFrequency": 10,
     "dialectVariants": {
@@ -280387,7 +280409,7 @@
     },
     "literalMeaningSource": "translations.tr (yuksek)",
     "etymologyType": "native",
-    "meaning": "baca",
+    "meaning": "Жьэгухэм, хьэкухэм кунэщӀ лъагэу тращӀыхь Ӏугъуэ икӀыпӀэ.",
     "rootId": "R-UENZHAQH",
     "root": "уэнжакъ",
     "rootForm": "уэнжакъ",
@@ -280413,7 +280435,14 @@
     "en": "stove pipe",
     "ru": "печная труба",
     "ar": "مدخنة، أنبوب الموقد",
-    "ady": "онджэкъ"
+    "ady": "онджэкъ",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Жьэгухэм, хьэкухэм кунэщӀ лъагэу тращӀыхь Ӏугъуэ икӀыпӀэ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-MEY-2",
@@ -280489,7 +280518,7 @@
   {
     "id": "L-SHCHKHUEMCH",
     "form": "щхъуэмч",
-    "literalMeaning": "плод каштана посевного / Щхъу",
+    "literalMeaning": "Щхъуэмч жыгым къыпыкӀэ дэ.",
     "partOfSpeech": "noun",
     "corpusFrequency": 10,
     "dialectVariants": {
@@ -280520,7 +280549,7 @@
     ],
     "root": "щхъу",
     "etymologyType": "native",
-    "meaning": "kestane meyvesi",
+    "meaning": "Щхъуэмч жыгым къыпыкӀэ дэ.",
     "rootId": "R-SCHKHWA",
     "dialect": "COMMON",
     "legacyIds": [
@@ -280543,12 +280572,19 @@
     "tr": "kestane meyvesi",
     "en": "chestnut nut",
     "ru": "плод каштана посевного",
-    "ar": "كستناء، أبو فروة"
+    "ar": "كستناء، أبو فروة",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Щхъуэмч жыгым къыпыкӀэ дэ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-ALYDZH",
     "form": "алыдж",
-    "literalMeaning": "устар. грек, эллин",
+    "literalMeaning": "Пасэм щыгъуэ грекхэм зэреджэу щыта.",
     "partOfSpeech": "noun",
     "corpusFrequency": 10,
     "dialectVariants": {
@@ -280581,7 +280617,7 @@
     "audioUrl": "https://upload.wikimedia.org/wikipedia/commons/7/73/%D0%90171%D0%B0%D0%BB%D1%8B%D0%B4%D0%B6.ogg",
     "root": "лыгъэ",
     "etymologyType": "native",
-    "meaning": "yunan",
+    "meaning": "Пасэм щыгъуэ грекхэм зэреджэу щыта.",
     "rootId": "R-LYG",
     "dialect": "COMMON",
     "legacyIds": [
@@ -280604,7 +280640,14 @@
     "tr": "yunan",
     "en": "Greek, Hellen",
     "ru": "устар. грек, эллин",
-    "ar": "يوناني، إغريقي"
+    "ar": "يوناني، إغريقي",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Пасэм щыгъуэ грекхэм зэреджэу щыта.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-REVOLYUTSE",
@@ -280666,7 +280709,7 @@
   {
     "id": "L-ELEN",
     "form": "елэн",
-    "literalMeaning": "vaşak",
+    "literalMeaning": "Джэду лъэпкъыгъуэм хыхьэ хьэкӀэкхъуэкӀэ ябгэщ.",
     "corpusFrequency": 10,
     "dialectVariants": {
       "adyghe": "елэн",
@@ -280699,7 +280742,7 @@
     "audioUrl": "https://upload.wikimedia.org/wikipedia/commons/d/de/%D0%950432%D0%B5%D0%BB%D1%8D%D0%BD.ogg",
     "root": "лэжь",
     "etymologyType": "native",
-    "meaning": "vaşak",
+    "meaning": "Джэду лъэпкъыгъуэм хыхьэ хьэкӀэкхъуэкӀэ ябгэщ.",
     "rootId": "R-LEZH",
     "partOfSpeech": "noun",
     "dialect": "COMMON",
@@ -280723,7 +280766,14 @@
     "tr": "vaşak",
     "en": "lynx",
     "ru": "рысь",
-    "ar": "وشق (حيوان مفترس)"
+    "ar": "وشق (حيوان مفترس)",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Джэду лъэпкъыгъуэм хыхьэ хьэкӀэкхъуэкӀэ ябгэщ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-UKUEEIN",
@@ -280912,7 +280962,7 @@
   {
     "id": "L-GHUEZHKUIY",
     "form": "гъуэжькуий",
-    "literalMeaning": "HORTUM rüzgâr ~u",
+    "literalMeaning": "Жьы кӀэрахъуэ.",
     "partOfSpeech": "noun",
     "corpusFrequency": 10,
     "dialectVariants": {
@@ -280948,7 +280998,7 @@
     ],
     "root": "гъуэ",
     "etymologyType": "native",
-    "meaning": "HORTUM rüzgâr ~u",
+    "meaning": "Жьы кӀэрахъуэ.",
     "rootId": "R-GHWALH",
     "dialect": "COMMON",
     "legacyIds": [
@@ -280974,6 +281024,13 @@
     "ar": "زوبعة، إعصار، دوامة هوائية",
     "synonyms": [
       "ЖЬЫКУРИЙ"
+    ],
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Жьы кӀэрахъуэ.",
+        "source": "Apaşev 2008"
+      }
     ]
   },
   {
@@ -281063,7 +281120,7 @@
       "ar": "يقتبس"
     },
     "etymologyType": "loanword",
-    "meaning": "alıntılamak",
+    "meaning": "ЗэхъуэкӀыныгъэ лъэпкъ хэмылъу тхыгъэ гуэрым къыхэха Ӏыхьэ.",
     "wordFamilyId": "WF-TSITAT",
     "rootId": "R-TSITAT",
     "rootIds": [
@@ -281099,12 +281156,20 @@
     "ru": "цитата",
     "ar": "يقتبس",
     "integrationPeriod": "post_diaspora_regional",
-    "donorLanguage": "ru"
+    "donorLanguage": "ru",
+    "literalMeaning": "ЗэхъуэкӀыныгъэ лъэпкъ хэмылъу тхыгъэ гуэрым къыхэха Ӏыхьэ.",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "ЗэхъуэкӀыныгъэ лъэпкъ хэмылъу тхыгъэ гуэрым къыхэха Ӏыхьэ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-PESHHEKU",
     "form": "пэшхьэку",
-    "literalMeaning": "SOBA",
+    "literalMeaning": "ИрипщэфӀэну, пэш ирагъэплъыну унэм щӀащӀыхь мафӀэ ищӀапӀэ.",
     "partOfSpeech": "noun",
     "corpusFrequency": 10,
     "dialectVariants": {
@@ -281142,7 +281207,7 @@
     "literalMeaningSource": "translations.tr (yuksek)",
     "root": "пэ",
     "etymologyType": "native",
-    "meaning": "soba",
+    "meaning": "ИрипщэфӀэну, пэш ирагъэплъыну унэм щӀащӀыхь мафӀэ ищӀапӀэ.",
     "rootId": "R-PE",
     "dialect": "COMMON",
     "legacyIds": [
@@ -281166,12 +281231,19 @@
     "en": "stove, heater",
     "ru": "печь, печка",
     "ar": "موقد",
-    "ady": "пэщхьаку"
+    "ady": "пэщхьаку",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "ИрипщэфӀэну, пэш ирагъэплъыну унэм щӀащӀыхь мафӀэ ищӀапӀэ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-UUEY",
     "form": "ууей",
-    "literalMeaning": "seni̇n",
+    "literalMeaning": "ЕтӀуанэ щхьэм еигъэ къэзыгъэлъагъуэ цӀэпапщӀэ; уэ уиӀэ, убгъэдэлъ.",
     "partOfSpeech": "pron",
     "corpusFrequency": 10,
     "dialectVariants": {
@@ -281193,7 +281265,7 @@
     "examples": [
       "«Ууейм къихи сысейм къилъхьэ» жызыӀам нэхъей."
     ],
-    "meaning": "senin (tekil)",
+    "meaning": "ЕтӀуанэ щхьэм еигъэ къэзыгъэлъагъуэ цӀэпапщӀэ; уэ уиӀэ, убгъэдэлъ.",
     "wordFamilyId": "WF-YEY",
     "rootId": "R-YEY",
     "rootIds": [
@@ -281224,7 +281296,14 @@
     "en": "yours; thine, belonging to you, thee",
     "ru": "твой",
     "ar": "لك",
-    "ady": "оуий"
+    "ady": "оуий",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "ЕтӀуанэ щхьэм еигъэ къэзыгъэлъагъуэ цӀэпапщӀэ; уэ уиӀэ, убгъэдэлъ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-LEGHUPYKUE",
@@ -281361,7 +281440,7 @@
   {
     "id": "L-MYVALHE",
     "form": "мывалъэ",
-    "literalMeaning": "каменистый / Мывэ здэкуэд мывэлъэгу",
+    "literalMeaning": "Мывэ здэкуэд (щӀыпӀэ) мывэлъэгу.",
     "partOfSpeech": "adj",
     "corpusFrequency": 10,
     "dialectVariants": {
@@ -281395,7 +281474,7 @@
       "мывэупцӀэ щабэ."
     ],
     "etymologyType": "native",
-    "meaning": "taşlik",
+    "meaning": "Мывэ здэкуэд (щӀыпӀэ) мывэлъэгу.",
     "rootId": "R-MYVALHE",
     "dialect": "COMMON",
     "legacyIds": [
@@ -281421,7 +281500,14 @@
     "tr": "taşlik",
     "en": "rocky",
     "ru": "каменистый / Мывэ здэкуэд мывэлъэгу",
-    "ar": "أرض صخرية، كثيرة الحجارة"
+    "ar": "أرض صخرية، كثيرة الحجارة",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Мывэ здэкуэд (щӀыпӀэ) мывэлъэгу.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-DZHEY",
@@ -281490,7 +281576,7 @@
   {
     "id": "L-DYD",
     "form": "дыд",
-    "literalMeaning": "Biz",
+    "literalMeaning": "Фэ сыт хуэдэхэр ираугъуэну фащӀэхэм, шырыкъущӀэхэм къагъэсэбэп Ӏэмэпсымэ папцӀэщ.",
     "partOfSpeech": "noun",
     "corpusFrequency": 10,
     "dialectVariants": {
@@ -281525,7 +281611,7 @@
       "*ДыдкӀэ угъуэнын."
     ],
     "etymologyType": "native",
-    "meaning": "biz, delgi iğnesi",
+    "meaning": "Фэ сыт хуэдэхэр ираугъуэну фащӀэхэм, шырыкъущӀэхэм къагъэсэбэп Ӏэмэпсымэ папцӀэщ.",
     "rootId": "R-DED",
     "dialect": "COMMON",
     "legacyIds": [
@@ -281551,7 +281637,14 @@
     "tr": "biz, delgi iğnesi",
     "en": "awl, bodkin",
     "ru": "шило",
-    "ar": "مخرز (أداة ثقب الجلد) / بالذات"
+    "ar": "مخرز (أداة ثقب الجلد) / بالذات",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Фэ сыт хуэдэхэр ираугъуэну фащӀэхэм, шырыкъущӀэхэм къагъэсэбэп Ӏэмэпсымэ папцӀэщ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-BORSH",
@@ -281794,7 +281887,7 @@
     ],
     "root": "Ӏэ",
     "etymologyType": "native",
-    "meaning": "sarkmış",
+    "meaning": "ЛъэныкъуитӀыр ӀуэхукӀэ зэпызыщӀэ; зэпылъитӀ зэпызыщӀэ.",
     "oldFamily": "WF-1E",
     "wordFamilyId": "WF-FOOD-",
     "rootId": "R-1E",
@@ -281821,7 +281914,15 @@
     "tr": "sarkmış",
     "en": "mediator (between lovers)",
     "ru": "посредник (между влюблёнными)",
-    "ar": "يتدلى من"
+    "ar": "يتدلى من",
+    "literalMeaning": "ЛъэныкъуитӀыр ӀуэхукӀэ зэпызыщӀэ; зэпылъитӀ зэпызыщӀэ.",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "ЛъэныкъуитӀыр ӀуэхукӀэ зэпызыщӀэ; зэпылъитӀ зэпызыщӀэ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-PERYXUEN",
@@ -281950,7 +282051,7 @@
   {
     "id": "L-TAURYKH",
     "form": "таурыхъ",
-    "literalMeaning": "masal",
+    "literalMeaning": "Адыгэ ӀуэрыӀуатэм и жанр; шыпсэ.",
     "partOfSpeech": "noun",
     "corpusFrequency": 10,
     "dialectVariants": {
@@ -281973,7 +282074,7 @@
     },
     "literalMeaningSource": "translations.ru->tr (orta)",
     "etymologyType": "loanword",
-    "meaning": "efsane, masal, hikâye",
+    "meaning": "Адыгэ ӀуэрыӀуатэм и жанр; шыпсэ.",
     "wordFamilyId": "WF-TAURYKH",
     "rootId": "R-TAURYKH",
     "rootIds": [
@@ -282002,12 +282103,19 @@
     "tr": "efsane, masal, hikâye",
     "en": "tale, legend, story",
     "ru": "сказка, легенда, рассказ",
-    "ar": "قصة، تاريخ"
+    "ar": "قصة، تاريخ",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Адыгэ ӀуэрыӀуатэм и жанр; шыпсэ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-HILE",
     "form": "хьилэ",
-    "literalMeaning": "hileli",
+    "literalMeaning": "Бзаджагъэ, Ӏэмал, щӀэкӀыпӀэ.",
     "partOfSpeech": "noun",
     "corpusFrequency": 10,
     "dialectVariants": {
@@ -282042,7 +282150,7 @@
     "examples": [
       "Хьилэр псалъэри лӀыгъэм и лъэр щӀиудащ."
     ],
-    "meaning": "hileli",
+    "meaning": "Бзаджагъэ, Ӏэмал, щӀэкӀыпӀэ.",
     "rootId": "R-SHY",
     "dialect": "COMMON",
     "legacyIds": [
@@ -282065,7 +282173,14 @@
     "tr": "hileli",
     "en": "trick, ruse, artifice, ploy, cunning, resourceful, crafty",
     "ru": "хитрость, уловка, увёртка, хитрый, изворотливый, находчивый",
-    "ar": "حيلة، مكيدة، دهاء"
+    "ar": "حيلة، مكيدة، دهاء",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Бзаджагъэ, Ӏэмал, щӀэкӀыпӀэ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-GHEKUEENSHENYGHE",
@@ -282193,7 +282308,7 @@
   {
     "id": "L-DEP-2",
     "form": "дэп",
-    "literalMeaning": "kor",
+    "literalMeaning": "Пхъэ, мывэ фӀамыщӀ хуэдэхэр исурэ мафӀэ бзийр иуха нэужь, жьэражьэу къанэ сахуэрщ.",
     "partOfSpeech": "noun",
     "corpusFrequency": 10,
     "dialectVariants": {
@@ -282228,7 +282343,7 @@
     "etymologyType": "native",
     "homonymGroupId": "HG-дэп",
     "homonymIndex": 1,
-    "meaning": "kor",
+    "meaning": "Пхъэ, мывэ фӀамыщӀ хуэдэхэр исурэ мафӀэ бзийр иуха нэужь, жьэражьэу къанэ сахуэрщ.",
     "rootId": "R-DEP",
     "dialect": "COMMON",
     "legacyIds": [
@@ -282252,12 +282367,19 @@
     "en": "hot coals, heat",
     "ru": "угли раскаленные, жар",
     "ar": "جمر، فحم متّقد",
-    "ady": "тэпы"
+    "ady": "тэпы",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Пхъэ, мывэ фӀамыщӀ хуэдэхэр исурэ мафӀэ бзийр иуха нэужь, жьэражьэу къанэ сахуэрщ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-ZYZERYGHEPSHCHHEN",
     "form": "зызэрыгъэпщхьэн",
-    "literalMeaning": "съежиться, скорчиться ( о чел",
+    "literalMeaning": "Нэхъ цӀыкӀу зыпщӀу зыкъузын.",
     "corpusFrequency": 10,
     "dialectVariants": {
       "adyghe": "зызэрыгъэпшъхьэн",
@@ -282288,7 +282410,7 @@
     ],
     "root": "щхьэ",
     "etymologyType": "native",
-    "meaning": "SAPLANMAK",
+    "meaning": "Нэхъ цӀыкӀу зыпщӀу зыкъузын.",
     "dialect": "KBD",
     "rootId": "R-PSHCHH",
     "partOfSpeech": "verb",
@@ -282315,6 +282437,13 @@
     "ar": "انكمش على نفسه، تكوّر",
     "synonyms": [
       "ЗЫКЪУЗЫН"
+    ],
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Нэхъ цӀыкӀу зыпщӀу зыкъузын.",
+        "source": "Apaşev 2008"
+      }
     ]
   },
   {
@@ -282513,7 +282642,7 @@
   {
     "id": "L-MYTYNSH",
     "form": "мытынш",
-    "literalMeaning": "нелегкий, неудобный / Тыншу щымыт, гугъу",
+    "literalMeaning": "Тыншу щымыт, гугъу.",
     "partOfSpeech": "adj",
     "corpusFrequency": 10,
     "dialectVariants": {
@@ -282533,7 +282662,7 @@
       "*Лэжьыгъэ мытынш."
     ],
     "etymologyType": "native",
-    "meaning": "rahatsız, elverişsiz, güç, zor",
+    "meaning": "Тыншу щымыт, гугъу.",
     "wordFamilyId": "WF-TYN",
     "rootId": "R-TYN",
     "rootIds": [
@@ -282566,7 +282695,14 @@
     "tr": "rahatsız, elverişsiz, güç, zor",
     "en": "inconvenient, uncomfortable, uneasy, difficult",
     "ru": "нелёгкий, неудобный, трудный",
-    "ar": "غير مريح"
+    "ar": "غير مريح",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Тыншу щымыт, гугъу.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-DEDZEN",
@@ -282637,7 +282773,7 @@
   {
     "id": "L-ZETETKHYN",
     "form": "зэтетхъын",
-    "literalMeaning": "разъединить ( что-л",
+    "literalMeaning": "Къат-къату зэтелъ (зэтешха, зэтеда сыт хуэдэхэр) гуэр, уеӀэурэ, зы къатым зы къатыр къытетхъын, къытегъэкӀын.",
     "corpusFrequency": 10,
     "dialectVariants": {
       "adyghe": "зэтетхъын",
@@ -282668,7 +282804,7 @@
     },
     "root": "хы",
     "etymologyType": "native",
-    "meaning": "yapışık veya dikili şeyi ayırmak, sökmek; mektubu vb. açmak",
+    "meaning": "Къат-къату зэтелъ (зэтешха, зэтеда сыт хуэдэхэр) гуэр, уеӀэурэ, зы къатым зы къатыр къытетхъын, къытегъэкӀын.",
     "rootId": "R-KHY",
     "partOfSpeech": "verb",
     "dialect": "COMMON",
@@ -282692,7 +282828,14 @@
     "tr": "yapışık veya dikili şeyi ayırmak, sökmek; mektubu vb. açmak",
     "en": "detach, unpaste, unglue, undo (sth pasted or sewn together); open, unseal (a letter, etc.)",
     "ru": "разъединить (что-л. склеенное, сшитое); вскрыть, распечатать (письмо и т. п.)",
-    "ar": "ينزع بعضه عن بعض/ يمزق بعضه عن بعض"
+    "ar": "ينزع بعضه عن بعض/ يمزق بعضه عن بعض",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Къат-къату зэтелъ (зэтешха, зэтеда сыт хуэдэхэр) гуэр, уеӀэурэ, зы къатым зы къатыр къытетхъын, къытегъэкӀын.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-KONTSERT",
