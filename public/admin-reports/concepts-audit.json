@@ -1,21 +1,15 @@
 {
-  "generatedAt": "2026-12-08T01:11:27.055Z",
+  "generatedAt": "2026-12-08T01:16:00.779Z",
   "emptyConceptIds": 0,
   "legacyConceptIdRecords": 0,
   "legacyConceptIdValues": 0,
   "conceptIdMismatch": 0,
   "conceptFieldMismatch": 52,
-  "wfDanglingConceptRefs": 2,
-  "wfDanglingConceptValues": 2,
+  "wfDanglingConceptRefs": 1,
+  "wfDanglingConceptValues": 1,
   "emptyConceptSamples": [],
   "legacyRecordSamples": [],
   "wfDanglingSamples": [
-    {
-      "wfId": "WF-TKHE-GOD",
-      "dangling": [
-        "GODLIKE"
-      ]
-    },
     {
       "wfId": "WF-THEGHE",
       "dangling": [
