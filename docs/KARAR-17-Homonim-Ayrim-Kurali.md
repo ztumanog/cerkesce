@@ -485,6 +485,21 @@ kaydın ilk ~100'ü denetlendi (tur 1–2; 31 düzeltme uygulandı). Kalan
 ~2.775 kayıt sonraki turlarda (kayıt listesi:
 `storage/_audit_listesi.json`).
 
+**KARAR-16 Concept Batch 24 (2026-12-08, UYGULANDI — denetim turu 3,
+kayıt 101–155, Amaltus KR-40k on-teyitli):** **14 düzeltme** + **10 yeni
+kavram** (DISDAIN, HORSE_RACE, BURDOCK, CHECKERED, SCHOOL_YEAR,
+NEARSIGHTED, GUTTER, ADJUST, NOVEL, LITTLE_ONE). `validate:data` PASS.
+Düzeltmeler: егъун `BIG_WORK→GNAW` (грызть — kemirmek), жьэражьэ
+`MOUTH→BURNING`, зэмыпэсын `NOT→DISDAIN` (презирать), мыдрей
+`THAT_ONE→THIS_ONE` (этот — bu!), шыгъажэ `PLANT→HORSE_RACE` (скачки),
+тхьэрыкъуэф `PLANT_KINGDOM→BURDOCK` (лопух), бэуэгъуэ `ONE→BREATH`,
+зэпрыдз `BODY_PART→CHECKERED` (клетчатый), еджэгъуэ `BIG_WORK→SCHOOL_YEAR`
+(учебный год), набгъэ `EAGLE→NEARSIGHTED` (близорукий — miyop!), кхъуафэ
+`SKY→GUTTER` (желоб — homonim I), тегъэпсыхьын `MIND→ADJUST`, роман
+`ASK→NOVEL`, нану `GRANDMOTHER→LITTLE_ONE` (маленький ребенок).
+Amaltus teyidiyle düşen: шынагъуэншэ `SECURE` (безопасный). **Denetim
+ilerlemesi:** ~155/2.875 (tur 1–3; 45 düzeltme).
+
 **Batch 36 düzeltmesi — тэрэз homonim ayrımı (2026-12-06, kullanıcı kaynak
 teyitli — native speaker; дыгэ-урыс + Адыгэбзэ псалъалъэ):** тэрэз **I** =
 см. тэмэм (doğru/tam) → L-TEREZ concept `CORRECT` **doğru çıktı**, Batch 36'da
