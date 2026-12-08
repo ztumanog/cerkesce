@@ -344594,7 +344594,7 @@
       "adyghe": "къайгъэшы",
       "kabardian": "къайгъэшы"
     },
-    "notes": "Corpus v1.0 (freq: 8, lang: kbd, source: 1.Ady-Ady_AP)",
+    "notes": "Corpus v1.0 (freq: 8, lang: kbd, source: 1.Ady-Ady_AP) | KARAR-16 concept düzeltmesi (2026-12-08): CHARACTER -> QUARRELSOME (Amaltus KR-40k teyitli, Batch 59-61 notları)",
     "ipa": "/qʹɐjʁɐ'ʂǝ/",
     "rootIds": [
       "R-SH",
@@ -344626,7 +344626,7 @@
       "L-CORPUS-04880"
     ],
     "concept": "CHARACTER",
-    "conceptId": "CHARACTER",
+    "conceptId": "QUARRELSOME",
     "pos": "noun",
     "senses": [
       {
@@ -344661,7 +344661,7 @@
       "adyghe": "нашэкъашэ",
       "kabardian": "нашэкъашэ"
     },
-    "notes": "Corpus v1.0 (freq: 8, lang: kbd, source: 1.Ady-Ady_AP) | Kaynak: sukunov-1998",
+    "notes": "Corpus v1.0 (freq: 8, lang: kbd, source: 1.Ady-Ady_AP) | Kaynak: sukunov-1998 | KARAR-16 concept düzeltmesi (2026-12-08): KALMYK -> ZIGZAG (Amaltus KR-40k teyitli, Batch 59-61 notları)",
     "rootIds": [
       "R-SH"
     ],
@@ -344697,7 +344697,7 @@
       "L-CORPUS-04881"
     ],
     "concept": "KALMYK",
-    "conceptId": "KALMYK",
+    "conceptId": "ZIGZAG",
     "pos": "noun",
     "senses": [
       {
@@ -344998,7 +344998,7 @@
       "adyghe": "зэранын",
       "kabardian": "зэранын"
     },
-    "notes": "Corpus v1.0 (freq: 8, lang: kbd, source: 1.Ady-Ady_AP)",
+    "notes": "Corpus v1.0 (freq: 8, lang: kbd, source: 1.Ady-Ady_AP) | KARAR-16 concept düzeltmesi (2026-12-08): LOVE -> MISCHIEF (Amaltus KR-40k teyitli, Batch 59-61 notları)",
     "ipa": "/zɐrɐ'nǝn/",
     "isLemma": true,
     "translations": {
@@ -345033,7 +345033,7 @@
       "L-CORPUS-04886"
     ],
     "concept": "LOVE",
-    "conceptId": "LOVE",
+    "conceptId": "MISCHIEF",
     "pos": "verb",
     "senses": [
       {
@@ -345317,7 +345317,7 @@
       "adyghe": "къарууншагъэ",
       "kabardian": "къарууншагъэ"
     },
-    "notes": "Corpus v1.0 (freq: 8, lang: kbd, source: 1.Ady-Ady_AP)",
+    "notes": "Corpus v1.0 (freq: 8, lang: kbd, source: 1.Ady-Ady_AP) | KARAR-16 concept düzeltmesi (2026-12-08): LEG_FOOT -> WEAKNESS (Amaltus KR-40k teyitli, Batch 59-61 notları)",
     "ipa": "/qʹɐru:wǝ'nʂɑ:ʁɐ/",
     "rootIds": [
       "R-KA"
@@ -345347,7 +345347,7 @@
       "L-CORPUS-04891"
     ],
     "concept": "LEG_FOOT",
-    "conceptId": "LEG_FOOT",
+    "conceptId": "WEAKNESS",
     "pos": "noun",
     "examples": [
       "Уи къарууншагъэр зыми йумыгъэлъагъу, уи Ӏыхьлы-благъэхэм ягу хыумыгъэщӀ, жыхуиӀэщ.",
@@ -345385,7 +345385,7 @@
       "adyghe": "витамин",
       "kabardian": "витамин"
     },
-    "notes": "Corpus v1.0 (freq: 8, lang: kbd, source: 1.Ady-Ady_AP) | conceptId=THOUSAND miras oldugu icin temizlendi (WF=WF-IN).",
+    "notes": "Corpus v1.0 (freq: 8, lang: kbd, source: 1.Ady-Ady_AP) | conceptId=THOUSAND miras oldugu icin temizlendi (WF=WF-IN). | KARAR-16 concept düzeltmesi (2026-12-08): ONE -> VITAMIN (Amaltus KR-40k teyitli, Batch 59-61 notları)",
     "ipa": "/vʲɪtɐˈmʲin/",
     "literalMeaningAdy": "витамин / Ӏэпкълъэпкъыр тэмэму лэжьэн папщӀэ, шхыным мыкуэдыщэу хэлъын хуей…",
     "isLemma": true,
@@ -345422,7 +345422,7 @@
       "L-CORPUS-04892"
     ],
     "concept": "ONE",
-    "conceptId": "ONE",
+    "conceptId": "VITAMIN",
     "pos": "noun",
     "senses": [
       {
@@ -349303,7 +349303,7 @@
       "adyghe": "тепхъэн",
       "kabardian": "тепхъэн"
     },
-    "notes": "Corpus v1.0 (freq: 8, lang: ady, source: 1.Ady-Ady_AP)",
+    "notes": "Corpus v1.0 (freq: 8, lang: ady, source: 1.Ady-Ady_AP) | KARAR-16 concept düzeltmesi (2026-12-08): PLANT_KINGDOM -> SCATTER (Amaltus KR-40k teyitli, Batch 59-61 notları)",
     "ipa": "/te:'pχɐn/",
     "rootIds": [
       "R-PKHA",
@@ -349336,7 +349336,7 @@
       "L-CORPUS-04984"
     ],
     "concept": "PLANT_KINGDOM",
-    "conceptId": "PLANT_KINGDOM",
+    "conceptId": "SCATTER",
     "pos": "verb",
     "senses": [
       {
@@ -349611,7 +349611,7 @@
       "adyghe": "падеж",
       "kabardian": "падеж"
     },
-    "notes": "Corpus v1.0 (freq: 8, lang: ady, source: 1.Ady-Ady_AP)",
+    "notes": "Corpus v1.0 (freq: 8, lang: ady, source: 1.Ady-Ady_AP) | KARAR-16 concept düzeltmesi (2026-12-08): ACTION -> CASE_GRAMMAR (Amaltus KR-40k teyitli, Batch 59-61 notları)",
     "ipa": "/pɐˈdʲeʂ/",
     "literalMeaningAdy": "грамм. падеж / ЦӀэ псалъэхэр езыр-езырхэу зэрызэп",
     "isLemma": true,
@@ -349644,7 +349644,7 @@
       "L-CORPUS-04990"
     ],
     "concept": "ACTION",
-    "conceptId": "ACTION",
+    "conceptId": "CASE_GRAMMAR",
     "pos": "noun",
     "senses": [
       {
@@ -350518,7 +350518,7 @@
       "adyghe": "фӀэщ",
       "kabardian": "фӀэщ"
     },
-    "notes": "Corpus v1.0 batch-2 (freq: 739, lang: kbd, source: none)",
+    "notes": "Corpus v1.0 batch-2 (freq: 739, lang: kbd, source: none) | KARAR-16 concept düzeltmesi (2026-12-08): SEEM -> SERIOUSLY (Amaltus KR-40k teyitli, Batch 59-61 notları)",
     "ipa": "/fʹɐɕ/",
     "examples": [
       "ПцIыупсым пэж щыжиIэми я фIэщ хъуркъым",
@@ -350548,7 +350548,7 @@
       "L-CORPUS2-00032"
     ],
     "concept": "SEEM",
-    "conceptId": "SEEM",
+    "conceptId": "SERIOUSLY",
     "pos": "noun",
     "senses": [
       {
@@ -350776,7 +350776,7 @@
       "adyghe": "щӀыхь",
       "kabardian": "щӀыхь"
     },
-    "notes": "Corpus v1.0 batch-2 (freq: 472, lang: kbd, source: none) | anlam kopyalandi: KAV-ЩӀЫХЬ",
+    "notes": "Corpus v1.0 batch-2 (freq: 472, lang: kbd, source: none) | anlam kopyalandi: KAV-ЩӀЫХЬ | KARAR-16 concept düzeltmesi (2026-12-08): NAVY_BLUE -> RESPECT (Amaltus KR-40k teyitli, Batch 59-61 notları)",
     "ipa": "/ɕʹǝħ/",
     "examples": [
       "ХьэщIэм щыгъынкIэщ щIыхь зэрыхуащIыр, фащэкIэщ жьантIэм зэрагъэтIысыр",
@@ -350805,7 +350805,7 @@
       "L-CORPUS2-00066"
     ],
     "concept": "NAVY_BLUE",
-    "conceptId": "NAVY_BLUE",
+    "conceptId": "RESPECT",
     "pos": "noun",
     "sources": [
       "Gutova L.A. (derleme, Rusca ceviri, giris ve yorumlar), «АДЫГЭ ПСАЛЪЭЖЬХЭМРЭ ПСАЛЪЭ ШЭРЫУЭХЭМРЭ» (Adige Atasozleri ve Deyimler), Nalchik: IGI KBNC RAN. Amaltus.com uzerinden egitim amacli alintilanmistir."
@@ -352009,7 +352009,7 @@
       "adyghe": "иӀэ",
       "kabardian": "иӀэ"
     },
-    "notes": "Corpus v1.0 batch-2 (freq: 219, lang: kbd, source: none)",
+    "notes": "Corpus v1.0 batch-2 (freq: 219, lang: kbd, source: none) | KARAR-16 concept düzeltmesi (2026-12-08): WELL -> INTERJECTION (Amaltus KR-40k teyitli, Batch 59-61 notları)",
     "examples": [
       "Зэрабзыр иIэ щхьэкIэ, кърабзэ иIэкъым",
       "— ИӀэ, бжэн цӀыкӀухэ, дывгъэпӀащӀэ, сэ псынщӀэу сынэсыжын хуейщ, — жеӀэ Мухьэдин."
@@ -352044,7 +352044,7 @@
       "L-CORPUS2-00242"
     ],
     "concept": "WELL",
-    "conceptId": "WELL",
+    "conceptId": "INTERJECTION",
     "pos": "part",
     "senses": [
       {
@@ -354748,7 +354748,7 @@
       "adyghe": "кхъыӀэ",
       "kabardian": "кхъыӀэ"
     },
-    "notes": "Corpus v1.0 batch-2 (freq: 105, lang: kbd, source: none) | anlam kopyalandi: KAV-КХЪЫӀЭ",
+    "notes": "Corpus v1.0 batch-2 (freq: 105, lang: kbd, source: none) | anlam kopyalandi: KAV-КХЪЫӀЭ | KARAR-16 concept düzeltmesi (2026-12-08): SPARE -> PLEASE (Amaltus KR-40k teyitli, Batch 59-61 notları)",
     "ipa": "/'qʹχǝʔɐ/",
     "examples": [
       "КхъыӀэ, апхуэдэу сызэропсалъэр уи жагъуэ умыщӀ.",
@@ -354784,7 +354784,7 @@
       "L-CORPUS2-00652"
     ],
     "concept": "SPARE",
-    "conceptId": "SPARE",
+    "conceptId": "PLEASE",
     "pos": "part",
     "senses": [
       {
