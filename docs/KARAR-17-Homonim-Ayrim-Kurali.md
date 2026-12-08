@@ -656,6 +656,26 @@ değer düzeltmesi ('Yay'→'ok'). `validate:data` PASS. Öne çıkanlar: шыд
 къэгъэубэлэцын `SPARE→TOUSLE`. Amaltus teyidiyle düşen: пылъхьэн `PLACE`.
 **Denetim ilerlemesi:** ~650/2.875 (tur 1–13; 188 düzeltme).
 
+**KARAR-16 Concept Batch 34 (2026-12-08, UYGULANDI — denetim turu 13,
+kayıt 651–705, VERIFIED serisi, Amaltus KR-40k on-teyitli):** **15
+düzeltme** + **6 yeni kavram** (INFANTRY, IRRELIGIOUS, KYRGYZ, PEACOCK,
+VITRIOL, UPRIGHT) + **GRAIN değer düzeltmesi** ('Köpek dişi'→'tahıl,
+hububat (başaklı tahıllar)' — Amaltus kabru: хьэцэпэцэ = колосовые,
+злаковые, хлебные растения). `validate:data` PASS. Öne çıkanlar: куэпкъ
+`ELBOW→THIGH` (uyluk), хьэбз `DOG→GREYHOUND` (tazı), гулъ
+`PLANT_KINGDOM→MUSHROOM` (mantar), гъэриб `MAN→GUEST` (misafir), гулъэ
+`VEHICLE→LOVE` (sevgi), тхуей `MARK→OAK` (meşe), лъэсыдзэ `FOOT→INFANTRY`
+(yaya asker — лъэ sye = ayak + дзэ = ordu), дыщэджэд `GOLDSMITH→PEACOCK`
+(тыщэ=altın + джэд=kuş → tavus), мыващхъуэ `BLUE→VITRIOL` (kölez taşı),
+пыжьей `TREE→WALNUT` (ceviz), шыщхьэмыгъазэу `CROWN_OF_HEAD→UPRIGHT`
+(dimdik), къэлэлэн `LOOSEN→SAG` (sarkmak). Amaltus teyidiyle düşenler:
+шордакъ BALCONY, цыпэ HAIR, ужэгъун BORE, хъыджэбзыжь OLD_MAID. Bulanık
+ertelendi: къэгъэпсэужын (kausatif), гъэпцӀэн, къэгъэкӀыжын.
+**Yarış notu:** veri yazımı paralel explanations oturumunun işlenmemiş
+paketinin (396 silinen + 834 değişen kayıt) çalışma ağacında beklediği
+anda yapıldı; 15 düzeltme + registry değişikliği diskte, data commit'i
+paralel oturum durulunca atılacak (V-serisi yarış protokolü).
+
 **Batch 36 düzeltmesi — тэрэз homonim ayrımı (2026-12-06, kullanıcı kaynak
 teyitli — native speaker; дыгэ-урыс + Адыгэбзэ псалъалъэ):** тэрэз **I** =
 см. тэмэм (doğru/tam) → L-TEREZ concept `CORRECT` **doğru çıktı**, Batch 36'da
