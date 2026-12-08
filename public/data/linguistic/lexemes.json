@@ -266238,7 +266238,7 @@
   {
     "id": "L-GUANE",
     "form": "гуанэ",
-    "literalMeaning": "сук, сучок / Жыгым е пхъэм тета къудамэхэр гъууэ пыщ",
+    "literalMeaning": "Жыгым е пхъэм тета къудамэхэр гъууэ пыщӀыкӀыжа е паупщӀа иужькӀэ, пхъэм къыхэнэр.",
     "partOfSpeech": "noun",
     "corpusFrequency": 11,
     "dialectVariants": {
@@ -266300,7 +266300,14 @@
     "en": "a knot (in a piece of wood)",
     "ru": "сук, сучок / Жыгым е пхъэм тета къудамэхэр гъууэ пыщ",
     "ar": "عقدة في الخشب",
-    "ady": "куамэ"
+    "ady": "куамэ",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Жыгым е пхъэм тета къудамэхэр гъууэ пыщӀыкӀыжа е паупщӀа иужькӀэ, пхъэм къыхэнэр.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-GUHEN",
@@ -266371,7 +266378,7 @@
   {
     "id": "L-SYSEY",
     "form": "сысей",
-    "literalMeaning": "мой, моя, мое",
+    "literalMeaning": "Сэ збгъэдэлъ, сэ къызэхьэлӀа.",
     "partOfSpeech": "pron",
     "corpusFrequency": 11,
     "dialectVariants": {
@@ -266426,12 +266433,19 @@
     "tr": "benimki",
     "en": "mine (belonging to me)",
     "ru": "мой, моя, моё",
-    "ar": "لي"
+    "ar": "لي",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Сэ збгъэдэлъ, сэ къызэхьэлӀа.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-NERYMYLHAGHUU",
     "form": "нэрымылъагъуу",
-    "literalMeaning": "скрытно, невидимо / Нэм имылъагъуу, щэхуу",
+    "literalMeaning": "Нэм имылъагъуу, щэхуу, гъэпщкӀуауэ.",
     "partOfSpeech": "adv",
     "corpusFrequency": 11,
     "dialectVariants": {
@@ -266496,7 +266510,14 @@
     "tr": "gizlice, gözden ırak, el altından",
     "en": "invisibly, covertly, unseen, stealthily",
     "ru": "скрытно, невидимо / Нэм имылъагъуу, щэхуу",
-    "ar": "خفيةً، سراً، دون أن يُرى"
+    "ar": "خفيةً، سراً، دون أن يُرى",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Нэм имылъагъуу, щэхуу, гъэпщкӀуауэ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-KEYDESHEN",
@@ -266674,7 +266695,15 @@
     "tr": "ucuza, ucuz fiyata",
     "en": "cheaply, inexpensively",
     "ru": "дёшево",
-    "ar": "خصومات"
+    "ar": "خصومات",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "МылъапӀэу, уасэр лъахъшэу.",
+        "source": "Apaşev 2008"
+      }
+    ],
+    "literalMeaning": "МылъапӀэу, уасэр лъахъшэу."
   },
   {
     "id": "L-GUEN",
@@ -266822,7 +266851,7 @@
   {
     "id": "L-XUESH",
     "form": "хуэш",
-    "literalMeaning": "Kramp, kasılma",
+    "literalMeaning": "Хуэхэр щӀишэу Ӏэпкълъэпкъым къыхэлъадэ узым ироджэ.",
     "partOfSpeech": "noun",
     "corpusFrequency": 11,
     "dialectVariants": {
@@ -266884,7 +266913,14 @@
     "tr": "kramp, kas kasılması",
     "en": "cramp",
     "ru": "судорога",
-    "ar": "يقود"
+    "ar": "يقود",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Хуэхэр щӀишэу Ӏэпкълъэпкъым къыхэлъадэ узым ироджэ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-PEUBYDYN",
@@ -267012,7 +267048,15 @@
     "ar": "حمل بعيداً، جمح (الحصان)",
     "synonyms": [
       "КЪЫЩIЭДЗЭН"
-    ]
+    ],
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Уапэмылъэщу, къомыдэӀуэжу укъахьын (шы Ӏэлхэм, шы мыгъасэхэм). ЩӀалэр шы мыгъасэм щытетӀысхьэм кърихьэжьащ.",
+        "source": "Apaşev 2008"
+      }
+    ],
+    "literalMeaning": "Уапэмылъэщу, къомыдэӀуэжу укъахьын (шы Ӏэлхэм, шы мыгъасэхэм). ЩӀалэр шы мыгъасэм щытетӀысхьэм кърихьэжьащ."
   },
   {
     "id": "L-TEST",
@@ -267264,7 +267308,15 @@
     "tr": "şeref kadehi, dua ve iyi dilek kadehi",
     "en": "toast glass, ceremonial blessing cup",
     "ru": "заздравная чаша, бокал для тоста",
-    "ar": "كأس النخب، قرن الشرب الاحتفالي"
+    "ar": "كأس النخب، قرن الشرب الاحتفالي",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Хъуэхъу псалъэхэр жаӀа нэужь ираф бжьэр.",
+        "source": "Apaşev 2008"
+      }
+    ],
+    "literalMeaning": "Хъуэхъу псалъэхэр жаӀа нэужь ираф бжьэр."
   },
   {
     "id": "L-TEKUEHYN",
@@ -267398,7 +267450,7 @@
   {
     "id": "L-VYND",
     "form": "вынд",
-    "literalMeaning": "Kuzgun",
+    "literalMeaning": "Къуаргъ лъэпкъ, и фэкӀэ фӀыцӀабзэу, и пэр хужьыфэу.",
     "partOfSpeech": "noun",
     "corpusFrequency": 11,
     "dialectVariants": {
@@ -267463,6 +267515,13 @@
     "ar": "غراب الزرع",
     "synonyms": [
       "ФIЫЦIЭ"
+    ],
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Къуаргъ лъэпкъ, и фэкӀэ фӀыцӀабзэу, и пэр хужьыфэу.",
+        "source": "Apaşev 2008"
+      }
     ]
   },
   {
@@ -267530,7 +267589,7 @@
   {
     "id": "L-AVAR",
     "form": "авар",
-    "literalMeaning": "авархэр аварец, аварка",
+    "literalMeaning": "Дагъыстаным щыпсэу лъэпкъхэм ящыщ зы (я бзэр иберийскэ-кавказскэ бзэ гупым хохьэ), а лъэпкъым щыщ цӀыху.",
     "partOfSpeech": "noun",
     "corpusFrequency": 11,
     "dialectVariants": {
@@ -267580,7 +267639,14 @@
     "tr": "avarya",
     "en": "Avar",
     "ru": "авархэр аварец, аварка",
-    "ar": "يتحطم"
+    "ar": "يتحطم",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Дагъыстаным щыпсэу лъэпкъхэм ящыщ зы (я бзэр иберийскэ-кавказскэ бзэ гупым хохьэ), а лъэпкъым щыщ цӀыху.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-HELSHCHEN",
@@ -267712,7 +267778,7 @@
   {
     "id": "L-PSHAKHUALHE",
     "form": "пшахъуалъэ",
-    "literalMeaning": "çöl",
+    "literalMeaning": "Пшахъуэ куэд зыхэлъ щӀыгулъ, пшахъуэ куэд щӀыпӀэ.",
     "partOfSpeech": "noun",
     "corpusFrequency": 11,
     "dialectVariants": {
@@ -267770,7 +267836,14 @@
     "en": "soil with a high sand content",
     "ru": "почва с большим содержанием песка",
     "ar": "أرض رملية، تربة كثيرة الرمل",
-    "ady": "пшэхъуалъ"
+    "ady": "пшэхъуалъ",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Пшахъуэ куэд зыхэлъ щӀыгулъ, пшахъуэ куэд щӀыпӀэ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-PKEYNSHE",
@@ -267832,7 +267905,15 @@
     "tr": "fos",
     "en": "shapeless (about a figure)",
     "ru": "бесформенный (о фигуре)",
-    "ar": "عديم الشكل، غير متناسق القوام"
+    "ar": "عديم الشكل، غير متناسق القوام",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Пкъы зимыӀэ, зыщӀэмыт.",
+        "source": "Apaşev 2008"
+      }
+    ],
+    "literalMeaning": "Пкъы зимыӀэ, зыщӀэмыт."
   },
   {
     "id": "L-SHCHYUE",
@@ -267897,7 +267978,7 @@
   {
     "id": "L-GUARTE",
     "form": "гуартэ",
-    "literalMeaning": "SÜRÜ",
+    "literalMeaning": "Ӏэщ хъушэ зэхэт.",
     "partOfSpeech": "noun",
     "corpusFrequency": 11,
     "dialectVariants": {
@@ -267962,12 +268043,19 @@
     "tr": "sürü",
     "en": "herd, flock",
     "ru": "гурт, табун, стадо",
-    "ar": "قطيع، سرب، جماعة"
+    "ar": "قطيع، سرب، جماعة",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Ӏэщ хъушэ зэхэт.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-KEANZHE",
     "form": "къанжэ",
-    "literalMeaning": "сорока / Къуаргъ лъэпкъым щыщ къуалэбзу, и дамэпэхэр хужьу",
+    "literalMeaning": "Къуаргъ лъэпкъым щыщ къуалэбзу, и дамэпэхэр хужьу.",
     "partOfSpeech": "noun",
     "corpusFrequency": 11,
     "dialectVariants": {
@@ -268027,7 +268115,14 @@
     "en": "magpie",
     "ru": "сорока / Къуаргъ лъэпкъым щыщ къуалэбзу, и дамэпэхэр хужьу",
     "ar": "عقعق (طائر)",
-    "ady": "къандж"
+    "ady": "къандж",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Къуаргъ лъэпкъым щыщ къуалэбзу, и дамэпэхэр хужьу.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-PESHCHE",
@@ -268095,7 +268190,7 @@
   {
     "id": "L-KEEBYFE",
     "form": "къэбыфэ",
-    "literalMeaning": "желто-красный, оранжевый / Гъуэжь-плъыжьыфэ",
+    "literalMeaning": "Гъуэжь-плъыжьыфэ.",
     "partOfSpeech": "noun",
     "corpusFrequency": 11,
     "dialectVariants": {
@@ -268155,7 +268250,14 @@
     "tr": "Açık doru",
     "en": "yellowish-red, orange",
     "ru": "желто-красный, оранжевый / Гъуэжь-плъыжьыфэ",
-    "ar": "برتقالي، أصفر محمرّ"
+    "ar": "برتقالي، أصفر محمرّ",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Гъуэжь-плъыжьыфэ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-PERYTYN",
@@ -268291,7 +268393,7 @@
   {
     "id": "L-KEELHXUN",
     "form": "къэлъхун",
-    "literalMeaning": "родить кого-л",
+    "literalMeaning": "Бын гъуэтын, щӀэжьей къыщӀэхъуэн.",
     "corpusFrequency": 11,
     "dialectVariants": {
       "adyghe": "къэлъфын",
@@ -268348,12 +268450,19 @@
     "en": "give birth to someone, have a child",
     "ru": "родить кого-л.",
     "ar": "ولدت، أنجبت",
-    "ady": "къэлъфын"
+    "ady": "къэлъфын",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Бын гъуэтын, щӀэжьей къыщӀэхъуэн.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-GULHEF",
     "form": "гулъэф",
-    "literalMeaning": "FREN",
+    "literalMeaning": "Гур джабэм щехкӀэ е щӀихьауэ щыжэкӀэ, нэхъ хуэм зэращӀ, къызэрагъэувыӀэпэ Ӏэмэпсымэ.",
     "partOfSpeech": "noun",
     "corpusFrequency": 11,
     "dialectVariants": {
@@ -268419,7 +268528,14 @@
     "tr": "fren",
     "en": "brake (cart or wagon)",
     "ru": "тормоз (телеги)",
-    "ar": "مكبح العربة، فرملة"
+    "ar": "مكبح العربة، فرملة",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Гур джабэм щехкӀэ е щӀихьауэ щыжэкӀэ, нэхъ хуэм зэращӀ, къызэрагъэувыӀэпэ Ӏэмэпсымэ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-ZEGHEZEXUEZHYNYGHE",
@@ -268547,7 +268663,15 @@
     "tr": "röportaj",
     "en": "negotiations",
     "ru": "переговоры",
-    "ar": "مقابلة"
+    "ar": "مقابلة",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Ӏуэхугъуэ пыухыкӀа гуэрхэмкӀэ зэгурыӀуэн мурад яӀэу я ӀуэхуеплъыкӀэхэр щызэхуаӀуатэ зэӀущӀэ.",
+        "source": "Apaşev 2008"
+      }
+    ],
+    "literalMeaning": "Ӏуэхугъуэ пыухыкӀа гуэрхэмкӀэ зэгурыӀуэн мурад яӀэу я ӀуэхуеплъыкӀэхэр щызэхуаӀуатэ зэӀущӀэ."
   },
   {
     "id": "L-XEGHETYN",
@@ -268678,7 +268802,7 @@
   {
     "id": "L-SAGHYZ",
     "form": "сагъыз",
-    "literalMeaning": "смола для жевания",
+    "literalMeaning": "Мэзыш; ягъэныщкӀу мэзыш.",
     "partOfSpeech": "noun",
     "corpusFrequency": 11,
     "dialectVariants": {
@@ -268733,7 +268857,14 @@
     "tr": "sakız",
     "en": "chewing gum",
     "ru": "смола для жевания",
-    "ar": "علكة، لبان"
+    "ar": "علكة، لبان",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Мэзыш; ягъэныщкӀу мэзыш.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-XUEUBYDYN",
@@ -268795,7 +268926,7 @@
   {
     "id": "L-HEMBYLU",
     "form": "хьэмбылу",
-    "literalMeaning": "solucan",
+    "literalMeaning": "Хьэпщхупщ псыгъуэ кӀыхь.",
     "partOfSpeech": "noun",
     "corpusFrequency": 11,
     "dialectVariants": {
@@ -268857,12 +268988,19 @@
     "en": "earthworm",
     "ru": "дождевой червь",
     "ar": "دودة",
-    "ady": "хьамлыу"
+    "ady": "хьамлыу",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Хьэпщхупщ псыгъуэ кӀыхь.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-KEYZEXEZHYHYN",
     "form": "къызэхэжыхьын",
-    "literalMeaning": "обегать что-л",
+    "literalMeaning": "ЩӀыпӀэ куэдым къыщыкӀухьын жэкӀэ, адэкӀэ-мыдэкӀэ жэн.",
     "corpusFrequency": 11,
     "dialectVariants": {
       "adyghe": "къызэхэжыхьын",
@@ -268918,7 +269056,14 @@
     "tr": "etrafını koşarak dolanmak, evin her yanını turlamak",
     "en": "run all around something, scurry round",
     "ru": "обегать что-л.",
-    "ar": "ركض حول، طاف مسرعاً"
+    "ar": "ركض حول، طاف مسرعاً",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "ЩӀыпӀэ куэдым къыщыкӀухьын жэкӀэ, адэкӀэ-мыдэкӀэ жэн.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-GUGHUSYGHU",
@@ -269121,7 +269266,7 @@
   {
     "id": "L-GHELHEKHSHEN",
     "form": "гъэлъэхъшэн",
-    "literalMeaning": "опустить, снизить что-л",
+    "literalMeaning": "Зыгуэр нэхъ лъахъшэ щӀын.",
     "corpusFrequency": 11,
     "dialectVariants": {
       "adyghe": "гъэлъэхъшэн",
@@ -269178,7 +269323,14 @@
     "tr": "alçaltmak, aşağı indirmek, düzeyini azaltmak",
     "en": "lower, bring down, reduce height or level",
     "ru": "опустить, снизить что-л.",
-    "ar": "يُخفض"
+    "ar": "يُخفض",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Зыгуэр нэхъ лъахъшэ щӀын.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-SHYKHUE",
@@ -269504,7 +269656,15 @@
     "tr": "ömrü yettiğince, hayatı boyunca",
     "en": "as long a you live, for the rest of one's life of your life, until his death",
     "ru": "до конца жизни",
-    "ar": "مدى الحياة، طوال العمر"
+    "ar": "مدى الحياة، طوال العمر",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "ГъащӀэр иухыхукӀэ, лӀэхукӀэ.",
+        "source": "Apaşev 2008"
+      }
+    ],
+    "literalMeaning": "ГъащӀэр иухыхукӀэ, лӀэхукӀэ."
   },
   {
     "id": "L-XEUXUENEN",
@@ -269633,7 +269793,7 @@
   {
     "id": "L-STANTS",
     "form": "станц",
-    "literalMeaning": "станция /",
+    "literalMeaning": "МафӀэгум, адрей маршрут пыухыкӀам тету зекӀуэ транспорт лӀэужьыгъуэхэм я къэувыӀэпӀэ.",
     "partOfSpeech": "noun",
     "corpusFrequency": 11,
     "dialectVariants": {
@@ -269685,12 +269845,19 @@
     "ru": "станция /",
     "ar": "محطة",
     "integrationPeriod": "post_diaspora_regional",
-    "donorLanguage": "ru"
+    "donorLanguage": "ru",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "МафӀэгум, адрей маршрут пыухыкӀам тету зекӀуэ транспорт лӀэужьыгъуэхэм я къэувыӀэпӀэ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-SHYPS",
     "form": "шыпс",
-    "literalMeaning": "Sos",
+    "literalMeaning": "ПӀастэ, мырамысэ сыт хуэдэхэр хагъапщӀэурэ яшх шхыныгъуэ пӀащӀэ.",
     "partOfSpeech": "noun",
     "corpusFrequency": 11,
     "dialectVariants": {
@@ -269751,12 +269918,19 @@
     "tr": "Sos",
     "en": "sauce, gravy",
     "ru": "соус, подливка",
-    "ar": "صلصة"
+    "ar": "صلصة",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "ПӀастэ, мырамысэ сыт хуэдэхэр хагъапщӀэурэ яшх шхыныгъуэ пӀащӀэ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-BZHENDEKHU",
     "form": "бжэндэхъу",
-    "literalMeaning": "Sığırcık",
+    "literalMeaning": "Гъатхэм нэхъ пасэ дыдэу къэлъэтэж бзу (езыр фӀыцӀэщ, къуанщӀэм нэхърэ нэхъ цӀыкӀущ).",
     "partOfSpeech": "noun",
     "corpusFrequency": 11,
     "dialectVariants": {
@@ -269823,7 +269997,14 @@
     "en": "starling",
     "ru": "скворец",
     "ar": "زرزور (طائر)",
-    "ady": "пчэндэхъу"
+    "ady": "пчэндэхъу",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Гъатхэм нэхъ пасэ дыдэу къэлъэтэж бзу (езыр фӀыцӀэщ, къуанщӀэм нэхърэ нэхъ цӀыкӀущ).",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-KEEUMYSYN",
