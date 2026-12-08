@@ -366610,7 +366610,7 @@
   {
     "id": "L-GUSHCHYK-YGHUE",
     "form": "гущыкӀыгъуэ",
-    "literalMeaning": "Гур зыбгъэдэмыхьэ, гум къимыщтэ",
+    "literalMeaning": "Гур зыбгъэдэмыхьэу, гум къимыщтэ.",
     "partOfSpeech": "adj",
     "corpusFrequency": 36,
     "dialectVariants": {
@@ -366673,7 +366673,14 @@
     "tr": "iğrenç, tiksindirici, yüzüne bakılmayacak kadar çirkin",
     "en": "disgusting, loathsome, repulsive, revolting",
     "ru": "отвратительный, мерзкий, гадкий",
-    "ar": "خيبة أمل"
+    "ar": "خيبة أمل",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Гур зыбгъэдэмыхьэу, гум къимыщтэ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-SHCH-EX-SHCH-EXYURE",
@@ -366864,7 +366871,7 @@
   {
     "id": "L-KHUMAP-E",
     "form": "хъумапӀэ",
-    "literalMeaning": "cache",
+    "literalMeaning": "Зыгуэр щахъумэ щӀапӀэ, псэуалъэ.",
     "partOfSpeech": "noun",
     "corpusFrequency": 36,
     "dialectVariants": {
@@ -366915,7 +366922,14 @@
     "tr": "storage",
     "en": "storage, repository, storage facility",
     "ru": "хранилище",
-    "ar": "تخزين"
+    "ar": "تخزين",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Зыгуэр щахъумэ щӀапӀэ, псэуалъэ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-SHCHYSHCH-YN",
@@ -367289,7 +367303,7 @@
   {
     "id": "L-ESHCH-YB",
     "form": "ӀэщӀыб",
-    "literalMeaning": "Elin arkası",
+    "literalMeaning": "Ӏэм и щӀыб.",
     "partOfSpeech": "noun",
     "corpusFrequency": 35,
     "dialectVariants": {
@@ -367344,7 +367358,14 @@
     "tr": "elin sırtı, el üstü",
     "en": "back of the hand",
     "ru": "тыльная сторона ладони",
-    "ar": "ظهر اليد"
+    "ar": "ظهر اليد",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Ӏэм и щӀыб.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-K-ODYN",
@@ -367721,7 +367742,7 @@
   {
     "id": "L-UVU",
     "form": "Ӏуву",
-    "literalMeaning": "adverb. densely",
+    "literalMeaning": "Ӏувагъ иӀэу.",
     "partOfSpeech": "adv",
     "corpusFrequency": 34,
     "dialectVariants": {
@@ -367784,12 +367805,19 @@
     "en": "thick, dense, close together",
     "ru": "густо, плотно, близко друг к другу",
     "ar": "بكثافة، متقارباً",
-    "ady": "ӏужъоу"
+    "ady": "ӏужъоу",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Ӏувагъ иӀэу.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-PSHCH-YHEP-E",
     "form": "пщӀыхьэпӀэ",
-    "literalMeaning": "cm. pschiyh hueiueten.",
+    "literalMeaning": "ЦӀыху жейм и нэгу щӀэкӀ, къыфӀэщӀ Ӏуэхугъуэхэр.",
     "partOfSpeech": "noun",
     "corpusFrequency": 34,
     "dialectVariants": {
@@ -367849,7 +367877,14 @@
     "en": "dream (while sleeping)",
     "ru": "сон, сновидение",
     "ar": "حلم، منام، رؤيا",
-    "ady": "пкӏыхьапӏэ"
+    "ady": "пкӏыхьапӏэ",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "ЦӀыху жейм и нэгу щӀэкӀ, къыфӀэщӀ Ӏуэхугъуэхэр.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-KHYBAREGHASHCH-E",
@@ -368091,7 +368126,7 @@
   {
     "id": "L-THELHE-U",
     "form": "тхьэлъэӀу",
-    "literalMeaning": "DUA",
+    "literalMeaning": "Тхьэм и фӀыщӀэу, и Ӏэмыру ябж ехъулӀэныгъэ, къыхэхъуэныгъэ къэхъуахэм е зыщӀэхъуэпсхэм щхьэкӀэ ерыскъышхуэ къыщаӀэт зэхыхьэ, зэхуэс.",
     "partOfSpeech": "noun",
     "corpusFrequency": 34,
     "dialectVariants": {
@@ -368154,7 +368189,14 @@
     "en": "a festive meal as an offering to God for something",
     "ru": "праздничная трапеза как приношение богу за что-л.",
     "ar": "دعاء، تضرع، وليمة نذر",
-    "ady": "тхьалъэӏу"
+    "ady": "тхьалъэӏу",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Тхьэм и фӀыщӀэу, и Ӏэмыру ябж ехъулӀэныгъэ, къыхэхъуэныгъэ къэхъуахэм е зыщӀэхъуэпсхэм щхьэкӀэ ерыскъышхуэ къыщаӀэт зэхыхьэ, зэхуэс.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-SHCH-EIN",
@@ -368485,7 +368527,7 @@
   {
     "id": "L-KHUNSHCH-AK-UE",
     "form": "хъунщӀакӀуэ",
-    "literalMeaning": "soyguncu",
+    "literalMeaning": "ЦӀыхухэр зыхъунщӀэ, я мылъкур залымыгъэкӀэ къатезых.",
     "partOfSpeech": "noun",
     "corpusFrequency": 33,
     "dialectVariants": {
@@ -368543,7 +368585,14 @@
     "en": "the robber, a bandit, looter, plunderer, outlaw",
     "ru": "разбойник, бандит, грабитель",
     "ar": "لص، قاطع طريق، ناهب",
-    "ady": "хъункӏакӏо"
+    "ady": "хъункӏакӏо",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "ЦӀыхухэр зыхъунщӀэ, я мылъкур залымыгъэкӀэ къатезых.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-ZEK-UEN",
@@ -368844,7 +368893,7 @@
   {
     "id": "L-PSHCHYK-UT",
     "form": "пщыкӀутӀ",
-    "literalMeaning": "Бжыгъэ 12",
+    "literalMeaning": "Бжыгъэ 12; 12 хъу.",
     "partOfSpeech": "num",
     "corpusFrequency": 32,
     "dialectVariants": {
@@ -368901,7 +368950,14 @@
     "tr": "On iki",
     "en": "twelve (12)",
     "ru": "Бжыгъэ 12",
-    "ar": "اثني عشر"
+    "ar": "اثني عشر",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Бжыгъэ 12; 12 хъу.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-ZYFA-ORE",
@@ -369411,7 +369467,7 @@
   {
     "id": "L-EDEB",
     "form": "Ӏэдэб",
-    "literalMeaning": "HUZURLU",
+    "literalMeaning": "ЩэныфӀэ, сабыр, щӀыкӀафӀэ, зытет.",
     "partOfSpeech": "adj",
     "corpusFrequency": 31,
     "dialectVariants": {
@@ -369470,7 +369526,14 @@
     "tr": "edepli, ağırbaşlı, dengeli, sakin",
     "en": "calm, well-mannered, balanced, sedate",
     "ru": "воспитанный, спокойный, уравновешенный, степенный",
-    "ar": "أدب، هدوء، رزانة، وقار"
+    "ar": "أدب، هدوء، رزانة، وقار",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "ЩэныфӀэ, сабыр, щӀыкӀафӀэ, зытет.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-TS-YFYGHE",
@@ -369597,7 +369660,7 @@
   {
     "id": "L-SHCH-ALEGHUE",
     "form": "щӀалэгъуэ",
-    "literalMeaning": "cubano-zelenchukskie youth",
+    "literalMeaning": "ЦӀыхур ныбжьыщӀэу щыщытымрэ балигъ щыхъумрэ яку дэлъ гъащӀэ Ӏыхьэр.",
     "partOfSpeech": "noun",
     "corpusFrequency": 30,
     "dialectVariants": {
@@ -369653,7 +369716,14 @@
     "en": "youth, time or age of youth",
     "ru": "молодость (о возрасте)",
     "ar": "شباب، صبا، فتوة",
-    "ady": "кӏэлэгъу"
+    "ady": "кӏэлэгъу",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "ЦӀыхур ныбжьыщӀэу щыщытымрэ балигъ щыхъумрэ яку дэлъ гъащӀэ Ӏыхьэр.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-SHCH-ASE",
@@ -369789,7 +369859,7 @@
   {
     "id": "L-SHCH-EDZAP-E",
     "form": "щӀэдзапӀэ",
-    "literalMeaning": "threshold input",
+    "literalMeaning": "Зыгуэрым и къегъэжьапӀэ, ублапӀэ.",
     "partOfSpeech": "noun",
     "corpusFrequency": 30,
     "dialectVariants": {
@@ -369841,12 +369911,19 @@
     "en": "beginning, start (point of origin)",
     "ru": "начало (исходная точка)",
     "ar": "بداية; عتبة",
-    "ady": "кӏэдзапӏ"
+    "ady": "кӏэдзапӏ",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Зыгуэрым и къегъэжьапӀэ, ублапӀэ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-ZEK-UZH",
     "form": "зэкӀуж",
-    "literalMeaning": "handsome, slim",
+    "literalMeaning": "Зи теплъэ, зи Ӏэпкълъэпкъ екӀуу щыт (цӀыху).",
     "partOfSpeech": "adj",
     "corpusFrequency": 30,
     "dialectVariants": {
@@ -369908,7 +369985,14 @@
     "en": "handsome, well-proportioned, slender",
     "ru": "статный, стройный",
     "ar": "أنيق; رفيع المستوى",
-    "ady": "зэкӏужь"
+    "ady": "зэкӏужь",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Зи теплъэ, зи Ӏэпкълъэпкъ екӀуу щыт (цӀыху).",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-ZYXESHCH-EN",
@@ -370483,7 +370567,7 @@
   {
     "id": "L-LHAGHUGHUAF-E",
     "form": "лъагъугъуафӀэ",
-    "literalMeaning": "güzel, çekici, iyi",
+    "literalMeaning": "УзыӀэпишэу гум ирихь; гуакӀуэ.",
     "partOfSpeech": "adj",
     "corpusFrequency": 29,
     "dialectVariants": {
@@ -370541,12 +370625,19 @@
     "en": "attractive, good-looking, handsome",
     "ru": "привлекательный, симпатичный",
     "ar": "وسيم، جذاب، جميل المنظر",
-    "ady": "лъэгъугъуашӏо"
+    "ady": "лъэгъугъуашӏо",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "УзыӀэпишэу гум ирихь; гуакӀуэ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-K-ERAKHUE",
     "form": "кӀэрахъуэ",
-    "literalMeaning": "Tabanca, revolver",
+    "literalMeaning": "ФокӀэщӀ лъэпкъ.",
     "partOfSpeech": "noun",
     "corpusFrequency": 29,
     "dialectVariants": {
@@ -370606,7 +370697,14 @@
     "tr": "Tabanca, revolver",
     "en": "revolver, pistol",
     "ru": "револьвер, пистолет",
-    "ar": "متدحرج"
+    "ar": "متدحرج",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "ФокӀэщӀ лъэпкъ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-GHEPTS-AGHE",
@@ -370924,7 +371022,7 @@
   {
     "id": "L-UPKHUE",
     "form": "Ӏупхъуэ",
-    "literalMeaning": "Perde, stor perde",
+    "literalMeaning": "Зыгуэр (п. п. щхьэгъубжэ, сценэ) ирихуащӀыну Ӏуапхъуэ щэкӀхэкӀ.",
     "partOfSpeech": "noun",
     "corpusFrequency": 28,
     "dialectVariants": {
@@ -370984,12 +371082,19 @@
     "tr": "curtain",
     "en": "curtains, drapes, blinds",
     "ru": "шторы; занавеска; занавес",
-    "ar": "ستارة"
+    "ar": "ستارة",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Зыгуэр (п. п. щхьэгъубжэ, сценэ) ирихуащӀыну Ӏуапхъуэ щэкӀхэкӀ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-EK-UELHAK-UE",
     "form": "ӀэкӀуэлъакӀуэ",
-    "literalMeaning": "NİŞANCI",
+    "literalMeaning": "Ӏуэхум фӀыуэ хэзыщӀыкӀ, Ӏэзагъэ хэлъу зыгуэр зыщӀэ.",
     "partOfSpeech": "adj",
     "corpusFrequency": 28,
     "dialectVariants": {
@@ -371047,7 +371152,14 @@
     "en": "skilled, skillful, competent, proficient, masterful, adroit; dexterous",
     "ru": "умелый, искусный; ловкий",
     "ar": "ماهر، بارع، حاذق",
-    "ady": "ӏакӏолъакӏу"
+    "ady": "ӏакӏолъакӏу",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Ӏуэхум фӀыуэ хэзыщӀыкӀ, Ӏэзагъэ хэлъу зыгуэр зыщӀэ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-PYUXYK-A",
@@ -371863,7 +371975,7 @@
   {
     "id": "L-SHCH-EP",
     "form": "щӀэп",
-    "literalMeaning": "Kendir, kenevir",
+    "literalMeaning": "Зы гъэкӀэ къэкӀ къэкӀыгъэ лӀэужьыгъуэ. (И пкъым телъ фэр къытралъэфри кӀапсэу ягъэщ, вакъэнжей ящӀ. И жылэхэм дагъэ къыщӀаху).",
     "partOfSpeech": "noun",
     "corpusFrequency": 27,
     "dialectVariants": {
@@ -371917,12 +372029,19 @@
     "tr": "kendir, kenevir bitkisi",
     "en": "hemp (Cannabis sativa)",
     "ru": "конопля посевная",
-    "ar": "قنّب"
+    "ar": "قنّب",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Зы гъэкӀэ къэкӀ къэкӀыгъэ лӀэужьыгъуэ. (И пкъым телъ фэр къытралъэфри кӀапсэу ягъэщ, вакъэнжей ящӀ. И жылэхэм дагъэ къыщӀаху).",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-ZY-ESHCH-ELH",
     "form": "зыӀэщӀэлъ",
-    "literalMeaning": "full, thick, fat, fat",
+    "literalMeaning": "ЗипкъкӀэ пӀащэ, Ӏэчлъэч.",
     "partOfSpeech": "adj",
     "corpusFrequency": 27,
     "dialectVariants": {
@@ -371980,7 +372099,14 @@
     "tr": "elinde bulunduran",
     "en": "quite large, stout, heavy (about a person)",
     "ru": "довольно крупный, плотный (о человеке)",
-    "ar": "الذي في يده، الذي بحوزته"
+    "ar": "الذي في يده، الذي بحوزته",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "ЗипкъкӀэ пӀащэ, Ӏэчлъэч.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-SHCH-YGHUN",
@@ -372042,7 +372168,7 @@
   {
     "id": "L-UPSHCH",
     "form": "ӀупщӀ",
-    "literalMeaning": "Нахуэ, белджылы, нэрылъагъу",
+    "literalMeaning": "Нахуэ, белджылы, нэрылъагъу.",
     "partOfSpeech": "adj",
     "corpusFrequency": 27,
     "dialectVariants": {
@@ -372105,12 +372231,19 @@
     "en": "clear, definite, distinct, well-defined",
     "ru": "ясный, отчётливый, очевидный",
     "ar": "واضح; معيّن; صريح",
-    "ady": "ӏупкӏ"
+    "ady": "ӏупкӏ",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Нахуэ, белджылы, нэрылъагъу.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-GHEPTS-AK-UE",
     "form": "гъэпцӀакӀуэ",
-    "literalMeaning": "Tilki",
+    "literalMeaning": "ПцӀыупс, бзаджэ, хьэлэшы.",
     "partOfSpeech": "noun",
     "corpusFrequency": 27,
     "dialectVariants": {
@@ -372165,12 +372298,19 @@
     "tr": "aldatıcı, düzenbaz, hilekâr",
     "en": "deceiver, trickster, cunning person",
     "ru": "обманщик; хитрец",
-    "ar": "كذاب، مخادع، محتال"
+    "ar": "كذاب، مخادع، محتال",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "ПцӀыупс, бзаджэ, хьэлэшы.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-UVY-EP-E",
     "form": "увыӀэпӀэ",
-    "literalMeaning": "stay",
+    "literalMeaning": "Зыгуэр къыщыувыӀэну хухэха щӀыпӀэ.",
     "partOfSpeech": "noun",
     "corpusFrequency": 27,
     "dialectVariants": {
@@ -372222,7 +372362,14 @@
     "en": "place for camping, stopping or parking; camp, carpark, parking lot; port",
     "ru": "стоянка, место остановки",
     "ar": "موقف، محطة، مرسى، مخيم",
-    "ady": "уцупӏ"
+    "ady": "уцупӏ",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Зыгуэр къыщыувыӀэну хухэха щӀыпӀэ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-ZEPRYK-YN",
@@ -372293,7 +372440,7 @@
   {
     "id": "L-PAPTS-E",
     "form": "папцӀэ",
-    "literalMeaning": "Keskin; sivri; sivri burunlu",
+    "literalMeaning": "Зи пэр, зи кӀапэр псыгъуэ дыдэ.",
     "partOfSpeech": "noun",
     "corpusFrequency": 27,
     "dialectVariants": {
@@ -372360,12 +372507,19 @@
     "tr": "sivri uçlu, keskin burunlu",
     "en": "sharp-nosed, pointed",
     "ru": "остроносый, остроконечный",
-    "ar": "حاد"
+    "ar": "حاد",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Зи пэр, зи кӀапэр псыгъуэ дыдэ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-IT-YSHEN",
     "form": "итӀысхьэн",
-    "literalMeaning": "içeriye koşturmak / içeriye koşturmak",
+    "literalMeaning": "Зыгуэрым и кӀуэцӀым, и пащхьэм щытӀысын.",
     "corpusFrequency": 27,
     "dialectVariants": {
       "adyghe": "итӏысхьан",
@@ -372423,7 +372577,14 @@
     "en": "sit down in sth",
     "ru": "сесть куда-л., во что-л.",
     "ar": "جلس في الداخل، ركب",
-    "ady": "итӏысхьан"
+    "ady": "итӏысхьан",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Зыгуэрым и кӀуэцӀым, и пащхьэм щытӀысын.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-EPAP-E",
@@ -372814,7 +372975,7 @@
   {
     "id": "L-ENAT-E",
     "form": "ӀэнатӀэ",
-    "literalMeaning": "IŞYARLIK",
+    "literalMeaning": "Къулыкъу, лэжьыгъэ, лэжьапӀэ, ӀуэхущӀапӀэ.",
     "partOfSpeech": "noun",
     "corpusFrequency": 26,
     "dialectVariants": {
@@ -372868,7 +373029,14 @@
     "en": "job, official position; area of work",
     "ru": "должность, служебное положение; участок работы",
     "ar": "منصب، وظيفة، مجال عمل",
-    "ady": "ӏанатӏ"
+    "ady": "ӏанатӏ",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Къулыкъу, лэжьыгъэ, лэжьапӀэ, ӀуэхущӀапӀэ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-PXYK-YN",
@@ -373057,7 +373225,7 @@
   {
     "id": "L-ZANSHCH-E",
     "form": "занщӀэ",
-    "literalMeaning": "Мыкъуаншэ, укъуэдия",
+    "literalMeaning": "Мыкъуаншэ, укъуэдия.",
     "partOfSpeech": "adj",
     "corpusFrequency": 26,
     "dialectVariants": {
@@ -373113,7 +373281,14 @@
     "en": "straight, without bends or turns",
     "ru": "Мыкъуаншэ, укъуэдия",
     "ar": "مباشر",
-    "ady": "занкӏэ"
+    "ady": "занкӏэ",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Мыкъуаншэ, укъуэдия.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-ZHYZY-E",
