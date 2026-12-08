@@ -223151,7 +223151,7 @@
     "dialect": "COMMON",
     "dialectNote": "Ady kaynakli",
     "wordFamilyId": "WF-BORROWING",
-    "literalMeaning": "sol, sol taraf",
+    "literalMeaning": "Ижьырабгъум къыпэщыт, гур здилъымкӀэ гъэза лъэныкъуэ.",
     "rootId": "R-GU",
     "legacyIds": [
       "L-CORPUS-02699"
@@ -223173,7 +223173,14 @@
     "tr": "sol, soldaki",
     "en": "left, left-hand",
     "ru": "левый, расположенный слева",
-    "ar": "اليسار"
+    "ar": "اليسار",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Ижьырабгъум къыпэщыт, гур здилъымкӀэ гъэза лъэныкъуэ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-KHYBEY",
@@ -223365,7 +223372,7 @@
   {
     "id": "L-UBGHUN",
     "form": "убгъун",
-    "literalMeaning": "расстелить что-л",
+    "literalMeaning": "ЗэкӀуэцӀыхауэ, зыгуэр укъуэдияуэ гъэтӀылъын.",
     "corpusFrequency": 15,
     "dialectVariants": {
       "adyghe": "убгъун",
@@ -223419,7 +223426,14 @@
     "tr": "sermek, yayıp döşemek",
     "en": "spread sth out",
     "ru": "расстелить что-л",
-    "ar": "يفرش، يمد"
+    "ar": "يفرش، يمد",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "ЗэкӀуэцӀыхауэ, зыгуэр укъуэдияуэ гъэтӀылъын.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-GHEKHYEN",
@@ -223484,7 +223498,7 @@
   {
     "id": "L-ZAU",
     "form": "зау",
-    "literalMeaning": "междом",
+    "literalMeaning": "ГъущӀым теуӀуэмэ е абы хуэдэ.",
     "partOfSpeech": "interj",
     "corpusFrequency": 15,
     "dialectVariants": {
@@ -223542,7 +223556,14 @@
     "tr": "savaş",
     "en": "boom (used onomatopoeically to denote striking a bell or hitting a metal object)",
     "ru": "междом",
-    "ar": "رنين، قرع (صوت ضرب المعدن أو الجرس) / حرب"
+    "ar": "رنين، قرع (صوت ضرب المعدن أو الجرس) / حرب",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "ГъущӀым теуӀуэмэ е абы хуэдэ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-YAXENERE",
@@ -223668,7 +223689,7 @@
   {
     "id": "L-SHCHEU",
     "form": "щэу",
-    "literalMeaning": "устар. вежливое покровительственное обращение к ровеснику или младшему",
+    "literalMeaning": "НыбжькӀэ зыхуэдэм е нэхъыщӀэм зэрызыхуагъазэ псалъэ.",
     "partOfSpeech": "noun",
     "corpusFrequency": 15,
     "dialectVariants": {
@@ -223716,7 +223737,14 @@
     "tr": "yaşıta veya küçüğe nazik hitap sözü",
     "en": "polite, protective way of addressing a peer, or sb who is younger",
     "ru": "устар. вежливое покровительственное обращение к ровеснику или младшему",
-    "ar": "يا بُنيّ، يا أخي (نداء تحبب وتلطف للأصغر سناً)"
+    "ar": "يا بُنيّ، يا أخي (نداء تحبب وتلطف للأصغر سناً)",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "НыбжькӀэ зыхуэдэм е нэхъыщӀэм зэрызыхуагъазэ псалъэ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-HADZHYGH",
@@ -224093,7 +224121,7 @@
   {
     "id": "L-ZYUFEN",
     "form": "зыуфэн",
-    "literalMeaning": "покрыться тучами, стать пасмурным",
+    "literalMeaning": "Дунейр зэрызэӀыхьэнум и щыхьэту пшагъуэ къытрихуэн, зыкъызэщӀищӀэн.",
     "corpusFrequency": 15,
     "dialectVariants": {
       "adyghe": "зыуфэн",
@@ -224148,7 +224176,14 @@
     "tr": "eğilmek, bükülmek (Batı); bulutlarla kaplanıp kararmak (Doğu)",
     "en": "bend over, lean (West); become overcast with clouds (East)",
     "ru": "наклониться; покрыться тучами, стать пасмурным",
-    "ar": "ينحني، يركع"
+    "ar": "ينحني، يركع",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Дунейр зэрызэӀыхьэнум и щыхьэту пшагъуэ къытрихуэн, зыкъызэщӀищӀэн.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-KHYEN",
@@ -224340,7 +224375,7 @@
   {
     "id": "L-ZEDAY",
     "form": "зэдай",
-    "literalMeaning": "общий, находящийся в совместном пользовании / Я зэхуэдэ, зэхуэдэу яй",
+    "literalMeaning": "Я зэхуэдэ, зэхуэдэу яй (куэдым, псоми).",
     "partOfSpeech": "adj",
     "corpusFrequency": 14,
     "dialectVariants": {
@@ -224398,7 +224433,14 @@
     "tr": "tümgeneral",
     "en": "general, common, public, sth used jointly or in common",
     "ru": "общий, находящийся в совместном пользовании / Я зэхуэдэ, зэхуэдэу яй",
-    "ar": "مشترك، عام، مشاع"
+    "ar": "مشترك، عام، مشاع",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Я зэхуэдэ, зэхуэдэу яй (куэдым, псоми).",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-ZHAKEE",
@@ -224583,7 +224625,15 @@
     "ru": "налог",
     "ar": "ضريبة",
     "integrationPeriod": "post_diaspora_regional",
-    "donorLanguage": "ru"
+    "donorLanguage": "ru",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Къэралым лъысу цӀыхухэмрэ лэжьапӀэхэмрэ я хэхъуэм къыхагъэкӀ Ӏыхьэхэр.",
+        "source": "Apaşev 2008"
+      }
+    ],
+    "literalMeaning": "Къэралым лъысу цӀыхухэмрэ лэжьапӀэхэмрэ я хэхъуэм къыхагъэкӀ Ӏыхьэхэр."
   },
   {
     "id": "L-XELHEDEN",
@@ -224647,7 +224697,7 @@
   {
     "id": "L-KHUZHEY",
     "form": "кхъужьей",
-    "literalMeaning": "бот. груша кавказская (",
+    "literalMeaning": "Езыр-езыру къэкӀ пхъэщхьэмыщхьей жыг.",
     "partOfSpeech": "noun",
     "corpusFrequency": 14,
     "dialectVariants": {
@@ -224711,7 +224761,14 @@
     "tr": "Kafkas armut ağacı, ehli armut ağacı",
     "en": "Caucasian pear (tree), domestic pear (tree)",
     "ru": "бот. груша кавказская",
-    "ar": "شجرة كمثرى قوقازية، إجاص"
+    "ar": "شجرة كمثرى قوقازية، إجاص",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Езыр-езыру къэкӀ пхъэщхьэмыщхьей жыг.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-GUAPAGHE",
@@ -224841,7 +224898,7 @@
   {
     "id": "L-UED-2",
     "form": "уэд",
-    "literalMeaning": "zayif",
+    "literalMeaning": "Лы щӀагъуэ зытемылъ (цӀыху, псэущхьэ).",
     "partOfSpeech": "adj",
     "corpusFrequency": 14,
     "dialectVariants": {
@@ -224908,7 +224965,14 @@
     "synonyms": [
       "ГЪУР"
     ],
-    "ady": "од"
+    "ady": "од",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Лы щӀагъуэ зытемылъ (цӀыху, псэущхьэ).",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-TETRAD",
@@ -224971,7 +225035,15 @@
     "tr": "defter, yazı defteri",
     "en": "copybook, notebook",
     "ru": "тетрадь",
-    "ar": "دفتر، سجل"
+    "ar": "دفتر، سجل",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Иритхэн, сурэт иращӀын папщӀэ жинт телъу зэтегъэубыда тхылъымпӀэ напэ къабзэхэр.",
+        "source": "Apaşev 2008"
+      }
+    ],
+    "literalMeaning": "Иритхэн, сурэт иращӀын папщӀэ жинт телъу зэтегъэубыда тхылъымпӀэ напэ къабзэхэр."
   },
   {
     "id": "L-CHESYRGEY",
@@ -225033,12 +225105,20 @@
     "tr": "basma, patiska, pamuklu kumaş",
     "en": "chintz, calico, cotton cloth",
     "ru": "ситец",
-    "ar": "شيت (قماش قطني مطبوع)"
+    "ar": "شيت (قماش قطني مطبوع)",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Бжьэхуцымрэ тхылъымпӀэмрэ къыхэщӀыкӀа щэкӀ лъэпкъ.",
+        "source": "Apaşev 2008"
+      }
+    ],
+    "literalMeaning": "Бжьэхуцымрэ тхылъымпӀэмрэ къыхэщӀыкӀа щэкӀ лъэпкъ."
   },
   {
     "id": "L-KEEUVYHYN",
     "form": "къэувыхьын",
-    "literalMeaning": "окружить, обступить кого-что-л",
+    "literalMeaning": "Къэухъуреихьын, зыгуэрым и хъуреягъкӀэ еувэкӀын.",
     "corpusFrequency": 14,
     "dialectVariants": {
       "adyghe": "къэувыхьын",
@@ -225098,6 +225178,13 @@
     "ar": "أحاط بـ، طوّق، وقف حول",
     "synonyms": [
       "КЪЭУХЪУРЕИХЬЫН"
+    ],
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Къэухъуреихьын, зыгуэрым и хъуреягъкӀэ еувэкӀын.",
+        "source": "Apaşev 2008"
+      }
     ]
   },
   {
@@ -225216,7 +225303,15 @@
     "tr": "iz bırakmadan, büsbütün",
     "en": "without a trace",
     "ru": "бесследно",
-    "ar": "دون أثر، بلا أثر"
+    "ar": "دون أثر، بلا أثر",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Лъэужь имыӀэу.",
+        "source": "Apaşev 2008"
+      }
+    ],
+    "literalMeaning": "Лъэужь имыӀэу."
   },
   {
     "id": "L-OBSHCHESTVENNE",
@@ -225289,7 +225384,7 @@
   {
     "id": "L-TYNSHYGHUE",
     "form": "тыншыгъуэ",
-    "literalMeaning": "RAHAT",
+    "literalMeaning": "Мамыру, пӀейтей имыӀэу псэуныгъэ, гугъуехьыншэ.",
     "partOfSpeech": "noun",
     "corpusFrequency": 14,
     "dialectVariants": {
@@ -225349,12 +225444,19 @@
     "synonyms": [
       "ПСЭХУГЪУЭ"
     ],
-    "ady": "тынчыгъу"
+    "ady": "тынчыгъу",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Мамыру, пӀейтей имыӀэу псэуныгъэ, гугъуехьыншэ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-SHCHHEZE",
     "form": "щхьэзэ",
-    "literalMeaning": "Baş dönmesi",
+    "literalMeaning": "И пӀэм икӀэрэхъухь е хъурейуэ къикӀухь хъуныгъэр къэзышэ узыфэ (мэл, бжэн).",
     "partOfSpeech": "noun",
     "corpusFrequency": 14,
     "dialectVariants": {
@@ -225420,12 +225522,19 @@
     "tr": "koyun ve keçilerde baş dönmesi hastalığı",
     "en": "Coenurosis, gid, sturdy (in sheep and goats)",
     "ru": "вертячка (болезнь овец), ценуроз",
-    "ar": "وحدانية، عزلة"
+    "ar": "وحدانية، عزلة",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "И пӀэм икӀэрэхъухь е хъурейуэ къикӀухь хъуныгъэр къэзышэ узыфэ (мэл, бжэн).",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-KEEGHUETYZHYN",
     "form": "къэгъуэтыжын",
-    "literalMeaning": "розыскать, найти кого-что-л",
+    "literalMeaning": "ЗыӀэрыгъэхьэжын, къэлъыхъуэжын.",
     "corpusFrequency": 14,
     "dialectVariants": {
       "adyghe": "къэгъуэтыжын",
@@ -225482,12 +225591,19 @@
     "tr": "arayıp bulmak, izini sürüp keşfetmek",
     "en": "find sb or sth, look up sb or sth",
     "ru": "розыскать, найти кого-что-л",
-    "ar": "عثر على، وجد، استردّ"
+    "ar": "عثر على، وجد، استردّ",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "ЗыӀэрыгъэхьэжын, къэлъыхъуэжын.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-PKHEX",
     "form": "пхъэх",
-    "literalMeaning": "Testere, bıçkı",
+    "literalMeaning": "Пхъэ, гъущӀ хуэдэхэр зэрызэпах дзэ цӀыкӀу куэд зиӀэ Ӏэмэпсымэ.",
     "partOfSpeech": "noun",
     "corpusFrequency": 14,
     "dialectVariants": {
@@ -225550,7 +225666,14 @@
     "tr": "testere",
     "en": "saw (tool)",
     "ru": "пила",
-    "ar": "المنشار"
+    "ar": "المنشار",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Пхъэ, гъущӀ хуэдэхэр зэрызэпах дзэ цӀыкӀу куэд зиӀэ Ӏэмэпсымэ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-KEYXELHHEN",
@@ -225875,7 +225998,7 @@
   {
     "id": "L-MYAREZYUE",
     "form": "мыарэзыуэ",
-    "literalMeaning": "недовольно / Мыарэзыныгъэ хэлъу",
+    "literalMeaning": "Мыарэзыныгъэ хэлъу.",
     "partOfSpeech": "adv",
     "corpusFrequency": 14,
     "dialectVariants": {
@@ -225924,7 +226047,14 @@
     "tr": "discontentedly",
     "en": "in a dissatisfied manner, unhappily",
     "ru": "недовольно / Мыарэзыныгъэ хэлъу",
-    "ar": "باستياء، بعدم رضا"
+    "ar": "باستياء، بعدم رضا",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Мыарэзыныгъэ хэлъу.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-NEKHUEINSHEU",
@@ -225996,7 +226126,15 @@
     "ar": "بجشع، بنهم / بلامبالاة",
     "synonyms": [
       "НЭПСЕЙУЭ"
-    ]
+    ],
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Нэхъуей имыӀэу, тегужьеикӀауэ, нэпсейуэ.",
+        "source": "Apaşev 2008"
+      }
+    ],
+    "literalMeaning": "Нэхъуей имыӀэу, тегужьеикӀауэ, нэпсейуэ."
   },
   {
     "id": "L-TKHUA",
@@ -226115,12 +226253,20 @@
     "ru": "трактор",
     "ar": "تراكتور، جرار",
     "integrationPeriod": "post_diaspora_regional",
-    "donorLanguage": "ru"
+    "donorLanguage": "ru",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Хьэлъэ къызэрырашэкӀ, мэкъумэш лэжьыгъэхэм къыщагъэсэбэп машинэ.",
+        "source": "Apaşev 2008"
+      }
+    ],
+    "literalMeaning": "Хьэлъэ къызэрырашэкӀ, мэкъумэш лэжьыгъэхэм къыщагъэсэбэп машинэ."
   },
   {
     "id": "L-EMYGUGHU",
     "form": "емыгугъу",
-    "literalMeaning": "özensiz",
+    "literalMeaning": "ЗыщӀезыгъэх, зыбгъэдэт Ӏуэхум фӀыуэ емылэжь; щхьэхынэ.",
     "partOfSpeech": "adj",
     "corpusFrequency": 14,
     "dialectVariants": {
@@ -226187,6 +226333,13 @@
     "ar": "يهمل، يتكاسل، لا يعتني بـ",
     "synonyms": [
       "ЩХЬЭХЫНЭ"
+    ],
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "ЗыщӀезыгъэх, зыбгъэдэт Ӏуэхум фӀыуэ емылэжь; щхьэхынэ.",
+        "source": "Apaşev 2008"
+      }
     ]
   },
   {
@@ -226250,7 +226403,7 @@
   {
     "id": "L-PYRKHUE",
     "form": "пырхъуэ",
-    "literalMeaning": "eklenti̇",
+    "literalMeaning": "Унэ гупэм ӀуащӀыхь щӀыхьэпӀэ; кӀэлындор.",
     "partOfSpeech": "noun",
     "corpusFrequency": 14,
     "dialectVariants": {
@@ -226304,12 +226457,19 @@
     "synonyms": [
       "КIЭЛЫНДОР"
     ],
-    "ady": "пырхъо"
+    "ady": "пырхъо",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Унэ гупэм ӀуащӀыхь щӀыхьэпӀэ; кӀэлындор.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-ZYGUERU",
     "form": "зыгуэру",
-    "literalMeaning": "как-то, каким-то образом, как-нибудь / Щыт",
+    "literalMeaning": "ЩытыкӀэ мыбелджылыр къызэрагъэлъагъуэ псалъэ.",
     "partOfSpeech": "adv",
     "corpusFrequency": 14,
     "dialectVariants": {
@@ -226369,7 +226529,14 @@
     "tr": "bir şekilde, nasıl olursa olsun",
     "en": "somehow, in some way",
     "ru": "как-то, каким-то образом",
-    "ar": "بطريقة ما، كيفما كان"
+    "ar": "بطريقة ما، كيفما كان",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "ЩытыкӀэ мыбелджылыр къызэрагъэлъагъуэ псалъэ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-ZESHXEM",
@@ -226560,7 +226727,7 @@
   {
     "id": "L-DOKTOR",
     "form": "доктор",
-    "literalMeaning": "доктор",
+    "literalMeaning": "ЩӀэныгъэ степень нэхъыщхьэ дыдэ зиӀэ (кандидат степеным къыкӀэлъыкӀуэрщ).",
     "partOfSpeech": "noun",
     "corpusFrequency": 14,
     "dialectVariants": {
@@ -226616,12 +226783,19 @@
     "etymology": "Rusça alıntı (доктор)",
     "integrationPeriod": "post_diaspora_regional",
     "donorLanguage": "rus",
-    "rootId": "R-LOAN-RUS"
+    "rootId": "R-LOAN-RUS",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "ЩӀэныгъэ степень нэхъыщхьэ дыдэ зиӀэ (кандидат степеным къыкӀэлъыкӀуэрщ).",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-TXYLHYLHE",
     "form": "тхылъылъэ",
-    "literalMeaning": "портфель, ранец, сумка / Тхылъыр иралъ",
+    "literalMeaning": "Тхылъыр иралъхьэу еджакӀуэхэм, егъэджакӀуэхэм кърахьэкӀыр; портфель.",
     "partOfSpeech": "noun",
     "corpusFrequency": 14,
     "dialectVariants": {
@@ -226680,7 +226854,14 @@
     "tr": "okul çantası, kitap çantası (öz Çerkesçe)",
     "en": "briefcase, satchel, book bag (school)",
     "ru": "портфель, ранец, сумка / Тхылъыр иралъ",
-    "ar": "حقيبة مدرسية، محفظة كتب"
+    "ar": "حقيبة مدرسية، محفظة كتب",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Тхылъыр иралъхьэу еджакӀуэхэм, егъэджакӀуэхэм кърахьэкӀыр; портфель.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-GUKEYDEZHYNSHE",
