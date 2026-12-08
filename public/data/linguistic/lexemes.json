@@ -420606,7 +420606,7 @@
     },
     "root": "пэ",
     "etymologyType": "native",
-    "meaning": "oyalanmak, telaşla uğraşmak",
+    "meaning": "Ӏуэху, лэжьыгъэ гуэрхэм хэщӀ щымыӀэу кӀэрысын, улъэпхъэщэн.",
     "rootId": "R-PESHCHESHCH",
     "partOfSpeech": "verb",
     "dialect": "COMMON",
@@ -420630,7 +420630,15 @@
     "tr": "oyalanmak, telaşla uğraşmak",
     "en": "be fidgety, fussy, bustling",
     "ru": "возиться, копошиться",
-    "ar": "تململ، انشغل بأمور تافهة، جلب"
+    "ar": "تململ، انشغل بأمور تافهة، جلب",
+    "literalMeaning": "Ӏуэху, лэжьыгъэ гуэрхэм хэщӀ щымыӀэу кӀэрысын, улъэпхъэщэн.",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Ӏуэху, лэжьыгъэ гуэрхэм хэщӀ щымыӀэу кӀэрысын, улъэпхъэщэн.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-00260",
@@ -420795,7 +420803,7 @@
     ],
     "root": "цы",
     "etymologyType": "loanword",
-    "meaning": "kıl, lif, ince tel veya iplikçik",
+    "meaning": "Цы налъэ цӀыкӀу.",
     "rootId": "R-P",
     "dialect": "COMMON",
     "concept": "HAIR",
@@ -420819,7 +420827,15 @@
     "tr": "kıl, lif, ince tel veya iplikçik",
     "en": "a hair, fibre, thread, strand, filament",
     "ru": "волосок",
-    "ar": "نهاية، رأس، طرف"
+    "ar": "نهاية، رأس، طرف",
+    "literalMeaning": "Цы налъэ цӀыкӀу.",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Цы налъэ цӀыкӀу.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-00265",
@@ -420902,7 +420918,7 @@
       "*БэнэнымкӀэ республикэм и чемпион."
     ],
     "etymologyType": "loanword",
-    "meaning": "şampiyon",
+    "meaning": "Зэхьэзэхуэм пашэныгъэр къыщызыхьа цӀыху.",
     "wordFamilyId": "WF-CHYEMPION",
     "rootId": "R-CHYEMPION",
     "partOfSpeech": "noun",
@@ -420936,7 +420952,15 @@
     "ru": "чемпион",
     "ar": "بطل",
     "integrationPeriod": "post_diaspora_regional",
-    "donorLanguage": "ru"
+    "donorLanguage": "ru",
+    "literalMeaning": "Зэхьэзэхуэм пашэныгъэр къыщызыхьа цӀыху.",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Зэхьэзэхуэм пашэныгъэр къыщызыхьа цӀыху.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-00267",
@@ -421130,7 +421154,7 @@
   {
     "id": "L-VERIFIED-00270",
     "form": "шыщхьэмыгъазэу",
-    "literalMeaning": "adverb. cm.",
+    "literalMeaning": "ЗанщӀэу, къызэтемыувыӀэу.",
     "partOfSpeech": "adv",
     "corpusFrequency": 7,
     "dialectVariants": {
@@ -421167,7 +421191,7 @@
     "literalMeaningSource": "translations.ru->tr (orta)",
     "root": "щхьэ",
     "etymologyType": "native",
-    "meaning": "âdi̇l",
+    "meaning": "ЗанщӀэу, къызэтемыувыӀэу.",
     "rootId": "R-SHCHH",
     "dialect": "COMMON",
     "concept": "CROWN_OF_HEAD",
@@ -421187,12 +421211,19 @@
     "tr": "düz, düz",
     "en": "straight, directly",
     "ru": "прямо, прямиком",
-    "ar": "مباشرةً، دون التفات، باستقامة"
+    "ar": "مباشرةً، دون التفات، باستقامة",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "ЗанщӀэу, къызэтемыувыӀэу.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-00271",
     "form": "къыргъыз",
-    "literalMeaning": "къыргъызхэр киргиз, киргизка",
+    "literalMeaning": "Къыргъызстаным нэхъыбэу щыпсэу лъэпкъ, а лъэпкъым щыщ цӀыху.",
     "partOfSpeech": "noun",
     "corpusFrequency": 7,
     "dialectVariants": {
@@ -421221,7 +421252,7 @@
     },
     "root": "щхьэ",
     "etymologyType": "native",
-    "meaning": "kirgiz",
+    "meaning": "Къыргъызстаным нэхъыбэу щыпсэу лъэпкъ, а лъэпкъым щыщ цӀыху.",
     "rootId": "R-SHHYE",
     "dialect": "COMMON",
     "concept": "MAN",
@@ -421241,7 +421272,14 @@
     "tr": "kirgiz",
     "en": "Kyrgyz, Kirghiz (man, woman, nationality)",
     "ru": "къыргъызхэр киргиз, киргизка",
-    "ar": "قيرغيزي"
+    "ar": "قيرغيزي",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Къыргъызстаным нэхъыбэу щыпсэу лъэпкъ, а лъэпкъым щыщ цӀыху.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-00272",
@@ -421374,7 +421412,7 @@
   {
     "id": "L-VERIFIED-00274",
     "form": "лъыхъуэ",
-    "literalMeaning": "поиски / Зыгуэр лъыхъуэныгъэ",
+    "literalMeaning": "Зыгуэр лъыхъуэныгъэ.",
     "partOfSpeech": "noun",
     "corpusFrequency": 7,
     "dialectVariants": {
@@ -421410,7 +421448,7 @@
       "rule": "compound"
     },
     "etymologyType": "native",
-    "meaning": "arama, araştırma, arayış",
+    "meaning": "Зыгуэр лъыхъуэныгъэ.",
     "rootId": "R-LHE",
     "dialect": "COMMON",
     "concept": "SEARCH_PURSUIT",
@@ -421430,7 +421468,14 @@
     "tr": "arama, araştırma, arayış",
     "en": "search, pursuit",
     "ru": "поиски, разыскивание",
-    "ar": "طَلَب"
+    "ar": "طَلَب",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Зыгуэр лъыхъуэныгъэ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-00275",
@@ -421455,7 +421500,7 @@
       "ar": "شُرفة"
     },
     "etymologyType": "native",
-    "meaning": "balkon, çardak (ortak)",
+    "meaning": "Пырхъуэ лӀэужьыгъуэ.",
     "wordFamilyId": "WF-SHORDAQH",
     "rootId": "R-SHORDAQH",
     "rootIds": [
@@ -421484,12 +421529,20 @@
     "tr": "balkon, çardak (ortak)",
     "en": "balcony, veranda",
     "ru": "балкон",
-    "ar": "شُرفة"
+    "ar": "شُرفة",
+    "literalMeaning": "Пырхъуэ лӀэужьыгъуэ.",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Пырхъуэ лӀэужьыгъуэ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-00276",
     "form": "дыгъуэн",
-    "literalMeaning": "ÇALMAK 1",
+    "literalMeaning": "НэгъуэщӀым и мылъку, и хьэпшып зейм и нэщӀыбагъкӀэ къэщтэн, зэхьэлӀэн.",
     "corpusFrequency": 7,
     "dialectVariants": {
       "adyghe": "етыгъон",
@@ -421520,7 +421573,7 @@
     "examples_arsiv": [
       "дыгъуэн"
     ],
-    "meaning": "çalmak, hırsızlık yapmak",
+    "meaning": "НэгъуэщӀым и мылъку, и хьэпшып зейм и нэщӀыбагъкӀэ къэщтэн, зэхьэлӀэн.",
     "rootId": "R-DYGHU",
     "partOfSpeech": "verb",
     "dialect": "COMMON",
@@ -421542,7 +421595,14 @@
     "en": "steal, pilfer, burgle",
     "ru": "воровать, красть",
     "ar": "سرق، نهب، اختلس",
-    "ady": "етыгъон"
+    "ady": "етыгъон",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "НэгъуэщӀым и мылъку, и хьэпшып зейм и нэщӀыбагъкӀэ къэщтэн, зэхьэлӀэн.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-00277",
@@ -421719,7 +421779,7 @@
   {
     "id": "L-VERIFIED-00281",
     "form": "сымаджагъэ",
-    "literalMeaning": "болезнь / Уз, гукъыдэмыжыныгъэ",
+    "literalMeaning": "Уз, гукъыдэмыжыныгъэ.",
     "partOfSpeech": "noun",
     "corpusFrequency": 7,
     "dialectVariants": {
@@ -421754,7 +421814,7 @@
     },
     "root": "сымаджэ",
     "etymologyType": "native",
-    "meaning": "hastalik",
+    "meaning": "Уз, гукъыдэмыжыныгъэ.",
     "rootId": "R-SYM_1",
     "dialect": "COMMON",
     "concept": "FALL_ILL",
@@ -421774,7 +421834,14 @@
     "tr": "hastalik",
     "en": "sickness, illness, disease",
     "ru": "болезнь / Уз, гукъыдэмыжыныгъэ",
-    "ar": "مرض، علّة، سقم"
+    "ar": "مرض، علّة، سقم",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Уз, гукъыдэмыжыныгъэ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-00282",
@@ -421897,7 +421964,7 @@
   {
     "id": "L-VERIFIED-00284",
     "form": "тур",
-    "literalMeaning": "i̇şaret",
+    "literalMeaning": "ЩӀыпӀэр хамыгъэгъуэщэну е зыгуэрым и гъунапкъэхэр белджылыуэ щагъэтын щхьэкӀэ къагъэсэбэп фӀэрыукӀэ, бжэгъу кӀэщӀ с. ху.",
     "partOfSpeech": "noun",
     "corpusFrequency": 7,
     "dialectVariants": {
@@ -421929,7 +421996,7 @@
       "*Гъунапкъэр туркӀэ къэгъэлъэгъуэн."
     ],
     "etymologyType": "native",
-    "meaning": "işaret, yer imi, sınır işareti (tur)",
+    "meaning": "ЩӀыпӀэр хамыгъэгъуэщэну е зыгуэрым и гъунапкъэхэр белджылыуэ щагъэтын щхьэкӀэ къагъэсэбэп фӀэрыукӀэ, бжэгъу кӀэщӀ с. ху.",
     "rootId": "R-TUR",
     "root": "тур",
     "rootForm": "тур",
@@ -421951,7 +422018,14 @@
     "tr": "işaret, yer imi, sınır işareti (tur)",
     "en": "marker (for recognising a place or marking boundaries)",
     "ru": "метка (для запоминания места или разметки границ)",
-    "ar": "جولة"
+    "ar": "جولة",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "ЩӀыпӀэр хамыгъэгъуэщэну е зыгуэрым и гъунапкъэхэр белджылыуэ щагъэтын щхьэкӀэ къагъэсэбэп фӀэрыукӀэ, бжэгъу кӀэщӀ с. ху.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-00285",
@@ -422020,7 +422094,7 @@
   {
     "id": "L-VERIFIED-00286",
     "form": "ириджэгун",
-    "literalMeaning": "играть во что-л",
+    "literalMeaning": "Зы хьэпшып гуэркӀэ джэгун.",
     "corpusFrequency": 7,
     "dialectVariants": {
       "adyghe": "ириджэгун",
@@ -422051,7 +422125,7 @@
     },
     "root": "гу",
     "etymologyType": "native",
-    "meaning": "bir şeyle oynamak, eğlenmek, vakit geçirmek",
+    "meaning": "Зы хьэпшып гуэркӀэ джэгун.",
     "dialect": "KBD",
     "dialectNote": "Kbd kaynakli",
     "frequency": 7,
@@ -422075,7 +422149,14 @@
     "tr": "bir şeyle oynamak, eğlenmek, vakit geçirmek",
     "en": "play with something, amuse oneself with something",
     "ru": "играть чем-л., забавляться чем-л.",
-    "ar": "لعب بـ، تسلّى بـ"
+    "ar": "لعب بـ، تسلّى بـ",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Зы хьэпшып гуэркӀэ джэгун.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-00287",
@@ -422174,7 +422255,7 @@
     ],
     "root": "пэ",
     "etymologyType": "native",
-    "meaning": "yarışma, müsabaka, karşılaşma",
+    "meaning": "Зэпеуэн I псалъэм къытекӀа щыӀэцӀэщ.",
     "rootId": "R-U",
     "dialect": "COMMON",
     "concept": "COMPETITION",
@@ -422197,7 +422278,15 @@
     "tr": "yarışma, müsabaka, karşılaşma",
     "en": "competition, contest, match",
     "ru": "соревнование, состязание",
-    "ar": "مسابقة، منافسة، مباراة"
+    "ar": "مسابقة، منافسة، مباراة",
+    "literalMeaning": "Зэпеуэн I псалъэм къытекӀа щыӀэцӀэщ.",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Зэпеуэн I псалъэм къытекӀа щыӀэцӀэщ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-00289",
@@ -422261,7 +422350,7 @@
   {
     "id": "L-VERIFIED-00290",
     "form": "шэдыгъуей",
-    "literalMeaning": "kiraz",
+    "literalMeaning": "Мэзым къыщыкӀ балией лӀэужьыгъуэ, и фэкӀэ фӀыцӀэу, дыджу балий къыпокӀэ.",
     "partOfSpeech": "noun",
     "corpusFrequency": 7,
     "dialectVariants": {
@@ -422291,7 +422380,7 @@
     "literalMeaningSource": "translations.ru->tr (orta)",
     "root": "шэ",
     "etymologyType": "native",
-    "meaning": "ki̇raz",
+    "meaning": "Мэзым къыщыкӀ балией лӀэужьыгъуэ, и фэкӀэ фӀыцӀэу, дыджу балий къыпокӀэ.",
     "rootId": "R-SHE2",
     "dialect": "COMMON",
     "concept": "CHERRY",
@@ -422318,6 +422407,13 @@
     "ar": "كرز بري، شجرة الكرز",
     "synonyms": [
       "БАЛИЕЙ"
+    ],
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Мэзым къыщыкӀ балией лӀэужьыгъуэ, и фэкӀэ фӀыцӀэу, дыджу балий къыпокӀэ.",
+        "source": "Apaşev 2008"
+      }
     ]
   },
   {
@@ -422356,7 +422452,7 @@
     ],
     "root": "фэ",
     "etymologyType": "native",
-    "meaning": "karadut, dut ağacı",
+    "meaning": "Зи пщӀащэхэр шылэ хьэпӀацӀэм ирагъэшх мэракӀуэ жыг.",
     "rootId": "R-FE",
     "dialect": "COMMON",
     "concept": "MULBERRY_TREE",
@@ -422379,7 +422475,15 @@
     "tr": "karadut, dut ağacı",
     "en": "mulberry tree",
     "ru": "тут, тутовое дерево, шелковица",
-    "ar": "شجرة التوت"
+    "ar": "شجرة التوت",
+    "literalMeaning": "Зи пщӀащэхэр шылэ хьэпӀацӀэм ирагъэшх мэракӀуэ жыг.",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Зи пщӀащэхэр шылэ хьэпӀацӀэм ирагъэшх мэракӀуэ жыг.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-00293",
@@ -422444,7 +422548,7 @@
   {
     "id": "L-VERIFIED-00294",
     "form": "хьэцэпэцэ",
-    "literalMeaning": "Tahıllar",
+    "literalMeaning": "Щхьэмыж зиӀэ гъавэ къэкӀыгъэхэр (гуэдз, хьэ, хьэпцӀий, нэгъуэщӀ-хэри).",
     "partOfSpeech": "noun",
     "corpusFrequency": 7,
     "dialectVariants": {
@@ -422485,7 +422589,7 @@
     ],
     "root": "пэ",
     "etymologyType": "loanword",
-    "meaning": "başaklı tahıllar, hububat",
+    "meaning": "Щхьэмыж зиӀэ гъавэ къэкӀыгъэхэр (гуэдз, хьэ, хьэпцӀий, нэгъуэщӀ-хэри).",
     "rootId": "R-PE",
     "dialect": "COMMON",
     "concept": "PLANT_KINGDOM",
@@ -422505,7 +422609,14 @@
     "tr": "başaklı tahıllar, hububat",
     "en": "corn, grain, cereals",
     "ru": "колосовые, злаковые, хлебные растения; хлеб",
-    "ar": "حبوب، غلال (القمح والشعير)"
+    "ar": "حبوب، غلال (القمح والشعير)",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Щхьэмыж зиӀэ гъавэ къэкӀыгъэхэр (гуэдз, хьэ, хьэпцӀий, нэгъуэщӀ-хэри).",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-00295",
@@ -422680,7 +422791,7 @@
   {
     "id": "L-VERIFIED-00298",
     "form": "дыщэджэд",
-    "literalMeaning": "Tavus",
+    "literalMeaning": "Южнэ Азием щыпсэу джэд дахэ лъэпкъщ, и кӀэм къабзий кӀыхь дыщафэ-къуэлэну пыту.",
     "partOfSpeech": "noun",
     "corpusFrequency": 7,
     "dialectVariants": {
@@ -422720,7 +422831,7 @@
     "literalMeaningSource": "translations.tr (yuksek)",
     "root": "дыщэ",
     "etymologyType": "native",
-    "meaning": "Tavus",
+    "meaning": "Южнэ Азием щыпсэу джэд дахэ лъэпкъщ, и кӀэм къабзий кӀыхь дыщафэ-къуэлэну пыту.",
     "rootId": "R-DZHED",
     "dialect": "COMMON",
     "concept": "GOLDSMITH",
@@ -422740,7 +422851,14 @@
     "tr": "Tavus",
     "en": "peacock",
     "ru": "павлин",
-    "ar": "طاووس"
+    "ar": "طاووس",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Южнэ Азием щыпсэу джэд дахэ лъэпкъщ, и кӀэм къабзий кӀыхь дыщафэ-къуэлэну пыту.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-00299",
@@ -422806,7 +422924,7 @@
   {
     "id": "L-VERIFIED-00300",
     "form": "ярейуэ",
-    "literalMeaning": "как будто, словно / Ещхьу, хуэдэу",
+    "literalMeaning": "Ещхьу, хуэдэу.",
     "partOfSpeech": "part",
     "corpusFrequency": 7,
     "dialectVariants": {
@@ -422826,7 +422944,7 @@
       "ar": "كأنّ، يبدو أن، كما لو"
     },
     "etymologyType": "loanword",
-    "meaning": "sanki, güya, adeta",
+    "meaning": "Ещхьу, хуэдэу.",
     "wordFamilyId": "WF-YARYEY",
     "rootId": "R-YARYEY",
     "rootIds": [
@@ -422852,7 +422970,14 @@
     "tr": "sanki, güya, adeta",
     "en": "as if, as though, it seems",
     "ru": "как будто, словно",
-    "ar": "كأنّ، يبدو أن، كما لو"
+    "ar": "كأنّ، يبدو أن، كما لو",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Ещхьу, хуэдэу.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-00301",
@@ -422916,7 +423041,7 @@
   {
     "id": "L-VERIFIED-00302",
     "form": "щхьэгуэ",
-    "literalMeaning": "комолый, безрогий / Бжьакъуэ зытемыт, бжьэншэ",
+    "literalMeaning": "Бжьакъуэ зытемыт, бжьэншэ (Ӏэщ).",
     "partOfSpeech": "adj",
     "corpusFrequency": 7,
     "dialectVariants": {
@@ -422953,7 +423078,7 @@
     ],
     "root": "щхьэ",
     "etymologyType": "native",
-    "meaning": "boynuzsuz, kabak (hayvan)",
+    "meaning": "Бжьакъуэ зытемыт, бжьэншэ (Ӏэщ).",
     "rootId": "R-SHCHH",
     "dialect": "COMMON",
     "concept": "HORNLESS",
@@ -422976,12 +423101,19 @@
     "tr": "boynuzsuz, kabak (hayvan)",
     "en": "hornless, without horns",
     "ru": "комолый, безрогий / Бжьакъуэ зытемыт, бжьэншэ",
-    "ar": "أجمّ، بلا قرون"
+    "ar": "أجمّ، بلا قرون",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Бжьакъуэ зытемыт, бжьэншэ (Ӏэщ).",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-00304",
     "form": "къыпыгъэхун",
-    "literalMeaning": "каузатив к къыпыхун",
+    "literalMeaning": "Къыпыхун I псалъэм и каузатив.",
     "corpusFrequency": 7,
     "dialectVariants": {
       "adyghe": "къыпыгъэхун",
@@ -423013,7 +423145,7 @@
     },
     "root": "щхьэ",
     "etymologyType": "native",
-    "meaning": "dalından silkeleyip düşürmek; elemek, hariç tutmak",
+    "meaning": "Къыпыхун I псалъэм и каузатив.",
     "rootId": "R-SHHYE",
     "partOfSpeech": "verb",
     "dialect": "COMMON",
@@ -423034,7 +423166,14 @@
     "tr": "dalından silkeleyip düşürmek; elemek, hariç tutmak",
     "en": "shake or knock down from; sift out, exclude",
     "ru": "сбросить, стряхнуть с чего-л.; отсеивать, исключать",
-    "ar": "أسقط من، قطف (كالتفاح)"
+    "ar": "أسقط من، قطف (كالتفاح)",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Къыпыхун I псалъэм и каузатив.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-00305",
@@ -423097,7 +423236,7 @@
   {
     "id": "L-VERIFIED-00306",
     "form": "пыжьей",
-    "literalMeaning": "Çakal eriği",
+    "literalMeaning": "Уи Ӏур ихулау пхъэщхьэмыщхьэ фӀыцӀэ жьгъыдз къызыпыкӀэ жыг лъахъшэ, банэ куэд зытетырщ.",
     "partOfSpeech": "noun",
     "corpusFrequency": 7,
     "dialectVariants": {
@@ -423135,7 +423274,7 @@
     "examples": [
       "Пыжьбанэ щӀыкӀэу биидзэм зеущэху. Къэб. фольк. Пыжьбанэу зызэрыгъэпщхьэн свернуться ежом. ӀӀ см. пыжьей ."
     ],
-    "meaning": "çakal eriği, yaban eriği",
+    "meaning": "Уи Ӏур ихулау пхъэщхьэмыщхьэ фӀыцӀэ жьгъыдз къызыпыкӀэ жыг лъахъшэ, банэ куэд зытетырщ.",
     "dialect": "KBD",
     "dialectNote": "Kbd kaynakli",
     "frequency": 7,
@@ -423162,7 +423301,14 @@
     "tr": "çakal eriği, yaban eriği",
     "en": "buckthorn, sloe",
     "ru": "тёрн, слива колючая",
-    "ar": "برقوق شائك، خوخ بري"
+    "ar": "برقوق شائك، خوخ بري",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Уи Ӏур ихулау пхъэщхьэмыщхьэ фӀыцӀэ жьгъыдз къызыпыкӀэ жыг лъахъшэ, банэ куэд зытетырщ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-00307",
