@@ -1,12 +1,12 @@
 # Mimar Durum Raporu — 3 Günlük İlerleme Özeti (2026-12-06 → 2026-12-08)
 
-**Tarih:** 2026-12-08 19:03  
-**Kapsam:** `2026-12-06` – `2026-12-08` (toplam **536+ commit**: `2026-12-06`: `99` · `2026-12-07`: `89` · `2026-12-08`: `348+`)  
-**Durum:** Veri hijyeni, çeviri/alfabe/duplikasyon kuyrukları, ADY/Palochka/P3 mutabakatı (`Paket 7–10`: izole `ADY: 1.066 → 51`, tek taraflı `ADY: 6 → 0`, boş `COMMON dv: 119 → 16`, `adyMismatch: 89 → 0`, `kbdMismatch: 36 → 0`) ve `dialectConverter.ts` kural motoru iyileştirmeleri kapatıldı; `auto_syn.py 0` (`synonyms`) tüm `41.642` kaydın sonuna (`Batch 178`, `EOF=True`) ulaştı, tüm testler **1212/1212 PASS**.
+**Tarih:** 2026-12-08 19:41  
+**Kapsam:** `2026-12-06` – `2026-12-08` (toplam **538+ commit**: `2026-12-06`: `99` · `2026-12-07`: `89` · `2026-12-08`: `350+`)  
+**Durum:** Veri hijyeni, çeviri/alfabe/duplikasyon kuyrukları, ADY/Palochka/P3 mutabakatı (`Paket 7–11`: izole `ADY: 1.066 → 51`, tek taraflı `ADY: 6 → 0`, tek taraflı `KBD dv: 222 → 119`, boş `COMMON dv: 119 → 16`, `adyMismatch: 89 → 0`, `kbdMismatch: 36 → 0`) ve `dialectConverter.ts` + yönetişim/belge hijyeni tamamlandı; tüm testler **1212/1212 PASS**.
 
 ---
 
-## 1. Envanter ve Kapsama Değişimi (`2026-12-06 12:15` → `2026-12-08 19:03`)
+## 1. Envanter ve Kapsama Değişimi (`2026-12-06 12:15` → `2026-12-08 19:41`)
 
 | Ölçüt | `CURRENT_TEST_BASELINE` (`2026-12-06`) | Güncel (`2026-12-08`) | Not |
 |---|---:|---:|---|
@@ -56,6 +56,10 @@
   - `adigebze.org` + `cerkessozluk.com` üzerinden taranan **`119`** boş `COMMON` ve **`84`** izole/tek taraflı `ADY` sonucunda **`23`** Doğu imlalı sahte `COMMON` (`VENCORE`, `ABAZE-P*`, `щыӀэ` vb.) ve **`23`** Abaze kaynaklı sahte `ADY` kaydı **`KBD`** yapıldı (`TR` `(Adığece)/(Batı)` etiketleri güncellendi).
   - **`83`** değişmez `COMMON` (`L-SIND`, `14` eşdeğer `SIB` + temiz ortak kökler), **`3`** `KARAR-17` ortak eşleşmesi (`L-SHCHYGHUE-2`, `L-KEARU-2`, `L-PREF-QUE`), **`1`** `COMMON` (`L-TSYS`), **`5`** KBD→ADY çifti ve **`9`** yeni `ADY→KBD` çifti (`L-ZE1URYUGUE`, `L-PERYKHUME`, `L-LERYPSYLE`, `6` Hakunov/bitki) eklendi; boş `COMMON dv` **`119 → 16`**, tek taraflı `ADY` **`1 → 0`**, izole `ADY` **`83 → 51`** oldu.
   - [dialectConverter.ts](file:///d:/projeler/Cerkesce/src/lib/dialectConverter.ts) içinde `тӀощӀ` / `тӀочӀ` sayı istisnası (`___MASK_T1O___`) ve katı Rusça alıntı `о → уэ` koruması (`isRussianLoan`) eklendi (`dialectBulk`: **`ADY→KBD 10.063/11.050 %91,1` · `KBD→ADY 10.402/11.050 %94,1`**).
+- **Temizlik Paketi 11 (`104` kayıt), `REV` Aynalama (`18` çift) & Yönetişim Hijyeni:**
+  - `onlyKbdDv` (`222` tek taraflı `KBD` kaydının `L-KBDNEW-*`/`AUTO` dilimi = `165` kayıt) [adigebze.org](https://adigebze.org) ve [cerkessozluk.com](https://www.cerkessozluk.com) üzerinden taranarak **`103`** doğrulanmış Batı `adyghe` karşılığı (`гъэщӀэгъуэныщэ↔гъэшӀэгъоныщэ`, `джэнджей↔чэтжъый`, `жэщу↔чэщым`, `уэрамдэкӀ↔урамдахь`, `щыӀэкъым↔щыӀэп` vb.) eklendi; `L-KBDNEW-40950` (`къэбышкгий → къэбышкӀий`) OCR yazım hatası düzeltildi (`onlyKbdDv: 222 → 119`, kalanlar sitede yalnızca Doğu/KBD olarak teyitli).
+  - [dialectConverter.ts](file:///d:/projeler/Cerkesce/src/lib/dialectConverter.ts) `REV` tablosuna `EXACT` içinde olup `REV`'de eksik kalan **`18`** çakışmasız ters çift (`бжэ→пчъэ`, `унэбжэ→унэпчъэ`, `нэхъ→нахь`, `хьэл→шэн`, `хьэрф→хьарыф`, `адыгэбзэ→адыгабзэ`, `псалъэмакъ→гущыӀэгъу` vb.) eklendi; `dialectBulk` (`11.152` çift) **`KBD→ADY 10.425/11.152 (%93,5)`** ve **`ADY→KBD 10.064/11.152 (%90,2)`** oldu.
+  - Eski çalışma ağacındaki yönetişim değişiklikleri doğrulandı ve düzeltildi ([PROJECT_STATUS.md](file:///d:/projeler/Cerkesce/docs/governance/status/PROJECT_STATUS.md) bozuk şablon kaçış karakterleri onarıldı, [ADR_INDEX.md](file:///d:/projeler/Cerkesce/docs/architecture/adr/ADR_INDEX.md) mükerrer `ADR-GOV-018` satırı tekilleştirildi; `AdrValidator`, `DocumentationConsistencyChecker`, `GovernanceRiskEngine`, `report-governance.mjs` homograf istisnaları `10/10` testten geçti).
 
 ### D. Açıklamalar (`explanations`) & Eşanlamlılar (`synonyms`) Otomasyonu
 - **Apashev + KLOS Açıklamaları:** `Apashev Batch 35..173` (`81` commit) ve `data(klos)` (`109` commit) ile toplam `explanations` **`905 → 5.181`** oldu.
@@ -65,9 +69,9 @@
 
 ## 3. Doğrulama ve Test Durumu
 
-- **Son tam veri + kod testleri (Temizlik Paketi 10 & `dialectConverter.ts` sonrasında doğrulandı):**
+- **Son tam veri + kod testleri (Temizlik Paketi 11 & `REV` / yönetişim temizliği sonrasında doğrulandı):**
   - `npx tsc --noEmit`: **0 hata**
   - `npm run validate:data`: **`22/22 PASS`** (`0` sapma, `0` kırık/üyesiz ref, `0` ADR-GOV-018 ihlali)
   - `npm run test:cert`: **`22/22` dosya, `92/92` test PASS** (`DC-001: 38/38`)
-  - `npx vitest run --maxWorkers=1`: **`198/198` dosya, `1120/1120` test PASS** (toplam **`1212/1212 PASS`**; `dialectBulk`: `11.050` çift)
-  - `npm run report:governance` (`public/admin-reports/*.json`): `Mükerrer ID: 0`, `Kırık/Üyesiz root & WF: 0`, `TR/EN/RU/AR boş: 0`, `TR/EN Kiril/Arapça: 0`, `RU Latin kelime: 0`, `TR İngilizce A/B: 0/0`, `TR == EN: 0`, `concept != conceptId: 52`, `WF asılı concept: 1`, `Apazhev: 518 (ADY: 0)`, `Çoklu-lehçe form: 3 (ADY+COMMON)`, `Form duplikasyon grubu: 40 form / 86 kayıt`.
+  - `npx vitest run --maxWorkers=1`: **`198/198` dosya, `1120/1120` test PASS** (toplam **`1212/1212 PASS`**; `dialectBulk`: `11.152` çift)
+  - `npm run report:governance` (`public/admin-reports/*.json`): `Mükerrer ID: 0`, `Kırık/Üyesiz root & WF: 0`, `TR/EN/RU/AR boş: 0`, `TR/EN Kiril/Arapça: 0`, `RU Latin kelime: 0`, `TR İngilizce A/B: 0/0`, `TR == EN: 0`, `concept != conceptId: 80` *(paralel `Concept Batch` hattı)*, `WF asılı concept: 2`, `Apazhev: 518 (ADY: 0)`, `Çoklu-lehçe form: 3 (ADY+COMMON)`, `Form duplikasyon grubu: 40 form / 86 kayıt`.

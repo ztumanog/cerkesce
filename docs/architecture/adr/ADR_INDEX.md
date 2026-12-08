@@ -177,3 +177,4 @@ Bu dosya, tum ADR katalogunun TEK RESMI KAYNAGIDIR.
 | ADR-ROOTS-003 | ConceptId Kurali | `ADR-ROOTS-003-CONCEPTID_KURALI.md` | Accepted | — |
 | ADR-EXPRESS-001 | Express Bootstrap Emekliliği | `ADR-EXPRESS-001-EXPRESS_BOOTSTRAP_EMERLILIGI.md` | Accepted | — |
 | ADR-AUTH-001 | Admin Rol Modeli ve Yetkilendirme | `ADR-AUTH-001-ADMIN-ROL-MODELI.md` | Accepted | — |
+| ADR-GOV-018 | Single Source of Truth for WordFamily Synchronization | `ADR-GOV-018-word-family-ssot.md` | Accepted | — |

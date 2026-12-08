@@ -3,7 +3,7 @@
 ## Faz Özeti (Tek Gerçek)
 
 > Bu tablo, PHASES.md ve ROADMAP.md ile birebir uyumludur.
-> Son güncelleme: 2026-12-01
+> Son güncelleme: 2026-12-08
 
 | Faz | Ad | Durum |
 |-----|-----|-------|
@@ -161,16 +161,22 @@ analytics/services/* grubu arşiv adayı (KARAR-14).
 
 | Ölçüt / Bileşen | Güncel Değer / Durum |
 |---|---|
-| **Veri Büyüklüğü (`validate:data`)** | `41.846` lexeme · `4.148` kök · `7.492` family/WF (**21/21 PASS**, `0` mükerrer ID, `0` kırık ref, `0` çift yönlü senkron sapması) |
+| **Veri Büyüklüğü (`validate:data`)** | `41.642` lexeme · `4.148` kök · `7.492` family/WF (**21/21 PASS**, `0` mükerrer ID, `0` kırık ref, `0` çift yönlü senkron sapması) |
 | **Lehçe Dağılımı** | `KBD`: `30.878` · `COMMON`: `7.440` · `ADY`: `3.528` (`dialectVariants` dolu: `28.133`) |
-| **Kapsama (`rootId` / `WF` / `conceptId`)** | `rootId` dolu: `38.548` (**%92,12**) · `wordFamilyId` dolu: `40.786` · `conceptId` dolu: `41.846` (**%100 / 0 boş**) |
-| **Açık Veri Alanları (`validate:data`)** | `WF boş: 1.060` (limit `<= 3.246`) · `rootId boş (ham): 3.298` (limit `<= 7.070`) · `rootId boş (native/non-loan): 902` (limit `<= 5.061`) · `R-LOAN-*` kök/üye: `79` / `117` (`0` köksüz `borrowed`) |
+| **Kapsama (`rootId` / `WF` / `conceptId`)** | `rootId` dolu: `38.548` (**%92,12**) · `wordFamilyId` dolu: `40.786` · `conceptId` dolu: `41.642` (**%100 / 0 boş**) |
+| **Açık Veri Alanları (`validate:data`)** | `WF boş: 0` (limit `<= 3.246`) · `rootId boş (ham): 3.298` (limit `<= 7.070`) · `rootId/rootIds boş: 0` (limit `<= 5.061`) · `R-LOAN-*` kök/üye: `79` / `117` (`0` köksüz `borrowed`) |
 | **Kalan Mimar Öncelik Kuyruğu** | P0–P3 & Adım 70–72 **KAPANDI**; sıradaki **P4 (`902` kalan yerli kuyruk / Adım 73)** |
 
 > Detaylı oturum, anomali ve mimar brifingi: `docs/governance/reports/MIMAR_DURUM_RAPORU_2026-12-04.md` (önceki: `PROJE_DURUM_VE_TEMIZLIK_OZETI_2026-12-01.md`)
 
+## Güncel Canlı Veri ve Belge Senkronu (2026-12-08)
 
+> Son doğrulama: 2026-12-08 · Canlı kaynak: `public/data/linguistic/lexemes.json`
 
-
-
-
+| Metrik / Alan | Canlı Durum (2026-12-08) | Referans / Not |
+|---|---|---|
+| **Toplam Lexeme** | `41.642` | Benzersiz ID (`4.696` kök · `7.981` WF) |
+| **Lehçe Dağılımı** | `KBD: 31.843 · COMMON: 7.434 · ADY: 2.365` | `Paket 7–11` sonrası canlı denetim (`dialect-audit.json`) |
+| **Boş `rootId` / `rootIds`** | `0` | Kök kapsama `%100,00` |
+| **Boş `wordFamilyId`** | `0` | WF kuyruğu kapalı |
+| **Test & Doğrulama Tabanı** | **1212/1212 PASS** (`1120` ana + `92` cert), `validate:data` **22/22 PASS** | Kanonik kaynak: `docs/governance/status/CURRENT_TEST_BASELINE.md` ve `AGENTS.md` |

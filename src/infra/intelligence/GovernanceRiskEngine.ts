@@ -23,16 +23,27 @@ export class GovernanceRiskEngine {
 
     // ADR riski
     const adr = AdrValidator.validate();
-    const adrIssues = adr.missing.length + adr.orphaned.length + adr.duplicates.length;
-    if (adrIssues > 0) {
-      const score = Math.min(100, adrIssues * 5);
+    const detailedAdrIssues: string[] = Array.isArray((adr as any).issues) && (adr as any).issues.length > 0
+      ? (adr as any).issues
+      : [
+          ...adr.missing.map((m) => `Eksik ADR dosyasi: ${m}`),
+          ...adr.orphaned.map((o) => `Indekste olmayan ADR dosyasi: ${o}`),
+          ...adr.duplicates.map((d) => `Mukerrer ADR kaydi: ${d}`),
+        ];
+
+    if (detailedAdrIssues.length > 0) {
+      const score = Math.min(100, detailedAdrIssues.length * 5);
       const riskLevel = score > 50 ? 'critical' : score > 25 ? 'high' : score > 10 ? 'medium' : 'low';
+      const summaryText = detailedAdrIssues.join(' | ');
+      const targetNames = [...adr.missing, ...adr.orphaned, ...adr.duplicates];
       risks.push({
         area: 'adr',
         riskLevel,
         score,
-        description: `${adrIssues} ADR sorunu`,
-        recommendation: 'ADR katalogunu temizleyin',
+        description: `${detailedAdrIssues.length} ADR sorunu: ${summaryText}`,
+        recommendation: targetNames.length > 0
+          ? `ADR_INDEX.md ve fiziksel ADR dosyalarini esitleyin (${targetNames.join(', ')})`
+          : 'ADR katalogunu ve ADR_INDEX.md kayitlarini temizleyin',
       });
     }
 
@@ -41,12 +52,18 @@ export class GovernanceRiskEngine {
     if (phases.inconsistencies.length > 0) {
       const score = Math.min(100, phases.inconsistencies.length * 10);
       const riskLevel = score > 50 ? 'critical' : score > 25 ? 'high' : 'medium';
+      const phaseDetails = phases.inconsistencies.map((item: any) => {
+        if (typeof item === 'string') return item;
+        const phaseName = item?.phase || item?.id || item?.name || 'Faz';
+        const reason = item?.reason || item?.detail || item?.description || item?.message || JSON.stringify(item);
+        return `${phaseName}: ${reason}`;
+      });
       risks.push({
         area: 'phase',
         riskLevel,
         score,
-        description: `${phases.inconsistencies.length} faz tutarsizligi`,
-        recommendation: 'Faz belgelerini senkronize edin',
+        description: `${phases.inconsistencies.length} faz tutarsizligi: ${phaseDetails.join(' | ')}`,
+        recommendation: `Faz durum belgeleri ile uygulama/rapor durumunu esitleyin (${phaseDetails.join('; ')})`,
       });
     }
 
@@ -55,12 +72,14 @@ export class GovernanceRiskEngine {
     if (docs.brokenReferences.length > 0) {
       const score = Math.min(100, docs.brokenReferences.length * 3);
       const riskLevel = score > 50 ? 'critical' : score > 25 ? 'high' : 'medium';
+      const sampleRefs = docs.brokenReferences.slice(0, 5).join(' | ');
+      const extraCount = docs.brokenReferences.length > 5 ? ` (+${docs.brokenReferences.length - 5} baglanti daha)` : '';
       risks.push({
         area: 'doc',
         riskLevel,
         score,
-        description: `${docs.brokenReferences.length} kirik referans`,
-        recommendation: 'Referanslari duzeltin',
+        description: `${docs.brokenReferences.length} kirik referans: ${sampleRefs}${extraCount}`,
+        recommendation: `Kirik hedef dosyalari olusturun veya baglantilari guncel yola cevirin (${sampleRefs}${extraCount})`,
       });
     }
 

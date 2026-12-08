@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-08T15:58:23.015Z",
+  "generatedAt": "2026-12-08T16:37:57.459Z",
   "emptyConceptIds": 0,
   "legacyConceptIdRecords": 0,
   "legacyConceptIdValues": 0,
   "conceptIdMismatch": 0,
-  "conceptFieldMismatch": 52,
-  "wfDanglingConceptRefs": 1,
-  "wfDanglingConceptValues": 1,
+  "conceptFieldMismatch": 80,
+  "wfDanglingConceptRefs": 2,
+  "wfDanglingConceptValues": 2,
   "emptyConceptSamples": [],
   "legacyRecordSamples": [],
   "wfDanglingSamples": [
@@ -14,6 +14,12 @@
       "wfId": "WF-1E",
       "dangling": [
         "FOREHEAD_DUTY"
+      ]
+    },
+    {
+      "wfId": "WF-SHCH",
+      "dangling": [
+        "BREAK_OFF_VERB"
       ]
     }
   ]

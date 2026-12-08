@@ -272,7 +272,7 @@ const TR_ENGLISH_PATTERNS = ['^causative\\b', '^indefinite\\b'];
 // B (karma) dalında Türkçe karakter veya Kiril içeren metinlerde Türkçe homograf /
 // kesme-ek kalıntısı olarak geçen belirteçler ("not koymak", "bir an", "Kur'an-ı Kerim'in"):
 // A (tamamen İngilizce) dalında dokunulmaz — yalnız B (karma) filtresinde hariç tutulur.
-const TR_HOMOGRAPH_TOKENS = new Set(['not', 'an', 'in']);
+const TR_HOMOGRAPH_TOKENS = new Set(['not', 'an', 'and', 'in']);
 
 /** TR metninde eşleşen İngilizce belirteçlerini döndürür (boşsa hiçbiri).
  *
@@ -283,10 +283,26 @@ const TR_HOMOGRAPH_TOKENS = new Set(['not', 'an', 'in']);
 const U_WORD = '(?<![\\p{L}\\p{N}_])';
 const U_NOT_WORD = '(?![\\p{L}\\p{N}_])';
 
+const TR_HOMOGRAPH_EXCEPTIONS = {
+  an: /(?:kur['’]?an|an\s*,\s*lahza|bir\s+an)/iu,
+  not: /(?:not\s+defteri|notluk|not\s+al|not\s+koy)/iu,
+  and: /(?:and\s+i[çc]mek|yemin\s+etmek\s*,\s*and)/iu,
+  in: /(?:i[çc]in\b)/iu,
+};
+
 export function detectTrEnglish(tr) {
   const hits = [];
   for (const token of TR_ENGLISH_TOKENS) {
-    if (new RegExp(`${U_WORD}${token}${U_NOT_WORD}`, 'iu').test(tr)) hits.push(token);
+    if (!new RegExp(`${U_WORD}${token}${U_NOT_WORD}`, 'iu').test(tr)) continue;
+    const exc = TR_HOMOGRAPH_EXCEPTIONS[token];
+    if (exc && exc.test(tr) && !TURKISH_CHAR_RE.test(tr) === false) {
+      // Türkçe metin içinde geçen homograf kullanımı (ör. Kur'an, an/lahza, not defteri, and içmek)
+      continue;
+    }
+    if (exc && exc.test(tr)) {
+      continue;
+    }
+    hits.push(token);
   }
   for (const pattern of TR_ENGLISH_PATTERNS) {
     // Desenler "^causative\b" biçimindedir; \b sonunu Unicode-aware yap

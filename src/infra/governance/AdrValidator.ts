@@ -1,4 +1,4 @@
-﻿import fs from 'fs';
+import fs from 'fs';
 import path from 'path';
 
 export interface AdrValidationResult {
@@ -7,6 +7,7 @@ export interface AdrValidationResult {
   missing: string[];
   orphaned: string[];
   duplicates: string[];
+  issues: string[];
   status: 'ok' | 'warning' | 'error';
   timestamp: string;
 }
@@ -43,18 +44,29 @@ export class AdrValidator {
       (a, i) => indexedCanonical.indexOf(a) !== i
     );
 
-    const status = missing.length === 0 && orphaned.length === 0 && duplicates.length === 0
+    const uniqueMissing = [...new Set(missing)];
+    const uniqueOrphaned = [...new Set(orphaned)];
+    const uniqueDuplicates = [...new Set(duplicates)];
+
+    const issues: string[] = [
+      ...uniqueMissing.map(m => `Eksik fiziksel ADR dosyasi (${m}): ADR_INDEX.md kayitli ama docs/architecture/adr icinde dosya bulunamadi.`),
+      ...uniqueOrphaned.map(o => `Indekste olmayan ADR dosyasi (${o}): docs/architecture/adr icinde mevcut ama ADR_INDEX.md icinde kayitli degil.`),
+      ...uniqueDuplicates.map(d => `Mukerrer ADR kaydi (${d}): ADR_INDEX.md icinde birden fazla kez geciyor.`),
+    ];
+
+    const status = issues.length === 0
       ? 'ok'
-      : missing.length > 3 || orphaned.length > 3
+      : uniqueMissing.length > 3 || uniqueOrphaned.length > 3
         ? 'error'
         : 'warning';
 
     return {
       totalIndexed: indexRows.length,
       totalPhysical: physical.length,
-      missing: [...new Set(missing)],
-      orphaned: [...new Set(orphaned)],
-      duplicates: [...new Set(duplicates)],
+      missing: uniqueMissing,
+      orphaned: uniqueOrphaned,
+      duplicates: uniqueDuplicates,
+      issues,
       status,
       timestamp: new Date().toISOString(),
     };
