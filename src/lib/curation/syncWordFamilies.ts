@@ -36,6 +36,8 @@ export function syncWordFamiliesFromLexemes(lexemes: any[], targetFamilyIds?: It
       membersByFam.get(fid)!.push(l);
     }
 
+    const lexConceptSet = new Set<string>();
+    for (const l of lexemes) if (l?.conceptId) lexConceptSet.add(String(l.conceptId));
     let changed = false;
     for (const f of families) {
       const fid = String(f?.id || "");
@@ -59,7 +61,16 @@ export function syncWordFamiliesFromLexemes(lexemes: any[], targetFamilyIds?: It
         const rf = String(rootById.get(String(f.rootId))?.form || "").trim();
         if (rf) { f.rootForm = rf; changed = true; }
       }
-      if ((!Array.isArray(f.conceptIds) || f.conceptIds.length === 0) && members.length > 0) {
+      if (Array.isArray(f.conceptIds) && f.conceptIds.length > 0) {
+        const cleaned = f.conceptIds.filter((c: any) => lexConceptSet.has(String(c)));
+        for (const m of members) {
+          if (m.conceptId && !cleaned.includes(String(m.conceptId))) cleaned.push(String(m.conceptId));
+        }
+        if (cleaned.length !== f.conceptIds.length || cleaned.some((c: any, idx: number) => c !== f.conceptIds[idx])) {
+          f.conceptIds = cleaned;
+          changed = true;
+        }
+      } else if ((!Array.isArray(f.conceptIds) || f.conceptIds.length === 0) && members.length > 0) {
         const s = new Set<string>();
         for (const m of members) if (m.conceptId) s.add(String(m.conceptId));
         if (s.size > 0) { f.conceptIds = Array.from(s); changed = true; }

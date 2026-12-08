@@ -126,7 +126,6 @@
       "FOOD_PRODUCTS",
       "FOOT",
       "FORCE",
-      "FOREHEAD_DUTY",
       "FRACTURE",
       "FRAIL",
       "FREELY",
@@ -351,7 +350,8 @@
       "WOODEN_SLED_SCOOTER_MOVING",
       "WORKER",
       "WRIST",
-      "YARD"
+      "YARD",
+      "DUTY"
     ],
     "morphemeIds": [],
     "notes": "El ailesi (Ӏэ). Somatik kok. Corpus: 11.294 kullanim.",
@@ -32496,7 +32496,6 @@
       "BRAID_BOARD",
       "BREAK",
       "BREAK_OFF",
-      "BREAK_OFF_VERB",
       "BUILD",
       "BUILD_AROUND",
       "BUILD_MASONRY",
@@ -32784,7 +32783,11 @@
       "WISDOM",
       "WITNESS",
       "WORK",
-      "WOUND_MEDICINE"
+      "WOUND_MEDICINE",
+      "OLD_CLOTHES",
+      "ADAPT",
+      "CORRECT",
+      "FODDER"
     ],
     "morphemeIds": [],
     "notes": "Bos aile - sonra doldurulacak",

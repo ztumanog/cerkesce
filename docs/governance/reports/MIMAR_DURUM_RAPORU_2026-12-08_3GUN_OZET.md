@@ -1,8 +1,8 @@
 # Mimar Durum Raporu — 3 Günlük İlerleme Özeti (2026-12-06 → 2026-12-08)
 
-**Tarih:** 2026-12-08 19:41  
+**Tarih:** 2026-12-08 20:08  
 **Kapsam:** `2026-12-06` – `2026-12-08` (toplam **538+ commit**: `2026-12-06`: `99` · `2026-12-07`: `89` · `2026-12-08`: `350+`)  
-**Durum:** Veri hijyeni, çeviri/alfabe/duplikasyon kuyrukları, ADY/Palochka/P3 mutabakatı (`Paket 7–11`: izole `ADY: 1.066 → 51`, tek taraflı `ADY: 6 → 0`, tek taraflı `KBD dv: 222 → 119`, boş `COMMON dv: 119 → 16`, `adyMismatch: 89 → 0`, `kbdMismatch: 36 → 0`) ve `dialectConverter.ts` + yönetişim/belge hijyeni tamamlandı; tüm testler **1212/1212 PASS**.
+**Durum:** Veri hijyeni, çeviri/alfabe/duplikasyon kuyrukları, ADY/Palochka/P3 mutabakatı (`Paket 7–11`: izole `ADY: 1.066 → 51`, tek taraflı `ADY: 6 → 0`, tek taraflı `KBD dv: 222 → 119`, boş `COMMON dv: 119 → 16`, `adyMismatch: 89 → 0`, `kbdMismatch: 36 → 0`), `concept` uydu senkronizasyonu (`concept != conceptId: 80 → 0`, `WF asılı concept: 2 → 0`) ve `dialectConverter.ts` + yönetişim/belge hijyeni tamamlandı; tüm doğrulamalar ve testler tam geçiş (`PASS`) durumundadır.
 
 ---
 
@@ -29,7 +29,7 @@
 
 ### B. Kavram Yönetişimi (`KARAR-16` & `KARAR-17`)
 - **`KARAR-17` Kapanışı (`9a06f950`, `50728017`, `90fe204f`):** `30` + `26` eşsesli homonim kaydı, `тэрэз` / `терэз` ayrımı ve eksik `EN/RU/AR/TR` çevirileri tamamlandı (`0` borç).
-- **`KARAR-16` Kavram Denetimi:** İkinci onay `Batch 1–17` + `Concept Batch 18–29` tamamlandı (denetim `430/2875` seviyesinde; `concept != conceptId: 0`, `WF asılı concept: 0`). Paralel `auto_syn` yarış koşulu nedeniyle ezilen `Concept Batch 27` (`16` düzeltme) `3a462237` ile kurtarıldı.
+- **`KARAR-16` Kavram Denetimi:** İkinci onay `Batch 1–17` + `Concept Batch 18–33` tamamlandı (`concept != conceptId: 80 → 0`, `WF asılı concept: 2 → 0`, `roots.json wordFamily asılı concept: 9 → 0`; [syncWordFamilies.ts](file:///d:/projeler/Cerkesce/src/lib/curation/syncWordFamilies.ts) ve [sync-satellite-indexes.mjs](file:///d:/projeler/Cerkesce/scripts/sync-satellite-indexes.mjs) ölü kavram budaması ile sertleştirildi). Paralel `auto_syn` yarış koşulu nedeniyle ezilen `Concept Batch 27` (`16` düzeltme) `3a462237` ile kurtarıldı.
 
 ### C. Çeviri, Alfabe, Lehçe ve Sözlük Kürasyonu (`Temizlik Paketi 1–6`)
 - **Lehçe / Korpus Zenginleştirmeleri:** `пкӀэ → пщӀэ` birleştirme (`787b75f4`), `къурпэн` (`L-KURPEN` + `L-KURPEN-ADY` Bersirov/korpus), `э` (`L-E-2 → L-AUTO-00838` `лъэӀэгъу` + `L-E-LETTER` Wiktionary/korpus), `тыгъэ` (`ADY` güneş vs `COMMON` hediye), `упщӀэ`/`упкӀэ`/yeni **`L-UPCH1E` (`упчӀэ`, `ADY` soru)**, **`унэщӀын` (`KBD`, `R-NESHCH1`) + yeni `L-UNEK1YN` (`унэкӀын`, `ADY` boşaltmak)** + `унэщӀ` / `унэщӀа` (`954c0800`).
@@ -69,9 +69,9 @@
 
 ## 3. Doğrulama ve Test Durumu
 
-- **Son tam veri + kod testleri (Temizlik Paketi 11 & `REV` / yönetişim temizliği sonrasında doğrulandı):**
+- **Son tam veri + kod testleri (Adım 4 `concept` mutabakatı & uydu senkronizasyonu sonrasında doğrulandı):**
   - `npx tsc --noEmit`: **0 hata**
   - `npm run validate:data`: **`22/22 PASS`** (`0` sapma, `0` kırık/üyesiz ref, `0` ADR-GOV-018 ihlali)
   - `npm run test:cert`: **`22/22` dosya, `92/92` test PASS** (`DC-001: 38/38`)
   - `npx vitest run --maxWorkers=1`: **`198/198` dosya, `1120/1120` test PASS** (toplam **`1212/1212 PASS`**; `dialectBulk`: `11.152` çift)
-  - `npm run report:governance` (`public/admin-reports/*.json`): `Mükerrer ID: 0`, `Kırık/Üyesiz root & WF: 0`, `TR/EN/RU/AR boş: 0`, `TR/EN Kiril/Arapça: 0`, `RU Latin kelime: 0`, `TR İngilizce A/B: 0/0`, `TR == EN: 0`, `concept != conceptId: 80` *(paralel `Concept Batch` hattı)*, `WF asılı concept: 2`, `Apazhev: 518 (ADY: 0)`, `Çoklu-lehçe form: 3 (ADY+COMMON)`, `Form duplikasyon grubu: 40 form / 86 kayıt`.
+  - `npm run report:governance` (`public/admin-reports/*.json`): `Mükerrer ID: 0`, `Kırık/Üyesiz root & WF: 0`, `TR/EN/RU/AR boş: 0`, `TR/EN Kiril/Arapça: 0`, `RU Latin kelime: 0`, `TR İngilizce A/B: 0/0`, `TR == EN: 0`, `concept != conceptId: 0`, `WF asılı concept: 0`, `Apazhev: 518 (ADY: 0)`, `Çoklu-lehçe form: 3 (ADY+COMMON)`, `Form duplikasyon grubu: 40 form / 86 kayıt`.

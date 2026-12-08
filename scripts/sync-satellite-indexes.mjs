@@ -37,6 +37,7 @@ const lexemesRaw = readJsonClean('lexemes.json');
 const lexemes = Array.isArray(lexemesRaw) ? lexemesRaw : (lexemesRaw.lexemes || lexemesRaw.items || []);
 
 const lexemeIdSet = new Set(lexemes.map(l => l.id));
+const lexConceptSet = new Set(lexemes.map(l => l.conceptId).filter(Boolean));
 const rootGroups = new Map();
 const wfGroups = new Map();
 
@@ -88,13 +89,18 @@ function mostFrequent(map, fallback = '') {
 const rootsCounter = { count: 0 };
 const roots = deepFixPalochka(readJsonClean('roots.json'), rootsCounter);
 const existingRootMap = new Map(roots.map(r => [r.id, r]));
-let rootsAdded = 0, rootsUpdated = 0, rootsDanglingRemoved = 0;
+let rootsAdded = 0, rootsUpdated = 0, rootsDanglingRemoved = 0, rootsDanglingConceptRemoved = 0;
 
 for (const r of roots) {
   if (Array.isArray(r.lexemeIds)) {
     const before = r.lexemeIds.length;
     r.lexemeIds = r.lexemeIds.filter(id => lexemeIdSet.has(id));
     rootsDanglingRemoved += before - r.lexemeIds.length;
+  }
+  if (Array.isArray(r.wordFamily?.conceptIds)) {
+    const before = r.wordFamily.conceptIds.length;
+    r.wordFamily.conceptIds = r.wordFamily.conceptIds.filter(c => lexConceptSet.has(c));
+    rootsDanglingConceptRemoved += before - r.wordFamily.conceptIds.length;
   }
   const grp = rootGroups.get(r.id);
   if (grp) {
@@ -133,7 +139,7 @@ const validRootIdSet = new Set(roots.map(r => r.id));
 const wfCounter = { count: 0 };
 const wordFamilies = deepFixPalochka(readJsonClean('word_families.json'), wfCounter);
 const existingWfMap = new Map(wordFamilies.map(wf => [wf.id, wf]));
-let wfAdded = 0, wfUpdated = 0, wfDanglingLexRemoved = 0, wfDanglingRootCleared = 0;
+let wfAdded = 0, wfUpdated = 0, wfDanglingLexRemoved = 0, wfDanglingRootCleared = 0, wfDanglingConceptRemoved = 0;
 
 for (const wf of wordFamilies) {
   if (wf.rootId && !validRootIdSet.has(wf.rootId)) {
@@ -150,10 +156,16 @@ for (const wf of wordFamilies) {
     wf.lexemeIds = wf.lexemeIds.filter(id => lexemeIdSet.has(id));
     wfDanglingLexRemoved += before - wf.lexemeIds.length;
   }
+  if (Array.isArray(wf.conceptIds)) {
+    const before = wf.conceptIds.length;
+    wf.conceptIds = wf.conceptIds.filter(c => lexConceptSet.has(c));
+    wfDanglingConceptRemoved += before - wf.conceptIds.length;
+  }
   const grp = wfGroups.get(wf.id);
   if (grp) {
     const mergedIds = Array.from(new Set([...(wf.lexemeIds || []), ...grp.lexemeIds]));
-    const mergedConcepts = Array.from(new Set([...(wf.conceptIds || []), ...grp.concepts]));
+    const activeConcepts = (wf.conceptIds || []).filter(c => lexConceptSet.has(c));
+    const mergedConcepts = Array.from(new Set([...activeConcepts, ...grp.concepts]));
     if (!wf.lexemeIds || mergedIds.length !== wf.lexemeIds.length || mergedConcepts.length !== (wf.conceptIds || []).length) {
       wf.lexemeIds = mergedIds;
       wf.conceptIds = mergedConcepts;
@@ -183,9 +195,10 @@ for (const [wfId, grp] of wfGroups.entries()) {
   wfAdded++;
 }
 
-// 4. lexeme_roots.json & morphemes.json Palochka ve kırık referans temizliği
+// 4. lexeme_roots.json (opsiyonel) & morphemes.json Palochka ve kırık referans temizliği
+const hasLexemeRoots = fs.existsSync(path.join(LING_DIR, 'lexeme_roots.json'));
 const lrCounter = { count: 0 };
-const lexemeRoots = deepFixPalochka(readJsonClean('lexeme_roots.json'), lrCounter);
+const lexemeRoots = hasLexemeRoots ? deepFixPalochka(readJsonClean('lexeme_roots.json'), lrCounter) : null;
 
 const morphCounter = { count: 0 };
 const morphemes = deepFixPalochka(readJsonClean('morphemes.json'), morphCounter);
@@ -199,9 +212,9 @@ for (const m of morphemes) {
 }
 
 const summary = {
-  "roots.json": { totalAfter: roots.length, added: rootsAdded, updated: rootsUpdated, danglingRemoved: rootsDanglingRemoved, palochkaFixed: rootsCounter.count },
-  "word_families.json": { totalAfter: wordFamilies.length, added: wfAdded, updated: wfUpdated, danglingLexRemoved: wfDanglingLexRemoved, danglingRootCleared: wfDanglingRootCleared, palochkaFixed: wfCounter.count },
-  "lexeme_roots.json": { totalAfter: lexemeRoots.length, palochkaFixed: lrCounter.count },
+  "roots.json": { totalAfter: roots.length, added: rootsAdded, updated: rootsUpdated, danglingRemoved: rootsDanglingRemoved, danglingConceptRemoved: rootsDanglingConceptRemoved, palochkaFixed: rootsCounter.count },
+  "word_families.json": { totalAfter: wordFamilies.length, added: wfAdded, updated: wfUpdated, danglingLexRemoved: wfDanglingLexRemoved, danglingRootCleared: wfDanglingRootCleared, danglingConceptRemoved: wfDanglingConceptRemoved, palochkaFixed: wfCounter.count },
+  "lexeme_roots.json": lexemeRoots ? { totalAfter: lexemeRoots.length, palochkaFixed: lrCounter.count } : { skipped: true },
   "morphemes.json": { totalAfter: morphemes.length, danglingExampleRemoved: morphDanglingRemoved, palochkaFixed: morphCounter.count },
 };
 
@@ -213,7 +226,7 @@ if (APPLY_MODE) {
   const targets = [
     ['roots.json', roots],
     ['word_families.json', wordFamilies],
-    ['lexeme_roots.json', lexemeRoots],
+    ...(lexemeRoots ? [['lexeme_roots.json', lexemeRoots]] : []),
     ['morphemes.json', morphemes],
   ];
   for (const [name, data] of targets) {

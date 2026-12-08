@@ -7939,7 +7939,6 @@
         "FORCE",
         "FORD_CROSSING",
         "FOREHEAD",
-        "FOREHEAD_DUTY",
         "FORELOCK",
         "FRACTURE",
         "FRAIL",
@@ -8392,7 +8391,8 @@
         "YARD",
         "YARD_CENTER",
         "YARD_SERVANT",
-        "YOUNG_CALF"
+        "YOUNG_CALF",
+        "DUTY"
       ],
       "morphemeIds": [],
       "productivity": {
@@ -29720,7 +29720,6 @@
         "BRAID_BOARD",
         "BREAK",
         "BREAK_OFF",
-        "BREAK_OFF_VERB",
         "BUILD",
         "BUILD_AROUND",
         "BUILD_MASONRY",
@@ -30010,7 +30009,10 @@
         "WISDOM",
         "WITNESS",
         "WORK",
-        "WOUND_MEDICINE"
+        "WOUND_MEDICINE",
+        "OLD_CLOTHES",
+        "ADAPT",
+        "FODDER"
       ],
       "morphemeIds": [],
       "productivity": {
@@ -38775,7 +38777,6 @@
         "SHAKE_SELF",
         "SLIM_FIGURE",
         "SOME",
-        "SOMETHING",
         "SOZLUK",
         "SPEECH",
         "SPIN",
@@ -54421,9 +54422,7 @@
     "wordFamily": {
       "id": "WF-UFA",
       "lexemeIds": [],
-      "conceptIds": [
-        "COVERED_WITH_STH"
-      ],
+      "conceptIds": [],
       "morphemeIds": [],
       "productivity": {
         "totalLexemes": 1,
@@ -171836,7 +171835,6 @@
       ],
       "conceptIds": [
         "IN_ADDITION_TO_THIS",
-        "NEEDLES_ARRANGED_IN_A_ROW",
         "YARD"
       ]
     }
@@ -175815,7 +175813,7 @@
         "L-PROSVETITEL"
       ],
       "conceptIds": [
-        "PROSVETITELPROSVETITELSKY"
+        "KNOWLEDGE"
       ]
     }
   },
@@ -187914,7 +187912,6 @@
         "L-KHYDYDZH-2"
       ],
       "conceptIds": [
-        "ACI",
         "ANGER",
         "BITTERISH",
         "CAUCASIAN_WAR",
@@ -191063,7 +191060,6 @@
         "CALMLY",
         "CALMNESS",
         "HAND",
-        "POLITENESS",
         "RESPECT"
       ]
     },
@@ -192964,8 +192960,7 @@
       "conceptIds": [
         "BLASPHEMER",
         "CONE",
-        "GRANDMOTHER",
-        "MONTHS_AYLAR"
+        "GRANDMOTHER"
       ]
     },
     "lexemeIds": [
