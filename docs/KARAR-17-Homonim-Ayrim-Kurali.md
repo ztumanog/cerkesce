@@ -463,6 +463,28 @@ vaşak), гъуэжькуий `YELLOW→WHIRLWIND` (вихрь), мывалъэ 
 `ROOM_CENTER→STOVE` (печь), еупсеин `PART→LEAN`. Amaltus teyidiyle
 düşenler (concept doğru): къэунэхун `APPEAR`, гъэгувэн `DELAY`.
 
+**KARAR-16 Concept Batch 23 (2026-12-08, UYGULANDI — otomatik seri denetim
+turu 2, Amaltus KR-40k on-teyitli):** **17 düzeltme** + **7 yeni kavram**
+(DOMINATE, CARROT, MAP, INSIST, SEAGULL, SYRUP, SURA) + **2 registry değer
+düzeltmesi** (APATHY 'apathy'→'isteksizlik, kayıtsızlık'; TORMENT
+'yıkıcı, felaket niteliğinde'→'eziyet etmek, azap vermek'). `validate:data`
+PASS. Düzeltmeler: тепщэн `MORNING→DOMINATE` (господствовать), зэпрыууэ
+`BODY_PART→ACROSS`, гукъыдэмыж `EMOTION→APATHY`, тегъэлъын
+`MELODY→TORMENT` (мучить), пхъы `BED_COVER→CARROT` (морковь — havuç!),
+картэ `FOR→MAP` (карта), къыхэпщын `BOW_MUSIC→SPROUT`, гъуаплъафэ
+`SKIN→COPPER` (медного цвета), хьэлъкъ `PEOPLE→BOLT` (задвижка — sürgü!),
+тегъэчыныхьын `MELODY→INSIST` (настаивать), еханэ `GRANDMOTHER→SEAGULL`
+(tanım deniz kuşu; Amaltus gloss 'шестой' çelişkili — not), фошыгъупс
+`SUGAR→SYRUP` (сироп), къызыхуэтыншэ `PLANT_JUICE→FLAWLESS`, гъыринэ
+`WHO→CRYBABY` (плакса), зытегъэун `CELEBRATION→AMUSE`, къэпщытэжын
+`BOW_MUSIC→ANALYZE`, сурэ `WRITE→SURA` (Kuran bölümü). Amaltus teyidiyle
+düşenler: ирижэн `RUN`, щтэгъуэ `FEAR`, уэу `POISON`, ижыхьын `COOL`.
+
+**Denetim ilerlemesi:** otomatik seride açıklamalı hale gelen ~2.875
+kaydın ilk ~100'ü denetlendi (tur 1–2; 31 düzeltme uygulandı). Kalan
+~2.775 kayıt sonraki turlarda (kayıt listesi:
+`storage/_audit_listesi.json`).
+
 **Batch 36 düzeltmesi — тэрэз homonim ayrımı (2026-12-06, kullanıcı kaynak
 teyitli — native speaker; дыгэ-урыс + Адыгэбзэ псалъалъэ):** тэрэз **I** =
 см. тэмэм (doğru/tam) → L-TEREZ concept `CORRECT` **doğru çıktı**, Batch 36'da
