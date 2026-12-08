@@ -441,12 +441,27 @@ yapılmıştı. Amaltus teyidiyle düşenler (concept doğru): асыхьэту
 `AT_THAT_HOUR`, къегъэлын `RESCUE`, гъэхъеин `MOVE`, псэемыблэжу
 `SELFLESSLY`, хъуржын `BAG`.
 
-**Otomatik seri notları (2026-12-08):** zırhlı döngü B62'den itibaren
-koşuyor (batch başına 20 kayıt, her batch validate + koşullu commit).
-Paralel oturum V-paketi dosyadayken commit'ler doğru atlandı (B65–71,
-B75–77); kullanıcı da ayrı bir otomatik betik (25 kayıt/batch) çalıştırdı
-— iki hattın kayıtları bazı commit etiketlerine karıştı (geçmiş yeniden
-yazılmaz, veri içeride ve validate PASS).
+**Otomatik seri notları (2026-12-08):** zırhlı döngü (`auto_batch.py`,
+round-trip koruması + çakışma doğrulaması + HEAD-fark commit kontrolü)
+B62–B200 arası koştu — batch başına 20 kayıt, her batch validate PASS;
+paralel V-paketi dosyadayken commit'ler doğru atlandı. Kullanıcı da ayrı
+bir otomatik betik (25 kayıt/batch) çalıştırdı — iki hattın kayıtları
+bazı commit etiketlerine karıştı (geçmiş yeniden yazılmaz, veri içeride).
+B62 öncesi/sonrası açıklamalı kayıt sayısı: +2.875 (benim hat + paralel
+hat + kullanıcı betiği birlikte). Kalan havuz ~12.950.
+
+**KARAR-16 Concept Batch 22 (2026-12-08, UYGULANDI — otomatik seri B62+
+denetim turu 1, Amaltus KR-40k on-teyitli):** **14 düzeltme** + **5 yeni
+kavram** (CHIMNEY, LYNX, EMBER, SCISSORS, STOVE) + CLEARLY registry değer
+düzeltmesi ('smoothly'→'açıkça, belirgin biçimde'). `validate:data` PASS.
+Düzeltmeler: зэбииныгъэ `ONE→HOSTILITY` (вражда), уэнжакъ `FALL→CHIMNEY`
+(печная труба), алыдж `GOD→GREEK` (грек!), елэн `ANIMAL→LYNX` (рысь —
+vaşak), гъуэжькуий `YELLOW→WHIRLWIND` (вихрь), мывалъэ `MELODY→ROCKY`
+(каменистый), хьилэ `DEER→CUNNING`, дэп `JUMP→EMBER` (жар — kor),
+лэныстэ `CRAFT→SCISSORS` (ножницы), белджылыуэ `THIS_ONE→CLEARLY`,
+зэхуеплъын `PLANT_JUICE→COMPARE`, щхьэхуещэ `HARD→GREEDY`, пэшхьэку
+`ROOM_CENTER→STOVE` (печь), еупсеин `PART→LEAN`. Amaltus teyidiyle
+düşenler (concept doğru): къэунэхун `APPEAR`, гъэгувэн `DELAY`.
 
 **Batch 36 düzeltmesi — тэрэз homonim ayrımı (2026-12-06, kullanıcı kaynak
 teyitli — native speaker; дыгэ-урыс + Адыгэбзэ псалъалъэ):** тэрэз **I** =
