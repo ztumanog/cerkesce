@@ -524,6 +524,27 @@ başarısız göründü (paralel yazım anı), sonraki kontrol PASS — değişi
 paralel oturum commit'lerine karıştı, teyitli. **Denetim ilerlemesi:**
 ~210/2.875 (tur 1–4; 65 düzeltme).
 
+**KARAR-16 Concept Batch 26 (2026-12-08, UYGULANDI — denetim turu 5,
+kayıt 211–265, Amaltus KR-40k on-teyitli):** **27 düzeltme** + **11 yeni
+kavram** (OLD_CLOTHES, DIAMOND, GUARANTEE, LEATHER_CORD, BARE_TEETH,
+INDUSTRY, FIG, RUSTLE, COOL_WATER, WATERLESS, FOSTERAGE). `validate:data`
+PASS. Öne çıkanlar: налмэс `DEER→DIAMOND` (алмаз — elmas!), домбеякъ
+`STONE→BRONZE`, промышленность `CONE→INDUSTRY`, инжир `ONE→FIG`,
+зэгъунэгъу `HOUSEWIFE→NEIGHBOR`, акъужь `RIVER→WIND` (kayalıklardan
+esyen soğuk rüzgâr), къетхъухын `SHOVEL→SHAVE` (tıraş), лыджэ `MEAT→BONE`,
+яжьэ `MOUTH→ASH` (зола — kül), сытхъу `WEATHER→FROST` (иней — kırağı),
+зылэн `POWER→MAKEUP` (краситься), нэрымылъагъу `VISIBILITY→INVISIBLE`,
+уий `PRONOUN→INTERJECTION` (эй), атэлыкъ `TEACHER→FOSTERAGE`,
+щэхурылажьэ `MOUTH→STEALTHY`, шэс `PLANT_JUICE→GUARANTEE`, фэдэн
+`GREEN→LEATHER_CORD`, къын `CROWN_OF_HEAD→BARE_TEETH`, мэзхъумэ
+`PROFESSION→FORESTER`, бгъурыжын `RUN→RUSH`, изэгъэн `COMPASSION→ADAPT`,
+щхъыщхъ `BLUE→RUSTLE` (шорох — hışırtı), псыбэ/псынэпс/псыншэ `MIND→`
+`WATERY/COOL_WATER/WATERLESS` (su ailesi), убзытэн `MIND→CRUSH`.
+**Bulanık kalan (sıradaki tur):** егъэтын `READ` (тын kauzativi — тын
+sorgusu gerek), щыгъуэзэн `KNOWLEDGE`, къыпхыпщын `BOW_MUSIC`, хуимыту
+`NOT`, иун `THREAD`. **Denetim ilerlemesi:** ~265/2.875 (tur 1–5; 92
+düzeltme).
+
 **Batch 36 düzeltmesi — тэрэз homonim ayrımı (2026-12-06, kullanıcı kaynak
 teyitli — native speaker; дыгэ-урыс + Адыгэбзэ псалъалъэ):** тэрэз **I** =
 см. тэмэм (doğru/tam) → L-TEREZ concept `CORRECT` **doğru çıktı**, Batch 36'da
