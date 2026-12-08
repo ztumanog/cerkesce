@@ -375233,7 +375233,7 @@
       "adyghe": "кӀуапӀэ",
       "kabardian": "кӀуапӀэ"
     },
-    "notes": "Corpus v1.0 batch-2 (freq: 24, lang: kbd, source: none) | homonim (anlam 2)",
+    "notes": "Corpus v1.0 batch-2 (freq: 24, lang: kbd, source: none) | homonim (anlam 2) | KARAR-16 concept düzeltmesi (2026-12-08): JUSTICE -> TRAIL (Amaltus KR-40k teyitli, Batch 59-61 notları)",
     "ipa": "/'kʹʷɑ:pʹɐ/",
     "examples": [
       "Ӏэщ кӀуапӀэ гъуэгужьуи щытат а уэрамыр."
@@ -375271,7 +375271,7 @@
       "L-CORPUS2-04125"
     ],
     "concept": "JUSTICE",
-    "conceptId": "JUSTICE",
+    "conceptId": "TRAIL",
     "pos": "noun",
     "senses": [
       {
@@ -375449,7 +375449,7 @@
       "adyghe": "зэӀухын",
       "kabardian": "зэӀухын"
     },
-    "notes": "Corpus v1.0 batch-2 (freq: 24, lang: kbd, source: none)",
+    "notes": "Corpus v1.0 batch-2 (freq: 24, lang: kbd, source: none) | KARAR-16 concept düzeltmesi (2026-12-08): DOOR -> OPEN (Amaltus KR-40k teyitli, Batch 59-61 notları)",
     "examples": [
       "Сэтэней пхъуантэ фӀыцӀэр зэӀуихри дэлъыр къыдихащ."
     ],
@@ -375484,7 +375484,7 @@
       "L-CORPUS2-04168"
     ],
     "concept": "DOOR",
-    "conceptId": "DOOR",
+    "conceptId": "OPEN",
     "pos": "verb",
     "senses": [
       {
@@ -375766,7 +375766,7 @@
       "adyghe": "лэжьапщӀэ",
       "kabardian": "лэжьапщӀэ"
     },
-    "notes": "Corpus v1.0 batch-2 (freq: 24, lang: kbd, source: none) | anlam kopyalandi: KAV-ЛЭЖЬАПЩӀЭ",
+    "notes": "Corpus v1.0 batch-2 (freq: 24, lang: kbd, source: none) | anlam kopyalandi: KAV-ЛЭЖЬАПЩӀЭ | KARAR-16 concept düzeltmesi (2026-12-08): WORK -> SALARY (Amaltus KR-40k teyitli, Batch 59-61 notları)",
     "ipa": "/ɮɐˈʑɑ:pʹɕʹɐ/",
     "rootIds": [
       "R-LEZH",
@@ -375799,7 +375799,7 @@
       "L-CORPUS2-04191"
     ],
     "concept": "WORK",
-    "conceptId": "WORK",
+    "conceptId": "SALARY",
     "pos": "noun",
     "senses": [
       {
@@ -376740,7 +376740,7 @@
       "adyghe": "щӀэгъэувэн",
       "kabardian": "щӀэгъэувэн"
     },
-    "notes": "Corpus v1.0 batch-2 (freq: 23, lang: kbd, source: none) | anlam kopyalandi: KAV-ЩӀЭГЪЭУВЭН | conceptId=EAT_UNDER miras oldugu icin temizlendi (WF=WF-SH1E).",
+    "notes": "Corpus v1.0 batch-2 (freq: 23, lang: kbd, source: none) | anlam kopyalandi: KAV-ЩӀЭГЪЭУВЭН | conceptId=EAT_UNDER miras oldugu icin temizlendi (WF=WF-SH1E). | KARAR-16 concept düzeltmesi (2026-12-08): KNOW -> PUT (Amaltus KR-40k teyitli, Batch 59-61 notları)",
     "ipa": "/ɕʹɐʁɐwǝ'vɐn/",
     "literalMeaningAdy": "[[щӀэувэн]] псалъэм и каузатив",
     "isLemma": true,
@@ -376766,7 +376766,7 @@
       "L-CORPUS2-04388"
     ],
     "concept": "KNOW",
-    "conceptId": "KNOW",
+    "conceptId": "PUT",
     "senses": [
       {
         "meaning": "birini bir şeyin altına koymak, durdurmak",
@@ -377871,7 +377871,7 @@
       "adyghe": "плӀанэпэ",
       "kabardian": "плӀанэпэ"
     },
-    "notes": "Corpus v1.0 batch-2 (freq: 22, lang: kbd, source: none) | anlam kopyalandi: KAV-ПЛӀАНЭПЭ",
+    "notes": "Corpus v1.0 batch-2 (freq: 22, lang: kbd, source: none) | anlam kopyalandi: KAV-ПЛӀАНЭПЭ | KARAR-16 concept düzeltmesi (2026-12-08): GRANDMOTHER -> CORNER (Amaltus KR-40k teyitli, Batch 59-61 notları)",
     "ipa": "/pʹɬʹɐnɐpɐ/",
     "rootIds": [
       "R-ANA",
@@ -377907,7 +377907,7 @@
       "L-CORPUS2-04684"
     ],
     "concept": "GRANDMOTHER",
-    "conceptId": "GRANDMOTHER",
+    "conceptId": "CORNER",
     "pos": "noun",
     "senses": [
       {
@@ -378670,7 +378670,7 @@
       "adyghe": "кӀанэ",
       "kabardian": "кӀанэ"
     },
-    "notes": "Corpus v1.0 batch-2 (freq: 21, lang: kbd, source: none) | Kaynak: sukunov-1998 | anlam kopyalandi: KAV-КӀАНЭ",
+    "notes": "Corpus v1.0 batch-2 (freq: 21, lang: kbd, source: none) | Kaynak: sukunov-1998 | anlam kopyalandi: KAV-КӀАНЭ | KARAR-16 concept düzeltmesi (2026-12-08): GRANDMOTHER -> PIECE (Amaltus KR-40k teyitli, Batch 59-61 notları)",
     "ipa": "/'tʹʂɑ:nɐ/",
     "rootIds": [
       "R-ANA",
@@ -378706,7 +378706,7 @@
       "L-CORPUS2-04912"
     ],
     "concept": "GRANDMOTHER",
-    "conceptId": "GRANDMOTHER",
+    "conceptId": "PIECE",
     "pos": "noun",
     "senses": [
       {
@@ -379752,7 +379752,7 @@
       "adyghe": "кӀэмгуй",
       "kabardian": "кӀэмыргуей"
     },
-    "notes": "Corpus v1.0 batch-2 (freq: 20, lang: kbd, source: none)",
+    "notes": "Corpus v1.0 batch-2 (freq: 20, lang: kbd, source: none) | KARAR-16 concept düzeltmesi (2026-12-08): JOY -> ETHNONYM (Amaltus KR-40k teyitli, Batch 59-61 notları)",
     "ipa": "/tʹʂɐmǝr'gʷe:j/",
     "examples": [
       "Пэжщ, «Рэмэзан» адыгей уэрэдщ, залымыгъэкӀэ кӀэмыргуей къулейм ирата хъыджэбзым и уэрэдщ."
@@ -379785,7 +379785,7 @@
       "L-CORPUS2-05146"
     ],
     "concept": "JOY",
-    "conceptId": "JOY",
+    "conceptId": "ETHNONYM",
     "pos": "noun",
     "senses": [
       {
@@ -380026,7 +380026,7 @@
       "adyghe": "цӀапӀэ",
       "kabardian": "цӀапӀэ"
     },
-    "notes": "Corpus v1.0 batch-2 (freq: 20, lang: kbd, source: none)",
+    "notes": "Corpus v1.0 batch-2 (freq: 20, lang: kbd, source: none) | KARAR-16 concept düzeltmesi (2026-12-08): MELODY -> VILE (Amaltus KR-40k teyitli, Batch 59-61 notları)",
     "ipa": "/'tʹsɑ:pʹɐ/",
     "literalMeaningAdy": "ЦӀапӀагъэ зылэжь, зезыхьэ, бзаджэнаджэ, хьэбыршыбыр",
     "isLemma": true,
@@ -380055,7 +380055,7 @@
       "L-CORPUS2-05217"
     ],
     "concept": "MELODY",
-    "conceptId": "MELODY",
+    "conceptId": "VILE",
     "examples": [
       "Зи щхьэ къабзэ, зигу цIапIэ",
       "Гу къабзэ щхьэ цIапIэ",
@@ -381479,7 +381479,7 @@
       "adyghe": "шӀугъэ",
       "kabardian": "фӀыгъэ"
     },
-    "notes": "Corpus v1.0 batch-2 (freq: 19, lang: kbd, source: none) | anlam kopyalandi: KAV-ФӀЫГЪЭ",
+    "notes": "Corpus v1.0 batch-2 (freq: 19, lang: kbd, source: none) | anlam kopyalandi: KAV-ФӀЫГЪЭ | KARAR-16 concept düzeltmesi (2026-12-08): BLACK -> GOODNESS (Amaltus KR-40k teyitli, Batch 59-61 notları)",
     "ipa": "/'fʹǝʁɐ/",
     "examples": [
       "ЛӀыгъэрэ фӀыгъэкӀэ тепщэхэм ятекӀуэ цӀыхубэм къахэкӀыу пщыхэм ядэртэкъым.",
@@ -381508,7 +381508,7 @@
       "L-CORPUS2-05436"
     ],
     "concept": "BLACK",
-    "conceptId": "BLACK",
+    "conceptId": "GOODNESS",
     "pos": "noun",
     "senses": [
       {
@@ -382060,7 +382060,7 @@
       "adyghe": "гъэушӀункӀын",
       "kabardian": "гъэункӀыфӀын"
     },
-    "notes": "Corpus v1.0 batch-2 (freq: 19, lang: kbd, source: none) | anlam kopyalandi: KAV-ГЪЭУНКӀЫФӀЫН",
+    "notes": "Corpus v1.0 batch-2 (freq: 19, lang: kbd, source: none) | anlam kopyalandi: KAV-ГЪЭУНКӀЫФӀЫН | KARAR-16 concept düzeltmesi (2026-12-08): YEAR -> EXTINGUISH (Amaltus KR-40k teyitli, Batch 59-61 notları)",
     "ipa": "/ʁɐwǝntʹʂǝ'fʹǝn/",
     "examples": [
       "Кондрат пщыхьэщхьэм ауэ зигъэукӀуриящ зимытӀэщӀу, финарыр имыгъэункӀыфӀу."
@@ -382093,7 +382093,7 @@
       "L-CORPUS2-05538"
     ],
     "concept": "YEAR",
-    "conceptId": "YEAR",
+    "conceptId": "EXTINGUISH",
     "pos": "verb",
     "senses": [
       {
@@ -383171,7 +383171,7 @@
       "adyghe": "гува-чӀэхами",
       "kabardian": "гува-щӀэхами"
     },
-    "notes": "Corpus v1.0 batch-2 (freq: 18, lang: kbd, source: none)",
+    "notes": "Corpus v1.0 batch-2 (freq: 18, lang: kbd, source: none) | KARAR-16 concept düzeltmesi (2026-12-08): TIME -> SOONER_OR_LATER (Amaltus KR-40k teyitli, Batch 59-61 notları)",
     "ipa": "/gʷǝvɐɕʹɐ'xɑ:mi:/",
     "rootIds": [
       "R-GUV",
@@ -383210,7 +383210,7 @@
       "L-CORPUS2-05744"
     ],
     "concept": "TIME",
-    "conceptId": "TIME",
+    "conceptId": "SOONER_OR_LATER",
     "pos": "adv",
     "senses": [
       {
@@ -386552,7 +386552,7 @@
       "adyghe": "зышӀыкӀ",
       "kabardian": "зыщӀыкӀэ"
     },
-    "notes": "Corpus v1.0 batch-2 (freq: 17, lang: kbd, source: none) | anlam kopyalandi: KAV-ЗЫЩӀЫКӀЭ",
+    "notes": "Corpus v1.0 batch-2 (freq: 17, lang: kbd, source: none) | anlam kopyalandi: KAV-ЗЫЩӀЫКӀЭ | KARAR-16 concept düzeltmesi (2026-12-08): PETROLEUM -> BEHAVIOR (Amaltus KR-40k teyitli, Batch 59-61 notları)",
     "ipa": "/zǝ'ɕʹǝtʹʂɐ/",
     "examples": [
       "Ар [Хьэмидбий] зэгуэпырт, Зэчырей и зыщӀыкӀэхэр зыхуихьынур зэримыщӀэм щхьэкӀэ."
@@ -386585,7 +386585,7 @@
       "L-CORPUS2-06302"
     ],
     "concept": "PETROLEUM",
-    "conceptId": "PETROLEUM",
+    "conceptId": "BEHAVIOR",
     "pos": "noun",
     "senses": [
       {
@@ -387833,7 +387833,7 @@
       "adyghe": "тӀурытӀоу",
       "kabardian": "тӀурытӀу"
     },
-    "notes": "Corpus v1.0 batch-2 (freq: 16, lang: kbd, source: none) | anlam kopyalandi: KAV-ТӀУРЫТӀУ",
+    "notes": "Corpus v1.0 batch-2 (freq: 16, lang: kbd, source: none) | anlam kopyalandi: KAV-ТӀУРЫТӀУ | KARAR-16 concept düzeltmesi (2026-12-08): BOW_MUSIC -> IN_PAIRS (Amaltus KR-40k teyitli, Batch 59-61 notları)",
     "ipa": "/tʹu:'rǝtʹu:/",
     "literalMeaningAdy": "ТӀу хуэзэу, тӀу хъухэурэ, тӀу дэтхэнэми къылъысу",
     "isLemma": true,
@@ -387865,7 +387865,7 @@
       "L-CORPUS2-06605"
     ],
     "concept": "BOW_MUSIC",
-    "conceptId": "BOW_MUSIC",
+    "conceptId": "IN_PAIRS",
     "examples": [
       "Зэныбжьэгъу цӀыкӀухэр тӀурытӀу зэбгрыкӀащ."
     ],
@@ -388318,7 +388318,7 @@
       "adyghe": "ятӀагъуэ",
       "kabardian": "ятӀагъуэ"
     },
-    "notes": "Edat/zarf: nэ hecesi kok degil | Kavram 'UNKNOWN' geçersiz (sayı/gün/ay/belirsiz) olduğu için boşaltıldı.",
+    "notes": "Edat/zarf: nэ hecesi kok degil | Kavram 'UNKNOWN' geçersiz (sayı/gün/ay/belirsiz) olduğu için boşaltıldı. | KARAR-16 concept düzeltmesi (2026-12-08): YELLOW -> CLAY (Amaltus KR-40k teyitli, Batch 59-61 notları)",
     "ipa": "/jɐˈtʹɑ:ʁʷɐ/",
     "isLemma": true,
     "translations": {
@@ -388353,7 +388353,7 @@
       "L-CORPUS2-06716"
     ],
     "concept": "YELLOW",
-    "conceptId": "YELLOW",
+    "conceptId": "CLAY",
     "examples": [
       "ЯтӀагъуэ чырбыш."
     ],
@@ -388391,7 +388391,7 @@
       "adyghe": "телъхьапӀ",
       "kabardian": "телъхьэпӀэ"
     },
-    "notes": "Corpus v1.0 batch-2 (freq: 16, lang: kbd, source: none)",
+    "notes": "Corpus v1.0 batch-2 (freq: 16, lang: kbd, source: none) | KARAR-16 concept düzeltmesi (2026-12-08): MELODY -> SHELF (Amaltus KR-40k teyitli, Batch 59-61 notları)",
     "ipa": "/te:ˈɬħɐpʹɐ/",
     "isLemma": true,
     "translations": {
@@ -388419,7 +388419,7 @@
       "L-CORPUS2-06719"
     ],
     "concept": "MELODY",
-    "conceptId": "MELODY",
+    "conceptId": "SHELF",
     "examples": [
       "Тхылъ телъхьэпӀэ.",
       "ТелъхьэпӀэм тегъэувэн."
