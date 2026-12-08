@@ -402646,7 +402646,8 @@
     "partOfSpeech": "adj",
     "corpusFrequency": 12,
     "dialectVariants": {
-      "kabardian": "хэщӀыхьа"
+      "kabardian": "хэщӀыхьа",
+      "adyghe": "лъэкъым"
     },
     "notes": "Corpus v1.0 batch-2 (freq: 12, lang: kbd, source: none) | anlam kopyalandi: KAV-ХЭЩӀЫХЬА",
     "ipa": "/xɐɕʹǝ'ħɑ:/",
@@ -407882,7 +407883,7 @@
       "adyghe": "нэгъыф",
       "kabardian": "нэгъыф"
     },
-    "notes": "Verified (freq: 8, 1.Ady-Ady_AP)",
+    "notes": "Verified (freq: 8, 1.Ady-Ady_AP) | KARAR-16 concept düzeltmesi (2026-12-08): FACE -> UNFRIENDLY (Amaltus KR-40k teyitli, Batch 59-61 notları)",
     "ipa": "/nɐˈʁǝf/",
     "rootIds": [
       "R-NE"
@@ -407915,7 +407916,7 @@
     "WF": "WF-NE-EXPRESSION",
     "rootId": "R-NE",
     "concept": "FACE",
-    "conceptId": "FACE",
+    "conceptId": "UNFRIENDLY",
     "pos": "noun",
     "senses": [
       {
@@ -409794,7 +409795,7 @@
       "adyghe": "щыкъун",
       "kabardian": "щыкъун"
     },
-    "notes": "Verified (freq: 7, 1.Ady-Ady_AP)",
+    "notes": "Verified (freq: 7, 1.Ady-Ady_AP) | KARAR-16 concept düzeltmesi (2026-12-08): BREAK_OFF_VERB -> FODDER (Amaltus KR-40k teyitli, Batch 59-61 notları)",
     "ipa": "/ɕǝ'qʹʷǝn/",
     "examples": [
       "Джэд щыкъун и пщӀыхьщ."
@@ -409822,7 +409823,7 @@
     "partOfSpeech": "noun",
     "dialect": "COMMON",
     "concept": "BREAK_OFF_VERB",
-    "conceptId": "BREAK_OFF_VERB",
+    "conceptId": "FODDER",
     "pos": "noun",
     "senses": [
       {
@@ -410594,7 +410595,7 @@
       "adyghe": "шабзэшэ",
       "kabardian": "шабзэшэ"
     },
-    "notes": "Verified (freq: 7, 1.Ady-Ady_AP)",
+    "notes": "Verified (freq: 7, 1.Ady-Ady_AP) | KARAR-16 concept düzeltmesi (2026-12-08): TONGUE -> ARROW (Amaltus KR-40k teyitli, Batch 59-61 notları)",
     "ipa": "/ʂɐ'bzɐʂɐ/",
     "rootIds": [
       "R-SH",
@@ -410626,7 +410627,7 @@
     "rootId": "R-SH",
     "dialect": "COMMON",
     "concept": "TONGUE",
-    "conceptId": "TONGUE",
+    "conceptId": "ARROW",
     "pos": "noun",
     "senses": [
       {
@@ -410764,7 +410765,7 @@
       "adyghe": "бырыу",
       "kabardian": "бру"
     },
-    "notes": "Verified (freq: 7, 1.Ady-Ady_AP) | Kaynak: sukunov-1998",
+    "notes": "Verified (freq: 7, 1.Ady-Ady_AP) | Kaynak: sukunov-1998 | KARAR-16 concept düzeltmesi (2026-12-08): AGRICULTURE -> DRILL (Amaltus KR-40k teyitli, Batch 59-61 notları)",
     "ipa": "/bru:/",
     "literalMeaningAdy": "бурав / Зыгуэр зэрыпхах, зэраугъуэн Ӏэмэпсымэ",
     "isLemma": true,
@@ -410799,7 +410800,7 @@
     "rootForm": "бру",
     "dialect": "COMMON",
     "concept": "AGRICULTURE",
-    "conceptId": "AGRICULTURE",
+    "conceptId": "DRILL",
     "pos": "noun",
     "senses": [
       {
@@ -411200,7 +411201,7 @@
       "adyghe": "лъаджэ",
       "kabardian": "лъаджэ"
     },
-    "notes": "Verified (freq: 7, 1.Ady-Ady_AP)",
+    "notes": "Verified (freq: 7, 1.Ady-Ady_AP) | KARAR-16 concept düzeltmesi (2026-12-08): LAME -> SHORT (Amaltus KR-40k teyitli, Batch 59-61 notları)",
     "ipa": "/'ɬɑ:dᶎɐ/",
     "examples": [
       "Ер зи ӀэщӀагъэр мэхъу лъаджэ. КӀ. А."
@@ -411233,7 +411234,7 @@
     "rootId": "R-LHE",
     "dialect": "COMMON",
     "concept": "LAME",
-    "conceptId": "LAME",
+    "conceptId": "SHORT",
     "pos": "adj",
     "senses": [
       {
@@ -412088,7 +412089,7 @@
       "adyghe": "чэсей",
       "kabardian": "чэсей"
     },
-    "notes": "Verified (freq: 7, 1.Ady-Ady_AP)",
+    "notes": "Verified (freq: 7, 1.Ady-Ady_AP) | KARAR-16 concept düzeltmesi (2026-12-08): CHERRY -> MADAPOLAM (Amaltus KR-40k teyitli, Batch 59-61 notları)",
     "ipa": "/tʂɐˈse:j/",
     "rootIds": [
       "R-CHESYEY",
@@ -412118,7 +412119,7 @@
     "rootId": "R-CHESYEY",
     "dialect": "COMMON",
     "concept": "CHERRY",
-    "conceptId": "CHERRY",
+    "conceptId": "MADAPOLAM",
     "pos": "noun",
     "senses": [
       {
@@ -412155,7 +412156,7 @@
       "adyghe": "къэгъэубэлэцын",
       "kabardian": "къэгъэубэлэцын"
     },
-    "notes": "Verified (freq: 7, 1.Ady-Ady_AP)",
+    "notes": "Verified (freq: 7, 1.Ady-Ady_AP) | KARAR-16 concept düzeltmesi (2026-12-08): SPARE -> TOUSLE (Amaltus KR-40k teyitli, Batch 59-61 notları)",
     "ipa": "/qʹɐʁɐwǝbɐɮɐ'tsǝn/",
     "isLemma": true,
     "translations": {
@@ -412183,7 +412184,7 @@
     "partOfSpeech": "verb",
     "dialect": "COMMON",
     "concept": "SPARE",
-    "conceptId": "SPARE",
+    "conceptId": "TOUSLE",
     "pos": "verb",
     "examples": [
       "Зыщытхъур къэгъани, яубыр къашэ",
@@ -412709,7 +412710,7 @@
       "adyghe": "къышымынао",
       "kabardian": "къыщымынэу"
     },
-    "notes": "Verified (freq: 7, 1.Ady-Ady_AP)",
+    "notes": "Verified (freq: 7, 1.Ady-Ady_AP) | KARAR-16 concept düzeltmesi (2026-12-08): NOT -> NOT_ONLY (Amaltus KR-40k teyitli, Batch 59-61 notları)",
     "examples": [
       "Анэм сыт щыгъуи быныр сабийуэ къыщохъу",
       "ГущӀыхьэ сщыхъуу зызумысыжын хуейщ иджыри къэс си лъэпкъэгъухэм тхыгъэ ямыӀэм къыщымынэу, абыхэм щӀэныгъэ лъэпкъ зэрамыӀэмкӀэ."
@@ -412744,7 +412745,7 @@
     "frequency": 7,
     "rootId": "R-N",
     "concept": "NOT",
-    "conceptId": "NOT",
+    "conceptId": "NOT_ONLY",
     "pos": "adv",
     "senses": [
       {
@@ -413491,7 +413492,7 @@
       "adyghe": "гъэделэн",
       "kabardian": "гъэделэн"
     },
-    "notes": "Verified (freq: 7, 0.Ady-Ady_AIG)",
+    "notes": "Verified (freq: 7, 0.Ady-Ady_AIG) | KARAR-16 concept düzeltmesi (2026-12-08): YEAR -> DECEIVE (Amaltus KR-40k teyitli, Batch 59-61 notları)",
     "ipa": "/ʁɐde:'ɮɐn/",
     "isLemma": true,
     "translations": {
@@ -413517,7 +413518,7 @@
     "rootForm": "дел",
     "dialect": "COMMON",
     "concept": "YEAR",
-    "conceptId": "YEAR",
+    "conceptId": "DECEIVE",
     "examples": [
       "Ащ кӀэлэжъыр ыгъэделэн шӀошӀыгъ, ау зи къикӀыгъэп."
     ],
@@ -414518,7 +414519,7 @@
       "adyghe": "зэрызэ",
       "kabardian": "зэрызэ"
     },
-    "notes": "Verified (freq: 7, 0.Ady-Ady_AIG)",
+    "notes": "Verified (freq: 7, 0.Ady-Ady_AIG) | KARAR-16 concept düzeltmesi (2026-12-08): ONE -> ONE_EACH (Amaltus KR-40k teyitli, Batch 59-61 notları)",
     "examples": [
       "ЛIы зэрымыс унэр сэбауэщ",
       "Къуажэ дэз Iыхьлы нэхърэ, жылэ и зэрыз благъэ",
@@ -414550,7 +414551,7 @@
     "rootId": "R-Z",
     "dialect": "COMMON",
     "concept": "ONE",
-    "conceptId": "ONE",
+    "conceptId": "ONE_EACH",
     "pos": "adv",
     "senses": [
       {
@@ -415226,7 +415227,7 @@
       "adyghe": "тхъугъэ",
       "kabardian": "тхъугъэ"
     },
-    "notes": "Verified (freq: 7, 0.Ady-Ady_AIG)",
+    "notes": "Verified (freq: 7, 0.Ady-Ady_AIG) | KARAR-16 concept düzeltmesi (2026-12-08): BLUE -> GRAYING (Amaltus KR-40k teyitli, Batch 59-61 notları)",
     "ipa": "/ˈtχʷǝʁɐ/",
     "examples": [
       "Лэгъупэжь ХьэкӀашэ и жьакӀэр апхуэдизкӀэ тхъугъэм зэщӀищтати, сытхъу пищӀам ещхьт."
@@ -415256,7 +415257,7 @@
     "rootId": "R-TKHU",
     "dialect": "COMMON",
     "concept": "BLUE",
-    "conceptId": "BLUE",
+    "conceptId": "GRAYING",
     "pos": "noun",
     "senses": [
       {
@@ -415357,7 +415358,7 @@
       "adyghe": "гъэжъопхъын",
       "kabardian": "гъэвэпхъын"
     },
-    "notes": "Verified (freq: 7, 1.Ady-Ady_AP)",
+    "notes": "Verified (freq: 7, 1.Ady-Ady_AP) | KARAR-16 concept düzeltmesi (2026-12-08): WATER -> SCALD (Amaltus KR-40k teyitli, Batch 59-61 notları)",
     "ipa": "/ʁɐvɐ'pχǝn/",
     "isLemma": true,
     "translations": {
@@ -415387,7 +415388,7 @@
     "rootForm": "в",
     "dialect": "COMMON",
     "concept": "WATER",
-    "conceptId": "WATER",
+    "conceptId": "SCALD",
     "pos": "verb",
     "senses": [
       {
@@ -415422,7 +415423,7 @@
       "adyghe": "шыдыгъу",
       "kabardian": "шыдыгъу"
     },
-    "notes": "Verified (freq: 7, 1.Ady-Ady_AP) | conceptId=CRADLE semantik cokme nedeniyle temizlendi (228 kayit, 0 dogru).",
+    "notes": "Verified (freq: 7, 1.Ady-Ady_AP) | conceptId=CRADLE semantik cokme nedeniyle temizlendi (228 kayit, 0 dogru). | KARAR-16 concept düzeltmesi (2026-12-08): HORSE -> HORSE_THIEF (Amaltus KR-40k teyitli, Batch 59-61 notları)",
     "ipa": "/ʂǝ'dǝʁʷ/",
     "rootIds": [
       "R-SHY",
@@ -415453,7 +415454,7 @@
     "rootId": "R-SHY",
     "dialect": "COMMON",
     "concept": "HORSE",
-    "conceptId": "HORSE",
+    "conceptId": "HORSE_THIEF",
     "pos": "noun",
     "senses": [
       {
@@ -415678,7 +415679,7 @@
       "adyghe": "шэпхъ",
       "kabardian": "шэпхъ"
     },
-    "notes": "Verified (freq: 7, 1.Ady-Ady_AP) | Kaynak: sukunov-1998 | Kavram 'UNKNOWN' geçersiz (sayı/gün/ay/belirsiz) olduğu için boşaltıldı.",
+    "notes": "Verified (freq: 7, 1.Ady-Ady_AP) | Kaynak: sukunov-1998 | Kavram 'UNKNOWN' geçersiz (sayı/gün/ay/belirsiz) olduğu için boşaltıldı. | KARAR-16 concept düzeltmesi (2026-12-08): FOR -> PELLET (Amaltus KR-40k teyitli, Batch 59-61 notları)",
     "ipa": "/ʂɐpχ/",
     "rootIds": [
       "R-SHE2",
@@ -415713,7 +415714,7 @@
     "rootId": "R-SHE2",
     "dialect": "COMMON",
     "concept": "FOR",
-    "conceptId": "FOR",
+    "conceptId": "PELLET",
     "pos": "noun",
     "senses": [
       {
@@ -415747,7 +415748,7 @@
       "adyghe": "гъэпшэрын",
       "kabardian": "гъэпшэрын"
     },
-    "notes": "Verified (freq: 7, 1.Ady-Ady_AP)",
+    "notes": "Verified (freq: 7, 1.Ady-Ady_AP) | KARAR-16 concept düzeltmesi (2026-12-08): CLOUD -> FERTILIZE (Amaltus KR-40k teyitli, Batch 59-61 notları)",
     "ipa": "/ʁɐpʂɐ'rǝn/",
     "rootIds": [
       "R-PSHA2"
@@ -415776,7 +415777,7 @@
     "partOfSpeech": "verb",
     "dialect": "COMMON",
     "concept": "CLOUD",
-    "conceptId": "CLOUD",
+    "conceptId": "FERTILIZE",
     "pos": "verb",
     "senses": [
       {
@@ -415876,7 +415877,7 @@
       "adyghe": "лезгин",
       "kabardian": "лезгин"
     },
-    "notes": "Verified (freq: 7, 1.Ady-Ady_AP) | conceptId=THOUSAND miras oldugu icin temizlendi (WF=WF-IN).",
+    "notes": "Verified (freq: 7, 1.Ady-Ady_AP) | conceptId=THOUSAND miras oldugu icin temizlendi (WF=WF-IN). | KARAR-16 concept düzeltmesi (2026-12-08): MAN -> LEZGIN (Amaltus KR-40k teyitli, Batch 59-61 notları)",
     "ipa": "/lʲɪzˈɡʲin/",
     "isLemma": true,
     "translations": {
@@ -415903,7 +415904,7 @@
     "partOfSpeech": "noun",
     "dialect": "COMMON",
     "concept": "MAN",
-    "conceptId": "MAN",
+    "conceptId": "LEZGIN",
     "examples": [
       "Еплъ лезгиных."
     ],
@@ -1238972,7 +1238973,8 @@
     ],
     "wordFamilyId": "WF-PKHW",
     "dialectVariants": {
-      "kabardian": "шхыӀэнтепхъуэ"
+      "kabardian": "шхыӀэнтепхъуэ",
+      "adyghe": "пӀэтехъу"
     },
     "concept": "SPREAD",
     "conceptId": "SPREAD",
@@ -1534256,7 +1534258,8 @@
     "dialect": "KBD",
     "partOfSpeech": "noun",
     "dialectVariants": {
-      "kabardian": "зэдос"
+      "kabardian": "зэдос",
+      "adyghe": "зэныбджэгъу"
     },
     "concept": "FRIENDS",
     "conceptId": "FRIENDS",
@@ -1567570,7 +1567573,8 @@
     "partOfSpeech": "interj",
     "wordFamilyId": "WF-AGH",
     "dialectVariants": {
-      "kabardian": "агъ"
+      "kabardian": "агъ",
+      "adyghe": "ых"
     },
     "concept": "OH",
     "conceptId": "OH",
@@ -2196413,7 +2196417,8 @@
     "partOfSpeech": "adj",
     "dialect": "KBD",
     "dialectVariants": {
-      "kabardian": "бгъузабзэ"
+      "kabardian": "бгъузабзэ",
+      "adyghe": "зэжъубз"
     },
     "meaning": "çok dar, daracık, incecik",
     "literalMeaning": "бгъузэ (dar) + -абзэ (pekiştirme)",
@@ -2196589,7 +2196594,8 @@
     "ipa": "/bzaːdʒɐnaːdʒɐn/",
     "literalMeaning": "sinister",
     "dialectVariants": {
-      "kabardian": "бзаджэнаджэн"
+      "kabardian": "бзаджэнаджэн",
+      "adyghe": "мыгъо"
     },
     "notes": "KBD-47 curate, kaynak: 15.Kbd-En-Jonty.json;20.Kbd-Ru-Jonty.json, POS dogrulanacak",
     "corpusFrequencyAdy": 0,
@@ -2196709,7 +2196715,8 @@
     "ipa": "/bɐʃləqʼ/",
     "literalMeaning": "hood",
     "dialectVariants": {
-      "kabardian": "бэшлыкъ"
+      "kabardian": "бэшлыкъ",
+      "adyghe": "шъхьарыхъон"
     },
     "notes": "KBD-47 curate, kaynak: 15.Kbd-En-Jonty.json;20.Kbd-Ru-Jonty.json, POS dogrulanacak | Paket 6C: WF-BESHLYK ödünç kelime ailesi.",
     "corpusFrequencyAdy": 0,
@@ -2196767,7 +2196774,8 @@
     "ipa": "/ʁʷəməɕɐ/",
     "literalMeaning": "solid",
     "dialectVariants": {
-      "kabardian": "гъумыщэ"
+      "kabardian": "гъумыщэ",
+      "adyghe": "пытэ"
     },
     "notes": "KBD-47 curate, kaynak: 15.Kbd-En-Jonty.json;20.Kbd-Ru-Jonty.json, POS dogrulanacak",
     "corpusFrequencyAdy": 0,
@@ -2196827,7 +2196835,8 @@
     "ipa": "/ʁɐzɐɕʼɐnəʁɐ/",
     "literalMeaning": "تنفيذ",
     "dialectVariants": {
-      "kabardian": "гъэзэщӀэныгъэ"
+      "kabardian": "гъэзэщӀэныгъэ",
+      "adyghe": "гъэцэкӀэн"
     },
     "notes": "KBD-47 curate, kaynak: 13.Kbd-Ar-Jonty.json;14.Kbd-En-2-Jonty.json;15.Kbd-En-Jonty.json;19.Kbd-Ru-2-Jonty.json;20.Kbd-Ru-Jonty.json;21.Kbd-Tu-Jonty.json, POS dogrulanacak",
     "corpusFrequencyAdy": 0,
@@ -2196884,7 +2196893,8 @@
     "ipa": "/ʁɐinənəʁɐ/",
     "literalMeaning": "increase",
     "dialectVariants": {
-      "kabardian": "гъэиныныгъэ"
+      "kabardian": "гъэиныныгъэ",
+      "adyghe": "хэхъоныгъ"
     },
     "notes": "KBD-47 curate, kaynak: 15.Kbd-En-Jonty.json;20.Kbd-Ru-Jonty.json, POS dogrulanacak",
     "corpusFrequencyAdy": 0,
@@ -2197000,7 +2197010,8 @@
     "ipa": "/ʁɐɕʼɐʁʷɐnəɕɐ/",
     "literalMeaning": "بشكل مدهش",
     "dialectVariants": {
-      "kabardian": "гъэщӀэгъуэныщэ"
+      "kabardian": "гъэщӀэгъуэныщэ",
+      "adyghe": "гъэшӀэгъоныщэ"
     },
     "notes": "KBD-47 curate, kaynak: 13.Kbd-Ar-Jonty.json;14.Kbd-En-2-Jonty.json;15.Kbd-En-Jonty.json;17.Kbd-En_Amjad.json;19.Kbd-Ru-2-Jonty.json;20.Kbd-Ru-Jonty.json;21.Kbd-Tu-Jonty.json, POS dogrulanacak",
     "corpusFrequencyAdy": 0,
@@ -2197061,7 +2197072,8 @@
     "ipa": "/ʁɐɕʼɐrɐɕʼɐʒən/",
     "literalMeaning": "renewable",
     "dialectVariants": {
-      "kabardian": "гъэщӀэрэщӀэжын"
+      "kabardian": "гъэщӀэрэщӀэжын",
+      "adyghe": "гъэкӀэжьын"
     },
     "notes": "KBD-47 curate, kaynak: 15.Kbd-En-Jonty.json;20.Kbd-Ru-Jonty.json, POS dogrulanacak",
     "corpusFrequencyAdy": 0,
@@ -2197117,7 +2197129,8 @@
     "ipa": "/dʒɐndʒej/",
     "literalMeaning": "chick",
     "dialectVariants": {
-      "kabardian": "джэнджей"
+      "kabardian": "джэнджей",
+      "adyghe": "чэтжъый"
     },
     "notes": "KBD-47 curate, kaynak: 15.Kbd-En-Jonty.json;20.Kbd-Ru-Jonty.json, POS dogrulanacak",
     "corpusFrequencyAdy": 0,
@@ -2197177,7 +2197190,8 @@
     "ipa": "/dɐkʼaː/",
     "literalMeaning": "later",
     "dialectVariants": {
-      "kabardian": "дэкӀа"
+      "kabardian": "дэкӀа",
+      "adyghe": "нэуж"
     },
     "notes": "KBD-47 curate, kaynak: 15.Kbd-En-Jonty.json;20.Kbd-Ru-Jonty.json, POS dogrulanacak",
     "corpusFrequencyAdy": 0,
@@ -2197237,7 +2197251,8 @@
     "ipa": "/dɐtxɐni/",
     "literalMeaning": "whichever",
     "dialectVariants": {
-      "kabardian": "дэтхэни"
+      "kabardian": "дэтхэни",
+      "adyghe": "хэти"
     },
     "notes": "KBD-47 curate, kaynak: 15.Kbd-En-Jonty.json;20.Kbd-Ru-Jonty.json, POS dogrulanacak",
     "corpusFrequencyAdy": 0,
@@ -2197357,7 +2197372,8 @@
     "ipa": "/jeʁɐħəʒən/",
     "literalMeaning": "divert",
     "dialectVariants": {
-      "kabardian": "егъэхьыжын"
+      "kabardian": "егъэхьыжын",
+      "adyghe": "унэтӀын"
     },
     "notes": "KBD-47 curate, kaynak: 15.Kbd-En-Jonty.json;20.Kbd-Ru-Jonty.json, POS dogrulanacak",
     "corpusFrequencyAdy": 0,
@@ -2197418,7 +2197434,8 @@
     "ipa": "/jeʒɐxənəʁɐ/",
     "literalMeaning": "current",
     "dialectVariants": {
-      "kabardian": "ежэхыныгъэ"
+      "kabardian": "ежэхыныгъэ",
+      "adyghe": "чъэныгъ"
     },
     "notes": "KBD-47 curate, kaynak: 15.Kbd-En-Jonty.json;20.Kbd-Ru-Jonty.json, POS dogrulanacak",
     "corpusFrequencyAdy": 0,
@@ -2197474,7 +2197491,8 @@
     "ipa": "/jezəʁɐkʷʼɐkʼ/",
     "literalMeaning": "entertainer",
     "dialectVariants": {
-      "kabardian": "езыгъэкӀуэкӀ"
+      "kabardian": "езыгъэкӀуэкӀ",
+      "adyghe": "диктор"
     },
     "notes": "KBD-47 curate, kaynak: 15.Kbd-En-Jonty.json;20.Kbd-Ru-Jonty.json, POS dogrulanacak",
     "corpusFrequencyAdy": 0,
@@ -2197534,7 +2197552,8 @@
     "ipa": "/jekʷʼɐkʼ/",
     "literalMeaning": "حالي",
     "dialectVariants": {
-      "kabardian": "екӀуэкӀ"
+      "kabardian": "екӀуэкӀ",
+      "adyghe": "зигъу"
     },
     "notes": "KBD-47 curate, kaynak: 13.Kbd-Ar-Jonty.json;14.Kbd-En-2-Jonty.json;15.Kbd-En-Jonty.json;16.Kbd-En-Ziwar.json;19.Kbd-Ru-2-Jonty.json;20.Kbd-Ru-Jonty.json;21.Kbd-Tu-Jonty.json, POS dogrulanacak",
     "corpusFrequencyAdy": 0,
@@ -2197595,7 +2197614,8 @@
     "ipa": "/jeɬrɐ/",
     "literalMeaning": "see",
     "dialectVariants": {
-      "kabardian": "елърэ"
+      "kabardian": "елърэ",
+      "adyghe": "модэ"
     },
     "notes": "KBD-47 curate, kaynak: 14.Kbd-En-2-Jonty.json;15.Kbd-En-Jonty.json;16.Kbd-En-Ziwar.json;19.Kbd-Ru-2-Jonty.json;20.Kbd-Ru-Jonty.json, POS dogrulanacak | Paket 5: Kökü (R-YELH) için açılan WF-YELH ailesine bağlandı.",
     "corpusFrequencyAdy": 0,
@@ -2197655,7 +2197675,8 @@
     "ipa": "/jeħɐɬʼaː/",
     "literalMeaning": "relative",
     "dialectVariants": {
-      "kabardian": "ехьэлӀа"
+      "kabardian": "ехьэлӀа",
+      "adyghe": "ехьылӀагъ"
     },
     "notes": "KBD-47 curate, kaynak: 14.Kbd-En-2-Jonty.json;15.Kbd-En-Jonty.json;16.Kbd-En-Ziwar.json;19.Kbd-Ru-2-Jonty.json;20.Kbd-Ru-Jonty.json, POS dogrulanacak",
     "corpusFrequencyAdy": 0,
@@ -2197715,7 +2197736,8 @@
     "ipa": "/ʒəʑɐqʼəm/",
     "literalMeaning": "near",
     "dialectVariants": {
-      "kabardian": "жыжьэкъым"
+      "kabardian": "жыжьэкъым",
+      "adyghe": "гъунэгъу"
     },
     "notes": "KBD-47 curate, kaynak: 14.Kbd-En-2-Jonty.json;19.Kbd-Ru-2-Jonty.json, POS dogrulanacak",
     "corpusFrequencyAdy": 0,
@@ -2197775,7 +2197797,8 @@
     "ipa": "/ʒɐnaːʁ/",
     "literalMeaning": "acuity",
     "dialectVariants": {
-      "kabardian": "жэнагъ"
+      "kabardian": "жэнагъ",
+      "adyghe": "чаныгъэ"
     },
     "notes": "KBD-47 curate, kaynak: 15.Kbd-En-Jonty.json;20.Kbd-Ru-Jonty.json, POS dogrulanacak",
     "corpusFrequencyAdy": 0,
@@ -2197835,7 +2197858,8 @@
     "ipa": "/ʒɐpwɐʁʷɐm/",
     "literalMeaning": "october",
     "dialectVariants": {
-      "kabardian": "жэпуэгъуэм"
+      "kabardian": "жэпуэгъуэм",
+      "adyghe": "чъэпыогъу"
     },
     "notes": "KBD-47 curate, kaynak: 15.Kbd-En-Jonty.json;20.Kbd-Ru-Jonty.json, POS dogrulanacak",
     "corpusFrequencyAdy": 0,
@@ -2197895,7 +2197919,8 @@
     "ipa": "/ʒɐɕu/",
     "literalMeaning": "at night",
     "dialectVariants": {
-      "kabardian": "жэщу"
+      "kabardian": "жэщу",
+      "adyghe": "чэщым"
     },
     "notes": "KBD-47 curate, kaynak: 15.Kbd-En-Jonty.json;20.Kbd-Ru-Jonty.json, POS dogrulanacak",
     "corpusFrequencyAdy": 0,
@@ -2198075,7 +2198100,8 @@
     "ipa": "/zəʁɐlɐlɐn/",
     "literalMeaning": "relaxation",
     "dialectVariants": {
-      "kabardian": "зыгъэлэлэн"
+      "kabardian": "зыгъэлэлэн",
+      "adyghe": "лэнлэн"
     },
     "notes": "KBD-47 curate, kaynak: 15.Kbd-En-Jonty.json;20.Kbd-Ru-Jonty.json, POS dogrulanacak",
     "corpusFrequencyAdy": 0,
@@ -2198131,7 +2198157,8 @@
     "ipa": "/zəʁɐsɐbərən/",
     "literalMeaning": "calm",
     "dialectVariants": {
-      "kabardian": "зыгъэсэбырын"
+      "kabardian": "зыгъэсэбырын",
+      "adyghe": "самбырын"
     },
     "notes": "KBD-47 curate, kaynak: 15.Kbd-En-Jonty.json;20.Kbd-Ru-Jonty.json, POS dogrulanacak",
     "corpusFrequencyAdy": 0,
@@ -2198189,7 +2198216,8 @@
     "ipa": "/zəʁɐwɐn/",
     "literalMeaning": "pile",
     "dialectVariants": {
-      "kabardian": "зыгъэуэн"
+      "kabardian": "зыгъэуэн",
+      "adyghe": "зэтелъхьан"
     },
     "notes": "KBD-47 curate, kaynak: 15.Kbd-En-Jonty.json;20.Kbd-Ru-Jonty.json, POS dogrulanacak",
     "corpusFrequencyAdy": 0,
@@ -2198365,7 +2198393,8 @@
     "ipa": "/zəqʼɐɕʼɐwdən/",
     "literalMeaning": "break away",
     "dialectVariants": {
-      "kabardian": "зыкъэщӀэудын"
+      "kabardian": "зыкъэщӀэудын",
+      "adyghe": "ӀэкӀэкӀын"
     },
     "notes": "KBD-47 curate, kaynak: 15.Kbd-En-Jonty.json;20.Kbd-Ru-Jonty.json, POS dogrulanacak",
     "corpusFrequencyAdy": 0,
@@ -2198425,7 +2198454,8 @@
     "ipa": "/zəpəʃən/",
     "literalMeaning": "stretch",
     "dialectVariants": {
-      "kabardian": "зыпышын"
+      "kabardian": "зыпышын",
+      "adyghe": "зыушхун"
     },
     "notes": "KBD-47 curate, kaynak: 15.Kbd-En-Jonty.json;20.Kbd-Ru-Jonty.json, POS dogrulanacak",
     "corpusFrequencyAdy": 0,
@@ -2198481,7 +2198511,8 @@
     "ipa": "/zəpʼɐzɐrətaːʁ/",
     "literalMeaning": "استقرار",
     "dialectVariants": {
-      "kabardian": "зыпӀэзэрытагъ"
+      "kabardian": "зыпӀэзэрытагъ",
+      "adyghe": "зэпӀэзэрытыныгъэ"
     },
     "notes": "KBD-47 curate, kaynak: 13.Kbd-Ar-Jonty.json;15.Kbd-En-Jonty.json;20.Kbd-Ru-Jonty.json;21.Kbd-Tu-Jonty.json, POS dogrulanacak",
     "corpusFrequencyAdy": 0,
@@ -2198602,7 +2198633,8 @@
     "ipa": "/zəxɐtχʷaː/",
     "literalMeaning": "messy",
     "dialectVariants": {
-      "kabardian": "зыхэтхъуа"
+      "kabardian": "зыхэтхъуа",
+      "adyghe": "зэхэтхъуагъ"
     },
     "notes": "KBD-47 curate, kaynak: 15.Kbd-En-Jonty.json;20.Kbd-Ru-Jonty.json, POS dogrulanacak",
     "corpusFrequencyAdy": 0,
@@ -2198662,7 +2198694,8 @@
     "ipa": "/zəxɐʃən/",
     "literalMeaning": "stretch",
     "dialectVariants": {
-      "kabardian": "зыхэшын"
+      "kabardian": "зыхэшын",
+      "adyghe": "зыукъудыин"
     },
     "notes": "KBD-47 curate, kaynak: 15.Kbd-En-Jonty.json;20.Kbd-Ru-Jonty.json, POS dogrulanacak",
     "corpusFrequencyAdy": 0,
@@ -2198779,7 +2198812,8 @@
     "ipa": "/zəɕəməgʷəʁaː/",
     "literalMeaning": "casually",
     "dialectVariants": {
-      "kabardian": "зыщымыгугъа"
+      "kabardian": "зыщымыгугъа",
+      "adyghe": "емыгугъоу"
     },
     "notes": "KBD-47 curate, kaynak: 15.Kbd-En-Jonty.json;20.Kbd-Ru-Jonty.json, POS dogrulanacak",
     "corpusFrequencyAdy": 0,
@@ -2198839,7 +2198873,8 @@
     "ipa": "/zəɕʼɐrəʁɐħɐn/",
     "literalMeaning": "achieve",
     "dialectVariants": {
-      "kabardian": "зыщӀэрыгъэхьэн"
+      "kabardian": "зыщӀэрыгъэхьэн",
+      "adyghe": "зыӀэкӀэгъэхьан"
     },
     "notes": "KBD-47 curate, kaynak: 15.Kbd-En-Jonty.json;20.Kbd-Ru-Jonty.json, POS dogrulanacak",
     "corpusFrequencyAdy": 0,
@@ -2198899,7 +2198934,8 @@
     "ipa": "/zɐblɐməkʼ/",
     "literalMeaning": "intransitive",
     "dialectVariants": {
-      "kabardian": "зэблэмыкӀ"
+      "kabardian": "зэблэмыкӀ",
+      "adyghe": "лъымыӀэс"
     },
     "notes": "KBD-47 curate, kaynak: 15.Kbd-En-Jonty.json;20.Kbd-Ru-Jonty.json, POS dogrulanacak",
     "corpusFrequencyAdy": 0,
@@ -2198959,7 +2198995,8 @@
     "ipa": "/zɐʁɐzɐn/",
     "literalMeaning": "turn away",
     "dialectVariants": {
-      "kabardian": "зэгъэзэн"
+      "kabardian": "зэгъэзэн",
+      "adyghe": "зыгъэзэн"
     },
     "notes": "KBD-47 curate, kaynak: 15.Kbd-En-Jonty.json;20.Kbd-Ru-Jonty.json, POS dogrulanacak",
     "corpusFrequencyAdy": 0,
@@ -2199079,7 +2199116,8 @@
     "ipa": "/zɐdɐlaːʑɐ/",
     "literalMeaning": "interactive",
     "dialectVariants": {
-      "kabardian": "зэдэлажьэ"
+      "kabardian": "зэдэлажьэ",
+      "adyghe": "зэдэлэжьэн"
     },
     "notes": "KBD-47 curate, kaynak: 15.Kbd-En-Jonty.json;20.Kbd-Ru-Jonty.json, POS dogrulanacak",
     "corpusFrequencyAdy": 0,
@@ -2199140,7 +2199178,8 @@
     "ipa": "/zɐɬəʔʷəxənəʁɐ/",
     "literalMeaning": "tidying",
     "dialectVariants": {
-      "kabardian": "зэлъыӀухыныгъэ"
+      "kabardian": "зэлъыӀухыныгъэ",
+      "adyghe": "къэбзэныгъэ"
     },
     "notes": "KBD-47 curate, kaynak: 15.Kbd-En-Jonty.json;20.Kbd-Ru-Jonty.json, POS dogrulanacak",
     "corpusFrequencyAdy": 0,
@@ -2199196,7 +2199235,8 @@
     "ipa": "/zɐpəɕʼəkʼəpʼɐ/",
     "literalMeaning": "fracture",
     "dialectVariants": {
-      "kabardian": "зэпыщӀыкӀыпӀэ"
+      "kabardian": "зэпыщӀыкӀыпӀэ",
+      "adyghe": "зэпыкӀыпӀэ"
     },
     "notes": "KBD-47 curate, kaynak: 15.Kbd-En-Jonty.json;20.Kbd-Ru-Jonty.json, POS dogrulanacak",
     "corpusFrequencyAdy": 0,
@@ -2199256,7 +2199296,8 @@
     "ipa": "/zɐtʃiifʼaːʁ/",
     "literalMeaning": "إبداع",
     "dialectVariants": {
-      "kabardian": "зэчиифӀагъ"
+      "kabardian": "зэчиифӀагъ",
+      "adyghe": "ӀапэӀасэныгъ"
     },
     "notes": "KBD-50-100 curate, kaynak: 13.Kbd-Ar-Jonty.json;14.Kbd-En-2-Jonty.json;15.Kbd-En-Jonty.json;19.Kbd-Ru-2-Jonty.json;20.Kbd-Ru-Jonty.json;21.Kbd-Tu-Jonty.json, POS dogrulanacak",
     "corpusFrequencyAdy": 0,
@@ -2199317,7 +2199358,8 @@
     "ipa": "/zɐɕħaːʁ/",
     "literalMeaning": "similarity",
     "dialectVariants": {
-      "kabardian": "зэщхьагъ"
+      "kabardian": "зэщхьагъ",
+      "adyghe": "зэхьащырыгъ"
     },
     "notes": "KBD-50-100 curate, kaynak: 14.Kbd-En-2-Jonty.json;19.Kbd-Ru-2-Jonty.json, POS dogrulanacak",
     "corpusFrequencyAdy": 0,
@@ -2199373,7 +2199415,8 @@
     "ipa": "/zɐɕʼɐzəʃɐ/",
     "literalMeaning": "possessive",
     "dialectVariants": {
-      "kabardian": "зэщӀэзышэ"
+      "kabardian": "зэщӀэзышэ",
+      "adyghe": "шъугъонэт"
     },
     "notes": "KBD-50-100 curate, kaynak: 15.Kbd-En-Jonty.json;20.Kbd-Ru-Jonty.json, POS dogrulanacak",
     "corpusFrequencyAdy": 0,
@@ -2199489,7 +2199532,8 @@
     "ipa": "/iʁɐkʷʼɐdən/",
     "literalMeaning": "spend",
     "dialectVariants": {
-      "kabardian": "игъэкӀуэдын"
+      "kabardian": "игъэкӀуэдын",
+      "adyghe": "гъэкӀодын"
     },
     "notes": "KBD-50-100 curate, kaynak: 14.Kbd-En-2-Jonty.json;15.Kbd-En-Jonty.json;16.Kbd-En-Ziwar.json;19.Kbd-Ru-2-Jonty.json;20.Kbd-Ru-Jonty.json, POS dogrulanacak",
     "corpusFrequencyAdy": 0,
@@ -2199609,7 +2199653,8 @@
     "ipa": "/ipɕχɐn/",
     "literalMeaning": "climb",
     "dialectVariants": {
-      "kabardian": "ипщхъэн"
+      "kabardian": "ипщхъэн",
+      "adyghe": "дэкӀоен"
     },
     "notes": "KBD-50-100 curate, kaynak: 15.Kbd-En-Jonty.json;20.Kbd-Ru-Jonty.json, POS dogrulanacak",
     "corpusFrequencyAdy": 0,
@@ -2199721,7 +2199766,8 @@
     "ipa": "/iriinən/",
     "literalMeaning": "pride",
     "dialectVariants": {
-      "kabardian": "ириинын"
+      "kabardian": "ириинын",
+      "adyghe": "рыгушхон"
     },
     "notes": "KBD-50-100 curate, kaynak: 15.Kbd-En-Jonty.json;20.Kbd-Ru-Jonty.json, POS dogrulanacak",
     "corpusFrequencyAdy": 0,
@@ -2199841,7 +2199887,8 @@
     "ipa": "/iɕʼɐw/",
     "literalMeaning": "عمداً",
     "dialectVariants": {
-      "kabardian": "ищӀэу"
+      "kabardian": "ищӀэу",
+      "adyghe": "ышӀэзэ"
     },
     "notes": "KBD-50-100 curate, kaynak: 13.Kbd-Ar-Jonty.json;14.Kbd-En-2-Jonty.json;15.Kbd-En-Jonty.json;19.Kbd-Ru-2-Jonty.json;20.Kbd-Ru-Jonty.json;21.Kbd-Tu-Jonty.json, POS dogrulanacak",
     "corpusFrequencyAdy": 0,
@@ -2199962,7 +2200009,8 @@
     "ipa": "/qʼeʑɐnəʁɐ/",
     "literalMeaning": "beginning",
     "dialectVariants": {
-      "kabardian": "къежьэныгъэ"
+      "kabardian": "къежьэныгъэ",
+      "adyghe": "егъэжьапӀэ"
     },
     "notes": "KBD-50-100 curate, kaynak: 15.Kbd-En-Jonty.json;20.Kbd-Ru-Jonty.json, POS dogrulanacak",
     "corpusFrequencyAdy": 0,
@@ -2200018,7 +2200066,8 @@
     "ipa": "/qʼeʃɐkʼaː/",
     "literalMeaning": "winding",
     "dialectVariants": {
-      "kabardian": "къешэкӀа"
+      "kabardian": "къешэкӀа",
+      "adyghe": "зэхэкӀухьагъ"
     },
     "notes": "KBD-50-100 curate, kaynak: 15.Kbd-En-Jonty.json;20.Kbd-Ru-Jonty.json, POS dogrulanacak",
     "corpusFrequencyAdy": 0,
@@ -2200078,7 +2200127,8 @@
     "ipa": "/qʼiʁʷɐtən/",
     "literalMeaning": "sense",
     "dialectVariants": {
-      "kabardian": "къигъуэтын"
+      "kabardian": "къигъуэтын",
+      "adyghe": "зэхэшӀэн"
     },
     "notes": "KBD-50-100 curate, kaynak: 15.Kbd-En-Jonty.json;20.Kbd-Ru-Jonty.json, POS dogrulanacak",
     "corpusFrequencyAdy": 0,
@@ -2200138,7 +2200188,8 @@
     "ipa": "/qʼikʼəkʼəpʼɐ/",
     "literalMeaning": "foetus",
     "dialectVariants": {
-      "kabardian": "къикӀыкӀыпӀэ"
+      "kabardian": "къикӀыкӀыпӀэ",
+      "adyghe": "чылапхъ"
     },
     "notes": "KBD-50-100 curate, kaynak: 15.Kbd-En-Jonty.json;20.Kbd-Ru-Jonty.json, POS dogrulanacak",
     "corpusFrequencyAdy": 0,
@@ -2200198,7 +2200249,8 @@
     "ipa": "/qʼilɐʑən/",
     "literalMeaning": "develop",
     "dialectVariants": {
-      "kabardian": "къилэжьын"
+      "kabardian": "къилэжьын",
+      "adyghe": "къэлэжьын"
     },
     "notes": "KBD-50-100 curate, kaynak: 15.Kbd-En-Jonty.json;20.Kbd-Ru-Jonty.json, POS dogrulanacak",
     "corpusFrequencyAdy": 0,
@@ -2200258,7 +2200310,8 @@
     "ipa": "/qʼrikʷʼaːr/",
     "literalMeaning": "ناتج",
     "dialectVariants": {
-      "kabardian": "кърикӀуар"
+      "kabardian": "кърикӀуар",
+      "adyghe": "къыкӀэкӀуагъэр"
     },
     "notes": "KBD-50-100 curate, kaynak: 13.Kbd-Ar-Jonty.json;14.Kbd-En-2-Jonty.json;15.Kbd-En-Jonty.json;16.Kbd-En-Ziwar.json;19.Kbd-Ru-2-Jonty.json;20.Kbd-Ru-Jonty.json;21.Kbd-Tu-Jonty.json, POS dogrulanacak",
     "corpusFrequencyAdy": 0,
@@ -2200439,7 +2200492,8 @@
     "ipa": "/qʼəʒəʔɐnəʁɐ/",
     "literalMeaning": "exposition",
     "dialectVariants": {
-      "kabardian": "къыжыӀэныгъэ"
+      "kabardian": "къыжыӀэныгъэ",
+      "adyghe": "ӀотакӀэ"
     },
     "notes": "KBD-50-100 curate, kaynak: 15.Kbd-En-Jonty.json;20.Kbd-Ru-Jonty.json, POS dogrulanacak",
     "corpusFrequencyAdy": 0,
@@ -2200495,7 +2200549,8 @@
     "ipa": "/qʼəzəxɐkʼaːr/",
     "literalMeaning": "consequence",
     "dialectVariants": {
-      "kabardian": "къызыхэкӀар"
+      "kabardian": "къызыхэкӀар",
+      "adyghe": "къыхэкӀыгъэр"
     },
     "notes": "KBD-50-100 curate, kaynak: 14.Kbd-En-2-Jonty.json;15.Kbd-En-Jonty.json;16.Kbd-En-Ziwar.json;19.Kbd-Ru-2-Jonty.json;20.Kbd-Ru-Jonty.json, POS dogrulanacak",
     "corpusFrequencyAdy": 0,
@@ -2200615,7 +2200670,8 @@
     "ipa": "/qʼəxʷɐɕtɐ/",
     "literalMeaning": "extremely",
     "dialectVariants": {
-      "kabardian": "къыхуэщтэ"
+      "kabardian": "къыхуэщтэ",
+      "adyghe": "егъэлыегъащэу"
     },
     "notes": "KBD-50-100 curate, kaynak: 15.Kbd-En-Jonty.json;20.Kbd-Ru-Jonty.json, POS dogrulanacak",
     "corpusFrequencyAdy": 0,
@@ -2200855,7 +2200911,8 @@
     "ipa": "/qʼəɕʼɐkʼənɕ/",
     "literalMeaning": "ظاهرياً",
     "dialectVariants": {
-      "kabardian": "къыщӀэкӀынщ"
+      "kabardian": "къыщӀэкӀынщ",
+      "adyghe": "енэгуягъо"
     },
     "notes": "KBD-50-100 curate, kaynak: 13.Kbd-Ar-Jonty.json;14.Kbd-En-2-Jonty.json;15.Kbd-En-Jonty.json;16.Kbd-En-Ziwar.json;19.Kbd-Ru-2-Jonty.json;20.Kbd-Ru-Jonty.json;21.Kbd-Tu-Jonty.json, POS dogrulanacak",
     "corpusFrequencyAdy": 0,
@@ -2200916,7 +2200973,8 @@
     "ipa": "/qʼəɕʼɐpχɐnkʼən/",
     "literalMeaning": "sweep out",
     "dialectVariants": {
-      "kabardian": "къыщӀэпхъэнкӀын"
+      "kabardian": "къыщӀэпхъэнкӀын",
+      "adyghe": "пхъэнкӀын"
     },
     "notes": "KBD-50-100 curate, kaynak: 15.Kbd-En-Jonty.json;20.Kbd-Ru-Jonty.json, POS dogrulanacak",
     "corpusFrequencyAdy": 0,
@@ -2200972,11 +2201030,12 @@
   },
   {
     "id": "L-KBDNEW-40950",
-    "form": "къэбышкгий",
+    "form": "къэбышкӀий",
     "ipa": "/qʼɐbəʃkɡij/",
     "literalMeaning": "zucchini",
     "dialectVariants": {
-      "kabardian": "къэбышкгий"
+      "kabardian": "къэбышкӀий",
+      "adyghe": "къэбыжъый"
     },
     "notes": "KBD-50-100 curate, kaynak: 15.Kbd-En-Jonty.json;20.Kbd-Ru-Jonty.json, POS dogrulanacak",
     "corpusFrequencyAdy": 0,
@@ -2201036,7 +2201095,8 @@
     "ipa": "/qʼɐʁɐjetaː/",
     "literalMeaning": "irritated",
     "dialectVariants": {
-      "kabardian": "къэгъэета"
+      "kabardian": "къэгъэета",
+      "adyghe": "губжыгъ"
     },
     "notes": "KBD-50-100 curate, kaynak: 15.Kbd-En-Jonty.json;20.Kbd-Ru-Jonty.json, POS dogrulanacak",
     "corpusFrequencyAdy": 0,
@@ -2201096,7 +2201156,8 @@
     "ipa": "/qʼɐzəʁɐzɐʒər/",
     "literalMeaning": "handing",
     "dialectVariants": {
-      "kabardian": "къэзыгъэзэжыр"
+      "kabardian": "къэзыгъэзэжыр",
+      "adyghe": "етыжьын"
     },
     "notes": "KBD-50-100 curate, kaynak: 15.Kbd-En-Jonty.json;20.Kbd-Ru-Jonty.json, POS dogrulanacak",
     "corpusFrequencyAdy": 0,
@@ -2201156,7 +2201217,8 @@
     "ipa": "/qʼɐkʷʼaː/",
     "literalMeaning": "visitor",
     "dialectVariants": {
-      "kabardian": "къэкӀуа"
+      "kabardian": "къэкӀуа",
+      "adyghe": "къакӀорэр"
     },
     "notes": "KBD-50-100 curate, kaynak: 14.Kbd-En-2-Jonty.json;15.Kbd-En-Jonty.json;16.Kbd-En-Ziwar.json;19.Kbd-Ru-2-Jonty.json;20.Kbd-Ru-Jonty.json, POS dogrulanacak",
     "corpusFrequencyAdy": 0,
@@ -2201216,7 +2201278,8 @@
     "ipa": "/qʼɐkʷʼɐnur/",
     "literalMeaning": "توقّعات",
     "dialectVariants": {
-      "kabardian": "къэкӀуэнур"
+      "kabardian": "къэкӀуэнур",
+      "adyghe": "къэкӀощт"
     },
     "notes": "KBD-50-100 curate, kaynak: 13.Kbd-Ar-Jonty.json;14.Kbd-En-2-Jonty.json;15.Kbd-En-Jonty.json;19.Kbd-Ru-2-Jonty.json;20.Kbd-Ru-Jonty.json;21.Kbd-Tu-Jonty.json, POS dogrulanacak",
     "corpusFrequencyAdy": 0,
@@ -2201277,7 +2201340,8 @@
     "ipa": "/kʷʼɐtsʼəraːʁɐkʼaː/",
     "literalMeaning": "adopted",
     "dialectVariants": {
-      "kabardian": "кӀуэцӀырагъэкӀа"
+      "kabardian": "кӀуэцӀырагъэкӀа",
+      "adyghe": "бын нэпӀос"
     },
     "notes": "KBD-50-100 curate, kaynak: 15.Kbd-En-Jonty.json;20.Kbd-Ru-Jonty.json, POS dogrulanacak",
     "corpusFrequencyAdy": 0,
@@ -2201337,7 +2201401,8 @@
     "ipa": "/kʼəfʼəps/",
     "literalMeaning": "pitch-black",
     "dialectVariants": {
-      "kabardian": "кӀыфӀыпс"
+      "kabardian": "кӀыфӀыпс",
+      "adyghe": "шӀункӀыбз"
     },
     "notes": "KBD-50-100 curate, kaynak: 14.Kbd-En-2-Jonty.json;15.Kbd-En-Jonty.json;16.Kbd-En-Ziwar.json;19.Kbd-Ru-2-Jonty.json;20.Kbd-Ru-Jonty.json, POS dogrulanacak",
     "corpusFrequencyAdy": 0,
@@ -2201457,7 +2201522,8 @@
     "ipa": "/ɬɐnəqʼʷitʼmi/",
     "literalMeaning": "ذهاب وعودة",
     "dialectVariants": {
-      "kabardian": "лъэныкъуитӀми"
+      "kabardian": "лъэныкъуитӀми",
+      "adyghe": "лъэныкъуитӀу"
     },
     "notes": "KBD-50-100 curate, kaynak: 13.Kbd-Ar-Jonty.json;14.Kbd-En-2-Jonty.json;15.Kbd-En-Jonty.json;16.Kbd-En-Ziwar.json;19.Kbd-Ru-2-Jonty.json;20.Kbd-Ru-Jonty.json;21.Kbd-Tu-Jonty.json, POS dogrulanacak",
     "corpusFrequencyAdy": 0,
@@ -2201698,7 +2201764,8 @@
     "ipa": "/ləʒɐjeʒɐx/",
     "literalMeaning": "skiing",
     "dialectVariants": {
-      "kabardian": "лыжэежэх"
+      "kabardian": "лыжэежэх",
+      "adyghe": "лъэрычъ"
     },
     "notes": "KBD-101-150 curate, kaynak: 15.Kbd-En-Jonty.json;20.Kbd-Ru-Jonty.json, POS dogrulanacak",
     "corpusFrequencyAdy": 0,
@@ -2201815,7 +2201882,8 @@
     "ipa": "/məʁɐʁʷənəʁɐ/",
     "literalMeaning": "revenge",
     "dialectVariants": {
-      "kabardian": "мыгъэгъуныгъэ"
+      "kabardian": "мыгъэгъуныгъэ",
+      "adyghe": "лъэшӀэжь"
     },
     "notes": "KBD-101-150 curate, kaynak: 15.Kbd-En-Jonty.json;20.Kbd-Ru-Jonty.json, POS dogrulanacak",
     "corpusFrequencyAdy": 0,
@@ -2201875,7 +2201943,8 @@
     "ipa": "/məzɐpʼɐzɐrət/",
     "literalMeaning": "irregular",
     "dialectVariants": {
-      "kabardian": "мызэпӀэзэрыт"
+      "kabardian": "мызэпӀэзэрыт",
+      "adyghe": "зэӀэхьагъ"
     },
     "notes": "KBD-101-150 curate, kaynak: 15.Kbd-En-Jonty.json;20.Kbd-Ru-Jonty.json, POS dogrulanacak",
     "corpusFrequencyAdy": 0,
@@ -2201931,7 +2202000,8 @@
     "ipa": "/neqʼɐbʒən/",
     "literalMeaning": "mumble",
     "dialectVariants": {
-      "kabardian": "некъэбжын"
+      "kabardian": "некъэбжын",
+      "adyghe": "гъумэтӀымэн"
     },
     "notes": "KBD-101-150 curate, kaynak: 15.Kbd-En-Jonty.json;20.Kbd-Ru-Jonty.json, POS dogrulanacak",
     "corpusFrequencyAdy": 0,
@@ -2202107,7 +2202177,8 @@
     "ipa": "/nɐɕχerilɐ/",
     "literalMeaning": "pessimistic",
     "dialectVariants": {
-      "kabardian": "нэщхъерилэ"
+      "kabardian": "нэщхъерилэ",
+      "adyghe": "нэерыплъ"
     },
     "notes": "KBD-101-150 curate, kaynak: 15.Kbd-En-Jonty.json;20.Kbd-Ru-Jonty.json, POS dogrulanacak",
     "corpusFrequencyAdy": 0,
@@ -2202167,7 +2202238,8 @@
     "ipa": "/pqʼəfʼaːʁ/",
     "literalMeaning": "posture",
     "dialectVariants": {
-      "kabardian": "пкъыфӀагъ"
+      "kabardian": "пкъыфӀагъ",
+      "adyghe": "щытыкӀ"
     },
     "notes": "KBD-101-150 curate, kaynak: 14.Kbd-En-2-Jonty.json;15.Kbd-En-Jonty.json;16.Kbd-En-Ziwar.json;19.Kbd-Ru-2-Jonty.json;20.Kbd-Ru-Jonty.json, POS dogrulanacak",
     "corpusFrequencyAdy": 0,
@@ -2202223,7 +2202295,8 @@
     "ipa": "/pχɐdzaːkʼɐmaːfʼɐ/",
     "literalMeaning": "torch",
     "dialectVariants": {
-      "kabardian": "пхъэдзакӀэмафӀэ"
+      "kabardian": "пхъэдзакӀэмафӀэ",
+      "adyghe": "мэшӀобыб"
     },
     "notes": "KBD-101-150 curate, kaynak: 15.Kbd-En-Jonty.json;20.Kbd-Ru-Jonty.json, POS dogrulanacak",
     "corpusFrequencyAdy": 0,
@@ -2202343,7 +2202416,8 @@
     "ipa": "/pɕʼɐnuqʼəm/",
     "literalMeaning": "ربما",
     "dialectVariants": {
-      "kabardian": "пщӀэнукъым"
+      "kabardian": "пщӀэнукъым",
+      "adyghe": "хъункӀи мэхъу"
     },
     "notes": "KBD-101-150 curate, kaynak: 13.Kbd-Ar-Jonty.json;14.Kbd-En-2-Jonty.json;15.Kbd-En-Jonty.json;19.Kbd-Ru-2-Jonty.json;20.Kbd-Ru-Jonty.json;21.Kbd-Tu-Jonty.json, POS dogrulanacak",
     "corpusFrequencyAdy": 0,
@@ -2202404,7 +2202478,8 @@
     "ipa": "/pəgʷəfʼəkʼənəʁɐ/",
     "literalMeaning": "smile",
     "dialectVariants": {
-      "kabardian": "пыгуфӀыкӀыныгъэ"
+      "kabardian": "пыгуфӀыкӀыныгъэ",
+      "adyghe": "ӀущхыпцӀыкӀын"
     },
     "notes": "KBD-101-150 curate, kaynak: 15.Kbd-En-Jonty.json;20.Kbd-Ru-Jonty.json, POS dogrulanacak",
     "corpusFrequencyAdy": 0,
@@ -2202460,7 +2202535,8 @@
     "ipa": "/pərχʃərχ/",
     "literalMeaning": "wheezing",
     "dialectVariants": {
-      "kabardian": "пырхъшырхъ"
+      "kabardian": "пырхъшырхъ",
+      "adyghe": "хъырхъ"
     },
     "notes": "KBD-101-150 curate, kaynak: 15.Kbd-En-Jonty.json;20.Kbd-Ru-Jonty.json, POS dogrulanacak",
     "corpusFrequencyAdy": 0,
@@ -2202520,7 +2202596,8 @@
     "ipa": "/pɐʒəps/",
     "literalMeaning": "precision",
     "dialectVariants": {
-      "kabardian": "пэжыпс"
+      "kabardian": "пэжыпс",
+      "adyghe": "тэрэзыгъ"
     },
     "notes": "KBD-101-150 curate, kaynak: 15.Kbd-En-Jonty.json;20.Kbd-Ru-Jonty.json, POS dogrulanacak",
     "corpusFrequencyAdy": 0,
@@ -2202640,7 +2202717,8 @@
     "ipa": "/pʼɐɕʼɐrəɕʼɐ/",
     "literalMeaning": "impatiently",
     "dialectVariants": {
-      "kabardian": "пӀэщӀэрыщӀэ"
+      "kabardian": "пӀэщӀэрыщӀэ",
+      "adyghe": "гузэжъогъу"
     },
     "notes": "KBD-101-150 curate, kaynak: 15.Kbd-En-Jonty.json;20.Kbd-Ru-Jonty.json, POS dogrulanacak",
     "corpusFrequencyAdy": 0,
@@ -2202700,7 +2202778,8 @@
     "ipa": "/raːgʷ/",
     "literalMeaning": "stew (food)",
     "dialectVariants": {
-      "kabardian": "рагу"
+      "kabardian": "рагу",
+      "adyghe": "лылыбжь"
     },
     "notes": "KBD-101-150 curate, kaynak: 14.Kbd-En-2-Jonty.json;19.Kbd-Ru-2-Jonty.json, POS dogrulanacak | Paket 6C: WF-RAGU ödünç kelime ailesi.",
     "corpusFrequencyAdy": 0,
@@ -2202757,7 +2202836,8 @@
     "ipa": "/sətxʷɐdi/",
     "literalMeaning": "any",
     "dialectVariants": {
-      "kabardian": "сытхуэди"
+      "kabardian": "сытхуэди",
+      "adyghe": "хэтрэ"
     },
     "notes": "KBD-101-150 curate, kaynak: 15.Kbd-En-Jonty.json;20.Kbd-Ru-Jonty.json, POS dogrulanacak",
     "corpusFrequencyAdy": 0,
@@ -2202999,7 +2203079,8 @@
     "ipa": "/teʁɐgʷəʃxʷənəʁɐ/",
     "literalMeaning": "encouragement",
     "dialectVariants": {
-      "kabardian": "тегъэгушхуныгъэ"
+      "kabardian": "тегъэгушхуныгъэ",
+      "adyghe": "тегъэгушӀухьан"
     },
     "notes": "KBD-151-215 curate, kaynak: 15.Kbd-En-Jonty.json;20.Kbd-Ru-Jonty.json, POS dogrulanacak",
     "corpusFrequencyAdy": 0,
@@ -2203059,7 +2203140,8 @@
     "ipa": "/telədʒɐ/",
     "literalMeaning": "astonished",
     "dialectVariants": {
-      "kabardian": "телыджэ"
+      "kabardian": "телыджэ",
+      "adyghe": "Ӏэнкун"
     },
     "notes": "KBD-151-215 curate, kaynak: 15.Kbd-En-Jonty.json;20.Kbd-Ru-Jonty.json, POS dogrulanacak",
     "corpusFrequencyAdy": 0,
@@ -2203119,7 +2203201,8 @@
     "ipa": "/teməgʷəʃxʷɐnəʁɐ/",
     "literalMeaning": "indecisiveness",
     "dialectVariants": {
-      "kabardian": "темыгушхуэныгъэ"
+      "kabardian": "темыгушхуэныгъэ",
+      "adyghe": "темыгушхорэ"
     },
     "notes": "KBD-151-215 curate, kaynak: 14.Kbd-En-2-Jonty.json;15.Kbd-En-Jonty.json;16.Kbd-En-Ziwar.json;19.Kbd-Ru-2-Jonty.json;20.Kbd-Ru-Jonty.json, POS dogrulanacak",
     "corpusFrequencyAdy": 0,
@@ -2203175,7 +2203258,8 @@
     "ipa": "/tɐmaːqʼkʼɐɕʼən/",
     "literalMeaning": "nervousness",
     "dialectVariants": {
-      "kabardian": "тэмакъкӀэщӀын"
+      "kabardian": "тэмакъкӀэщӀын",
+      "adyghe": "губжыпх"
     },
     "notes": "KBD-151-215 curate, kaynak: 15.Kbd-En-Jonty.json;20.Kbd-Ru-Jonty.json, POS dogrulanacak | Paket 5: Kökü (R-TEM) üzerinden mevcut WF-TEMAK ailesine bağlandı.",
     "corpusFrequencyAdy": 0,
@@ -2203235,7 +2203319,8 @@
     "ipa": "/tʷʼəm/",
     "literalMeaning": "together",
     "dialectVariants": {
-      "kabardian": "тӀум"
+      "kabardian": "тӀум",
+      "adyghe": "тӀум"
     },
     "notes": "KBD-151-215 curate, kaynak: 15.Kbd-En-Jonty.json;16.Kbd-En-Ziwar.json;20.Kbd-Ru-Jonty.json, POS dogrulanacak",
     "corpusFrequencyAdy": 0,
@@ -2203295,7 +2203380,8 @@
     "ipa": "/tʼɐkʷʼəkʼi/",
     "literalMeaning": "remotely",
     "dialectVariants": {
-      "kabardian": "тӀэкӀукӀи"
+      "kabardian": "тӀэкӀукӀи",
+      "adyghe": "зыкӀи"
     },
     "notes": "KBD-151-215 curate, kaynak: 15.Kbd-En-Jonty.json;20.Kbd-Ru-Jonty.json, POS dogrulanacak",
     "corpusFrequencyAdy": 0,
@@ -2203355,7 +2203441,8 @@
     "ipa": "/w-w/",
     "literalMeaning": "ooh!",
     "dialectVariants": {
-      "kabardian": "у-у"
+      "kabardian": "у-у",
+      "adyghe": "ох-ох"
     },
     "notes": "KBD-151-215 curate, kaynak: 14.Kbd-En-2-Jonty.json;15.Kbd-En-Jonty.json;16.Kbd-En-Ziwar.json;19.Kbd-Ru-2-Jonty.json;20.Kbd-Ru-Jonty.json, POS dogrulanacak",
     "corpusFrequencyAdy": 0,
@@ -2203475,7 +2203562,8 @@
     "ipa": "/wəzəɕəməgʷəʁən/",
     "literalMeaning": "unreliable",
     "dialectVariants": {
-      "kabardian": "узыщымыгугъын"
+      "kabardian": "узыщымыгугъын",
+      "adyghe": "цыхьэшӀэгъудж"
     },
     "notes": "KBD-151-215 curate, kaynak: 15.Kbd-En-Jonty.json;20.Kbd-Ru-Jonty.json, POS dogrulanacak",
     "corpusFrequencyAdy": 0,
@@ -2203535,7 +2203623,8 @@
     "ipa": "/wəmədɐn/",
     "literalMeaning": "disapprove",
     "dialectVariants": {
-      "kabardian": "умыдэн"
+      "kabardian": "умыдэн",
+      "adyghe": "мыдэн"
     },
     "notes": "KBD-151-215 curate, kaynak: 15.Kbd-En-Jonty.json;20.Kbd-Ru-Jonty.json, POS dogrulanacak",
     "corpusFrequencyAdy": 0,
@@ -2203595,7 +2203684,8 @@
     "ipa": "/wo-o/",
     "literalMeaning": "ooh!",
     "dialectVariants": {
-      "kabardian": "уо-о"
+      "kabardian": "уо-о",
+      "adyghe": "ох-ох"
     },
     "notes": "KBD-151-215 curate, kaynak: 14.Kbd-En-2-Jonty.json;15.Kbd-En-Jonty.json;16.Kbd-En-Ziwar.json;19.Kbd-Ru-2-Jonty.json;20.Kbd-Ru-Jonty.json, POS dogrulanacak",
     "corpusFrequencyAdy": 0,
@@ -2203715,7 +2203805,8 @@
     "ipa": "/wəxəʒən/",
     "literalMeaning": "run out",
     "dialectVariants": {
-      "kabardian": "ухыжын"
+      "kabardian": "ухыжын",
+      "adyghe": "зыухыжьын"
     },
     "notes": "KBD-151-215 curate, kaynak: 15.Kbd-En-Jonty.json;20.Kbd-Ru-Jonty.json, POS dogrulanacak",
     "corpusFrequencyAdy": 0,
@@ -2203835,7 +2203926,8 @@
     "ipa": "/wɐraːmdɐkʼ/",
     "literalMeaning": "lane",
     "dialectVariants": {
-      "kabardian": "уэрамдэкӀ"
+      "kabardian": "уэрамдэкӀ",
+      "adyghe": "урамдахь"
     },
     "notes": "KBD-151-215 curate, kaynak: 15.Kbd-En-Jonty.json;20.Kbd-Ru-Jonty.json, POS dogrulanacak | Paket 5: Kökü (R-UERAM) üzerinden mevcut WF-UERAMDET ailesine bağlandı.",
     "corpusFrequencyAdy": 0,
@@ -2203895,7 +2203987,8 @@
     "ipa": "/wɐʔ/",
     "literalMeaning": "ah!, oh! (expression of unexpected joy)",
     "dialectVariants": {
-      "kabardian": "уэӀ"
+      "kabardian": "уэӀ",
+      "adyghe": "ых"
     },
     "notes": "KBD-151-215 curate, kaynak: 17.Kbd-En_Amjad.json;18.Kbd-Ru&En.json, POS dogrulanacak",
     "corpusFrequencyAdy": 0,
@@ -2203955,7 +2204048,8 @@
     "ipa": "/fɐkʼɐ/",
     "literalMeaning": "externally",
     "dialectVariants": {
-      "kabardian": "фэкӀэ"
+      "kabardian": "фэкӀэ",
+      "adyghe": "итеплъэкӀэ"
     },
     "notes": "KBD-151-215 curate, kaynak: 14.Kbd-En-2-Jonty.json;15.Kbd-En-Jonty.json;16.Kbd-En-Ziwar.json;19.Kbd-Ru-2-Jonty.json;20.Kbd-Ru-Jonty.json, POS dogrulanacak",
     "corpusFrequencyAdy": 0,
@@ -2204371,7 +2204465,8 @@
     "ipa": "/xʷɐzɐnəʁɐ/",
     "literalMeaning": "date",
     "dialectVariants": {
-      "kabardian": "хуэзэныгъэ"
+      "kabardian": "хуэзэныгъэ",
+      "adyghe": "зэӀукӀэгъу"
     },
     "notes": "KBD-151-215 curate, kaynak: 15.Kbd-En-Jonty.json;20.Kbd-Ru-Jonty.json, POS dogrulanacak",
     "corpusFrequencyAdy": 0,
@@ -2204431,7 +2204526,8 @@
     "ipa": "/xɐʁɐɕħɐxʷəkʼaː/",
     "literalMeaning": "special",
     "dialectVariants": {
-      "kabardian": "хэгъэщхьэхукӀа"
+      "kabardian": "хэгъэщхьэхукӀа",
+      "adyghe": "хэгъэушъхьафыкӀыгъэу"
     },
     "notes": "KBD-151-215 curate, kaynak: 15.Kbd-En-Jonty.json;20.Kbd-Ru-Jonty.json, POS dogrulanacak",
     "corpusFrequencyAdy": 0,
@@ -2204551,7 +2204647,8 @@
     "ipa": "/xɐxʷɐ/",
     "literalMeaning": "adventurous",
     "dialectVariants": {
-      "kabardian": "хэхуэ"
+      "kabardian": "хэхуэ",
+      "adyghe": "кӀэщакӀу"
     },
     "notes": "KBD-151-215 curate, kaynak: 15.Kbd-En-Jonty.json;20.Kbd-Ru-Jonty.json, POS dogrulanacak",
     "corpusFrequencyAdy": 0,
@@ -2204611,7 +2204708,8 @@
     "ipa": "/xɐʔʷəɕʼəʔʷaːʁ/",
     "literalMeaning": "fame",
     "dialectVariants": {
-      "kabardian": "хэӀущӀыӀуагъ"
+      "kabardian": "хэӀущӀыӀуагъ",
+      "adyghe": "цӀэрыӀуагъ"
     },
     "notes": "KBD-151-215 curate, kaynak: 15.Kbd-En-Jonty.json;16.Kbd-En-Ziwar.json;20.Kbd-Ru-Jonty.json, POS dogrulanacak",
     "corpusFrequencyAdy": 0,
@@ -2204787,7 +2204885,8 @@
     "ipa": "/ɕħɐtsxɐɬ/",
     "literalMeaning": "scrunchie",
     "dialectVariants": {
-      "kabardian": "щхьэцхэлъ"
+      "kabardian": "щхьэцхэлъ",
+      "adyghe": "шъхьацхэӀу"
     },
     "notes": "KBD-151-215 curate, kaynak: 14.Kbd-En-2-Jonty.json;15.Kbd-En-Jonty.json;16.Kbd-En-Ziwar.json;19.Kbd-Ru-2-Jonty.json;20.Kbd-Ru-Jonty.json, POS dogrulanacak",
     "corpusFrequencyAdy": 0,
@@ -2204967,7 +2205066,8 @@
     "ipa": "/ɕəzɐrəzeqʼʷɐn/",
     "literalMeaning": "crowd",
     "dialectVariants": {
-      "kabardian": "щызэрызекъуэн"
+      "kabardian": "щызэрызекъуэн",
+      "adyghe": "зэрэугъоин"
     },
     "notes": "KBD-151-215 curate, kaynak: 15.Kbd-En-Jonty.json;20.Kbd-Ru-Jonty.json, POS dogrulanacak",
     "corpusFrequencyAdy": 0,
@@ -2205023,7 +2205123,8 @@
     "ipa": "/ɕəʃʼɐnəʁɐ/",
     "literalMeaning": "shortcoming",
     "dialectVariants": {
-      "kabardian": "щышӀэныгъэ"
+      "kabardian": "щышӀэныгъэ",
+      "adyghe": "щыкӀэныгъ"
     },
     "notes": "KBD-151-215 curate, kaynak: 15.Kbd-En-Jonty.json;20.Kbd-Ru-Jonty.json, POS dogrulanacak",
     "corpusFrequencyAdy": 0,
@@ -2205139,7 +2205240,8 @@
     "ipa": "/ɕəʔɐqʼəm/",
     "literalMeaning": "nowhere",
     "dialectVariants": {
-      "kabardian": "щыӀэкъым"
+      "kabardian": "щыӀэкъым",
+      "adyghe": "щыӀэп"
     },
     "notes": "KBD-151-215 curate, kaynak: 14.Kbd-En-2-Jonty.json;15.Kbd-En-Jonty.json;16.Kbd-En-Ziwar.json;19.Kbd-Ru-2-Jonty.json;20.Kbd-Ru-Jonty.json, POS dogrulanacak",
     "corpusFrequencyAdy": 0,
@@ -2205315,7 +2205417,8 @@
     "ipa": "/ɕʼəbaːʁəm/",
     "literalMeaning": "behind",
     "dialectVariants": {
-      "kabardian": "щӀыбагъым"
+      "kabardian": "щӀыбагъым",
+      "adyghe": "ыкӀыбкӀэ"
     },
     "notes": "KBD-151-215 curate, kaynak: 14.Kbd-En-2-Jonty.json;19.Kbd-Ru-2-Jonty.json, POS dogrulanacak",
     "corpusFrequencyAdy": 0,
