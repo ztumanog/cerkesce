@@ -545,6 +545,25 @@ sorgusu gerek), щыгъуэзэн `KNOWLEDGE`, къыпхыпщын `BOW_MUSIC`
 `NOT`, иун `THREAD`. **Denetim ilerlemesi:** ~265/2.875 (tur 1–5; 92
 düzeltme).
 
+**KARAR-16 Concept Batch 27 (2026-12-08, UYGULANDI — denetim turu 6,
+kayıt 266–320, Amaltus KR-40k on-teyitli):** **16 düzeltme** + **11 yeni
+kavram** (MOUTHFUL, BAGEL, KIDNEY, RHYME, SPICE, STRAIGHTEN, FIELD,
+DOWN_FEATHERS, HAZEL_EYED, BASS_KEYS, RUSSIAN_LANGUAGE) + PRETZEL registry
+değer düzeltmesi ('pretzel'→'simit, halka çörek'). `validate:data` PASS.
+Düzeltmeler: жьэжьей `BODY_PART→KIDNEY` (почка — böbrek!), хьэлыгъуанэ
+`FOOD→BAGEL` (бублик — simit), шхынхэлъхьэ `FOOD→SPICE` (приправа —
+baharat!), куэпэч `BODY_PART→PROSTITUTE`, вагъэ `LAND→FIELD` (пашня —
+tarla), къауц `KALMYK→DOWN_FEATHERS` (пух — kuş tüyü!), мыкхъэмывэ
+`STONE→FOOL` (простофиля — ahmak!), узэхун `WOLF→STRAIGHTEN` (выпрямить),
+рифмэ `RHYTHM→RHYME` (кafiye), хъуэрыбзэ `TONGUE→ALLEGORY` (эзопов
+dili), урысыбзэ `TONGUE→RUSSIAN_LANGUAGE`, нагъуэ
+`VEGETABLES_JPT→HAZEL_EYED` (карие глаза — ela göz), гъуагъуэ
+`NATURE→BASS_KEYS` (homonim II: akordeon bas tuşları), дзэкъэгъуэ
+`EYEBROW→MOUTHFUL` (bir lokmalık), амыщ `GOD→DEITY` (hayvanlar tanrısı),
+зэакъылэгъуу `MIND→LIKE_MINDED`. Amaltus teyidiyle düşen: къэщыхьын
+`CUT` (остричь). **Denetim ilerlemesi:** ~320/2.875 (tur 1–6; 108
+düzeltme).
+
 **Batch 36 düzeltmesi — тэрэз homonim ayrımı (2026-12-06, kullanıcı kaynak
 teyitli — native speaker; дыгэ-урыс + Адыгэбзэ псалъалъэ):** тэрэз **I** =
 см. тэмэм (doğru/tam) → L-TEREZ concept `CORRECT` **doğru çıktı**, Batch 36'da
