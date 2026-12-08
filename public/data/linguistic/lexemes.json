@@ -232748,7 +232748,7 @@
   {
     "id": "L-GUSHXUENYGHE",
     "form": "гушхуэныгъэ",
-    "literalMeaning": "CANLI",
+    "literalMeaning": "Гушхуэн псалъэм къытекӀа щыӀэцӀэ.",
     "partOfSpeech": "noun",
     "corpusFrequency": 14,
     "dialectVariants": {
@@ -232812,7 +232812,14 @@
     "tr": "şevk, coşku, gönül yüceliği",
     "en": "inspiration, enthusiasm",
     "ru": "воодушевлённость",
-    "ar": "ثقة"
+    "ar": "ثقة",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Гушхуэн псалъэм къытекӀа щыӀэцӀэ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-BZEGUZEHE",
@@ -232877,12 +232884,20 @@
     "tr": "dediko, ducu",
     "en": "an informer, squealer, snitch, tattle-tale",
     "ru": "доносчик, сплетник, ябеда",
-    "ar": "واشٍ، نمّام، ثرثار"
+    "ar": "واشٍ، نمّام، ثرثار",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Зым жиӀэр е ищӀэр адрейм жезыӀэж.",
+        "source": "Apaşev 2008"
+      }
+    ],
+    "literalMeaning": "Зым жиӀэр е ищӀэр адрейм жезыӀэж."
   },
   {
     "id": "L-ZHYN-3",
     "form": "жьын",
-    "literalMeaning": "жьы. имасд. расчесывать",
+    "literalMeaning": "МажьэкӀэ щхьэцыр зэӀыхын, телъэщӀэн.",
     "corpusFrequency": 14,
     "dialectVariants": {
       "adyghe": "жъын",
@@ -232941,12 +232956,19 @@
     "en": "comb (hair)",
     "ru": "жьы. имасд. расчесывать",
     "ar": "يمشط (الشعر)، تمشيط الشعر",
-    "ady": "жъын"
+    "ady": "жъын",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "МажьэкӀэ щхьэцыр зэӀыхын, телъэщӀэн.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-DYGHUASEREY",
     "form": "дыгъуасэрей",
-    "literalMeaning": "DÜNKÜ",
+    "literalMeaning": "БлэкӀа махуэм епха, къэхъуа Ӏуэху.",
     "partOfSpeech": "adj",
     "corpusFrequency": 14,
     "dialectVariants": {
@@ -233003,7 +233025,14 @@
     "en": "yesterday’s",
     "ru": "вчерашний",
     "ar": "خاص بالأمس، البارحة",
-    "ady": "тыгъосэрэ"
+    "ady": "тыгъосэрэ",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "БлэкӀа махуэм епха, къэхъуа Ӏуэху.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-TEDZHYN",
@@ -233186,7 +233215,15 @@
     "tr": "okuma, tahsil, öğrenim görme",
     "en": "study, studying, schooling",
     "ru": "учение, учёба",
-    "ar": "قراءة"
+    "ar": "قراءة",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Еджэн псалъэм къытекӀа щыӀэцӀэщ.",
+        "source": "Apaşev 2008"
+      }
+    ],
+    "literalMeaning": "Еджэн псалъэм къытекӀа щыӀэцӀэщ."
   },
   {
     "id": "L-EGHELEINYGHE",
@@ -233305,7 +233342,15 @@
     "ru": "такси",
     "ar": "تاكسي",
     "integrationPeriod": "post_diaspora_regional",
-    "donorLanguage": "ru"
+    "donorLanguage": "ru",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "ПщӀэ ирату къызэракӀухь е хьэпшып зэрызэрашэ машинэ.",
+        "source": "Apaşev 2008"
+      }
+    ],
+    "literalMeaning": "ПщӀэ ирату къызэракӀухь е хьэпшып зэрызэрашэ машинэ."
   },
   {
     "id": "L-ZERYGHEUBYDYN",
@@ -233935,7 +233980,7 @@
   {
     "id": "L-ARME",
     "form": "армэ",
-    "literalMeaning": "oysa",
+    "literalMeaning": "ЩӀылъэм, псым, уэгум щызэуэным хуэщӀауэ къэралым иӀэ дзэ псоми ироджэ.",
     "partOfSpeech": "noun",
     "corpusFrequency": 14,
     "dialectVariants": {
@@ -233993,7 +234038,14 @@
     "tr": "ordu; oysa, eğer",
     "en": "army, military; whereas, if",
     "ru": "армия; хотя, если",
-    "ar": "الكسول، الخامل/ عبثاً، من دون جدوى"
+    "ar": "الكسول، الخامل/ عبثاً، من دون جدوى",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "ЩӀылъэм, псым, уэгум щызэуэным хуэщӀауэ къэралым иӀэ дзэ псоми ироджэ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-ILHYGHER",
@@ -235422,7 +235474,7 @@
   {
     "id": "L-TSYBE",
     "form": "цыбэ",
-    "literalMeaning": "волосатый / Цы куэд зытет",
+    "literalMeaning": "Цы куэд зытет.",
     "partOfSpeech": "noun",
     "corpusFrequency": 14,
     "dialectVariants": {
@@ -235478,7 +235530,14 @@
     "tr": "barak",
     "en": "hairy, hirsute, shaggy",
     "ru": "волосатый / Цы куэд зытет",
-    "ar": "كثيف الشعر، أشعر، أجعد"
+    "ar": "كثيف الشعر، أشعر، أجعد",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Цы куэд зытет.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-XEUTYN",
@@ -236524,7 +236583,15 @@
     "en": "haji, hadji, hajji (sb who has made a pilgrimage to Mekka)",
     "ru": "хаджи",
     "ar": "يطحن",
-    "ady": "хьаджэ"
+    "ady": "хьаджэ",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Меккэ кӀуэуэ къэкӀуэжа цӀыху.",
+        "source": "Apaşev 2008"
+      }
+    ],
+    "literalMeaning": "Меккэ кӀуэуэ къэкӀуэжа цӀыху."
   },
   {
     "id": "L-TESYN",
@@ -236788,7 +236855,15 @@
     "tr": "sınırsızca, sonsuzca",
     "en": "limitlessly, infinitely, boundlessly",
     "ru": "безгранично, беспредельно",
-    "ar": "بلا حدود، إلى ما لا نهاية"
+    "ar": "بلا حدود، إلى ما لا نهاية",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Гъунэ имыӀэу, куэд дыдэу.",
+        "source": "Apaşev 2008"
+      }
+    ],
+    "literalMeaning": "Гъунэ имыӀэу, куэд дыдэу."
   },
   {
     "id": "L-SEREY",
@@ -236919,7 +236994,7 @@
   {
     "id": "L-BZYPKHE",
     "form": "бзыпхъэ",
-    "literalMeaning": "Patron",
+    "literalMeaning": "Зыгуэр щабзкӀэ, ар къызэрыхабзыкӀ щапхъэ.",
     "partOfSpeech": "noun",
     "corpusFrequency": 13,
     "dialectVariants": {
@@ -236984,12 +237059,19 @@
     "tr": "giysi biçki patronu, kesim kalıbı",
     "en": "sewing pattern, template",
     "ru": "выкройка, образец",
-    "ar": "قالب تفصيل، نموذج خياطة"
+    "ar": "قالب تفصيل، نموذج خياطة",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Зыгуэр щабзкӀэ, ар къызэрыхабзыкӀ щапхъэ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-THENSHE",
     "form": "тхьэншэ",
-    "literalMeaning": "ATEİST",
+    "literalMeaning": "Тхьэр зи фӀэщ мыхъу.",
     "partOfSpeech": "noun",
     "corpusFrequency": 13,
     "dialectVariants": {
@@ -237050,7 +237132,14 @@
     "en": "atheist, a godless person",
     "ru": "безбожник",
     "ar": "مُلحد",
-    "ady": "тхьанычъ"
+    "ady": "тхьанычъ",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Тхьэр зи фӀэщ мыхъу.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-XUESHXEN",
@@ -237112,7 +237201,7 @@
   {
     "id": "L-UASHCHKHUEDEMYSHCHKHUEU",
     "form": "уащхъуэдэмыщхъуэу",
-    "literalMeaning": "неожиданно, внезапно / Зыри пэмыплъауэ, зы",
+    "literalMeaning": "Зыри пэмыплъауэ, зыми игу къэмыкӀауэ.",
     "partOfSpeech": "adv",
     "corpusFrequency": 13,
     "dialectVariants": {
@@ -237167,12 +237256,19 @@
     "en": "suddenly, unexpectedly, out of the blue",
     "ru": "неожиданно, внезапно, ни с того ни с сего",
     "ar": "فجأة، على حين غرة، دون سابق إنذار",
-    "ady": "ӏомышӏэдэмышӏэу"
+    "ady": "ӏомышӏэдэмышӏэу",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Зыри пэмыплъауэ, зыми игу къэмыкӀауэ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-SHCHYPELHXU",
     "form": "щыпэлъху",
-    "literalMeaning": "первенец / Япэ дыдэу анэм къилъхуа са",
+    "literalMeaning": "Япэ дыдэу анэм къилъхуа сабий, щӀэжьей.",
     "partOfSpeech": "noun",
     "corpusFrequency": 13,
     "dialectVariants": {
@@ -237227,7 +237323,14 @@
     "tr": "ilk doğan çocuk, ilk evlat",
     "en": "first-born (son, daughter)",
     "ru": "первенец / Япэ дыдэу анэм къилъхуа са",
-    "ar": "البِكر، المولود الأول"
+    "ar": "البِكر، المولود الأول",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Япэ дыдэу анэм къилъхуа сабий, щӀэжьей.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-EGHEDZHEN",
@@ -237358,7 +237461,15 @@
     "ar": "جريء، صاحب مروءة ورجولة، كريم",
     "synonyms": [
       "КУРЫТ"
-    ]
+    ],
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "И инагъкӀэ, и теплъэкӀэ мыин-мыцӀыкӀу, курыт.",
+        "source": "Apaşev 2008"
+      }
+    ],
+    "literalMeaning": "И инагъкӀэ, и теплъэкӀэ мыин-мыцӀыкӀу, курыт."
   },
   {
     "id": "L-XUDOZHESTVENNE",
@@ -237553,7 +237664,7 @@
   {
     "id": "L-ESEP",
     "form": "есэп",
-    "literalMeaning": "счет, расчет / Бжыгъэ лъытэныгъэ",
+    "literalMeaning": "Бжыгъэ лъытэныгъэ.",
     "partOfSpeech": "noun",
     "corpusFrequency": 13,
     "dialectVariants": {
@@ -237608,7 +237719,14 @@
     "tr": "hesap, fatura",
     "en": "counting, calculating, doing Arithmetic, Mathematics or Maths",
     "ru": "счет, расчет / Бжыгъэ лъытэныгъэ",
-    "ar": "ينفض الغبار عن .."
+    "ar": "ينفض الغبار عن ..",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Бжыгъэ лъытэныгъэ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-BLAGHUE",
@@ -237822,7 +237940,7 @@
   {
     "id": "L-KEYTEGHEHEN",
     "form": "къытегъэхьэн",
-    "literalMeaning": "каузатив к къытехьэн / Къытехьэн пс",
+    "literalMeaning": "Къытехьэн псалъэм и каузатив.",
     "corpusFrequency": 13,
     "dialectVariants": {
       "adyghe": "къытегъэхьан",
@@ -237879,7 +237997,14 @@
     "en": "obtain consent, persuade; anger; set spinning",
     "ru": "уговорить; рассердить; пустить, запустить (юлу)",
     "ar": "أقنع، حصل على موافقة",
-    "ady": "къытегъэхьан"
+    "ady": "къытегъэхьан",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Къытехьэн псалъэм и каузатив.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-BETEMAL",
@@ -237943,7 +238068,7 @@
   {
     "id": "L-SHCHIXU",
     "form": "щиху",
-    "literalMeaning": "бот. тополь",
+    "literalMeaning": "Зи пхъэр щабэ, лъагэу дэкӀей дзэл жыг лӀэужьыгъуэ.",
     "partOfSpeech": "noun",
     "corpusFrequency": 13,
     "dialectVariants": {
@@ -238001,12 +238126,19 @@
     "en": "poplar, aspen, cottonwood tree",
     "ru": "бот. тополь",
     "ar": "حور (شجر الحور)",
-    "ady": "къумбыл"
+    "ady": "къумбыл",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Зи пхъэр щабэ, лъагэу дэкӀей дзэл жыг лӀэужьыгъуэ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-CHEFU",
     "form": "чэфу",
-    "literalMeaning": "в состоянии опьянения, в пьяном виде / Фад",
+    "literalMeaning": "Фадэ куэд ефауэ, абы къыхэкӀкӀэ зэрыщымытауэ егъэлеяуэ нэжэгужэу щыту.",
     "partOfSpeech": "adv",
     "corpusFrequency": 13,
     "dialectVariants": {
@@ -238061,7 +238193,14 @@
     "tr": "neşeyle, keyifle",
     "en": "in a condition of drunkenness, drunkenly, in an intoxicated way or manner",
     "ru": "в состоянии опьянения, в пьяном виде / Фад",
-    "ar": "بنشوة، بمرح، في حالة سكر"
+    "ar": "بنشوة، بمرح، في حالة سكر",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Фадэ куэд ефауэ, абы къыхэкӀкӀэ зэрыщымытауэ егъэлеяуэ нэжэгужэу щыту.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-XUABESHCH",
@@ -238183,7 +238322,7 @@
   {
     "id": "L-SHECHYGHUEY",
     "form": "шэчыгъуей",
-    "literalMeaning": "нестерпимый, невыносимый / Гутехуэгъуей, пшэчыну гугъу",
+    "literalMeaning": "Гутехуэгъуей, пшэчыну гугъу.",
     "partOfSpeech": "adj",
     "corpusFrequency": 13,
     "dialectVariants": {
@@ -238246,12 +238385,19 @@
     "synonyms": [
       "ГУТЕХУЭГЪУЕЙ",
       "БЭМПIЭГЪУЭ"
+    ],
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Гутехуэгъуей, пшэчыну гугъу.",
+        "source": "Apaşev 2008"
+      }
     ]
   },
   {
     "id": "L-ZEFEZESHCH",
     "form": "зэфэзэщ",
-    "literalMeaning": "DÜZ",
+    "literalMeaning": "НэгъуэщӀ лӀэужьыгъуэ зыхэмылъ, зэхуэдэ защӀэу щыт.",
     "partOfSpeech": "adj",
     "corpusFrequency": 13,
     "dialectVariants": {
@@ -238309,7 +238455,14 @@
     "en": "homogeneous, solid",
     "ru": "однородный, сплошной",
     "ar": "متجانس، مصمت، موحّد",
-    "ady": "зэшъозэш"
+    "ady": "зэшъозэш",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "НэгъуэщӀ лӀэужьыгъуэ зыхэмылъ, зэхуэдэ защӀэу щыт.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-ORDEN",
@@ -238371,12 +238524,20 @@
     "ru": "орден",
     "ar": "وسام، نيشان",
     "integrationPeriod": "post_diaspora_regional",
-    "donorLanguage": "ru"
+    "donorLanguage": "ru",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "ЛэжьыгъэкӀэ, ӀуэхукӀэ, лӀыгъэкӀэ къахэпэжыкӀа цӀыху, организацэ с. ху. ират дамыгъэ лъапӀэ.",
+        "source": "Apaşev 2008"
+      }
+    ],
+    "literalMeaning": "ЛэжьыгъэкӀэ, ӀуэхукӀэ, лӀыгъэкӀэ къахэпэжыкӀа цӀыху, организацэ с. ху. ират дамыгъэ лъапӀэ."
   },
   {
     "id": "L-TKHUIY",
     "form": "тхъуий",
-    "literalMeaning": "бот. гречиха посевная",
+    "literalMeaning": "ЦӀыхухэм куэд щӀауэ къагъэкӀ, бэвагъ ин къэзыт къэкӀыгъэщ.",
     "partOfSpeech": "noun",
     "corpusFrequency": 13,
     "dialectVariants": {
@@ -238434,7 +238595,14 @@
     "tr": "karabuğday",
     "en": "common buckwheat",
     "ru": "бот. гречиха посевная",
-    "ar": "حنطة سوداء"
+    "ar": "حنطة سوداء",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "ЦӀыхухэм куэд щӀауэ къагъэкӀ, бэвагъ ин къэзыт къэкӀыгъэщ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-KEEKUEN",
@@ -239241,7 +239409,15 @@
     "ar": "مُلون",
     "synonyms": [
       "КЪУЭЛЭН"
-    ]
+    ],
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "ФэкӀэ зэхуэмыдэ.",
+        "source": "Apaşev 2008"
+      }
+    ],
+    "literalMeaning": "ФэкӀэ зэхуэмыдэ."
   },
   {
     "id": "L-XIMIE",
@@ -239633,7 +239809,7 @@
   {
     "id": "L-ALHANDERE",
     "form": "алъандэрэ",
-    "literalMeaning": "до сих пор, до сего времени",
+    "literalMeaning": "Апхуэдизрэ, зы зэман гуэрым къыщыщӀэдзауэ.",
     "partOfSpeech": "adv",
     "corpusFrequency": 13,
     "dialectVariants": {
@@ -239690,6 +239866,13 @@
     "ar": "حتى الآن / منذ ذلك الحين",
     "synonyms": [
       "АПХУЭДИЗРЭ"
+    ],
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Апхуэдизрэ, зы зэман гуэрым къыщыщӀэдзауэ.",
+        "source": "Apaşev 2008"
+      }
     ]
   },
   {
