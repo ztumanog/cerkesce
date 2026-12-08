@@ -453756,7 +453756,7 @@
   {
     "id": "L-VERIFIED-00862",
     "form": "къэгъэчэн",
-    "literalMeaning": "каузатив к къэчэн / Къэчэн псалъэм и каузатив",
+    "literalMeaning": "Къэчэн псалъэм и каузатив.",
     "corpusFrequency": 6,
     "dialectVariants": {
       "adyghe": "къэгъэчэн",
@@ -453789,7 +453789,7 @@
     ],
     "root": "хъум",
     "etymologyType": "native",
-    "meaning": "kopartmak, çatlatmak; kızdırmak, sinirlendirmek",
+    "meaning": "Къэчэн псалъэм и каузатив.",
     "rootId": "R-CH",
     "partOfSpeech": "verb",
     "dialect": "COMMON",
@@ -453810,7 +453810,14 @@
     "tr": "kopartmak, çatlatmak; kızdırmak, sinirlendirmek",
     "en": "make snap; tease, irritate, get on someone's nerves",
     "ru": "дразнить, раздразнить, выводить кого-л. из терпения",
-    "ar": "جعله ينتزع أو يقطف"
+    "ar": "جعله ينتزع أو يقطف",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Къэчэн псалъэм и каузатив.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-00865",
@@ -453837,7 +453844,7 @@
     },
     "audioUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2e/%D0%90169%D0%B0%D0%BB%D1%84%D0%B0%D0%B2%D0%B8%D1%82.ogg",
     "etymologyType": "loanword",
-    "meaning": "alfabe (uluslararası terim)",
+    "meaning": "Зы мардэм тету зэхэгъэува хьэрфхэу тхыбзэ гуэрым иӀэ псори.",
     "wordFamilyId": "WF-ALFAVIT",
     "rootId": "R-ALFAVIT",
     "rootIds": [
@@ -453868,7 +453875,15 @@
     "ru": "алфавит",
     "ar": "أبجدية",
     "integrationPeriod": "post_diaspora_regional",
-    "donorLanguage": "ru"
+    "donorLanguage": "ru",
+    "literalMeaning": "Зы мардэм тету зэхэгъэува хьэрфхэу тхыбзэ гуэрым иӀэ псори.",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Зы мардэм тету зэхэгъэува хьэрфхэу тхыбзэ гуэрым иӀэ псори.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-00866",
@@ -454342,7 +454357,7 @@
   {
     "id": "L-VERIFIED-00874",
     "form": "ещхьыркъабзэ",
-    "literalMeaning": "очень похожий , вылитый / Хуэдэкъа",
+    "literalMeaning": "Хуэдэкъабзэ, къыпачауэ ещхь.",
     "partOfSpeech": "adj",
     "corpusFrequency": 6,
     "dialectVariants": {
@@ -454378,7 +454393,7 @@
     ],
     "root": "бзэ",
     "etymologyType": "native",
-    "meaning": "tıpatıp",
+    "meaning": "Хуэдэкъабзэ, къыпачауэ ещхь.",
     "rootId": "R-SHCHH",
     "dialect": "COMMON",
     "concept": "TONGUE",
@@ -454401,12 +454416,19 @@
     "tr": "tıpatıp",
     "en": "very similar to (about sb or sth), the spitting image of (about sb.)",
     "ru": "очень похожий , вылитый / Хуэдэкъа",
-    "ar": "شبيه تماماً، طبق الأصل"
+    "ar": "شبيه تماماً، طبق الأصل",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Хуэдэкъабзэ, къыпачауэ ещхь.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-00875",
     "form": "гъэпщтырын",
-    "literalMeaning": "нагреть, подогреть что-л",
+    "literalMeaning": "Зыгуэр пщтыр щӀын, гъэхуэбэн.",
     "corpusFrequency": 6,
     "dialectVariants": {
       "adyghe": "гъэстырын",
@@ -454435,7 +454457,7 @@
       "*Шейр гъэпщтырын."
     ],
     "etymologyType": "native",
-    "meaning": "kızdırıp ısıtmak (yemek vb.)",
+    "meaning": "Зыгуэр пщтыр щӀын, гъэхуэбэн.",
     "rootId": "R-PSHCHTYR",
     "partOfSpeech": "verb",
     "root": "пщтыр",
@@ -454459,12 +454481,19 @@
     "en": "warm up or heat up sth",
     "ru": "нагреть, подогреть что-л",
     "ar": "سخّن، دفّأ",
-    "ady": "гъэстырын"
+    "ady": "гъэстырын",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Зыгуэр пщтыр щӀын, гъэхуэбэн.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-00876",
     "form": "гъунэжу",
-    "literalMeaning": "во множестве / Куэд дыдэу, сытхуэдиз ухуейми",
+    "literalMeaning": "Куэд дыдэу, сытхуэдиз ухуейми.",
     "partOfSpeech": "adv",
     "corpusFrequency": 6,
     "dialectVariants": {
@@ -454498,7 +454527,7 @@
     },
     "root": "унэг",
     "etymologyType": "native",
-    "meaning": "pek çok, sayısız, bol miktarda",
+    "meaning": "Куэд дыдэу, сытхуэдиз ухуейми.",
     "rootId": "R-UNE",
     "dialect": "COMMON",
     "concept": "PLENTY",
@@ -454521,6 +454550,13 @@
     "ar": "بوفرة كبيرة، بكثرة غزيرة",
     "synonyms": [
       "ПЭРЫХЬЭТУ"
+    ],
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Куэд дыдэу, сытхуэдиз ухуейми.",
+        "source": "Apaşev 2008"
+      }
     ]
   },
   {
@@ -454586,7 +454622,7 @@
   {
     "id": "L-VERIFIED-00878",
     "form": "хьэулеин",
-    "literalMeaning": "слоняться без дела",
+    "literalMeaning": "Ӏуэхуншэу къэджэдыхьын, Ӏуэхуншэн.",
     "corpusFrequency": 6,
     "dialectVariants": {
       "adyghe": "хьаолыен",
@@ -454620,7 +454656,7 @@
     ],
     "root": "ин",
     "etymologyType": "native",
-    "meaning": "aylak dolaşmak, oyalanmak",
+    "meaning": "Ӏуэхуншэу къэджэдыхьын, Ӏуэхуншэн.",
     "rootId": "R-IN",
     "partOfSpeech": "verb",
     "dialect": "COMMON",
@@ -454642,12 +454678,19 @@
     "en": "loiter, loaf, idle",
     "ru": "слоняться без дела",
     "ar": "تسكّع بلا عمل، تباطأ متكاسلاً",
-    "ady": "хьаолыен"
+    "ady": "хьаолыен",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Ӏуэхуншэу къэджэдыхьын, Ӏуэхуншэн.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-00879",
     "form": "къыпыувэн",
-    "literalMeaning": "встать в хвост чего-л",
+    "literalMeaning": "И пэмкӀэ е и кӀэмкӀэ къыщыхэувэн, къыпыхьэн.",
     "corpusFrequency": 6,
     "dialectVariants": {
       "adyghe": "къыпыувэн",
@@ -454681,7 +454724,7 @@
     ],
     "root": "ув",
     "etymologyType": "native",
-    "meaning": "bir şeyin sonuna / kuyruğuna durmak, kuyruğa girmek",
+    "meaning": "И пэмкӀэ е и кӀэмкӀэ къыщыхэувэн, къыпыхьэн.",
     "rootId": "R-UV",
     "partOfSpeech": "verb",
     "dialect": "COMMON",
@@ -454710,7 +454753,14 @@
     "tr": "bir şeyin sonuna / kuyruğuna durmak, kuyruğa girmek",
     "en": "stand or join the end of sth (for example, a queue or line)",
     "ru": "встать в хвост чего-л.",
-    "ar": "وقف في آخر الصف، انضم إلى ذيل الطابور"
+    "ar": "وقف في آخر الصف، انضم إلى ذيل الطابور",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "И пэмкӀэ е и кӀэмкӀэ къыщыхэувэн, къыпыхьэн.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-00880",
@@ -454749,7 +454799,7 @@
     },
     "root": "псалъэ",
     "etymologyType": "native",
-    "meaning": "imrenilecek kadar güzel, çekici, cazibeli",
+    "meaning": "Удэзыхьэх, хьэщыкъ узыщӀ, дахэ, гуакӀуэ.",
     "rootId": "R-PSA",
     "dialect": "COMMON",
     "concept": "ATTRACTIVE",
@@ -454775,7 +454825,15 @@
     "tr": "imrenilecek kadar güzel, çekici, cazibeli",
     "en": "attractive, captivating, appealing, alluring, compelling, seductive, beguiling",
     "ru": "привлекательный, подкупающий, притягательный",
-    "ar": "جذّاب، فاتن، مغرٍ"
+    "ar": "جذّاب، فاتن، مغرٍ",
+    "literalMeaning": "Удэзыхьэх, хьэщыкъ узыщӀ, дахэ, гуакӀуэ.",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Удэзыхьэх, хьэщыкъ узыщӀ, дахэ, гуакӀуэ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-00881",
@@ -454838,7 +454896,7 @@
   {
     "id": "L-VERIFIED-00882",
     "form": "арыншамэ",
-    "literalMeaning": "yoksa",
+    "literalMeaning": "Апхуэдэу мыхъумэ, къыщӀэмыкӀмэ, щымытмэ, щымытамэ.",
     "partOfSpeech": "conj",
     "corpusFrequency": 6,
     "dialectVariants": {
@@ -454870,7 +454928,7 @@
     "audioUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0f/%D0%90334%D0%B0%D1%80%D1%8B%D0%BD%D1%88%D0%B0%D0%BC%D1%8D.ogg",
     "literalMeaningSource": "translations.ru->tr (orta)",
     "etymologyType": "native",
-    "meaning": "öyle değilse, yoksa, aksi durumda",
+    "meaning": "Апхуэдэу мыхъумэ, къыщӀэмыкӀмэ, щымытмэ, щымытамэ.",
     "rootId": "R-A",
     "root": "а",
     "rootForm": "а",
@@ -454895,6 +454953,13 @@
     "ar": "وإلا، ما لم، في غير ذلك",
     "synonyms": [
       "АРМЫРАМЭ"
+    ],
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Апхуэдэу мыхъумэ, къыщӀэмыкӀмэ, щымытмэ, щымытамэ.",
+        "source": "Apaşev 2008"
+      }
     ]
   },
   {
@@ -455018,7 +455083,7 @@
   {
     "id": "L-VERIFIED-00885",
     "form": "сумкэ",
-    "literalMeaning": "сумка / Къэлътмакъ, хъуржын",
+    "literalMeaning": "Къэлътмакъ, хъуржын.",
     "partOfSpeech": "noun",
     "corpusFrequency": 6,
     "dialectVariants": {
@@ -455051,7 +455116,7 @@
     ],
     "root": "шэ",
     "etymologyType": "native",
-    "meaning": "el çantası, omuz çantası, heybe",
+    "meaning": "Къэлътмакъ, хъуржын.",
     "rootId": "R-SHE2",
     "dialect": "COMMON",
     "concept": "CANTA",
@@ -455071,12 +455136,19 @@
     "tr": "el çantası, omuz çantası, heybe",
     "en": "bag, handbag",
     "ru": "сумка / Къэлътмакъ, хъуржын",
-    "ar": "حقيبة يد"
+    "ar": "حقيبة يد",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Къэлътмакъ, хъуржын.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-00886",
     "form": "щыпэ",
-    "literalMeaning": "первый, -ая, -ое Апэрэ Щыпэ бын",
+    "literalMeaning": "Япэ дыдэу.",
     "partOfSpeech": "adv",
     "corpusFrequency": 6,
     "dialectVariants": {
@@ -455106,7 +455178,7 @@
     "root": "щы",
     "wordFamilyId": "WF-SHCH",
     "etymologyType": "native",
-    "meaning": "ilk kez, ilk defa, başlangıçta",
+    "meaning": "Япэ дыдэу.",
     "rootId": "R-SHCH",
     "dialect": "COMMON",
     "concept": "FIRST",
@@ -455129,7 +455201,14 @@
     "tr": "ilk kez, ilk defa, başlangıçta",
     "en": "first, for the first time",
     "ru": "впервые, в первый раз, первый",
-    "ar": "أولاً، للمرة الأولى، بكر"
+    "ar": "أولاً، للمرة الأولى، بكر",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Япэ дыдэу.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-00887",
@@ -455243,7 +455322,7 @@
   {
     "id": "L-VERIFIED-00889",
     "form": "зыгъэбзэхын",
-    "literalMeaning": "исчезнуть",
+    "literalMeaning": "ЗыгъэкӀуэдын; ЗыгъэпщкӀун.",
     "corpusFrequency": 6,
     "dialectVariants": {
       "adyghe": "зыгъэбзэхын",
@@ -455275,7 +455354,7 @@
     },
     "root": "бзэ",
     "etymologyType": "native",
-    "meaning": "ortadan kaybolmak, gözden yitmek, saklanmak",
+    "meaning": "ЗыгъэкӀуэдын; ЗыгъэпщкӀун.",
     "rootId": "R-BZE",
     "partOfSpeech": "verb",
     "dialect": "COMMON",
@@ -455296,7 +455375,14 @@
     "tr": "ortadan kaybolmak, gözden yitmek, saklanmak",
     "en": "disappear, vanish, hide oneself",
     "ru": "исчезнуть",
-    "ar": "يختفي عن الأنظار/ يضمحل، يتلاشى"
+    "ar": "يختفي عن الأنظار/ يضمحل، يتلاشى",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "ЗыгъэкӀуэдын; ЗыгъэпщкӀун.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-00890",
@@ -455423,7 +455509,7 @@
   {
     "id": "L-VERIFIED-00893",
     "form": "бгъурыбгъу",
-    "literalMeaning": "dokuzar",
+    "literalMeaning": "Зыгуэр дэтхэнэми бгъу хуэзэу гуэшауэ.",
     "partOfSpeech": "num",
     "corpusFrequency": 6,
     "dialectVariants": {
@@ -455454,7 +455540,7 @@
     "literalMeaningSource": "translations.tr (yuksek)",
     "root": "бгъу",
     "etymologyType": "native",
-    "meaning": "dokuzar dokuzar, dokuzlu gruplar halinde",
+    "meaning": "Зыгуэр дэтхэнэми бгъу хуэзэу гуэшауэ.",
     "rootId": "R-BGHW",
     "dialect": "COMMON",
     "concept": "SURFACE",
@@ -455482,7 +455568,14 @@
     "tr": "dokuzar dokuzar, dokuzlu gruplar halinde",
     "en": "in nines, by nines, nine at a time",
     "ru": "по девять",
-    "ar": "تسعة في تسعة، كل تسعة تسعة"
+    "ar": "تسعة في تسعة، كل تسعة تسعة",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Зыгуэр дэтхэнэми бгъу хуэзэу гуэшауэ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-00894",
@@ -455538,7 +455631,7 @@
   {
     "id": "L-VERIFIED-00895",
     "form": "щхьэщышын",
-    "literalMeaning": "отвести кого-л",
+    "literalMeaning": "Зыгуэр лъагапӀэ гуэрым и Ӏуфэм е зыщхьэщытым бгъэдэшын.",
     "corpusFrequency": 6,
     "dialectVariants": {
       "adyghe": "щхьэщышын",
@@ -455574,7 +455667,7 @@
     "ipa": "/ɕħɐɕǝ'ʂǝn/",
     "root": "щхьэ",
     "etymologyType": "native",
-    "meaning": "kenarından alıp uzaklaştırmak, ayırmak",
+    "meaning": "Зыгуэр лъагапӀэ гуэрым и Ӏуфэм е зыщхьэщытым бгъэдэшын.",
     "rootId": "R-SH",
     "partOfSpeech": "verb",
     "dialect": "COMMON",
@@ -455595,7 +455688,14 @@
     "tr": "kenarından alıp uzaklaştırmak, ayırmak",
     "en": "lead or drive sb or sth away the edge of sth, away from sth lying on the edge of sth., tear sb away from sb or sth , separate sb or sth from sb or sth",
     "ru": "отвести кого-л",
-    "ar": "أبعد عن الحافة، فصل عن، انتزع من"
+    "ar": "أبعد عن الحافة، فصل عن، انتزع من",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Зыгуэр лъагапӀэ гуэрым и Ӏуфэм е зыщхьэщытым бгъэдэшын.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-00896",
@@ -455848,7 +455948,7 @@
   {
     "id": "L-VERIFIED-00901",
     "form": "бо",
-    "literalMeaning": "Ahır, tavla",
+    "literalMeaning": "Шы зыщӀэт псэуалъэ; шэщ.",
     "partOfSpeech": "noun",
     "corpusFrequency": 6,
     "dialectVariants": {
@@ -455884,7 +455984,7 @@
     "etymologyType": "native",
     "homonymGroupId": "HG-бо",
     "homonymIndex": 2,
-    "meaning": "ahır, tavla (bo)",
+    "meaning": "Шы зыщӀэт псэуалъэ; шэщ.",
     "rootId": "R-BO",
     "dialect": "COMMON",
     "concept": "STABLE_BARN",
@@ -455904,7 +456004,14 @@
     "tr": "ahır, tavla (bo)",
     "en": "stable, barn",
     "ru": "конюшня",
-    "ar": "إسطبل، حظيرة خيل"
+    "ar": "إسطبل، حظيرة خيل",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Шы зыщӀэт псэуалъэ; шэщ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-00902",
@@ -455993,7 +456100,7 @@
       "ar": "قشدة طازجة سائلة"
     },
     "etymologyType": "native",
-    "meaning": "taze sulu kaymak, hafif krema",
+    "meaning": "Шатэ пӀащӀэ, шатэ техагъащӀэ.",
     "wordFamilyId": "WF-ESHA",
     "rootId": "R-SH",
     "rootIds": [
@@ -456027,7 +456134,15 @@
     "tr": "taze sulu kaymak, hafif krema",
     "en": "fresh, watery sour cream",
     "ru": "свежая, жидкая сметана",
-    "ar": "قشدة طازجة سائلة"
+    "ar": "قشدة طازجة سائلة",
+    "literalMeaning": "Шатэ пӀащӀэ, шатэ техагъащӀэ.",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Шатэ пӀащӀэ, шатэ техагъащӀэ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-00904",
@@ -456271,7 +456386,7 @@
   {
     "id": "L-VERIFIED-00908",
     "form": "ужьыгун",
-    "literalMeaning": "сломить, подавить кого-л",
+    "literalMeaning": "Зыгуэрым и щхьэр егъэужэгъуауэ гъэсабырын.",
     "corpusFrequency": 6,
     "dialectVariants": {
       "adyghe": "ужьыгун",
@@ -456302,7 +456417,7 @@
     },
     "root": "жьы",
     "etymologyType": "native",
-    "meaning": "direncini kırmak, ezmek, sindirmek, alt etmek",
+    "meaning": "Зыгуэрым и щхьэр егъэужэгъуауэ гъэсабырын.",
     "rootId": "R-ZHY",
     "partOfSpeech": "verb",
     "dialect": "COMMON",
@@ -456323,7 +456438,14 @@
     "tr": "direncini kırmak, ezmek, sindirmek, alt etmek",
     "en": "break, subdue, overpower or overwhelm sb",
     "ru": "сломить, подавить кого-л",
-    "ar": "كسر شوكة، أخضع، قهر"
+    "ar": "كسر شوكة، أخضع، قهر",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Зыгуэрым и щхьэр егъэужэгъуауэ гъэсабырын.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-00910",
@@ -456555,7 +456677,7 @@
   {
     "id": "L-VERIFIED-00914",
     "form": "джэдэщ",
-    "literalMeaning": "Tavuk kümesi",
+    "literalMeaning": "Джэд щаӀыгъ, зыщӀэт псэуалъэ.",
     "partOfSpeech": "noun",
     "corpusFrequency": 6,
     "dialectVariants": {
@@ -456591,7 +456713,7 @@
     "root": "джэд",
     "wordFamilyId": "WF-DZHED",
     "etymologyType": "native",
-    "meaning": "Tavuk kümesi",
+    "meaning": "Джэд щаӀыгъ, зыщӀэт псэуалъэ.",
     "rootId": "R-DZHED",
     "dialect": "COMMON",
     "concept": "COOP",
@@ -456612,12 +456734,19 @@
     "en": "chicken coop, henhouse",
     "ru": "курятник, птичник",
     "ar": "قنّ الدجاج، حظيرة دواجن",
-    "ady": "чэтэщ"
+    "ady": "чэтэщ",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Джэд щаӀыгъ, зыщӀэт псэуалъэ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-00915",
     "form": "климат",
-    "literalMeaning": "климат Хьао Климат фаб",
+    "literalMeaning": "ЗыщӀыпӀэ гуэрым и метеорологическэ щытыкӀэр, абы махуэхэр кӀагъэпшагъэу, уэфӀу е уэлбанэу зэрыщыщытыр, хьэуам и щытыкӀэр, илъэс куэдым теухуауэ къэзыгъэлъагъуэ.",
     "partOfSpeech": "noun",
     "corpusFrequency": 6,
     "dialectVariants": {
@@ -456638,7 +456767,7 @@
       "*Климатым зихъуэжын."
     ],
     "etymologyType": "loanword",
-    "meaning": "iklim (coğrafya, klimat)",
+    "meaning": "ЗыщӀыпӀэ гуэрым и метеорологическэ щытыкӀэр, абы махуэхэр кӀагъэпшагъэу, уэфӀу е уэлбанэу зэрыщыщытыр, хьэуам и щытыкӀэр, илъэс куэдым теухуауэ къэзыгъэлъагъуэ.",
     "wordFamilyId": "WF-KLIMAT",
     "rootId": "R-KLIMAT",
     "rootIds": [
@@ -456666,7 +456795,14 @@
     "ru": "климат Хьао Климат фаб",
     "ar": "المناخ",
     "integrationPeriod": "post_diaspora_regional",
-    "donorLanguage": "ru"
+    "donorLanguage": "ru",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "ЗыщӀыпӀэ гуэрым и метеорологическэ щытыкӀэр, абы махуэхэр кӀагъэпшагъэу, уэфӀу е уэлбанэу зэрыщыщытыр, хьэуам и щытыкӀэр, илъэс куэдым теухуауэ къэзыгъэлъагъуэ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-00917",
@@ -456732,7 +456868,7 @@
   {
     "id": "L-VERIFIED-00918",
     "form": "вагъуэбэ",
-    "literalMeaning": "Delfin Takımyıldızı",
+    "literalMeaning": "КъуэкӀыпӀэ лъэныкъуэмкӀэ къыщыблэ вагъуэ зэрыбын.",
     "partOfSpeech": "noun",
     "corpusFrequency": 6,
     "dialectVariants": {
@@ -456770,7 +456906,7 @@
     "literalMeaningSource": "translations.tr (yuksek)",
     "root": "вагъ",
     "etymologyType": "native",
-    "meaning": "Delfin Takımyıldızı",
+    "meaning": "КъуэкӀыпӀэ лъэныкъуэмкӀэ къыщыблэ вагъуэ зэрыбын.",
     "rootId": "R-VAGHU",
     "dialect": "COMMON",
     "concept": "STAR",
@@ -456790,7 +456926,14 @@
     "tr": "Delfin Takımyıldızı",
     "en": "Taurus (constellation)",
     "ru": "созвездие Тельца",
-    "ar": "برج الثور (كوكبة نجمية)"
+    "ar": "برج الثور (كوكبة نجمية)",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "КъуэкӀыпӀэ лъэныкъуэмкӀэ къыщыблэ вагъуэ зэрыбын.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-00919",
