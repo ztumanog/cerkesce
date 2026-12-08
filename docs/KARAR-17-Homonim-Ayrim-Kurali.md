@@ -422,22 +422,31 @@ doğrulaması + HEAD-fark commit kontrolü) ile çalışır — batch başına 2
 kayıt, her batch kendi commit'iyle. Kullanıcı blanket onayı verdi
 (Amaltus teyidi concept şeridinde sürer).
 
-**KARAR-16 Concept Batch 21 (hazır, döngü sonrası uygulanacak — Amaltus
-KR-40k on-teyitli, Batch 59–61 notlarından):** 23 düzeltme önerisi + 9
-yeni kavram (UNITY, BROTH, ELEPHANT, MANY_TIMES, WIND_INSTRUMENT,
-UNDOUBTEDLY, VICTIM, ENGINEER, AMAZING) + VODKA registry değer düzeltmesi
-('duzıko'→'votka'). Öne çıkanlar: дэрбзэр `TONGUE→TAILOR`, хьэлу
-`FOOD→FLATBREAD`, уэзджынэ `PLANT→BELL`, аркъэ `FOOD_DRINK→VODKA`, ут
-`BACK→ASSEMBLY`, пыл `ANIMAL→ELEPHANT`, псыдзэ `EYEBROW→FLOOD`, тафэ
-`SKIN→PLAIN`, мэш-2 `RED→MILLET`, накъырэ `MORNING→WIND_INSTRUMENT`, щимэ
-`VESSEL→TRIANGLE`, шэчыншэу `PLANT_JUICE→UNDOUBTEDLY`, къэхьпэ
-`BRING_VERB→PROSTITUTE`, псэдзыгъэ `SELF_SACRIFICE→VICTIM`, задэ
-`GRANDFATHER→STEEP`, инженер `ONE→ENGINEER`, телъыджэлажьэ
-`MOUTH→AMAZING`, зыумысыжын `COME→CONFESS`, лэпс `MIND→BROTH`,
-къэджэдыхьын `MOVE→LOITER`, зэкъуэтыныгъэ `RELATIVE→UNITY`,
-иджыблагъэ `NOW→SOON`, апхуэдизрэ `DEGREE→MANY_TIMES`. Amaltus teyidiyle
-düşenler (concept doğru): асыхьэту `AT_THAT_HOUR`, къегъэлын `RESCUE`,
-гъэхъеин `MOVE`, псэемыблэжу `SELFLESSLY`, хъуржын `BAG`.
+**KARAR-16 Concept Batch 21 (2026-12-08, UYGULANDI — Amaltus KR-40k
+on-teyitli, kullanıcı blanket onayı, Batch 59–61 notlarından):** **22
+düzeltme** + registry'ye **9 yeni kavram** (UNITY, BROTH, ELEPHANT,
+MANY_TIMES, WIND_INSTRUMENT, UNDOUBTEDLY, VICTIM, ENGINEER, AMAZING) +
+VODKA registry değer düzeltmesi ('duzıko'→'votka'). `validate:data` PASS.
+Düzeltmeler: дэрбзэр `TONGUE→TAILOR`, зэкъуэтыныгъэ `RELATIVE→UNITY`,
+хьэлу `FOOD→FLATBREAD`, аркъэ `FOOD_DRINK→VODKA`, къэджэдыхьын
+`MOVE→LOITER`, лэпс `MIND→BROTH`, ут `BACK→ASSEMBLY`, пыл
+`ANIMAL→ELEPHANT`, иджыблагъэ `NOW→SOON`, псыдзэ `EYEBROW→FLOOD`, тафэ
+`SKIN→PLAIN`, апхуэдизрэ `DEGREE→MANY_TIMES`, мэш-2 `RED→MILLET`, накъырэ
+`MORNING→WIND_INSTRUMENT`, щимэ `VESSEL→TRIANGLE`, шэчыншэу
+`PLANT_JUICE→UNDOUBTEDLY`, къэхьпэ `BRING_VERB→PROSTITUTE`, псэдзыгъэ
+`SELF_SACRIFICE→VICTIM`, задэ `GRANDFATHER→STEEP`, инженер
+`ONE→ENGINEER`, телъыджэлажьэ `MOUTH→AMAZING`, зыумысыжын
+`COME→CONFESS`. Convergence: уэзджынэ `BELL` paralel oturum tarafından
+yapılmıştı. Amaltus teyidiyle düşenler (concept doğru): асыхьэту
+`AT_THAT_HOUR`, къегъэлын `RESCUE`, гъэхъеин `MOVE`, псэемыблэжу
+`SELFLESSLY`, хъуржын `BAG`.
+
+**Otomatik seri notları (2026-12-08):** zırhlı döngü B62'den itibaren
+koşuyor (batch başına 20 kayıt, her batch validate + koşullu commit).
+Paralel oturum V-paketi dosyadayken commit'ler doğru atlandı (B65–71,
+B75–77); kullanıcı da ayrı bir otomatik betik (25 kayıt/batch) çalıştırdı
+— iki hattın kayıtları bazı commit etiketlerine karıştı (geçmiş yeniden
+yazılmaz, veri içeride ve validate PASS).
 
 **Batch 36 düzeltmesi — тэрэз homonim ayrımı (2026-12-06, kullanıcı kaynak
 teyitli — native speaker; дыгэ-урыс + Адыгэбзэ псалъалъэ):** тэрэз **I** =
