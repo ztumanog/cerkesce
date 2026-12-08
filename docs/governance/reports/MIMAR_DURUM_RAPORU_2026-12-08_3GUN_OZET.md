@@ -1,16 +1,16 @@
 # Mimar Durum Raporu — 3 Günlük İlerleme Özeti (2026-12-06 → 2026-12-08)
 
-**Tarih:** 2026-12-08 18:08  
-**Kapsam:** `2026-12-06` – `2026-12-08` (toplam **532+ commit**: `2026-12-06`: `99` · `2026-12-07`: `89` · `2026-12-08`: `344+`)  
-**Durum:** Veri hijyeni, çeviri/alfabe/duplikasyon kuyrukları ve ADY/Palochka/P3 mutabakatı (`Paket 7–8`) kapatıldı (`izole ADY: 1.066 → 142`); `auto_syn.py 0` (`synonyms`) tüm `41.642` kaydın sonuna (`Batch 178`, `EOF=True`) ulaştı, tüm testler **1212/1212 PASS**.
+**Tarih:** 2026-12-08 18:39  
+**Kapsam:** `2026-12-06` – `2026-12-08` (toplam **533+ commit**: `2026-12-06`: `99` · `2026-12-07`: `89` · `2026-12-08`: `345+`)  
+**Durum:** Veri hijyeni, çeviri/alfabe/duplikasyon kuyrukları, ADY/Palochka/P3 mutabakatı (`Paket 7–9`: izole `ADY: 1.066 → 83`, `adyMismatch: 89 → 0`, `kbdMismatch: 36 → 0`) ve `dialectConverter.ts` kural motoru iyileştirmeleri kapatıldı; `auto_syn.py 0` (`synonyms`) tüm `41.642` kaydın sonuna (`Batch 178`, `EOF=True`) ulaştı, tüm testler **1212/1212 PASS**.
 
 ---
 
-## 1. Envanter ve Kapsama Değişimi (`2026-12-06 12:15` → `2026-12-08 18:08`)
+## 1. Envanter ve Kapsama Değişimi (`2026-12-06 12:15` → `2026-12-08 18:39`)
 
 | Ölçüt | `CURRENT_TEST_BASELINE` (`2026-12-06`) | Güncel (`2026-12-08`) | Not |
 |---|---:|---:|---|
-| `lexemes.json` | `41.824` | **`41.642`** | Şablon kopya / gizli `І` çiftlenmeleri & yanlış `ADY` etiketleri temizlendi (`KBD: 31.785 · COMMON: 7.447 · ADY: 2.410`) |
+| `lexemes.json` | `41.824` | **`41.642`** | Şablon kopya / gizli `І` çiftlenmeleri & yanlış `ADY` etiketleri temizlendi (`KBD: 31.797 · COMMON: 7.456 · ADY: 2.389`) |
 | `roots.json` | `4.689` | **`4.696`** | `Boş rootId: 0` · `Boş rootId native: 0` · `Üyesiz root: 0` |
 | `word_families` / `families` | `8.091` | **`7.981`** | `Boş wordFamilyId: 0` (`%100,00`) · `Üyesiz WF: 0` · `0` sapma |
 | `explanations` dolu | `905` | **`5.181`** | Apashev (`Batch 35..173`) + KLOS (`109` commit) açıklamaları |
@@ -46,6 +46,12 @@
   - `1.066` izole `ADY` kaydı (`534` `L-KHEKHYGUE-*` + `13` yerelde eşleşen `L-HAKUNOV-PLANT-*` + `519` canlı [adigebze.org](https://adigebze.org) / [cerkessozluk.com](https://www.cerkessozluk.com) taraması) tamamen denetlenip izole `ADY` kuyruğu **`1.066 → 142`**'ye indirildi.
   - Yanlış `ADY` etiketiyle alınan **`549`** `L-KHEKHYGUE-*` (*Sherdzhes Aliy, Yahuemyifashcheu*) ve **`349`** tek kelimelik `Abaze İbrahim Alhas / Bağ / Bişo` + KBD imla/notlu kayıt **`ADY → KBD`**, **`12`** Ortak kelime **`COMMON`** yapıldı; `106` kayıttaki yanıltıcı `(Batı)/(Adığece)` `tr` etiketi `(Doğu)/(Kabardeyce)` ile değiştirildi (`TR exact/ci dups: 0`).
   - **`66` yeni `dialectVariants` köprüsü** eklendi (`17` web `ADY→KBD` + `12` yerel `L-HAKUNOV-PLANT-*` + `25` web `KBD→ADY` + `12` `COMMON`) ve `L-ABAZE-P6-006` (`гъо`: `ökseotu → in, hayvan yuvası; kula`), `L-KEK1AUE` (`en: popular`), `L-AKHUSHCH`, `L-GURYSHCHTE` hataları düzeltildi.
+- **Lehçe Dönüştürücü İyileştirmesi (`654586de`, [dialectConverter.ts](file:///d:/projeler/Cerkesce/src/lib/dialectConverter.ts)):**
+  - Kopya `MANUAL_*`/`EXACT` artıkları temizlendi, `HUVAJ_ADY_TO_KBD_NORM` & `HUVAJ_KBD_TO_ADY_NORM` (`U+04C0` Palochka-duyarlı haritalar), `мафӀэгу ↔ мэшӀоку` düzeltmesi ve 3 `ADY→KBD` kural düzeltmesi (`ао→эу` sıralaması, genel `дз→з` iptali, `ф(?![Ӏӏ])` koruması) uygulandı; `dialectBulk` başarımı **`ADY→KBD %78,6 → %91,4`** (`10.042/10.981`) ve **`KBD→ADY %87,7 → %94,7`** (`10.399/10.981`) seviyesine yükseldi.
+- **Temizlik Paketi 9 (`114` kayıt, `amaltus.com` doğrulaması):**
+  - Kalan `ady != dv.adyghe` (**`2 → 0`**: `L-SHCH-EK-YP-E` `чӀэкӀыпӀ`, `L-WIKT-KBD-31142` `гъэшӀэн`) ve `KBD form != dv.kabardian` (**`36 → 0`**: `25` parantezli `(н)/(э)/(а)/(рэ)/(кӀэ)` madde başı temizliği, `L-KBD-01092` `еi → еи`, `L-BITKI-00214` `ЩШ → ШӀ/ЩӀ`, `L-AUTO-01592/01639` çift boşluklar, `L-GUZEVAK1UE`/`L-CHYRBYSHGEZHA`/`L-ADEKUESHH`/`L-SHHYASHE`/`L-PSYZHY`, `L-DEKHASHCHKHYN` & `L-VERIFIED-00059` `KBD → ADY`) sıfırlandı.
+  - `12` kısmi `KBD` kaydında (`L-WIKT-KBD-27995`..`30828`) eksik `dv.kabardian` alanı kapatıldı.
+  - `amaltus.com` üzerinden taranan `152` kayıt (`142` izole `ADY` + `6` tek taraflı `ADY` + `4` uyuşmazlık) sonucunda **`9`** `COMMON`, **`14`** `KBD` ayrıştırıldı ve **`41`** `ADY→KBD` çifti eklendi; izole `ADY` sayısı **`142 → 83`**'e indirildi (`11.033` farklı `dialectVariants` çiftinde `ADY→KBD %91,0 · KBD→ADY %94,2`).
 
 ### D. Açıklamalar (`explanations`) & Eşanlamlılar (`synonyms`) Otomasyonu
 - **Apashev + KLOS Açıklamaları:** `Apashev Batch 35..173` (`81` commit) ve `data(klos)` (`109` commit) ile toplam `explanations` **`905 → 5.181`** oldu.
@@ -55,8 +61,8 @@
 
 ## 3. Doğrulama ve Test Durumu
 
-- **Son tam veri + kod testleri (Batch 178 EOF & Temizlik Paketi 7–8 sonrasında doğrulandı):**
+- **Son tam veri + kod testleri (`654586de` & Temizlik Paketi 9 sonrasında doğrulandı):**
   - `npm run validate:data`: **`22/22 PASS`** (`0` sapma, `0` kırık/üyesiz ref, `0` ADR-GOV-018 ihlali)
   - `npm run test:cert`: **`22/22` dosya, `92/92` test PASS** (`DC-001: 38/38`)
-  - `npx vitest run --maxWorkers=1`: **`198/198` dosya, `1120/1120` test PASS** (toplam **`1212/1212 PASS`**; `dialectBulk`: `10.981` çift)
-  - `npm run report:governance` (`public/admin-reports/*.json`): `Mükerrer ID: 0`, `Kırık/Üyesiz root & WF: 0`, `TR/EN/RU/AR boş: 0`, `TR/EN Kiril/Arapça: 0`, `RU Latin kelime: 0`, `TR İngilizce A/B: 0/0`, `TR == EN: 0`, `concept != conceptId: 37` *(paralel `Concept Batch 30` kaynaklı)*, `WF asılı concept: 1`, `Apazhev: 518 (ADY: 0)`, `Çoklu-lehçe form: 3 (ADY+COMMON)`, `Form duplikasyon grubu: 40 form / 86 kayıt`.
+  - `npx vitest run --maxWorkers=1`: **`198/198` dosya, `1120/1120` test PASS** (toplam **`1212/1212 PASS`**; `dialectBulk`: `11.033` çift)
+  - `npm run report:governance` (`public/admin-reports/*.json`): `Mükerrer ID: 0`, `Kırık/Üyesiz root & WF: 0`, `TR/EN/RU/AR boş: 0`, `TR/EN Kiril/Arapça: 0`, `RU Latin kelime: 0`, `TR İngilizce A/B: 0/0`, `TR == EN: 0`, `concept != conceptId: 52`, `WF asılı concept: 1`, `Apazhev: 518 (ADY: 0)`, `Çoklu-lehçe form: 3 (ADY+COMMON)`, `Form duplikasyon grubu: 40 form / 86 kayıt`.
