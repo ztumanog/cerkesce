@@ -285416,7 +285416,7 @@
     },
     "root": "щхьэ",
     "etymologyType": "native",
-    "meaning": "ÇETİN",
+    "meaning": "НэпсеигъэкӀэ езым нэхъыбэ зрихьэлӀэну, зригъэгъуэтыну хэт.",
     "dialect": "KBD",
     "rootId": "R-SHCHH",
     "legacyIds": [
@@ -285447,6 +285447,14 @@
     "ar": "أناني، جشع، محب لذاته",
     "synonyms": [
       "НЭПСЕЙ"
+    ],
+    "literalMeaning": "НэпсеигъэкӀэ езым нэхъыбэ зрихьэлӀэну, зригъэгъуэтыну хэт.",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "НэпсеигъэкӀэ езым нэхъыбэ зрихьэлӀэну, зригъэгъуэтыну хэт.",
+        "source": "Apaşev 2008"
+      }
     ]
   },
   {
@@ -285472,7 +285480,7 @@
       "*Мобдеж щыт щӀалэр соцӀыху."
     ],
     "etymologyType": "loanword",
-    "meaning": "şurada, karşıda, öte yanda",
+    "meaning": "Мобы и деж, мо щӀыпӀэм.",
     "wordFamilyId": "WF-MO",
     "rootId": "R-MO",
     "rootIds": [
@@ -285505,7 +285513,15 @@
     "tr": "şurada, karşıda, öte yanda",
     "en": "there, over there",
     "ru": "вон там",
-    "ar": "هناك، في ذلك المكان"
+    "ar": "هناك، في ذلك المكان",
+    "literalMeaning": "Мобы и деж, мо щӀыпӀэм.",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Мобы и деж, мо щӀыпӀэм.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-THEGURYMAGHUE",
@@ -285546,7 +285562,7 @@
     },
     "root": "тхьэ",
     "etymologyType": "native",
-    "meaning": "öngörü",
+    "meaning": "ГъащӀэмрэ дуней къэхъукъащӀэхэмрэ куууэ щыгъуазэ, къэхъунур къэзыщӀэф, къыбжезыӀэф (псысэхэм, таурыхъхэм зэрыжаӀэмкӀэ).",
     "rootId": "R-TH",
     "dialect": "COMMON",
     "legacyIds": [
@@ -285574,6 +285590,14 @@
     "ar": "توقع",
     "synonyms": [
       "IЭЗЭ"
+    ],
+    "literalMeaning": "ГъащӀэмрэ дуней къэхъукъащӀэхэмрэ куууэ щыгъуазэ, къэхъунур къэзыщӀэф, къыбжезыӀэф (псысэхэм, таурыхъхэм зэрыжаӀэмкӀэ).",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "ГъащӀэмрэ дуней къэхъукъащӀэхэмрэ куууэ щыгъуазэ, къэхъунур къэзыщӀэф, къыбжезыӀэф (псысэхэм, таурыхъхэм зэрыжаӀэмкӀэ).",
+        "source": "Apaşev 2008"
+      }
     ]
   },
   {
@@ -285679,7 +285703,7 @@
     },
     "root": "фэ",
     "etymologyType": "loanword",
-    "meaning": "hayvan sulama yalağı, suvat, sulak yer",
+    "meaning": "Ӏэщыр псы егъэфэныгъэ.",
     "rootId": "R-PS",
     "dialect": "COMMON",
     "legacyIds": [
@@ -285705,12 +285729,20 @@
     "tr": "hayvan sulama yalağı, suvat, sulak yer",
     "en": "watering (hole, place, trough); watering (of cattle)",
     "ru": "водопой (поение скота)",
-    "ar": "مشرب، حوض سقي الماشية"
+    "ar": "مشرب، حوض سقي الماشية",
+    "literalMeaning": "Ӏэщыр псы егъэфэныгъэ.",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Ӏэщыр псы егъэфэныгъэ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-SHCHHEXUE-SHCHHEXUEU",
     "form": "щхьэхуэ-щхьэхуэу",
-    "literalMeaning": "по отдельности, отдельно друг от друга, врозь",
+    "literalMeaning": "Зэпэщхьэхуэу, зэрызхэу.",
     "partOfSpeech": "adv",
     "corpusFrequency": 10,
     "dialectVariants": {
@@ -285748,7 +285780,7 @@
     ],
     "root": "щхьэ",
     "etymologyType": "native",
-    "meaning": "ayrı ayrı, her biri kendi başına, tek tek",
+    "meaning": "Зэпэщхьэхуэу, зэрызхэу.",
     "dialect": "KBD",
     "rootId": "R-SHCHH",
     "legacyIds": [
@@ -285774,12 +285806,19 @@
     "ar": "على حدة، كلٌّ على انفراد",
     "synonyms": [
       "ЩХЬЭХУЭУ"
+    ],
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Зэпэщхьэхуэу, зэрызхэу.",
+        "source": "Apaşev 2008"
+      }
     ]
   },
   {
     "id": "L-KHARZYNESHCH",
     "form": "хъарзынэщ",
-    "literalMeaning": "güzelce, iyi bir şekilde",
+    "literalMeaning": "Хъунщ, фӀыщ, содэ.",
     "partOfSpeech": "interj",
     "corpusFrequency": 10,
     "dialectVariants": {
@@ -285814,7 +285853,7 @@
     "literalMeaningSource": "translations.ru->tr (orta)",
     "root": "нэ",
     "etymologyType": "native",
-    "meaning": "peki, güzel, harika, tamam",
+    "meaning": "Хъунщ, фӀыщ, содэ.",
     "dialect": "KBD",
     "dialectNote": "Kbd kaynakli",
     "frequency": 10,
@@ -285839,7 +285878,14 @@
     "tr": "peki, güzel, harika, tamam",
     "en": "okay, good, fine, nice",
     "ru": "ладно, хорошо",
-    "ar": "حسناً، طيّب، جميل"
+    "ar": "حسناً، طيّب، جميل",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Хъунщ, фӀыщ, содэ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-ZERYZEHEN",
@@ -286099,7 +286145,7 @@
   {
     "id": "L-KEEGHEXUEBEN",
     "form": "къэгъэхуэбэн",
-    "literalMeaning": "каузатив к къэхуэбэн / Къэхуэбэн пс",
+    "literalMeaning": "Къэхуэбэн псалъэм и каузатив.",
     "corpusFrequency": 10,
     "dialectVariants": {
       "adyghe": "къэгъэхуэбэн",
@@ -286132,7 +286178,7 @@
     ],
     "root": "хъум",
     "etymologyType": "native",
-    "meaning": "ısıtmak, ılıtmak",
+    "meaning": "Къэхуэбэн псалъэм и каузатив.",
     "rootId": "R-XUEB",
     "partOfSpeech": "verb",
     "dialect": "COMMON",
@@ -286156,12 +286202,19 @@
     "tr": "ısıtmak, ılıtmak",
     "en": "warm up, heat up, make warm",
     "ru": "согреть, нагреть",
-    "ar": "سخّن، دفّأ"
+    "ar": "سخّن، دفّأ",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Къэхуэбэн псалъэм и каузатив.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-TEPSHCHEN",
     "form": "тепщэн",
-    "literalMeaning": "господствовать, властвовать над ке",
+    "literalMeaning": "Зыгуэрхэр пӀэщӀэлъу, зыгуэрхэм уриунафэщӀу щытын.",
     "corpusFrequency": 10,
     "dialectVariants": {
       "adyghe": "тепщэн",
@@ -286191,7 +286244,7 @@
     },
     "root": "пщэд",
     "etymologyType": "native",
-    "meaning": "hükmetmek",
+    "meaning": "Зыгуэрхэр пӀэщӀэлъу, зыгуэрхэм уриунафэщӀу щытын.",
     "rootId": "R-PSHCHA",
     "partOfSpeech": "verb",
     "dialect": "COMMON",
@@ -286215,12 +286268,19 @@
     "tr": "hükmetmek",
     "en": "dominate, rule over sb or sth",
     "ru": "господствовать, властвовать над ке",
-    "ar": "يُسيطر"
+    "ar": "يُسيطر",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Зыгуэрхэр пӀэщӀэлъу, зыгуэрхэм уриунафэщӀу щытын.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-BEYAUN",
     "form": "бэяун",
-    "literalMeaning": "прекратить какое-л",
+    "literalMeaning": "УвыӀэн, сабырын.",
     "corpusFrequency": 10,
     "dialectVariants": {
       "adyghe": "быяун",
@@ -286241,7 +286301,7 @@
       "*Фоч уэ макъыр бэяуащ."
     ],
     "etymologyType": "loanword",
-    "meaning": "dinmek, durmak, kesilmek (yağmur, ağrı vb.)",
+    "meaning": "УвыӀэн, сабырын.",
     "wordFamilyId": "WF-BEYAU",
     "rootId": "R-BEYAU",
     "partOfSpeech": "verb",
@@ -286272,12 +286332,19 @@
     "en": "stop doing sth, halt sth, cease an activity, go away (about rain, pain, etc.)",
     "ru": "прекратить какое-л",
     "ar": "هدأ، سكن، توقّف (المطر أو الألم)",
-    "ady": "быяун"
+    "ady": "быяун",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "УвыӀэн, сабырын.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-IGHUEDZHE",
     "form": "игъуэджэ",
-    "literalMeaning": "sakincali",
+    "literalMeaning": "ЕмыкӀу, емызэгъ, укӀытэгъуэ зыпылъ.",
     "partOfSpeech": "adj",
     "corpusFrequency": 10,
     "dialectVariants": {
@@ -286316,7 +286383,7 @@
     ],
     "root": "гъусэ",
     "etymologyType": "native",
-    "meaning": "ayıplanacak, kınanacak, yakışıksız",
+    "meaning": "ЕмыкӀу, емызэгъ, укӀытэгъуэ зыпылъ.",
     "rootId": "R-NUM",
     "dialect": "COMMON",
     "legacyIds": [
@@ -286343,7 +286410,14 @@
     "en": "reprehensible, improper, objectionable",
     "ru": "предосудительный, достойный порицания",
     "ar": "مستنكر، مشين، غير لائق",
-    "ady": "игъуадж"
+    "ady": "игъуадж",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "ЕмыкӀу, емызэгъ, укӀытэгъуэ зыпылъ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-ZEPRYUUE",
@@ -286381,7 +286455,7 @@
     },
     "root": "пэ",
     "etymologyType": "native",
-    "meaning": "across",
+    "meaning": "ӀуфитӀыр е лъэныкъуитӀыр зэлъигъэӀэсу, зэпрыкӀыу, и бгъуагъымкӀэ кӀуэуэ.",
     "rootId": "R-U",
     "dialect": "COMMON",
     "legacyIds": [
@@ -286406,12 +286480,20 @@
     "tr": "across",
     "en": "crosswise, across",
     "ru": "поперёк",
-    "ar": "بالعرض، بشكل متقاطع"
+    "ar": "بالعرض، بشكل متقاطع",
+    "literalMeaning": "ӀуфитӀыр е лъэныкъуитӀыр зэлъигъэӀэсу, зэпрыкӀыу, и бгъуагъымкӀэ кӀуэуэ.",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "ӀуфитӀыр е лъэныкъуитӀыр зэлъигъэӀэсу, зэпрыкӀыу, и бгъуагъымкӀэ кӀуэуэ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-IRIZHEN",
     "form": "ирижэн",
-    "literalMeaning": "бежать по чему-л",
+    "literalMeaning": "Зыгуэрым тету жэкӀэ кӀуэн.",
     "corpusFrequency": 10,
     "dialectVariants": {
       "adyghe": "ирижэн",
@@ -286443,7 +286525,7 @@
     },
     "root": "блэ",
     "etymologyType": "native",
-    "meaning": "boyunca koşmak, üzerinden hızla kayıp gitmek",
+    "meaning": "Зыгуэрым тету жэкӀэ кӀуэн.",
     "rootId": "R-BLE",
     "partOfSpeech": "verb",
     "dialect": "COMMON",
@@ -286467,12 +286549,19 @@
     "tr": "boyunca koşmak, üzerinden hızla kayıp gitmek",
     "en": "run or glide along something",
     "ru": "бежать по чему-л.; скользить по чему-л.",
-    "ar": "جرى بمحاذاة، ركض على طول"
+    "ar": "جرى بمحاذاة، ركض على طول",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Зыгуэрым тету жэкӀэ кӀуэн.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-TOPYSHE",
     "form": "топышэ",
-    "literalMeaning": "Top güllesi",
+    "literalMeaning": "Хъурейуэ, е хуэпапцӀэу топыр зэраузэд, зыгуэрхэм зэреуэр.",
     "partOfSpeech": "noun",
     "corpusFrequency": 10,
     "dialectVariants": {
@@ -286508,7 +286597,7 @@
     "literalMeaningSource": "translations.tr (yuksek)",
     "root": "шэ",
     "etymologyType": "native",
-    "meaning": "Top güllesi",
+    "meaning": "Хъурейуэ, е хуэпапцӀэу топыр зэраузэд, зыгуэрхэм зэреуэр.",
     "rootId": "R-SHE2",
     "dialect": "COMMON",
     "legacyIds": [
@@ -286535,7 +286624,14 @@
     "tr": "Top güllesi",
     "en": "cannon ball, artillery shell",
     "ru": "ядро пушки, артиллерийский снаряд",
-    "ar": "قذيفة مدفع، قنبلة"
+    "ar": "قذيفة مدفع، قنبلة",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Хъурейуэ, е хуэпапцӀэу топыр зэраузэд, зыгуэрхэм зэреуэр.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-TEGHEPSEN",
@@ -286668,7 +286764,7 @@
   {
     "id": "L-SAME",
     "form": "самэ",
-    "literalMeaning": "Yığın",
+    "literalMeaning": "Зэхуэтхъусауэ, зэтекӀутауэ зэтелъ гуэрхэр.",
     "partOfSpeech": "noun",
     "corpusFrequency": 10,
     "dialectVariants": {
@@ -286704,7 +286800,7 @@
     "literalMeaningSource": "translations.tr (yuksek)",
     "root": "Ӏэ",
     "etymologyType": "native",
-    "meaning": "yığın, öbek, küme",
+    "meaning": "Зэхуэтхъусауэ, зэтекӀутауэ зэтелъ гуэрхэр.",
     "oldFamily": "WF-1E",
     "wordFamilyId": "WF-FOOD-",
     "rootId": "R-1E",
@@ -286732,6 +286828,13 @@
     "ar": "كومة، كدس، ركام",
     "synonyms": [
       "IЭТЭ"
+    ],
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Зэхуэтхъусауэ, зэтекӀутауэ зэтелъ гуэрхэр.",
+        "source": "Apaşev 2008"
+      }
     ]
   },
   {
@@ -286836,11 +286939,11 @@
     "audioUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7b/%D0%93%D1%83286%D0%B3%D1%83%D0%BA%D1%8A%D1%8B%D0%B4%D1%8D%D0%BC%D1%8B%D0%B6.ogg",
     "root": "гу",
     "etymologyType": "native",
-    "meaning": "keyifsiz, hasta, dermanı kesik",
+    "meaning": "Сымаджагъэ мащӀэ зыдэзыгъуэ, гъейшейуэ щыт.",
     "dialect": "KBD",
     "dialectNote": "Kbd kaynakli",
     "frequency": 10,
-    "literalMeaning": "hevessiz, isteksiz",
+    "literalMeaning": "Сымаджагъэ мащӀэ зыдэзыгъуэ, гъейшейуэ щыт.",
     "rootId": "R-GU",
     "legacyIds": [
       "L-CORPUS-03849"
@@ -286865,7 +286968,14 @@
     "tr": "keyifsiz, hasta, dermanı kesik",
     "en": "ill, sick, ailing",
     "ru": "больной, хворый",
-    "ar": "مريض، عليل، سقيم"
+    "ar": "مريض، عليل، سقيم",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Сымаджагъэ мащӀэ зыдэзыгъуэ, гъейшейуэ щыт.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-TEMYXUEN",
@@ -286933,7 +287043,7 @@
   {
     "id": "L-TEGHELHYN",
     "form": "тегъэлъын",
-    "literalMeaning": "каузатив к телъын / Телъын псалъэм",
+    "literalMeaning": "Телъын псалъэм и каузатив.",
     "corpusFrequency": 10,
     "dialectVariants": {
       "adyghe": "тегъэлъын",
@@ -286962,7 +287072,7 @@
       "*ПкӀэунэм тегъэлъын."
     ],
     "etymologyType": "native",
-    "meaning": "üzerine koymak, yatırmak",
+    "meaning": "Телъын псалъэм и каузатив.",
     "rootId": "R-THEGHE",
     "partOfSpeech": "verb",
     "dialect": "COMMON",
@@ -286986,7 +287096,14 @@
     "tr": "üzerine koymak, yatırmak",
     "en": "sb or sth",
     "ru": "каузатив к телъын / Телъын псалъэм",
-    "ar": "يتركه على، يدعه موضوعاً على، يدعه مستلقياً على"
+    "ar": "يتركه على، يدعه موضوعاً على، يدعه مستلقياً على",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Телъын псалъэм и каузатив.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-TEGHEZHYN",
@@ -287178,7 +287295,7 @@
   {
     "id": "L-SHCHTEGHUE",
     "form": "щтэгъуэ",
-    "literalMeaning": "страшный, вызывающий чувство страха / Узыгъащтэ гуэр",
+    "literalMeaning": "Узыгъащтэ гуэр (п. п. хъыбар, къэхъукъащӀэ).",
     "partOfSpeech": "adj",
     "corpusFrequency": 10,
     "dialectVariants": {
@@ -287212,7 +287329,7 @@
     ],
     "root": "блэ",
     "etymologyType": "native",
-    "meaning": "korkunç, ürkütücü; makul",
+    "meaning": "Узыгъащтэ гуэр (п. п. хъыбар, къэхъукъащӀэ).",
     "rootId": "R-BLE",
     "dialect": "COMMON",
     "legacyIds": [
@@ -287241,6 +287358,13 @@
     "ar": "مخيف",
     "synonyms": [
       "ШЫНАГЪУЭ"
+    ],
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Узыгъащтэ гуэр (п. п. хъыбар, къэхъукъащӀэ).",
+        "source": "Apaşev 2008"
+      }
     ]
   },
   {
@@ -287312,7 +287436,7 @@
   {
     "id": "L-PSELHEGHUEY",
     "form": "псэлъэгъуей",
-    "literalMeaning": "silent, taciturn",
+    "literalMeaning": "Псэлъэн зи жагъуэ, псалъэ зи жьэм къыжьэдэкӀыгъуей.",
     "partOfSpeech": "adj",
     "corpusFrequency": 10,
     "dialectVariants": {
@@ -287352,7 +287476,7 @@
     "literalMeaningSource": "translations.ru->tr (orta)",
     "root": "псэ",
     "etymologyType": "native",
-    "meaning": "ağzı sıkı, az konuşan",
+    "meaning": "Псэлъэн зи жагъуэ, псалъэ зи жьэм къыжьэдэкӀыгъуей.",
     "rootId": "R-PSE",
     "dialect": "COMMON",
     "legacyIds": [
@@ -287378,7 +287502,14 @@
     "tr": "ağzı sıkı, az konuşan",
     "en": "taciturn, withdrawn",
     "ru": "неразговорчивый, замкнутый",
-    "ar": "قليل الكلام، كتوم، منطوٍ"
+    "ar": "قليل الكلام، كتوم، منطوٍ",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Псэлъэн зи жагъуэ, псалъэ зи жьэм къыжьэдэкӀыгъуей.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-LHEKHUESHCH",
@@ -287451,7 +287582,7 @@
   {
     "id": "L-LHAGHUNLHAGHU",
     "form": "лъагъунлъагъу",
-    "literalMeaning": "посещение кого-л",
+    "literalMeaning": "Зэгъэлъагъун щхьэкӀэ зыгуэрым (Ӏыхьлым, ныбжьэгъум) и деж кӀуэныгъэ.",
     "partOfSpeech": "noun",
     "corpusFrequency": 10,
     "dialectVariants": {
@@ -287480,7 +287611,7 @@
     "root": "лъагъу",
     "wordFamilyId": "WF-LA_1",
     "etymologyType": "native",
-    "meaning": "görüşme, hal hatır sorma ziyareti",
+    "meaning": "Зэгъэлъагъун щхьэкӀэ зыгуэрым (Ӏыхьлым, ныбжьэгъум) и деж кӀуэныгъэ.",
     "rootId": "R-LA_1",
     "dialect": "COMMON",
     "legacyIds": [
@@ -287504,7 +287635,14 @@
     "en": "visiting someone (e.g. family, friends) for the purpose of seeing or spending time with them",
     "ru": "посещение кого-л",
     "ar": "زيارة، تواصل وصلة رحم",
-    "ady": "лъэгъуфакӏу"
+    "ady": "лъэгъуфакӏу",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Зэгъэлъагъун щхьэкӀэ зыгуэрым (Ӏыхьлым, ныбжьэгъум) и деж кӀуэныгъэ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-XEPLHYHA",
@@ -287574,7 +287712,7 @@
   {
     "id": "L-SHCHYGHEGHUEZEN",
     "form": "щыгъэгъуэзэн",
-    "literalMeaning": "каузатив к щыгъуэзэн / Щыгъуэзэн пс",
+    "literalMeaning": "Щыгъуэзэн псалъэм и каузатив.",
     "corpusFrequency": 10,
     "dialectVariants": {
       "adyghe": "щыгъэгъуэзэн",
@@ -287603,7 +287741,7 @@
     "root": "щы",
     "wordFamilyId": "WF-SHCH",
     "etymologyType": "native",
-    "meaning": "bilgilendirmek, haberdar edip aşina kılmak (Doğu)",
+    "meaning": "Щыгъуэзэн псалъэм и каузатив.",
     "rootId": "R-SHCH",
     "partOfSpeech": "verb",
     "dialect": "COMMON",
@@ -287627,7 +287765,14 @@
     "tr": "bilgilendirmek, haberdar edip aşina kılmak (Doğu)",
     "en": "familiarize",
     "ru": "каузатив к щыгъуэзэн / Щыгъуэзэн пс",
-    "ar": "أطلع على، عرّف بـ، أخبر"
+    "ar": "أطلع على، عرّف بـ، أخبر",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Щыгъуэзэн псалъэм и каузатив.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-SEMB",
