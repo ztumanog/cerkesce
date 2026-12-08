@@ -94261,12 +94261,14 @@
     "partOfSpeech": "noun",
     "corpusFrequency": 87,
     "dialectVariants": {
-      "adyghe": null,
+      "adyghe": "тыгъэ",
       "kabardian": "тыгъэ"
     },
     "notes": "Corpus v1.0 (freq: 87, lang: kbd, source: 0.Ady-Ady_AIG)",
     "examples": [
-      "Нарт хасэм Сосрыкъуэ щагъафӀэ, тыгъэ куэдхэр къыхуащӀри.. къожьэж."
+      "Нарт хасэм Сосрыкъуэ щагъафӀэ, тыгъэ куэдхэр къыхуащӀри.. къожьэж.",
+      "Абы и уней тхылъ хъумапIэм щыщу экземпляр 300-м щIигъу библиотекэм тыгъэ хуищIащ. (Адыгэ псалъэ, 2010)",
+      "СагъэлъапIэу тыгъэ къысхуащIа щIыхь тхылъыр ныпхузогъэхь. (Адыгэ псалъэ, 2020)"
     ],
     "isLemma": true,
     "translations": {
@@ -94280,17 +94282,17 @@
     ],
     "derivation": {
       "rootIds": [
-        "R-GU"
+        "R-TY"
       ],
       "morphemeIds": [],
-      "rule": "compound"
+      "rule": "derivation"
     },
     "ipa": "/'tǝʁɐ/",
-    "root": "гу",
+    "root": "ты",
     "etymologyType": "native",
-    "meaning": "Саугъэт.",
+    "meaning": "hediye, armağan",
     "dialect": "COMMON",
-    "dialectNote": "KBD esas: тыгъэ = hediye. Kök: ты- (vermek, 1. aile). Mastar: тын -> тыгъэ = verilen şey. DİKKAT: ADY тыгъэ = güneş, ayrı madde. DİKKAT: ты- (durmak / üstünde) ayrı aileler.",
+    "dialectNote": "Ortak (KBD + ADY): тыгъэ = hediye, armağan. DİKKAT: ADY тыгъэ = güneş (L-TYGHE-SUN-ADY) ayrı eşsesli maddedir.",
     "wordFamilyId": "WF-TY",
     "literalMeaning": "Саугъэт.",
     "rootId": "R-TY",
@@ -94302,10 +94304,10 @@
     "pos": "noun",
     "senses": [
       {
-        "tr": "KBD: hediye, armağan | YENİ ADY: güneş",
-        "en": "KBD: gift, present | ADY: sun",
-        "ru": "KBD: дар, подарок | ADY: солнце",
-        "ar": "الشمس",
+        "tr": "hediye, armağan",
+        "en": "gift, present",
+        "ru": "дар, подарок",
+        "ar": "هدية",
         "translations": {
           "ar": "هدية"
         }
@@ -2204063,7 +2204065,7 @@
   {
     "id": "L-TYGHE-SUN-ADY",
     "form": "тыгъэ",
-    "dialect": "COMMON",
+    "dialect": "ADY",
     "pos": "noun",
     "partOfSpeech": "noun",
     "meaning": "güneş (Adığece)",
@@ -2204096,7 +2204098,7 @@
     "etymologyType": "native",
     "isLemma": true,
     "source": "Adyghe core lexicon (Batı Çerkesçesi)",
-    "note": "KBD тыгъэ (hediye, armağan) ile sesteş; ADY güneş kaydı.",
+    "note": "ADY (Batı Çerkesçesi) 'güneş' kaydı; KBD karşılığı дыгъэ (L-DYGHE)'dir. Ortak 'hediye' anlamındaki тыгъэ (L-TYGHE) ile eşseslidir.",
     "dialectNote": "ADY lehçe: тыгъэ = güneş. KBD esas: дыгъэ. DİKKAT: KBD тыгъэ = hediye, ayrı madde.",
     "ipa": "/təʁɐ/",
     "ipaSource": "form-derived",
@@ -2204105,10 +2204107,14 @@
     "ru": "солнце (адыг.)",
     "concept": "SUN",
     "examples": [
-      {
-        "sentence": "Нарт хасэм Сосрыкъуэ щагъафӀэ, тыгъэ куэдхэр къыхуащӀри.. къожьэж.",
-        "source": "1.Ady-Ady_AP"
-      }
+      "Чъыгэешхор зышъхьарымытыжь зэрыджэе чъыг цӏыкӏум тыгъэ къытепсэ зэхъум зиштагъ, кошагъэ. (Адыгэ Макъ, 04.02.2013)",
+      "Тыгъэ плъыжьышхом ыкъуапэ хы кӏышъом зынэсым, Шъэбэкъу иш зырыригъэтӏагъ. (Мэщбэшӏэ Исхьакъ, 2003)",
+      "Куэд щӀауэ бзэм хэтщ бзэгулъэдакъэ спирант гъ, хъ-хэр: бгъэ, гъаблэ, гъэгъа, дыгъэ/тыгъэ... (Урыс Хьэталий, 2000)"
+    ],
+    "sources": [
+      "Adyghe core lexicon (Batı Çerkesçesi)",
+      "Адыгэ Макъ",
+      "МэщбэшӀэ Исхьакъ"
     ]
   },
   {
