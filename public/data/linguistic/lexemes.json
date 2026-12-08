@@ -263191,7 +263191,15 @@
     "tr": "bir süre, bir müddet, biraz",
     "en": "for a while, awhile, for a short time",
     "ru": "некоторое время",
-    "ar": "برهة، فترة وجيزة، حيناً"
+    "ar": "برهة، فترة وجيزة، حيناً",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Зы зэман гуэр, зэман мащӀэ.",
+        "source": "Apaşev 2008"
+      }
+    ],
+    "literalMeaning": "Зы зэман гуэр, зэман мащӀэ."
   },
   {
     "id": "L-UERSERYZH",
@@ -263258,7 +263266,7 @@
   {
     "id": "L-PXENZH",
     "form": "пхэнж",
-    "literalMeaning": "неправильный, ошибочный, соответствующий нужной форме / Зэрыщытын хуейм…",
+    "literalMeaning": "Зэрыщытын хуейм зыгуэркӀэ емыщхь, мытэмэму гъэпса хъуа, дэдзыха гуэр.",
     "partOfSpeech": "adj",
     "corpusFrequency": 11,
     "dialectVariants": {
@@ -263318,12 +263326,19 @@
     "en": "incorrect, erroneous, not of the needed form",
     "ru": "неправильный, ошибочный, соответствующий нужной форме / Зэрыщытын хуейм…",
     "ar": "خاطئ، معكوس، غير سليم",
-    "ady": "пхэндж"
+    "ady": "пхэндж",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Зэрыщытын хуейм зыгуэркӀэ емыщхь, мытэмэму гъэпса хъуа, дэдзыха гуэр.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-YABGEU",
     "form": "ябгэу",
-    "literalMeaning": "грозно, яростно / Ябгагъэ хэлъу",
+    "literalMeaning": "Ябгагъэ хэлъу.",
     "partOfSpeech": "adv",
     "corpusFrequency": 11,
     "dialectVariants": {
@@ -263371,7 +263386,14 @@
     "tr": "akurane",
     "en": "menacingly, fiercely",
     "ru": "грозно, яростно / Ябгагъэ хэлъу",
-    "ar": "بشراسة، بوحشية، بعنف"
+    "ar": "بشراسة، بوحشية، بعنف",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Ябгагъэ хэлъу.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-THEGHELEDZH",
@@ -263503,7 +263525,7 @@
   {
     "id": "L-ZEDZYN-2",
     "form": "зэдзын",
-    "literalMeaning": "сшить, стачать, соединить швом что-л",
+    "literalMeaning": "Зыр зым едзын, зэгуэлъхьауэ е зэпылъхьауэ дын, ӀулӀэн.",
     "corpusFrequency": 11,
     "dialectVariants": {
       "adyghe": "зэдзын",
@@ -263562,12 +263584,19 @@
     "ar": "خاط معاً، وصل بدرزة",
     "synonyms": [
       "ГЪЭПЦIЭН"
+    ],
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Зыр зым едзын, зэгуэлъхьауэ е зэпылъхьауэ дын, ӀулӀэн.",
+        "source": "Apaşev 2008"
+      }
     ]
   },
   {
     "id": "L-EHEZHEN",
     "form": "ехьэжьэн",
-    "literalMeaning": "унести кого-что-л",
+    "literalMeaning": "Зыгуэр зыщӀыпӀэ хьын.",
     "corpusFrequency": 11,
     "dialectVariants": {
       "adyghe": "ехьэжьэн",
@@ -263622,12 +263651,19 @@
     "tr": "alıp götürmek, bir yere taşımak",
     "en": "carry sb or sth away swh",
     "ru": "унести кого-что-л",
-    "ar": "حمل بعيداً، انطلق بـ"
+    "ar": "حمل بعيداً، انطلق بـ",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Зыгуэр зыщӀыпӀэ хьын.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-NEXULHE",
     "form": "нэхулъэ",
-    "literalMeaning": "ŞAFAK",
+    "literalMeaning": "Уафэ джабэр нэху къэхъуу щыщӀидзэ, нэху щыгъуэ.",
     "partOfSpeech": "noun",
     "corpusFrequency": 11,
     "dialectVariants": {
@@ -263693,7 +263729,14 @@
     "en": "the time just before sunrise, pre-dawn time",
     "ru": "предрассветная пора",
     "ar": "فجر، قبيل شروق الشمس",
-    "ady": "нэфылъ"
+    "ady": "нэфылъ",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Уафэ джабэр нэху къэхъуу щыщӀидзэ, нэху щыгъуэ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-AVTOBUS",
@@ -263758,7 +263801,15 @@
     "tr": "otobüs",
     "en": "bus",
     "ru": "автобус",
-    "ar": "الأتوبيس، الباص، حافلة الركاب"
+    "ar": "الأتوبيس، الباص، حافلة الركاب",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "ТӀысыпӀэ куэд иӀэу цӀыху къызэрырашэкӀ машинэ.",
+        "source": "Apaşev 2008"
+      }
+    ],
+    "literalMeaning": "ТӀысыпӀэ куэд иӀэу цӀыху къызэрырашэкӀ машинэ."
   },
   {
     "id": "L-KEYXESHEN",
@@ -263825,7 +263876,7 @@
   {
     "id": "L-TEDEN",
     "form": "тедэн",
-    "literalMeaning": "имасд. нашить",
+    "literalMeaning": "И щӀыӀумкӀэ идэн, ӀуданэкӀэ тегъэбыдауэ щытын.",
     "corpusFrequency": 11,
     "dialectVariants": {
       "adyghe": "тедэн",
@@ -263881,7 +263932,14 @@
     "tr": "üzerine dikmek, yama dikmek",
     "en": "sew sth on sth, on the top of sth",
     "ru": "нашить",
-    "ar": "يخيط على"
+    "ar": "يخيط على",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "И щӀыӀумкӀэ идэн, ӀуданэкӀэ тегъэбыдауэ щытын.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-KEAPKHEN",
@@ -263952,12 +264010,20 @@
     "tr": "kapan, tuzak",
     "en": "trap, snare, pitfall",
     "ru": "капкан",
-    "ar": "مُحاصر"
+    "ar": "مُحاصر",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "ХьэкӀэкхъуэкӀэ, дзыгъуэ с. ху. къызэраубыд Ӏэмэпсымэ, теувэмэ, жьэхэуэмэ, диубыдэу.",
+        "source": "Apaşev 2008"
+      }
+    ],
+    "literalMeaning": "ХьэкӀэкхъуэкӀэ, дзыгъуэ с. ху. къызэраубыд Ӏэмэпсымэ, теувэмэ, жьэхэуэмэ, диубыдэу."
   },
   {
     "id": "L-TOK",
     "form": "ток",
-    "literalMeaning": "köpekleşmek",
+    "literalMeaning": "ГъущӀ кӀапсэ с. ху. ирикӀуэ электрическэ заряд.",
     "partOfSpeech": "noun",
     "corpusFrequency": 11,
     "dialectVariants": {
@@ -264013,12 +264079,19 @@
     "tr": "elektrik akımı, cereyan",
     "en": "electric current",
     "ru": "ток (электрический)",
-    "ar": "بيدر/ تيار"
+    "ar": "بيدر/ تيار",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "ГъущӀ кӀапсэ с. ху. ирикӀуэ электрическэ заряд.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-KEEGHEHYN",
     "form": "къегъэхьын",
-    "literalMeaning": "каузатив к къэхьын / Къэхьын псалъэ",
+    "literalMeaning": "Къэхьын псалъэм и каузатив.",
     "corpusFrequency": 11,
     "dialectVariants": {
       "adyghe": "къегъэхьын",
@@ -264076,7 +264149,14 @@
     "tr": "getirtmek; (gazete, dergi vb.) abone olmak, ısmarlamak",
     "en": "have brought; subscribe to (newspaper, books)",
     "ru": "выписывать что-л. (газету); заставить принести",
-    "ar": "يبث"
+    "ar": "يبث",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Къэхьын псалъэм и каузатив.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-PU",
@@ -264344,7 +264424,15 @@
     "tr": "aferin, aferin",
     "en": "fine fellow, attaboy, attagirl (Well done! That’s my boy/girl!)",
     "ru": "молодец, молодчина",
-    "ar": "أحسنت!، بوركت!، عافاك الله!"
+    "ar": "أحسنت!، بوركت!، عافاك الله!",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Зыгуэр гуапэ зэрыпщыхъуар къэзыгъэлъагъуэ фӀыщӀэ псалъэ.",
+        "source": "Apaşev 2008"
+      }
+    ],
+    "literalMeaning": "Зыгуэр гуапэ зэрыпщыхъуар къэзыгъэлъагъуэ фӀыщӀэ псалъэ."
   },
   {
     "id": "L-CHETKHEN",
@@ -264606,7 +264694,7 @@
   {
     "id": "L-ZEXUEMYDENYGHE",
     "form": "зэхуэмыдэныгъэ",
-    "literalMeaning": "ayrimli",
+    "literalMeaning": "Зэхуэмыдэн псалъэм къытекӀа щыӀэцӀэщ.",
     "partOfSpeech": "noun",
     "corpusFrequency": 11,
     "dialectVariants": {
@@ -264665,7 +264753,14 @@
     "tr": "ayrimli",
     "en": "difference, dissimilarity, inequality, disparity",
     "ru": "неодинаковость",
-    "ar": "اختلاف، تباين، عدم مساواة"
+    "ar": "اختلاف، تباين، عدم مساواة",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Зэхуэмыдэн псалъэм къытекӀа щыӀэцӀэщ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-ZYGHEPSEXU",
@@ -264734,7 +264829,7 @@
   {
     "id": "L-NASHCHKHUE",
     "form": "нащхъуэ",
-    "literalMeaning": "серые, голубые глаза ║ сероглазый, голубоглазый / Нэм щхъуафэ",
+    "literalMeaning": "Нэм щхъуафэ; апхуэдэ нэ зиӀэ (цӀыху).",
     "partOfSpeech": "noun",
     "corpusFrequency": 11,
     "dialectVariants": {
@@ -264790,12 +264885,19 @@
     "en": "blue or grey eyes; having blue or grey eyes",
     "ru": "серые, голубые глаза ║ сероглазый, голубоглазый / Нэм щхъуафэ",
     "ar": "أزرق العينين، رمادي العينين",
-    "ady": "нашхъо"
+    "ady": "нашхъо",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Нэм щхъуафэ; апхуэдэ нэ зиӀэ (цӀыху).",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-KUEEGHU",
     "form": "къуэгъу",
-    "literalMeaning": "худой, худощавый / Уэд, мыпшэр, гъур",
+    "literalMeaning": "Уэд, мыпшэр, гъур.",
     "partOfSpeech": "adj",
     "corpusFrequency": 11,
     "dialectVariants": {
@@ -264858,12 +264960,19 @@
     "synonyms": [
       "ГЪУР"
     ],
-    "ady": "къогъу"
+    "ady": "къогъу",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Уэд, мыпшэр, гъур.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-SHCHYGHUPSHCHEX",
     "form": "щыгъупщэх",
-    "literalMeaning": "UNUTKAN",
+    "literalMeaning": "ПсынщӀэу, зэман куэд дэмыкӀыу зыщыгъупщэж (цӀыху).",
     "partOfSpeech": "adj",
     "corpusFrequency": 11,
     "dialectVariants": {
@@ -264930,12 +265039,19 @@
     "en": "forgetful, oblivious",
     "ru": "забывчивый",
     "ar": "كثير النسيان، ساهٍ",
-    "ady": "щыгъупшал"
+    "ady": "щыгъупшал",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "ПсынщӀэу, зэман куэд дэмыкӀыу зыщыгъупщэж (цӀыху).",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-SHXU",
     "form": "шху",
-    "literalMeaning": "Yoğurt",
+    "literalMeaning": "ШхупцӀатэкӀэ ягъэпцӀа шэ гъэпщта.",
     "partOfSpeech": "noun",
     "corpusFrequency": 11,
     "dialectVariants": {
@@ -265001,12 +265117,19 @@
     "en": "sour milk, curdled milk",
     "ru": "кислое молоко",
     "ar": "زبادي",
-    "ady": "щхыу"
+    "ady": "щхыу",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "ШхупцӀатэкӀэ ягъэпцӀа шэ гъэпщта.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-KUEEDZE",
     "form": "къуэдзэ",
-    "literalMeaning": "asi̇stan",
+    "literalMeaning": "Зыгуэрым дэӀэпыкъуэгъуу, Ӏэпыдзлъэпыдзу щӀыгъу цӀыху.",
     "partOfSpeech": "noun",
     "corpusFrequency": 11,
     "dialectVariants": {
@@ -265069,12 +265192,19 @@
     "en": "assistant, helper, aide, deputy",
     "ru": "помощник, заместитель",
     "ar": "نائب",
-    "ady": "гуадзэ"
+    "ady": "гуадзэ",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Зыгуэрым дэӀэпыкъуэгъуу, Ӏэпыдзлъэпыдзу щӀыгъу цӀыху.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-SHYPSYRANE",
     "form": "шыпсыранэ",
-    "literalMeaning": "бот. крапива",
+    "literalMeaning": "ЩӀыфэм къеӀусэмэ, укъэзыс цы щабэ цӀыкӀу куэд зи лъэдиймрэ зи тхьэмпэхэмрэ тет удз (къэкӀыгъэ).",
     "partOfSpeech": "noun",
     "corpusFrequency": 11,
     "dialectVariants": {
@@ -265139,7 +265269,14 @@
     "tr": "lsırgan",
     "en": "common nettle, stinging nettle",
     "ru": "бот. крапива",
-    "ar": "قرّاص (نبات)"
+    "ar": "قرّاص (نبات)",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "ЩӀыфэм къеӀусэмэ, укъэзыс цы щабэ цӀыкӀу куэд зи лъэдиймрэ зи тхьэмпэхэмрэ тет удз (къэкӀыгъэ).",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-ERYSHCHYGHE",
@@ -265206,7 +265343,7 @@
   {
     "id": "L-EXUZHEN",
     "form": "ехужьэн",
-    "literalMeaning": "погнать, обратить в бегство кого-л",
+    "literalMeaning": "Зыгуэр щӀэгъэпхъуэн.",
     "corpusFrequency": 11,
     "dialectVariants": {
       "adyghe": "ехужьэн",
@@ -265261,7 +265398,14 @@
     "tr": "kaçırmak",
     "en": "chase sb away, put sb to flight",
     "ru": "погнать, обратить в бегство кого-л",
-    "ar": "يخطف"
+    "ar": "يخطف",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Зыгуэр щӀэгъэпхъуэн.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-XESENYGHE",
@@ -265385,7 +265529,7 @@
   {
     "id": "L-DERT",
     "form": "дерт",
-    "literalMeaning": "дефект, изъян / Дагъуэ, ныкъусаныгъэ",
+    "literalMeaning": "Дагъуэ, ныкъусаныгъэ.",
     "partOfSpeech": "noun",
     "corpusFrequency": 11,
     "dialectVariants": {
@@ -265437,12 +265581,19 @@
     "ar": "عيب، خلل، نقص",
     "synonyms": [
       "ДАГЪУЭ"
+    ],
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Дагъуэ, ныкъусаныгъэ.",
+        "source": "Apaşev 2008"
+      }
     ]
   },
   {
     "id": "L-ZEXUEZEN",
     "form": "зэхуэзэн",
-    "literalMeaning": "встретиться друг с другом",
+    "literalMeaning": "зыр зым хуэзэн, зэӀущӀэн6 зэпэщӀэхуэн.",
     "corpusFrequency": 11,
     "dialectVariants": {
       "adyghe": "зэфэзэн",
@@ -265497,7 +265648,14 @@
     "synonyms": [
       "ЗЭРИХЬЭЛIЭН"
     ],
-    "ady": "зэфэзэн"
+    "ady": "зэфэзэн",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "зыр зым хуэзэн, зэӀущӀэн6 зэпэщӀэхуэн.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-EGHEZHEXYN",
@@ -265741,12 +265899,20 @@
     "ru": "ручка (для письма)",
     "ar": "قلم حبر، قلم كتابة",
     "integrationPeriod": "post_diaspora_regional",
-    "donorLanguage": "ru"
+    "donorLanguage": "ru",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Зэрытхэ Ӏэмэпсымэ; къалэм.",
+        "source": "Apaşev 2008"
+      }
+    ],
+    "literalMeaning": "Зэрытхэ Ӏэмэпсымэ; къалэм."
   },
   {
     "id": "L-KUEZGHUN",
     "form": "къузгъун",
-    "literalMeaning": "cimri",
+    "literalMeaning": "Зи мылъкур хуабжьу зэзыгъэзахуэ, сытми щысхь.",
     "corpusFrequency": 11,
     "dialectVariants": {
       "adyghe": "къузгъун",
@@ -265807,7 +265973,14 @@
     "synonyms": [
       "НЭПСЕЙ"
     ],
-    "rootId": "R-QUZ"
+    "rootId": "R-QUZ",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Зи мылъкур хуабжьу зэзыгъэзахуэ, сытми щысхь.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-PYGHESHCHYN",
@@ -265868,7 +266041,15 @@
     "tr": "aniden kesmek, yarıda bırakmak",
     "en": "cut off or abruptly terminate (a conversaton)",
     "ru": "резко закончить, оборвать (разговор)",
-    "ar": "قاطع فجأة، أنهى الحديث بحدّة"
+    "ar": "قاطع فجأة، أنهى الحديث بحدّة",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Псалъэр кӀэщӀу ухын.",
+        "source": "Apaşev 2008"
+      }
+    ],
+    "literalMeaning": "Псалъэр кӀэщӀу ухын."
   },
   {
     "id": "L-KEIDZYN",
