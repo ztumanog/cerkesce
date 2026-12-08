@@ -497445,7 +497445,7 @@
     },
     "root": "шэ",
     "etymologyType": "native",
-    "meaning": "eksiksiz, lekesiz, pürüzsüz bir şekilde",
+    "meaning": "Дзы имыӀэу, дагъуэ имыӀэу.",
     "rootId": "R-SHE2",
     "dialect": "COMMON",
     "concept": "FLAWLESSLY",
@@ -497471,12 +497471,20 @@
     "ar": "بإتقان تام، بلا عيب، على أكمل وجه",
     "synonyms": [
       "ДАГЪУЭНШЭУ"
+    ],
+    "literalMeaning": "Дзы имыӀэу, дагъуэ имыӀэу.",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Дзы имыӀэу, дагъуэ имыӀэу.",
+        "source": "Apaşev 2008"
+      }
     ]
   },
   {
     "id": "L-VERIFIED-01663",
     "form": "хьэхъу",
-    "literalMeaning": "кобель / Хьэм ящыщу хъу",
+    "literalMeaning": "Хьэм ящыщу хъу.",
     "partOfSpeech": "noun",
     "corpusFrequency": 5,
     "dialectVariants": {
@@ -497507,7 +497515,7 @@
       "Анэшым шы уегъэшэс, адэшыр шы хьэху лъэIуэрейщ",
       "Дянэр къыщамышэм дянэшым срашыбзыхъуэу Къущ- хьэхъу сыщыӀащ»116."
     ],
-    "meaning": "erkek köpek",
+    "meaning": "Хьэм ящыщу хъу.",
     "rootId": "R-HAE",
     "dialect": "COMMON",
     "concept": "DOG",
@@ -497527,12 +497535,19 @@
     "tr": "erkek köpek",
     "en": "male dog",
     "ru": "кобель / Хьэм ящыщу хъу",
-    "ar": "مربي الكلاب"
+    "ar": "مربي الكلاب",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Хьэм ящыщу хъу.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-01664",
     "form": "къэзан",
-    "literalMeaning": "тэтэр. къэзан сабын хозяйственное мыло / Зэры",
+    "literalMeaning": "ЗэрыжьыщӀэ сабын; сабын фӀыцӀэ.",
     "corpusFrequency": 5,
     "dialectVariants": {
       "adyghe": "къэзан",
@@ -497560,7 +497575,7 @@
     },
     "root": "хъум",
     "etymologyType": "native",
-    "meaning": "Kazan Tatarı, Tatar",
+    "meaning": "ЗэрыжьыщӀэ сабын; сабын фӀыцӀэ.",
     "rootId": "R-KHUMEN",
     "partOfSpeech": "noun",
     "dialect": "COMMON",
@@ -497591,12 +497606,19 @@
     "synonyms": [
       "ТЭТЭР",
       "ШЫУАН"
+    ],
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "ЗэрыжьыщӀэ сабын; сабын фӀыцӀэ.",
+        "source": "Apaşev 2008"
+      }
     ]
   },
   {
     "id": "L-VERIFIED-01665",
     "form": "щыгъэуэн",
-    "literalMeaning": "каузатив к щыуэн / Щыуэн псалъэм и каузатив",
+    "literalMeaning": "Щыуэн псалъэм и каузатив.",
     "corpusFrequency": 5,
     "dialectVariants": {
       "adyghe": "щыгъэон",
@@ -497625,7 +497647,7 @@
     "root": "щы",
     "wordFamilyId": "WF-SHCH",
     "etymologyType": "native",
-    "meaning": "şaşırtmak",
+    "meaning": "Щыуэн псалъэм и каузатив.",
     "rootId": "R-SHCH",
     "partOfSpeech": "verb",
     "dialect": "COMMON",
@@ -497647,7 +497669,14 @@
     "en": "causative: err, make a mistake, be mistaken",
     "ru": "каузатив к щыуэн / Щыуэн псалъэм и каузатив",
     "ar": "أوقعه في الخطأ، حيّره، أربكه",
-    "ady": "щыгъэон"
+    "ady": "щыгъэон",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Щыуэн псалъэм и каузатив.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-01666",
@@ -497738,7 +497767,7 @@
     "root": "ф",
     "wordFamilyId": "WF-F",
     "etymologyType": "loanword",
-    "meaning": "filoloji, dil ve yazın bilimi",
+    "meaning": "Бзэмрэ литературэмрэ зыдж щӀэныгъэхэр.",
     "rootId": "R-F",
     "dialect": "COMMON",
     "concept": "DECAY",
@@ -497767,12 +497796,20 @@
     "ru": "филология",
     "ar": "فيلولوجيا، علم اللغة والأدب",
     "integrationPeriod": "post_diaspora_regional",
-    "donorLanguage": "ru"
+    "donorLanguage": "ru",
+    "literalMeaning": "Бзэмрэ литературэмрэ зыдж щӀэныгъэхэр.",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Бзэмрэ литературэмрэ зыдж щӀэныгъэхэр.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-01669",
     "form": "къегъэщтэн",
-    "literalMeaning": "каузатив к къэщтэн / Къэщтэн псалъэм и каузатив",
+    "literalMeaning": "Къэщтэн I псалъэм и каузатив.",
     "corpusFrequency": 5,
     "dialectVariants": {
       "adyghe": "къегъэщтэн",
@@ -497806,7 +497843,7 @@
       "rule": "compound"
     },
     "etymologyType": "native",
-    "meaning": "kabul ettirmek, almaya ikna etmek; dondurmak",
+    "meaning": "Къэщтэн I псалъэм и каузатив.",
     "rootId": "R-ZHE",
     "partOfSpeech": "verb",
     "dialect": "COMMON",
@@ -497827,7 +497864,14 @@
     "tr": "kabul ettirmek, almaya ikna etmek; dondurmak",
     "en": "make accept or receive; cause to freeze",
     "ru": "заставить принять, взять; заморозить",
-    "ar": "جمّد / جعله يقبل أو يتلقى"
+    "ar": "جمّد / جعله يقبل أو يتلقى",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Къэщтэн I псалъэм и каузатив.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-01670",
@@ -497865,7 +497909,7 @@
     ],
     "root": "хъум",
     "etymologyType": "native",
-    "meaning": "para üstü, bozuk para iadesi",
+    "meaning": "Зыгуэр къэзыщэхум уасэм щӀигъуу къратыжыр.",
     "rootId": "R-Z",
     "dialect": "COMMON",
     "concept": "CHANGE",
@@ -497888,7 +497932,15 @@
     "tr": "para üstü, bozuk para iadesi",
     "en": "change (returned money)",
     "ru": "сдача (деньги)",
-    "ar": "باقي النقود، فكّة"
+    "ar": "باقي النقود، فكّة",
+    "literalMeaning": "Зыгуэр къэзыщэхум уасэм щӀигъуу къратыжыр.",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Зыгуэр къэзыщэхум уасэм щӀигъуу къратыжыр.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-01671",
@@ -497925,7 +497977,7 @@
     },
     "root": "щы",
     "etymologyType": "native",
-    "meaning": "Dolaşmak",
+    "meaning": "Къызэхэжыхьын, къызэхэкӀухьын, къэджэдыхьын.",
     "rootId": "R-SHCH",
     "partOfSpeech": "verb",
     "dialect": "COMMON",
@@ -497948,12 +498000,20 @@
     "tr": "Dolaşmak",
     "en": "roam, prowl, range",
     "ru": "бродить, рыскать",
-    "ar": "تجول، هام على وجهه، طاف"
+    "ar": "تجول، هام على وجهه، طاف",
+    "literalMeaning": "Къызэхэжыхьын, къызэхэкӀухьын, къэджэдыхьын.",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Къызэхэжыхьын, къызэхэкӀухьын, къэджэдыхьын.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-01672",
     "form": "къыпыгъэлъэлъын",
-    "literalMeaning": "каузатив к къыпылъэлъын / Къыпылъэлъын псалъэм и каузатив",
+    "literalMeaning": "Къыпылъэлъын псалъэм и каузатив.",
     "corpusFrequency": 5,
     "dialectVariants": {
       "adyghe": "къыпыгъэлъэлъын",
@@ -497983,7 +498043,7 @@
       "*МыӀэрысэ къыпыгъэлъэлъын."
     ],
     "etymologyType": "native",
-    "meaning": "silkeleyip dökmek (meyve vb.); elemek, ayıklamak",
+    "meaning": "Къыпылъэлъын псалъэм и каузатив.",
     "rootId": "R-LHELHE",
     "partOfSpeech": "verb",
     "dialect": "COMMON",
@@ -498007,6 +498067,13 @@
     "ar": "نفض (الثمار عن الشجرة) / غربل، صفّى",
     "synonyms": [
       "КЪЫПЫГЪЭХУН"
+    ],
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Къыпылъэлъын псалъэм и каузатив.",
+        "source": "Apaşev 2008"
+      }
     ]
   },
   {
@@ -498168,7 +498235,7 @@
       "ar": "لقاء، استقبال، موعد"
     },
     "etymologyType": "native",
-    "meaning": "karşılama, görüşme, randevu",
+    "meaning": "КъакӀуэм къэмыс щӀыкӀэ ӀущӀэну хуэкӀуэныгъэ.",
     "rootId": "R-ZH",
     "root": "жь",
     "rootForm": "жь",
@@ -498193,12 +498260,20 @@
     "tr": "karşılama, görüşme, randevu",
     "en": "meeting, encounter, rendezvous",
     "ru": "встреча",
-    "ar": "لقاء، استقبال، موعد"
+    "ar": "لقاء، استقبال، موعد",
+    "literalMeaning": "КъакӀуэм къэмыс щӀыкӀэ ӀущӀэну хуэкӀуэныгъэ.",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "КъакӀуэм къэмыс щӀыкӀэ ӀущӀэну хуэкӀуэныгъэ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-01676",
     "form": "нормэ",
-    "literalMeaning": "düzgülü",
+    "literalMeaning": "Ӏуэхугъуэ гуэрым хуагъэува щапхъэ.",
     "partOfSpeech": "noun",
     "corpusFrequency": 5,
     "dialectVariants": {
@@ -498220,7 +498295,7 @@
       "*Нормэм щӀегъэгъун."
     ],
     "etymologyType": "loanword",
-    "meaning": "düzgülü",
+    "meaning": "Ӏуэхугъуэ гуэрым хуагъэува щапхъэ.",
     "wordFamilyId": "WF-NORM",
     "rootId": "R-NORM",
     "rootIds": [
@@ -498248,7 +498323,14 @@
     "ru": "норма (установленная норма, размер чего-л.)",
     "ar": "معيار، قاعدة، معدّل مقرر",
     "integrationPeriod": "post_diaspora_regional",
-    "donorLanguage": "ru"
+    "donorLanguage": "ru",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Ӏуэхугъуэ гуэрым хуагъэува щапхъэ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-01677",
@@ -498373,7 +498455,7 @@
   {
     "id": "L-VERIFIED-01679",
     "form": "лъихьэн",
-    "literalMeaning": "посещать кого-л",
+    "literalMeaning": "Зыгуэрым и деж кӀуэуэ, кӀэлъыкӀуэу щытын.",
     "corpusFrequency": 5,
     "dialectVariants": {
       "adyghe": "лъихьэн",
@@ -498395,7 +498477,7 @@
     "taxonomyFamily": "Eylem & Fiziksel",
     "rootForm": "лъ",
     "etymologyType": "native",
-    "meaning": "ardı sıra girmek",
+    "meaning": "Зыгуэрым и деж кӀуэуэ, кӀэлъыкӀуэу щытын.",
     "wordFamilyId": "WF-LHE",
     "rootId": "R-LHE",
     "partOfSpeech": "verb",
@@ -498421,7 +498503,14 @@
     "tr": "ardı sıra girmek",
     "en": "visit sb, maintain a relationship with sb",
     "ru": "посещать кого-л",
-    "ar": "زار، داوم على الصلة والزيارة"
+    "ar": "زار، داوم على الصلة والزيارة",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Зыгуэрым и деж кӀуэуэ, кӀэлъыкӀуэу щытын.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-01680",
@@ -498729,7 +498818,7 @@
   {
     "id": "L-VERIFIED-01685",
     "form": "лъагъугъуей",
-    "literalMeaning": "neglected. sl. nasty",
+    "literalMeaning": "Фэ зытемыт, фэншэ, теплъэ Ӏей зиӀэ.",
     "partOfSpeech": "adj",
     "corpusFrequency": 5,
     "dialectVariants": {
@@ -498760,7 +498849,7 @@
     "root": "лъагъу",
     "wordFamilyId": "WF-LA_1",
     "etymologyType": "native",
-    "meaning": "sevimsiz, antipatik, çirkin ve itici görünüşlü",
+    "meaning": "Фэ зытемыт, фэншэ, теплъэ Ӏей зиӀэ.",
     "rootId": "R-LA_1",
     "dialect": "COMMON",
     "concept": "UGLY",
@@ -498780,7 +498869,14 @@
     "tr": "sevimsiz, antipatik, çirkin ve itici görünüşlü",
     "en": "repugnant, unattractive, unsightly",
     "ru": "противный, несимпатичный",
-    "ar": "قبيح"
+    "ar": "قبيح",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Фэ зытемыт, фэншэ, теплъэ Ӏей зиӀэ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-01686",
@@ -498905,7 +499001,7 @@
   {
     "id": "L-VERIFIED-01689",
     "form": "къуэпщхьэн",
-    "literalMeaning": "заползти за что-л",
+    "literalMeaning": "Упщурэ къуэгъэнапӀэ гуэрым къухьэн.",
     "corpusFrequency": 5,
     "dialectVariants": {
       "adyghe": "къуэпщхьэн",
@@ -498939,7 +499035,7 @@
     ],
     "root": "щхьэ",
     "etymologyType": "native",
-    "meaning": "bir şeyin arkasına sürünerek girmek",
+    "meaning": "Упщурэ къуэгъэнапӀэ гуэрым къухьэн.",
     "rootId": "R-PSHCH",
     "partOfSpeech": "verb",
     "dialect": "COMMON",
@@ -498960,7 +499056,14 @@
     "tr": "bir şeyin arkasına sürünerek girmek",
     "en": "crawl or creep behind sth",
     "ru": "заползти за что-л",
-    "ar": "زحف خلف شيء"
+    "ar": "زحف خلف شيء",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Упщурэ къуэгъэнапӀэ гуэрым къухьэн.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-01690",
@@ -499027,7 +499130,7 @@
   {
     "id": "L-VERIFIED-01691",
     "form": "щхьэщыгъуэлъхьэн",
-    "literalMeaning": "лечь над кем-чем-л",
+    "literalMeaning": "Зыгуэрым и щӀыӀукӀэ, и гъунэгъуу, и Ӏуфэм деж гъуэлъын.",
     "corpusFrequency": 5,
     "dialectVariants": {
       "adyghe": "щхьэщыгъуэлъхьэн",
@@ -499065,7 +499168,7 @@
     ],
     "root": "щхьэ",
     "etymologyType": "native",
-    "meaning": "baş ucuna koymak",
+    "meaning": "Зыгуэрым и щӀыӀукӀэ, и гъунэгъуу, и Ӏуфэм деж гъуэлъын.",
     "rootId": "R-GHUELHH",
     "partOfSpeech": "verb",
     "dialect": "COMMON",
@@ -499086,7 +499189,14 @@
     "tr": "baş ucuna koymak",
     "en": "lie down on top of sb or sth",
     "ru": "лечь над кем-чем-л",
-    "ar": "اضطجع فوق، رقد عند رأس شخص"
+    "ar": "اضطجع فوق، رقد عند رأس شخص",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Зыгуэрым и щӀыӀукӀэ, и гъунэгъуу, и Ӏуфэм деж гъуэлъын.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-01692",
@@ -499214,7 +499324,7 @@
   {
     "id": "L-VERIFIED-01694",
     "form": "жьэхэдзэн",
-    "literalMeaning": "бросить, кинуть кого-что-л",
+    "literalMeaning": "Зыгуэрым пэгъунэгъуу, хуэгъэзауэ хыфӀэдзэн.",
     "corpusFrequency": 5,
     "dialectVariants": {
       "adyghe": "жьэхэдзэн",
@@ -499243,7 +499353,7 @@
     },
     "root": "дзажэ",
     "etymologyType": "native",
-    "meaning": "birinin/bir şeyin yanına fırlatmak, yakınına atmak",
+    "meaning": "Зыгуэрым пэгъунэгъуу, хуэгъэзауэ хыфӀэдзэн.",
     "rootId": "R-DZ",
     "partOfSpeech": "verb",
     "dialect": "COMMON",
@@ -499267,7 +499377,14 @@
     "tr": "birinin/bir şeyin yanına fırlatmak, yakınına atmak",
     "en": "throw or toss near someone/something",
     "ru": "бросить, кинуть кого-что-л",
-    "ar": "ألقى بالقرب من، رمى نحو"
+    "ar": "ألقى بالقرب من، رمى نحو",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Зыгуэрым пэгъунэгъуу, хуэгъэзауэ хыфӀэдзэн.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-01695",
@@ -499482,7 +499599,7 @@
     "audioUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c6/%D0%91167%D0%B1%D1%8D%D0%BA%D1%8A%D1%83.ogg",
     "root": "къуэ",
     "etymologyType": "native",
-    "meaning": "groin",
+    "meaning": "КуитӀ, лъакъуитӀ зэхуаку.",
     "dialect": "COMMON",
     "concept": "STEP",
     "conceptId": "STEP",
@@ -499504,7 +499621,15 @@
     "tr": "groin",
     "en": "perineum, groin area",
     "ru": "промежность, область паха",
-    "ar": "الفرج، العورة، مابين الساقين"
+    "ar": "الفرج، العورة، مابين الساقين",
+    "literalMeaning": "КуитӀ, лъакъуитӀ зэхуаку.",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "КуитӀ, лъакъуитӀ зэхуаку.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-01699",
@@ -499543,7 +499668,7 @@
     },
     "root": "пэ",
     "etymologyType": "native",
-    "meaning": "kibirlenmek, burnu havada davranmak",
+    "meaning": "Пагэу, зумыпэсӀауэ щытын.",
     "rootId": "R-PEG",
     "partOfSpeech": "verb",
     "dialect": "COMMON",
@@ -499567,7 +499692,15 @@
     "tr": "kibirlenmek, burnu havada davranmak",
     "en": "behave haughtily, arrogantly",
     "ru": "держать себя надменно",
-    "ar": "يتكبر، يتعجرف/ يتفاخر"
+    "ar": "يتكبر، يتعجرف/ يتفاخر",
+    "literalMeaning": "Пагэу, зумыпэсӀауэ щытын.",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Пагэу, зумыпэсӀауэ щытын.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-01700",
@@ -499648,7 +499781,7 @@
       "*Машинэр мэву."
     ],
     "etymologyType": "native",
-    "meaning": "vızıldamak, uğuldamak, korna çalmak",
+    "meaning": "Зыгуэрым макъ гъум, макъ зэпыша ищӀын, игъэӀун, ву макъ щӀын.",
     "wordFamilyId": "WF-VUU",
     "rootId": "R-VUU",
     "partOfSpeech": "verb",
@@ -499678,7 +499811,15 @@
     "tr": "vızıldamak, uğuldamak, korna çalmak",
     "en": "buzz, drone, hum, honk, hoot, toot",
     "ru": "гудеть",
-    "ar": "طنّ، أزّ، دوّى"
+    "ar": "طنّ، أزّ، دوّى",
+    "literalMeaning": "Зыгуэрым макъ гъум, макъ зэпыша ищӀын, игъэӀун, ву макъ щӀын.",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Зыгуэрым макъ гъум, макъ зэпыша ищӀын, игъэӀун, ву макъ щӀын.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-01702",
@@ -499805,7 +499946,7 @@
   {
     "id": "L-VERIFIED-01705",
     "form": "къыпэмынэу",
-    "literalMeaning": "несмотря на что-л",
+    "literalMeaning": "Зыгуэрым щхьэкӀэ къэмынэу.",
     "partOfSpeech": "adv",
     "corpusFrequency": 5,
     "dialectVariants": {
@@ -499838,7 +499979,7 @@
     },
     "root": "нэ",
     "etymologyType": "native",
-    "meaning": "engelsiz bir şekilde",
+    "meaning": "Зыгуэрым щхьэкӀэ къэмынэу.",
     "dialect": "KBD",
     "dialectNote": "Kbd kaynakli",
     "frequency": 5,
@@ -499860,7 +500001,14 @@
     "tr": "engelsiz bir şekilde",
     "en": "despite, in spite of, not withstanding",
     "ru": "несмотря на что-л",
-    "ar": "رغم ذلك، على الرغم من، بلا عائق"
+    "ar": "رغم ذلك، على الرغم من، بلا عائق",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Зыгуэрым щхьэкӀэ къэмынэу.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-01706",
