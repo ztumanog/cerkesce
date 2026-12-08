@@ -46,6 +46,36 @@ function normalizeKey(input: string): string {
     .replace(/\u04CF/g, PALOCHKA);
 }
 
+function buildNormalizedMap(source: Record<string, string>): Map<string, string> {
+  const map = new Map<string, string>();
+  for (const [k, v] of Object.entries(source)) {
+    const nk = normalizeKey(k);
+    if (!map.has(nk)) map.set(nk, v);
+  }
+  return map;
+}
+
+function lookupLexicon(
+  w: string,
+  rawPrimary: Record<string, string>,
+  normPrimary: Map<string, string>,
+  rawSecondary: Record<string, string>,
+  normSecondary: Map<string, string>
+): string | null {
+  if (rawPrimary[w]) return rawPrimary[w];
+  if (!/[\u0400-\u04FF]/.test(w)) return w;
+
+  const key = normalizeKey(w);
+  const primaryHit = normPrimary.get(key);
+  if (primaryHit) return matchPalochkaAndCase(w, primaryHit);
+
+  if (rawSecondary[w]) return rawSecondary[w];
+  const secondaryHit = normSecondary.get(key);
+  if (secondaryHit) return matchPalochkaAndCase(w, secondaryHit);
+
+  return null;
+}
+
 export class DialectConverter {
   private readonly adyToKbd = new Map<string, string>();
   private readonly kbdToAdy = new Map<string, string>();
@@ -61,6 +91,7 @@ export class DialectConverter {
   }
 
   convertWord(word: string): string {
+    // ADY -> KBD
     const key = normalizeKey(word);
     const exactMatch = this.adyToKbd.get(key);
     if (exactMatch) return exactMatch;
@@ -68,6 +99,7 @@ export class DialectConverter {
   }
 
   convertWordReverse(word: string): string {
+    // KBD -> ADY
     const key = normalizeKey(word);
     const exactMatch = this.kbdToAdy.get(key);
     if (exactMatch) return exactMatch;
@@ -76,10 +108,11 @@ export class DialectConverter {
 }
 
 // ---------------------------------------------------------
-// SAF KURAL MOTORU - YAMALANMIŞ VE DÜZELTİLMİŞ SÜRÜM
+// HİBRİT (HUVAJ LEXICON + KURAL MOTORU)
 // ---------------------------------------------------------
 
 const EXACT: Record<string, string> = {
+  "мэшӀоку": "мафӀэгу",
   "зэхэшъэн": "зэхэщэн",
   "шъэф": "щэху", "нафэ": "нахуэ",
   "пкӏэ": "пщӏэ", "хьакъ": "хьэкъ",
@@ -129,14 +162,11 @@ const EXACT: Record<string, string> = {
   "чъыгае": "жыгей",
   "шъхьацы": "щхьэц",
   "къухьэлъат": "кхъухьлъатэ",
-  "нэпсы": "нэпс", "машӀу": "мафӀэ", "машӀокушъо": "мафӀэгу", "хыкъо": "хыкхъуэ", "къошыгъэ": "къуэшыгъэ",  "атэшыпхъу": "адэшыпхъу", "ӀэпыӀэгъу": "дэӀэпыкъуныгъэ", "Ӏэзэгъу": "хущхъуэ", "лъэмыдж": "лъэмыж", "къопэзад": "къуапэзадэ", "цый": "цей", "пкъыгъу": "пкъыгъуэ", "гузэвакӀуэ": "гузэвэгъуэ", "унэкӀуэцӀ": "унэщӀэлъ", "чъыгай": "жыгей", "кӀэтыу": "джэду", "мэхъу": "хъун", "кӀэ": "щӀэ"
+  "нэпсы": "нэпс", "машӀу": "мафӀэ", "хыкъо": "хыкхъуэ", "къошыгъэ": "къуэшыгъэ",  "атэшыпхъу": "адэшыпхъу", "ӀэпыӀэгъу": "дэӀэпыкъуныгъэ", "Ӏэзэгъу": "хущхъуэ", "лъэмыдж": "лъэмыж", "къопэзад": "къуапэзадэ", "цый": "цей", "пкъыгъу": "пкъыгъуэ", "гузэвакӀуэ": "гузэвэгъуэ", "унэкӀуэцӀ": "унэщӀэлъ", "чъыгай": "жыгей", "кӀэтыу": "джэду", "мэхъу": "хъун", "кӀэ": "щӀэ"
 };
 
-const EXACT_NORM = new Map<string, string>();
-for (const [k, v] of Object.entries(EXACT)) {
-  const nk = normalizeKey(k);
-  if (!EXACT_NORM.has(nk)) EXACT_NORM.set(nk, v);
-}
+const HUVAJ_ADY_TO_KBD_NORM = buildNormalizedMap(HUVAJ_ADY_TO_KBD);
+const EXACT_NORM = buildNormalizedMap(EXACT);
 
 function matchPalochkaAndCase(original: string, target: string): string {
   if (!original || !target) return target;
@@ -152,19 +182,9 @@ export function convertAdyToKbd(word: string): string {
   const w = word.trim();
   if (!w) return w;
 
-  // HIBRIT: once birebir Huvaj lexicon (4865 cift), sonra EXACT
-  if (HUVAJ_ADY_TO_KBD[w]) return HUVAJ_ADY_TO_KBD[w];
-  if (EXACT[w]) return EXACT[w];
-
-  // Saf Latin metinler Kiril donusum ve palochka kuralina girmez
-  if (!/[\u0400-\u04FF]/.test(w)) return w;
-
-  // Palochka / buyuk-kucuk harf duyarli EXACT fallback (Huvaj varsa golgelemez)
-  const key = normalizeKey(w);
-  const exactHit = EXACT_NORM.get(key);
-  if (exactHit) {
-    return matchPalochkaAndCase(w, exactHit);
-  }
+  // HIBRIT: once birebir + normalize Huvaj lexicon, sonra EXACT
+  const hit = lookupLexicon(w, HUVAJ_ADY_TO_KBD, HUVAJ_ADY_TO_KBD_NORM, EXACT, EXACT_NORM);
+  if (hit !== null) return hit;
 
   // Palochka birlestirme (ӏ U+04CF / І U+0406 / Kiril ici Latin I -> Ӏ U+04C0)
   let c = normalizeCyrillicPalochka(w);
@@ -217,19 +237,18 @@ export function convertAdyToKbd(word: string): string {
   
   c = c.replace(/къухьэ/g, "кхъухь");
   c = c.replace(/къо/g, "къуэ");
+  c = c.replace(/ао/g, "эу");
   c = c.replace(/о(?=[ндбгтпзсжкщш])/g, "уэ");
-  c = c.replace(/о$/g, "уэ"); 
+  c = c.replace(/о$/g, "уэ");
   c = c.replace(/офы$/, "уэху");
 
-  // 'ф' ezici kuralı. (Maskelediğimiz yeni 'ф'ler buraya takılmayacak ve korunacak)
+  // 'ф' ezici kuralı. (Maskelediğimiz yeni 'ф'ler ve фӀ korunacak)
   c = c.replace(/фы$/, "ху");
-  c = c.replace(/ф/g, "ху");
+  c = c.replace(/ф(?![Ӏӏ])/g, "ху");
 
   // 3. KALINTI VE GENEL KURALLAR
   c = c.replace(/шъ/g, "щ"); // шъу artık maskelendiği için buraya sadece yalın шъ takılır
-  c = c.replace(/дз/g, "з"); 
-  c = c.replace(/мд/g, "нд"); 
-  c = c.replace(/ао/g, "эу"); 
+  c = c.replace(/мд/g, "нд");
   c = c.replace(/жъ/g, "жь");
 
   // 4. MASKELERİ ÇÖZ
@@ -280,31 +299,19 @@ const REV: Record<string, string> = {
   "лӏыкӏуэ": "лӏыкӏо", "тӏасхъэщӏэх": "тӏэсхъэчӏэх",
   "теухуа": "теуфагъ", "теухуауэ": "теуфагъэу",
   "къысхуэвгъэгъу": "къысфэжъугъэгъу",
-  "нэпс": "нэпсы", "щхьэхуитыныгъэ": "шъхьэхуитыныгъэ", "щӀэфыкӀын": "щӀэшъукӀын", "ӀуфыкӀын": "ӀушъукӀын", "щӀэ": "кӀэ", "хыкхъуэ": "хыкъо", "мафӀэгу": "машӀокушъо", "къуэшыгъэ": "къошыгъэ", "адэ къуэш": "ятэш", "дэӀэпыкъуныгъэ": "ӀэпыӀэгъу", "лъэмыж": "лъэмыдж", "лъэныкъуэ": "лъэныкъо", "къуапэзадэ": "къопэзад",  "цыгъуэ": "цыгъо", "унэщӀэлъ": "унэкӀуэцӀ"
+  "нэпс": "нэпсы", "щхьэхуитыныгъэ": "шъхьэхуитыныгъэ", "щӀэфыкӀын": "щӀэшъукӀын", "ӀуфыкӀын": "ӀушъукӀын", "щӀэ": "кӀэ", "хыкхъуэ": "хыкъо", "мафӀэгу": "мэшӀоку", "къуэшыгъэ": "къошыгъэ", "адэ къуэш": "ятэш", "дэӀэпыкъуныгъэ": "ӀэпыӀэгъу", "лъэмыж": "лъэмыдж", "лъэныкъуэ": "лъэныкъо", "къуапэзадэ": "къопэзад", "цыгъуэ": "цыгъо", "унэщӀэлъ": "унэкӀуэцӀ"
 };
 
-const REV_NORM = new Map<string, string>();
-for (const [k, v] of Object.entries(REV)) {
-  const nk = normalizeKey(k);
-  if (!REV_NORM.has(nk)) REV_NORM.set(nk, v);
-}
+const HUVAJ_KBD_TO_ADY_NORM = buildNormalizedMap(HUVAJ_KBD_TO_ADY);
+const REV_NORM = buildNormalizedMap(REV);
 
 export function convertKbdToAdy(word: string): string {
   const w = word.trim();
   if (!w) return w;
 
-  // HIBRIT: once birebir Huvaj lexicon (ters yon), sonra REV
-  if (HUVAJ_KBD_TO_ADY[w]) return HUVAJ_KBD_TO_ADY[w];
-  if (REV[w]) return REV[w];
-
-  // Saf Latin metinler Kiril donusum ve palochka kuralina girmez
-  if (!/[\u0400-\u04FF]/.test(w)) return w;
-
-  const key = normalizeKey(w);
-  const revHit = REV_NORM.get(key);
-  if (revHit) {
-    return matchPalochkaAndCase(w, revHit);
-  }
+  // HIBRIT: once birebir + normalize Huvaj lexicon (ters yon), sonra REV
+  const hit = lookupLexicon(w, HUVAJ_KBD_TO_ADY, HUVAJ_KBD_TO_ADY_NORM, REV, REV_NORM);
+  if (hit !== null) return hit;
 
   // Palochka birlestirme (ӏ U+04CF / І U+0406 / Kiril ici Latin I -> Ӏ U+04C0)
   let c = normalizeCyrillicPalochka(w);
