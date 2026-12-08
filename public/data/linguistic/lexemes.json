@@ -698779,7 +698779,7 @@
   {
     "id": "L-KBD-02711",
     "form": "къыдэпсэлъеин",
-    "literalMeaning": "(къыдопсэлъей) неперех. гл. говорить, разговаривать с кем-л., находящимся наверху ((kydopseley) nepereh. ch. talk, talk to smb., located at the top)",
+    "literalMeaning": "И лъабжьэмкӀэ щыӀэу нэхъ ищхьэкӀэ щыӀэм къепсэлъэн.",
     "examples": [
       "Ей, хъыджэбз дахэ,"
     ],
@@ -698830,12 +698830,19 @@
     "tr": "biriyle konuşmak, lafa tutmak",
     "en": "speak, talk or converse with sb who is located above you",
     "ru": "говорить, разговаривать с кем-л., находящимся наверху",
-    "ar": "تحادث مع من يقف في الأعلى"
+    "ar": "تحادث مع من يقف في الأعلى",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "И лъабжьэмкӀэ щыӀэу нэхъ ищхьэкӀэ щыӀэм къепсэлъэн.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-KBD-02712",
     "form": "къыдэпхъуэтын",
-    "literalMeaning": "(къыдепхъуэт) перех. гл. быстро, мгновенно вытащить что-л. откуда-л. ((kydephuet) move. ch. quickly, quickly pull smth. where l.)",
+    "literalMeaning": "Зыгуэрым псынщӀэу зыгуэр къыдэхын.",
     "examples": [
       "Зы фо хьэкӀуэшхуэ къыдипхъуэтри зыӀурыбзаеу шхын щӀидзащ. Лъэб."
     ],
@@ -698888,12 +698895,19 @@
     "tr": "bir şeyi bir yerden hızla çekip çıkarmak",
     "en": "quickly, instantly pull, drag or haul sth out of swh",
     "ru": "быстро, мгновенно вытащить что-л. откуда-л.",
-    "ar": "سحب وانتشل بسرعة خاطفة من الداخل"
+    "ar": "سحب وانتشل بسرعة خاطفة من الداخل",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Зыгуэрым псынщӀэу зыгуэр къыдэхын.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-KBD-02713",
     "form": "къыдэпщеин",
-    "literalMeaning": "(къыдопщей) неперех. гл. заползти, вползти наверх (сюда ) ((kydopschey) nepereh. ch. crawl, crawl to the top (here))",
+    "literalMeaning": "ИщхьэмкӀэ дэкӀуеин, пщыурэ.",
     "examples": [
       "Мыщэр жыгым къыдэпщейуэ щӀидзащ. фольк."
     ],
@@ -698945,7 +698959,14 @@
     "tr": "yukarı doğru sürünerek bu tarafa tırmanmak",
     "en": "climb up swh (in the direction fo the speaker)",
     "ru": "заползти, вползти наверх (сюда)",
-    "ar": "زحف وتسلّق إلى الأعلى"
+    "ar": "زحف وتسلّق إلى الأعلى",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "ИщхьэмкӀэ дэкӀуеин, пщыурэ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-KBD-02714",
@@ -699008,7 +699029,7 @@
   {
     "id": "L-KBD-02716",
     "form": "къыдэужьгъэжын",
-    "literalMeaning": "(къыдоужьгъэж) неперех. гл. просторечие появиться снова где-л., между чем-л. (о массе кого-л.) ((kydouzhgezh) nepereh. ch. vernacular reappear where l., l-between than. (about the mass of smb.))",
+    "literalMeaning": "Куэду къыдыхьэжын зыщӀыпӀэ.",
     "examples": [
       "ХъупӀэм къикӀыж Ӏэщхэр.. уэрам зэвхэм къыдэужьгъэжат. Къ. Хь."
     ],
@@ -699060,12 +699081,19 @@
     "tr": "kalabalığın arasında yeniden belirmek, ortaya çıkmak",
     "en": "reappear amidst a crowd or large group",
     "ru": "появиться снова где-л., среди кого-чего-л. (о массе)",
-    "ar": "ظهر وبدا وسط الحشد مجدّداً"
+    "ar": "ظهر وبدا وسط الحشد مجدّداً",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Куэду къыдыхьэжын зыщӀыпӀэ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-KBD-02720",
     "form": "къыдэушын",
-    "literalMeaning": "(къыдоуш) неперех. гл. проснуться, пробудиться от чего-л. вместе с кем-чем-л. ((kydoush) nepereh. ch. wake up, awaken from something l. with someone smth.)",
+    "literalMeaning": "Жейр зыгуэрым къызэпиудын, къигъэушын; зыгуэрым игъусэу, ирихьэлӀэу къэушын.",
     "examples": [
       "{Джэдум:} .. жей ӀэфӀым сыхэту Бабыху и гуфӀэ макъым сыкъыдэушащ. Япэу лъ. з."
     ],
@@ -699118,7 +699146,14 @@
     "tr": "biriyle birlikte veya bir sesten uyanmak",
     "en": "awake, wake up from sth, together with sb or sth",
     "ru": "проснуться, пробудиться от чего-л., вместе с кем-чем-л.",
-    "ar": "استيقظ وأفاق مع غيره"
+    "ar": "استيقظ وأفاق مع غيره",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Жейр зыгуэрым къызэпиудын, къигъэушын; зыгуэрым игъусэу, ирихьэлӀэу къэушын.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-KBD-02721",
@@ -699360,7 +699395,7 @@
   {
     "id": "L-KBD-02728",
     "form": "къыдэхъукӀын",
-    "literalMeaning": "(къыдохъукӀ) неперех. гл. вырасти где-л. (о человеке ) ((kydohuki) nepereh. ch. where l grow. (about a human ))",
+    "literalMeaning": "Къыдэхъухьын, щыпсэун.",
     "examples": [
       "А акъылыфӀитӀым я кум къыдэхъукӀым фӀэфӀу арат и къуэ закъуэр и лэгъупэжьым и ӀэмыщӀэ щӀрилъхьар. фольк."
     ],
@@ -699413,7 +699448,14 @@
     "tr": "bir yerde büyüyüp yetişkin olmak (insan)",
     "en": "grow up, become an adult (about a person)",
     "ru": "вырасти где-л. (о человеке)",
-    "ar": "نشأ وترعرع وصار بالغاً"
+    "ar": "نشأ وترعرع وصار بالغاً",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Къыдэхъухьын, щыпсэун.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-KBD-02729",
@@ -699537,7 +699579,7 @@
   {
     "id": "L-KBD-02731",
     "form": "къыдэцӀэфтын",
-    "literalMeaning": "(къыдоцӀэфт) неперех. гл. выскочить, выпрыгнуть откуда-л. ((kydotsieft) nepereh. ch. jump, jump from l.)",
+    "literalMeaning": "ПсынщӀэу зыщӀыпӀэ къыдэкӀын; къыдэлъеикӀын.",
     "examples": [
       ".. Ермэлыр шыгъуэгу щхьэгъубжэмкӀэ къыдэцӀэфтри еуэри ежьэжащ. фольк."
     ],
@@ -699592,12 +699634,19 @@
     "tr": "aradan/içinden dışarı fırlamak, sıçrayıp çıkmak",
     "en": "jump or spring out of something",
     "ru": "выскочить, выпрыгнуть откуда-л.",
-    "ar": "قفز ووثب خارجاً من مكان"
+    "ar": "قفز ووثب خارجاً من مكان",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "ПсынщӀэу зыщӀыпӀэ къыдэкӀын; къыдэлъеикӀын.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-KBD-02732",
     "form": "къыдэшэжын",
-    "literalMeaning": "(къыдешэж) перех. гл. ввести, ввезти обратно кого-что-л. куда-л. (сюда ) ((kydeshezh) move. ch. enter, bring back someone that l. where l. (here))",
+    "literalMeaning": "Зыгуэр зыщӀыпӀэ (къуажэ, пщӀантӀэ хуэдэхэм) къашэурэ къэгъэсыжын.",
     "examples": [
       "Нэсрэн жьакӀэр къыдешэж Батрэз. Къэб. п. и ант."
     ],
@@ -699649,12 +699698,19 @@
     "tr": "bu tarafa içeri geri getirmek",
     "en": "bring, lead, haul or transport sb or sth swh (in the direction of the speaker)",
     "ru": "ввести, ввезти обратно кого-что-л. куда-л. (сюда)",
-    "ar": "أعاد جلبه وإدخاله إلى هنا"
+    "ar": "أعاد جلبه وإدخاله إلى هنا",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Зыгуэр зыщӀыпӀэ (къуажэ, пщӀантӀэ хуэдэхэм) къашэурэ къэгъэсыжын.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-KBD-02733",
     "form": "къыдэшэсыкӀын",
-    "literalMeaning": "(къыдошэсыкӀ) неперех. гл. выехать верхом откуда-л. ((kydoshesyki) nepereh. ch. go horseback from l.)",
+    "literalMeaning": "Шым шэсауэ къыдэкӀын (пщӀантӀэм).",
     "examples": [
       "Батэрэз шым уанэр трилъхьэри пщӀантӀэм къыдэшэсыкӀащ. фольк."
     ],
@@ -699706,12 +699762,19 @@
     "tr": "at üzerinde dışarı çıkıp gelmek (konuşana doğru)",
     "en": "come riding out of somewhere toward speaker",
     "ru": "выехать верхом откуда-л. (сюда)",
-    "ar": "خرج راكباً على صهوة جواده"
+    "ar": "خرج راكباً على صهوة جواده",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Шым шэсауэ къыдэкӀын (пщӀантӀэм).",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-KBD-02735",
     "form": "къыдэщын",
-    "literalMeaning": "(къыдощ) неперех. гл. виднеться откуда-л. между чем-л. ((kydosch) nepereh. ch. be seen from l. between than l.)",
+    "literalMeaning": "Къэлъагъун, зыщӀыпӀэ къыдэщу къыдэлъагъукӀын; къыхэщын.",
     "examples": [
       "Бостейм и кӀэ зэгуэхам джанэ кӀыхь къыдэщырт. фольк."
     ],
@@ -699763,7 +699826,14 @@
     "tr": "arasından görünmek, bir yerden seçilmek",
     "en": "be seen, be visible from swh, from amidst sth",
     "ru": "виднеться откуда-л., между чем-л.",
-    "ar": "بدا وظهر من بين أشياء"
+    "ar": "بدا وظهر من بين أشياء",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Къэлъагъун, зыщӀыпӀэ къыдэщу къыдэлъагъукӀын; къыхэщын.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-KBD-02736",
@@ -699823,12 +699893,20 @@
     "tr": "söyletmek, anlattırmak",
     "en": "for example, a story",
     "ru": "каузатив к къыжыӀэн: заставить рассказать что-л.",
-    "ar": "جعله يروي ويحكي قصّةً"
+    "ar": "جعله يروي ويحكي قصّةً",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "КъыжыӀэн псалъэм и каузатив.",
+        "source": "Apaşev 2008"
+      }
+    ],
+    "literalMeaning": "КъыжыӀэн псалъэм и каузатив."
   },
   {
     "id": "L-KBD-02737",
     "form": "къыжыӀэжын",
-    "literalMeaning": "(къыжеӀэж) перех. гл. пересказать что-л. ((kyzheiezh) move. ch. retell smth.)",
+    "literalMeaning": "Къызэджа, къыжраӀа, зэхиха гуэр къэӀуэтэжын.",
     "examples": [
       "ФӀы дыдэу илъагъу уэрэдым и ежьу хуэдэу, игукӀэ къыжеӀэж Софят и тхылъым ит япэ сатырыр. Щ. Ӏ."
     ],
@@ -699882,12 +699960,19 @@
     "tr": "duyduğunu veya okuduğunu yeniden anlatmak",
     "en": "retell, recount something",
     "ru": "пересказать что-л.",
-    "ar": "روى وأعاد حكاية الأمر"
+    "ar": "روى وأعاد حكاية الأمر",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Къызэджа, къыжраӀа, зэхиха гуэр къэӀуэтэжын.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-KBD-02738",
     "form": "къыжьэдегъэхужын",
-    "literalMeaning": "(къыжьэдрегъэхуж) перех. гл. выпустить что-л. обратно изо рта (напр. дым ) ((kyzhedregehuzh) move. ch. let smth. back from the mouth (eg. smoke))",
+    "literalMeaning": "КъыжьэдэгъэкӀыжын (Ӏугъуэ).",
     "examples": [
       "Бэчмырзэ куууэ хьэмгъуэкъур ирешэхри Ӏугъуэр зэуэ къыжьэдрегъэхуж. Ш. А. Джейм и жьэм псыр жьэдегъэлъадэри къыжьэдрегъэхуж. У. Ан."
     ],
@@ -699939,12 +700024,19 @@
     "tr": "ağızdan duman veya suyu geri üfleyip çıkarmak",
     "en": "blow or expel back out of the mouth (e.g., smoke)",
     "ru": "выпустить обратно изо рта (напр. дым)",
-    "ar": "نفث وأخرج الدخان من فمه مجدّداً"
+    "ar": "نفث وأخرج الدخان من فمه مجدّداً",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "КъыжьэдэгъэкӀыжын (Ӏугъуэ).",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-KBD-02739",
     "form": "къыжьэдэӀукӀын",
-    "literalMeaning": "(къыжьэдоӀукӀ) неперех. гл. издать негромкий звук, произнести тихо (слов, фразу и т.п.) ((kyzhedoiuki) nepereh. ch. gave a little sound, speak softly (words, phrases, etc.))",
+    "literalMeaning": "Зэхэпхыу жьэм къыжьэдэкӀын (псалъэ).",
     "examples": [
       "ЗдэкӀуэнум нэсыху зыми зы псалъэ къыжьэдэӀукӀакъым. Ӏуащхь."
     ],
@@ -699998,7 +700090,14 @@
     "tr": "hafif bir ses çıkarmak, fısıldamak, alçak sesle söylemek",
     "en": "make a faint sound, utter softly, whisper",
     "ru": "издать негромкий звук, произнести тихо (слово, фразу и т.п.)",
-    "ar": "أصدر صوتاً خافتاً / همس بكلمة أو عبارة"
+    "ar": "أصدر صوتاً خافتاً / همس بكلمة أو عبارة",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Зэхэпхыу жьэм къыжьэдэкӀын (псалъэ).",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-KBD-02740",
@@ -700181,7 +700280,7 @@
   {
     "id": "L-KBD-02758",
     "form": "къыжьэхэплъэн",
-    "literalMeaning": "(къыжьэхоплъэ) неперех. гл. смотреть в упор на кого-л. ((kyzhehople) nepereh. ch. looking straight at smb.)",
+    "literalMeaning": "Зыгуэрым къеплъын, гъунэгъуу, нэр теубыдауэ.",
     "examples": [
       "Мыщэ абрагъуэр къыжьэхоплъэ {лӀым}. Къэб. п. и ант."
     ],
@@ -700234,7 +700333,14 @@
     "tr": "birine dosdoğru bakmak, gözlerini dikip bakmak",
     "en": "look straight or fixedly at sb",
     "ru": "смотреть в упор на кого-л.",
-    "ar": "حدّق ونظر إليه مباشرةً بتمعّن"
+    "ar": "حدّق ونظر إليه مباشرةً بتمعّن",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Зыгуэрым къеплъын, гъунэгъуу, нэр теубыдауэ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-KBD-02759",
@@ -700413,7 +700519,7 @@
   {
     "id": "L-KBD-02765",
     "form": "къызыкъуэхын",
-    "literalMeaning": "(къызыкъуех) перех. гл. достать, взять что-л. вдруг ((kyzykueh) move. ch. to get, to take smth. all of a sudden)",
+    "literalMeaning": "Езым иӀыгъ, и деж щыӀэ гуэр зэуэ къищтэн, къигъэхьэзырын.",
     "examples": [
       "Ищхъэрэ щакӀуэм аркъэн лэрыгъу кӀыхь къызыкъуихащ. Черк. таур. Пщы Марыкъуэ и токъумакъыр къызыкъуех. Нарт."
     ],
@@ -700466,12 +700572,19 @@
     "tr": "ansızın çıkarıp almak, arkasından çekip almak",
     "en": "pull out or take sth out suddenly",
     "ru": "достать, выхватить что-л. вдруг",
-    "ar": "أخرج وتناول فجأةً"
+    "ar": "أخرج وتناول فجأةً",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Езым иӀыгъ, и деж щыӀэ гуэр зэуэ къищтэн, къигъэхьэзырын.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-KBD-02766",
     "form": "къызыпхыпсын",
-    "literalMeaning": "(къызыпхопс) неперех. гл. просвечивать, светить сквозь что-л. ((kyzyphops) nepereh. ch. shine, shine through smth.)",
+    "literalMeaning": "Зыгуэрым къызэпхыкӀыу наӀуэ къэхъун, къэнэхун, къызэпхыщын.",
     "examples": [
       "Унэ кӀыхьым и щхьэгъубжэ цӀыкӀухэм нэху фагъуэхэр къызыпхыпсащ. Къ. Хь."
     ],
@@ -700524,12 +700637,19 @@
     "tr": "işimak",
     "en": "shine or glow through sth",
     "ru": "просвечивать, светить сквозь что-л.",
-    "ar": "أضاء وأشعّ من خلال شيء"
+    "ar": "أضاء وأشعّ من خلال شيء",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Зыгуэрым къызэпхыкӀыу наӀуэ къэхъун, къэнэхун, къызэпхыщын.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-KBD-02767",
     "form": "къызыфӀэгъэщӀын",
-    "literalMeaning": "(къызыфӀегъэщӀ) перех. гл. вообразить, представить себе что-л. ((kyzyfiegeschi) move. ch. imagine, imagine that l.)",
+    "literalMeaning": "Илъагъу, ищӀэ хуэдэу зыгуэрыр къызыщигъэхъун.",
     "examples": [
       "Сэ къызыфӀэзгъэщӀырт ар цӀыхубз хэкӀуэтауэ, и щхьэр ныкъуэтхъуу, езыр Ӏэгъумлъэгъуму. Ӏуащхь. Шухэм шыр къагъуэтыжауэ къызыфӀагъэщӀащ. Къэб. фольк."
     ],
@@ -700584,12 +700704,19 @@
     "tr": "hayal etmek",
     "en": "imagine or visualise sth",
     "ru": "вообразить, представить себе что-л.",
-    "ar": "يتخيل"
+    "ar": "يتخيل",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Илъагъу, ищӀэ хуэдэу зыгуэрыр къызыщигъэхъун.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-KBD-02769",
     "form": "къызыхах",
-    "literalMeaning": "уменьшаемое (в математике ) (decreases (in mathematics))",
+    "literalMeaning": "Математикэм бжыгъэ гуэрыр къызыхах бжыгъэ.",
     "partOfSpeech": "noun",
     "examples": [
       "Къыхахамрэ къыщӀидзамрэ зэхэплъхьэжмэ, къызыхахым хуэдиз мэхъу. Алг.",
@@ -700644,7 +700771,14 @@
     "tr": "eksilen (matematik)",
     "en": "minuend (in mathematics)",
     "ru": "уменьшаемое (в математике)",
-    "ar": "المطروح منه (في علم الحساب)"
+    "ar": "المطروح منه (في علم الحساب)",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Математикэм бжыгъэ гуэрыр къызыхах бжыгъэ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-KBD-02772",
@@ -700801,7 +700935,7 @@
     "dialect": "KBD",
     "dialectNote": "Kbd kaynakli",
     "wordFamilyId": "WF-GU",
-    "literalMeaning": "Arkasından/omuz üstünden seslenmek",
+    "literalMeaning": "КъызэпсэлъэкӀыурэ зыгуэр ину жыӀэн.",
     "rootId": "R-U",
     "partOfSpeech": "verb",
     "concept": "SHOUT",
@@ -700821,7 +700955,14 @@
     "tr": "omzunun üzerinden geriye dönüp bağırmak",
     "en": "shout back over one's shoulder",
     "ru": "крикнуть через плечо",
-    "ar": "صاح ونادى من فوق كتفه"
+    "ar": "صاح ونادى من فوق كتفه",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "КъызэпсэлъэкӀыурэ зыгуэр ину жыӀэн.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-KBD-02775",
@@ -700999,12 +701140,20 @@
     "tr": "bu yana dönüp baktırmak",
     "en": "in the direction of the speaker",
     "ru": "каузатив к къызэплъэкӀын: оглянуться (сюда)",
-    "ar": "جعله يلتفت ناظراً نحو هذه الجهة"
+    "ar": "جعله يلتفت ناظراً نحو هذه الجهة",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "КъызэплъэкӀын псалъэм и каузативщ.",
+        "source": "Apaşev 2008"
+      }
+    ],
+    "literalMeaning": "КъызэплъэкӀын псалъэм и каузативщ."
   },
   {
     "id": "L-KBD-02780",
     "form": "къызэдзэкӀын",
-    "literalMeaning": "(къызэредзэкӀ) перех. гл. см. ((kyzeredzeki) move. ch. cm.)",
+    "literalMeaning": "И щӀыбагъымкӀэ къидзын, къыхыфӀэдзэн.",
     "examples": [
       "Офицерым и Ӏэ хужьым пыт Ӏэпэ псыгъуэхэмкӀэ псынщӀэу тхылъыр къипхъуатэрт, напэкӀуэцӀыр къызэригъэдзэкӀырт, иутхыпщӀырт. Ӏуащхь. 2. бросить кого",
       "Абы гъуджэр къызэридзэкӀри, и ужьыр мылу жащ. фольк."
@@ -701058,7 +701207,14 @@
     "tr": "tersine çevirmek; yoklayıp aramak; sırtının arkasına atmak",
     "en": "turn inside out; check or search; throw behind one's back",
     "ru": "вывернуть наизнанку; обыскать; бросить за спину",
-    "ar": "قلب الشيء رأساً على عقب / فتّش / ألقى خلف ظهره"
+    "ar": "قلب الشيء رأساً على عقب / فتّش / ألقى خلف ظهره",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "И щӀыбагъымкӀэ къидзын, къыхыфӀэдзэн.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-KBD-02782",
@@ -701179,7 +701335,7 @@
   {
     "id": "L-KBD-02785",
     "form": "къызэдэжэн",
-    "literalMeaning": "(къызэдожэ) неперех. гл. бежать наперегонки ((kyzedozhe) nepereh. ch. chase each other)",
+    "literalMeaning": "Зэгъусэу къэжэн, зэпеуэу къэжэн.",
     "examples": [
       "Къэзэдэжэн хуейт хъыджэбзым и жэрыжьымрэ щӀалэмрэ. Нарт. Махуибл дэкӀмэ, мы щӀыпӀэм къекӀуалӀи дыкъызэдэжэнщ. Дыщэ кӀ."
     ],
@@ -701235,7 +701391,14 @@
     "tr": "yarışarak koşmak, koşu yarışı yapmak",
     "en": "race, compete in running",
     "ru": "бежать наперегонки",
-    "ar": "تسابقا في الجري"
+    "ar": "تسابقا في الجري",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Зэгъусэу къэжэн, зэпеуэу къэжэн.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-KBD-02786",
@@ -701298,7 +701461,7 @@
   {
     "id": "L-KBD-02787",
     "form": "къызэдэкӀуэн",
-    "literalMeaning": "(къызэдокӀуэ) неперех. гл. прийти вместе куда-л. ((kyzedokiue) nepereh. ch. come together somewhere l.)",
+    "literalMeaning": "ЗэщӀыгъуу къэкӀуэн, я къэкӀуэныгъэр зэтехуэн.",
     "examples": [
       "Насып зиӀэ унагъуэм и благъитӀ къызэдокӀуэ. фольк."
     ],
@@ -701351,12 +701514,19 @@
     "tr": "birlikte gelmek, beraberce bir yere varmak",
     "en": "come or arrive somewhere together",
     "ru": "прийти вместе куда-л.",
-    "ar": "حضرا ووصلا معاً إلى مكان"
+    "ar": "حضرا ووصلا معاً إلى مكان",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "ЗэщӀыгъуу къэкӀуэн, я къэкӀуэныгъэр зэтехуэн.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-KBD-02789",
     "form": "къызэдэсын",
-    "literalMeaning": "(къызэдос) неперех. гл. прибыть вместе, прибыть одновременно откуда-л. (сюда ) ((kyzedos) nepereh. ch. come together to arrive at the same time from l. (here))",
+    "literalMeaning": "ЗэщӀыгъуу, зы зэманым зыщӀыпӀэ къекӀуэлӀэн, къэсын.",
     "examples": [
       "ЛӀибгъур фыкъызэдосри Уанэгур фхуемыгъэгъуэт. Черк. таур."
     ],
@@ -701409,7 +701579,14 @@
     "tr": "aynı anda birlikte gelmek, yetişmek (buraya)",
     "en": "arrive together from somewhere at the same time (toward speaker)",
     "ru": "прибыть вместе, прибыть одновременно откуда-л. (сюда)",
-    "ar": "وصلا وقدما معاً في وقت واحد"
+    "ar": "وصلا وقدما معاً في وقت واحد",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "ЗэщӀыгъуу, зы зэманым зыщӀыпӀэ къекӀуэлӀэн, къэсын.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-KBD-02790",
