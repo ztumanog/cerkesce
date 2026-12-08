@@ -14535,7 +14535,7 @@
       "kabardian": "бзэ"
     },
     "productivity": {
-      "lemmaCount": 201,
+      "lemmaCount": 200,
       "dictionarySources": 19,
       "corpusFrequency": 1952,
       "adyFreq": 827,
@@ -14578,7 +14578,6 @@
         "L-ESHCHH",
         "L-ESHCHHU",
         "L-BZEDZHAGHE",
-        "L-DZHURT",
         "L-DZHURTXER",
         "L-URYSXEM",
         "L-ESHCHHSHCH",
@@ -14910,7 +14909,6 @@
       "L-ESHCHH",
       "L-ESHCHHU",
       "L-BZEDZHAGHE",
-      "L-DZHURT",
       "L-DZHURTXER",
       "L-URYSXEM",
       "L-ESHCHHSHCH",
@@ -42752,14 +42750,9 @@
         "L-CHEZU",
         "L-CHEM",
         "L-CHESYRGEY",
-        "L-CHEFYN",
-        "L-CHEFYGHO",
-        "L-CHEFEU",
-        "L-CHEFY",
         "L-GHECHEREZYN",
         "L-CHESEY",
         "L-CHEU",
-        "L-VERIFIED-00556",
         "L-VERIFIED-00560",
         "L-VERIFIED-00664",
         "L-VERIFIED-00678",
@@ -42774,28 +42767,23 @@
         "L-KEECHAP-E",
         "L-KEYDEGHEK-YNYGHE",
         "L-GHESAK-E",
-        "L-CHEFYZH",
         "L-DECHA"
       ],
       "id": "WF-CHA",
       "conceptIds": [
         "ADVICE",
-        "AT_NIGHT",
         "BLEAT",
         "CHERRY",
         "CLOTHING",
         "CONCLUSION",
         "CRACK",
         "DEFICIENCY",
-        "DRUNK",
         "FENCE",
         "HUT",
         "INTERMITTENT",
         "PROFIT",
         "ROTATE",
-        "STATE",
         "SUITCASE",
-        "UPSET",
         "YEAR"
       ]
     },
@@ -42806,14 +42794,9 @@
       "L-CHEZU",
       "L-CHEM",
       "L-CHESYRGEY",
-      "L-CHEFYN",
-      "L-CHEFYGHO",
-      "L-CHEFEU",
-      "L-CHEFY",
       "L-GHECHEREZYN",
       "L-CHESEY",
       "L-CHEU",
-      "L-VERIFIED-00556",
       "L-VERIFIED-00560",
       "L-VERIFIED-00664",
       "L-VERIFIED-00678",
@@ -42828,11 +42811,10 @@
       "L-KEECHAP-E",
       "L-KEYDEGHEK-YNYGHE",
       "L-GHESAK-E",
-      "L-CHEFYZH",
       "L-DECHA"
     ],
     "productivity": {
-      "lemmaCount": 29,
+      "lemmaCount": 23,
       "corpusFrequency": 494
     }
   },
@@ -47084,7 +47066,6 @@
       "lexemeIds": [
         "L-NYSHYPHUE",
         "L-ZEDAUE",
-        "L-ZEDAY",
         "L-ZEDEUUE",
         "L-ZEDASHTEU",
         "L-ZEDZYN-2",
@@ -47131,7 +47112,6 @@
     "lexemeIds": [
       "L-NYSHYPHUE",
       "L-ZEDAUE",
-      "L-ZEDAY",
       "L-ZEDEUUE",
       "L-ZEDASHTEU",
       "L-ZEDZYN-2",
@@ -47157,7 +47137,7 @@
       "L-AUTO-01178"
     ],
     "productivity": {
-      "lemmaCount": 26,
+      "lemmaCount": 25,
       "corpusFrequency": 109
     }
   },
@@ -70064,16 +70044,22 @@
     "lexemeIds": [
       "L-CHEF",
       "L-CHEFYNCHE",
+      "L-CHEFYN",
       "L-CHEFU",
+      "L-CHEFYGHO",
+      "L-CHEFEU",
+      "L-CHEFY",
+      "L-VERIFIED-00556",
       "L-KBD-01882",
       "L-XUECHEFYN",
       "L-CHEFYZHYPKEE",
+      "L-CHEFYZH",
       "L-CHEFNYKUE"
     ],
     "productivity": {
-      "lexemeCount": 7,
-      "conceptCount": 6,
-      "lemmaCount": 7,
+      "lexemeCount": 13,
+      "conceptCount": 12,
+      "lemmaCount": 13,
       "corpusFrequency": 102
     },
     "_source": "lexemes-sync-2026",
@@ -70082,19 +70068,30 @@
       "lexemeIds": [
         "L-CHEF",
         "L-CHEFYNCHE",
+        "L-CHEFYN",
         "L-CHEFU",
+        "L-CHEFYGHO",
+        "L-CHEFEU",
+        "L-CHEFY",
+        "L-VERIFIED-00556",
         "L-KBD-01882",
         "L-XUECHEFYN",
         "L-CHEFYZHYPKEE",
+        "L-CHEFYZH",
         "L-CHEFNYKUE"
       ],
       "conceptIds": [
         "BE_CORDIAL",
+        "CHEERFUL",
+        "DRUNK",
         "HANGOVER",
+        "JOY",
         "MANNER",
         "SAD",
         "SARHOS",
+        "STATE",
         "TOGETHER",
+        "UPSET",
         "YARIM"
       ]
     }
@@ -231702,6 +231699,64 @@
       ],
       "conceptIds": [
         "PRONOUN"
+      ]
+    }
+  },
+  {
+    "id": "R-DZHURT",
+    "form": "джурт",
+    "ipa": "",
+    "primaryMeaning": "Yahudi, Musevi",
+    "secondaryMeanings": [],
+    "semanticDomains": [
+      "people"
+    ],
+    "lexemeIds": [
+      "L-DZHURT"
+    ],
+    "productivity": {
+      "lexemeCount": 1,
+      "conceptCount": 1,
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    },
+    "_source": "cleanup_batch2_2026-12-08",
+    "wordFamily": {
+      "id": "WF-DZHURT",
+      "lexemeIds": [
+        "L-DZHURT"
+      ],
+      "conceptIds": [
+        "PEOPLE"
+      ]
+    }
+  },
+  {
+    "id": "R-ZEDAY",
+    "form": "зэдай",
+    "ipa": "",
+    "primaryMeaning": "ortak, genel, umumi",
+    "secondaryMeanings": [],
+    "semanticDomains": [
+      "shared"
+    ],
+    "lexemeIds": [
+      "L-ZEDAY"
+    ],
+    "productivity": {
+      "lexemeCount": 1,
+      "conceptCount": 1,
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    },
+    "_source": "cleanup_batch2_2026-12-08",
+    "wordFamily": {
+      "id": "WF-ZEDAY",
+      "lexemeIds": [
+        "L-ZEDAY"
+      ],
+      "conceptIds": [
+        "SHARED"
       ]
     }
   }

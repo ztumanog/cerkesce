@@ -4227,7 +4227,6 @@
       "L-ESHCHH",
       "L-ESHCHHU",
       "L-BZEDZHAGHE",
-      "L-DZHURT",
       "L-DZHURTXER",
       "L-URYSXEM",
       "L-ESHCHHSHCH",
@@ -4348,7 +4347,7 @@
       "L-ABKHAZ-ADYGEBZEKHER"
     ],
     "productivity": {
-      "totalLexemes": 129,
+      "totalLexemes": 128,
       "corpusFrequency": 1822
     },
     "conceptIds": [
@@ -5327,16 +5326,11 @@
       "L-CHEM",
       "L-CHENZH",
       "L-CHESYRGEY",
-      "L-CHEFYN",
-      "L-CHEFYGHO",
-      "L-CHEFEU",
-      "L-CHEFY",
       "L-GHECHEREZYN",
       "L-CHESEY",
       "L-CHESHCHEY",
       "L-CHEU",
       "L-VERIFIED-00112",
-      "L-VERIFIED-00556",
       "L-VERIFIED-00560",
       "L-VERIFIED-00678",
       "L-VERIFIED-00683",
@@ -5351,11 +5345,10 @@
       "L-MYGHESHCH-EGHUEN",
       "L-KEYDEGHEK-YNYGHE",
       "L-GHESAK-E",
-      "L-CHEFYZH",
       "L-DECHA"
     ],
     "productivity": {
-      "totalLexemes": 32,
+      "totalLexemes": 26,
       "corpusFrequency": 537
     },
     "conceptIds": [
@@ -5366,16 +5359,13 @@
       "CONCLUSION",
       "CRACK",
       "DEFICIENCY",
-      "DRUNK",
       "FENCE",
       "HUT",
       "INTERMITTENT",
       "PLANT_KINGDOM",
       "ROTATE",
       "SHALLOW",
-      "STATE",
       "SUITCASE",
-      "UPSET",
       "YEAR"
     ],
     "rootForm": "чэрэ",
@@ -5490,10 +5480,15 @@
       "R-CHEF"
     ],
     "conceptIds": [
+      "CHEERFUL",
+      "DRUNK",
       "HANGOVER",
+      "JOY",
       "MANNER",
       "SAD",
       "SARHOS",
+      "STATE",
+      "UPSET",
       "YARIM"
     ],
     "morphemeIds": [],
@@ -5502,12 +5497,18 @@
     "lexemeIds": [
       "L-CHEF",
       "L-CHEFYNCHE",
+      "L-CHEFYN",
       "L-CHEFU",
+      "L-CHEFYGHO",
+      "L-CHEFEU",
+      "L-CHEFY",
+      "L-VERIFIED-00556",
       "L-CHEFYZHYPKEE",
+      "L-CHEFYZH",
       "L-CHEFNYKUE"
     ],
     "productivity": {
-      "totalLexemes": 5,
+      "totalLexemes": 11,
       "corpusFrequency": 102
     },
     "rootForm": "чэф",
@@ -9124,6 +9125,7 @@
       "DRUMMING",
       "EDGE",
       "ENDURE",
+      "EXCLAMATION",
       "EXHAUSTING",
       "FALL",
       "FEAST",
@@ -27374,6 +27376,7 @@
       "EXHAUSTED",
       "FALL",
       "FALL_ON",
+      "FENCE",
       "FOR",
       "FOREWORD",
       "FUGITIVE",
@@ -36754,7 +36757,6 @@
     "lexemeIds": [
       "L-NYSHYPHUE",
       "L-ZEDAUE",
-      "L-ZEDAY",
       "L-ZEDEUUE",
       "L-ZEDASHTEU",
       "L-ZEDZYN-2",
@@ -36780,7 +36782,7 @@
       "L-AUTO-01178"
     ],
     "productivity": {
-      "totalLexemes": 26,
+      "totalLexemes": 25,
       "corpusFrequency": 109
     },
     "conceptIds": [
@@ -37100,6 +37102,7 @@
       "IN_THIS_CASE",
       "LIE",
       "RELIGIOUS",
+      "REQUEST",
       "SCULPTOR",
       "SINAV",
       "SIT",
@@ -107741,7 +107744,7 @@
     "id": "WF-PROSVYETITYEL",
     "rootId": "R-PROSVYETITYEL",
     "conceptIds": [
-      "PROSVETITELPROSVETITELSKY"
+      "KNOWLEDGE"
     ],
     "morphemeIds": [],
     "lexemeIds": [
@@ -181202,7 +181205,7 @@
   {
     "id": "WF-DUNAZHYN",
     "conceptIds": [
-      "CRAFT"
+      "HORSE"
     ],
     "morphemeIds": [],
     "notes": "дунажын koku ailesi.",
@@ -208508,5 +208511,47 @@
       "corpusFrequency": 0
     },
     "_source": "cleanup_2026-12-08"
+  },
+  {
+    "id": "WF-DZHURT",
+    "rootId": "R-DZHURT",
+    "rootIds": [
+      "R-DZHURT"
+    ],
+    "rootForm": "джурт",
+    "primaryMeaning": "Yahudi, Musevi",
+    "conceptIds": [
+      "PEOPLE"
+    ],
+    "morphemeIds": [],
+    "lexemeIds": [
+      "L-DZHURT"
+    ],
+    "productivity": {
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "_source": "cleanup_batch2_2026-12-08"
+  },
+  {
+    "id": "WF-ZEDAY",
+    "rootId": "R-ZEDAY",
+    "rootIds": [
+      "R-ZEDAY"
+    ],
+    "rootForm": "зэдай",
+    "primaryMeaning": "ortak, genel, umumi",
+    "conceptIds": [
+      "SHARED"
+    ],
+    "morphemeIds": [],
+    "lexemeIds": [
+      "L-ZEDAY"
+    ],
+    "productivity": {
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "_source": "cleanup_batch2_2026-12-08"
   }
 ]

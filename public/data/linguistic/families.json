@@ -14672,7 +14672,7 @@
       "R-ZHU"
     ],
     "rootCount": 28,
-    "lexemeCount": 129,
+    "lexemeCount": 128,
     "corpusFrequency": 1822,
     "dialects": {
       "COMMON": 51,
@@ -14690,7 +14690,6 @@
       "L-ESHCHH",
       "L-ESHCHHU",
       "L-BZEDZHAGHE",
-      "L-DZHURT",
       "L-DZHURTXER",
       "L-URYSXEM",
       "L-ESHCHHSHCH",
@@ -16217,7 +16216,7 @@
       "R-ZH"
     ],
     "rootCount": 10,
-    "lexemeCount": 32,
+    "lexemeCount": 26,
     "corpusFrequency": 537,
     "dialects": {
       "ADY": 17,
@@ -16231,16 +16230,11 @@
       "L-CHEM",
       "L-CHENZH",
       "L-CHESYRGEY",
-      "L-CHEFYN",
-      "L-CHEFYGHO",
-      "L-CHEFEU",
-      "L-CHEFY",
       "L-GHECHEREZYN",
       "L-CHESEY",
       "L-CHESHCHEY",
       "L-CHEU",
       "L-VERIFIED-00112",
-      "L-VERIFIED-00556",
       "L-VERIFIED-00560",
       "L-VERIFIED-00678",
       "L-VERIFIED-00683",
@@ -16255,7 +16249,6 @@
       "L-MYGHESHCH-EGHUEN",
       "L-KEYDEGHEK-YNYGHE",
       "L-GHESAK-E",
-      "L-CHEFYZH",
       "L-DECHA"
     ]
   },
@@ -16482,7 +16475,7 @@
       "R-ZH"
     ],
     "rootCount": 5,
-    "lexemeCount": 5,
+    "lexemeCount": 11,
     "corpusFrequency": 102,
     "dialects": {
       "COMMON": 2,
@@ -16492,8 +16485,14 @@
     "lexemeIds": [
       "L-CHEF",
       "L-CHEFYNCHE",
+      "L-CHEFYN",
       "L-CHEFU",
+      "L-CHEFYGHO",
+      "L-CHEFEU",
+      "L-CHEFY",
+      "L-VERIFIED-00556",
       "L-CHEFYZHYPKEE",
+      "L-CHEFYZH",
       "L-CHEFNYKUE"
     ]
   },
@@ -111426,7 +111425,7 @@
       "R-ZHE"
     ],
     "rootCount": 15,
-    "lexemeCount": 26,
+    "lexemeCount": 25,
     "corpusFrequency": 109,
     "dialects": {
       "COMMON": 7,
@@ -111436,7 +111435,6 @@
     "lexemeIds": [
       "L-NYSHYPHUE",
       "L-ZEDAUE",
-      "L-ZEDAY",
       "L-ZEDEUUE",
       "L-ZEDASHTEU",
       "L-ZEDZYN-2",
@@ -168069,5 +168067,47 @@
       "corpusFrequency": 0
     },
     "_source": "cleanup_2026-12-08"
+  },
+  {
+    "id": "WF-DZHURT",
+    "rootId": "R-DZHURT",
+    "rootIds": [
+      "R-DZHURT"
+    ],
+    "rootForm": "джурт",
+    "primaryMeaning": "Yahudi, Musevi",
+    "conceptIds": [
+      "PEOPLE"
+    ],
+    "morphemeIds": [],
+    "lexemeIds": [
+      "L-DZHURT"
+    ],
+    "productivity": {
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "_source": "cleanup_batch2_2026-12-08"
+  },
+  {
+    "id": "WF-ZEDAY",
+    "rootId": "R-ZEDAY",
+    "rootIds": [
+      "R-ZEDAY"
+    ],
+    "rootForm": "зэдай",
+    "primaryMeaning": "ortak, genel, umumi",
+    "conceptIds": [
+      "SHARED"
+    ],
+    "morphemeIds": [],
+    "lexemeIds": [
+      "L-ZEDAY"
+    ],
+    "productivity": {
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "_source": "cleanup_batch2_2026-12-08"
   }
 ]

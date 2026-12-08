@@ -49759,43 +49759,44 @@
     },
     "isLemma": true,
     "translations": {
-      "tr": "boş ev",
-      "en": "duvarci; yapici",
-      "ru": "еплъ >; унэщӀ",
-      "ar": "بيت فارغ / بنّاء"
+      "tr": "boş ev, boşaltılmış ev",
+      "en": "empty house, vacant house",
+      "ru": "пустой, освобождённый дом",
+      "ar": "بيت فارغ، خالٍ"
     },
     "root": "унэг",
     "etymologyType": "native",
     "status": "VERIFIED",
-    "meaning": "boş ev",
+    "meaning": "boş ev, boşaltılmış ev",
     "rootId": "R-UNE",
-    "dialect": "ADY",
+    "dialect": "KBD",
     "dialectVariants": {
       "adyghe": "унэшӏ",
       "kabardian": "унэщӀ"
     },
-    "concept": "HOUSEWIFE",
-    "conceptId": "HOUSEWIFE",
+    "concept": "EMPTY",
+    "conceptId": "EMPTY",
     "examples": [
       "и хьэлъэр унэщӀын."
     ],
     "pos": "noun",
     "senses": [
       {
-        "tr": "boş ev",
-        "en": "duvarci; yapici",
-        "ru": "еплъ >; унэщӀ",
-        "ar": "بيت فارغ / بنّاء",
+        "tr": "boş ev, boşaltılmış ev",
+        "en": "empty house, vacant house",
+        "ru": "пустой, освобождённый дом",
+        "ar": "بيت فارغ، خالٍ",
         "translations": {
-          "ar": "بيت فارغ / بنّاء"
+          "ar": "بيت فارغ، خالٍ"
         }
       }
     ],
-    "tr": "boş ev",
-    "en": "duvarci; yapici",
-    "ru": "еплъ >; унэщӀ",
-    "ar": "بيت فارغ / بنّاء",
-    "ady": "унэшӏ"
+    "tr": "boş ev, boşaltılmış ev",
+    "en": "empty house, vacant house",
+    "ru": "пустой, освобождённый дом",
+    "ar": "بيت فارغ، خالٍ",
+    "ady": "унэшӏ",
+    "notes": "cerkessozluk.com (унэщӀын: boşaltmak / Doğu KBD) teyitli; hatalı ADY etiketi, EN='duvarci; yapici' ve 'HOUSEWIFE' kavramı düzeltildi."
   },
   {
     "id": "L-GHUEGUSHCHHE",
@@ -103857,19 +103858,18 @@
       "adyghe": "джурт",
       "kabardian": "джурт"
     },
-    "notes": "Corpus v1.0 (freq: 64, lang: ady, source: 0.Ady-Ady_AIG)",
+    "notes": "cerkessozluk.com (джурт / Batı / Yahudi) ve Хъуажь (2007) teyitli. Eski hatalı TR='bolıçe', R-BZE kökü ve TONGUE kavramı düzeltildi.",
     "isLemma": true,
     "translations": {
-      "ru": "еврей Джурт ныу; еврей; джурт ныу; джурт; джурт. еплъ джуртых",
-      "tr": "bolıçe",
+      "ru": "еврей, иудей (адыг.)",
+      "tr": "Yahudi, Musevi (Batı Adığece)",
       "ar": "يهودي",
-      "en": "yahudi; musevi; kitabiyat; yahudi̇"
+      "en": "Jew, Jewish person (West Circassian)"
     },
     "rootIds": [
-      "R-BZE",
-      "R-ZHU"
+      "R-DZHURT"
     ],
-    "wordFamilyId": "WF-BZA",
+    "wordFamilyId": "WF-DZHURT",
     "derivation": {
       "rootIds": [
         "R-BZE"
@@ -103879,16 +103879,16 @@
     },
     "ipa": "/dʒurt/",
     "ipaSource": "form-derived",
-    "root": "бзэ",
+    "root": "джурт",
     "etymologyType": "native",
-    "meaning": "bolıçe",
-    "rootId": "R-BZE",
+    "meaning": "Yahudi, Musevi (Batı Adığece)",
+    "rootId": "R-DZHURT",
     "dialect": "ADY",
     "legacyIds": [
       "L-CORPUS-00639"
     ],
-    "concept": "TONGUE",
-    "conceptId": "TONGUE",
+    "concept": "PEOPLE",
+    "conceptId": "PEOPLE",
     "examples": [
       "Джурт ныу",
       "Джурт кӀал"
@@ -103896,19 +103896,20 @@
     "pos": "noun",
     "senses": [
       {
-        "tr": "bolıçe",
-        "en": "yahudi; musevi; kitabiyat; yahudi̇",
-        "ru": "еврей Джурт ныу; еврей; джурт ныу; джурт; джурт. еплъ джуртых",
+        "tr": "Yahudi, Musevi (Batı Adığece)",
+        "en": "Jew, Jewish person (West Circassian)",
+        "ru": "еврей, иудей (адыг.)",
         "ar": "يهودي",
         "translations": {
           "ar": "يهودي"
         }
       }
     ],
-    "tr": "bolıçe",
-    "en": "yahudi; musevi; kitabiyat; yahudi̇",
-    "ru": "еврей Джурт ныу; еврей; джурт ныу; джурт; джурт. еплъ джуртых",
-    "ar": "يهودي"
+    "tr": "Yahudi, Musevi (Batı Adığece)",
+    "en": "Jew, Jewish person (West Circassian)",
+    "ru": "еврей, иудей (адыг.)",
+    "ar": "يهودي",
+    "rootForm": "джурт"
   },
   {
     "id": "L-APEU",
@@ -165405,8 +165406,8 @@
     "isLemma": true,
     "translations": {
       "ru": "группами Нэбгырэ заулэзаулэу",
-      "tr": "grup-grup (",
-      "en": "kavim; grup-grup; grup grup",
+      "tr": "grup grup, öbek öbek, kafileler hâlinde",
+      "en": "in groups, in clusters, in bands",
       "ar": "جماعات جماعات، في مجموعات"
     },
     "rootIds": [
@@ -165424,7 +165425,7 @@
     "ipaSource": "form-derived",
     "root": "пэ",
     "etymologyType": "native",
-    "meaning": "grup-grup (",
+    "meaning": "grup grup, öbek öbek, kafileler hâlinde",
     "rootId": "R-PE",
     "dialect": "ADY",
     "legacyIds": [
@@ -165439,8 +165440,8 @@
     ],
     "senses": [
       {
-        "tr": "grup-grup (",
-        "en": "kavim; grup-grup; grup grup",
+        "tr": "grup grup, öbek öbek, kafileler hâlinde",
+        "en": "in groups, in clusters, in bands",
         "ru": "группами Нэбгырэ заулэзаулэу",
         "ar": "جماعات جماعات، في مجموعات",
         "translations": {
@@ -165451,8 +165452,8 @@
     "posConflict": "fallback-noun",
     "posConflictRule": "fallback-noun",
     "posConflictConfidence": "high",
-    "tr": "grup-grup (",
-    "en": "kavim; grup-grup; grup grup",
+    "tr": "grup grup, öbek öbek, kafileler hâlinde",
+    "en": "in groups, in clusters, in bands",
     "ru": "группами Нэбгырэ заулэзаулэу",
     "ar": "جماعات جماعات، في مجموعات"
   },
@@ -214545,7 +214546,7 @@
     "translations": {
       "ru": "междом",
       "en": "My God! My Lord! Good gracious! Good heavens! Oh!",
-      "tr": "1) expresses mockery; 2) expresses delight.",
+      "tr": "Allah Allah!, hayret!, ne güzel! (alay veya sevinç ünlemi)",
       "ar": "يا إلهي!، يا للهول! (للتعجب أو التهكم)"
     },
     "rootIds": [
@@ -214562,7 +214563,7 @@
     "audioUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5e/%D0%90173%D0%B0%D0%BB%D1%8B%D1%85%D1%8C-%D0%B0%D0%BB%D1%8B%D1%85%D1%8C.ogg",
     "root": "лыгъэ",
     "etymologyType": "native",
-    "meaning": "1) expresses mockery; 2) expresses delight.",
+    "meaning": "Allah Allah!, hayret!, ne güzel! (alay veya sevinç ünlemi)",
     "rootId": "R-LYG",
     "dialect": "COMMON",
     "legacyIds": [
@@ -214573,7 +214574,7 @@
     "pos": "interj",
     "senses": [
       {
-        "tr": "1) expresses mockery; 2) expresses delight.",
+        "tr": "Allah Allah!, hayret!, ne güzel! (alay veya sevinç ünlemi)",
         "en": "My God! My Lord! Good gracious! Good heavens! Oh!",
         "ru": "междом",
         "ar": "يا إلهي!، يا للهول! (للتعجب أو التهكم)",
@@ -214585,7 +214586,7 @@
     "posConflict": "fallback-noun",
     "posConflictRule": "fallback-noun",
     "posConflictConfidence": "high",
-    "tr": "1) expresses mockery; 2) expresses delight.",
+    "tr": "Allah Allah!, hayret!, ne güzel! (alay veya sevinç ünlemi)",
     "en": "My God! My Lord! Good gracious! Good heavens! Oh!",
     "ru": "междом",
     "ar": "يا إلهي!، يا للهول! (للتعجب أو التهكم)",
@@ -224398,7 +224399,7 @@
       "adyghe": "зэдай",
       "kabardian": "зэдай"
     },
-    "notes": "Corpus v1.0 (freq: 14, lang: kbd, source: 1.Ady-Ady_AP)",
+    "notes": "cerkessozluk.com (зэдай / Doğu / ortak, genel, umumi) teyitli. 'general' sözcüğünden kaynaklanan 'tümgeneral' hatası ve R-SHYPKHW kökü düzeltildi.",
     "ipa": "/zɐ'dɑ:j/",
     "examples": [
       "Къуажэ гъунэм деж псоми зэдай жыг хадэшхуэ щытщ. Анэд."
@@ -224407,13 +224408,13 @@
     "translations": {
       "ru": "общий, находящийся в совместном пользовании / Я зэхуэдэ, зэхуэдэу яй",
       "en": "general, common, public, sth used jointly or in common",
-      "tr": "tümgeneral",
+      "tr": "ortak, genel, umumi, müşterek",
       "ar": "مشترك، عام، مشاع"
     },
     "rootIds": [
-      "R-SHYPKHW"
+      "R-ZEDAY"
     ],
-    "wordFamilyId": "WF-SHYPKHW",
+    "wordFamilyId": "WF-ZEDAY",
     "derivation": {
       "rootIds": [
         "R-SHYPKHW"
@@ -224421,20 +224422,20 @@
       "morphemeIds": [],
       "rule": "compound"
     },
-    "root": "шыпх",
+    "root": "зэдай",
     "etymologyType": "native",
-    "meaning": "tümgeneral",
-    "rootId": "R-SHYPKHW",
+    "meaning": "ortak, genel, umumi, müşterek",
+    "rootId": "R-ZEDAY",
     "dialect": "COMMON",
     "legacyIds": [
       "L-CORPUS-02726"
     ],
-    "concept": "SISTER",
-    "conceptId": "SISTER",
+    "concept": "SHARED",
+    "conceptId": "SHARED",
     "pos": "adj",
     "senses": [
       {
-        "tr": "tümgeneral",
+        "tr": "ortak, genel, umumi, müşterek",
         "en": "general, common, public, sth used jointly or in common",
         "ru": "общий, находящийся в совместном пользовании / Я зэхуэдэ, зэхуэдэу яй",
         "ar": "مشترك، عام، مشاع",
@@ -224446,7 +224447,7 @@
     "posConflict": "fallback-noun",
     "posConflictRule": "fallback-noun",
     "posConflictConfidence": "high",
-    "tr": "tümgeneral",
+    "tr": "ortak, genel, umumi, müşterek",
     "en": "general, common, public, sth used jointly or in common",
     "ru": "общий, находящийся в совместном пользовании / Я зэхуэдэ, зэхуэдэу яй",
     "ar": "مشترك، عام، مشاع",
@@ -224456,7 +224457,8 @@
         "kbd": "Я зэхуэдэ, зэхуэдэу яй (куэдым, псоми).",
         "source": "Apaşev 2008"
       }
-    ]
+    ],
+    "rootForm": "зэдай"
   },
   {
     "id": "L-ZHAKEE",
@@ -226386,11 +226388,11 @@
     "translations": {
       "ru": "а) стащить, стянуть что-л",
       "en": "take off or remove sth from sb or sth; peel sth off of sth",
-      "tr": "a) çalmak, bir şeyi çalmak",
+      "tr": "üzerinden çekip almak, sıyırmak, soyup çıkarmak",
       "ar": "سحب عن، قشّر، نزع"
     },
     "etymologyType": "loanword",
-    "meaning": "pull off",
+    "meaning": "üzerinden çekip almak, sıyırmak, soyup çıkarmak",
     "rootId": "R-LHEF",
     "partOfSpeech": "verb",
     "dialect": "COMMON",
@@ -226402,7 +226404,7 @@
     "pos": "verb",
     "senses": [
       {
-        "tr": "a) çalmak, bir şeyi çalmak",
+        "tr": "üzerinden çekip almak, sıyırmak, soyup çıkarmak",
         "en": "take off or remove sth from sb or sth; peel sth off of sth",
         "ru": "а) стащить, стянуть что-л",
         "ar": "سحب عن، قشّر، نزع",
@@ -226411,7 +226413,7 @@
         }
       }
     ],
-    "tr": "a) çalmak, bir şeyi çalmak",
+    "tr": "üzerinden çekip almak, sıyırmak, soyup çıkarmak",
     "en": "take off or remove sth from sb or sth; peel sth off of sth",
     "ru": "а) стащить, стянуть что-л",
     "ar": "سحب عن، قشّر، نزع"
@@ -235122,10 +235124,9 @@
     "notes": "Corpus v1.0 (freq: 14, lang: ady, source: 0.Ady-Ady_AIG)",
     "ipa": "/tʂɐˈfǝn/",
     "rootIds": [
-      "R-CHA",
       "R-CHEF"
     ],
-    "wordFamilyId": "WF-CHA",
+    "wordFamilyId": "WF-CHEF",
     "derivation": {
       "rule": "root",
       "components": [
@@ -235141,10 +235142,10 @@
       "ar": "سكر، ثمل / ابتهج، مرح"
     },
     "literalMeaningSource": "translations.tr (yuksek)",
-    "root": "чэрэ",
+    "root": "чэф",
     "etymologyType": "loanword",
     "meaning": "neşelenmek, keyiflenip çakırkeyif olmak",
-    "rootId": "R-CHA",
+    "rootId": "R-CHEF",
     "partOfSpeech": "verb",
     "dialect": "COMMON",
     "legacyIds": [
@@ -235170,7 +235171,8 @@
     "tr": "neşelenmek, keyiflenip çakırkeyif olmak",
     "en": "be cheerful, merry, tipsy",
     "ru": "быть весёлым, быть хмельным",
-    "ar": "سكر، ثمل / ابتهج، مرح"
+    "ar": "سكر، ثمل / ابتهج، مرح",
+    "rootForm": "чэф"
   },
   {
     "id": "L-THATSU",
@@ -245867,7 +245869,7 @@
     "id": "L-KEYTFEGHEGHU",
     "form": "къытфэгъэгъу",
     "literalMeaning": "къытхуэгъэгъу / къытфэгъэгъу AFEDERSİN",
-    "partOfSpeech": "noun",
+    "partOfSpeech": "phrase",
     "corpusFrequency": 13,
     "dialectVariants": {
       "adyghe": "къытфэгъэгъу",
@@ -245877,7 +245879,7 @@
     "isLemma": true,
     "translations": {
       "ru": "извини, прости",
-      "tr": "afedersin (",
+      "tr": "affedersin, bağışla bizi, kusura bakma",
       "en": "excuse me, forgive me",
       "ar": "اعذرنا، سامحنا، عفواً"
     },
@@ -245896,22 +245898,22 @@
     "ipaSource": "form-derived",
     "root": "фэ",
     "etymologyType": "loanword",
-    "meaning": "afedersin (",
+    "meaning": "affedersin, bağışla bizi, kusura bakma",
     "rootId": "R-FE",
     "dialect": "ADY",
     "legacyIds": [
       "L-CORPUS-03099"
     ],
-    "concept": "SKIN",
-    "conceptId": "SKIN",
-    "pos": "noun",
+    "concept": "EXCLAMATION",
+    "conceptId": "EXCLAMATION",
+    "pos": "phrase",
     "examples": [
       "Тэ типсэкӀодшӀагъэхэр къытфэгъэгъух, сыда пӀомэ, тэри хэти мыхъун къытэзышӀэрэм фэтэгъэгъу. Шэйтаным псэкӀод тигъэшӀэнэу фит умышӀы, ащи тыщыухъум».",
       "сэри сэ сянэ-сятэхэми, Тхьэр зышӀошъ хъухэрэми тшӀагъэр къызщыддэплъэгъужьыщт мафэм къытфэгъэгъу!»"
     ],
     "senses": [
       {
-        "tr": "afedersin (",
+        "tr": "affedersin, bağışla bizi, kusura bakma",
         "en": "excuse me, forgive me",
         "ru": "извини, прости",
         "ar": "اعذرنا، سامحنا، عفواً",
@@ -245920,7 +245922,7 @@
         }
       }
     ],
-    "tr": "afedersin (",
+    "tr": "affedersin, bağışla bizi, kusura bakma",
     "en": "excuse me, forgive me",
     "ru": "извини, прости",
     "ar": "اعذرنا، سامحنا، عفواً"
@@ -259655,9 +259657,9 @@
     },
     "notes": "Corpus v1.0 (freq: 12, lang: ady, source: 0.Ady-Ady_AIG)",
     "rootIds": [
-      "R-CHA"
+      "R-CHEF"
     ],
-    "wordFamilyId": "WF-CHA",
+    "wordFamilyId": "WF-CHEF",
     "derivation": {
       "rule": "root",
       "components": [
@@ -259673,16 +259675,16 @@
     },
     "ipa": "/tʃɐfəʁo/",
     "ipaSource": "form-derived",
-    "root": "чэрэ",
+    "root": "чэф",
     "etymologyType": "loanword",
     "meaning": "neşeli zaman",
-    "rootId": "R-CHA",
+    "rootId": "R-CHEF",
     "dialect": "ADY",
     "legacyIds": [
       "L-CORPUS-03364"
     ],
-    "concept": "CHERRY",
-    "conceptId": "CHERRY",
+    "concept": "JOY",
+    "conceptId": "JOY",
     "examples": [
       "Ичэфыгъо хьазыр",
       "Ичэфыгъо къикӀыгъ"
@@ -259702,7 +259704,8 @@
     "tr": "neşeli zaman",
     "en": "cherry (fruit)",
     "ru": "веселое настроение Ичэфыгъо хьазыр",
-    "ar": "مزاج مرح، وقت البهجة"
+    "ar": "مزاج مرح، وقت البهجة",
+    "rootForm": "чэф"
   },
   {
     "id": "L-KHATE",
@@ -274568,9 +274571,9 @@
     },
     "notes": "Corpus v1.0 (freq: 11, lang: ady, source: 3.Ady-En)",
     "rootIds": [
-      "R-CHA"
+      "R-CHEF"
     ],
-    "wordFamilyId": "WF-CHA",
+    "wordFamilyId": "WF-CHEF",
     "derivation": {
       "rule": "root",
       "components": [
@@ -274586,16 +274589,16 @@
       "ru": "вишня (плод)",
       "ar": "بمرح، بابتهاج"
     },
-    "root": "чэрэ",
+    "root": "чэф",
     "etymologyType": "loanword",
     "meaning": "neşeyle, keyifle, şen şakrak",
-    "rootId": "R-CHA",
+    "rootId": "R-CHEF",
     "dialect": "ADY",
     "legacyIds": [
       "L-CORPUS-03620"
     ],
-    "concept": "CHERRY",
-    "conceptId": "CHERRY",
+    "concept": "JOY",
+    "conceptId": "JOY",
     "pos": "adv",
     "examples": [
       "Хьау, шэу чэшым аш фэдэ гъогууанэ къэзыкӀугъэр аш фэдэу чэфэу, улэугъэ нэшанэ горэ къыхэмышыхэу щытын ылъэкӀыщтэп."
@@ -274617,7 +274620,8 @@
     "tr": "neşeyle, keyifle, şen şakrak",
     "en": "gaily, cheerfully",
     "ru": "вишня (плод)",
-    "ar": "بمرح، بابتهاج"
+    "ar": "بمرح، بابتهاج",
+    "rootForm": "чэф"
   },
   {
     "id": "L-SHCHYNAUT",
@@ -293859,17 +293863,17 @@
     "id": "L-CHEFY",
     "form": "чэфы",
     "literalMeaning": "سعيد، فرح، مسرور",
-    "partOfSpeech": "noun",
+    "partOfSpeech": "adj",
     "corpusFrequency": 10,
     "dialectVariants": {
       "adyghe": "чэфы",
       "kabardian": "чэху"
     },
-    "notes": "Corpus v1.0 (freq: 10, lang: ady, source: 2.Ady-Ara)",
+    "notes": "cerkessozluk.com (чэфы / Batı / neşeli, keyifli) teyitli; hatalı TR='ınşırah', CHERRY kavramı ve R-CHA (kiraz) kökü düzeltildi.",
     "rootIds": [
-      "R-CHA"
+      "R-CHEF"
     ],
-    "wordFamilyId": "WF-CHA",
+    "wordFamilyId": "WF-CHEF",
     "derivation": {
       "rule": "root",
       "components": [
@@ -293880,22 +293884,22 @@
     "ipa": "/tʂɐn/",
     "ipaSource": "root-derived",
     "translations": {
-      "tr": "ınşırah",
+      "tr": "neşeli, keyifli, şen (Batı)",
       "ar": "سعيد، فرح، مسرور",
       "en": "cheerful; joyful",
       "ru": "веселый; радостный; игривый; цӀыф чэф весёлый человек"
     },
-    "root": "чэрэ",
+    "root": "чэф",
     "etymologyType": "loanword",
-    "meaning": "ınşırah",
-    "rootId": "R-CHA",
+    "meaning": "neşeli, keyifli, şen (Batı)",
+    "rootId": "R-CHEF",
     "dialect": "ADY",
     "legacyIds": [
       "L-CORPUS-03962"
     ],
-    "concept": "CHERRY",
-    "conceptId": "CHERRY",
-    "pos": "noun",
+    "concept": "CHEERFUL",
+    "conceptId": "CHEERFUL",
+    "pos": "adj",
     "examples": [
       "Чэфыр мэжейри, делэм жей иIэкъым",
       "Шъэф зэдэгущыӀэр шӀошъхъуныгъэ зышӀыгъэхэр чэфынчъэ зышӀы зышӀоигъо шэйтаным къыпкъырэкӀы.",
@@ -293906,7 +293910,7 @@
     ],
     "senses": [
       {
-        "tr": "ınşırah",
+        "tr": "neşeli, keyifli, şen (Batı)",
         "en": "cheerful; joyful",
         "ru": "веселый; радостный; игривый; цӀыф чэф весёлый человек",
         "ar": "سعيد، فرح، مسرور",
@@ -293915,10 +293919,11 @@
         }
       }
     ],
-    "tr": "ınşırah",
+    "tr": "neşeli, keyifli, şen (Batı)",
     "en": "cheerful; joyful",
     "ru": "веселый; радостный; игривый; цӀыф чэф весёлый человек",
-    "ar": "سعيد، فرح، مسرور"
+    "ar": "سعيد، فرح، مسرور",
+    "rootForm": "чэф"
   },
   {
     "id": "L-E-O-OY",
@@ -364169,13 +364174,13 @@
   {
     "id": "L-SYNOLHE-U",
     "form": "сынолъэӀу",
-    "partOfSpeech": "noun",
+    "partOfSpeech": "phrase",
     "corpusFrequency": 42,
     "dialectVariants": {
       "adyghe": "сынолъэӀу",
       "kabardian": "сынолъэӀу"
     },
-    "notes": "Corpus v1.0 batch-2 (freq: 42, lang: kbd, source: none)",
+    "notes": "Corpus v1.0 batch-2 (freq: 42, lang: kbd, source: none) | Bozuk 'gravestone/CEMETERY_BURIAL' ve 'lütfen (' alanları düzeltildi.",
     "rootIds": [
       "R-SYN"
     ],
@@ -364190,40 +364195,40 @@
     "ipa": "/sənoɬɐʔʷ/",
     "ipaSource": "form-derived",
     "translations": {
-      "tr": "lütfen (",
-      "en": "gravestone, headstone, tombstone, grave marker",
-      "ru": "сыолъэӀу; сынолъэӀу; сышъолъэӀу; сыволъэӀу",
+      "tr": "lütfen, rica ederim, sana yalvarıyorum (Batı)",
+      "en": "please, I beg you, I implore you",
+      "ru": "пожалуйста, прошу тебя, умоляю (адыг.)",
       "ar": "أرجوك، أتوسل إليك"
     },
     "etymologyType": "native",
-    "meaning": "lütfen (",
+    "meaning": "lütfen, rica ederim, sana yalvarıyorum (Batı)",
     "rootId": "R-SYN",
     "dialect": "ADY",
     "legacyIds": [
       "L-CORPUS2-02116"
     ],
-    "concept": "CEMETERY_BURIAL",
-    "conceptId": "CEMETERY_BURIAL",
+    "concept": "REQUEST",
+    "conceptId": "REQUEST",
     "examples": [
       "Так говорят о тех семьях, в которых нет сыновей",
       " – Иджы, сэ зыгуэр бжесӀэнущи зумыгъэгусэну, укъэмыгубжьыну сынолъэӀу, – жиӀащ зэгуэрым Дадыхуэ.",
       "Уезгъэзэшыщэну сигу илъкъыми, уи гуапэу укъыдэдэӀуэну сынолъэӀу, узэрихабзэу, укъытхуэмыткӀийуэ."
     ],
-    "pos": "noun",
+    "pos": "phrase",
     "senses": [
       {
-        "tr": "lütfen (",
-        "en": "gravestone, headstone, tombstone, grave marker",
-        "ru": "сыолъэӀу; сынолъэӀу; сышъолъэӀу; сыволъэӀу",
+        "tr": "lütfen, rica ederim, sana yalvarıyorum (Batı)",
+        "en": "please, I beg you, I implore you",
+        "ru": "пожалуйста, прошу тебя, умоляю (адыг.)",
         "ar": "أرجوك، أتوسل إليك",
         "translations": {
           "ar": "أرجوك، أتوسل إليك"
         }
       }
     ],
-    "tr": "lütfen (",
-    "en": "gravestone, headstone, tombstone, grave marker",
-    "ru": "сыолъэӀу; сынолъэӀу; сышъолъэӀу; сыволъэӀу",
+    "tr": "lütfen, rica ederim, sana yalvarıyorum (Batı)",
+    "en": "please, I beg you, I implore you",
+    "ru": "пожалуйста, прошу тебя, умоляю (адыг.)",
     "ar": "أرجوك، أتوسل إليك"
   },
   {
@@ -373907,14 +373912,14 @@
     },
     "ipa": "/zətʃʼɐχʷəʁɐr/",
     "translations": {
-      "tr": "neden (",
-      "en": "to, in order to, so that",
-      "ru": "зыщӀэхъуар; зыкӀэхъугъэр; зыфэхъугъэр",
+      "tr": "nedeni, sebebi, niçin olduğu",
+      "en": "the reason why, what caused it",
+      "ru": "причина того, что произошло (адыг.)",
       "ar": "السبب، ما حدث لأجله"
     },
     "root": "гущӀ",
     "etymologyType": "native",
-    "meaning": "neden (",
+    "meaning": "nedeni, sebebi, niçin olduğu",
     "rootId": "R-GUSHCH",
     "dialect": "ADY",
     "legacyIds": [
@@ -373929,9 +373934,9 @@
     ],
     "senses": [
       {
-        "tr": "neden (",
-        "en": "to, in order to, so that",
-        "ru": "зыщӀэхъуар; зыкӀэхъугъэр; зыфэхъугъэр",
+        "tr": "nedeni, sebebi, niçin olduğu",
+        "en": "the reason why, what caused it",
+        "ru": "причина того, что произошло (адыг.)",
         "ar": "السبب، ما حدث لأجله",
         "translations": {
           "ar": "السبب، ما حدث لأجله"
@@ -373939,9 +373944,9 @@
       }
     ],
     "ipaSource": "form-derived",
-    "tr": "neden (",
-    "en": "to, in order to, so that",
-    "ru": "зыщӀэхъуар; зыкӀэхъугъэр; зыфэхъугъэр",
+    "tr": "nedeni, sebebi, niçin olduğu",
+    "en": "the reason why, what caused it",
+    "ru": "причина того, что произошло (адыг.)",
     "ar": "السبب، ما حدث لأجله"
   },
   {
@@ -405743,14 +405748,14 @@
     "ipa": "/qɐzəɕʼ/",
     "ipaSource": "form-derived",
     "translations": {
-      "tr": "faktör (",
+      "tr": "yapan, eden, etken, faktör",
       "en": "get, obtain, acquire sth",
       "ru": "зыгъэхъу; зышӀ; зыщӀ; къэзышӀ",
       "ar": "فاعل، مسبّب، عامل"
     },
     "root": "хъум",
     "etymologyType": "native",
-    "meaning": "faktör (",
+    "meaning": "yapan, eden, etken, faktör",
     "rootId": "R-KHUMEN",
     "dialect": "ADY",
     "legacyIds": [
@@ -405764,7 +405769,7 @@
     "pos": "noun",
     "senses": [
       {
-        "tr": "faktör (",
+        "tr": "yapan, eden, etken, faktör",
         "en": "get, obtain, acquire sth",
         "ru": "зыгъэхъу; зышӀ; зыщӀ; къэзышӀ",
         "ar": "فاعل، مسبّب، عامل",
@@ -405773,7 +405778,7 @@
         }
       }
     ],
-    "tr": "faktör (",
+    "tr": "yapan, eden, etken, faktör",
     "en": "get, obtain, acquire sth",
     "ru": "зыгъэхъу; зышӀ; зыщӀ; къэзышӀ",
     "ar": "فاعل، مسبّب، عامل"
@@ -437948,14 +437953,14 @@
     "ipa": "/iʁɐqʷən/",
     "ipaSource": "form-derived",
     "translations": {
-      "tr": "i (",
+      "tr": "tamamlamak, yetirmek, yerine getirmek; yetinmek",
       "ar": "يُتمم، يُكمل",
-      "en": "supply (with)",
+      "en": "complete, fulfill, satisfy, supply (with)",
       "ru": "довольствоваться; выполнить что-л; планыр игъэкъун выполнить план; удовлетворяться чем-л"
     },
     "root": "гъусэ",
     "etymologyType": "native",
-    "meaning": "i (",
+    "meaning": "tamamlamak, yetirmek, yerine getirmek; yetinmek",
     "rootId": "R-GHUSE",
     "partOfSpeech": "verb",
     "dialect": "ADY",
@@ -437969,8 +437974,8 @@
     "pos": "verb",
     "senses": [
       {
-        "tr": "i (",
-        "en": "supply (with)",
+        "tr": "tamamlamak, yetirmek, yerine getirmek; yetinmek",
+        "en": "complete, fulfill, satisfy, supply (with)",
         "ru": "довольствоваться; выполнить что-л; планыр игъэкъун выполнить план; удовлетворяться чем-л",
         "ar": "يُتمم، يُكمل",
         "translations": {
@@ -437978,8 +437983,8 @@
         }
       }
     ],
-    "tr": "i (",
-    "en": "supply (with)",
+    "tr": "tamamlamak, yetirmek, yerine getirmek; yetinmek",
+    "en": "complete, fulfill, satisfy, supply (with)",
     "ru": "довольствоваться; выполнить что-л; планыр игъэкъун выполнить план; удовлетворяться чем-л",
     "ar": "يُتمم، يُكمل"
   },
@@ -438049,9 +438054,9 @@
     },
     "notes": "Verified (freq: 7, 30.Ady-Rus_ThreeVolumes)",
     "rootIds": [
-      "R-CHA"
+      "R-CHEF"
     ],
-    "wordFamilyId": "WF-CHA",
+    "wordFamilyId": "WF-CHEF",
     "derivation": {
       "rule": "root",
       "components": [
@@ -438067,10 +438072,10 @@
       "ar": "حزن، اغتمّ، تكدر خاطره"
     },
     "literalMeaningSource": "translations.tr (yuksek)",
-    "root": "чэрэ",
+    "root": "чэф",
     "etymologyType": "loanword",
     "meaning": "kederlenmek, keyifsizlenmek, gamlanmak (Adığece)",
-    "rootId": "R-CHA",
+    "rootId": "R-CHEF",
     "partOfSpeech": "verb",
     "dialect": "ADY",
     "concept": "UPSET",
@@ -438095,7 +438100,8 @@
     "tr": "kederlenmek, keyifsizlenmek, gamlanmak (Adığece)",
     "en": "be sad, grieve, become cheerless (Adyghe)",
     "ru": "горевать, грустить, печалиться",
-    "ar": "حزن، اغتمّ، تكدر خاطره"
+    "ar": "حزن، اغتمّ، تكدر خاطره",
+    "rootForm": "чэф"
   },
   {
     "id": "L-VERIFIED-00557",
@@ -887178,7 +887184,7 @@
     "translations": {
       "ru": "ехуэхар къэщтэжын",
       "en": "pick up, to take something back",
-      "tr": "almak (",
+      "tr": "yerden almak, kaldırıp geri almak, toplamak",
       "ar": "التقط، استردّ، أخذ ما سقط"
     },
     "ipa": "/qɐɕtɐʒǝn/",
@@ -887193,7 +887199,7 @@
     ],
     "etymologyType": "native",
     "conceptNorm": "ЕХУЭХАР КЪЭЩТЭЖЫН",
-    "meaning": "almak (",
+    "meaning": "yerden almak, kaldırıp geri almak, toplamak",
     "wordFamilyId": "WF-SHCHT",
     "rootId": "R-SHCHT",
     "partOfSpeech": "verb",
@@ -887217,13 +887223,14 @@
         "ar": "التقط، استردّ، أخذ ما سقط",
         "translations": {
           "ar": "التقط، استردّ، أخذ ما سقط"
-        }
+        },
+        "tr": "yerden almak, kaldırıp geri almak, toplamak"
       }
     ],
     "sources": [
       "Wiktionary (2023)"
     ],
-    "tr": "almak (",
+    "tr": "yerden almak, kaldırıp geri almak, toplamak",
     "en": "pick up, to take something back",
     "ru": "ехуэхар къэщтэжын",
     "ar": "التقط، استردّ، أخذ ما سقط"
@@ -903687,7 +903694,7 @@
     "translations": {
       "ru": "изрезать",
       "en": "chop, cut, slash someone something",
-      "tr": "parçalamak (",
+      "tr": "parça parça doğramak, kesip parçalamak",
       "ar": "قطّع، مزّق إرباً، شرّح"
     },
     "ipa": "/zɐxɐwpɕʼɐtɐn/",
@@ -903700,7 +903707,7 @@
     ],
     "etymologyType": "native",
     "conceptNorm": "ACTION_VERB",
-    "meaning": "parçalamak (",
+    "meaning": "parça parça doğramak, kesip parçalamak",
     "wordFamilyId": "WF-UPSHCHET",
     "rootId": "R-UPSHCHET",
     "partOfSpeech": "verb",
@@ -903724,13 +903731,14 @@
         "ar": "قطّع، مزّق إرباً، شرّح",
         "translations": {
           "ar": "قطّع، مزّق إرباً، شرّح"
-        }
+        },
+        "tr": "parça parça doğramak, kesip parçalamak"
       }
     ],
     "sources": [
       "Wiktionary (2023)"
     ],
-    "tr": "parçalamak (",
+    "tr": "parça parça doğramak, kesip parçalamak",
     "en": "chop, cut, slash someone something",
     "ru": "изрезать",
     "ar": "قطّع، مزّق إرباً، شرّح"
@@ -1022506,8 +1022514,8 @@
     "form": "дунажын",
     "translations": {
       "ru": "кобыла-четырёхлетка",
-      "tr": "at (",
-      "en": "Mare",
+      "tr": "dört yaşında kısrak (genç dişi at)",
+      "en": "four-year-old mare",
       "ar": "فرس في عامها الرابع"
     },
     "ipa": "/dwnaʒǝn/",
@@ -1022520,7 +1022528,7 @@
     ],
     "etymologyType": "native",
     "conceptNorm": "КОБЫЛА-ЧЕТЫРЁХЛЕТКА",
-    "meaning": "at (",
+    "meaning": "dört yaşında kısrak (genç dişi at)",
     "wordFamilyId": "WF-DUNAZHYN",
     "rootId": "R-DUNAZHYN",
     "partOfSpeech": "noun",
@@ -1022534,17 +1022542,18 @@
       "adyghe": "дунажьын",
       "kabardian": "дунажын"
     },
-    "concept": "CRAFT",
-    "conceptId": "CRAFT",
+    "concept": "HORSE",
+    "conceptId": "HORSE",
     "pos": "noun",
     "senses": [
       {
-        "en": "a four-year-old mare; Дунажын хакӀуапщӀэ: a herd of 4-year-old mares with one stud.",
+        "en": "four-year-old mare",
         "ru": "кобыла-четырёхлетка; Дунажын хакӀуапщӀэ: табун четерёхлетних кобылиц с одним жеребцом.",
         "ar": "فرس في عامها الرابع",
         "translations": {
           "ar": "فرس في عامها الرابع"
-        }
+        },
+        "tr": "dört yaşında kısrak (genç dişi at)"
       }
     ],
     "sources": [
@@ -1022553,8 +1022562,8 @@
     "posConflict": "weak-verb-signal-fallback-noun",
     "posConflictRule": "weak-verb-signal-fallback-noun",
     "posConflictConfidence": "low",
-    "tr": "at (",
-    "en": "Mare",
+    "tr": "dört yaşında kısrak (genç dişi at)",
+    "en": "four-year-old mare",
     "ru": "кобыла-четырёхлетка",
     "ar": "فرس في عامها الرابع",
     "ady": "дунажьын"
@@ -1051664,7 +1051673,7 @@
     "translations": {
       "ru": "компенсировать что-л",
       "en": "indemnify, compensate for something",
-      "tr": "ı (",
+      "tr": "tazmin etmek, bedelini ödemek, telafi etmek",
       "ar": "عوّض، ردّ البدل"
     },
     "ipa": "/qɐpʃǝnǝʒǝn/",
@@ -1051679,7 +1051688,7 @@
     "examplesSource": "1.Ady-Ady_AP.json (◊)",
     "etymologyType": "native",
     "conceptNorm": "GRAMMAR_SPATIAL",
-    "meaning": "ı (",
+    "meaning": "tazmin etmek, bedelini ödemek, telafi etmek",
     "wordFamilyId": "WF-PSHYN",
     "rootId": "R-PSHYN",
     "partOfSpeech": "verb",
@@ -1051703,13 +1051712,14 @@
         "ar": "عوّض، ردّ البدل",
         "translations": {
           "ar": "عوّض، ردّ البدل"
-        }
+        },
+        "tr": "tazmin etmek, bedelini ödemek, telafi etmek"
       }
     ],
     "sources": [
       "Wiktionary (2023)"
     ],
-    "tr": "ı (",
+    "tr": "tazmin etmek, bedelini ödemek, telafi etmek",
     "en": "indemnify, compensate for something",
     "ru": "компенсировать что-л",
     "ar": "عوّض، ردّ البدل"
@@ -1083510,7 +1083520,7 @@
     "partOfSpeech": "noun",
     "translations": {
       "ru": "прич",
-      "tr": "sınırlı (",
+      "tr": "çitle çevrili, etrafı çevrilmiş; çit, çeper",
       "en": "1. fenced in, enclosed; 2. fence",
       "ar": "مُسيَّج، مُحاط بسياج"
     },
@@ -1083522,7 +1083532,7 @@
     "etymologyType": "native",
     "conceptNorm": "CAUSE",
     "wordFamilyId": "WF-PSALH",
-    "meaning": "sınırlı (",
+    "meaning": "çitle çevrili, etrafı çevrilmiş; çit, çeper",
     "rootId": "R-PSEL",
     "dialect": "KBD",
     "legacyIds": [
@@ -1083532,8 +1083542,8 @@
       "adyghe": "къэчӀыхьа",
       "kabardian": "къэщӀыхьа"
     },
-    "concept": "SUITOR",
-    "conceptId": "SUITOR",
+    "concept": "FENCE",
+    "conceptId": "FENCE",
     "pos": "noun",
     "examples": [
       "Емынэжь и хэщӀапӀэр мывэ сэреиблу къэщӀыхьат, дыхьэпӀи дэкӀыпӀи имыӀэу.",
@@ -1083541,7 +1083551,7 @@
     ],
     "senses": [
       {
-        "tr": "sınırlı (",
+        "tr": "çitle çevrili, etrafı çevrilmiş; çit, çeper",
         "en": "1. fenced in, enclosed; 2. fence",
         "ru": "прич",
         "ar": "مُسيَّج، مُحاط بسياج",
@@ -1083550,7 +1083560,7 @@
         }
       }
     ],
-    "tr": "sınırlı (",
+    "tr": "çitle çevrili, etrafı çevrilmiş; çit, çeper",
     "en": "1. fenced in, enclosed; 2. fence",
     "ru": "прич",
     "ar": "مُسيَّج، مُحاط بسياج"
@@ -1111430,7 +1111440,7 @@
     "translations": {
       "ru": "абонемент",
       "en": "subscription",
-      "tr": "1) subscription; 2) season ticket.",
+      "tr": "abonelik, abonman, süreli giriş bileti",
       "ar": "اشتراك / بطاقة اشتراك"
     },
     "ipa": "/abonement/",
@@ -1111445,7 +1111455,7 @@
     ],
     "etymologyType": "loanword",
     "conceptNorm": "АБОНЕМЕНТ",
-    "meaning": "1) subscription; 2) season ticket.",
+    "meaning": "abonelik, abonman, süreli giriş bileti",
     "wordFamilyId": "WF-ABONYEMYENT",
     "rootId": "R-ABONYEMYENT",
     "root": "абонемент",
@@ -1111468,13 +1111478,14 @@
         "ar": "اشتراك / بطاقة اشتراك",
         "translations": {
           "ar": "اشتراك / بطاقة اشتراك"
-        }
+        },
+        "tr": "abonelik, abonman, süreli giriş bileti"
       }
     ],
     "sources": [
       "Wiktionary (2023)"
     ],
-    "tr": "1) subscription; 2) season ticket.",
+    "tr": "abonelik, abonman, süreli giriş bileti",
     "en": "subscription",
     "ru": "абонемент",
     "ar": "اشتراك / بطاقة اشتراك",
@@ -1115313,8 +1115324,8 @@
     "partOfSpeech": "noun",
     "translations": {
       "ru": "неуклюжесть",
-      "en": "1) physical underdevelopment; 2) clumsiness, awkwardness; laziness",
-      "tr": "1) physical underdevelopment; 2) clumsiness, awkwardness; laziness.",
+      "en": "physical underdevelopment; clumsiness, awkwardness, sluggishness",
+      "tr": "bedensel gelişim geriliği; hantallık, beceriksizlik, uyuşukluk",
       "ar": "خرق / عدم إتقان / كسل"
     },
     "ipa": "/aʑmǝʑǝʁɐ/",
@@ -1115324,7 +1115335,7 @@
     "notes": "Kaynak: 5.Ady-Rus_Qarden.json",
     "etymologyType": "native",
     "conceptNorm": "ACTION_VERB",
-    "meaning": "1) physical underdevelopment; 2) clumsiness, awkwardness; laziness.",
+    "meaning": "bedensel gelişim geriliği; hantallık, beceriksizlik, uyuşukluk",
     "dialect": "KBD",
     "legacyIds": [
       "KAV-АЖЬМЫЖЬЫГЪЭ"
@@ -1115340,8 +1115351,8 @@
     "rootId": "R-AZHMYZH",
     "senses": [
       {
-        "tr": "1) physical underdevelopment; 2) clumsiness, awkwardness; laziness.",
-        "en": "1) physical underdevelopment; 2) clumsiness, awkwardness; laziness",
+        "tr": "bedensel gelişim geriliği; hantallık, beceriksizlik, uyuşukluk",
+        "en": "physical underdevelopment; clumsiness, awkwardness, sluggishness",
         "ru": "неуклюжесть",
         "ar": "خرق / عدم إتقان / كسل",
         "translations": {
@@ -1115349,8 +1115360,8 @@
         }
       }
     ],
-    "tr": "1) physical underdevelopment; 2) clumsiness, awkwardness; laziness.",
-    "en": "1) physical underdevelopment; 2) clumsiness, awkwardness; laziness",
+    "tr": "bedensel gelişim geriliği; hantallık, beceriksizlik, uyuşukluk",
+    "en": "physical underdevelopment; clumsiness, awkwardness, sluggishness",
     "ru": "неуклюжесть",
     "ar": "خرق / عدم إتقان / كسل"
   },
@@ -1437574,7 +1437585,7 @@
     "translations": {
       "ru": "отогнать кого-л",
       "en": "ward off someone push",
-      "tr": "kovmak (",
+      "tr": "yanından kovmak, uzaklaştırmak, savuşturmak",
       "ar": "طرد / إبعاد"
     },
     "ipa": "/zǝbʁɐdɐxwn/",
@@ -1437588,7 +1437599,7 @@
     "etymologyType": "native",
     "wordFamilyId": "WF-BGHA",
     "conceptNorm": "GRAMMAR_SPATIAL",
-    "meaning": "kovmak (",
+    "meaning": "yanından kovmak, uzaklaştırmak, savuşturmak",
     "rootId": "R-BGHA",
     "partOfSpeech": "verb",
     "dialect": "KBD",
@@ -1437609,13 +1437620,14 @@
         "ar": "طرد / إبعاد",
         "translations": {
           "ar": "طرد / إبعاد"
-        }
+        },
+        "tr": "yanından kovmak, uzaklaştırmak, savuşturmak"
       }
     ],
     "sources": [
       "Wiktionary (2023)"
     ],
-    "tr": "kovmak (",
+    "tr": "yanından kovmak, uzaklaştırmak, savuşturmak",
     "en": "ward off someone push",
     "ru": "отогнать кого-л",
     "ar": "طرد / إبعاد"
@@ -1442238,7 +1442250,7 @@
     "form": "ибзыкӀын",
     "translations": {
       "ru": "вырезать что-л",
-      "tr": "kertıklemek",
+      "tr": "oymak, içinden kesip kertiklemek",
       "ar": "يقص من، يقتطع من .. بالقص",
       "en": "carve out, notch inside"
     },
@@ -1442249,7 +1442261,7 @@
     "notes": "Kaynak: 5.Ady-Rus_Qarden.json",
     "etymologyType": "native",
     "conceptNorm": "GRAMMAR_SPATIAL",
-    "meaning": "kertıklemek",
+    "meaning": "oymak, içinden kesip kertiklemek",
     "wordFamilyId": "WF-BZ",
     "rootId": "R-BZ",
     "partOfSpeech": "verb",
@@ -1442273,13 +1442285,14 @@
         "ar": "يقص من، يقتطع من .. بالقص",
         "translations": {
           "ar": "يقص من، يقتطع من .. بالقص"
-        }
+        },
+        "tr": "oymak, içinden kesip kertiklemek"
       }
     ],
     "sources": [
       "Wiktionary (2023)"
     ],
-    "tr": "kertıklemek",
+    "tr": "oymak, içinden kesip kertiklemek",
     "en": "carve out, notch inside",
     "ru": "вырезать что-л",
     "ar": "يقص من، يقتطع من .. بالقص",
@@ -1466642,8 +1466655,8 @@
     "partOfSpeech": "noun",
     "translations": {
       "ru": "просветитель",
-      "en": "prosvetitel|prosvetitelsky",
-      "tr": "enlightener.",
+      "en": "enlightener, educator",
+      "tr": "aydınlatıcı, münevver, eğitimci-ıslahatçı",
       "ar": "مُصلح تنويري / مثقِّف"
     },
     "ipa": "/prosvetitel/",
@@ -1466656,7 +1466669,7 @@
     ],
     "etymologyType": "loanword",
     "conceptNorm": "ПРОСВЕТИТЕЛЬ",
-    "meaning": "enlightener.",
+    "meaning": "aydınlatıcı, münevver, eğitimci-ıslahatçı",
     "wordFamilyId": "WF-PROSVYETITYEL",
     "rootId": "R-PROSVYETITYEL",
     "root": "просветител",
@@ -1466669,24 +1466682,25 @@
       "adyghe": "просветитель",
       "kabardian": "просветитель"
     },
-    "concept": "PROSVETITELPROSVETITELSKY",
-    "conceptId": "PROSVETITELPROSVETITELSKY",
+    "concept": "KNOWLEDGE",
+    "conceptId": "KNOWLEDGE",
     "pos": "noun",
     "senses": [
       {
-        "en": "educator; Къэбэрдейм и просветитель цӀэрыӀуэ Нэгумэ Шорэ: Kabardia's great educator Shora Nogmov.",
+        "en": "enlightener, educator",
         "ru": "просветитель || просветительский; Къэбэрдейм и просветитель цӀэрыӀуэ Нэгумэ Шорэ: великий просветитель Кабарды Шора Ногмов.",
         "ar": "مُصلح تنويري / مثقِّف",
         "translations": {
           "ar": "مُصلح تنويري / مثقِّف"
-        }
+        },
+        "tr": "aydınlatıcı, münevver, eğitimci-ıslahatçı"
       }
     ],
     "sources": [
       "Wiktionary (2023)"
     ],
-    "tr": "enlightener.",
-    "en": "prosvetitel|prosvetitelsky",
+    "tr": "aydınlatıcı, münevver, eğitimci-ıslahatçı",
+    "en": "enlightener, educator",
     "ru": "просветитель",
     "ar": "مُصلح تنويري / مثقِّف",
     "integrationPeriod": "post_diaspora_regional",
@@ -1485444,21 +1485458,19 @@
     "translations": {
       "ru": "сильное опьянение",
       "en": "a state of strong intoxication",
-      "tr": "heavy drunkenness/intoxication",
+      "tr": "ağır sarhoşluk, akşamdan kalmalık",
       "ar": "سُكر شديد / ثمل مفرط"
     },
     "ipa": "/tʃɐfǝʑ/",
     "rootIds": [
-      "R-CHA",
-      "R-CHEF",
-      "R-ZH"
+      "R-CHEF"
     ],
     "notes": "Kaynak: 5.Ady-Rus_Qarden.json",
     "etymologyType": "loanword",
     "conceptNorm": "СИЛЬНОЕ ОПЬЯНЕНИЕ",
-    "meaning": "heavy drunkenness/intoxication",
-    "wordFamilyId": "WF-CHA",
-    "rootId": "R-CHA",
+    "meaning": "ağır sarhoşluk, akşamdan kalmalık",
+    "wordFamilyId": "WF-CHEF",
+    "rootId": "R-CHEF",
     "root": "чэф",
     "rootForm": "чэф",
     "dialect": "KBD",
@@ -1485479,7 +1485491,8 @@
         "ar": "سُكر شديد / ثمل مفرط",
         "translations": {
           "ar": "سُكر شديد / ثمل مفرط"
-        }
+        },
+        "tr": "ağır sarhoşluk, akşamdan kalmalık"
       }
     ],
     "sources": [
@@ -1485488,7 +1485501,7 @@
     "examples": [
       "Чэфыжьокъуэ Амнон жэнэтым щыӀэу, уи фӀэщ зэращӀыну щыхьэтыгъэу къагъэлъагъуэхэр зищӀысыр цӀыху гупсысэ къудейщ, фадэр зи нэрыгъхэм Тхьэм и Пащтыхьыгъуэр щӀэин зэрахуэмыхъуныр гурыӀуэгъуэу, шэчыншэу Тхьэм и Псалъэм зэрыжиӀэм пэщӀэувэу."
     ],
-    "tr": "heavy drunkenness/intoxication",
+    "tr": "ağır sarhoşluk, akşamdan kalmalık",
     "en": "a state of strong intoxication",
     "ru": "сильное опьянение",
     "ar": "سُكر شديد / ثمل مفرط"
