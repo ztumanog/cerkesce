@@ -1,28 +1,20 @@
 {
-  "generatedAt": "2026-12-08T08:46:30.471Z",
+  "generatedAt": "2026-12-08T08:56:33.028Z",
   "dialectDistribution": {
-    "KBD": 30920,
-    "COMMON": 7456,
-    "ADY": 3325
+    "KBD": 30921,
+    "COMMON": 7455,
+    "ADY": 3324
   },
   "invalidDialect": 0,
   "apazhevMarked": 518,
   "apazhevAdy": 0,
   "apazhevSamples": [],
-  "multiDialectForms": 3,
+  "multiDialectForms": 2,
   "crossDialectPairs": {
-    "ADY+COMMON": 1,
     "ADY+KBD": 1,
     "COMMON+KBD": 1
   },
   "multiDialectSamples": [
-    {
-      "form": "пкӀэ",
-      "dialects": [
-        "ADY",
-        "COMMON"
-      ]
-    },
     {
       "form": "къурпэн",
       "dialects": [
