@@ -1,0 +1,58 @@
+# Mimar Durum Raporu — 3 Günlük İlerleme Özeti (2026-12-06 → 2026-12-08)
+
+**Tarih:** 2026-12-08 17:00  
+**Kapsam:** `2026-12-06` – `2026-12-08` (toplam **530+ commit**: `2026-12-06`: `99` · `2026-12-07`: `89` · `2026-12-08`: `342+`)  
+**Durum:** Veri hijyeni, çeviri/alfabe/duplikasyon kuyrukları ve ADY/Palochka mutabakatı (`Paket 7`) kapatıldı; `auto_syn.py 0` (`synonyms`) tüm `41.642` kaydın sonuna (`Batch 178`, `EOF=True`) ulaştı, tüm testler **1212/1212 PASS**.
+
+---
+
+## 1. Envanter ve Kapsama Değişimi (`2026-12-06 12:15` → `2026-12-08 17:00`)
+
+| Ölçüt | `CURRENT_TEST_BASELINE` (`2026-12-06`) | Güncel (`2026-12-08`) | Not |
+|---|---:|---:|---|
+| `lexemes.json` | `41.824` | **`41.642`** | Şablon kopya / gizli `І` çiftlenmeleri & yanlış `ADY` etiketleri temizlendi (`KBD: 30.887 · COMMON: 7.435 · ADY: 3.320`) |
+| `roots.json` | `4.689` | **`4.696`** | `Boş rootId: 0` · `Boş rootId native: 0` · `Üyesiz root: 0` |
+| `word_families` / `families` | `8.091` | **`7.981`** | `Boş wordFamilyId: 0` (`%100,00`) · `Üyesiz WF: 0` · `0` sapma |
+| `explanations` dolu | `905` | **`5.181`** | Apashev (`Batch 35..173`) + KLOS (`109` commit) açıklamaları |
+| `examples` dolu | — | **`31.269`** (`%75,09`) | AP sözlüğü + korpus örnekleri |
+| `synonyms` dolu | — | **`3.255`** | `Synonyms Batch 72..178` tamamlandı (**EOF=True**, boş: `38.387`) |
+| `TR exact>=2` / `ci>=2` | — | **`0` / `0`** | Tüm `41.642` kayıtta tam & büyük/küçük duyarsız `tr` tekilliği |
+
+---
+
+## 2. Ana İş Hatları (06–08 Aralık 2026)
+
+### A. Tekrarlanan `tr` ve Şablon-Kopya ("Virüs") Küme Temizliği
+- **`Paket V1 – V160` (`157` commit):** Şablon kopya ("virüs") kümeleri ile `size>=4` ve `size=3` tekrar kümeleri sıfırlandı; `SMALL (60→11)`, `WIND (115→7)` gibi şemsiye kavram ayrıştırmaları yapıldı.
+- **`Paket S2-001 – S2-082` (`41` çiftli commit):** `2.873` adet `size=2` `tr` tekrar kümesi **`0`’a** indirildi (`exact_tr_dups: 0`, `ci_tr_dups: 0`).
+- **Şema & Duplikasyon Hijyeni (`Adım 1–3A`, `5b4a4135`):** `Bos rootId: 0/0`, `Boş IPA: 8 → 0`, `concept=conceptId` (`612` kayıt) eşitlendi, `mergedInto` duplikasyonları temizlendi.
+
+### B. Kavram Yönetişimi (`KARAR-16` & `KARAR-17`)
+- **`KARAR-17` Kapanışı (`9a06f950`, `50728017`, `90fe204f`):** `30` + `26` eşsesli homonim kaydı, `тэрэз` / `терэз` ayrımı ve eksik `EN/RU/AR/TR` çevirileri tamamlandı (`0` borç).
+- **`KARAR-16` Kavram Denetimi:** İkinci onay `Batch 1–17` + `Concept Batch 18–29` tamamlandı (denetim `430/2875` seviyesinde; `concept != conceptId: 0`, `WF asılı concept: 0`). Paralel `auto_syn` yarış koşulu nedeniyle ezilen `Concept Batch 27` (`16` düzeltme) `3a462237` ile kurtarıldı.
+
+### C. Çeviri, Alfabe, Lehçe ve Sözlük Kürasyonu (`Temizlik Paketi 1–6`)
+- **Lehçe / Korpus Zenginleştirmeleri:** `пкӀэ → пщӀэ` birleştirme (`787b75f4`), `къурпэн` (`L-KURPEN` + `L-KURPEN-ADY` Bersirov/korpus), `э` (`L-E-2 → L-AUTO-00838` `лъэӀэгъу` + `L-E-LETTER` Wiktionary/korpus), `тыгъэ` (`ADY` güneş vs `COMMON` hediye), `упщӀэ`/`упкӀэ`/yeni **`L-UPCH1E` (`упчӀэ`, `ADY` soru)**, **`унэщӀын` (`KBD`, `R-NESHCH1`) + yeni `L-UNEK1YN` (`унэкӀын`, `ADY` boşaltmak)** + `унэщӀ` / `унэщӀа` (`954c0800`).
+- **Temizlik Paketi 1–3 (`2b36de3a`..`91c2aa5c`):** `symbol` POS hataları, `чэщ*`/`чэф*` kök ayrımı (`R-ZHESHCH`/`R-CHEF`), kapanmamış parantezler ve `400 → 28` İngilizce `-ly/-tion/-ment/-ness/-ing` ekli `tr` kaydı Türkçeleştirildi.
+- **Temizlik Paketi 4A–4B (`14aca1db`, `9b9c7697`):** `202` birleşik nokta (`i̇` / `\u0307`) anomalisi, `40` gizli anlam/çiftlenme ve `328` İngilizce `tr` / `TR == EN` kaydı düzeltildi (`TR == EN: 0`).
+- **Temizlik Paketi 5 (`0b75faf6`):** `273` tireli/parçalı İngilizce kalıntı (`door-frame`, `ax-handle`, `bot 1` vb.), sözlük kısaltması (`cm.`, `.epl`, `interdom.`), son ek numaraları (`hayır 1`, `ocak 2`, `divan 2` vb.) ve ağır ters/yanlış anlam kayması (`зэикӀ`, `сакъыгъэ`, `еджэкӀэ`, `щэфын`, `япэкӀэ`, `Ӏахьэ`, `шыун`, `станок`, `зых`, `гызын`, `бэрэжьей`) düzeltildi.
+- **Temizlik Paketi 6 (`8f8f5bbe`):** `59` gizli Kiril `І` (`U+0406`) çiftlenmesi tek kanonik kayıtta birleştirildi (`R-0003` + `8` yedek WF temizlendi); tüm `form` (`109`), `synonyms` (`258`) ve `dialectVariants` (`220`) alanları tek tip Palochka **`Ӏ` (`U+04C0`)** karakterine geçirildi (`I`/`І` kalıntısı **`0`**).
+- **Temizlik Paketi 7 (`ADY` Katmanı, `dialectVariants` Mutabakatı & Küçük Palochka `ӏ` Temizliği):**
+  - `adigebze.org` + `cerkessozluk.com` üzerinden **`92/92`** çapraz doğrulama tamamlandı: `ady != dv.adyghe` uyuşmazlığı **`89 → 2`**'ye indirildi (`чӀэкӀыпӀ`/`чӀэкӀыпӀэ` ve `къэгъэшӀэн`/`гъэшӀэн` gerçek sözlük varyantları korundu; geri kalanlarında `dv.adyghe` eski mekanik dönüştürücü hatasından temizlendi).
+  - Eksik `dialectVariants` kuyruğu (**`201 → 0`**) ve `form != dv.kabardian` (**`6 → 0`**) kapatıldı.
+  - Yanlış etiketli **`6`** Doğu formu `ADY → KBD` düzeltildi (`L-SHY1EN`, `L-DZHESHSHYPS`, `L-LHEYSHYRYKUE`, `L-KHUFYNSHCH`, `L-SHCH1EKHEGUE`, `L-IPK1A`); `16` TR (`CANLANMAK`, `haircut`, `tadıl`, `aycicegi`, `dıtmek`, `çıvıdemır`, `yikatmak`, `zemherı`, `zıfır`, `çıtılı`, `teşvık`, `merha\u00admetsiz`, `(Adığece)` vb.) ve `2` EN (`vyvy suustava`, `hair, wool`) hatası düzeltildi.
+  - Tüm `form` (`76` kayıt), `ady` (`621` kayıt), `dialectVariants` (`694` kayıt) alanlarındaki küçük Palochka (`ӏ` `U+04CF`) karakterleri kanonik **`Ӏ` (`U+04C0`)** yapısına geçirildi (kalan `U+04CF = 0`).
+
+### D. Açıklamalar (`explanations`) & Eşanlamlılar (`synonyms`) Otomasyonu
+- **Apashev + KLOS Açıklamaları:** `Apashev Batch 35..173` (`81` commit) ve `data(klos)` (`109` commit) ile toplam `explanations` **`905 → 5.181`** oldu.
+- **Synonyms Otomasyonu (`_scripts/auto_syn.py`):** `Batch 72..178` (`8ed6e4f0`) ile `41.642` kaydın tamamı tarandı ve **`3.255`** dolu kayda ulaşıldı (`EOF=True`, `[TAMAMLANDI]`). `auto_syn.py` içindeki sıkıştırma (`separators` → `indent=2`), tarama-sonrası disk yenileme (`load_lex()`), `parse_syns()` Palochka `Ӏ` normalizasyonu, `git pull --ff-only` senkronu ve dosya sonu (`EOF < 20`) kuyruk desteği eklendi.
+
+---
+
+## 3. Doğrulama ve Test Durumu
+
+- **Son tam veri + kod testleri (Batch 178 EOF & Temizlik Paketi 7 sonrasında doğrulandı):**
+  - `npm run validate:data`: **`22/22 PASS`** (`0` sapma, `0` kırık/üyesiz ref, `0` ADR-GOV-018 ihlali)
+  - `npm run test:cert`: **`22/22` dosya, `92/92` test PASS**
+  - `npx vitest run --maxWorkers=1`: **`198/198` dosya, `1120/1120` test PASS** (toplam **`1212/1212 PASS`**)
+  - `npm run report:governance` (`public/admin-reports/*.json`): `Mükerrer ID: 0`, `Kırık/Üyesiz root & WF: 0`, `TR/EN/RU/AR boş: 0`, `TR/EN Kiril/Arapça: 0`, `RU Latin kelime: 0`, `TR İngilizce A/B: 0/0`, `TR == EN: 0`, `concept != conceptId: 37` *(paralel `Concept Batch 30` kaynaklı)*, `WF asılı concept: 1`, `Apazhev: 518 (ADY: 0)`, `Çoklu-lehçe form: 3 (ADY+COMMON)`, `Form duplikasyon grubu: 40 form / 86 kayıt`.
