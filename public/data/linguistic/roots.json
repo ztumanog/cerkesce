@@ -85269,13 +85269,12 @@
     ],
     "lexemeIds": [
       "L-ZEON",
-      "L-VERIFIED-02494",
-      "L-E-2"
+      "L-VERIFIED-02494"
     ],
     "productivity": {
-      "lexemeCount": 3,
-      "conceptCount": 3,
-      "lemmaCount": 3,
+      "lexemeCount": 2,
+      "conceptCount": 2,
+      "lemmaCount": 2,
       "corpusFrequency": 15
     },
     "_source": "lexemes-sync-2026",
@@ -85285,11 +85284,9 @@
       "primaryMeaning": "имасд. воевать",
       "lexemeIds": [
         "L-ZEON",
-        "L-VERIFIED-02494",
-        "L-E-2"
+        "L-VERIFIED-02494"
       ],
       "conceptIds": [
-        "E_2",
         "SUE_COURT",
         "WAR_BATTLE"
       ]
@@ -230485,12 +230482,13 @@
   {
     "id": "R-E",
     "form": "э",
-    "primaryMeaning": "Kabardey-Çerkes alfabesinin 56. harfi (э sesi)",
-    "ipa": "/ɐ/",
+    "primaryMeaning": "Kabardey-Çerkes alfabesinin 2. ([ɐ]) ve 56. ([ɛ]) harfi (э sesi)",
+    "ipa": "/ɐ/, /ɛ/",
     "lexemeIds": [
       "L-E-LETTER"
     ],
-    "source": "curation-paket4a"
+    "source": "curation-paket4a",
+    "notes": "kbd.wiktionary (2. ve 56. harf), Багъы П.М. ve Adığe Korpusu ünlü/nakarat tanığı."
   },
   {
     "id": "R-KHUT",

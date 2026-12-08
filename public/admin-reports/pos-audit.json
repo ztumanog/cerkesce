@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-08T09:04:58.663Z",
+  "generatedAt": "2026-12-08T09:16:19.931Z",
   "posDistribution": {
-    "noun": 18858,
+    "noun": 18857,
     "verb": 15979,
     "adj": 3310,
     "part": 92,
@@ -19,8 +19,8 @@
   "posEmpty": 0,
   "invalidPos": 0,
   "posMismatch": 0,
-  "formDuplicateGroups": 38,
-  "formDuplicateRecords": 82,
+  "formDuplicateGroups": 37,
+  "formDuplicateRecords": 80,
   "duplicateGroups": [
     {
       "form": "тырку",
@@ -278,13 +278,6 @@
       "ids": [
         "L-KURPEN",
         "L-KURPEN-ADY"
-      ]
-    },
-    {
-      "form": "э",
-      "ids": [
-        "L-E-2",
-        "L-E-LETTER"
       ]
     },
     {

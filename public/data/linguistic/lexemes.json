@@ -1546910,12 +1546910,12 @@
   {
     "form": "лъэӀэгъу",
     "translations": {
-      "tr": "çöküntü",
-      "en": "depression on the leg above the horse's hoof",
-      "ar": "مِفصَل",
-      "ru": "лъэӀэгъу: впадина на ноге лошади выше копыта"
+      "tr": "atın toynak arka üstündeki bacak oyuğu (anatomi)",
+      "en": "depression on a horse's leg above the back of the hoof",
+      "ru": "у лошадей впадина на ноге выше задника копыта",
+      "ar": "تجويفٌ في ساق الحصان فوق مؤخّرة الحافر"
     },
-    "notes": "[1.AP]",
+    "notes": "[1.AP] | Bozuk form 'э' (L-E-2) ile aynı madde olduğu data/tum_kelimeler.csv ve kbdwiktionary kaynaklarından teyit edilip L-AUTO-00838 (лъэӀэгъу) üzerinde birleştirildi.",
     "root": "лъэ",
     "rootIds": [
       "R-LHE",
@@ -1546924,9 +1546924,8 @@
     "wordFamilyId": "WF-LHE",
     "etymologyType": "native",
     "id": "L-AUTO-00838",
-    "status": "SYNTHETIC",
-    "synthetic_reason": "L-AUTO otomatik uretim, sozlukte yok, concept yok, POS yok",
-    "meaning": "çöküntü",
+    "status": "CURATED",
+    "meaning": "atın toynak arka üstündeki bacak oyuğu (anatomi)",
     "ipa": "/ɬɐʔɐʁʷ/",
     "rootId": "R-LHE",
     "dialect": "COMMON",
@@ -1546940,22 +1546939,29 @@
     "pos": "noun",
     "senses": [
       {
-        "en": "a hollow on a horse's leg above the hoof",
-        "ru": "впадина на ноге лошади выше копыта",
-        "ar": "مِفصَل",
+        "tr": "atın toynak arka üstündeki bacak oyuğu (anatomi)",
+        "en": "depression on a horse's leg above the back of the hoof",
+        "ru": "у лошадей впадина на ноге выше задника копыта",
+        "ar": "تجويفٌ في ساق الحصان فوق مؤخّرة الحافر",
         "translations": {
-          "ar": "مِفصَل"
+          "ar": "تجويفٌ في ساق الحصان فوق مؤخّرة الحافر"
         }
       }
     ],
     "sources": [
-      "Wiktionary (2023)"
+      "1.Ady-Rus_AP.json",
+      "Wiktionary (2023)",
+      "Шэрджэс Алий (2009)"
     ],
     "ipaSource": "form-derived",
-    "tr": "çöküntü",
-    "en": "depression on the leg above the horse's hoof",
-    "ru": "лъэӀэгъу: впадина на ноге лошади выше копыта",
-    "ar": "مِفصَل"
+    "tr": "atın toynak arka üstündeki bacak oyuğu (anatomi)",
+    "en": "depression on a horse's leg above the back of the hoof",
+    "ru": "у лошадей впадина на ноге выше задника копыта",
+    "ar": "تجويفٌ في ساق الحصان فوق مؤخّرة الحافر",
+    "examples": [
+      "Шы лъакъуэм лъабжьэм и щхьэкӀэ лъэдакъэбыдзым нэс иӀэ кумбыгъэ. (Адыгэ-урыс псалъалъэ, 2008)",
+      "Шы лъабжьэм и щхьэкӀэ лъэдакъэбыдзым нэс иӀэ кумбыгъэрщ. (Шэрджэс Алий, 2009)"
+    ]
   },
   {
     "form": "лъэгупакӀэ",
@@ -2147371,50 +2147377,6 @@
     "concept": "FOR_THIS_INFORMATION"
   },
   {
-    "id": "L-E-2",
-    "form": "э",
-    "ipa": "/a/",
-    "notes": "шы лъабжьэм и щхьэкӀэ лъэдакъэбыдзым нэс иӀэ кумбыгъэрщ | Paket 5: Kökü (R-EO) için açılan WF-EO ailesine bağlandı.",
-    "rootIds": [
-      "R-EO"
-    ],
-    "examples": [
-      "ПцIыр Iуданэ хужькI(ь)э дытащ",
-      "Бзаджэм ищIа(э)р фIым тырелъхьэ"
-    ],
-    "translations": {
-      "tr": "atın toynak arka üstündeki bacak oyuğu (anatomi)",
-      "en": "hollow on a horse's leg above the back of the hoof",
-      "ru": "у лошадей впадина на ноге выше задника копыта",
-      "ar": "تجويفٌ في ساق الحصان فوق مؤخّرة الحافر"
-    },
-    "rootForm": "эо",
-    "root": "эо",
-    "meaning": "atın toynak arka üstündeki bacak oyuğu (anatomi)",
-    "dialect": "KBD",
-    "conceptId": "E_2",
-    "rootId": "R-EO",
-    "senses": [
-      {
-        "tr": "atın toynak arka üstündeki bacak oyuğu (anatomi)",
-        "en": "hollow on a horse's leg above the back of the hoof",
-        "ru": "у лошадей впадина на ноге выше задника копыта",
-        "translations": {
-          "ar": "تجويفٌ في ساق الحصان فوق مؤخّرة الحافر"
-        }
-      }
-    ],
-    "pos": "noun",
-    "partOfSpeech": "noun",
-    "pos_status": "curated-faz10",
-    "pos_reason": "faz10:ethnographic_noun_curation",
-    "tr": "atın toynak arka üstündeki bacak oyuğu (anatomi)",
-    "en": "hollow on a horse's leg above the back of the hoof",
-    "ru": "у лошадей впадина на ноге выше задника копыта",
-    "wordFamilyId": "WF-EO",
-    "concept": "E_2"
-  },
-  {
     "id": "L-LKHUADENSHE",
     "form": "лъхуадэншэ",
     "ipa": "/ɬxʷaːdanʃa/",
@@ -2213856,39 +2213818,54 @@
     "dialect": "COMMON",
     "pos": "symbol",
     "partOfSpeech": "symbol",
-    "meaning": "Kabardey-Çerkes alfabesinin 56. harfi",
+    "meaning": "Kabardey-Çerkes alfabesinin 2. ([ɐ], kısa a) ve 56. ([ɛ]) harfi; Adığe ünlü ses ve uzatma/ünlem sesi",
     "translations": {
-      "tr": "Kabardey-Çerkes alfabesinin 56. harfi",
-      "en": "the 56th letter of the Kabardian-Circassian alphabet",
-      "ru": "пятьдесят шестая буква кабардино-черкесского алфавита",
-      "ady": "",
-      "ar": "الحرف السادس والخمسون في الأبجدية القبردية الشركسية"
+      "tr": "Kabardey-Çerkes alfabesinin 2. ([ɐ], kısa a) ve 56. ([ɛ]) harfi; Adığe ünlü ses ve uzatma/ünlem sesi",
+      "en": "the 2nd ([ɐ], short a) and 56th ([ɛ]) letter of the Kabardian-Circassian alphabet; Adyghe vowel and interjectional prolongation",
+      "ru": "вторая (а краткое) и пятьдесят шестая буква кабардино-черкесского алфавита; гласный звук и песенно-междометная огласовка в адыгейском языке",
+      "ar": "الحرف الثاني (أ القصيرة) والسادس والخمسون في الأبجدية القبردية الشركسية؛ وصوت مدّ ونداء في الأديغية"
     },
     "senses": [
       {
-        "tr": "Kabardey-Çerkes alfabesinin 56. harfi",
-        "en": "the 56th letter of the Kabardian-Circassian alphabet",
-        "ru": "пятьдесят шестая буква кабардино-черкесского алфавита",
+        "tr": "Kabardey-Çerkes alfabesinin 2. ([ɐ], kısa a) ve 56. ([ɛ]) harfi; Adığe ünlü ses ve uzatma/ünlem sesi",
+        "en": "the 2nd ([ɐ], short a) and 56th ([ɛ]) letter of the Kabardian-Circassian alphabet; Adyghe vowel and interjectional prolongation",
+        "ru": "вторая (а краткое) и пятьдесят шестая буква кабардино-черкесского алфавита; гласный звук и песенно-междометная огласовка в адыгейском языке",
         "translations": {
-          "ar": "الحرف السادس والخمسون في الأبجدية القبردية الشركسية"
+          "ar": "الحرف الثاني (أ القصيرة) والسادس والخمسون في الأبجدية القبردية الشركسية؛ وصوت مدّ ونداء في الأديغية"
         }
       }
     ],
     "source": "DIALECT-AUDIT-001 (Apazhev-Kokov 2008)",
     "wordFamilyId": "WF-ALPHABET",
     "conceptId": "LETTER",
-    "ipa": "/ɐ/",
-    "tr": "Kabardey-Çerkes alfabesinin 56. harfi",
-    "en": "the 56th letter of the Kabardian-Circassian alphabet",
-    "ru": "пятьдесят шестая буква кабардино-черкесского алфавита",
-    "ar": "الحرف السادس والخمسون في الأبجدية القبردية الشركسية",
+    "ipa": "/ɐ/, /ɛ/",
+    "tr": "Kabardey-Çerkes alfabesinin 2. ([ɐ], kısa a) ve 56. ([ɛ]) harfi; Adığe ünlü ses ve uzatma/ünlem sesi",
+    "en": "the 2nd ([ɐ], short a) and 56th ([ɛ]) letter of the Kabardian-Circassian alphabet; Adyghe vowel and interjectional prolongation",
+    "ru": "вторая (а краткое) и пятьдесят шестая буква кабардино-черкесского алфавита; гласный звук и песенно-междометная огласовка в адыгейском языке",
+    "ar": "الحرف الثاني (أ القصيرة) والسادس والخمسون في الأبجدية القبردية الشركسية؛ وصوت مدّ ونداء في الأديغية",
     "rootIds": [
       "R-E"
     ],
     "etymologyType": "noise",
     "rootId": "R-E",
-    "notes": "Paket 4A: Yeni kök R-E; WF-ALPHABET korundu.",
-    "concept": "LETTER"
+    "notes": "KBD Wiktionary iki ses/sıra değeri verir: 2. harf (IPA [ɐ], а кӀэщӀ / kısa a) ve 56. harf (IPA [ɛ]; Багъы П.М. / adigebze.org teyitli). Batı Adığe korpusunda (Адыгэ Макъ 2013; Nart ve halk türküleri) ünlü ses (мэкъэзещэу э) ile türkü/ünlem uzatma oglasovkası (Э-а, О-э, дахэ-э) olarak tanıklanır. Eski bozuk L-E-2 ('atın toynak oyuğu') kaydı L-AUTO-00838 (лъэӀэгъу) maddesine birleştirildi.",
+    "concept": "LETTER",
+    "examples": [
+      "Адыгэ алфавитым и етӀуанэ хьэрф [ɐ] (а кӀэщӀ); тхущӀрэ еханэ хьэрф [ɛ]. (kbd.wiktionary.org; Багъы П.М.)",
+      "Зэхъокӏыныгъэу макъэмэ афэхъухэрэр ударениер зытефэрэ мэкъэзещэхэми япхыгъ: мэкъэзещэу э-р ы-кӏэ зэхъокӏыгъэ хъугъэ. (Адыгэ Макъ, 10.04.2013)",
+      "Гущыӏэ мин зыхэт текстэу шӏэныгъэлэжьым зэхифыгъэм макъэхэу э-р ы-р миным нэсэу ащыгъэфедагъэх. (Адыгэ Макъ, 14.03.2013)",
+      "Э-а, Сэтэнэе-Гуаща! / О-э, кӏэсэныбэ кӏэтэу / Уо-о-ор мыгъо дахэ-э. (Adige folklor / Nart korpusu)"
+    ],
+    "sources": [
+      "kbd.wiktionary.org",
+      "Адыгэбзэ Псалъалъэ (Багъы П.М.)",
+      "Apazhev-Kokov (2008)",
+      "Адыгэ Корпус (Адыгэ Макъ, Nart/Folklor)"
+    ],
+    "dialectVariants": {
+      "kabardian": "э (2. harf [ɐ] / 56. harf [ɛ]; çekim: э-р, э-м, э-кӀэ, э-уэ)",
+      "adyghe": "э (ünlü ses; türkü ve nart anlatılarında uzatma/ünlem sesi: э-а, о-э, дахэ-э)"
+    }
   },
   {
     "id": "L-ATE-CONJ",
