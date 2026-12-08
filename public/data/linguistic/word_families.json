@@ -41753,7 +41753,6 @@
       "L-UNEKHUN",
       "L-UNERYXHE",
       "L-UNET1YN",
-      "L-UNESH1YN",
       "L-UNEN",
       "L-UNEDZHEN",
       "L-UNEK1AF1E",
@@ -41817,7 +41816,7 @@
       "L-APAZHEV-G12-12"
     ],
     "productivity": {
-      "totalLexemes": 76,
+      "totalLexemes": 75,
       "corpusFrequency": 1515
     },
     "conceptIds": [
@@ -41860,6 +41859,7 @@
       "NAMESAKE",
       "NEARBY",
       "NEGLECT",
+      "NEIGHBOR",
       "NEWLYWED",
       "NOT",
       "ONE",
@@ -182460,16 +182460,19 @@
     "headword": "нэщӀ",
     "gloss": "",
     "lexemeIds": [
+      "L-UNESH1YN",
       "L-WIKT-KBD-28164",
       "L-WIKT-KBD-29274",
       "L-WIKT-KBD-30130",
       "L-WIKT-KBD-30551",
       "L-WIKT-KBD-31063",
       "L-WIKT-KBD-32803",
-      "L-WIKT-KBD-33716"
+      "L-WIKT-KBD-33716",
+      "L-UNEK1YN"
     ],
     "conceptIds": [
       "BEGINNING_OF_URAZA",
+      "EMPTY",
       "EMPTY_STATE",
       "ERVE_KEEP_GREAT_FAST",
       "EXHAUST",

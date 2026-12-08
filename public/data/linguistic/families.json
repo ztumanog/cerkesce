@@ -77357,27 +77357,25 @@
     "id": "WF-NESHCH1",
     "kind": "root-family",
     "rootIds": [
-      "R-H",
-      "R-NE-ANATOMY",
-      "R-NESHCH1",
-      "R-P1E",
-      "R-SH1Y",
-      "R-UD"
+      "R-NESHCH1"
     ],
-    "rootCount": 6,
-    "lexemeCount": 7,
+    "rootCount": 1,
+    "lexemeCount": 9,
     "corpusFrequency": 0,
     "dialects": {
-      "KBD": 7
+      "KBD": 8,
+      "ADY": 1
     },
     "lexemeIds": [
+      "L-UNESH1YN",
       "L-WIKT-KBD-28164",
       "L-WIKT-KBD-29274",
       "L-WIKT-KBD-30130",
       "L-WIKT-KBD-30551",
       "L-WIKT-KBD-31063",
       "L-WIKT-KBD-32803",
-      "L-WIKT-KBD-33716"
+      "L-WIKT-KBD-33716",
+      "L-UNEK1YN"
     ]
   },
   {
@@ -128919,18 +128917,9 @@
     "id": "WF-UNE",
     "kind": "root-family",
     "rootIds": [
-      "R-DEU",
-      "R-GUASHCH",
-      "R-J",
-      "R-LHE",
-      "R-PS",
-      "R-SH",
-      "R-SH1Y",
-      "R-UNE",
-      "R-UNET1",
-      "R-XU_2"
+      "R-UNE"
     ],
-    "rootCount": 10,
+    "rootCount": 1,
     "lexemeCount": 45,
     "corpusFrequency": 27,
     "dialects": {
@@ -134565,49 +134554,22 @@
       "R-1E",
       "R-BYN",
       "R-BZEX",
-      "R-BZHE",
-      "R-DZ",
-      "R-F",
-      "R-FIY",
-      "R-GHUN",
-      "R-GHUNEZH",
-      "R-GHWALH",
-      "R-H",
-      "R-IWO",
-      "R-J",
       "R-K",
-      "R-KIU",
       "R-KQH",
-      "R-LEGHUN",
-      "R-LEGUP",
       "R-LHH",
       "R-LYEY",
-      "R-NEXU",
       "R-PQHO",
-      "R-QHU",
-      "R-S",
       "R-SH",
-      "R-SH1E",
-      "R-SH1Y",
-      "R-SHKH",
-      "R-T",
-      "R-TS1E",
-      "R-UARD",
-      "R-UN",
       "R-UNE",
-      "R-UNET1",
-      "R-UNEXHWE",
-      "R-UNEXW",
-      "R-XU_2",
       "R-ZERYH"
     ],
-    "rootCount": 38,
-    "lexemeCount": 76,
+    "rootCount": 11,
+    "lexemeCount": 75,
     "corpusFrequency": 1515,
     "dialects": {
-      "KBD": 16,
-      "COMMON": 48,
-      "ADY": 12
+      "KBD": 17,
+      "COMMON": 47,
+      "ADY": 11
     },
     "lexemeIds": [
       "L-UNEBZHE",
@@ -134624,7 +134586,6 @@
       "L-UNEKHUN",
       "L-UNERYXHE",
       "L-UNET1YN",
-      "L-UNESH1YN",
       "L-UNEN",
       "L-UNEDZHEN",
       "L-UNEK1AF1E",

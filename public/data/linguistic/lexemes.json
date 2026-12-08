@@ -18918,18 +18918,17 @@
     "form": "унэщӀын",
     "literalMeaning": "Зыгуэрым илъыр е итыр къихауэ е къигъэжауэ зэрылъыр, зэрытыр нэщӀ щӀын.",
     "dialectVariants": {
-      "adyghe": "унэкӏын",
+      "adyghe": "унэкӀын",
       "kabardian": "унэщӀын"
     },
-    "notes": "C-11.2.1: bosaltmak. [YAPAY TUREV - korpus kaniti yok] [YAPAY TUREV - korpus kaniti yok]",
+    "notes": "cerkessozluk.com (Doğu /wnaɕʼən/: boşaltmak), Bağov (опорожнить; разгрузить) & Huvaj (Doğu унэщӀын / Batı унэкӀын) teyitli; yanlış COMMON etiketi & ASCII tr='bosaltmak' düzeltildi; Abaze sözlüğünde 'inşa' anlamı da geçer.",
     "status": "SYNTHETIC",
     "corpusFrequency": 22,
-    "ipa": "/wǝnɐˈɕʹǝn/",
+    "ipa": "/wnaɕʼən/",
     "rootIds": [
-      "R-UNE",
-      "R-SH1Y"
+      "R-NESHCH1"
     ],
-    "wordFamilyId": "WF-WNA",
+    "wordFamilyId": "WF-NESHCH1",
     "derivation": {
       "rule": "root",
       "components": [
@@ -18941,24 +18940,24 @@
     ],
     "isLemma": true,
     "translations": {
-      "tr": "bosaltmak",
-      "en": "empty or unload sth",
+      "tr": "boşaltmak, tahliye etmek, yükünü indirmek",
+      "en": "empty, evacuate, unload sth",
       "ru": "опорожнить; разгрузить что-л.",
       "ar": "أفرغ، أخلى، أنزل الحمولة"
     },
-    "root": "унэг",
+    "root": "нэщӀ",
     "etymologyType": "native",
-    "meaning": "bosaltmak",
-    "rootId": "R-UNE",
+    "meaning": "boşaltmak, tahliye etmek, yükünü indirmek",
+    "rootId": "R-NESHCH1",
     "partOfSpeech": "verb",
-    "dialect": "COMMON",
+    "dialect": "KBD",
     "concept": "EMPTY",
     "conceptId": "EMPTY",
     "pos": "verb",
     "senses": [
       {
-        "tr": "bosaltmak",
-        "en": "empty or unload sth",
+        "tr": "boşaltmak, tahliye etmek, yükünü indirmek",
+        "en": "empty, evacuate, unload sth",
         "ru": "опорожнить; разгрузить что-л.",
         "ar": "أفرغ، أخلى، أنزل الحمولة",
         "translations": {
@@ -18974,11 +18973,13 @@
       }
     ],
     "literalMeaningAdy": "Зыгуэрым илъыр е итыр къихауэ е къигъэжауэ зэрылъыр, зэрытыр нэщӀ щӀын.",
-    "tr": "bosaltmak",
-    "en": "empty or unload sth",
+    "tr": "boşaltmak, tahliye etmek, yükünü indirmek",
+    "en": "empty, evacuate, unload sth",
     "ru": "опорожнить; разгрузить что-л.",
     "ar": "أفرغ، أخلى، أنزل الحمولة",
-    "ady": "унэкӏын"
+    "ady": "унэкӏын",
+    "ipaSource": "cerkessozluk.com (Murat Topçu)",
+    "rootForm": "нэщӀ"
   },
   {
     "id": "L-UNEN",
@@ -49743,7 +49744,7 @@
   {
     "id": "L-UNESHCH1",
     "form": "унэщӀ",
-    "ipa": "/ɕʹɐn/",
+    "ipa": "/wnɐɕʼ/",
     "literalMeaning": "boş ev",
     "partOfSpeech": "noun",
     "corpusFrequency": 1,
@@ -49759,19 +49760,19 @@
     },
     "isLemma": true,
     "translations": {
-      "tr": "boş ev, boşaltılmış ev",
-      "en": "empty house, vacant house",
+      "tr": "boş ev, boşaltılmış ev; inşaatçı (ev yapan)",
+      "en": "empty house, vacant house; builder, house-builder",
       "ru": "пустой, освобождённый дом",
       "ar": "بيت فارغ، خالٍ"
     },
     "root": "унэг",
     "etymologyType": "native",
     "status": "VERIFIED",
-    "meaning": "boş ev, boşaltılmış ev",
+    "meaning": "boş ev, boşaltılmış ev; inşaatçı (ev yapan)",
     "rootId": "R-UNE",
     "dialect": "KBD",
     "dialectVariants": {
-      "adyghe": "унэшӏ",
+      "adyghe": "унэшӀ",
       "kabardian": "унэщӀ"
     },
     "concept": "EMPTY",
@@ -49782,8 +49783,8 @@
     "pos": "noun",
     "senses": [
       {
-        "tr": "boş ev, boşaltılmış ev",
-        "en": "empty house, vacant house",
+        "tr": "boş ev, boşaltılmış ev; inşaatçı (ev yapan)",
+        "en": "empty house, vacant house; builder, house-builder",
         "ru": "пустой, освобождённый дом",
         "ar": "بيت فارغ، خالٍ",
         "translations": {
@@ -49791,8 +49792,8 @@
         }
       }
     ],
-    "tr": "boş ev, boşaltılmış ev",
-    "en": "empty house, vacant house",
+    "tr": "boş ev, boşaltılmış ev; inşaatçı (ev yapan)",
+    "en": "empty house, vacant house; builder, house-builder",
     "ru": "пустой, освобождённый дом",
     "ar": "بيت فارغ، خالٍ",
     "ady": "унэшӏ",
@@ -1477679,18 +1477680,18 @@
     "partOfSpeech": "adj",
     "translations": {
       "ru": "разгруженный",
-      "tr": "yapılı",
-      "en": "emptied, drained, unloaded",
+      "tr": "boşaltılmış, tahliye edilmiş, yükü boşaltılmış; yapılı (inşa edilmiş)",
+      "en": "emptied, drained, unloaded; built",
       "ar": "مُفرَّغ / خالٍ من الحمولة"
     },
     "ipa": "/wnɐɕʼa/",
     "rootIds": [
       "R-UNE"
     ],
-    "notes": "Kaynak: 5.Ady-Rus_Qarden.json",
+    "notes": "Kaynak: 5.Ady-Rus_Qarden.json; Abaze sözlüğünde 'yapılı', Kabardeyce (у-нэщӀ-ын) yapısında 'boşaltılmış, разгруженный' anlamıyla geçer; hatalı HOUSEWIFE kavramı EMPTY yapıldı.",
     "etymologyType": "native",
     "conceptNorm": "QUALITY_ADJ",
-    "meaning": "yapılı",
+    "meaning": "boşaltılmış, tahliye edilmiş, yükü boşaltılmış; yapılı (inşa edilmiş)",
     "wordFamilyId": "WF-UNE",
     "rootId": "R-UNE",
     "dialect": "KBD",
@@ -1477698,16 +1477699,16 @@
       "KAV-УНЭЩӀА"
     ],
     "dialectVariants": {
-      "adyghe": "унэчӀа",
+      "adyghe": "унэкӀа",
       "kabardian": "унэщӀа"
     },
-    "concept": "HOUSEWIFE",
-    "conceptId": "HOUSEWIFE",
+    "concept": "EMPTY",
+    "conceptId": "EMPTY",
     "pos": "adj",
     "senses": [
       {
-        "tr": "yapılı",
-        "en": "emptied, drained, unloaded",
+        "tr": "boşaltılmış, tahliye edilmiş, yükü boşaltılmış; yapılı (inşa edilmiş)",
+        "en": "emptied, drained, unloaded; built",
         "ru": "разгруженный",
         "ar": "مُفرَّغ / خالٍ من الحمولة",
         "translations": {
@@ -1477718,8 +1477719,8 @@
     "posConflict": "fallback-noun",
     "posConflictRule": "fallback-noun",
     "posConflictConfidence": "high",
-    "tr": "yapılı",
-    "en": "emptied, drained, unloaded",
+    "tr": "boşaltılmış, tahliye edilmiş, yükü boşaltılmış; yapılı (inşa edilmiş)",
+    "en": "emptied, drained, unloaded; built",
     "ru": "разгруженный",
     "ar": "مُفرَّغ / خالٍ من الحمولة"
   },
@@ -1754099,10 +1754100,10 @@
     "dialect": "KBD",
     "partOfSpeech": "verb",
     "isLemma": true,
-    "ipa": "/ʁɐnɐ'ɕʹǝn/",
+    "ipa": "/ʁanaɕʼən/",
     "translations": {
-      "tr": "oruç tutturmak, Büyük Oruç'u tutturmak",
-      "en": "make observe the Great Fast; make fast in general",
+      "tr": "boşaltmak, tahliye etmek; oruç tutturmak (Büyük Oruç)",
+      "en": "empty, evacuate; make observe the Great Fast",
       "ru": "каузатив к нэщӀын 3: заставить соблюдать уразу, поститься",
       "ar": "أن يُصوم صومه؛ أن يُتمّ الصوم الكبير"
     },
@@ -1754113,12 +1754114,13 @@
     "pos": "verb",
     "senses": [
       {
-        "en": "causative for нэщӀын 3: make observe the Great Fast; make fast in general",
+        "en": "empty, evacuate; make observe the Great Fast",
         "ru": "каузатив к нэщӀын 3: заставить соблюдать уразу, поститься",
         "ar": "أن يُصوم صومه؛ أن يُتمّ الصوم الكبير",
         "translations": {
           "ar": "أن يُصوم صومه؛ أن يُتمّ الصوم الكبير"
-        }
+        },
+        "tr": "boşaltmak, tahliye etmek; oruç tutturmak (Büyük Oruç)"
       }
     ],
     "sources": [
@@ -1754126,16 +1754128,17 @@
     ],
     "rootId": "R-NESHCH1",
     "root": "нэ",
-    "meaning": "oruç tutturmak, Büyük Oruç'u tutturmak",
+    "meaning": "boşaltmak, tahliye etmek; oruç tutturmak (Büyük Oruç)",
     "rootIds": [
       "R-NESHCH1",
       "R-NE-ANATOMY"
     ],
     "wordFamilyId": "WF-NESHCH1",
-    "tr": "oruç tutturmak, Büyük Oruç'u tutturmak",
-    "en": "make observe the Great Fast; make fast in general",
+    "tr": "boşaltmak, tahliye etmek; oruç tutturmak (Büyük Oruç)",
+    "en": "empty, evacuate; make observe the Great Fast",
     "ru": "каузатив к нэщӀын 3: заставить соблюдать уразу, поститься",
-    "ar": "أن يُصوم صومه؛ أن يُتمّ الصوم الكبير"
+    "ar": "أن يُصوم صومه؛ أن يُتمّ الصوم الكبير",
+    "ipaSource": "cerkessozluk.com (Murat Topçu)"
   },
   {
     "id": "L-WIKT-KBD-31064",
@@ -2248338,5 +2248341,57 @@
       "Murat Topçu (cerkessozluk.com)"
     ],
     "notes": "Batı/ADY temel isim maddesi; Fahri Huvaj (soru: Doğu упщӀэ / Batı упчӀэ) ve Murat Topçu (/wptʂʼa/) üzerinden R-UPCH1E / WF-UPCH1E kök ailesine eklendi."
+  },
+  {
+    "id": "L-UNEK1YN",
+    "form": "унэкӀын",
+    "dialect": "ADY",
+    "pos": "verb",
+    "partOfSpeech": "verb",
+    "isLemma": true,
+    "ipa": "/wnat͡ʃən/",
+    "ipaSource": "cerkessozluk.com (Murat Topçu)",
+    "rootId": "R-NESHCH1",
+    "rootIds": [
+      "R-NESHCH1"
+    ],
+    "root": "нэщӀ",
+    "rootForm": "нэщӀ",
+    "wordFamilyId": "WF-NESHCH1",
+    "etymologyType": "native",
+    "concept": "EMPTY",
+    "conceptId": "EMPTY",
+    "tr": "boşaltmak, tahliye etmek (Batı Adığece)",
+    "meaning": "boşaltmak, tahliye etmek (Batı Adığece)",
+    "en": "empty, evacuate, unload (West Circassian)",
+    "ru": "опорожнить, разгрузить (адыг.)",
+    "ar": "أفرغ، أخلى، أنزل الحمولة (غربي)",
+    "translations": {
+      "tr": "boşaltmak, tahliye etmek (Batı Adığece)",
+      "en": "empty, evacuate, unload (West Circassian)",
+      "ru": "опорожнить, разгрузить (адыг.)",
+      "ar": "أفرغ، أخلى، أنزل الحمولة (غربي)"
+    },
+    "senses": [
+      {
+        "tr": "boşaltmak, tahliye etmek (Batı Adığece)",
+        "en": "empty, evacuate, unload (West Circassian)",
+        "ru": "опорожнить, разгрузить (адыг.)",
+        "ar": "أفرغ، أخلى، أنزل الحمولة (غربي)",
+        "translations": {
+          "ar": "أفرغ، أخلى، أنزل الحمولة (غربي)"
+        }
+      }
+    ],
+    "dialectVariants": {
+      "adyghe": "унэкӀын",
+      "kabardian": "унэщӀын"
+    },
+    "examples": [],
+    "sources": [
+      "cerkessozluk.com (Murat Topçu)",
+      "Fahri Huvaj (Türkçe-Adıgece Sözlük)"
+    ],
+    "notes": "Batı/ADY boşaltmak fiili; cerkessozluk.com (/wnat͡ʃən/) & Fahri Huvaj (boşaltmak / tahliye etmek: Batı унэкӀын, Doğu унэщӀын) teyitli."
   }
 ]

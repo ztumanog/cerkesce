@@ -13410,7 +13410,7 @@
       "kabardian": "унэ"
     },
     "productivity": {
-      "lemmaCount": 112,
+      "lemmaCount": 111,
       "corpusFrequency": 1501,
       "compoundCount": 16,
       "adyFreq": 1548,
@@ -13434,7 +13434,6 @@
         "L-UNEKHUN",
         "L-UNERYXHE",
         "L-UNET1YN",
-        "L-UNESH1YN",
         "L-UNEN",
         "L-UNEDZHEN",
         "L-UNEBLYN",
@@ -13585,6 +13584,7 @@
         "NAMESAKE",
         "NEARBY",
         "NEGLECT",
+        "NEIGHBOR",
         "NEWLYWED",
         "NOT",
         "OBEDIENCE",
@@ -13639,7 +13639,6 @@
       "L-UNEKHUN",
       "L-UNERYXHE",
       "L-UNET1YN",
-      "L-UNESH1YN",
       "L-UNEN",
       "L-UNEDZHEN",
       "L-UNEBLYN",
@@ -186749,7 +186748,7 @@
       "kabardian": "нэщӀ"
     },
     "productivity": {
-      "lemmaCount": 7,
+      "lemmaCount": 9,
       "corpusFrequency": 0,
       "compoundCount": 0
     },
@@ -186757,16 +186756,19 @@
     "wordFamily": {
       "id": "WF-NESHCH1",
       "lexemeIds": [
+        "L-UNESH1YN",
         "L-WIKT-KBD-28164",
         "L-WIKT-KBD-29274",
         "L-WIKT-KBD-30130",
         "L-WIKT-KBD-30551",
         "L-WIKT-KBD-31063",
         "L-WIKT-KBD-32803",
-        "L-WIKT-KBD-33716"
+        "L-WIKT-KBD-33716",
+        "L-UNEK1YN"
       ],
       "conceptIds": [
         "BEGINNING_OF_URAZA",
+        "EMPTY",
         "EMPTY_STATE",
         "ERVE_KEEP_GREAT_FAST",
         "EXHAUST",
@@ -186776,13 +186778,15 @@
       ]
     },
     "lexemeIds": [
+      "L-UNESH1YN",
       "L-WIKT-KBD-28164",
       "L-WIKT-KBD-29274",
       "L-WIKT-KBD-30130",
       "L-WIKT-KBD-30551",
       "L-WIKT-KBD-31063",
       "L-WIKT-KBD-32803",
-      "L-WIKT-KBD-33716"
+      "L-WIKT-KBD-33716",
+      "L-UNEK1YN"
     ]
   },
   {
