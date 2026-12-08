@@ -36541,7 +36541,8 @@
     "primaryMeaning": "balta, keser",
     "productivity": {
       "corpusFrequency": 970,
-      "lemmaCount": 25
+      "lemmaCount": 24,
+      "lexemeCount": 24
     },
     "wordFamily": {
       "id": "WF-UESHCH",
@@ -36562,7 +36563,6 @@
         "L-K-UETS",
         "L-K-UEGHUE",
         "L-VERIFIED-00532",
-        "L-VERIFIED-01651",
         "L-KBD-02307",
         "L-KBD-03971",
         "L-KBD-04758",
@@ -36608,7 +36608,6 @@
       "L-K-UETS",
       "L-K-UEGHUE",
       "L-VERIFIED-00532",
-      "L-VERIFIED-01651",
       "L-KBD-02307",
       "L-KBD-03971",
       "L-KBD-04758",
@@ -221832,17 +221831,20 @@
     "wordFamily": {
       "id": "WF-ZHAGHYN_ADJ",
       "lexemeIds": [
-        "L-ZHAGHYN-ADJ"
+        "L-ZHAGHYN-ADJ",
+        "L-VERIFIED-01651"
       ],
       "conceptIds": [
-        "STUBBORN"
+        "STUBBORN",
+        "DISPOSITION"
       ]
     },
     "lexemeIds": [
-      "L-ZHAGHYN-ADJ"
+      "L-ZHAGHYN-ADJ",
+      "L-VERIFIED-01651"
     ],
     "productivity": {
-      "lemmaCount": 1,
+      "lemmaCount": 2,
       "corpusFrequency": 0
     }
   },

@@ -39993,7 +39993,6 @@
       "L-K-UETEXU",
       "L-K-UEGHUE",
       "L-VERIFIED-00532",
-      "L-VERIFIED-01651",
       "L-VERIFIED-01696",
       "L-VERIFIED-01821",
       "L-VERIFIED-02062",
@@ -40018,7 +40017,7 @@
       "L-KHEKHYGUE-37674"
     ],
     "productivity": {
-      "totalLexemes": 45,
+      "totalLexemes": 44,
       "corpusFrequency": 1055
     },
     "conceptIds": [
@@ -196453,15 +196452,17 @@
       "R-ZHAGHYN"
     ],
     "conceptIds": [
-      "STUBBORN"
+      "STUBBORN",
+      "DISPOSITION"
     ],
     "morphemeIds": [],
     "notes": "жагъын = huysuz, hırçın (at için — норовистый)",
     "lexemeIds": [
-      "L-ZHAGHYN-ADJ"
+      "L-ZHAGHYN-ADJ",
+      "L-VERIFIED-01651"
     ],
     "productivity": {
-      "totalLexemes": 1,
+      "totalLexemes": 2,
       "corpusFrequency": 0
     },
     "rootForm": "жагъын",

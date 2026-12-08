@@ -126854,7 +126854,7 @@
       "R-ZHE"
     ],
     "rootCount": 23,
-    "lexemeCount": 45,
+    "lexemeCount": 44,
     "corpusFrequency": 1055,
     "dialects": {
       "COMMON": 20,
@@ -126884,7 +126884,6 @@
       "L-K-UETEXU",
       "L-K-UEGHUE",
       "L-VERIFIED-00532",
-      "L-VERIFIED-01651",
       "L-VERIFIED-01696",
       "L-VERIFIED-01821",
       "L-VERIFIED-02062",
@@ -158672,13 +158671,14 @@
       "R-ZHAGHYN"
     ],
     "rootCount": 1,
-    "lexemeCount": 1,
+    "lexemeCount": 2,
     "corpusFrequency": 0,
     "dialects": {
       "COMMON": 1
     },
     "lexemeIds": [
-      "L-ZHAGHYN-ADJ"
+      "L-ZHAGHYN-ADJ",
+      "L-VERIFIED-01651"
     ]
   },
   {
