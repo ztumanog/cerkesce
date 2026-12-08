@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-08T11:16:57.737Z",
+  "generatedAt": "2026-12-08T11:33:13.998Z",
   "posDistribution": {
-    "noun": 18854,
-    "verb": 15980,
-    "adj": 3312,
+    "noun": 18808,
+    "verb": 15975,
+    "adj": 3307,
     "part": 92,
     "pron": 78,
     "num": 125,
     "propn": 198,
-    "adv": 1794,
+    "adv": 1791,
     "interj": 246,
     "conj": 33,
     "prefix": 41,
@@ -19,8 +19,8 @@
   "posEmpty": 0,
   "invalidPos": 0,
   "posMismatch": 0,
-  "formDuplicateGroups": 37,
-  "formDuplicateRecords": 80,
+  "formDuplicateGroups": 40,
+  "formDuplicateRecords": 86,
   "duplicateGroups": [
     {
       "form": "тырку",
@@ -42,6 +42,13 @@
       "ids": [
         "L-GU",
         "L-GU-LETTER"
+      ]
+    },
+    {
+      "form": "фӀы",
+      "ids": [
+        "L-F1Y",
+        "L-F1Y-2"
       ]
     },
     {
@@ -253,6 +260,13 @@
       ]
     },
     {
+      "form": "фӀэхъус",
+      "ids": [
+        "L-F-EKHUS",
+        "L-F1EKHUS"
+      ]
+    },
+    {
       "form": "упщӀэ",
       "ids": [
         "L-UPSHCH-E",
@@ -271,6 +285,13 @@
       "ids": [
         "L-VERIFIED-01651",
         "L-ZHAGHYN-ADJ"
+      ]
+    },
+    {
+      "form": "хьэӀу",
+      "ids": [
+        "L-PLANT-014",
+        "L-AUTO-00249"
       ]
     },
     {
