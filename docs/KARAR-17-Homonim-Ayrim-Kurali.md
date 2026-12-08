@@ -579,6 +579,21 @@ LAG_BEHIND). `validate:data` PASS. Düzeltmeler: ныбажэ `FOX→DIARRHEA`
 `MARRY` (женить). **Denetim ilerlemesi:** ~375/2.875 (tur 1–7; 122
 düzeltme).
 
+**KARAR-16 Concept Batch 29 (2026-12-08, UYGULANDI — denetim turu 8,
+kayıt 376–430, Amaltus KR-40k on-teyitli):** **11 düzeltme** + **6 yeni
+kavram** (ZIGZAG, WEAKNESS, CASE_GRAMMAR, SERIOUSLY, PLEASE, VITAMIN) +
+MISCHIEF registry değer düzeltmesi ('naughtiness'→'yaramazlık,
+muziplik'). `validate:data` PASS. Düzeltmeler: зэранын `LOVE→MISCHIEF`
+(баловаться — yaramazlık!), нашэкъашэ `KALMYK→ZIGZAG`, къарууншагъэ
+`LEG_FOOT→WEAKNESS`, тепхъэн `PLANT_KINGDOM→SCATTER` (рассыпать), падеж
+`ACTION→CASE_GRAMMAR` (грамер hali), фӀэщ `SEEM→SERIOUSLY` (серьёзно),
+щӀыхь `NAVY_BLUE→RESPECT` (честь — onur!), иӀэ `WELL→INTERJECTION` (ну —
+hadi!), кхъыӀэ `SPARE→PLEASE` (пожалуйста — lütfen!), витамин
+`ONE→VITAMIN`, къайгъэшы `CHARACTER→QUARRELSOME`. Amaltus teyidiyle
+düşenler: зыгуэшын `BRANCH` (разветвиться), лъэкӀыныгъэ `POWER`,
+гъэзуун `RING`. **Denetim ilerlemesi:** ~430/2.875 (tur 1–8; 133
+düzeltme).
+
 **Batch 36 düzeltmesi — тэрэз homonim ayrımı (2026-12-06, kullanıcı kaynak
 teyitli — native speaker; дыгэ-урыс + Адыгэбзэ псалъалъэ):** тэрэз **I** =
 см. тэмэм (doğru/tam) → L-TEREZ concept `CORRECT` **doğru çıktı**, Batch 36'da
