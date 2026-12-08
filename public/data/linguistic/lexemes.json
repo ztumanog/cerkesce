@@ -252573,7 +252573,7 @@
   {
     "id": "L-YAMYLEY",
     "form": "ямылей",
-    "literalMeaning": "NORMAL",
+    "literalMeaning": "Адрейхэм зыгуэркӀэ къащхьэщыкӀ, езым хуэдэ зыгуэрхэм къахэщ.",
     "partOfSpeech": "noun",
     "corpusFrequency": 12,
     "dialectVariants": {
@@ -252631,7 +252631,14 @@
     "en": "unusual, special",
     "ru": "необычный, особенный",
     "ar": "غير عادي، استثنائي، خاص",
-    "ady": "ямылый"
+    "ady": "ямылый",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Адрейхэм зыгуэркӀэ къащхьэщыкӀ, езым хуэдэ зыгуэрхэм къахэщ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-FILM",
@@ -252689,7 +252696,7 @@
   {
     "id": "L-ASHYK",
     "form": "ашык",
-    "literalMeaning": "ящик / Зыгуэр зыралъхьэ, щахъумэ кумбыгъэ",
+    "literalMeaning": "Зыгуэр зыралъхьэ, щахъумэ кумбыгъэ.",
     "partOfSpeech": "noun",
     "corpusFrequency": 12,
     "dialectVariants": {
@@ -252745,7 +252752,14 @@
     "tr": "sandık, kutu, çekmece (aşık)",
     "en": "box, chest, drawer",
     "ru": "ящик",
-    "ar": "صندوق، درج"
+    "ar": "صندوق، درج",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Зыгуэр зыралъхьэ, щахъумэ кумбыгъэ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-SEN-2",
@@ -252812,7 +252826,7 @@
   {
     "id": "L-PSEEMYBLEZH",
     "form": "псэемыблэж",
-    "literalMeaning": "FEDAİ",
+    "literalMeaning": "Зи къарум щымысхьыж, еш зымыщӀэ.",
     "partOfSpeech": "adj",
     "corpusFrequency": 12,
     "dialectVariants": {
@@ -252877,7 +252891,14 @@
     "en": "selfless",
     "ru": "самоотверженный, беззаветный",
     "ar": "المتفاني، المنكر للذات/ الفدائي، المغامر",
-    "ady": "псэемыблэжь"
+    "ady": "псэемыблэжь",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Зи къарум щымысхьыж, еш зымыщӀэ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-GHEGUGHENYGHE",
@@ -253069,7 +253090,7 @@
   {
     "id": "L-PABZHE",
     "form": "пабжьэ",
-    "literalMeaning": "бурьян",
+    "literalMeaning": "Къуацэ-чыцэ Ӏув, удзыжь сыт хуэдэ зэщӀэкӀа.",
     "partOfSpeech": "noun",
     "corpusFrequency": 12,
     "dialectVariants": {
@@ -253125,12 +253146,19 @@
     "tr": "çalı çırpı, dikenlik, funda",
     "en": "brush, bushes, thicket, underbrush, shrubland, scrubland",
     "ru": "бурьян",
-    "ar": "دغل، أجمة، شجيرات كثيفة"
+    "ar": "دغل، أجمة، شجيرات كثيفة",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Къуацэ-чыцэ Ӏув, удзыжь сыт хуэдэ зэщӀэкӀа.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-KEYPIXYN",
     "form": "къыпихын",
-    "literalMeaning": "исходить, растространяться от чего",
+    "literalMeaning": "Мэ къыкӀэрихын, къэблэн.",
     "corpusFrequency": 12,
     "dialectVariants": {
       "adyghe": "къыпихын",
@@ -253190,6 +253218,13 @@
     "ar": "انبعث من، انتشر (رائحة أو ضوء)",
     "synonyms": [
       "КЪЫКІЭРИХЫН"
+    ],
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Мэ къыкӀэрихын, къэблэн.",
+        "source": "Apaşev 2008"
+      }
     ]
   },
   {
@@ -253317,7 +253352,7 @@
   {
     "id": "L-SHCHHESHCHYTKHU",
     "form": "щхьэщытхъу",
-    "literalMeaning": "хвастун, хвастливый / Зи щхьэм щытхъуж зи хабзэ",
+    "literalMeaning": "Зи щхьэм щытхъуж зи хабзэ.",
     "partOfSpeech": "adj",
     "corpusFrequency": 12,
     "dialectVariants": {
@@ -253382,12 +253417,19 @@
     "tr": "braggart",
     "en": "braggart, boastful",
     "ru": "хвастун, хвастливый / Зи щхьэм щытхъуж зи хабзэ",
-    "ar": "متفاخر، متباهٍ، كثير التمدح بنفسه"
+    "ar": "متفاخر، متباهٍ، كثير التمدح بنفسه",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Зи щхьэм щытхъуж зи хабзэ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-ZESHCHYHEN",
     "form": "зэщыхьэн",
-    "literalMeaning": "поссориться, повздорить друг с другом",
+    "literalMeaning": "ЗэфӀэнэн, зэшхыдэн, зэгурымыӀуэныгъэ я кум къикӀын, зэщыӀеин.",
     "corpusFrequency": 12,
     "dialectVariants": {
       "adyghe": "зэщыхьан",
@@ -253447,12 +253489,19 @@
     "synonyms": [
       "ЗЭФIЭНЭН"
     ],
-    "ady": "зэщыхьан"
+    "ady": "зэщыхьан",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "ЗэфӀэнэн, зэшхыдэн, зэгурымыӀуэныгъэ я кум къикӀын, зэщыӀеин.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-GHEVEZHYN",
     "form": "гъэвэжын",
-    "literalMeaning": "перетопить что-л",
+    "literalMeaning": "Къэгъэкъуалъэурэ гъэткӀун (п. п. кӀапэ, тхъу, шэху).",
     "corpusFrequency": 12,
     "dialectVariants": {
       "adyghe": "гъэвэжын",
@@ -253507,7 +253556,14 @@
     "tr": "eritmek, kızdırıp süzmek (yağ, balmumu)",
     "en": "render or melt down (oil, fat, wax)",
     "ru": "перетопить что-л. (жир, масло, воск)",
-    "ar": "أذاب، صهر (الزيت أو الشحم أو الشمع)"
+    "ar": "أذاب، صهر (الزيت أو الشحم أو الشمع)",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Къэгъэкъуалъэурэ гъэткӀун (п. п. кӀапэ, тхъу, шэху).",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-ZHA-2",
@@ -253698,7 +253754,15 @@
     "ar": "معتدٍ، منتهك، ظالم",
     "synonyms": [
       "ЩIЭПХЪЭДЖАЩIЭ"
-    ]
+    ],
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "МыхъумыщӀагъэ, щӀэпхъэджагъэ зылэжь цӀыху.",
+        "source": "Apaşev 2008"
+      }
+    ],
+    "literalMeaning": "МыхъумыщӀагъэ, щӀэпхъэджагъэ зылэжь цӀыху."
   },
   {
     "id": "L-DZHYN",
@@ -253826,7 +253890,7 @@
   {
     "id": "L-KEAPLHEN",
     "form": "къаплъэн",
-    "literalMeaning": "Kaplan",
+    "literalMeaning": "Джэду лъэпкъхэм ящыщ хьэкӀэкхъуэкӀэ пӀащэщ, и шырхэр шэкӀэ ипӀу.",
     "corpusFrequency": 12,
     "dialectVariants": {
       "adyghe": "къэплъан",
@@ -253893,7 +253957,14 @@
     "en": "tiger",
     "ru": "тигр",
     "ar": "نمر",
-    "ady": "къэплъан"
+    "ady": "къэплъан",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Джэду лъэпкъхэм ящыщ хьэкӀэкхъуэкӀэ пӀащэщ, и шырхэр шэкӀэ ипӀу.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-KEESHCHYPYN",
@@ -254027,7 +254098,15 @@
     "tr": "kement (arkan)",
     "en": "lasso, lariat",
     "ru": "аркан",
-    "ar": "الأنشوطة، العروة"
+    "ar": "الأنشوطة، العروة",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Зи кӀапэм щылъэфыгъуэ иӀэу шыкӀэм къыхэщӀыкӀа кӀапсэ кӀыхь (шы емылыдж къраубыдын папщӀэ къагъэсэбэп).",
+        "source": "Apaşev 2008"
+      }
+    ],
+    "literalMeaning": "Зи кӀапэм щылъэфыгъуэ иӀэу шыкӀэм къыхэщӀыкӀа кӀапсэ кӀыхь (шы емылыдж къраубыдын папщӀэ къагъэсэбэп)."
   },
   {
     "id": "L-IKHU-IBZH",
@@ -254095,7 +254174,7 @@
   {
     "id": "L-HEXU",
     "form": "хьэху",
-    "literalMeaning": "временное пользование чем-л",
+    "literalMeaning": "ПӀалъэкӀэ къэбгъэсэбэпын папщӀэ зыгуэр къэщтэныгъэ, тыныгъэ.",
     "partOfSpeech": "noun",
     "corpusFrequency": 12,
     "dialectVariants": {
@@ -254158,12 +254237,19 @@
     "en": "temporary use of sth, borrowing sth",
     "ru": "временное пользование чем-л",
     "ar": "يقترض",
-    "ady": "хьафы"
+    "ady": "хьафы",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "ПӀалъэкӀэ къэбгъэсэбэпын папщӀэ зыгуэр къэщтэныгъэ, тыныгъэ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-ZEXECHETKHEN",
     "form": "зэхэчэтхъэн",
-    "literalMeaning": "изодрать, изорвать кого-что-л",
+    "literalMeaning": "ЦӀыкӀу-цӀыкӀуу зыгуэр зэӀытхъын.",
     "corpusFrequency": 12,
     "dialectVariants": {
       "adyghe": "зэхэчэтхъэн",
@@ -254221,6 +254307,13 @@
     "ar": "مزّق إرباً، قطّع إلى أشلاء",
     "synonyms": [
       "ЗЭХЭФЫЩIЭН"
+    ],
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "ЦӀыкӀу-цӀыкӀуу зыгуэр зэӀытхъын.",
+        "source": "Apaşev 2008"
+      }
     ]
   },
   {
@@ -254349,7 +254442,7 @@
   {
     "id": "L-KEEZEUN",
     "form": "къэзэун",
-    "literalMeaning": "завоевать, захватить кого-что-л",
+    "literalMeaning": "ЗауэкӀэ зыгуэр убыдын, къытехын.",
     "corpusFrequency": 12,
     "dialectVariants": {
       "adyghe": "къэзэун",
@@ -254405,7 +254498,14 @@
     "tr": "fethetmek, zapt etmek, ele geçirmek",
     "en": "conquer, capture, seize sb or sth",
     "ru": "завоевать, захватить кого-что-л.",
-    "ar": "غزا، استولى على، أسر"
+    "ar": "غزا، استولى على، أسر",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "ЗауэкӀэ зыгуэр убыдын, къытехын.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-ZHGHYZHGH",
@@ -254528,7 +254628,7 @@
   {
     "id": "L-VAGON",
     "form": "вагон",
-    "literalMeaning": "вагон",
+    "literalMeaning": "ГъущӀ гъуэгум тету цӀыху е хьэлъэ къызэрырашэкӀ транспорт.",
     "corpusFrequency": 12,
     "dialectVariants": {
       "adyghe": "вагон",
@@ -254600,12 +254700,19 @@
     "rootId": "R-B",
     "rootIdsSource": "wf-to-rootid",
     "integrationPeriod": "post_diaspora_regional",
-    "donorLanguage": "ru"
+    "donorLanguage": "ru",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "ГъущӀ гъуэгум тету цӀыху е хьэлъэ къызэрырашэкӀ транспорт.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-EBEN",
     "form": "ебэн",
-    "literalMeaning": "имасд. коситься",
+    "literalMeaning": "ЛъэныкъуэкӀэ ещӀэн.",
     "corpusFrequency": 12,
     "dialectVariants": {
       "adyghe": "ебэн",
@@ -254661,12 +254768,19 @@
     "tr": "eğilmek, yana yatmak",
     "en": "tilt, tip, lean",
     "ru": "коситься, наклоняться",
-    "ar": "يَميد، يَميل"
+    "ar": "يَميد، يَميل",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "ЛъэныкъуэкӀэ ещӀэн.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-UESHYN",
     "form": "уэшын",
-    "literalMeaning": "cüzzam",
+    "literalMeaning": "ЩӀыфэ уз лӀэужьыгъуэ.",
     "corpusFrequency": 12,
     "dialectVariants": {
       "adyghe": "ощын",
@@ -254727,12 +254841,19 @@
     "en": "leprosy",
     "ru": "проказа",
     "ar": "جذام (مرض)",
-    "ady": "ощын"
+    "ady": "ощын",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "ЩӀыфэ уз лӀэужьыгъуэ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-UTXE",
     "form": "утхэ",
-    "literalMeaning": "FAŞIRTI",
+    "literalMeaning": "Бжьэхэм кърахьэлӀэ фоупс пӀащӀэ.",
     "partOfSpeech": "noun",
     "corpusFrequency": 12,
     "dialectVariants": {
@@ -254789,7 +254910,14 @@
     "tr": "faşırtı",
     "en": "nectar spray (in beekeeping)",
     "ru": "напрыск (в пчеловодстве)",
-    "ar": "يتطاير، يتناثر (السائل)"
+    "ar": "يتطاير، يتناثر (السائل)",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Бжьэхэм кърахьэлӀэ фоупс пӀащӀэ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-ZEBLESHYN",
@@ -254916,7 +255044,7 @@
   {
     "id": "L-ZERYGHESHXYN",
     "form": "зэрыгъэшхын",
-    "literalMeaning": "каузатив к зэрышхын / Зэрышхын псал",
+    "literalMeaning": "Зэрышхын псалъэм и каузативщ.",
     "corpusFrequency": 12,
     "dialectVariants": {
       "adyghe": "зэрыгъэшхын",
@@ -254973,12 +255101,19 @@
     "tr": "birbirine kırdırmak/dövüştürmek; diş gıcırdatmak; birlikte yedirmek",
     "en": "set against each other to fight; grind (teeth); make eat together",
     "ru": "стравливать кого-л. (напр. собак); скрипеть (зубами)",
-    "ar": "أطعم معاً، جمع على الطعام"
+    "ar": "أطعم معاً، جمع على الطعام",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Зэрышхын псалъэм и каузативщ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-SHYBZ",
     "form": "шыбз",
-    "literalMeaning": "кобыла, кобылица / Шы лъхуэ",
+    "literalMeaning": "Шы лъхуэ.",
     "partOfSpeech": "noun",
     "corpusFrequency": 12,
     "dialectVariants": {
@@ -255034,7 +255169,14 @@
     "tr": "kisrak",
     "en": "mare, female horse",
     "ru": "кобыла, кобылица / Шы лъхуэ",
-    "ar": "الفَرَس"
+    "ar": "الفَرَس",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Шы лъхуэ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-ATLETIKE",
@@ -255576,7 +255718,7 @@
   {
     "id": "L-NOMIN",
     "form": "номин",
-    "literalMeaning": "Maymun",
+    "literalMeaning": "Зи Ӏэпкълъэпкъ зэхэлъыкӀэкӀэ цӀыхум нэхъ и гъунэгъу шэрыпӀ псэущхьэ.",
     "corpusFrequency": 12,
     "dialectVariants": {
       "adyghe": "номин",
@@ -255639,12 +255781,19 @@
     "tr": "maymun, şebek (Doğu)",
     "en": "monkey, ape",
     "ru": "обезьяна",
-    "ar": "قرد"
+    "ar": "قرد",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Зи Ӏэпкълъэпкъ зэхэлъыкӀэкӀэ цӀыхум нэхъ и гъунэгъу шэрыпӀ псэущхьэ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-UAGHE",
     "form": "уагъэ",
-    "literalMeaning": "сутаж",
+    "literalMeaning": "Ӏуданэу зэхэща кӀапсэ псыгъуэ цӀыкӀу.",
     "partOfSpeech": "noun",
     "corpusFrequency": 12,
     "dialectVariants": {
@@ -255698,12 +255847,19 @@
     "en": "braid, soutache, lace",
     "ru": "сутаж, кружево",
     "ar": "خيط مجدول، مفتول/ شريط",
-    "ady": "огъэмаст"
+    "ady": "огъэмаст",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Ӏуданэу зэхэща кӀапсэ псыгъуэ цӀыкӀу.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-ZEBGRYDZYN",
     "form": "зэбгрыдзын",
-    "literalMeaning": "разбросать, раскидать кого-что-л",
+    "literalMeaning": "ЗэуӀуу щытыр зэпэщхьэхуэ щӀын, гуэшын.",
     "corpusFrequency": 12,
     "dialectVariants": {
       "adyghe": "зэбгрыдзын",
@@ -255759,7 +255915,14 @@
     "tr": "dört bir yana dağıtmak, savurup atmak",
     "en": "scatter, fling or disperse in all directions",
     "ru": "разбросать, раскидать в разные стороны",
-    "ar": "بعثر، نثر في كل مكان"
+    "ar": "بعثر، نثر في كل مكان",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "ЗэуӀуу щытыр зэпэщхьэхуэ щӀын, гуэшын.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-RAYON",
@@ -255953,7 +256116,7 @@
   {
     "id": "L-SPIRT",
     "form": "спирт",
-    "literalMeaning": "спирт Шъоущыгъу е крахмал",
+    "literalMeaning": "МафӀэм ис, алкоголь куэд зыхэт, крахмалрэ фошыгъурэ зыхэлъ продуктхэм къыщӀаху ткӀуаткӀуэ.",
     "partOfSpeech": "noun",
     "corpusFrequency": 12,
     "dialectVariants": {
@@ -256004,12 +256167,19 @@
     "ru": "спирт Шъоущыгъу е крахмал",
     "ar": "سبيرتو، كحول",
     "integrationPeriod": "post_diaspora_regional",
-    "donorLanguage": "ru"
+    "donorLanguage": "ru",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "МафӀэм ис, алкоголь куэд зыхэт, крахмалрэ фошыгъурэ зыхэлъ продуктхэм къыщӀаху ткӀуаткӀуэ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-KEEGHEUVYN",
     "form": "къэгъэувын",
-    "literalMeaning": "каузатив к къэувын / Къэувын псалъэ",
+    "literalMeaning": "Къэувын псалъэм и каузатив.",
     "corpusFrequency": 12,
     "dialectVariants": {
       "adyghe": "къэгъэувын",
@@ -256079,7 +256249,14 @@
     "tr": "bir yere koymak, dikmek; ayağa kaldırmak; (takımı) sahaya çıkarmak, öne çıkarmak",
     "en": "someone, something here",
     "ru": "каузатив к къэувын / Къэувын псалъэ",
-    "ar": "أوقف، أقام، نصب، طرح"
+    "ar": "أوقف، أقام، نصب، طرح",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Къэувын псалъэм и каузатив.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-UZYN",
