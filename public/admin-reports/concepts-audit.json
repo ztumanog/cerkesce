@@ -1,19 +1,142 @@
 {
-  "generatedAt": "2026-12-08T00:33:46.738Z",
+  "generatedAt": "2026-12-08T00:39:04.102Z",
   "emptyConceptIds": 0,
   "legacyConceptIdRecords": 0,
   "legacyConceptIdValues": 0,
   "conceptIdMismatch": 0,
-  "conceptFieldMismatch": 57,
-  "wfDanglingConceptRefs": 4,
-  "wfDanglingConceptValues": 4,
+  "conceptFieldMismatch": 56,
+  "wfDanglingConceptRefs": 32,
+  "wfDanglingConceptValues": 31,
   "emptyConceptSamples": [],
   "legacyRecordSamples": [],
   "wfDanglingSamples": [
     {
+      "wfId": "WF-BGHA",
+      "dangling": [
+        "ROBIN"
+      ]
+    },
+    {
+      "wfId": "WF-BGY",
+      "dangling": [
+        "BEAM"
+      ]
+    },
+    {
+      "wfId": "WF-BZA",
+      "dangling": [
+        "ANTIQUE_BOW"
+      ]
+    },
+    {
+      "wfId": "WF-BZHY",
+      "dangling": [
+        "SPEAR"
+      ]
+    },
+    {
+      "wfId": "WF-FA",
+      "dangling": [
+        "MARCH",
+        "MULLAH"
+      ]
+    },
+    {
+      "wfId": "WF-HAE",
+      "dangling": [
+        "GRAVESTONE",
+        "MASTITIS"
+      ]
+    },
+    {
+      "wfId": "WF-IN",
+      "dangling": [
+        "APE"
+      ]
+    },
+    {
+      "wfId": "WF-K",
+      "dangling": [
+        "GUSSET"
+      ]
+    },
+    {
+      "wfId": "WF-KHUMEN",
+      "dangling": [
+        "WHEY"
+      ]
+    },
+    {
+      "wfId": "WF-KIE",
+      "dangling": [
+        "HIT_BELOW"
+      ]
+    },
+    {
+      "wfId": "WF-P1E",
+      "dangling": [
+        "PUNCH_TOOL"
+      ]
+    },
+    {
+      "wfId": "WF-PKHA",
+      "dangling": [
+        "SEWING_PATTERN"
+      ]
+    },
+    {
+      "wfId": "WF-SCHKHWA",
+      "dangling": [
+        "GREISH_GREEN"
+      ]
+    },
+    {
+      "wfId": "WF-SH1Y",
+      "dangling": [
+        "WHISK_IN"
+      ]
+    },
+    {
+      "wfId": "WF-SHA",
+      "dangling": [
+        "WHEAT_EMMER"
+      ]
+    },
+    {
+      "wfId": "WF-SHXUE",
+      "dangling": [
+        "UDDER"
+      ]
+    },
+    {
+      "wfId": "WF-SHY",
+      "dangling": [
+        "MOUNTAIN_RIDGE",
+        "RAIL_CORRAL"
+      ]
+    },
+    {
+      "wfId": "WF-SYN",
+      "dangling": [
+        "GRAVESTONE"
+      ]
+    },
+    {
+      "wfId": "WF-UED",
+      "dangling": [
+        "TALL_DISTANT"
+      ]
+    },
+    {
       "wfId": "WF-ZEM",
       "dangling": [
         "CESITLI"
+      ]
+    },
+    {
+      "wfId": "WF-MOLLA",
+      "dangling": [
+        "MULLAH"
       ]
     },
     {
@@ -29,9 +152,45 @@
       ]
     },
     {
-      "wfId": "WF-THEGHE",
+      "wfId": "WF-K1E",
       "dangling": [
-        "KEEP_ON"
+        "RUSHLIGHT"
+      ]
+    },
+    {
+      "wfId": "WF-SHHXHEL",
+      "dangling": [
+        "PLANT_SMUT"
+      ]
+    },
+    {
+      "wfId": "WF-MAMU",
+      "dangling": [
+        "MONKEY"
+      ]
+    },
+    {
+      "wfId": "WF-BL",
+      "dangling": [
+        "STRENGTHEN_MILK"
+      ]
+    },
+    {
+      "wfId": "WF-LHEF",
+      "dangling": [
+        "SKIN_COVER"
+      ]
+    },
+    {
+      "wfId": "WF-MAGNIT",
+      "dangling": [
+        "MAGNET"
+      ]
+    },
+    {
+      "wfId": "WF-SHYN_2",
+      "dangling": [
+        "MASTITIS"
       ]
     }
   ]
