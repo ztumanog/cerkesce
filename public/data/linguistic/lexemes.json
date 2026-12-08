@@ -522601,7 +522601,7 @@
   {
     "id": "L-VERIFIED-02086",
     "form": "зыгъэхуэбэн",
-    "literalMeaning": "ISINMAK",
+    "literalMeaning": "Ӏэпкълъэпкъыр гъэхуэбэн, хуабэу щыгъэтын.",
     "corpusFrequency": 5,
     "dialectVariants": {
       "adyghe": "зыгъэхуэбэн",
@@ -522637,7 +522637,7 @@
     ],
     "root": "псалъэ",
     "etymologyType": "native",
-    "meaning": "ısınmak, kendini ısıtmak",
+    "meaning": "Ӏэпкълъэпкъыр гъэхуэбэн, хуабэу щыгъэтын.",
     "rootId": "R-XUEB",
     "partOfSpeech": "verb",
     "dialect": "COMMON",
@@ -522658,7 +522658,14 @@
     "tr": "ısınmak, kendini ısıtmak",
     "en": "warm oneself up",
     "ru": "греться",
-    "ar": "يدفئ نفسه، يتدفأ"
+    "ar": "يدفئ نفسه، يتدفأ",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Ӏэпкълъэпкъыр гъэхуэбэн, хуабэу щыгъэтын.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-02087",
@@ -522693,7 +522700,7 @@
       "*ТелеграммэкӀэ ехъуэхъун."
     ],
     "etymologyType": "native",
-    "meaning": "telgraf",
+    "meaning": "ТелеграфкӀэ яутӀыпщ хъыбарегъащӀэ тхыгъэ е апхуэдэ тхыгъэ зытет тхылъымпӀэ щхьэхуэ.",
     "rootId": "R-TELEGRAMME",
     "dialect": "COMMON",
     "concept": "MELODY",
@@ -522716,7 +522723,15 @@
     "tr": "telgraf",
     "en": "telegram",
     "ru": "телеграмма",
-    "ar": "برقية (تلغراف)"
+    "ar": "برقية (تلغراف)",
+    "literalMeaning": "ТелеграфкӀэ яутӀыпщ хъыбарегъащӀэ тхыгъэ е апхуэдэ тхыгъэ зытет тхылъымпӀэ щхьэхуэ.",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "ТелеграфкӀэ яутӀыпщ хъыбарегъащӀэ тхыгъэ е апхуэдэ тхыгъэ зытет тхылъымпӀэ щхьэхуэ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-02088",
@@ -522963,7 +522978,7 @@
   {
     "id": "L-VERIFIED-02092",
     "form": "къазыц",
-    "literalMeaning": "гусиный пух, гусиное перо Къазым ыц Къаз",
+    "literalMeaning": "Къазым къытекӀэ цы нэхъ щабэ.",
     "partOfSpeech": "noun",
     "corpusFrequency": 5,
     "dialectVariants": {
@@ -522991,7 +523006,7 @@
     ],
     "root": "къал",
     "etymologyType": "loanword",
-    "meaning": "kaz tüyü, kaz teleği",
+    "meaning": "Къазым къытекӀэ цы нэхъ щабэ.",
     "dialect": "COMMON",
     "concept": "KALMYK",
     "conceptId": "KALMYK",
@@ -523055,7 +523070,14 @@
       "R-XU_2"
     ],
     "rootId": "R-DZ",
-    "rootIdsSource": "wf-to-rootid"
+    "rootIdsSource": "wf-to-rootid",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Къазым къытекӀэ цы нэхъ щабэ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-02093",
@@ -523219,7 +523241,7 @@
     },
     "root": "пэбж",
     "etymologyType": "loanword",
-    "meaning": "içki kadehi, kupa",
+    "meaning": "Фалъэм, бжьэм е нэгъуэщӀ зыгуэрым иту фадэ; фадэ зэ Ӏэтыгъуэ.",
     "rootId": "R-FAD",
     "dialect": "COMMON",
     "concept": "CUP",
@@ -523242,7 +523264,15 @@
     "tr": "içki kadehi, kupa",
     "en": "drinking glass, goblet",
     "ru": "бокал, кубок для напитков",
-    "ar": "كأس"
+    "ar": "كأس",
+    "literalMeaning": "Фалъэм, бжьэм е нэгъуэщӀ зыгуэрым иту фадэ; фадэ зэ Ӏэтыгъуэ.",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Фалъэм, бжьэм е нэгъуэщӀ зыгуэрым иту фадэ; фадэ зэ Ӏэтыгъуэ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-02096",
@@ -523281,7 +523311,7 @@
     },
     "root": "пэбж",
     "etymologyType": "native",
-    "meaning": "uğurlama kadehi, yola çıkış kadehi",
+    "meaning": "ХьэщӀэр ежьэжын ипэ зэфӀэту ирафыж иужьрей бжьэ.",
     "rootId": "R-SHES",
     "dialect": "COMMON",
     "concept": "FAREWELL_GLASS",
@@ -523304,7 +523334,15 @@
     "tr": "uğurlama kadehi, yola çıkış kadehi",
     "en": "farewell glass, parting cup",
     "ru": "прощальный бокал (перед отъездом)",
-    "ar": "كأس الوداع (قبل الرحيل)"
+    "ar": "كأس الوداع (قبل الرحيل)",
+    "literalMeaning": "ХьэщӀэр ежьэжын ипэ зэфӀэту ирафыж иужьрей бжьэ.",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "ХьэщӀэр ежьэжын ипэ зэфӀэту ирафыж иужьрей бжьэ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-02097",
@@ -523426,7 +523464,7 @@
   {
     "id": "L-VERIFIED-02099",
     "form": "жьажьэу",
-    "literalMeaning": "yavaş-ca",
+    "literalMeaning": "МыпӀащӀэу, щхьэхынэу.",
     "partOfSpeech": "adv",
     "corpusFrequency": 5,
     "dialectVariants": {
@@ -523458,7 +523496,7 @@
     },
     "literalMeaningSource": "translations.tr (yuksek)",
     "etymologyType": "native",
-    "meaning": "yavaşça, acele etmeden, ağır ağır",
+    "meaning": "МыпӀащӀэу, щхьэхынэу.",
     "rootId": "R-ZHAZH",
     "root": "жьажь",
     "rootForm": "жьажь",
@@ -523480,7 +523518,14 @@
     "tr": "yavaşça, acele etmeden, ağır ağır",
     "en": "slowly, gradually, unhurriedly",
     "ru": "медленно, не спеша, постепенно",
-    "ar": "ببطء، رويداً، على مهل"
+    "ar": "ببطء، رويداً، على مهل",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "МыпӀащӀэу, щхьэхынэу.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-02100",
@@ -523543,7 +523588,7 @@
   {
     "id": "L-VERIFIED-02101",
     "form": "къыщиудын",
-    "literalMeaning": "взорваться, разразиться ( смехом, рыданиями",
+    "literalMeaning": "Зыхуэмыубыдын, зыхузэтемыубыдэжын (гъын, дыхьэшхын).",
     "corpusFrequency": 5,
     "dialectVariants": {
       "adyghe": "къыщиутын",
@@ -523576,7 +523621,7 @@
     },
     "root": "щхьэ",
     "etymologyType": "native",
-    "meaning": "hıçkırarak veya kahkahayla patlamak, duyguları taşmak",
+    "meaning": "Зыхуэмыубыдын, зыхузэтемыубыдэжын (гъын, дыхьэшхын).",
     "rootId": "R-UD",
     "partOfSpeech": "verb",
     "dialect": "COMMON",
@@ -523598,7 +523643,14 @@
     "en": "burst out, explode (with laughter or sobs)",
     "ru": "взорваться, разразиться (смехом, рыданиями)",
     "ar": "انفجر (ضحكاً أو بكاءً)، استشاط غضباً",
-    "ady": "къыщиутын"
+    "ady": "къыщиутын",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Зыхуэмыубыдын, зыхузэтемыубыдэжын (гъын, дыхьэшхын).",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-02102",
@@ -523723,7 +523775,7 @@
   {
     "id": "L-VERIFIED-02105",
     "form": "чэчэн",
-    "literalMeaning": "имасд. стрекотать Къанджым чэч",
+    "literalMeaning": "Джэн, гъуэн, чачэ макъ игъэӀун(бжэным).",
     "corpusFrequency": 5,
     "dialectVariants": {
       "adyghe": "чэчэн",
@@ -523753,7 +523805,7 @@
     ],
     "root": "чэрэ",
     "etymologyType": "native",
-    "meaning": "melemek (keçi); cıvıldamak, şakımak",
+    "meaning": "Джэн, гъуэн, чачэ макъ игъэӀун(бжэным).",
     "rootId": "R-CHA",
     "partOfSpeech": "verb",
     "dialect": "COMMON",
@@ -523774,7 +523826,14 @@
     "tr": "melemek (keçi); cıvıldamak, şakımak",
     "en": "bleat (goat); chatter, chirp",
     "ru": "блеять (о козе); стрекотать",
-    "ar": "يقهقه/ يلغو"
+    "ar": "يقهقه/ يلغو",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Джэн, гъуэн, чачэ макъ игъэӀун(бжэным).",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-02108",
@@ -523901,7 +523960,7 @@
   {
     "id": "L-VERIFIED-02110",
     "form": "зэжьэхэуэн",
-    "literalMeaning": "столкнуться друг с другом, наткнуться друг на друга / Зыр зым жьэхэуэн",
+    "literalMeaning": "Зыр зым жьэхэуэн.",
     "corpusFrequency": 5,
     "dialectVariants": {
       "adyghe": "зэжэхэон",
@@ -523930,7 +523989,7 @@
     },
     "ipa": "/zɐʑɐxɐ'wɐn/",
     "etymologyType": "native",
-    "meaning": "çarpişmak 1",
+    "meaning": "Зыр зым жьэхэуэн.",
     "rootId": "R-U",
     "partOfSpeech": "verb",
     "root": "у",
@@ -523954,7 +524013,14 @@
     "en": "run or bump into each other, collide with each other",
     "ru": "столкнуться друг с другом, наткнуться друг на друга / Зыр зым жьэхэуэн",
     "ar": "اشتباك",
-    "ady": "зэжэхэон"
+    "ady": "зэжэхэон",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Зыр зым жьэхэуэн.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-02111",
@@ -524054,7 +524120,7 @@
     ],
     "root": "щхьэ",
     "etymologyType": "native",
-    "meaning": "ayak üstü, ayak tarağı sırtı",
+    "meaning": "Лъапэм ищхьэкӀэ щыӀэ Ӏыхьэр.",
     "rootId": "R-SHCHH",
     "dialect": "COMMON",
     "concept": "ANKLE_UPPER",
@@ -524077,7 +524143,15 @@
     "tr": "ayak üstü, ayak tarağı sırtı",
     "en": "instep, the upper part of the foot",
     "ru": "верхняя поверхность стопы",
-    "ar": "ظاهر القدم، مشط القدم"
+    "ar": "ظاهر القدم، مشط القدم",
+    "literalMeaning": "Лъапэм ищхьэкӀэ щыӀэ Ӏыхьэр.",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Лъапэм ищхьэкӀэ щыӀэ Ӏыхьэр.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-02113",
@@ -524115,7 +524189,7 @@
     },
     "root": "жьы",
     "etymologyType": "native",
-    "meaning": "wind-proof shelter",
+    "meaning": "Жьыугъуэджэ, жьы къызыщемыпщэ щӀыпӀэ.",
     "rootId": "R-ZH",
     "dialect": "COMMON",
     "concept": "PLACE",
@@ -524140,6 +524214,14 @@
     "ar": "مكان محميّ من الريح، مأوى",
     "synonyms": [
       "ЖЬЫУГЪУЭДЖЭ"
+    ],
+    "literalMeaning": "Жьыугъуэджэ, жьы къызыщемыпщэ щӀыпӀэ.",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Жьыугъуэджэ, жьы къызыщемыпщэ щӀыпӀэ.",
+        "source": "Apaşev 2008"
+      }
     ]
   },
   {
@@ -524204,7 +524286,7 @@
   {
     "id": "L-VERIFIED-02115",
     "form": "шхуэл",
-    "literalMeaning": "Meme",
+    "literalMeaning": "ШэрыпӀ псэущхьэхэм я бзыхэм шэ къызэрыщӀадзэу яӀэ орган.",
     "partOfSpeech": "noun",
     "corpusFrequency": 5,
     "dialectVariants": {
@@ -524234,7 +524316,7 @@
     "root": "шхуэ",
     "wordFamilyId": "WF-SHXUE",
     "etymologyType": "native",
-    "meaning": "hayvan memesi (inek, keçi vb.)",
+    "meaning": "ШэрыпӀ псэущхьэхэм я бзыхэм шэ къызэрыщӀадзэу яӀэ орган.",
     "rootId": "R-SHXUE",
     "dialect": "COMMON",
     "concept": "UDDER",
@@ -524255,7 +524337,14 @@
     "en": "udder",
     "ru": "вымя",
     "ar": "ضرع (الحيوان الحلوب)",
-    "ady": "шхол"
+    "ady": "шхол",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "ШэрыпӀ псэущхьэхэм я бзыхэм шэ къызэрыщӀадзэу яӀэ орган.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-02116",
@@ -524338,7 +524427,7 @@
       "ar": "دبلوماسي"
     },
     "etymologyType": "loanword",
-    "meaning": "di̇plomat",
+    "meaning": "НэгъуэщӀ къэралхэм пыщӀэныгъэ ядиӀыгъыну правительствэм зи пщэ ирилъхьа къулыкъущӀэ.",
     "wordFamilyId": "WF-DIPLOMAT",
     "rootId": "R-DIPLOMAT",
     "rootIds": [
@@ -524372,7 +524461,15 @@
     "ru": "дипломат",
     "ar": "دبلوماسي",
     "integrationPeriod": "post_diaspora_regional",
-    "donorLanguage": "ru"
+    "donorLanguage": "ru",
+    "literalMeaning": "НэгъуэщӀ къэралхэм пыщӀэныгъэ ядиӀыгъыну правительствэм зи пщэ ирилъхьа къулыкъущӀэ.",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "НэгъуэщӀ къэралхэм пыщӀэныгъэ ядиӀыгъыну правительствэм зи пщэ ирилъхьа къулыкъущӀэ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-02118",
@@ -524470,7 +524567,7 @@
     ],
     "root": "псалъэ",
     "etymologyType": "native",
-    "meaning": "çekici biçimde, alımlı ve zarifçe",
+    "meaning": "Удихьэхыу, хьэщыкъ узыхуищӀу.",
     "rootId": "R-PSA",
     "dialect": "COMMON",
     "concept": "LIFE_PARTNER",
@@ -524493,12 +524590,20 @@
     "tr": "çekici biçimde, alımlı ve zarifçe",
     "en": "attractively, appealingly, prettily, pleasingly",
     "ru": "привлекательно",
-    "ar": "بجاذبية، على نحو فاتن ومغرٍ"
+    "ar": "بجاذبية، على نحو فاتن ومغرٍ",
+    "literalMeaning": "Удихьэхыу, хьэщыкъ узыхуищӀу.",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Удихьэхыу, хьэщыкъ узыхуищӀу.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-02120",
     "form": "къэблэгъэн",
-    "literalMeaning": "приближаться",
+    "literalMeaning": "ПӀалъэ (зэман) гуэр благъэ (гъунэгъу) къэхъун.",
     "corpusFrequency": 5,
     "dialectVariants": {
       "adyghe": "къэблэгъэн",
@@ -524530,7 +524635,7 @@
     },
     "root": "блэ",
     "etymologyType": "native",
-    "meaning": "yaklaşmak, yakınlaşmak (vakit, tarih vb.)",
+    "meaning": "ПӀалъэ (зэман) гуэр благъэ (гъунэгъу) къэхъун.",
     "rootId": "R-BLE",
     "partOfSpeech": "verb",
     "dialect": "COMMON",
@@ -524551,12 +524656,19 @@
     "tr": "yaklaşmak, yakınlaşmak (vakit, tarih vb.)",
     "en": "approach, be near (about time, a date, a deadline, etc.)",
     "ru": "приближаться",
-    "ar": "يقترب، يصبح قريباً، يدنو"
+    "ar": "يقترب، يصبح قريباً، يدنو",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "ПӀалъэ (зэман) гуэр благъэ (гъунэгъу) къэхъун.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-02121",
     "form": "французыбзэ",
-    "literalMeaning": "французский язык / Французхэм я бзэ, роман бзэ гупым щыщ",
+    "literalMeaning": "Французхэм я бзэ, роман бзэ гупым щыщ.",
     "partOfSpeech": "noun",
     "corpusFrequency": 5,
     "dialectVariants": {
@@ -524588,7 +524700,7 @@
     ],
     "root": "бзэ",
     "etymologyType": "loanword",
-    "meaning": "fransız",
+    "meaning": "Французхэм я бзэ, роман бзэ гупым щыщ.",
     "rootId": "R-BZ",
     "dialect": "COMMON",
     "concept": "TONGUE",
@@ -524608,7 +524720,14 @@
     "tr": "fransız",
     "en": "French (language)",
     "ru": "французский язык / Французхэм я бзэ, роман бзэ гупым щыщ",
-    "ar": "اللغة الفرنسية"
+    "ar": "اللغة الفرنسية",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Французхэм я бзэ, роман бзэ гупым щыщ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-02122",
@@ -524643,7 +524762,7 @@
       "*ДзэлъэщӀ шоткэ."
     ],
     "etymologyType": "native",
-    "meaning": "fırça (elbise, diş vb.)",
+    "meaning": "ЦейлъэщӀ; вакъэ, щыгъын, н. къ. иралъэщӀын, унащхьэ, блын с. ху. къырырапхъэнкӀэхын папщӀэ къагъэсэбэп Ӏэмэпсымэ.",
     "rootId": "R-SHOTK",
     "root": "шотк",
     "rootForm": "шотк",
@@ -524668,7 +524787,15 @@
     "tr": "fırça (elbise, diş vb.)",
     "en": "brush",
     "ru": "щётка",
-    "ar": "فرشاة"
+    "ar": "فرشاة",
+    "literalMeaning": "ЦейлъэщӀ; вакъэ, щыгъын, н. къ. иралъэщӀын, унащхьэ, блын с. ху. къырырапхъэнкӀэхын папщӀэ къагъэсэбэп Ӏэмэпсымэ.",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "ЦейлъэщӀ; вакъэ, щыгъын, н. къ. иралъэщӀын, унащхьэ, блын с. ху. къырырапхъэнкӀэхын папщӀэ къагъэсэбэп Ӏэмэпсымэ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-02123",
@@ -524760,7 +524887,7 @@
     },
     "root": "мэкъ",
     "etymologyType": "native",
-    "meaning": "yalpalatmadan",
+    "meaning": "Хахуэу, къимыкӀуэту, ерущу.",
     "rootId": "R-MYL_2",
     "dialect": "COMMON",
     "concept": "FOR",
@@ -524782,7 +524909,15 @@
     "tr": "yalpalatmadan",
     "en": "fearlessly, relentlessly, persistently",
     "ru": "бесстрашно, неотступно, настойчиво",
-    "ar": "بلا خوف، بثبات وإصرار، دون تردّد"
+    "ar": "بلا خوف، بثبات وإصرار، دون تردّد",
+    "literalMeaning": "Хахуэу, къимыкӀуэту, ерущу.",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Хахуэу, къимыкӀуэту, ерущу.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-02125",
@@ -524846,7 +524981,7 @@
   {
     "id": "L-VERIFIED-02127",
     "form": "пщэхъу",
-    "literalMeaning": "ZİNCİR",
+    "literalMeaning": "Ӏэщ е нэгъуэщӀ псэущхьэхэм (хьэ сыт хуэдэхэм) я пщэм ирадзэр.",
     "partOfSpeech": "noun",
     "corpusFrequency": 5,
     "dialectVariants": {
@@ -524881,7 +525016,7 @@
     ],
     "root": "пщэд",
     "etymologyType": "native",
-    "meaning": "tasma (hayvan boynu tasması)",
+    "meaning": "Ӏэщ е нэгъуэщӀ псэущхьэхэм (хьэ сыт хуэдэхэм) я пщэм ирадзэр.",
     "rootId": "R-PSHCH",
     "dialect": "COMMON",
     "concept": "COLLAR",
@@ -524901,12 +525036,19 @@
     "tr": "tasma (hayvan boynu tasması)",
     "en": "collar (animal)",
     "ru": "ошейник",
-    "ar": "السلسلة، الزنجير"
+    "ar": "السلسلة، الزنجير",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Ӏэщ е нэгъуэщӀ псэущхьэхэм (хьэ сыт хуэдэхэм) я пщэм ирадзэр.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-02128",
     "form": "хьитхуит",
-    "literalMeaning": "расторопный, проворный",
+    "literalMeaning": "Жьы зыщӀэт, псынщӀэ; зэфӀэкӀ зиӀэ.",
     "partOfSpeech": "adj",
     "corpusFrequency": 5,
     "dialectVariants": {
@@ -524938,7 +525080,7 @@
     },
     "root": "шы",
     "etymologyType": "native",
-    "meaning": "çevik, becerikli, kıvrak (hitxuit)",
+    "meaning": "Жьы зыщӀэт, псынщӀэ; зэфӀэкӀ зиӀэ.",
     "rootId": "R-SHY",
     "dialect": "COMMON",
     "concept": "AGILE",
@@ -524964,6 +525106,13 @@
     "ar": "رشيق، خفيف الحركة، بارع، نشيط",
     "synonyms": [
       "ЖЫДЖЭР"
+    ],
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Жьы зыщӀэт, псынщӀэ; зэфӀэкӀ зиӀэ.",
+        "source": "Apaşev 2008"
+      }
     ]
   },
   {
