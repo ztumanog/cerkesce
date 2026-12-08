@@ -515429,7 +515429,7 @@
     ],
     "root": "фэ",
     "etymologyType": "loanword",
-    "meaning": "kahverengi, boz",
+    "meaning": "Зи теплъэкӀэ хуэгъуабжэу щыт.",
     "rootId": "R-F",
     "dialect": "COMMON",
     "concept": "SKIN",
@@ -515452,12 +515452,20 @@
     "tr": "kahverengi, boz",
     "en": "brown",
     "ru": "бурый",
-    "ar": "بني"
+    "ar": "بني",
+    "literalMeaning": "Зи теплъэкӀэ хуэгъуабжэу щыт.",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Зи теплъэкӀэ хуэгъуабжэу щыт.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-01966",
     "form": "узэдыгъуэ",
-    "literalMeaning": "заряд / Зэ гъэуэгъуэм ихь гын, шэ",
+    "literalMeaning": "Зэ гъэуэгъуэм ихь гын, шэ.",
     "partOfSpeech": "noun",
     "corpusFrequency": 5,
     "dialectVariants": {
@@ -515491,7 +515499,7 @@
     ],
     "root": "дыгъу",
     "etymologyType": "native",
-    "meaning": "charge, cartridge",
+    "meaning": "Зэ гъэуэгъуэм ихь гын, шэ.",
     "rootId": "R-UZED",
     "dialect": "COMMON",
     "concept": "FOR",
@@ -515511,7 +515519,14 @@
     "tr": "charge, cartridge",
     "en": "charge (for example, gun powder)",
     "ru": "заряд / Зэ гъэуэгъуэм ихь гын, шэ",
-    "ar": "حشوة بارود، طلقة"
+    "ar": "حشوة بارود، طلقة",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Зэ гъэуэгъуэм ихь гын, шэ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-01967",
@@ -515730,7 +515745,7 @@
     },
     "root": "псэ",
     "etymologyType": "native",
-    "meaning": "konuşma arkadaşı, muhatap",
+    "meaning": "Зэдэпсэлъэну гъусэ; уэршэрэгъу.",
     "rootId": "R-PSE",
     "dialect": "COMMON",
     "concept": "INTERLOCUTOR",
@@ -515752,7 +515767,15 @@
     "tr": "konuşma arkadaşı, muhatap",
     "en": "collocutor, the person you are talking to",
     "ru": "собеседник",
-    "ar": "زميل الحديث، السمير، الجليس/المُناظِر/ التحدث، التكلم"
+    "ar": "زميل الحديث، السمير، الجليس/المُناظِر/ التحدث، التكلم",
+    "literalMeaning": "Зэдэпсэлъэну гъусэ; уэршэрэгъу.",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Зэдэпсэлъэну гъусэ; уэршэрэгъу.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-01971",
@@ -515819,7 +515842,7 @@
   {
     "id": "L-VERIFIED-01972",
     "form": "къыбгъэдэжын",
-    "literalMeaning": "отбежать от кого-чего-л",
+    "literalMeaning": "Зыгуэрым жэкӀэ къыбгъэдэкӀын.",
     "corpusFrequency": 5,
     "dialectVariants": {
       "adyghe": "къыбгъэдэжын",
@@ -515847,7 +515870,7 @@
     "ipa": "/qʹǝbʁɐdɐ'ᶎǝn/",
     "root": "бгъэ",
     "etymologyType": "native",
-    "meaning": "Yandan koşmak",
+    "meaning": "Зыгуэрым жэкӀэ къыбгъэдэкӀын.",
     "rootId": "R-BGHA",
     "partOfSpeech": "verb",
     "dialect": "COMMON",
@@ -515868,12 +515891,19 @@
     "tr": "Yandan koşmak",
     "en": "run away from sb or sth (in the direction of the speaker, to this side)",
     "ru": "отбежать от кого-чего-л",
-    "ar": "ركض مبتعداً عن جانب شيء"
+    "ar": "ركض مبتعداً عن جانب شيء",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Зыгуэрым жэкӀэ къыбгъэдэкӀын.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-01973",
     "form": "тутынылъэ",
-    "literalMeaning": "портсигар / Пэртэбакъ",
+    "literalMeaning": "Пэртэбакъ.",
     "partOfSpeech": "noun",
     "corpusFrequency": 5,
     "dialectVariants": {
@@ -515905,7 +515935,7 @@
       "ar": "علبة سجائر"
     },
     "etymologyType": "native",
-    "meaning": "tabaka, sigara veya tütün kutusu",
+    "meaning": "Пэртэбакъ.",
     "rootId": "R-TUTYNYLHE",
     "dialect": "COMMON",
     "concept": "CIGARETTECASE",
@@ -515925,7 +515955,14 @@
     "tr": "tabaka, sigara veya tütün kutusu",
     "en": "cigarette case; cigar case",
     "ru": "портсигар / Пэртэбакъ",
-    "ar": "علبة سجائر"
+    "ar": "علبة سجائر",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Пэртэбакъ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-01974",
@@ -515982,7 +516019,7 @@
   {
     "id": "L-VERIFIED-01975",
     "form": "къелъэфэхын",
-    "literalMeaning": "стащить кого-что-л",
+    "literalMeaning": "Зыгуэрым и щӀыӀум, и щыгум тес, телъ, тет гуэр лъэфурэ къехьэхын, къелъэфэхъуэхын.",
     "corpusFrequency": 5,
     "dialectVariants": {
       "adyghe": "къелъэфэхын",
@@ -516012,7 +516049,7 @@
       "ar": "سحب وجرّ من فوق إلى الأسفل"
     },
     "etymologyType": "loanword",
-    "meaning": "aşağı doğru sürüklemek",
+    "meaning": "Зыгуэрым и щӀыӀум, и щыгум тес, телъ, тет гуэр лъэфурэ къехьэхын, къелъэфэхъуэхын.",
     "rootId": "R-LHEF",
     "partOfSpeech": "verb",
     "dialect": "COMMON",
@@ -516033,12 +516070,19 @@
     "tr": "aşağı doğru sürüklemek",
     "en": "pull or drag sb or sth down off sb or sth",
     "ru": "стащить кого-что-л",
-    "ar": "سحب وجرّ من فوق إلى الأسفل"
+    "ar": "سحب وجرّ من فوق إلى الأسفل",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Зыгуэрым и щӀыӀум, и щыгум тес, телъ, тет гуэр лъэфурэ къехьэхын, къелъэфэхъуэхын.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-01976",
     "form": "хьэдащхьэ",
-    "literalMeaning": "хьэдэ. ◊ Бот и хьэдащ",
+    "literalMeaning": "Кхъащхьэ.",
     "partOfSpeech": "noun",
     "corpusFrequency": 5,
     "dialectVariants": {
@@ -516075,7 +516119,7 @@
     "rootForm": "хьэ",
     "root": "щхьэ",
     "etymologyType": "native",
-    "meaning": "mezar, kabir",
+    "meaning": "Кхъащхьэ.",
     "rootId": "R-SHCHH",
     "dialect": "COMMON",
     "concept": "GRAVE",
@@ -516095,7 +516139,14 @@
     "tr": "mezar, kabir",
     "en": "grave (burial)",
     "ru": "могила, кладбище",
-    "ar": "قبر، ضريح"
+    "ar": "قبر، ضريح",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Кхъащхьэ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-01977",
@@ -516120,7 +516171,7 @@
     "examples": [
       "Чэмисар и Ӏуэхухэр  докӀуей: ящӀ бухгалтер, итӀанэ «ЩӀалэгъуалэр зэмыгупсысып- хъэ емыгупсысынымкӀэ министерствэщӀэ» къызэӀуахам ми- нистр къуэдзэ зыхыбл иӀэти, абы ящыщ зы ящӀ, ар ищӀыкӀэу  ди бгырыс республикэм къыщыунэхуат гукӀи, псэкӀи, лыкӀи,  къупщхьэкӀи партым хуэпэж коммунист «унагъуэщӀэ»."
     ],
-    "meaning": "cumhuri̇yet",
+    "meaning": "Къэралым и орган нэхъыщхьэхэр пӀалъэ пыухыкӀакӀэ цӀыхубэм я лӀыкӀуэхэр зыхэт ӀуэхущӀапӀэхэм (парламентхэм) щыхах къэрал гъэпсыкӀэ, апхуэдэ гъэпсыкӀэ зиӀэ къэрал.",
     "wordFamilyId": "WF-RYESPUBLIK",
     "rootId": "R-RYESPUBLIK",
     "rootIds": [
@@ -516150,7 +516201,15 @@
     "ru": "республика (форма государственного правления)",
     "ar": "جمهورية",
     "integrationPeriod": "post_diaspora_regional",
-    "donorLanguage": "ru"
+    "donorLanguage": "ru",
+    "literalMeaning": "Къэралым и орган нэхъыщхьэхэр пӀалъэ пыухыкӀакӀэ цӀыхубэм я лӀыкӀуэхэр зыхэт ӀуэхущӀапӀэхэм (парламентхэм) щыхах къэрал гъэпсыкӀэ, апхуэдэ гъэпсыкӀэ зиӀэ къэрал.",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Къэралым и орган нэхъыщхьэхэр пӀалъэ пыухыкӀакӀэ цӀыхубэм я лӀыкӀуэхэр зыхэт ӀуэхущӀапӀэхэм (парламентхэм) щыхах къэрал гъэпсыкӀэ, апхуэдэ гъэпсыкӀэ зиӀэ къэрал.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-01978",
@@ -516213,7 +516272,7 @@
   {
     "id": "L-VERIFIED-01979",
     "form": "зыхэхун",
-    "literalMeaning": "изгнать кого-л",
+    "literalMeaning": "Зыгуэр гупым зыхэгъэкӀын, зыхэдзын.",
     "corpusFrequency": 5,
     "dialectVariants": {
       "adyghe": "зыхэфын",
@@ -516244,7 +516303,7 @@
     },
     "root": "ху",
     "etymologyType": "native",
-    "meaning": "çevresinden dışlamak, aradan kovmak",
+    "meaning": "Зыгуэр гупым зыхэгъэкӀын, зыхэдзын.",
     "rootId": "R-XHW",
     "partOfSpeech": "verb",
     "dialect": "COMMON",
@@ -516267,7 +516326,14 @@
     "ru": "изгнать кого-л",
     "ar": "طرد وأبعد من محيطه",
     "ady": "зыхэфын",
-    "rootForm": "ху"
+    "rootForm": "ху",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Зыгуэр гупым зыхэгъэкӀын, зыхэдзын.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-01980",
@@ -516321,7 +516387,7 @@
   {
     "id": "L-VERIFIED-01981",
     "form": "къегъэувэхын",
-    "literalMeaning": "каузатив к къеувэхын / Къеувэхын псалъэм и каузатив",
+    "literalMeaning": "Къеувэхын псалъэм и каузатив.",
     "corpusFrequency": 5,
     "dialectVariants": {
       "adyghe": "къегъэувэхын",
@@ -516349,7 +516415,7 @@
     },
     "root": "хы",
     "etymologyType": "native",
-    "meaning": "indirmek, aşağıya indirmek, alçaltmak",
+    "meaning": "Къеувэхын псалъэм и каузатив.",
     "rootId": "R-KHY",
     "partOfSpeech": "verb",
     "dialect": "COMMON",
@@ -516374,12 +516440,19 @@
     "tr": "indirmek, aşağıya indirmek, alçaltmak",
     "en": "lower, bring down, put lower",
     "ru": "спускать, опускать что-л., поставить ниже",
-    "ar": "أنزل، هبط به"
+    "ar": "أنزل، هبط به",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Къеувэхын псалъэм и каузатив.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-01982",
     "form": "хуэшынэн",
-    "literalMeaning": "поддаться страху, внушаемому кем-л",
+    "literalMeaning": "Зыгуэрым жиӀэм, ищӀэм къыхэкӀкӀэ шынэн.",
     "corpusFrequency": 5,
     "dialectVariants": {
       "adyghe": "шъошынэн",
@@ -516408,7 +516481,7 @@
     },
     "root": "нэ",
     "etymologyType": "native",
-    "meaning": "birinin verdiği korkuya kapılmak, gözü korkmak",
+    "meaning": "Зыгуэрым жиӀэм, ищӀэм къыхэкӀкӀэ шынэн.",
     "dialect": "KBD",
     "dialectNote": "Kbd kaynakli",
     "frequency": 5,
@@ -516431,7 +516504,14 @@
     "tr": "birinin verdiği korkuya kapılmak, gözü korkmak",
     "en": "succumb to the fear instilled by someone",
     "ru": "поддаться страху, внушаемому кем-л.",
-    "ar": "استسلم للخوف والرهبة"
+    "ar": "استسلم للخوف والرهبة",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Зыгуэрым жиӀэм, ищӀэм къыхэкӀкӀэ шынэн.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-01984",
@@ -516466,7 +516546,7 @@
     },
     "root": "анэш",
     "etymologyType": "native",
-    "meaning": "köyevı",
+    "meaning": "Унэжь цӀыкӀу.",
     "rootId": "R-ANA",
     "dialect": "COMMON",
     "concept": "GRANDMOTHER",
@@ -516491,12 +516571,20 @@
     "tr": "köyevı",
     "en": "a small house, cabin or lodge",
     "ru": "домик",
-    "ar": "بيت صغير، كوخ"
+    "ar": "بيت صغير، كوخ",
+    "literalMeaning": "Унэжь цӀыкӀу.",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Унэжь цӀыкӀу.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-01985",
     "form": "хуэныкъуэкъуэн",
-    "literalMeaning": "вести спор, тяжбу от чьего-л",
+    "literalMeaning": "Зыгуэрым и Ӏуэху дэбгъэкӀыну ныкъуэкъуэн.",
     "corpusFrequency": 5,
     "dialectVariants": {
       "adyghe": "хоныкъокъон",
@@ -516525,7 +516613,7 @@
     },
     "root": "къуэ",
     "etymologyType": "native",
-    "meaning": "birinin adına dava yürütmek, çıkarını savunup tartışmak",
+    "meaning": "Зыгуэрым и Ӏуэху дэбгъэкӀыну ныкъуэкъуэн.",
     "rootId": "R-NYQHU",
     "partOfSpeech": "verb",
     "dialect": "KBD",
@@ -516546,12 +516634,19 @@
     "tr": "birinin adına dava yürütmek, çıkarını savunup tartışmak",
     "en": "conduct a dispute or lawsuit on sb's behalf or in sb's interests; defend sb's interests",
     "ru": "вести спор, тяжбу от чьего-л. имени",
-    "ar": "رافع وخاصم نيابة عن شخص"
+    "ar": "رافع وخاصم نيابة عن شخص",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Зыгуэрым и Ӏуэху дэбгъэкӀыну ныкъуэкъуэн.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-01986",
     "form": "арелъ",
-    "literalMeaning": "просторечие вишь, вишь как, смотри как ( употребляется для выраж",
+    "literalMeaning": "Гумызагъагъэ, гъэщӀэгъуэныгъэ къэзыгъэлъагъуэ псалъэ кӀэрыдзэн; абы еплъыт, ар плъагъурэ.",
     "partOfSpeech": "part",
     "corpusFrequency": 5,
     "dialectVariants": {
@@ -516572,7 +516667,7 @@
       "*Арелъ, абы къигупсысар! Арелъ ар! Арелъ абы и инагъыр!"
     ],
     "etymologyType": "native",
-    "meaning": "bak hele, şuna bak (şaşkınlık veya ayıplama)",
+    "meaning": "Гумызагъагъэ, гъэщӀэгъуэныгъэ къэзыгъэлъагъуэ псалъэ кӀэрыдзэн; абы еплъыт, ар плъагъурэ.",
     "wordFamilyId": "WF-ARYELH",
     "rootId": "R-ARYELH",
     "rootIds": [
@@ -516598,12 +516693,19 @@
     "tr": "bak hele, şuna bak (şaşkınlık veya ayıplama)",
     "en": "just look at that, look here (surprise or disapproval)",
     "ru": "вишь как, смотри-ка (удивление с укором)",
-    "ar": "انظر كيف!، عجباً! (للتعجب مع الاستهجان)"
+    "ar": "انظر كيف!، عجباً! (للتعجب مع الاستهجان)",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Гумызагъагъэ, гъэщӀэгъуэныгъэ къэзыгъэлъагъуэ псалъэ кӀэрыдзэн; абы еплъыт, ар плъагъурэ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-01987",
     "form": "тепсэн",
-    "literalMeaning": "освещать кого-что-л",
+    "literalMeaning": "Дыгъэм и бзийхэр е нэгъуэщӀ нэху гуэрхэр зыщӀыпӀэ тридзэн, техуэн.",
     "corpusFrequency": 5,
     "dialectVariants": {
       "adyghe": "тепсэн",
@@ -516635,7 +516737,7 @@
     ],
     "root": "псалъэ",
     "etymologyType": "native",
-    "meaning": "üzerine ışık saçmak, aydınlatmak; üzerine düşmek (güneş ışını)",
+    "meaning": "Дыгъэм и бзийхэр е нэгъуэщӀ нэху гуэрхэр зыщӀыпӀэ тридзэн, техуэн.",
     "rootId": "R-PSA",
     "partOfSpeech": "verb",
     "dialect": "COMMON",
@@ -516656,7 +516758,14 @@
     "tr": "üzerine ışık saçmak, aydınlatmak; üzerine düşmek (güneş ışını)",
     "en": "shine, light, illuminate; fall on sb or sb (for example, the suns rays)",
     "ru": "освещать кого-что-л",
-    "ar": "يشع على، يلقي بنوره على/ يعطس في وجه"
+    "ar": "يشع على، يلقي بنوره على/ يعطس في وجه",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Дыгъэм и бзийхэр е нэгъуэщӀ нэху гуэрхэр зыщӀыпӀэ тридзэн, техуэн.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-01988",
@@ -516694,7 +516803,7 @@
     },
     "root": "фо",
     "etymologyType": "loanword",
-    "meaning": "şekerkamişi",
+    "meaning": "ФокӀэ зэхэщӀа псы.",
     "rootId": "R-FO",
     "dialect": "COMMON",
     "concept": "WATER",
@@ -516716,12 +516825,20 @@
     "tr": "şekerkamişi",
     "en": "water sweetened with honey",
     "ru": "вода, подслащённая мёдом",
-    "ar": "ماء محلى بالعسل، شراب العسل"
+    "ar": "ماء محلى بالعسل، شراب العسل",
+    "literalMeaning": "ФокӀэ зэхэщӀа псы.",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "ФокӀэ зэхэщӀа псы.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-01989",
     "form": "гъэбэлэрыгъын",
-    "literalMeaning": "каузатив к бэлэрыгъын / Бэлэрыгъын псалъэм и каузатив",
+    "literalMeaning": "Бэлэрыгъын псалъэм и каузатив.",
     "corpusFrequency": 5,
     "dialectVariants": {
       "adyghe": "гъэбэлэрыгъын",
@@ -516749,7 +516866,7 @@
       "rule": "compound"
     },
     "etymologyType": "native",
-    "meaning": "ihmal ettirmek",
+    "meaning": "Бэлэрыгъын псалъэм и каузатив.",
     "rootId": "R-BELERYGH",
     "partOfSpeech": "verb",
     "root": "бэлэрыгъ",
@@ -516772,12 +516889,19 @@
     "tr": "ihmal ettirmek",
     "en": "to distract (someone from something), to draw away (someone's) attention (from something); to get round (someone), to distract (someone) purposely by talking",
     "ru": "каузатив к бэлэрыгъын / Бэлэрыгъын псалъэм и каузатив",
-    "ar": "ألهى، شتّت الانتباه، أشغل عن"
+    "ar": "ألهى، شتّت الانتباه، أشغل عن",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Бэлэрыгъын псалъэм и каузатив.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-01990",
     "form": "пхидзын",
-    "literalMeaning": "проходить, проникать, просвечивать",
+    "literalMeaning": "КӀуэцӀрыкӀын, пхыпсын.",
     "corpusFrequency": 5,
     "dialectVariants": {
       "adyghe": "пхидзын",
@@ -516796,7 +516920,7 @@
       "*Пшагъуэм дыгъэ нурыр пхедз."
     ],
     "etymologyType": "native",
-    "meaning": "içinden geçmek, sızmak; ışığı süzülüp vurmak",
+    "meaning": "КӀуэцӀрыкӀын, пхыпсын.",
     "wordFamilyId": "WF-DZ",
     "rootId": "R-DZ",
     "partOfSpeech": "verb",
@@ -516823,12 +516947,19 @@
     "tr": "içinden geçmek, sızmak; ışığı süzülüp vurmak",
     "en": "pass, penetrate, or shine through (light/rays)",
     "ru": "проходить, проникать, просвечивать",
-    "ar": "نفذ، تخلّل، أضاء عبر (الضوء)"
+    "ar": "نفذ، تخلّل، أضاء عبر (الضوء)",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "КӀуэцӀрыкӀын, пхыпсын.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-01991",
     "form": "теплъэгъуей",
-    "literalMeaning": "неприглядный, неприятный, невзрачный / Теплъэншэ, фэншэ, гурыхьу щымыт",
+    "literalMeaning": "Теплъэншэ, фэншэ, гурыхьу щымыт.",
     "partOfSpeech": "adj",
     "corpusFrequency": 5,
     "dialectVariants": {
@@ -516862,7 +516993,7 @@
     },
     "root": "пэпл",
     "etymologyType": "native",
-    "meaning": "göze batıcı, alımsız, nahoş görünüşlü",
+    "meaning": "Теплъэншэ, фэншэ, гурыхьу щымыт.",
     "rootId": "R-PLH",
     "dialect": "COMMON",
     "concept": "UNSIGHTLY",
@@ -516885,12 +517016,19 @@
     "tr": "göze batıcı, alımsız, nahoş görünüşlü",
     "en": "homely, unsightly, plain, unpleasant to look at",
     "ru": "неприглядный, неприятный, невзрачный",
-    "ar": "دميم، باهت، غير جذاب"
+    "ar": "دميم، باهت، غير جذاب",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Теплъэншэ, фэншэ, гурыхьу щымыт.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-01992",
     "form": "къуажэхь",
-    "literalMeaning": "BİLMECE",
+    "literalMeaning": "Зи мыхьэнэр къэщӀэн хуейуэ щыджэгукӀэ, зым адрейм ирит псалъэ гупыр е а езы джэгукӀэр.",
     "partOfSpeech": "noun",
     "corpusFrequency": 5,
     "dialectVariants": {
@@ -516925,7 +517063,7 @@
     "senseNumber": 2,
     "homonymGroupId": "HG-къуажэхь",
     "homonymIndex": 2,
-    "meaning": "bilmece",
+    "meaning": "Зи мыхьэнэр къэщӀэн хуейуэ щыджэгукӀэ, зым адрейм ирит псалъэ гупыр е а езы джэгукӀэр.",
     "rootId": "R-QHUAZH",
     "dialect": "COMMON",
     "concept": "VILLAGE",
@@ -516946,7 +517084,14 @@
     "en": "riddle; to ask each other riddles; a hard-to-guess riddle",
     "ru": "къуажэхь: загадка; Къуажэхь зэдэджэгун: задавать друг другу загадки; Къуажэхь къэщӀэгъуей: загадка, которую трудно разгадать",
     "ar": "أحجية",
-    "ady": "къоджахь"
+    "ady": "къоджахь",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Зи мыхьэнэр къэщӀэн хуейуэ щыджэгукӀэ, зым адрейм ирит псалъэ гупыр е а езы джэгукӀэр.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-01993",
