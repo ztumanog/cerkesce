@@ -627,6 +627,20 @@ kil!), кӀэмыргуей `JOY→ETHNONYM` (темиргоевец — Temirgo
 епцӀыжын `BETRAY`. Bulanık: гъэпцӀэн (homonim I/II/III), къэгъэкӀыжын.
 **Denetim ilerlemesi:** ~540/2.875 (tur 1–10; 160 düzeltme).
 
+**KARAR-16 Concept Batch 32 (2026-12-08, UYGULANDI — denetim turu 11,
+kayıt 541–595, Amaltus KR-40k on-teyitli):** **12 düzeltme** + **8 yeni
+kavram** (LOG, TAVERN, STROLL, GO_OUT, ABUNDANTLY, SCARLET, EYE_CORNER,
+CONTRADICTION). `validate:data` PASS. Düzeltmeler: куцӀ `BODY_PART→BRAIN`
+(мозг — beyin!), ентӀыр `BODY_PART→LOG` (бревно — kütük), накӀэ
+`MORNING→EYE_CORNER` (göz köşesi!), темыкӀын `KALMYK→INSIST` (ısrar),
+ефапӀэ `DRUNKARD→TAVERN` (питейное заведение — meyhane), ункӀыфӀын
+`GO→GO_OUT` (sönmek), укӀытэх `FEELING→SHY` (utangaç), цӀыплъ
+`MAN→SCARLET` (алый — al), хуэдищкӀэ `THREE→THREEFOLD` (üç kat), хуэщӀауэ
+`JUSTICE→ABUNDANTLY`, зэпэщӀэуэ `BODY_PART→CONTRADICTION` (çelişki),
+къэкӀухьакӀуэ `AMUSEMENT→STROLL` (gezi). Amaltus teyidiyle düşen:
+кӀантӀэ `SLIM_FIGURE`. **Denetim ilerlemesi:** ~595/2.875 (tur 1–12; 172
+düzeltme).
+
 **Batch 36 düzeltmesi — тэрэз homonim ayrımı (2026-12-06, kullanıcı kaynak
 teyitli — native speaker; дыгэ-урыс + Адыгэбзэ псалъалъэ):** тэрэз **I** =
 см. тэмэм (doğru/tam) → L-TEREZ concept `CORRECT` **doğru çıktı**, Batch 36'da
