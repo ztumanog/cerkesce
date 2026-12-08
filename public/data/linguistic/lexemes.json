@@ -26679,16 +26679,16 @@
     },
     "isLemma": true,
     "translations": {
-      "tr": "dayi",
-      "en": "from mother",
-      "ru": "дядя; анэ дэлъху; еплъ >",
+      "tr": "dayı (anne tarafından erkek kardeş)",
+      "en": "maternal uncle (mother's brother)",
+      "ru": "дядя (по матери)",
       "ar": "خال (أخ الأم)"
     },
     "ipa": "/aːnɐ dɐɬxʷ/",
     "ipaSource": "form-derived",
     "root": "анэш",
     "etymologyType": "native",
-    "meaning": "dayi",
+    "meaning": "dayı (anne tarafından erkek kardeş)",
     "rootId": "R-ANA",
     "dialect": "COMMON",
     "dialectVariants": {
@@ -26708,9 +26708,9 @@
     ],
     "senses": [
       {
-        "tr": "dayi",
-        "en": "from mother",
-        "ru": "дядя; анэ дэлъху; еплъ >",
+        "tr": "dayı (anne tarafından erkek kardeş)",
+        "en": "maternal uncle (mother's brother)",
+        "ru": "дядя (по матери)",
         "ar": "خال (أخ الأم)",
         "translations": {
           "ar": "خال (أخ الأم)"
@@ -26720,9 +26720,9 @@
     "posConflict": "multi-word-form+pos2-phrase",
     "posConflictRule": "multi-word-form+pos2-phrase",
     "posConflictConfidence": "high",
-    "tr": "dayi",
-    "en": "from mother",
-    "ru": "дядя; анэ дэлъху; еплъ >",
+    "tr": "dayı (anne tarafından erkek kardeş)",
+    "en": "maternal uncle (mother's brother)",
+    "ru": "дядя (по матери)",
     "ar": "خال (أخ الأم)"
   },
   {
@@ -49133,8 +49133,8 @@
     "translations": {
       "tr": "kızarmış et",
       "ar": "لحم مشوي",
-      "en": "from father",
-      "ru": "лыгъэжъагъ; еплъ >; лы гъэжьа"
+      "en": "roasted meat, fried meat",
+      "ru": "жареное мясо"
     },
     "root": "лъыкъ",
     "etymologyType": "native",
@@ -49149,8 +49149,8 @@
       "adyghe": "лыгъэжъагъ",
       "kabardian": "лыгъэжьа"
     },
-    "concept": "FAMILY",
-    "conceptId": "FAMILY",
+    "concept": "MEAT",
+    "conceptId": "MEAT",
     "examples": [
       "— Зыгуэр уедзэкъэнтэкъэ, лыгъэжьа щыӀэщ? — къытрегъэувэ тебэр Аслъэн.— Бэлыхь хъуауэ схужыӀэнкъым, сэращ зыпщэфӀар, ауэ пшхы хъунущ."
     ],
@@ -49158,8 +49158,8 @@
     "senses": [
       {
         "tr": "kızarmış et",
-        "en": "from father",
-        "ru": "лыгъэжъагъ; еплъ >; лы гъэжьа",
+        "en": "roasted meat, fried meat",
+        "ru": "жареное мясо",
         "ar": "لحم مشوي",
         "translations": {
           "ar": "لحم مشوي"
@@ -49167,8 +49167,8 @@
       }
     ],
     "tr": "kızarmış et",
-    "en": "from father",
-    "ru": "лыгъэжъагъ; еплъ >; лы гъэжьа",
+    "en": "roasted meat, fried meat",
+    "ru": "жареное мясо",
     "ar": "لحم مشوي",
     "ady": "лыгъэжъагъ"
   },
@@ -70462,7 +70462,7 @@
       "adyghe": "фай",
       "kabardian": "хуей"
     },
-    "notes": "Corpus v1.0 (freq: 394, lang: kbd, source: 1.Ady-Ady_AP) | Kaynak: sukunov-1998 | conceptId=CRADLE semantik cokme nedeniyle temizlendi (228 kayit, 0 dogru).",
+    "notes": "Corpus v1.0 (freq: 394, lang: kbd, source: 1.Ady-Ady_AP) | Kaynak: sukunov-1998 | conceptId=CRADLE semantik cokme nedeniyle temizlendi (228 kayit, 0 dogru). | Kök düzeltmesi: hatalı R-SHY (шы) -> R-XUYEY / WF-XUYEY.",
     "ipa": "/xʷe:j/",
     "examples": [
       "Дыгъужь зи ныбжьэгъум къугъыкIэ ищIэн хуейщ",
@@ -70471,10 +70471,9 @@
     "literalMeaningAdy": "поляна / Мэзыкум жыг зэрымыту иӀ",
     "isLemma": true,
     "rootIds": [
-      "R-SHY",
       "R-XUYEY"
     ],
-    "wordFamilyId": "WF-SHY",
+    "wordFamilyId": "WF-XUYEY",
     "derivation": {
       "rootIds": [
         "R-SHY"
@@ -70491,10 +70490,10 @@
     "dictionaryEvidence": [
       "sukunov-1998"
     ],
-    "root": "шы",
+    "root": "хуей",
     "etymologyType": "native",
     "meaning": "gerekli, lazım, istekli",
-    "rootId": "R-SHY",
+    "rootId": "R-XUYEY",
     "dialect": "COMMON",
     "legacyIds": [
       "L-CORPUS-00081"
@@ -70520,7 +70519,8 @@
     "en": "necessary, needed, required",
     "ru": "нужный, необходимый",
     "ar": "يجب",
-    "ady": "фай"
+    "ady": "фай",
+    "rootForm": "хуей"
   },
   {
     "id": "L-SHYR",
@@ -71095,24 +71095,24 @@
     "id": "L-ZYGORE",
     "form": "зыгорэ",
     "literalMeaning": "что-то, кто-то Зыгорэ къэхъугъ",
-    "partOfSpeech": "noun",
+    "partOfSpeech": "pron",
     "corpusFrequency": 369,
     "dialectVariants": {
       "adyghe": "зыгорэ",
       "kabardian": "зыгорэ"
     },
-    "notes": "Corpus v1.0 (freq: 369, lang: ady, source: 0.Ady-Ady_AIG)",
+    "notes": "Bozuk 'Buzdolabı, buzluk' çevirisi ve R-PSA (псалъэ) hatası temizlendi; belgisiz zamir (зыгорэ).",
     "isLemma": true,
     "translations": {
-      "ru": "что-то, кто-то Зыгорэ къэхъугъ",
-      "tr": "Buzdolabı, buzluk",
+      "ru": "что-то, кто-то (адыг.)",
+      "tr": "bir şey, biri, bir kimse (Batı)",
       "ar": "أحد ما، شيء ما",
-      "en": "anyone; kimse; biri; husus"
+      "en": "something, someone, anyone"
     },
     "rootIds": [
-      "R-PSA"
+      "R-ZYGORE"
     ],
-    "wordFamilyId": "WF-PSA",
+    "wordFamilyId": "WF-ZYGORE",
     "derivation": {
       "rootIds": [
         "R-PSA"
@@ -71121,36 +71121,42 @@
       "rule": "compound"
     },
     "ipa": "/zǝ'gʷɐr/",
-    "root": "псалъэ",
+    "root": "зыгорэ",
     "etymologyType": "native",
-    "meaning": "Buzdolabı, buzluk",
-    "rootId": "R-PSA",
+    "meaning": "bir şey, biri, bir kimse (Batı)",
+    "rootId": "R-ZYGORE",
     "dialect": "ADY",
     "legacyIds": [
       "L-CORPUS-00092"
     ],
-    "concept": "SOMETHING",
-    "conceptId": "SOMETHING",
+    "concept": "PRONOUN",
+    "conceptId": "PRONOUN",
     "examples": [
-      "Зыгорэ къэхъугъ",
-      "Зыгорэм къысиӀуагъ"
+      "Зыгорэ къэхъугъ.",
+      "Зыгорэ пчъэм къытеуагъ."
     ],
-    "pos": "noun",
+    "pos": "pron",
     "senses": [
       {
-        "tr": "Buzdolabı, buzluk",
-        "en": "anyone; kimse; biri; husus",
-        "ru": "что-то, кто-то Зыгорэ къэхъугъ",
+        "tr": "bir şey, biri, bir kimse (Batı)",
+        "en": "something, someone, anyone",
+        "ru": "что-то, кто-то (адыг.)",
         "ar": "أحد ما، شيء ما",
         "translations": {
           "ar": "أحد ما، شيء ما"
         }
       }
     ],
-    "tr": "Buzdolabı, buzluk",
-    "en": "anyone; kimse; biri; husus",
-    "ru": "что-то, кто-то Зыгорэ къэхъугъ",
-    "ar": "أحد ما، شيء ما"
+    "tr": "bir şey, biri, bir kimse (Batı)",
+    "en": "something, someone, anyone",
+    "ru": "что-то, кто-то (адыг.)",
+    "ar": "أحد ما، شيء ما",
+    "sources": [
+      "Адыгабзэм изэхэф гущыӀалъ (1960/2006)",
+      "Тхьаркъуахъо (1991)",
+      "cerkessozluk.com"
+    ],
+    "rootForm": "зыгорэ"
   },
   {
     "id": "L-MIS",
@@ -87534,12 +87540,12 @@
       "adyghe": "зыхэт",
       "kabardian": "зыхэт"
     },
-    "notes": "Corpus v1.0 (freq: 116, lang: kbd, source: 8.Ady-Tur_Huvaj)",
+    "notes": "Bozuk 'PIKAP' / EN='ortam' / 'ЗЫХЭТ еплъ >' alanları Huvaj ve cerkessozluk.com üzerinden düzeltildi.",
     "isLemma": true,
     "translations": {
-      "ru": "ЗЫХЭТ еплъ >",
-      "tr": "PIKAP",
-      "en": "ortam",
+      "ru": "среда, обстановка, окружение",
+      "tr": "ortam, çevre (içinde bulunulan)",
+      "en": "environment, setting, milieu",
       "ar": "الموجود في، المندمج في"
     },
     "rootIds": [
@@ -87560,14 +87566,14 @@
     "examples_arsiv": [
       "«Дунейр театрщ» жыхуиIэ тхылъым ит комедие цIыкIу щы- зэхуэхьэсахэр (ахэр 28 мэхъу) зыхэт гупитху псоми я «ефакIуэ  зырыз дащыхуозэ персонажхэу: Хьэжбэтыр (ГушыIэр \n\n120 гушыIэщ) – «аркъэбжьэ хуэпшийурэ, хъуэхъуакIуэ дэнэ къэна, укIыпIэм ипшэфын иджырей щIалэжьщ»; Чэфыжьокъуэ  ХьэпIытI (ГушыIэ махуэ апщий) – «Ефэм ефэурэ, зи псо- ри изыфыжа, ныбжь  зэхэгъэкIыгъуей зиIэ лIы хьэхэбасэщ»;  Мухьэжид (ДыкIуэм-дылъэурэ…) – «Чэф сыхъури, аркъэм  сыхэкIыжащ!» − жиIэу къэна лIым ещхь гуэрщ»; ХьэпIытI  (Дунейр театрщ) – ди хэкуэгъу ефакIуэхэр зэрыуахътыншэр  хьэкъ пщызыщI лIы зэхэупIышкIуа лIыжьмыщIэщ»."
     ],
-    "meaning": "PIKAP",
+    "meaning": "ortam, çevre (içinde bulunulan)",
     "rootId": "R-SH1Y",
     "dialect": "ADY",
     "legacyIds": [
       "L-CORPUS-00356"
     ],
-    "concept": "INVOLVED",
-    "conceptId": "INVOLVED",
+    "concept": "ENVIRONMENT",
+    "conceptId": "ENVIRONMENT",
     "examples": [
       "А щӀэныгъэ унэтӀыныгъэр зыхэт естественнэ щӀэныгъэхэм уахэплъэмэ, химием а гупми увыпӀэшхуэ щеубыд.",
       "Ди республикэми шэщӀауэ щокӀуэкӀ курыт щӀэныгъэрэ ӀэщӀагъэрэ щрагъэгъуэт еджапӀэхэм я ӀэщӀагъэлӀхэр зыхэт а зэпеуэр.",
@@ -87576,19 +87582,24 @@
     "pos": "noun",
     "senses": [
       {
-        "tr": "PIKAP",
-        "en": "ortam",
-        "ru": "ЗЫХЭТ еплъ >",
+        "tr": "ortam, çevre (içinde bulunulan)",
+        "en": "environment, setting, milieu",
+        "ru": "среда, обстановка, окружение",
         "ar": "الموجود في، المندمج في",
         "translations": {
           "ar": "الموجود في، المندمج في"
         }
       }
     ],
-    "tr": "PIKAP",
-    "en": "ortam",
-    "ru": "ЗЫХЭТ еплъ >",
-    "ar": "الموجود في، المندمج في"
+    "tr": "ortam, çevre (içinde bulunulan)",
+    "en": "environment, setting, milieu",
+    "ru": "среда, обстановка, окружение",
+    "ar": "الموجود في، المندمج في",
+    "sources": [
+      "Fahri Huvaj (Circassian to Turkish 2007)",
+      "adigebze.org",
+      "Murat Topçu (cerkessozluk.com)"
+    ]
   },
   {
     "id": "L-GUERXER",
@@ -88008,9 +88019,9 @@
     },
     "notes": "Corpus v1.0 (freq: 115, lang: ady, source: 3.Ady-En)",
     "rootIds": [
-      "R-CHA"
+      "R-ZHESHCH"
     ],
-    "wordFamilyId": "WF-CHA",
+    "wordFamilyId": "WF-ZHESHCH",
     "derivation": {
       "rule": "root",
       "components": [
@@ -88026,16 +88037,16 @@
       "ru": "ночью",
       "ar": "ليلاً، في الليل"
     },
-    "root": "чэрэ",
+    "root": "жэщ",
     "etymologyType": "native",
     "meaning": "geceleyin, gece vaktinde (Batı)",
-    "rootId": "R-CHA",
+    "rootId": "R-ZHESHCH",
     "dialect": "ADY",
     "legacyIds": [
       "L-CORPUS-00363"
     ],
-    "concept": "CHERRY",
-    "conceptId": "CHERRY",
+    "concept": "NIGHT",
+    "conceptId": "NIGHT",
     "pos": "noun",
     "examples": [
       "Суанд зэрашэрэ гъогум сакъыпэтӀысхьи, чэщым къызэсым, сику къизгъэтӀысхьажьыгъ, хьапщыпэу кӀыгъугъэхэри къислъхьажьыгъэх.",
@@ -88056,7 +88067,8 @@
     "tr": "geceleyin, gece vaktinde (Batı)",
     "en": "at night",
     "ru": "ночью",
-    "ar": "ليلاً، في الليل"
+    "ar": "ليلاً، في الليل",
+    "rootForm": "жэщ"
   },
   {
     "id": "L-XUEKHUN",
@@ -93268,7 +93280,7 @@
       "adyghe": "тэрэз",
       "kabardian": "тэрэз"
     },
-    "notes": "Corpus v1.0 (freq: 90, lang: ady, source: 0.Ady-Ady_AIG) | conceptId=CRADLE semantik cokme nedeniyle temizlendi (228 kayit, 0 dogru). | KARAR-17 düzeltme (2026-12-06): тэрэз I = см. тэмэм (CORRECT ✓); homonim II (pergel) tanımı L-TEREZ-2'ye taşındı",
+    "notes": "Corpus v1.0 (freq: 90, lang: ady, source: 0.Ady-Ady_AIG) | conceptId=CRADLE semantik cokme nedeniyle temizlendi (228 kayit, 0 dogru). | KARAR-17 düzeltme (2026-12-06): тэрэз I = см. тэмэм (CORRECT ✓); homonim II (pergel) tanımı L-TEREZ-2'ye taşındı | Kök düzeltmesi: hatalı R-SHY (шы) -> R-TEREZ / WF-TEREZ.",
     "ipa": "/tɐˈrɐz/",
     "examples": [
       "Гъуэгу тэрэзым утеуващ уэ, Марьян [жиӀащ Ахьмэд]."
@@ -93276,10 +93288,9 @@
     "literalMeaningAdy": "правильно Ащ ыӀуагъэр тэрэз <di",
     "isLemma": true,
     "rootIds": [
-      "R-SHY",
       "R-TEREZ"
     ],
-    "wordFamilyId": "WF-SHY",
+    "wordFamilyId": "WF-TEREZ",
     "derivation": {
       "rootIds": [
         "R-SHY"
@@ -93294,10 +93305,10 @@
       "ar": "صح، صحيح، حق، سليم/ ميزان"
     },
     "literalMeaningSource": "translations.tr (yuksek)",
-    "root": "шы",
+    "root": "тэрэз",
     "etymologyType": "native",
     "meaning": "doğru, düzgün, haklı, isabetli",
-    "rootId": "R-SHY",
+    "rootId": "R-TEREZ",
     "dialect": "COMMON",
     "legacyIds": [
       "L-CORPUS-00455"
@@ -93326,7 +93337,8 @@
     "tr": "doğru, düzgün, haklı, isabetli",
     "en": "correct, right, proper, true",
     "ru": "верный, правильный",
-    "ar": "صح، صحيح، حق، سليم/ ميزان"
+    "ar": "صح، صحيح، حق، سليم/ ميزان",
+    "rootForm": "тэрэз"
   },
   {
     "id": "L-DZHA",
@@ -93930,11 +93942,11 @@
       "adyghe": "чэщ",
       "kabardian": "чэщ"
     },
-    "notes": "Corpus v1.0 (freq: 88, lang: ady, source: 4.Ady-En_Adam)",
+    "notes": "Batı Adığece 'gece' maddesi (KBD'de жэщ = L-ZHESHCH). Hatalı KBD lehçesi, 'cherry/вишня' çevirisi ve R-CHA (kiraz) kökü R-ZHESHCH / WF-ZHESHCH olarak düzeltildi.",
     "rootIds": [
-      "R-CHA"
+      "R-ZHESHCH"
     ],
-    "wordFamilyId": "WF-CHA",
+    "wordFamilyId": "WF-ZHESHCH",
     "derivation": {
       "rule": "root",
       "components": [
@@ -93944,22 +93956,22 @@
     "isLemma": false,
     "ipa": "/tʂɐn/",
     "translations": {
-      "tr": "gececı",
-      "en": "cherry (fruit)",
-      "ru": "вишня (плод)",
-      "ar": "ليل"
+      "tr": "gece (Batı Adığece)",
+      "en": "night (West Circassian)",
+      "ru": "ночь (адыг.)",
+      "ar": "ليلٌ"
     },
     "literalMeaningSource": "translations.tr (yuksek)",
-    "root": "чэрэ",
+    "root": "жэщ",
     "etymologyType": "native",
-    "meaning": "gececı",
-    "rootId": "R-CHA",
-    "dialect": "KBD",
+    "meaning": "gece (Batı Adığece)",
+    "rootId": "R-ZHESHCH",
+    "dialect": "ADY",
     "legacyIds": [
       "L-CORPUS-00467"
     ],
-    "concept": "CHERRY",
-    "conceptId": "CHERRY",
+    "concept": "NIGHT",
+    "conceptId": "NIGHT",
     "pos": "noun",
     "examples": [
       "Чэщ бзыгъищи тегъакӀо.",
@@ -93968,19 +93980,24 @@
     ],
     "senses": [
       {
-        "tr": "gececı",
-        "en": "cherry (fruit)",
-        "ru": "вишня (плод)",
-        "ar": "ليل",
+        "tr": "gece (Batı Adığece)",
+        "en": "night (West Circassian)",
+        "ru": "ночь (адыг.)",
+        "ar": "ليلٌ",
         "translations": {
-          "ar": "ليل"
+          "ar": "ليلٌ"
         }
       }
     ],
-    "tr": "gececı",
-    "en": "cherry (fruit)",
-    "ru": "вишня (плод)",
-    "ar": "ليل"
+    "tr": "gece (Batı Adığece)",
+    "en": "night (West Circassian)",
+    "ru": "ночь (адыг.)",
+    "ar": "ليلٌ",
+    "sources": [
+      "cerkessozluk.com (чэщы)",
+      "Adam Shagash (2020)"
+    ],
+    "rootForm": "жэщ"
   },
   {
     "id": "L-AUAN",
@@ -97236,12 +97253,12 @@
     "isLemma": true,
     "translations": {
       "ru": "у: тридцать девятая буква кабардино-черкесского алфавита",
-      "en": "Circassian; alphabet",
+      "en": "thirty-ninth letter of the Kabardian-Circassian alphabet",
       "ar": "الحرف الثلاثون من الألفباء الشركسية",
-      "tr": "u-wu (u-wui"
+      "tr": "Kabardey-Çerkes alfabesinin 39. harfi"
     },
     "etymologyType": "noise",
-    "meaning": "Адыгэ алфавитым и щэщӀрэ ебгъуанэ хьэрф.",
+    "meaning": "Kabardey-Çerkes alfabesinin 39. harfi",
     "wordFamilyId": "WF-U",
     "rootId": "R-U",
     "rootIds": [
@@ -97262,8 +97279,8 @@
     "pos": "symbol",
     "senses": [
       {
-        "tr": "u-wu (u-wui",
-        "en": "Circassian; alphabet",
+        "tr": "Kabardey-Çerkes alfabesinin 39. harfi",
+        "en": "thirty-ninth letter of the Kabardian-Circassian alphabet",
         "ru": "у: тридцать девятая буква кабардино-черкесского алфавита",
         "ar": "الحرف الثلاثون من الألفباء الشركسية",
         "translations": {
@@ -97274,8 +97291,8 @@
     "posConflict": "fallback-noun",
     "posConflictRule": "fallback-noun",
     "posConflictConfidence": "high",
-    "tr": "u-wu (u-wui",
-    "en": "Circassian; alphabet",
+    "tr": "Kabardey-Çerkes alfabesinin 39. harfi",
+    "en": "thirty-ninth letter of the Kabardian-Circassian alphabet",
     "ru": "у: тридцать девятая буква кабардино-черкесского алфавита",
     "ar": "الحرف الثلاثون من الألفباء الشركسية",
     "explanations": [
@@ -100108,7 +100125,7 @@
     "translations": {
       "ru": "скот",
       "en": "(horned) cattle, livestock, riches, wealth, affluence, animal, beast, swine, brute, dolt, boor (person)",
-      "tr": "At humması",
+      "tr": "mal, davar, büyükbaş hayvan; servet",
       "ar": "ماشية، مواشي/ ثروة، مال"
     },
     "subConceptId": "LIVESTOCK",
@@ -100130,7 +100147,7 @@
     "audioUrl": "https://upload.wikimedia.org/wikipedia/commons/3/32/%D0%91844%D0%B1%D1%8B%D0%BB%D1%8B%D0%BC.ogg",
     "root": "мэкъ",
     "etymologyType": "native",
-    "meaning": "At humması",
+    "meaning": "mal, davar, büyükbaş hayvan; servet",
     "rootId": "R-MYL_2",
     "dialect": "COMMON",
     "legacyIds": [
@@ -100145,7 +100162,7 @@
     ],
     "senses": [
       {
-        "tr": "At humması",
+        "tr": "mal, davar, büyükbaş hayvan; servet",
         "en": "(horned) cattle, livestock, riches, wealth, affluence, animal, beast, swine, brute, dolt, boor (person)",
         "ru": "скот",
         "ar": "ماشية، مواشي/ ثروة، مال",
@@ -100160,7 +100177,7 @@
       "НЫКЪУЭДЕЛЭ"
     ],
     "citation": "Amaltus - synonyms",
-    "tr": "At humması",
+    "tr": "mal, davar, büyükbaş hayvan; servet",
     "en": "(horned) cattle, livestock, riches, wealth, affluence, animal, beast, swine, brute, dolt, boor (person)",
     "ru": "скот",
     "ar": "ماشية، مواشي/ ثروة، مال",
@@ -102017,10 +102034,10 @@
     "notes": "Corpus v1.0 (freq: 67, lang: ady, source: 0.Ady-Ady_AIG)",
     "isLemma": true,
     "translations": {
-      "ru": "товарищ, ровесник Л",
-      "tr": "işyarlik",
+      "ru": "товарищ, друг, ровесник",
+      "tr": "arkadaş, dost, yoldaş, ahbap",
       "ar": "صديق",
-      "en": "friend; dost; ahbap; harif"
+      "en": "friend, companion, comrade"
     },
     "rootIds": [
       "R-ZHY"
@@ -102037,7 +102054,7 @@
     "ipaSource": "root-derived",
     "root": "жьы",
     "etymologyType": "native",
-    "meaning": "işyarlik",
+    "meaning": "arkadaş, dost, yoldaş, ahbap",
     "rootId": "R-ZHY",
     "dialect": "ADY",
     "legacyIds": [
@@ -102052,18 +102069,18 @@
     "pos": "noun",
     "senses": [
       {
-        "tr": "işyarlik",
-        "en": "friend; dost; ahbap; harif",
-        "ru": "товарищ, ровесник Л",
+        "tr": "arkadaş, dost, yoldaş, ahbap",
+        "en": "friend, companion, comrade",
+        "ru": "товарищ, друг, ровесник",
         "ar": "صديق",
         "translations": {
           "ar": "صديق"
         }
       }
     ],
-    "tr": "işyarlik",
-    "en": "friend; dost; ahbap; harif",
-    "ru": "товарищ, ровесник Л",
+    "tr": "arkadaş, dost, yoldaş, ahbap",
+    "en": "friend, companion, comrade",
+    "ru": "товарищ, друг, ровесник",
     "ar": "صديق"
   },
   {
@@ -114086,13 +114103,13 @@
   {
     "id": "L-LHER",
     "form": "лъэр",
-    "partOfSpeech": "symbol",
+    "partOfSpeech": "adj",
     "corpusFrequency": 49,
     "dialectVariants": {
       "adyghe": "лъэр",
       "kabardian": "лъэр"
     },
-    "notes": "Corpus v1.0 (freq: 49, lang: kbd, source: 33.Ady-Rus-1960)",
+    "notes": "Fahri Huvaj teyitli (Ortak лъэр(эр): atlayan, atlamakta olan). Eski 1960 sözlüğü OCR kırılması (лъэрыгъыпс -> özengi kayışı) ve yanlış 'symbol' POS temizlendi.",
     "rootIds": [
       "R-LHE"
     ],
@@ -114106,10 +114123,10 @@
     "isLemma": false,
     "ipa": "/ɬɐ/",
     "translations": {
-      "tr": "atlayan; (özengi kayışı)",
+      "tr": "atlayan, atlamakta olan",
       "ar": "زلّاجة",
-      "en": "leaping; stirrup leather",
-      "ru": "ЫГЪЫП С (лъэрыгъьиӀсыр, лъэрӀЫгъыпсхэр) путлище. Шъоу лъэрыгъхэр зыпылъыр ары. Лъэры- гъыпсыр зэпычыгъ.; ЫГЪЫЧӀ (л ъэр Ы'Гъы ч I эр, лъэрыгъычӀэхэр) донце стремени. Лъэрыгъ чӀэгъыр. О силъэрыгъы- чӀэр гыгъэхьэжъум пэджэгу. (Д"
+      "en": "leaping, jumping",
+      "ru": "прыгающий, скачущий (адыг.)"
     },
     "root": "лъэ",
     "etymologyType": "native",
@@ -114117,7 +114134,7 @@
       "И щхьэр пкъуэлъу, и лъэр пкъуокI",
       "Хьилэр псалъэри лӀыгъэм и лъэр щӀиудащ."
     ],
-    "meaning": "atlayan; (özengi kayışı)",
+    "meaning": "atlayan, atlamakta olan",
     "rootId": "R-LHE",
     "dialect": "ADY",
     "legacyIds": [
@@ -114125,12 +114142,12 @@
     ],
     "concept": "SOLE",
     "conceptId": "SOLE",
-    "pos": "symbol",
+    "pos": "adj",
     "senses": [
       {
-        "tr": "atlayan; (özengi kayışı)",
-        "en": "leaping; stirrup leather",
-        "ru": "ЫГЪЫП С (лъэрыгъьиӀсыр, лъэрӀЫгъыпсхэр) путлище. Шъоу лъэрыгъхэр зыпылъыр ары. Лъэры- гъыпсыр зэпычыгъ.; ЫГЪЫЧӀ (л ъэр Ы'Гъы ч I эр, лъэрыгъычӀэхэр) донце стремени. Лъэрыгъ чӀэгъыр. О силъэрыгъы- чӀэр гыгъэхьэжъум пэджэгу. (Д",
+        "tr": "atlayan, atlamakta olan",
+        "en": "leaping, jumping",
+        "ru": "прыгающий, скачущий (адыг.)",
         "ar": "زلّاجة",
         "translations": {
           "ar": "زلّاجة"
@@ -114140,10 +114157,13 @@
     "posConflict": "fallback-noun",
     "posConflictRule": "fallback-noun",
     "posConflictConfidence": "high",
-    "tr": "atlayan; (özengi kayışı)",
-    "en": "leaping; stirrup leather",
-    "ru": "ЫГЪЫП С (лъэрыгъьиӀсыр, лъэрӀЫгъыпсхэр) путлище. Шъоу лъэрыгъхэр зыпылъыр ары. Лъэры- гъыпсыр зэпычыгъ.; ЫГЪЫЧӀ (л ъэр Ы'Гъы ч I эр, лъэрыгъычӀэхэр) донце стремени. Лъэрыгъ чӀэгъыр. О силъэрыгъы- чӀэр гыгъэхьэжъум пэджэгу. (Д",
-    "ar": "زلّاجة"
+    "tr": "atlayan, atlamakta olan",
+    "en": "leaping, jumping",
+    "ru": "прыгающий, скачущий (адыг.)",
+    "ar": "زلّاجة",
+    "sources": [
+      "Fahri Huvaj (Türkçe-Adıgece Sözlük)"
+    ]
   },
   {
     "id": "L-ZEV-2",
@@ -129967,14 +129987,14 @@
       "adyghe": "зей",
       "kabardian": "зей"
     },
-    "notes": "Corpus v1.0 (freq: 37, lang: kbd, source: 1.Ady-Ady_AP) | Kaynak: sukunov-1998",
+    "notes": "Zamir ('kimin / sahibi') kaydı; botanik 'kızılcık' anlamıyla karışan hatalı TR='Kızılcık' ve TREE kavramı düzeltildi.",
     "ipa": "/ze:j/",
     "isLemma": true,
     "translations": {
-      "ru": "чей, чья, чье, чьи / Зыбгъэдэлъ",
-      "en": "whose",
-      "tr": "Kızılcık",
-      "ar": "مالك"
+      "ru": "чей, чья, чье, чьи; владелец, хозяин",
+      "en": "whose; owner, possessor",
+      "tr": "sahip, iye, malik; kimin, kiminki",
+      "ar": "لِمَنْ؛ مالكٌ، صاحبٌ"
     },
     "rootIds": [
       "R-YEY",
@@ -129997,7 +130017,7 @@
       "*Шыр зей лӀыр гуфӀэрт."
     ],
     "etymologyType": "native",
-    "meaning": "Kızılcık",
+    "meaning": "sahip, iye, malik; kimin, kiminki",
     "rootId": "R-YEY",
     "root": "ей",
     "rootForm": "ей",
@@ -130005,24 +130025,30 @@
     "legacyIds": [
       "L-CORPUS-01075"
     ],
-    "concept": "TREE",
-    "conceptId": "TREE",
+    "concept": "PRONOUN",
+    "conceptId": "PRONOUN",
     "pos": "pron",
     "senses": [
       {
-        "tr": "Kızılcık",
-        "en": "whose",
-        "ru": "чей, чья, чье, чьи / Зыбгъэдэлъ",
-        "ar": "مالك",
+        "tr": "sahip, iye, malik; kimin, kiminki",
+        "en": "whose; owner, possessor",
+        "ru": "чей, чья, чье, чьи; владелец, хозяин",
+        "ar": "لِمَنْ؛ مالكٌ، صاحبٌ",
         "translations": {
-          "ar": "مالك"
+          "ar": "لِمَنْ؛ مالكٌ، صاحبٌ"
         }
       }
     ],
-    "tr": "Kızılcık",
-    "en": "whose",
-    "ru": "чей, чья, чье, чьи / Зыбгъэдэлъ",
-    "ar": "مالك"
+    "tr": "sahip, iye, malik; kimin, kiminki",
+    "en": "whose; owner, possessor",
+    "ru": "чей, чья, чье, чьи; владелец, хозяин",
+    "ar": "لِمَنْ؛ مالكٌ، صاحبٌ",
+    "sources": [
+      "Багъы П.М.",
+      "БищӀо Б.Ч.",
+      "Abaze İbrahim Alhas",
+      "Murat Topçu (cerkessozluk.com)"
+    ]
   },
   {
     "id": "L-FAGHUE",
@@ -149230,13 +149256,13 @@
     "literalMeaningAdy": "тридцать третья буква ардино-ского алфавита / э алфавитым и щэщӀрэ…",
     "isLemma": true,
     "translations": {
-      "en": "Circassian; alphabet",
+      "en": "thirty-third letter of the Kabardian-Circassian alphabet",
       "ru": "п: тридцать третья буква кабардино-черкесского алфавита",
-      "tr": "p (",
+      "tr": "Kabardey-Çerkes alfabesinin 33. harfi",
       "ar": "الحرف الرابع والعشرون من الألفباء الشركسية ويعني (الأنف والمقدم)"
     },
     "etymologyType": "noise",
-    "meaning": "Адыгэ алфавитым и щэщӀрэ ещанэ хьэрф.",
+    "meaning": "Kabardey-Çerkes alfabesinin 33. harfi",
     "wordFamilyId": "WF-P",
     "rootId": "R-P",
     "rootIds": [
@@ -149253,12 +149279,13 @@
     "pos": "symbol",
     "senses": [
       {
-        "en": "thirty-third letter of the Kabardino-Cherkess (Circassian) alphabet",
+        "en": "thirty-third letter of the Kabardian-Circassian alphabet",
         "ru": "тридцать третья буква кабардино-черкесского алфавита",
         "ar": "الحرف الرابع والعشرون من الألفباء الشركسية ويعني (الأنف والمقدم)",
         "translations": {
           "ar": "الحرف الرابع والعشرون من الألفباء الشركسية ويعني (الأنف والمقدم)"
-        }
+        },
+        "tr": "Kabardey-Çerkes alfabesinin 33. harfi"
       }
     ],
     "sources": [
@@ -149271,8 +149298,8 @@
     "posConflict": "fallback-noun",
     "posConflictRule": "fallback-noun",
     "posConflictConfidence": "high",
-    "tr": "p (",
-    "en": "Circassian; alphabet",
+    "tr": "Kabardey-Çerkes alfabesinin 33. harfi",
+    "en": "thirty-third letter of the Kabardian-Circassian alphabet",
     "ru": "п: тридцать третья буква кабардино-черкесского алфавита",
     "ar": "الحرف الرابع والعشرون من الألفباء الشركسية ويعني (الأنف والمقدم)",
     "literalMeaning": "Адыгэ алфавитым и щэщӀрэ ещанэ хьэрф.",
@@ -152780,18 +152807,18 @@
   {
     "id": "L-KHYM",
     "form": "хъым",
-    "partOfSpeech": "symbol",
+    "partOfSpeech": "interj",
     "corpusFrequency": 27,
     "dialectVariants": {
       "adyghe": "хъым",
       "kabardian": "хъым"
     },
-    "notes": "Corpus v1.0 (freq: 27, lang: kbd, source: 14.Kbd-En-2-Jonty)",
+    "notes": "Jonty (14.Kbd-En-2 / Kbd-Ru-2): ünlem ('хм / huh'). Yanlış 'symbol' POS, 'CONE' kavramı, 'R-NE' kökü ve 'хъы' (ağ) örnekleri temizlendi.",
     "isLemma": false,
     "rootIds": [
-      "R-NE"
+      "R-KHYM"
     ],
-    "wordFamilyId": "WF-NE-DIGER",
+    "wordFamilyId": "WF-KHYM",
     "derivation": {
       "rootIds": [
         "R-NE"
@@ -152801,12 +152828,12 @@
     },
     "ipa": "/χ/",
     "translations": {
-      "en": "huh",
+      "en": "hmm, huh (interjection of thought or approval)",
       "tr": "hım (düşünme veya onaylama ünlemi)",
-      "ru": "хм",
-      "ar": "إبرة صانع الشباك/ إبرة حياكة (سنارة)"
+      "ru": "хм (междометие раздумья или одобрения)",
+      "ar": "همم (لفظة تعجّب أو تأمّل)"
     },
-    "root": "нэ",
+    "root": "хъым",
     "etymologyType": "native",
     "meaning": "hım (düşünme veya onaylama ünlemi)",
     "dialect": "KBD",
@@ -152814,25 +152841,23 @@
     "kesisen": "KOK_DISI",
     "frequency": 27,
     "examples": [
-      "Mo мэжэлӀар жэм-лъэм, жэм-лъэуэрэ, хъым йохуэ. (1998)",
-      "Di жагъуэ зэрыхъунщи, абы и хъым ихуахэм Къэбэрдей-Балъкъэрми ущрохьэлӀэ. (2009)",
-      "Абы зэӀуища хъым уихуамэ, уи гъащӀэм упыкӀащ, бадзэжь цӀыкӀу. (2013)"
+      "Хъым, итӀанэ сыт хъуар?"
     ],
-    "rootId": "R-NE",
+    "rootId": "R-KHYM",
     "legacyIds": [
       "L-CORPUS-01464"
     ],
-    "concept": "CONE",
-    "conceptId": "CONE",
-    "pos": "symbol",
+    "concept": "EXCLAMATION",
+    "conceptId": "EXCLAMATION",
+    "pos": "interj",
     "senses": [
       {
         "tr": "hım (düşünme veya onaylama ünlemi)",
-        "en": "huh",
-        "ru": "хм",
-        "ar": "إبرة صانع الشباك/ إبرة حياكة (سنارة)",
+        "en": "hmm, huh (interjection of thought or approval)",
+        "ru": "хм (междометие раздумья или одобрения)",
+        "ar": "همم (لفظة تعجّب أو تأمّل)",
         "translations": {
-          "ar": "إبرة صانع الشباك/ إبرة حياكة (سنارة)"
+          "ar": "همم (لفظة تعجّب أو تأمّل)"
         }
       }
     ],
@@ -152840,9 +152865,10 @@
     "posConflictRule": "default-pos-canonical",
     "posConflictConfidence": "medium",
     "tr": "hım (düşünme veya onaylama ünlemi)",
-    "en": "huh",
-    "ru": "хм",
-    "ar": "إبرة صانع الشباك/ إبرة حياكة (سنارة)"
+    "en": "hmm, huh (interjection of thought or approval)",
+    "ru": "хм (междометие раздумья или одобрения)",
+    "ar": "همم (لفظة تعجّب أو تأمّل)",
+    "rootForm": "хъым"
   },
   {
     "id": "L-XYHE",
@@ -153883,8 +153909,8 @@
       }
     ],
     "tr": "üzüm suyu",
-    "en": "negative",
-    "ru": "еплъ >; сэнэпс; санэпс",
+    "en": "grape juice, must",
+    "ru": "виноградный сок",
     "ar": "عصير العنب"
   },
   {
@@ -167389,15 +167415,15 @@
   {
     "id": "L-KEARUUSHXUE",
     "form": "къаруушхуэ",
-    "literalMeaning": "къарыушху / къаруушхуэ еплъ",
+    "literalMeaning": "güçlü",
     "partOfSpeech": "adj",
     "corpusFrequency": 23,
     "dialectVariants": {
       "adyghe": "къаруушхуэ",
       "kabardian": "къаруушхуэ"
     },
-    "notes": "Corpus v1.0 (freq: 23, lang: kbd, source: 8.Ady-Tur_Huvaj)",
-    "wordFamilyId": "WF-QA",
+    "notes": "Corpus v1.0 (freq: 23, lang: kbd, source: 8.Ady-Tur_Huvaj) | Hatalı Kalmyk (EN/KALMYK) ve R-DZ/WF-QA kök hatası düzeltildi -> R-KA / WF-KA.",
+    "wordFamilyId": "WF-KA",
     "derivation": {
       "rule": "root",
       "components": [
@@ -167406,13 +167432,13 @@
     },
     "isLemma": true,
     "translations": {
-      "ru": "къарыушху / къаруушхуэ еплъ",
+      "ru": "могучий, сильный, мощный",
       "tr": "güçlü",
-      "en": "Kalmyk (man, woman, nation)",
+      "en": "strong, powerful, mighty",
       "ar": "قوي، شديد البأس"
     },
     "ipa": "/qaːruuʃxʷɐ/",
-    "root": "къал",
+    "root": "къару",
     "etymologyType": "native",
     "examples": [
       "Тырку сулътӀан Исхьэкъ къаруушхуэ и гъусэу Щам щӀыналъэм техьащ."
@@ -167422,14 +167448,14 @@
     "legacyIds": [
       "L-CORPUS-01710"
     ],
-    "concept": "KALMYK",
-    "conceptId": "KALMYK",
+    "concept": "STRONG",
+    "conceptId": "STRONG",
     "pos": "adj",
     "senses": [
       {
         "tr": "güçlü",
-        "en": "Kalmyk (man, woman, nation)",
-        "ru": "къарыушху / къаруушхуэ еплъ",
+        "en": "strong, powerful, mighty",
+        "ru": "могучий, сильный, мощный",
         "ar": "قوي، شديد البأس",
         "translations": {
           "ar": "قوي، شديد البأس"
@@ -167441,54 +167467,15 @@
     "posConflictConfidence": "high",
     "ipaSource": "form-derived",
     "tr": "güçlü",
-    "en": "Kalmyk (man, woman, nation)",
-    "ru": "къарыушху / къаруушхуэ еплъ",
+    "en": "strong, powerful, mighty",
+    "ru": "могучий, сильный, мощный",
     "ar": "قوي، شديد البأس",
     "rootIds": [
-      "R-DZ",
-      "R-DZHED",
-      "R-F",
-      "R-FIY",
-      "R-K",
-      "R-KA",
-      "R-LHAXH",
-      "R-LHXU",
-      "R-MAQH",
-      "R-MESHEB",
-      "R-MYSQHAR",
-      "R-QASHYRGH",
-      "R-QAYGH",
-      "R-QHABZ",
-      "R-QHAM",
-      "R-QHAMYL",
-      "R-QHAMYSH",
-      "R-QHAMYSHY",
-      "R-QHAN",
-      "R-QHANLY",
-      "R-QHANTSU",
-      "R-QHANZH",
-      "R-QHAQH",
-      "R-QHAQHIY",
-      "R-QHAR",
-      "R-QHARGH",
-      "R-QHAUGH",
-      "R-QHAZ",
-      "R-QWEELEN",
-      "R-S",
-      "R-SEQHAT",
-      "R-SH",
-      "R-SH1Y",
-      "R-SHCHH",
-      "R-SHCHT",
-      "R-SHKH",
-      "R-T",
-      "R-TS",
-      "R-UZH",
-      "R-XHW",
-      "R-XU_2"
+      "R-KA"
     ],
-    "rootId": "R-DZ",
-    "rootIdsSource": "wf-to-rootid"
+    "rootId": "R-KA",
+    "rootIdsSource": "wf-to-rootid",
+    "rootForm": "къару"
   },
   {
     "id": "L-SYTI",
@@ -176600,12 +176587,12 @@
     "isLemma": true,
     "translations": {
       "ru": "т: тридцать седьмая буква кабардино-черкесского алфавита",
-      "en": "Circassian; alphabet",
-      "tr": "t (",
+      "en": "thirty-seventh letter of the Kabardian-Circassian alphabet",
+      "tr": "Kabardey-Çerkes alfabesinin 37. harfi",
       "ar": "الحرف الثامن والعشرون من الألفباء الشركسية ويعني (الأب) و(العطاء)"
     },
     "etymologyType": "noise",
-    "meaning": "Адыгэ алфавитым и щэщӀрэ ебланэ хьэрф.",
+    "meaning": "Kabardey-Çerkes alfabesinin 37. harfi",
     "wordFamilyId": "WF-T",
     "rootId": "R-T",
     "rootIds": [
@@ -176629,8 +176616,8 @@
     ],
     "senses": [
       {
-        "tr": "t (",
-        "en": "Circassian; alphabet",
+        "tr": "Kabardey-Çerkes alfabesinin 37. harfi",
+        "en": "thirty-seventh letter of the Kabardian-Circassian alphabet",
         "ru": "т: тридцать седьмая буква кабардино-черкесского алфавита",
         "ar": "الحرف الثامن والعشرون من الألفباء الشركسية ويعني (الأب) و(العطاء)",
         "translations": {
@@ -176641,8 +176628,8 @@
     "posConflict": "fallback-noun",
     "posConflictRule": "fallback-noun",
     "posConflictConfidence": "high",
-    "tr": "t (",
-    "en": "Circassian; alphabet",
+    "tr": "Kabardey-Çerkes alfabesinin 37. harfi",
+    "en": "thirty-seventh letter of the Kabardian-Circassian alphabet",
     "ru": "т: тридцать седьмая буква кабардино-черкесского алфавита",
     "ar": "الحرف الثامن والعشرون من الألفباء الشركسية ويعني (الأب) و(العطاء)",
     "explanations": [
@@ -212935,20 +212922,19 @@
       "adyghe": "къу",
       "kabardian": "къу"
     },
-    "notes": "Corpus v1.0 (freq: 16, lang: ady, source: 1.Ady-Ady_AP)",
+    "notes": "24. alfabe harfi (къу). Eski 'sap 1', kırık Rusça metin ve ilgisiz örnekler temizlendi; WF-ALPHABET'e bağlandı.",
     "ipa": "/qʹʷ/",
     "isLemma": true,
     "translations": {
-      "ru": "двадцать четвертая буква ардино-ского алфавита / э алфавитым и…",
-      "en": "twenty-fourth letter of the Kabardino-Cherkess (Circassian) alphabet",
-      "tr": "sap 1",
-      "ar": "الحرف الرابع والعشرون في الأبجدية القبردية / مقبض"
+      "ru": "двадцать четвёртая буква кабардино-черкесского алфавита",
+      "en": "twenty-fourth letter of the Kabardian-Circassian alphabet",
+      "tr": "Kabardey-Çerkes alfabesinin 24. harfi",
+      "ar": "الحرف الرابع والعشرون في الأبجدية القبردية الشركسية"
     },
     "rootIds": [
-      "R-KU",
-      "R-QHU"
+      "R-KUE-LETTER"
     ],
-    "wordFamilyId": "WF-KU",
+    "wordFamilyId": "WF-ALPHABET",
     "derivation": {
       "rootIds": [
         "R-KU"
@@ -212957,13 +212943,9 @@
       "rule": "root"
     },
     "etymologyType": "native",
-    "examples": [
-      "И адэр къалъхури, и къуэм зигъэпсэхужащ",
-      "И адэм и щэн и къуэм къыхурехуэ",
-      "Дауэ хъуми, зыӀэригъэхьащ къу- лыкъу ин, езыри инышхуэ, бжьыфӀэшхуэ хъуащ, ауэ усакӀуэм  хуигъэфащэр аракъым: – Ей, къулыкъур, тӀасэ, ар хущхъуэшхуэщ: Вым я цӀыкӀури ещӀ вы цӀыкӀу бжьакъуэшхуэ!"
-    ],
-    "meaning": "sap 1",
-    "rootId": "R-KU",
+    "examples": [],
+    "meaning": "Kabardey-Çerkes alfabesinin 24. harfi",
+    "rootId": "R-KUE-LETTER",
     "dialect": "COMMON",
     "legacyIds": [
       "L-CORPUS-02504"
@@ -212973,22 +212955,24 @@
     "pos": "symbol",
     "senses": [
       {
-        "tr": "sap 1",
-        "en": "twenty-fourth letter of the Kabardino-Cherkess (Circassian) alphabet",
-        "ru": "двадцать четвертая буква ардино-ского алфавита / э алфавитым и…",
-        "ar": "الحرف الرابع والعشرون في الأبجدية القبردية / مقبض",
+        "tr": "Kabardey-Çerkes alfabesinin 24. harfi",
+        "en": "twenty-fourth letter of the Kabardian-Circassian alphabet",
+        "ru": "двадцать четвёртая буква кабардино-черкесского алфавита",
+        "ar": "الحرف الرابع والعشرون في الأبجدية القبردية الشركسية",
         "translations": {
-          "ar": "الحرف الرابع والعشرون في الأبجدية القبردية / مقبض"
+          "ar": "الحرف الرابع والعشرون في الأبجدية القبردية الشركسية"
         }
       }
     ],
     "posConflict": "fallback-noun",
     "posConflictRule": "fallback-noun",
     "posConflictConfidence": "high",
-    "tr": "sap 1",
-    "en": "twenty-fourth letter of the Kabardino-Cherkess (Circassian) alphabet",
-    "ru": "двадцать четвертая буква ардино-ского алфавита / э алфавитым и…",
-    "ar": "الحرف الرابع والعشرون في الأبجدية القبردية / مقبض"
+    "tr": "Kabardey-Çerkes alfabesinin 24. harfi",
+    "en": "twenty-fourth letter of the Kabardian-Circassian alphabet",
+    "ru": "двадцать четвёртая буква кабардино-черкесского алфавита",
+    "ar": "الحرف الرابع والعشرون في الأبجدية القبردية الشركسية",
+    "root": "къу",
+    "rootForm": "къу"
   },
   {
     "id": "L-KEEKHUGHER",
@@ -317680,9 +317664,9 @@
     },
     "notes": "Corpus v1.0 (freq: 9, lang: ady, source: 3.Ady-En)",
     "rootIds": [
-      "R-CHA"
+      "R-ZHESHCH"
     ],
-    "wordFamilyId": "WF-CHA",
+    "wordFamilyId": "WF-ZHESHCH",
     "derivation": {
       "rule": "root",
       "components": [
@@ -317698,16 +317682,16 @@
       "ru": "вишня (плод)",
       "ar": "ليلاً، في الليل"
     },
-    "root": "чэрэ",
+    "root": "жэщ",
     "etymologyType": "native",
     "meaning": "geceleyin",
-    "rootId": "R-CHA",
+    "rootId": "R-ZHESHCH",
     "dialect": "ADY",
     "legacyIds": [
       "L-CORPUS-04406"
     ],
-    "concept": "CHERRY",
-    "conceptId": "CHERRY",
+    "concept": "NIGHT",
+    "conceptId": "NIGHT",
     "pos": "adv",
     "examples": [
       "НэкӀымазэм ар ичэщэу, къадыр чэщэу ар щытыгъ.",
@@ -317730,7 +317714,8 @@
     "tr": "geceleyin",
     "en": "at night",
     "ru": "вишня (плод)",
-    "ar": "ليلاً، في الليل"
+    "ar": "ليلاً، في الليل",
+    "rootForm": "жэщ"
   },
   {
     "id": "L-SHAXTER",
@@ -509274,14 +509259,14 @@
     "literalMeaningAdy": "личный показатель второго лица глагол приставк ятӀонэрэшъхьэр къэзгъэлъэгъорэ…",
     "isLemma": true,
     "translations": {
-      "en": "Circassian; alphabet",
+      "en": "third letter of the Kabardian-Circassian alphabet",
       "ru": "б: третья буква кабардино-черкесского алфавита",
-      "tr": "b (",
+      "tr": "Kabardey-Çerkes alfabesinin 3. harfi",
       "ar": "الحرف الثاني من الألفباء الشركسية ويعني (كثير)"
     },
     "audioUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ed/%D0%91001%D0%B1.ogg",
     "etymologyType": "noise",
-    "meaning": "Адыгэ алфавитым и ещанэ хьэрф.",
+    "meaning": "Kabardey-Çerkes alfabesinin 3. harfi",
     "wordFamilyId": "WF-B",
     "rootId": "R-B",
     "rootIds": [
@@ -509298,12 +509283,13 @@
     "pos": "symbol",
     "senses": [
       {
-        "en": "third letter of the Kabardino-Cherkess (Circassian) alphabet",
+        "en": "third letter of the Kabardian-Circassian alphabet",
         "ru": "третья буква кабардино-черкесского алфавита",
         "ar": "الحرف الثاني من الألفباء الشركسية ويعني (كثير)",
         "translations": {
           "ar": "الحرف الثاني من الألفباء الشركسية ويعني (كثير)"
-        }
+        },
+        "tr": "Kabardey-Çerkes alfabesinin 3. harfi"
       }
     ],
     "sources": [
@@ -509312,8 +509298,8 @@
     "posConflict": "fallback-noun",
     "posConflictRule": "fallback-noun",
     "posConflictConfidence": "high",
-    "tr": "b (",
-    "en": "Circassian; alphabet",
+    "tr": "Kabardey-Çerkes alfabesinin 3. harfi",
+    "en": "third letter of the Kabardian-Circassian alphabet",
     "ru": "б: третья буква кабардино-черкесского алфавита",
     "ar": "الحرف الثاني من الألفباء الشركسية ويعني (كثير)",
     "literalMeaning": "Адыгэ алфавитым и ещанэ хьэрф.",
@@ -539455,9 +539441,9 @@
     },
     "notes": "Verified (freq: 5, 0.Ady-Ady_AIG)",
     "rootIds": [
-      "R-CHA"
+      "R-ZHESHCH"
     ],
-    "wordFamilyId": "WF-CHA",
+    "wordFamilyId": "WF-ZHESHCH",
     "derivation": {
       "rule": "root",
       "components": [
@@ -539475,10 +539461,10 @@
       "ru": "ночь"
     },
     "literalMeaningSource": "translations.tr (yuksek)",
-    "root": "чэрэ",
+    "root": "жэщ",
     "etymologyType": "native",
     "meaning": "gece vakti, karanlık zaman (Adığece)",
-    "rootId": "R-CHA",
+    "rootId": "R-ZHESHCH",
     "dialect": "ADY",
     "concept": "AT_NIGHT",
     "conceptId": "AT_NIGHT",
@@ -539501,7 +539487,8 @@
     "tr": "gece vakti, karanlık zaman (Adığece)",
     "en": "night; gece",
     "ru": "ночь",
-    "ar": "الليل"
+    "ar": "الليل",
+    "rootForm": "жэщ"
   },
   {
     "id": "L-VERIFIED-02383",
@@ -842404,17 +842391,17 @@
   },
   {
     "id": "L-GHU",
-    "form": "ГЪУ",
+    "form": "гъу",
     "partOfSpeech": "symbol",
     "translations": {
-      "tr": "Ğu (Kabardey-Çerkes alfabesinin 8. harfi); saban topuğu",
+      "tr": "Kabardey-Çerkes alfabesinin 8. harfi (ğu); saban topuğu",
       "ar": "كهف، جحر، وكر، وِجار",
-      "en": "8th letter of the Kabardian alphabet; replaceable plough heel",
+      "en": "eighth letter of the Kabardian-Circassian alphabet; plough heel",
       "ru": "восьмая буква кабардино-черкесского алфавита; пятка плуга"
     },
     "ipa": "/ʁʷ/",
     "rootIds": [
-      "R-IN"
+      "R-GHU"
     ],
     "dialectVariants": {
       "adyghe": "ГЪУ",
@@ -842422,13 +842409,13 @@
     },
     "literalMeaning": "SIRA",
     "literalMeaningSource": "translations.tr (yuksek)",
-    "wordFamilyId": "WF-YN",
+    "wordFamilyId": "WF-GHU",
     "etymologyType": "native",
     "examples_arsiv": [
       "ЕтIуанэ пщыхьэщхьэм зыгу из хъарбыз хуешэр и ныбжьэгъум, езыри къагъэхьэщIэр, а хъыбарыр къуажэм хоIуэр, колхоз унафэщIми «уз къретыр» Темыр нэпсеигъэм текIуэдам."
     ],
-    "meaning": "Ğu (Kabardey-Çerkes alfabesinin 8. harfi); saban topuğu",
-    "rootId": "R-IN",
+    "meaning": "Kabardey-Çerkes alfabesinin 8. harfi (ğu); saban topuğu",
+    "rootId": "R-GHU",
     "dialect": "COMMON",
     "legacyIds": [
       "HUV6-ГЪУ"
@@ -842445,8 +842432,8 @@
     "pos": "symbol",
     "senses": [
       {
-        "tr": "Ğu (Kabardey-Çerkes alfabesinin 8. harfi); saban topuğu",
-        "en": "8th letter of the Kabardian alphabet; replaceable plough heel",
+        "tr": "Kabardey-Çerkes alfabesinin 8. harfi (ğu); saban topuğu",
+        "en": "eighth letter of the Kabardian-Circassian alphabet; plough heel",
         "ru": "восьмая буква кабардино-черкесского алфавита; пятка плуга",
         "ar": "كهف، جحر، وكر، وِجار",
         "translations": {
@@ -842457,10 +842444,13 @@
     "posConflict": "fallback-noun",
     "posConflictRule": "fallback-noun",
     "posConflictConfidence": "high",
-    "tr": "Ğu (Kabardey-Çerkes alfabesinin 8. harfi); saban topuğu",
-    "en": "8th letter of the Kabardian alphabet; replaceable plough heel",
+    "tr": "Kabardey-Çerkes alfabesinin 8. harfi (ğu); saban topuğu",
+    "en": "eighth letter of the Kabardian-Circassian alphabet; plough heel",
     "ru": "восьмая буква кабардино-черкесского алфавита; пятка плуга",
-    "ar": "كهف، جحر، وكر، وِجار"
+    "ar": "كهف، جحر، وكر، وِجار",
+    "notes": "Büyük harf 'ГЪУ' normalize edildi; yanlış R-IN (ин = büyük) / WF-YN bağından R-GHU / WF-GHU kök ailesine taşındı.",
+    "root": "гъу",
+    "rootForm": "гъу"
   },
   {
     "id": "L-GHU-NAP1E",
@@ -1437466,7 +1437456,10 @@
     "tr": "kendini biriyle kıyaslamak; başkasının yerine koymak",
     "en": "compare oneself with sb; put oneself in sb's place",
     "ru": "1. сравнить себя с кем-л.; 2. поставить себя на чьё-л. место",
-    "ar": "مقارنة النفس بالآخرين"
+    "ar": "مقارنة النفس بالآخرين",
+    "synonyms": [
+      "ЗЕГЪЭЩХЬЫН"
+    ]
   },
   {
     "id": "L-ZESHEK-YN",
@@ -1437521,7 +1437514,10 @@
     "tr": "sarılmak, kucaklamak",
     "en": "embrace, wrap around sb/sth",
     "ru": "обнять кого-что-л",
-    "ar": "التفاف حول / معانقة"
+    "ar": "التفاف حول / معانقة",
+    "synonyms": [
+      "ЗЕУБГЪУЭКIЫН"
+    ]
   },
   {
     "id": "L-ZODCHIY",
@@ -1437673,7 +1437669,10 @@
     "tr": "kendini kurtarmak, yakasını sıyırmak, uzaklaşmak",
     "en": "step away from someone's side",
     "ru": "удалить кого-что-л",
-    "ar": "ابتعاد / تنحٍّ جانباً"
+    "ar": "ابتعاد / تنحٍّ جانباً",
+    "synonyms": [
+      "ЗЫЩХЬЭЩЫХЫН"
+    ]
   },
   {
     "id": "L-ZYGHE-UK-EYSHCH-YK-EIN",
@@ -1437888,7 +1437887,10 @@
     "tr": "kurulup büyüklük taslamak, kasıntı durmak",
     "en": "put on airs, act important",
     "ru": "важничать",
-    "ar": "يتبختر، يتخايل، يشمخ بأنفه/ يتصلب"
+    "ar": "يتبختر، يتخايل، يشمخ بأنفه/ يتصلب",
+    "synonyms": [
+      "ЗЫГЪЭБЭЛЫХЬЫН"
+    ]
   },
   {
     "id": "L-PEGEN",
@@ -1439318,7 +1439320,10 @@
     "tr": "birbirine yapıştırmak (kâğıt vb.)",
     "en": "glue things together",
     "ru": "склеить что-л. друг с другом",
-    "ar": "لصق شيئين معاً"
+    "ar": "لصق شيئين معاً",
+    "synonyms": [
+      "ЗЭГУЭГЪЭПЩIЭН"
+    ]
   },
   {
     "id": "L-ZEPYSHXEN",
@@ -1440423,7 +1440428,10 @@
     "tr": "herkesi aynı ölçüyle tartmak, bir tutmak",
     "en": "measure everyone and everything by the same yardstick",
     "ru": "мерить всех, всё одной меркой",
-    "ar": "معاقبة / مجازاة"
+    "ar": "معاقبة / مجازاة",
+    "synonyms": [
+      "ЗЭДЭГЪЭКIУЭН"
+    ]
   },
   {
     "id": "L-ZERYDZHEY",
@@ -1440850,7 +1440858,10 @@
     "tr": "küme hâlinde üst üste yığmak, tepecik gibi dökmek",
     "en": "pour or pile (grain, potatoes, etc.) into a heap",
     "ru": "насыпать кучей, ссыпать в кучу",
-    "ar": "سكب في كومة / تجميع بالصب"
+    "ar": "سكب في كومة / تجميع بالصب",
+    "synonyms": [
+      "ЗЭТЕГЪЭЛЪЭЛЪЭН"
+    ]
   },
   {
     "id": "L-ZETEP-A",
@@ -1441487,7 +1441498,10 @@
       "R-UU"
     ],
     "rootId": "R-UU",
-    "root": "уӀу"
+    "root": "уӀу",
+    "synonyms": [
+      "ЗЭХЭФЫЩIЭН"
+    ]
   },
   {
     "id": "L-ZEXESHCH-YTYHYN",
@@ -1442064,7 +1442078,10 @@
     "tr": "parçalara ayırmak, öbeklere bölmek",
     "en": "divide something into parts",
     "ru": "разделить что-л",
-    "ar": "تقسيم / تجزئة"
+    "ar": "تقسيم / تجزئة",
+    "synonyms": [
+      "ЗЭЩХЬЭЩЫГЪЭЖЫН"
+    ]
   },
   {
     "id": "L-ZESHCHHESHCHYXYNYGHE",
@@ -1442265,7 +1442282,10 @@
     "tr": "kertıklemek",
     "en": "carve out, notch inside",
     "ru": "вырезать что-л",
-    "ar": "يقص من، يقتطع من .. بالقص"
+    "ar": "يقص من، يقتطع من .. بالقص",
+    "synonyms": [
+      "КЪИБЗЫКIЫН"
+    ]
   },
   {
     "id": "L-IDEALIZATSIE",
@@ -1443515,7 +1443535,10 @@
     "tr": "sürünerek girmek (öne süzülmek)",
     "en": "to crawl in front of / into sth",
     "ru": "заползать перед чем-л.",
-    "ar": "زحف إلى الأمام"
+    "ar": "زحف إلى الأمام",
+    "synonyms": [
+      "БГЪЭДЭПЩХЬЭН"
+    ]
   },
   {
     "id": "L-IRAK",
@@ -1444218,7 +1444241,10 @@
     "tr": "uzunca",
     "en": "lengthily; in length",
     "ru": "длинно",
-    "ar": "بشكل طويل / مطوّلاً"
+    "ar": "بشكل طويل / مطوّلاً",
+    "synonyms": [
+      "КIЫХЬЛIЫХЬУ"
+    ]
   },
   {
     "id": "L-K-EDYKUEAKUEE",
@@ -1444385,7 +1444411,10 @@
     "tr": "yetişmek; başarı veya işte biriyle aynı düzeye gelmek",
     "en": "overtake someone; match someone in achievement",
     "ru": "настигнуть кого-что-л.; сравняться в успехах",
-    "ar": "لحاق بـ / تجاوز"
+    "ar": "لحاق بـ / تجاوز",
+    "synonyms": [
+      "КЪЫКIЭЩIЫХЬЭН"
+    ]
   },
   {
     "id": "L-K-EMSHCHHEM",
@@ -1444654,7 +1444683,10 @@
     "tr": "kayıp, fire, telef ve eksilme",
     "en": "loss, wastage, shortfall, livestock mortality",
     "ru": "падёж, потери, убыль, урон",
-    "ar": "نفايات"
+    "ar": "نفايات",
+    "synonyms": [
+      "ХЭЩI"
+    ]
   },
   {
     "id": "L-K-ET-IYGHUM",
@@ -1449515,7 +1449547,10 @@
     "tr": "etrafını kazmak, çevresini bellemek",
     "en": "dig around sth",
     "ru": "обкапывать, обкопать что-л. кругом",
-    "ar": "حفر حول الشيء"
+    "ar": "حفر حول الشيء",
+    "synonyms": [
+      "КЪЭТIЫХЬЫН"
+    ]
   },
   {
     "id": "L-KEETKHUEK-YN",
@@ -1451239,7 +1451274,10 @@
     "tr": "birinin rızası olmadan dokunmak, el sürmek",
     "en": "touch sb or sth against someone's will",
     "ru": "тронуть, притронуться вопреки чьей-л. воле",
-    "ar": "لمس / ملامسة"
+    "ar": "لمس / ملامسة",
+    "synonyms": [
+      "ФIЕIУСЭН"
+    ]
   },
   {
     "id": "L-KEYTEDEN",
@@ -1460221,7 +1460259,10 @@
     "tr": "tatula otu, boru çiçeği",
     "en": "datura, jimsonweed",
     "ru": "дурман",
-    "ar": "داتورة / نبات مخدّر"
+    "ar": "داتورة / نبات مخدّر",
+    "synonyms": [
+      "КIАКЪ"
+    ]
   },
   {
     "id": "L-NATURALIZM",
@@ -1461056,7 +1461097,10 @@
     "tr": "yarı kuru, tam kurumamış",
     "en": "half-dry",
     "ru": "полусухой",
-    "ar": "نصف جاف / رطب قليلاً"
+    "ar": "نصف جاف / رطب قليلاً",
+    "synonyms": [
+      "ГЪУПЦIА"
+    ]
   },
   {
     "id": "L-NYKUEEGHEZASHCH-E",
@@ -1466646,7 +1466690,10 @@
     "ru": "просветитель",
     "ar": "مُصلح تنويري / مثقِّف",
     "integrationPeriod": "post_diaspora_regional",
-    "donorLanguage": "ru"
+    "donorLanguage": "ru",
+    "synonyms": [
+      "УЗЭЩIАКIУЭ"
+    ]
   },
   {
     "id": "L-PROSVETITELNE",
@@ -1472215,7 +1472262,10 @@
       "R-LOAN-RUS"
     ],
     "rootId": "R-LOAN-RUS",
-    "donorLanguage": "rus"
+    "donorLanguage": "rus",
+    "synonyms": [
+      "СЭХУРАН"
+    ]
   },
   {
     "id": "L-SEPARATOR",
@@ -2213363,9 +2213413,9 @@
     "ipa": "/gʷ/",
     "conceptId": "LETTER",
     "rootIds": [
-      "R-GY"
+      "R-GU-LETTER"
     ],
-    "rootId": "R-GY",
+    "rootId": "R-GU-LETTER",
     "tr": "Kabardey-Çerkes alfabesinin 6. harfi",
     "en": "the 6th letter of the Kabardian-Circassian alphabet",
     "ru": "шестая буква кабардино-черкесского алфавита",
@@ -2213829,7 +2213879,10 @@
         "sentence": "Гу пкӀэлъей лъэныкъуэр зэпыщӀыкӀащ. Гу пкӀэлъейхэр техауэ мэз макӀуэ.",
         "source": "1.Ady-Ady_AP"
       }
-    ]
+    ],
+    "notes": "Paket 2026-12-08: yanlış R-GY (гъын = ağlamak) kökünden R-GU-LETTER harf köküne taşındı; WF-ALPHABET korundu.",
+    "root": "гу",
+    "rootForm": "гу"
   },
   {
     "id": "L-E-LETTER",

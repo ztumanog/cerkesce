@@ -5322,8 +5322,6 @@
     "_source": "roots.json",
     "lexemeIds": [
       "L-CHEREZ",
-      "L-CHESHCHYM",
-      "L-CHESHCH",
       "L-CHENDZHESHCH",
       "L-CHEZU",
       "L-CHEM",
@@ -5335,7 +5333,6 @@
       "L-CHEFY",
       "L-GHECHEREZYN",
       "L-CHESEY",
-      "L-CHESHCHEU",
       "L-CHESHCHEY",
       "L-CHEU",
       "L-VERIFIED-00112",
@@ -5347,7 +5344,6 @@
       "L-VERIFIED-01320",
       "L-VERIFIED-01378",
       "L-VERIFIED-02105",
-      "L-VERIFIED-02382",
       "L-VERIFIED-02573",
       "L-VERIFIED-02697",
       "L-KBD-05007",
@@ -5359,12 +5355,11 @@
       "L-DECHA"
     ],
     "productivity": {
-      "totalLexemes": 36,
+      "totalLexemes": 32,
       "corpusFrequency": 537
     },
     "conceptIds": [
       "ADVICE",
-      "AT_NIGHT",
       "BLEAT",
       "CHERRY",
       "CLOTHING",
@@ -14070,10 +14065,11 @@
       "L-WIKT-KBD-28532",
       "L-WIKT-KBD-35177",
       "L-WIKT-KBD-35178",
-      "L-WIKT-KBD-35179"
+      "L-WIKT-KBD-35179",
+      "L-KEARUUSHXUE"
     ],
     "productivity": {
-      "totalLexemes": 17,
+      "totalLexemes": 18,
       "corpusFrequency": 775
     },
     "conceptIds": [
@@ -14089,6 +14085,7 @@
       "MUCH",
       "POTATO",
       "POWER",
+      "STRONG",
       "SUPPORT_AID"
     ],
     "rootForm": "къару",
@@ -17429,7 +17426,6 @@
       "L-KQULEY",
       "L-KQULEYSYZ",
       "L-KU",
-      "L-KUE-2",
       "L-KUEAZHEDES",
       "L-ZEK-UE",
       "L-KUPSHCH-E",
@@ -17512,7 +17508,7 @@
       "L-KUNSHCHE"
     ],
     "productivity": {
-      "totalLexemes": 85,
+      "totalLexemes": 84,
       "corpusFrequency": 670
     },
     "conceptIds": [
@@ -23062,7 +23058,6 @@
       "L-MYHENENSHEU",
       "L-XEUTEN",
       "L-KHAN",
-      "L-KHYM",
       "L-SENEPS",
       "L-DZHYHNEM",
       "L-EMYSHCHH",
@@ -23494,7 +23489,7 @@
       "L-PSHYNAO-ADY"
     ],
     "productivity": {
-      "totalLexemes": 470,
+      "totalLexemes": 469,
       "corpusFrequency": 7753
     },
     "conceptIds": [
@@ -27034,7 +27029,6 @@
       "L-ZYGHEPSEXUN",
       "L-PSALHEETYN",
       "L-ZYGOREM",
-      "L-ZYGORE",
       "L-PSALHEUXA",
       "L-SHCHYPSEU",
       "L-PSALHEMAKE",
@@ -27171,7 +27165,7 @@
       "L-KHEKHYGUE-37665"
     ],
     "productivity": {
-      "totalLexemes": 141,
+      "totalLexemes": 140,
       "corpusFrequency": 3642
     },
     "conceptIds": [
@@ -27240,7 +27234,6 @@
       "SHAKE_SELF",
       "SLIM_FIGURE",
       "SOME",
-      "SOMETHING",
       "SOZLUK",
       "SPARSE",
       "SPEECH",
@@ -28953,7 +28946,6 @@
       "L-KEAMYL",
       "L-KEAT",
       "L-KEASHCHTA",
-      "L-KEARUUSHXUE",
       "L-KEARE",
       "L-KEAYGHE",
       "L-KEARYU",
@@ -29055,7 +29047,7 @@
       "L-BRATOV-BIRD-060"
     ],
     "productivity": {
-      "totalLexemes": 120,
+      "totalLexemes": 119,
       "corpusFrequency": 1842
     },
     "conceptIds": [
@@ -30220,6 +30212,7 @@
       "EIGHTY",
       "ENTER",
       "ENTRANCE",
+      "ENVIRONMENT",
       "ESTIMATE",
       "EXCAVATOR",
       "EXTERIOR",
@@ -30251,7 +30244,6 @@
       "HUNCHBACK",
       "HUNCHBACKED",
       "IMPERCEPTIBLY",
-      "INVOLVED",
       "ITCH",
       "JANUARY",
       "KNOCK",
@@ -36117,7 +36109,6 @@
       "L-KESHCHEN",
       "L-SHYNE",
       "L-XUEYSHCH",
-      "L-XUEY",
       "L-SHYR",
       "L-XUEYUE",
       "L-HAU",
@@ -36128,7 +36119,6 @@
       "L-SHYHAT",
       "L-TEREZEU",
       "L-HEPSHYPXER",
-      "L-TEREZ",
       "L-SHYNAGHE",
       "L-HAZAB",
       "L-KEISHYN",
@@ -36445,7 +36435,7 @@
       "L-APAZHEV-XAB-35"
     ],
     "productivity": {
-      "totalLexemes": 335,
+      "totalLexemes": 333,
       "corpusFrequency": 6978
     },
     "conceptIds": [
@@ -42407,11 +42397,10 @@
     "id": "WF-YN",
     "_source": "roots.json",
     "lexemeIds": [
-      "L-GHU",
       "L-GHUK-E"
     ],
     "productivity": {
-      "totalLexemes": 2,
+      "totalLexemes": 1,
       "corpusFrequency": 0
     },
     "conceptIds": [
@@ -43876,6 +43865,7 @@
   {
     "id": "WF-ZHESHCH",
     "conceptIds": [
+      "AT_NIGHT",
       "CHERKIO_INSOMNIA",
       "DAWN",
       "GUEST",
@@ -43908,10 +43898,14 @@
       "L-WIKT-KBD-29476",
       "L-APAZHEV-P3-023",
       "L-APAZHEV-P4-013",
-      "L-APAZHEV-G9-09"
+      "L-APAZHEV-G9-09",
+      "L-CHESHCHYM",
+      "L-CHESHCH",
+      "L-CHESHCHEU",
+      "L-VERIFIED-02382"
     ],
     "productivity": {
-      "totalLexemes": 15,
+      "totalLexemes": 19,
       "corpusFrequency": 250
     },
     "rootForm": "zheshch",
@@ -53395,7 +53389,6 @@
       "ENTWINE_BOTTOM_TWIGS",
       "EN_MASSE",
       "FASTEN",
-      "FELT",
       "FIGHT",
       "FOOL",
       "FRIGHTEN",
@@ -60226,6 +60219,7 @@
       "ACCOMPANY",
       "ADDITIONAL",
       "ADVERB",
+      "ALPHABET",
       "BIG_WORK",
       "BURROW_EXIT",
       "CALAMITY",
@@ -60302,11 +60296,12 @@
       "L-AUTO-00502",
       "L-AUTO-00562",
       "L-WIKT-KBD-30416",
-      "L-WIKT-KBD-30429"
+      "L-WIKT-KBD-30429",
+      "L-GHU"
     ],
     "notes": "null ailesi (ghu).",
     "productivity": {
-      "totalLexemes": 45,
+      "totalLexemes": 46,
       "corpusFrequency": 335
     },
     "_source": "lexemes-sync-2026",
@@ -60894,6 +60889,7 @@
       "CUT_STH_OFF",
       "CUT_STH_THROUGH",
       "CUT_THROUGH",
+      "FELT",
       "HAVE",
       "INJURE",
       "INQUIRE",
@@ -103823,6 +103819,7 @@
       "ADJUST_FIX",
       "COME",
       "COMPASS",
+      "CORRECT",
       "CURL",
       "ONCE",
       "SCALE",
@@ -103838,11 +103835,12 @@
       "L-TEREZY",
       "L-WIKT-KBD-28669",
       "L-WIKT-KBD-30755",
-      "L-TEREZ-2"
+      "L-TEREZ-2",
+      "L-TEREZ"
     ],
     "notes": "упорядочить снова что-л ailesi (тэрэз).",
     "productivity": {
-      "totalLexemes": 8,
+      "totalLexemes": 9,
       "corpusFrequency": 9
     },
     "_source": "lexemes-sync-2026",
@@ -108443,7 +108441,8 @@
       "IN_ABUNDANCE",
       "NEED",
       "STRIKE",
-      "VERB"
+      "VERB",
+      "WANT"
     ],
     "morphemeIds": [],
     "lexemeIds": [
@@ -108453,11 +108452,12 @@
       "L-AUTO-01071",
       "L-AUTO-01372",
       "L-WIKT-KBD-29482",
-      "L-WIKT-KBD-31168"
+      "L-WIKT-KBD-31168",
+      "L-XUEY"
     ],
     "notes": "obsolete. poverty, poverty ailesi (хуей).",
     "productivity": {
-      "totalLexemes": 7,
+      "totalLexemes": 8,
       "corpusFrequency": 0
     },
     "_source": "lexemes-sync-2026",
@@ -185791,10 +185791,11 @@
       "L-AUTO-00733",
       "L-AUTO-00734",
       "L-GU-LETTER",
-      "L-E-LETTER"
+      "L-E-LETTER",
+      "L-KUE-2"
     ],
     "productivity": {
-      "totalLexemes": 4,
+      "totalLexemes": 5,
       "corpusFrequency": 0
     },
     "rootForm": "",
@@ -208465,5 +208466,47 @@
     "rootForm": "бзаджэ",
     "rootId": "R-BZADZHE-3",
     "primaryMeaning": "etene zarı, plasenta, son (anatomi)"
+  },
+  {
+    "id": "WF-KHYM",
+    "rootId": "R-KHYM",
+    "rootIds": [
+      "R-KHYM"
+    ],
+    "rootForm": "хъым",
+    "primaryMeaning": "hım (ünlem)",
+    "conceptIds": [
+      "EXCLAMATION"
+    ],
+    "morphemeIds": [],
+    "lexemeIds": [
+      "L-KHYM"
+    ],
+    "productivity": {
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "_source": "cleanup_2026-12-08"
+  },
+  {
+    "id": "WF-ZYGORE",
+    "rootId": "R-ZYGORE",
+    "rootIds": [
+      "R-ZYGORE"
+    ],
+    "rootForm": "зыгорэ",
+    "primaryMeaning": "bir şey, biri (belgisiz zamir)",
+    "conceptIds": [
+      "PRONOUN"
+    ],
+    "morphemeIds": [],
+    "lexemeIds": [
+      "L-ZYGORE"
+    ],
+    "productivity": {
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "_source": "cleanup_2026-12-08"
   }
 ]

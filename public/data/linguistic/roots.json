@@ -4315,7 +4315,7 @@
       "kabardian": "нэ"
     },
     "productivity": {
-      "lemmaCount": 530,
+      "lemmaCount": 529,
       "corpusFrequency": 13911,
       "compoundCount": 12,
       "adyFreq": 5959,
@@ -4390,7 +4390,6 @@
         "L-DZHENET-ADY",
         "L-NEKHYBER",
         "L-NEKHYSHCHHEU",
-        "L-KHYM",
         "L-SENEPS",
         "L-DZHYHNEM",
         "L-EMYSHCHH",
@@ -5215,7 +5214,6 @@
       "L-DZHENET-ADY",
       "L-NEKHYBER",
       "L-NEKHYSHCHHEU",
-      "L-KHYM",
       "L-SENEPS",
       "L-DZHYHNEM",
       "L-EMYSHCHH",
@@ -33259,7 +33257,7 @@
     "primaryMeaning": "büyük, dev",
     "productivity": {
       "corpusFrequency": 8375,
-      "lemmaCount": 271
+      "lemmaCount": 270
     },
     "wordFamily": {
       "id": "WF-IN",
@@ -33500,7 +33498,6 @@
         "L-KBD-04699",
         "L-KBD-04764",
         "L-KBD-04765",
-        "L-GHU",
         "L-KEYDEZHEIN",
         "L-KEYDELHEIN",
         "L-KEYIN",
@@ -33942,7 +33939,6 @@
       "L-KBD-04699",
       "L-KBD-04764",
       "L-KBD-04765",
-      "L-GHU",
       "L-KEYDEZHEIN",
       "L-KEYDELHEIN",
       "L-KEYIN",
@@ -34875,7 +34871,7 @@
     "primaryMeaning": "at, beygir (horse)",
     "productivity": {
       "corpusFrequency": 6788,
-      "lemmaCount": 328
+      "lemmaCount": 326
     },
     "wordFamily": {
       "id": "WF-SHY",
@@ -34887,7 +34883,6 @@
         "L-XUEZESHYN",
         "L-KESHCHEN",
         "L-XUEYSHCH",
-        "L-XUEY",
         "L-SHYR",
         "L-XUEYUE",
         "L-HAU",
@@ -34898,7 +34893,6 @@
         "L-SHYHAT",
         "L-TEREZEU",
         "L-HEPSHYPXER",
-        "L-TEREZ",
         "L-SHYNAGHE",
         "L-HAZAB",
         "L-KEISHYN",
@@ -35410,7 +35404,6 @@
       "L-XUEZESHYN",
       "L-KESHCHEN",
       "L-XUEYSHCH",
-      "L-XUEY",
       "L-SHYR",
       "L-XUEYUE",
       "L-HAU",
@@ -35421,7 +35414,6 @@
       "L-SHYHAT",
       "L-TEREZEU",
       "L-HEPSHYPXER",
-      "L-TEREZ",
       "L-SHYNAGHE",
       "L-HAZAB",
       "L-KEISHYN",
@@ -38642,7 +38634,7 @@
     "primaryMeaning": "kelime, söz",
     "productivity": {
       "corpusFrequency": 3457,
-      "lemmaCount": 133
+      "lemmaCount": 132
     },
     "wordFamily": {
       "id": "WF-PSA",
@@ -38653,7 +38645,6 @@
         "L-ZYGHEPSEXUN",
         "L-PSALHEETYN",
         "L-ZYGOREM",
-        "L-ZYGORE",
         "L-PSALHEUXA",
         "L-SHCHYPSEU",
         "L-PSALHEMAKE",
@@ -38868,7 +38859,6 @@
       "L-ZYGHEPSEXUN",
       "L-PSALHEETYN",
       "L-ZYGOREM",
-      "L-ZYGORE",
       "L-PSALHEUXA",
       "L-SHCHYPSEU",
       "L-PSALHEMAKE",
@@ -39262,7 +39252,7 @@
     "primaryMeaning": "güç, kuvvet, derman",
     "productivity": {
       "corpusFrequency": 1274,
-      "lemmaCount": 18
+      "lemmaCount": 19
     },
     "wordFamily": {
       "id": "WF-KA",
@@ -39284,7 +39274,8 @@
         "L-WIKT-KBD-28532",
         "L-WIKT-KBD-35177",
         "L-WIKT-KBD-35178",
-        "L-WIKT-KBD-35179"
+        "L-WIKT-KBD-35179",
+        "L-KEARUUSHXUE"
       ],
       "conceptIds": [
         "AFTER",
@@ -39299,7 +39290,8 @@
         "POWER",
         "STRONG_POWERFUL",
         "SUPPORT_AID",
-        "WEAK"
+        "WEAK",
+        "STRONG"
       ]
     },
     "lexemeIds": [
@@ -39320,7 +39312,8 @@
       "L-WIKT-KBD-28532",
       "L-WIKT-KBD-35177",
       "L-WIKT-KBD-35178",
-      "L-WIKT-KBD-35179"
+      "L-WIKT-KBD-35179",
+      "L-KEARUUSHXUE"
     ],
     "meaning": "güç, kuvvet, derman",
     "translations": {
@@ -39438,7 +39431,7 @@
     "primaryMeaning": "zengin, varlıklı",
     "productivity": {
       "corpusFrequency": 746,
-      "lemmaCount": 89
+      "lemmaCount": 88
     },
     "wordFamily": {
       "id": "WF-KU",
@@ -39450,7 +39443,6 @@
         "L-KU",
         "L-IKU",
         "L-KUEM",
-        "L-KUE-2",
         "L-KUELEIGHE",
         "L-IKUEN-2",
         "L-ZEK-UE",
@@ -39621,7 +39613,6 @@
       "L-KU",
       "L-IKU",
       "L-KUEM",
-      "L-KUE-2",
       "L-KUELEIGHE",
       "L-IKUEN-2",
       "L-ZEK-UE",
@@ -42757,8 +42748,6 @@
     "wordFamily": {
       "lexemeIds": [
         "L-CHEREZ",
-        "L-CHESHCHYM",
-        "L-CHESHCH",
         "L-CHENDZHESHCH",
         "L-CHEZU",
         "L-CHEM",
@@ -42769,7 +42758,6 @@
         "L-CHEFY",
         "L-GHECHEREZYN",
         "L-CHESEY",
-        "L-CHESHCHEU",
         "L-CHEU",
         "L-VERIFIED-00556",
         "L-VERIFIED-00560",
@@ -42778,7 +42766,6 @@
         "L-VERIFIED-00683",
         "L-VERIFIED-00708",
         "L-VERIFIED-02105",
-        "L-VERIFIED-02382",
         "L-VERIFIED-02573",
         "L-VERIFIED-02697",
         "L-KBD-05007",
@@ -42815,8 +42802,6 @@
     "notes": " [LOAN]",
     "lexemeIds": [
       "L-CHEREZ",
-      "L-CHESHCHYM",
-      "L-CHESHCH",
       "L-CHENDZHESHCH",
       "L-CHEZU",
       "L-CHEM",
@@ -42827,7 +42812,6 @@
       "L-CHEFY",
       "L-GHECHEREZYN",
       "L-CHESEY",
-      "L-CHESHCHEU",
       "L-CHEU",
       "L-VERIFIED-00556",
       "L-VERIFIED-00560",
@@ -42836,7 +42820,6 @@
       "L-VERIFIED-00683",
       "L-VERIFIED-00708",
       "L-VERIFIED-02105",
-      "L-VERIFIED-02382",
       "L-VERIFIED-02573",
       "L-VERIFIED-02697",
       "L-KBD-05007",
@@ -42849,7 +42832,7 @@
       "L-DECHA"
     ],
     "productivity": {
-      "lemmaCount": 33,
+      "lemmaCount": 29,
       "corpusFrequency": 494
     }
   },
@@ -48822,7 +48805,11 @@
         "L-WIKT-KBD-29476",
         "L-APAZHEV-P3-023",
         "L-APAZHEV-P4-013",
-        "L-APAZHEV-G9-09"
+        "L-APAZHEV-G9-09",
+        "L-CHESHCHYM",
+        "L-CHESHCH",
+        "L-CHESHCHEU",
+        "L-VERIFIED-02382"
       ],
       "conceptIds": [
         "CHERKIO_INSOMNIA",
@@ -48837,7 +48824,8 @@
         "POUR_EMPTY",
         "SEE",
         "TIME",
-        "WORK"
+        "WORK",
+        "AT_NIGHT"
       ],
       "morphemeIds": [],
       "productivity": {
@@ -48861,10 +48849,14 @@
       "L-WIKT-KBD-29476",
       "L-APAZHEV-P3-023",
       "L-APAZHEV-P4-013",
-      "L-APAZHEV-G9-09"
+      "L-APAZHEV-G9-09",
+      "L-CHESHCHYM",
+      "L-CHESHCH",
+      "L-CHESHCHEU",
+      "L-VERIFIED-02382"
     ],
     "productivity": {
-      "lemmaCount": 15,
+      "lemmaCount": 19,
       "corpusFrequency": 250
     },
     "meaning": "gece",
@@ -49919,7 +49911,6 @@
         "L-ABAZE-P7-015",
         "L-ZEDEGYN",
         "L-SHYGYN",
-        "L-GU-LETTER",
         "L-APAZHEV-P3-063"
       ],
       "conceptIds": [
@@ -49964,11 +49955,10 @@
       "L-ABAZE-P7-015",
       "L-ZEDEGYN",
       "L-SHYGYN",
-      "L-GU-LETTER",
       "L-APAZHEV-P3-063"
     ],
     "productivity": {
-      "lemmaCount": 20,
+      "lemmaCount": 19,
       "corpusFrequency": 97
     }
   },
@@ -80350,7 +80340,6 @@
       "L-KEALHXUA",
       "L-IDZEN",
       "L-KEASHCHTA",
-      "L-KEARUUSHXUE",
       "L-KEYXEDZEN",
       "L-KEARYU",
       "L-KEABZIY",
@@ -80714,9 +80703,9 @@
       "L-APAZHEV-G8-01"
     ],
     "productivity": {
-      "lexemeCount": 372,
+      "lexemeCount": 373,
       "conceptCount": 176,
-      "lemmaCount": 374,
+      "lemmaCount": 373,
       "corpusFrequency": 1108
     },
     "_source": "lexemes-sync-2026",
@@ -80735,7 +80724,6 @@
         "L-KEALHXUA",
         "L-IDZEN",
         "L-KEASHCHTA",
-        "L-KEARUUSHXUE",
         "L-KEYXEDZEN",
         "L-KEARYU",
         "L-KEABZIY",
@@ -86681,12 +86669,13 @@
       "L-UT-EREZA",
       "L-WIKT-KBD-28669",
       "L-WIKT-KBD-30755",
-      "L-TEREZ-2"
+      "L-TEREZ-2",
+      "L-TEREZ"
     ],
     "productivity": {
-      "lexemeCount": 8,
+      "lexemeCount": 10,
       "conceptCount": 8,
-      "lemmaCount": 9,
+      "lemmaCount": 10,
       "corpusFrequency": 9
     },
     "_source": "lexemes-sync-2026",
@@ -86701,7 +86690,8 @@
         "L-UT-EREZA",
         "L-WIKT-KBD-28669",
         "L-WIKT-KBD-30755",
-        "L-TEREZ-2"
+        "L-TEREZ-2",
+        "L-TEREZ"
       ],
       "conceptIds": [
         "ADJUST_FIX",
@@ -86712,7 +86702,8 @@
         "ONCE",
         "SCALE",
         "SCALES_IN_HELL",
-        "SPIN"
+        "SPIN",
+        "CORRECT"
       ]
     }
   },
@@ -177121,12 +177112,13 @@
       "L-AUTO-01071",
       "L-AUTO-01372",
       "L-WIKT-KBD-29482",
-      "L-WIKT-KBD-31168"
+      "L-WIKT-KBD-31168",
+      "L-XUEY"
     ],
     "productivity": {
-      "lexemeCount": 9,
+      "lexemeCount": 10,
       "conceptCount": 8,
-      "lemmaCount": 9,
+      "lemmaCount": 10,
       "corpusFrequency": 31
     },
     "_source": "lexemes-sync-2026",
@@ -177141,7 +177133,8 @@
         "L-AUTO-01071",
         "L-AUTO-01372",
         "L-WIKT-KBD-29482",
-        "L-WIKT-KBD-31168"
+        "L-WIKT-KBD-31168",
+        "L-XUEY"
       ],
       "conceptIds": [
         "AS_ONE_LIKES",
@@ -177152,7 +177145,8 @@
         "NEED",
         "STRIKE",
         "VERB",
-        "WISH"
+        "WISH",
+        "WANT"
       ]
     }
   },
@@ -231582,5 +231576,133 @@
       "L-KEEBYSHKIY"
     ],
     "wordFamilyId": "WF-KEEBYSHKIY"
+  },
+  {
+    "id": "R-KHYM",
+    "form": "хъым",
+    "ipa": "",
+    "primaryMeaning": "hım (onay/düşünme ünlemi)",
+    "secondaryMeanings": [],
+    "semanticDomains": [
+      "exclamation"
+    ],
+    "lexemeIds": [
+      "L-KHYM"
+    ],
+    "productivity": {
+      "lexemeCount": 1,
+      "conceptCount": 1,
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    },
+    "_source": "cleanup_2026-12-08",
+    "wordFamily": {
+      "id": "WF-KHYM",
+      "lexemeIds": [
+        "L-KHYM"
+      ],
+      "conceptIds": [
+        "EXCLAMATION"
+      ]
+    }
+  },
+  {
+    "id": "R-KUE-LETTER",
+    "form": "къу",
+    "ipa": "",
+    "primaryMeaning": "Kabardey-Çerkes alfabesinin 24. harfi (къу)",
+    "secondaryMeanings": [],
+    "semanticDomains": [
+      "letter"
+    ],
+    "lexemeIds": [
+      "L-KUE-2"
+    ],
+    "productivity": {
+      "lexemeCount": 1,
+      "conceptCount": 1,
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    },
+    "_source": "cleanup_2026-12-08"
+  },
+  {
+    "id": "R-GHU",
+    "form": "гъу",
+    "ipa": "",
+    "primaryMeaning": "Kabardey-Çerkes alfabesinin 8. harfi (ğu); saban topuğu",
+    "secondaryMeanings": [],
+    "semanticDomains": [
+      "letter",
+      "tool"
+    ],
+    "lexemeIds": [
+      "L-GHU"
+    ],
+    "productivity": {
+      "lexemeCount": 1,
+      "conceptCount": 1,
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    },
+    "_source": "cleanup_2026-12-08",
+    "wordFamily": {
+      "id": "WF-GHU",
+      "lexemeIds": [
+        "L-GHU"
+      ],
+      "conceptIds": [
+        "ALPHABET"
+      ]
+    }
+  },
+  {
+    "id": "R-GU-LETTER",
+    "form": "гу",
+    "ipa": "",
+    "primaryMeaning": "Kabardey-Çerkes alfabesinin 6. harfi (гу)",
+    "secondaryMeanings": [],
+    "semanticDomains": [
+      "letter"
+    ],
+    "lexemeIds": [
+      "L-GU-LETTER"
+    ],
+    "productivity": {
+      "lexemeCount": 1,
+      "conceptCount": 1,
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    },
+    "_source": "cleanup_2026-12-08"
+  },
+  {
+    "id": "R-ZYGORE",
+    "form": "зыгорэ",
+    "ipa": "",
+    "primaryMeaning": "bir şey, biri, bir kimse (belgisiz zamir)",
+    "secondaryMeanings": [],
+    "semanticDomains": [
+      "pronoun"
+    ],
+    "lexemeIds": [
+      "L-ZYGORE"
+    ],
+    "productivity": {
+      "lexemeCount": 1,
+      "conceptCount": 1,
+      "lemmaCount": 1,
+      "corpusFrequency": 0
+    },
+    "_source": "cleanup_2026-12-08",
+    "wordFamily": {
+      "id": "WF-ZYGORE",
+      "lexemeIds": [
+        "L-ZYGORE"
+      ],
+      "conceptIds": [
+        "PRONOUN"
+      ]
+    }
   }
 ]

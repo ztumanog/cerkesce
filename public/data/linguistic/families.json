@@ -16217,7 +16217,7 @@
       "R-ZH"
     ],
     "rootCount": 10,
-    "lexemeCount": 36,
+    "lexemeCount": 32,
     "corpusFrequency": 537,
     "dialects": {
       "ADY": 17,
@@ -16226,8 +16226,6 @@
     },
     "lexemeIds": [
       "L-CHEREZ",
-      "L-CHESHCHYM",
-      "L-CHESHCH",
       "L-CHENDZHESHCH",
       "L-CHEZU",
       "L-CHEM",
@@ -16239,7 +16237,6 @@
       "L-CHEFY",
       "L-GHECHEREZYN",
       "L-CHESEY",
-      "L-CHESHCHEU",
       "L-CHESHCHEY",
       "L-CHEU",
       "L-VERIFIED-00112",
@@ -16251,7 +16248,6 @@
       "L-VERIFIED-01320",
       "L-VERIFIED-01378",
       "L-VERIFIED-02105",
-      "L-VERIFIED-02382",
       "L-VERIFIED-02573",
       "L-VERIFIED-02697",
       "L-KBD-05007",
@@ -34129,7 +34125,7 @@
       "R-ZHEGU"
     ],
     "rootCount": 15,
-    "lexemeCount": 45,
+    "lexemeCount": 46,
     "corpusFrequency": 335,
     "dialects": {
       "KBD": 30,
@@ -34181,7 +34177,8 @@
       "L-AUTO-00502",
       "L-AUTO-00562",
       "L-WIKT-KBD-30416",
-      "L-WIKT-KBD-30429"
+      "L-WIKT-KBD-30429",
+      "L-GHU"
     ]
   },
   {
@@ -45463,7 +45460,7 @@
       "R-X"
     ],
     "rootCount": 10,
-    "lexemeCount": 17,
+    "lexemeCount": 18,
     "corpusFrequency": 775,
     "dialects": {
       "COMMON": 8,
@@ -45486,7 +45483,8 @@
       "L-WIKT-KBD-28532",
       "L-WIKT-KBD-35177",
       "L-WIKT-KBD-35178",
-      "L-WIKT-KBD-35179"
+      "L-WIKT-KBD-35179",
+      "L-KEARUUSHXUE"
     ]
   },
   {
@@ -58959,7 +58957,7 @@
       "R-ZHE"
     ],
     "rootCount": 22,
-    "lexemeCount": 85,
+    "lexemeCount": 84,
     "corpusFrequency": 670,
     "dialects": {
       "COMMON": 21,
@@ -58970,7 +58968,6 @@
       "L-KQULEY",
       "L-KQULEYSYZ",
       "L-KU",
-      "L-KUE-2",
       "L-KUEAZHEDES",
       "L-ZEK-UE",
       "L-KUPSHCH-E",
@@ -76544,7 +76541,7 @@
       "R-ӀEMYSHCHӀ"
     ],
     "rootCount": 146,
-    "lexemeCount": 470,
+    "lexemeCount": 469,
     "corpusFrequency": 7753,
     "dialects": {
       "KBD": 356,
@@ -76592,7 +76589,6 @@
       "L-MYHENENSHEU",
       "L-XEUTEN",
       "L-KHAN",
-      "L-KHYM",
       "L-SENEPS",
       "L-DZHYHNEM",
       "L-EMYSHCHH",
@@ -88380,7 +88376,7 @@
       "R-ZH"
     ],
     "rootCount": 38,
-    "lexemeCount": 141,
+    "lexemeCount": 140,
     "corpusFrequency": 3642,
     "dialects": {
       "COMMON": 65,
@@ -88394,7 +88390,6 @@
       "L-ZYGHEPSEXUN",
       "L-PSALHEETYN",
       "L-ZYGOREM",
-      "L-ZYGORE",
       "L-PSALHEUXA",
       "L-SHCHYPSEU",
       "L-PSALHEMAKE",
@@ -93300,7 +93295,7 @@
       "R-XU_2"
     ],
     "rootCount": 41,
-    "lexemeCount": 120,
+    "lexemeCount": 119,
     "corpusFrequency": 1842,
     "dialects": {
       "COMMON": 60,
@@ -93328,7 +93323,6 @@
       "L-KEAMYL",
       "L-KEAT",
       "L-KEASHCHTA",
-      "L-KEARUUSHXUE",
       "L-KEARE",
       "L-KEAYGHE",
       "L-KEARYU",
@@ -110481,7 +110475,7 @@
       "R-ӀEMAL"
     ],
     "rootCount": 93,
-    "lexemeCount": 335,
+    "lexemeCount": 333,
     "corpusFrequency": 6978,
     "dialects": {
       "COMMON": 141,
@@ -110498,7 +110492,6 @@
       "L-KESHCHEN",
       "L-SHYNE",
       "L-XUEYSHCH",
-      "L-XUEY",
       "L-SHYR",
       "L-XUEYUE",
       "L-HAU",
@@ -110509,7 +110502,6 @@
       "L-SHYHAT",
       "L-TEREZEU",
       "L-HEPSHYPXER",
-      "L-TEREZ",
       "L-SHYNAGHE",
       "L-HAZAB",
       "L-KEISHYN",
@@ -117391,7 +117383,7 @@
       "R-TEREZ"
     ],
     "rootCount": 1,
-    "lexemeCount": 8,
+    "lexemeCount": 9,
     "corpusFrequency": 9,
     "dialects": {
       "COMMON": 1,
@@ -117405,7 +117397,8 @@
       "L-TEREZY",
       "L-WIKT-KBD-28669",
       "L-WIKT-KBD-30755",
-      "L-TEREZ-2"
+      "L-TEREZ-2",
+      "L-TEREZ"
     ]
   },
   {
@@ -137372,7 +137365,7 @@
       "R-XUYEY"
     ],
     "rootCount": 2,
-    "lexemeCount": 7,
+    "lexemeCount": 8,
     "corpusFrequency": 0,
     "dialects": {
       "KBD": 4,
@@ -137385,7 +137378,8 @@
       "L-AUTO-01071",
       "L-AUTO-01372",
       "L-WIKT-KBD-29482",
-      "L-WIKT-KBD-31168"
+      "L-WIKT-KBD-31168",
+      "L-XUEY"
     ]
   },
   {
@@ -139561,14 +139555,13 @@
       "R-K"
     ],
     "rootCount": 3,
-    "lexemeCount": 2,
+    "lexemeCount": 1,
     "corpusFrequency": 0,
     "dialects": {
       "COMMON": 1,
       "KBD": 1
     },
     "lexemeIds": [
-      "L-GHU",
       "L-GHUK-E"
     ]
   },
@@ -146394,7 +146387,7 @@
       "R-ZY"
     ],
     "rootCount": 9,
-    "lexemeCount": 15,
+    "lexemeCount": 19,
     "corpusFrequency": 250,
     "dialects": {
       "COMMON": 6,
@@ -146415,7 +146408,11 @@
       "L-WIKT-KBD-29476",
       "L-APAZHEV-P3-023",
       "L-APAZHEV-P4-013",
-      "L-APAZHEV-G9-09"
+      "L-APAZHEV-G9-09",
+      "L-CHESHCHYM",
+      "L-CHESHCH",
+      "L-CHESHCHEU",
+      "L-VERIFIED-02382"
     ]
   },
   {
@@ -150230,7 +150227,7 @@
     "kind": "alphabet",
     "rootIds": [],
     "rootCount": 0,
-    "lexemeCount": 4,
+    "lexemeCount": 5,
     "corpusFrequency": 0,
     "dialects": {
       "COMMON": 4
@@ -150239,7 +150236,8 @@
       "L-AUTO-00733",
       "L-AUTO-00734",
       "L-GU-LETTER",
-      "L-E-LETTER"
+      "L-E-LETTER",
+      "L-KUE-2"
     ]
   },
   {
@@ -168029,5 +168027,47 @@
     "rootId": "R-BZADZHE-3",
     "rootForm": "бзаджэ",
     "primaryMeaning": "etene zarı, plasenta, son (anatomi)"
+  },
+  {
+    "id": "WF-KHYM",
+    "rootId": "R-KHYM",
+    "rootIds": [
+      "R-KHYM"
+    ],
+    "rootForm": "хъым",
+    "primaryMeaning": "hım (ünlem)",
+    "conceptIds": [
+      "EXCLAMATION"
+    ],
+    "morphemeIds": [],
+    "lexemeIds": [
+      "L-KHYM"
+    ],
+    "productivity": {
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "_source": "cleanup_2026-12-08"
+  },
+  {
+    "id": "WF-ZYGORE",
+    "rootId": "R-ZYGORE",
+    "rootIds": [
+      "R-ZYGORE"
+    ],
+    "rootForm": "зыгорэ",
+    "primaryMeaning": "bir şey, biri (belgisiz zamir)",
+    "conceptIds": [
+      "PRONOUN"
+    ],
+    "morphemeIds": [],
+    "lexemeIds": [
+      "L-ZYGORE"
+    ],
+    "productivity": {
+      "totalLexemes": 1,
+      "corpusFrequency": 0
+    },
+    "_source": "cleanup_2026-12-08"
   }
 ]
