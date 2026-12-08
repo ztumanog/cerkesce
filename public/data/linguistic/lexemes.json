@@ -336047,7 +336047,7 @@
       "adyghe": "акъмыкъ",
       "kabardian": "акъмыкъ"
     },
-    "notes": "Corpus v1.0 (freq: 8, lang: kbd, source: 1.Ady-Ady_AP)",
+    "notes": "Corpus v1.0 (freq: 8, lang: kbd, source: 1.Ady-Ady_AP) | KARAR-16 concept düzeltmesi (2026-12-08): SLOW -> FOOL (Amaltus KR-40k teyitli, Batch 59-61 notları)",
     "ipa": "/ɐqʹ'mǝqʹ/",
     "examples": [
       "ЛӀо, уэ акъмыкъ ухъуа, зыри къыбгурыӀуэжыркъыми? Ӏуащхь. Акъмыкъ щӀын довести кого"
@@ -336076,7 +336076,7 @@
       "L-CORPUS-04746"
     ],
     "concept": "SLOW",
-    "conceptId": "SLOW",
+    "conceptId": "FOOL",
     "pos": "noun",
     "senses": [
       {
@@ -336110,7 +336110,7 @@
       "adyghe": "дисциплинэ",
       "kabardian": "дисциплинэ"
     },
-    "notes": "Corpus v1.0 (freq: 8, lang: kbd, source: 1.Ady-Ady_AP)",
+    "notes": "Corpus v1.0 (freq: 8, lang: kbd, source: 1.Ady-Ady_AP) | KARAR-16 concept düzeltmesi (2026-12-08): CONE -> DISCIPLINE (Amaltus KR-40k teyitli, Batch 59-61 notları)",
     "ipa": "/dʲɪst͡sɨˈplʲinɐ/",
     "literalMeaningAdy": "дисциплина / Коллективым хэт дэтхэнэ зы цӀыхуми фӀэкӀыпӀэ имыӀэу игъэзэщӀэн…",
     "isLemma": true,
@@ -336142,7 +336142,7 @@
       "L-CORPUS-04747"
     ],
     "concept": "CONE",
-    "conceptId": "CONE",
+    "conceptId": "DISCIPLINE",
     "examples": [
       "дисциплинэр укъон"
     ],
@@ -336640,7 +336640,7 @@
       "adyghe": "ланлэ",
       "kabardian": "лалэ"
     },
-    "notes": "Corpus v1.0 (freq: 8, lang: kbd, source: 0.Ady-Ady_AIG)",
+    "notes": "Corpus v1.0 (freq: 8, lang: kbd, source: 0.Ady-Ady_AIG) | KARAR-16 concept düzeltmesi (2026-12-08): NOT -> WEAK (Amaltus KR-40k teyitli, Batch 59-61 notları)",
     "ipa": "/ˈɮɑ:ɮɐ/",
     "examples": [
       "И Тхъуэжьейр Уей тхьэкӀумэ лалэу, Езы Сосрыкъуи И шым елэлэхыу ПщӀантӀэм къыдохьэж."
@@ -336666,7 +336666,7 @@
       "L-CORPUS-04755"
     ],
     "concept": "NOT",
-    "conceptId": "NOT",
+    "conceptId": "WEAK",
     "pos": "adj",
     "senses": [
       {
@@ -336973,7 +336973,7 @@
       "adyghe": "къыщыгъупщэн",
       "kabardian": "къыщыгъупщэн"
     },
-    "notes": "Corpus v1.0 (freq: 8, lang: kbd, source: 1.Ady-Ady_AP)",
+    "notes": "Corpus v1.0 (freq: 8, lang: kbd, source: 1.Ady-Ady_AP) | KARAR-16 concept düzeltmesi (2026-12-08): MORNING -> FORGET (Amaltus KR-40k teyitli, Batch 59-61 notları)",
     "ipa": "/qʹǝɕǝʁʷǝ'pɕɐn/",
     "rootIds": [
       "R-GHUPSHCH",
@@ -337007,7 +337007,7 @@
       "L-CORPUS-04760"
     ],
     "concept": "MORNING",
-    "conceptId": "MORNING",
+    "conceptId": "FORGET",
     "pos": "verb",
     "senses": [
       {
@@ -338200,7 +338200,7 @@
       "adyghe": "зегъэлэлэхын",
       "kabardian": "зегъэлэлэхын"
     },
-    "notes": "Corpus v1.0 (freq: 8, lang: kbd, source: 1.Ady-Ady_AP)",
+    "notes": "Corpus v1.0 (freq: 8, lang: kbd, source: 1.Ady-Ady_AP) | KARAR-16 concept düzeltmesi (2026-12-08): SEA -> SAG (Amaltus KR-40k teyitli, Batch 59-61 notları)",
     "ipa": "/ze:ʁɐɮɐɮɐ'xǝn/",
     "isLemma": true,
     "translations": {
@@ -338234,7 +338234,7 @@
       "L-CORPUS-04780"
     ],
     "concept": "SEA",
-    "conceptId": "SEA",
+    "conceptId": "SAG",
     "pos": "verb",
     "senses": [
       {
@@ -338600,7 +338600,7 @@
       "adyghe": "щыуагъэншэ",
       "kabardian": "щыуагъэншэ"
     },
-    "notes": "Corpus v1.0 (freq: 8, lang: kbd, source: 1.Ady-Ady_AP)",
+    "notes": "Corpus v1.0 (freq: 8, lang: kbd, source: 1.Ady-Ady_AP) | KARAR-16 concept düzeltmesi (2026-12-08): COMPASSION -> CORRECT (Amaltus KR-40k teyitli, Batch 59-61 notları)",
     "literalMeaningAdy": "безошибочный / Щыуагъэ зимыӀэ, щымыуэ",
     "isLemma": true,
     "rootIds": [
@@ -338627,7 +338627,7 @@
       "L-CORPUS-04786"
     ],
     "concept": "COMPASSION",
-    "conceptId": "COMPASSION",
+    "conceptId": "CORRECT",
     "pos": "adj",
     "senses": [
       {
@@ -339110,7 +339110,7 @@
       "adyghe": "къэгъэлэлэн",
       "kabardian": "къэгъэлэлэн"
     },
-    "notes": "Corpus v1.0 (freq: 8, lang: kbd, source: 1.Ady-Ady_AP)",
+    "notes": "Corpus v1.0 (freq: 8, lang: kbd, source: 1.Ady-Ady_AP) | KARAR-16 concept düzeltmesi (2026-12-08): VERB -> LOOSEN (Amaltus KR-40k teyitli, Batch 59-61 notları)",
     "ipa": "/qʹɐʁɐɮɐ'ɮɐn/",
     "examples": [
       "Зыщытхъур къэгъани, яубыр къашэ",
@@ -339145,7 +339145,7 @@
       "L-CORPUS-04794"
     ],
     "concept": "VERB",
-    "conceptId": "VERB",
+    "conceptId": "LOOSEN",
     "pos": "verb",
     "senses": [
       {
@@ -339515,7 +339515,7 @@
       "adyghe": "ныбачъ",
       "kabardian": "ныбажэ"
     },
-    "notes": "Corpus v1.0 (freq: 8, lang: kbd, source: 1.Ady-Ady_AP) | Kaynak: sukunov-1998",
+    "notes": "Corpus v1.0 (freq: 8, lang: kbd, source: 1.Ady-Ady_AP) | Kaynak: sukunov-1998 | KARAR-16 concept düzeltmesi (2026-12-08): FOX -> DIARRHEA (Amaltus KR-40k teyitli, Batch 59-61 notları)",
     "ipa": "/nǝˈbɑ:ᶎɐ/",
     "rootIds": [
       "R-NYB",
@@ -339553,7 +339553,7 @@
       "L-CORPUS-04800"
     ],
     "concept": "FOX",
-    "conceptId": "FOX",
+    "conceptId": "DIARRHEA",
     "pos": "noun",
     "senses": [
       {
@@ -340500,7 +340500,7 @@
       "adyghe": "ебгъуанэ",
       "kabardian": "ебгъуанэ"
     },
-    "notes": "Corpus v1.0 (freq: 8, lang: kbd, source: 1.Ady-Ady_AP) | Kavram 'NINE' geçersiz (sayı/gün/ay/belirsiz) olduğu için boşaltıldı.",
+    "notes": "Corpus v1.0 (freq: 8, lang: kbd, source: 1.Ady-Ady_AP) | Kavram 'NINE' geçersiz (sayı/gün/ay/belirsiz) olduğu için boşaltıldı. | KARAR-16 concept düzeltmesi (2026-12-08): SURFACE -> NINTH (Amaltus KR-40k teyitli, Batch 59-61 notları)",
     "ipa": "/je:'bʁʷɑ:nɐ/",
     "rootIds": [
       "R-BGHW"
@@ -340536,7 +340536,7 @@
       "L-CORPUS-04815"
     ],
     "concept": "SURFACE",
-    "conceptId": "SURFACE",
+    "conceptId": "NINTH",
     "pos": "num",
     "senses": [
       {
@@ -341403,7 +341403,7 @@
       "adyghe": "зыгъэлъэгъуэн",
       "kabardian": "зыгъэлъэгъуэн"
     },
-    "notes": "Corpus v1.0 (freq: 8, lang: kbd, source: 1.Ady-Ady_AP)",
+    "notes": "Corpus v1.0 (freq: 8, lang: kbd, source: 1.Ady-Ady_AP) | KARAR-16 concept düzeltmesi (2026-12-08): MELODY -> SHOW_OFF (Amaltus KR-40k teyitli, Batch 59-61 notları)",
     "ipa": "/zǝʁɐɬɐ'ʁʷɐn/",
     "rootIds": [
       "R-LA_1",
@@ -341437,7 +341437,7 @@
       "L-CORPUS-04829"
     ],
     "concept": "MELODY",
-    "conceptId": "MELODY",
+    "conceptId": "SHOW_OFF",
     "pos": "verb",
     "senses": [
       {
@@ -341599,7 +341599,7 @@
       "adyghe": "чэщей",
       "kabardian": "чэщей"
     },
-    "notes": "Corpus v1.0 (freq: 8, lang: kbd, source: 1.Ady-Ady_AP) | Kaynak: sukunov-1998",
+    "notes": "Corpus v1.0 (freq: 8, lang: kbd, source: 1.Ady-Ady_AP) | Kaynak: sukunov-1998 | KARAR-16 concept düzeltmesi (2026-12-08): PLANT_KINGDOM -> BOXWOOD (Amaltus KR-40k teyitli, Batch 59-61 notları)",
     "ipa": "/tʂɐˈɕe:j/",
     "rootIds": [
       "R-CHESHCHYEY",
@@ -341635,7 +341635,7 @@
       "L-CORPUS-04832"
     ],
     "concept": "PLANT_KINGDOM",
-    "conceptId": "PLANT_KINGDOM",
+    "conceptId": "BOXWOOD",
     "pos": "noun",
     "senses": [
       {
@@ -342379,7 +342379,7 @@
       "adyghe": "къуэзэрыхьын",
       "kabardian": "къуэзэрыхьын"
     },
-    "notes": "Corpus v1.0 (freq: 8, lang: kbd, source: 1.Ady-Ady_AP)",
+    "notes": "Corpus v1.0 (freq: 8, lang: kbd, source: 1.Ady-Ady_AP) | KARAR-16 concept düzeltmesi (2026-12-08): HOUSE -> LAG_BEHIND (Amaltus KR-40k teyitli, Batch 59-61 notları)",
     "ipa": "/qʹʷɐzɐrǝˈħǝn/",
     "rootIds": [
       "R-KUE",
@@ -342414,7 +342414,7 @@
       "L-CORPUS-04845"
     ],
     "concept": "HOUSE",
-    "conceptId": "HOUSE",
+    "conceptId": "LAG_BEHIND",
     "pos": "verb",
     "senses": [
       {
@@ -342791,7 +342791,7 @@
       "adyghe": "джэдкъаз",
       "kabardian": "джэдкъаз"
     },
-    "notes": "Corpus v1.0 (freq: 8, lang: kbd, source: 1.Ady-Ady_AP) [ANIMAL dogrulandi]",
+    "notes": "Corpus v1.0 (freq: 8, lang: kbd, source: 1.Ady-Ady_AP) [ANIMAL dogrulandi] | KARAR-16 concept düzeltmesi (2026-12-08): ANIMAL -> POULTRY (Amaltus KR-40k teyitli, Batch 59-61 notları)",
     "ipa": "/dᶎɐd'qʹɑ:z/",
     "rootIds": [
       "R-DZHED",
@@ -342828,7 +342828,7 @@
       "L-CORPUS-04851"
     ],
     "concept": "ANIMAL",
-    "conceptId": "ANIMAL",
+    "conceptId": "POULTRY",
     "pos": "noun",
     "senses": [
       {
@@ -343329,7 +343329,7 @@
       "adyghe": "хьэджафэ",
       "kabardian": "хьэджафэ"
     },
-    "notes": "Corpus v1.0 (freq: 8, lang: kbd, source: 1.Ady-Ady_AP)",
+    "notes": "Corpus v1.0 (freq: 8, lang: kbd, source: 1.Ady-Ady_AP) | KARAR-16 concept düzeltmesi (2026-12-08): SPEECH -> GREYHOUND (Amaltus KR-40k teyitli, Batch 59-61 notları)",
     "ipa": "/ħɐ'dᶎɑ:fɐ/",
     "examples": [
       "Хьэдрыхэ кIуэрэ и дыщ кIуэжрэ хэт иубыда?",
@@ -343369,7 +343369,7 @@
       "L-CORPUS-04860"
     ],
     "concept": "SPEECH",
-    "conceptId": "SPEECH",
+    "conceptId": "GREYHOUND",
     "pos": "noun",
     "senses": [
       {
