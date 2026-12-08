@@ -450984,7 +450984,7 @@
     ],
     "root": "къал",
     "etymologyType": "native",
-    "meaning": "Erkek kaz",
+    "meaning": "Къазхэр гъэхъун, абыхэм якӀэлъыплъыныр зи къалэн.",
     "rootId": "R-QHAZ",
     "dialect": "COMMON",
     "concept": "KALMYK",
@@ -451006,7 +451006,15 @@
     "tr": "Erkek kaz",
     "en": "goose herder, goosekeeper",
     "ru": "гусятница (птичница)",
-    "ar": "راعية الإوز"
+    "ar": "راعية الإوز",
+    "literalMeaning": "Къазхэр гъэхъун, абыхэм якӀэлъыплъыныр зи къалэн.",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Къазхэр гъэхъун, абыхэм якӀэлъыплъыныр зи къалэн.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-00812",
@@ -451041,7 +451049,7 @@
     },
     "root": "дзажэ",
     "etymologyType": "native",
-    "meaning": "ordu kumandanı, serdar, başbuğ",
+    "meaning": "Дзэм и унафэщӀ, дзэпщ.",
     "rootId": "R-SH",
     "dialect": "COMMON",
     "concept": "DIVISION_COMMANDER",
@@ -451071,12 +451079,20 @@
     "ar": "قائد جيش، قائد عسكري",
     "synonyms": [
       "ДЗЭПЩ"
+    ],
+    "literalMeaning": "Дзэм и унафэщӀ, дзэпщ.",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Дзэм и унафэщӀ, дзэпщ.",
+        "source": "Apaşev 2008"
+      }
     ]
   },
   {
     "id": "L-VERIFIED-00814",
     "form": "къуэлъэдэн",
-    "literalMeaning": "забежать, заехать за что-л",
+    "literalMeaning": "Жэуэрэ къуэгъэнапӀэ гуэрым къухьэн (къыщыхутэн).",
     "corpusFrequency": 6,
     "dialectVariants": {
       "adyghe": "къуэлъэдэн",
@@ -451110,7 +451126,7 @@
     },
     "root": "къуэ",
     "etymologyType": "native",
-    "meaning": "bir şeyin arkasına koşarak girmek, sığınmak",
+    "meaning": "Жэуэрэ къуэгъэнапӀэ гуэрым къухьэн (къыщыхутэн).",
     "rootId": "R-KUE",
     "partOfSpeech": "verb",
     "dialect": "COMMON",
@@ -451131,7 +451147,14 @@
     "tr": "bir şeyin arkasına koşarak girmek, sığınmak",
     "en": "run or drive behind something (e.g., a house)",
     "ru": "забежать, заехать за что-л.",
-    "ar": "ركض أو دخل خلف شيء (كالمنزل)"
+    "ar": "ركض أو دخل خلف شيء (كالمنزل)",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Жэуэрэ къуэгъэнапӀэ гуэрым къухьэн (къыщыхутэн).",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-00815",
@@ -451194,7 +451217,7 @@
   {
     "id": "L-VERIFIED-00817",
     "form": "парк",
-    "literalMeaning": "park",
+    "literalMeaning": "Жыг, удз гъэгъа иту зыщыгъэпсэхуным хухэха щӀыпӀэ.",
     "partOfSpeech": "noun",
     "corpusFrequency": 6,
     "dialectVariants": {
@@ -451216,7 +451239,7 @@
       "*Налшык паркыр псоми ягу ирохь."
     ],
     "etymologyType": "loanword",
-    "meaning": "halk bahçesi, şehir parkı",
+    "meaning": "Жыг, удз гъэгъа иту зыщыгъэпсэхуным хухэха щӀыпӀэ.",
     "wordFamilyId": "WF-PARK",
     "rootId": "R-PARK",
     "rootIds": [
@@ -451244,12 +451267,19 @@
     "ru": "парк",
     "ar": "حديقة عامة، بارك",
     "integrationPeriod": "post_diaspora_regional",
-    "donorLanguage": "ru"
+    "donorLanguage": "ru",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Жыг, удз гъэгъа иту зыщыгъэпсэхуным хухэха щӀыпӀэ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-00819",
     "form": "зыкъэгъэзэн",
-    "literalMeaning": "повернуться, обернуться",
+    "literalMeaning": "мыдэкӀэ зыкъеӀуэнтӀэкӀын, уи гупэр къэгъэзэн, къопсалъэмкӀэ зыкъэгъэзэн.",
     "corpusFrequency": 6,
     "dialectVariants": {
       "adyghe": "зыкъэгъэзэн",
@@ -451280,7 +451310,7 @@
     "ipa": "/zǝqʹɐʁɐ'zɐn/",
     "root": "гущӀ",
     "etymologyType": "native",
-    "meaning": "bu yana dönmek, arkasına dönüp bakmak",
+    "meaning": "мыдэкӀэ зыкъеӀуэнтӀэкӀын, уи гупэр къэгъэзэн, къопсалъэмкӀэ зыкъэгъэзэн.",
     "rootId": "R-Z",
     "partOfSpeech": "verb",
     "dialect": "COMMON",
@@ -451301,12 +451331,19 @@
     "tr": "bu yana dönmek, arkasına dönüp bakmak",
     "en": "turn around (toward the speaker)",
     "ru": "повернуться, обернуться (сюда)",
-    "ar": "التفت، استدار نحو المتكلم"
+    "ar": "التفت، استدار نحو المتكلم",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "мыдэкӀэ зыкъеӀуэнтӀэкӀын, уи гупэр къэгъэзэн, къопсалъэмкӀэ зыкъэгъэзэн.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-00820",
     "form": "зэхэгъэжьэн",
-    "literalMeaning": "пожарить что-л",
+    "literalMeaning": "Зэхэлъу гъэжьэн.",
     "corpusFrequency": 6,
     "dialectVariants": {
       "adyghe": "зэхэгъэжьэн",
@@ -451335,7 +451372,7 @@
       "*Лырэ кӀэртӀофрэ зэхэгъэжьэн."
     ],
     "etymologyType": "native",
-    "meaning": "karışık pişirmek",
+    "meaning": "Зэхэлъу гъэжьэн.",
     "rootId": "R-ZH",
     "partOfSpeech": "verb",
     "root": "жь",
@@ -451361,6 +451398,13 @@
     "ar": "يقلي (الكل) معاً",
     "synonyms": [
       "ЗЭХЭГЪЭЛЫБЖЬЭН"
+    ],
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Зэхэлъу гъэжьэн.",
+        "source": "Apaşev 2008"
+      }
     ]
   },
   {
@@ -451455,7 +451499,7 @@
     },
     "root": "хъум",
     "etymologyType": "native",
-    "meaning": "Savaş hali",
+    "meaning": "Къэзэун псалъэм къытекӀа щыӀэцӀэ.",
     "rootId": "R-ZEU",
     "dialect": "COMMON",
     "concept": "SPARE",
@@ -451477,7 +451521,15 @@
     "tr": "Savaş hali",
     "en": "conquest, invasion",
     "ru": "завоевание",
-    "ar": "غزو، فتح، احتلال"
+    "ar": "غزو، فتح، احتلال",
+    "literalMeaning": "Къэзэун псалъэм къытекӀа щыӀэцӀэ.",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Къэзэун псалъэм къытекӀа щыӀэцӀэ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-00823",
@@ -451719,7 +451771,7 @@
   {
     "id": "L-VERIFIED-00828",
     "form": "епсыхын",
-    "literalMeaning": "спешиться, сойти / Къехы",
+    "literalMeaning": "Къехын, къеувэхын (шым).",
     "corpusFrequency": 6,
     "dialectVariants": {
       "adyghe": "епсыхын",
@@ -451752,7 +451804,7 @@
     "audioUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2c/%D0%950566%D0%B5%D0%BF%D1%81%D1%8B%D1%85%D1%8B%D0%BD.ogg",
     "root": "псы",
     "etymologyType": "native",
-    "meaning": "attan/binekten inmek, konaklamak için aşağı inmek",
+    "meaning": "Къехын, къеувэхын (шым).",
     "rootId": "R-PSY",
     "partOfSpeech": "verb",
     "dialect": "COMMON",
@@ -451773,7 +451825,14 @@
     "tr": "attan/binekten inmek, konaklamak için aşağı inmek",
     "en": "dismount (a horse), get down off",
     "ru": "спешиться, сойти (напр. с коня)",
-    "ar": "يترجل (عن الدابة)"
+    "ar": "يترجل (عن الدابة)",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Къехын, къеувэхын (шым).",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-00829",
@@ -451874,7 +451933,7 @@
     },
     "root": "щхьэ",
     "etymologyType": "native",
-    "meaning": "mazeretsız",
+    "meaning": "Щхьэусыгъуэ зимыӀэ.",
     "rootId": "R-SHCHH",
     "dialect": "COMMON",
     "concept": "REASONLESS",
@@ -451905,7 +451964,15 @@
     "tr": "mazeretsız",
     "en": "unjustified, unwarranted, unfounded, groundless, ungrounded",
     "ru": "беспричинный, необоснованный",
-    "ar": "بلا مبرّر، لا أساس له، عبثي"
+    "ar": "بلا مبرّر، لا أساس له، عبثي",
+    "literalMeaning": "Щхьэусыгъуэ зимыӀэ.",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Щхьэусыгъуэ зимыӀэ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-00831",
@@ -451930,7 +451997,7 @@
       "*Драматическэ кружок."
     ],
     "etymologyType": "loanword",
-    "meaning": "kulüp, çalışma grubu, dernek (krujok)",
+    "meaning": "Зэгъусэу зэдэлэжьэн, еджэныгъэ, лэжьыгъэ гуэрхэр ирагъэкӀуэкӀын папщӀэ зэгухьа цӀыхухэм я организацэ.",
     "wordFamilyId": "WF-KRUZHOK",
     "rootId": "R-KRUZHOK",
     "rootIds": [
@@ -451961,7 +452028,15 @@
     "ru": "кружок",
     "ar": "حلقة دراسية، نادٍ، جمعية",
     "integrationPeriod": "post_diaspora_regional",
-    "donorLanguage": "ru"
+    "donorLanguage": "ru",
+    "literalMeaning": "Зэгъусэу зэдэлэжьэн, еджэныгъэ, лэжьыгъэ гуэрхэр ирагъэкӀуэкӀын папщӀэ зэгухьа цӀыхухэм я организацэ.",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Зэгъусэу зэдэлэжьэн, еджэныгъэ, лэжьыгъэ гуэрхэр ирагъэкӀуэкӀын папщӀэ зэгухьа цӀыхухэм я организацэ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-00832",
@@ -452249,7 +452324,7 @@
   {
     "id": "L-VERIFIED-00837",
     "form": "къытридзэн",
-    "literalMeaning": "упасть на что-л",
+    "literalMeaning": "Нур, нэху къытепсэн, ныбжь къытехуэн.",
     "corpusFrequency": 6,
     "dialectVariants": {
       "adyghe": "къытридзэн",
@@ -452282,7 +452357,7 @@
     "root": "дзажэ",
     "tr_status": "fixed_manual",
     "etymologyType": "native",
-    "meaning": "(güneş ışınları) üzerine düşmek",
+    "meaning": "Нур, нэху къытепсэн, ныбжь къытехуэн.",
     "rootId": "R-DZ",
     "partOfSpeech": "verb",
     "dialect": "COMMON",
@@ -452303,7 +452378,14 @@
     "tr": "(güneş ışınları) üzerine düşmek",
     "en": "fall, be cast on sth (about the rays of the sun, etc.)",
     "ru": "упасть на что-л",
-    "ar": "سقط على، انعكس على (أشعة الشمس)"
+    "ar": "سقط على، انعكس على (أشعة الشمس)",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Нур, нэху къытепсэн, ныбжь къытехуэн.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-00838",
@@ -452586,7 +452668,7 @@
     },
     "root": "псы",
     "etymologyType": "native",
-    "meaning": "pinarbaşi",
+    "meaning": "Псынэм и къыщӀэжыпӀэ.",
     "rootId": "R-PSY",
     "dialect": "COMMON",
     "concept": "PLACE",
@@ -452608,7 +452690,15 @@
     "tr": "pinarbaşi",
     "en": "a place where there is a spring or source",
     "ru": "место источника",
-    "ar": "رأس النبع، منبع الماء"
+    "ar": "رأس النبع، منبع الماء",
+    "literalMeaning": "Псынэм и къыщӀэжыпӀэ.",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Псынэм и къыщӀэжыпӀэ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-00843",
@@ -452667,7 +452757,7 @@
   {
     "id": "L-VERIFIED-00845",
     "form": "къухьэн",
-    "literalMeaning": "batmak, girmek",
+    "literalMeaning": "КӀуэурэ къуэгъэнапӀэ гуэрым къыщыхутэн.",
     "corpusFrequency": 6,
     "dialectVariants": {
       "adyghe": "къохьан",
@@ -452698,7 +452788,7 @@
     },
     "root": "къуэ",
     "etymologyType": "native",
-    "meaning": "batmak (güneş); bir şeyin arkasına girip gözden kaybolmak",
+    "meaning": "КӀуэурэ къуэгъэнапӀэ гуэрым къыщыхутэн.",
     "rootId": "R-H",
     "partOfSpeech": "verb",
     "dialect": "COMMON",
@@ -452720,7 +452810,14 @@
     "en": "set, go down (of the sun); disappear behind something",
     "ru": "зайти (о солнце); скрыться за чем-л.",
     "ar": "غاب خلف، غربت (الشمس)، اختفى وراء",
-    "ady": "къохьан"
+    "ady": "къохьан",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "КӀуэурэ къуэгъэнапӀэ гуэрым къыщыхутэн.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-00846",
@@ -453029,7 +453126,7 @@
   {
     "id": "L-VERIFIED-00851",
     "form": "чынт",
-    "literalMeaning": "устар. чинты",
+    "literalMeaning": "Нарт хъыбархэм куэдрэ узыщрихьэлӀэ цӀыху лъэпкъ.",
     "partOfSpeech": "noun",
     "corpusFrequency": 6,
     "dialectVariants": {
@@ -453059,7 +453156,7 @@
       "rule": "compound"
     },
     "etymologyType": "native",
-    "meaning": "Kintler (Nart destanlarında geçen eski halk)",
+    "meaning": "Нарт хъыбархэм куэдрэ узыщрихьэлӀэ цӀыху лъэпкъ.",
     "rootId": "R-CHYN",
     "root": "чынт",
     "rootForm": "чынт",
@@ -453081,12 +453178,19 @@
     "tr": "Kintler (Nart destanlarında geçen eski halk)",
     "en": "Chints (ancient people mentioned in the Nart epic)",
     "ru": "фольк. кинты (название древней народности в нартских сказаниях)",
-    "ar": "مَرِن، لَدِن/ نحيف، رفيع"
+    "ar": "مَرِن، لَدِن/ نحيف، رفيع",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Нарт хъыбархэм куэдрэ узыщрихьэлӀэ цӀыху лъэпкъ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-00852",
     "form": "фэлъыркъэб",
-    "literalMeaning": "бот. тыква-горлянка / Зи жылэхэр кърахыу",
+    "literalMeaning": "Зи жылэхэр кърахыу шыгъулъэ сыт хуэдэу къагъэсэбэп къэб лӀэужьыгъуэ.",
     "partOfSpeech": "noun",
     "corpusFrequency": 6,
     "dialectVariants": {
@@ -453123,7 +453227,7 @@
     ],
     "root": "фэ",
     "etymologyType": "loanword",
-    "meaning": "asmakabaği",
+    "meaning": "Зи жылэхэр кърахыу шыгъулъэ сыт хуэдэу къагъэсэбэп къэб лӀэужьыгъуэ.",
     "rootId": "R-F",
     "dialect": "COMMON",
     "concept": "KITCHEN",
@@ -453143,7 +453247,14 @@
     "tr": "asmakabaği",
     "en": "lagenaria vulgaris",
     "ru": "бот.",
-    "ar": "قرع العسل، يقطين الكوز (نبات)"
+    "ar": "قرع العسل، يقطين الكوز (نبات)",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Зи жылэхэр кърахыу шыгъулъэ сыт хуэдэу къагъэсэбэп къэб лӀэужьыгъуэ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-00853",
@@ -453207,7 +453318,7 @@
   {
     "id": "L-VERIFIED-00854",
     "form": "хъумэжын",
-    "literalMeaning": "охранить, сберечь что-л",
+    "literalMeaning": "Хуэсакъыу, кӀэлъыплъу езым зэрихьэжын, зыри къыщымыгъэщӀын.",
     "corpusFrequency": 6,
     "dialectVariants": {
       "adyghe": "хъумэжын",
@@ -453233,7 +453344,7 @@
     "root": "хъум",
     "wordFamilyId": "WF-KHUMEN",
     "etymologyType": "native",
-    "meaning": "korumak, muhafaza etmek, kendi malını saklamak",
+    "meaning": "Хуэсакъыу, кӀэлъыплъу езым зэрихьэжын, зыри къыщымыгъэщӀын.",
     "rootId": "R-KHUMEN",
     "partOfSpeech": "verb",
     "dialect": "COMMON",
@@ -453254,12 +453365,19 @@
     "tr": "korumak, muhafaza etmek, kendi malını saklamak",
     "en": "save, protect, preserve sth of one’s own",
     "ru": "охранить, сберечь что-л.",
-    "ar": "حفظ، صان، حمى ما يخصّه"
+    "ar": "حفظ، صان، حمى ما يخصّه",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Хуэсакъыу, кӀэлъыплъу езым зэрихьэжын, зыри къыщымыгъэщӀын.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-00856",
     "form": "зытехын",
-    "literalMeaning": "снять с себя / Уи пк",
+    "literalMeaning": "Уи пкъым телъ гуэр зытехын. ӀэлъэщӀыр зытехын.",
     "corpusFrequency": 6,
     "dialectVariants": {
       "adyghe": "зытехын",
@@ -453290,7 +453408,7 @@
     ],
     "root": "хы",
     "etymologyType": "native",
-    "meaning": "üzerinden çıkarmak",
+    "meaning": "Уи пкъым телъ гуэр зытехын. ӀэлъэщӀыр зытехын.",
     "rootId": "R-KHY",
     "partOfSpeech": "verb",
     "dialect": "COMMON",
@@ -453311,7 +453429,14 @@
     "tr": "üzerinden çıkarmak",
     "en": "take sth off or remove sth from yourself (for example, a kerchief or burden)",
     "ru": "снять с себя / Уи пк",
-    "ar": "نزع عن نفسه، ألقى عنه (عبئاً أو وشاحاً)"
+    "ar": "نزع عن نفسه، ألقى عنه (عبئاً أو وشاحاً)",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Уи пкъым телъ гуэр зытехын. ӀэлъэщӀыр зытехын.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-00857",
@@ -453394,7 +453519,7 @@
       "*Махъшэ чырэ."
     ],
     "etymologyType": "native",
-    "meaning": "kervan, yük arabası kafilesi; kira",
+    "meaning": "Хьэлъэ зезышэ гу е зезыхьэ Ӏэщ гуп.",
     "wordFamilyId": "WF-CHYR",
     "rootId": "R-CHYR",
     "rootIds": [
@@ -453423,7 +453548,15 @@
     "tr": "kervan, yük arabası kafilesi; kira",
     "en": "caravan, wagon train",
     "ru": "обоз, караван",
-    "ar": "التأجير"
+    "ar": "التأجير",
+    "literalMeaning": "Хьэлъэ зезышэ гу е зезыхьэ Ӏэщ гуп.",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Хьэлъэ зезышэ гу е зезыхьэ Ӏэщ гуп.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-00859",
@@ -453485,7 +453618,7 @@
   {
     "id": "L-VERIFIED-00860",
     "form": "къыпыхъуэн",
-    "literalMeaning": "прибавиться, удлиниться",
+    "literalMeaning": "И пэмкӀэ е и кӀэмкӀэ къыщыхэхъуэн.",
     "corpusFrequency": 6,
     "dialectVariants": {
       "adyghe": "къыпыхъуэн",
@@ -453518,7 +453651,7 @@
     ],
     "root": "щхьэ",
     "etymologyType": "native",
-    "meaning": "üzerine eklenmek, artmak, uzamak (gün vb.)",
+    "meaning": "И пэмкӀэ е и кӀэмкӀэ къыщыхэхъуэн.",
     "rootId": "R-SHHYE",
     "partOfSpeech": "verb",
     "dialect": "COMMON",
@@ -453539,12 +453672,19 @@
     "tr": "üzerine eklenmek, artmak, uzamak (gün vb.)",
     "en": "be added to, increase, lengthen, get, grow or become longer (for example, the day)",
     "ru": "прибавиться, удлиниться",
-    "ar": "زاد، طال (كالنهار)، أُضيف إلى"
+    "ar": "زاد، طال (كالنهار)، أُضيف إلى",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "И пэмкӀэ е и кӀэмкӀэ къыщыхэхъуэн.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-00861",
     "form": "щхьэдэхуэхын",
-    "literalMeaning": "упасть через что-л",
+    "literalMeaning": "Джалэу, укӀурийуэ зыгуэрым щхьэпрыкӀа хъун.",
     "corpusFrequency": 6,
     "dialectVariants": {
       "adyghe": "щхьэдэхуэхын",
@@ -453580,7 +453720,7 @@
     ],
     "root": "щхьэ",
     "etymologyType": "native",
-    "meaning": "üstünden aşarak düşmek, devrilip düşmek",
+    "meaning": "Джалэу, укӀурийуэ зыгуэрым щхьэпрыкӀа хъун.",
     "rootId": "R-SHHYE",
     "partOfSpeech": "verb",
     "dialect": "COMMON",
@@ -453604,6 +453744,13 @@
     "ar": "سقط من فوق، هوى عبر (كسياج)",
     "synonyms": [
       "ЩХЬЭПРЫХУН"
+    ],
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Джалэу, укӀурийуэ зыгуэрым щхьэпрыкӀа хъун.",
+        "source": "Apaşev 2008"
+      }
     ]
   },
   {
