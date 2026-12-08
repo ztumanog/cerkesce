@@ -256261,7 +256261,7 @@
   {
     "id": "L-UZYN",
     "form": "узын",
-    "literalMeaning": "болеть ( о какой-л",
+    "literalMeaning": "Ӏэпкълъэпкъым е кӀуэцӀым щыщ Ӏыхьэ гуэрым уз хэтын.",
     "corpusFrequency": 12,
     "dialectVariants": {
       "adyghe": "узын",
@@ -256316,7 +256316,14 @@
     "tr": "acımak",
     "en": "be sick, ill; hurt, ache, be painful (about some part of the body or organism)",
     "ru": "болеть ( о какой-л",
-    "ar": "يتألم، يتوجع"
+    "ar": "يتألم، يتوجع",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Ӏэпкълъэпкъым е кӀуэцӀым щыщ Ӏыхьэ гуэрым уз хэтын.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-GHESHXENYGHE",
@@ -256380,7 +256387,7 @@
   {
     "id": "L-ZYSHCHYTKHUZHYN",
     "form": "зыщытхъужын",
-    "literalMeaning": "хвалить, восхвалять самого себя",
+    "literalMeaning": "И щхьэм щытхъужын.",
     "corpusFrequency": 12,
     "dialectVariants": {
       "adyghe": "зыщытхъужын",
@@ -256438,12 +256445,19 @@
     "tr": "övünmek",
     "en": "praise or laud oneself",
     "ru": "хвалить, восхвалять самого себя",
-    "ar": "يتباهى"
+    "ar": "يتباهى",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "И щхьэм щытхъужын.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-KEEDZYXYN",
     "form": "къедзыхын",
-    "literalMeaning": "имасд",
+    "literalMeaning": "Зыгуэр къегъэхуэхын, къегъэщэтэхын, къеутӀыпщхьэхын.",
     "corpusFrequency": 12,
     "dialectVariants": {
       "adyghe": "къедзыхын",
@@ -256498,7 +256512,14 @@
     "tr": "yukarıdan aşağı fırlatmak; devirmek, tahtından indirmek",
     "en": "throw down from above; overthrow, topple",
     "ru": "сбросить что-л. вниз; перен. свергнуть",
-    "ar": "رمى إلى الأسفل، أسقط من علٍ"
+    "ar": "رمى إلى الأسفل، أسقط من علٍ",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Зыгуэр къегъэхуэхын, къегъэщэтэхын, къеутӀыпщхьэхын.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-OTCHET",
@@ -256558,7 +256579,15 @@
     "ru": "отчет",
     "ar": "محاضرة، محاضرة علمية، مقالة علمية",
     "integrationPeriod": "post_diaspora_regional",
-    "donorLanguage": "ru"
+    "donorLanguage": "ru",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Лэжьыгъэ, къалэн гуэр гъэзэщӀа зэрыхъуам теухуауэ псалъэкӀэ е тхыгъэкӀэ щӀа доклад.",
+        "source": "Apaşev 2008"
+      }
+    ],
+    "literalMeaning": "Лэжьыгъэ, къалэн гуэр гъэзэщӀа зэрыхъуам теухуауэ псалъэкӀэ е тхыгъэкӀэ щӀа доклад."
   },
   {
     "id": "L-FUTBOL",
@@ -256617,7 +256646,15 @@
     "ru": "футбол",
     "ar": "كرة القدم (رياضة)",
     "integrationPeriod": "post_diaspora_regional",
-    "donorLanguage": "ru"
+    "donorLanguage": "ru",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "ГупитӀ лъакъуэкӀэ топ зэрызэдэджэгу, зым адрейм и куэбжэм топыр фӀыдихуну иужь иту.",
+        "source": "Apaşev 2008"
+      }
+    ],
+    "literalMeaning": "ГупитӀ лъакъуэкӀэ топ зэрызэдэджэгу, зым адрейм и куэбжэм топыр фӀыдихуну иужь иту."
   },
   {
     "id": "L-UBZYXUN",
@@ -256811,7 +256848,15 @@
     "tr": "nişan hedefi, nişangâh, amaç",
     "en": "target",
     "ru": "мишень",
-    "ar": "هدف"
+    "ar": "هدف",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Фоч, кӀэрахъуэ сыт хуэдэкӀэ уэуэ зыщагъасэм зытрагъапсэр.",
+        "source": "Apaşev 2008"
+      }
+    ],
+    "literalMeaning": "Фоч, кӀэрахъуэ сыт хуэдэкӀэ уэуэ зыщагъасэм зытрагъапсэр."
   },
   {
     "id": "L-KEYSXUEVGHEGHU",
@@ -256942,12 +256987,20 @@
     "tr": "edepsizlik, yakışıksızlık, terbiye dışı davranış",
     "en": "indecency, impropriety",
     "ru": "неблагопристойность",
-    "ar": "قلة حياء، فحش، إساءة أدب"
+    "ar": "قلة حياء، فحش، إساءة أدب",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Бзаджэнаджэ I псалъэм къытекӀа щыӀэцӀэ.",
+        "source": "Apaşev 2008"
+      }
+    ],
+    "literalMeaning": "Бзаджэнаджэ I псалъэм къытекӀа щыӀэцӀэ."
   },
   {
     "id": "L-IRIGHEKUEN",
     "form": "иригъэкъун",
-    "literalMeaning": "каузатив к ирикъун / Ирикъун псалъэ",
+    "literalMeaning": "Ирикъун псалъэм и каузатив.",
     "corpusFrequency": 12,
     "dialectVariants": {
       "adyghe": "иригъэкъун",
@@ -257004,7 +257057,14 @@
     "tr": "yeterli kılmak, yettirmek, tamamlamak",
     "en": "make sufficient, make enough, supplement to suffice",
     "ru": "сделать достаточным, восполнить (каузатив к ирикъун)",
-    "ar": "أكمل، جعله كافياً، أتمّ النقص"
+    "ar": "أكمل، جعله كافياً، أتمّ النقص",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Ирикъун псалъэм и каузатив.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-UZYXUEMEY",
@@ -257132,7 +257192,15 @@
     "tr": "esmer, kara yağız, buğday tenli",
     "en": "swarthy, dark-skinned, dark-complexioned",
     "ru": "смуглый, темнолицый",
-    "ar": "أسمر البشرة، داكن اللون"
+    "ar": "أسمر البشرة، داكن اللون",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "ФӀыцӀагъэ мащӀэ зыщӀыхьэу щыт (цӀыхум и фэм ехьэлӀауэ жаӀэ).",
+        "source": "Apaşev 2008"
+      }
+    ],
+    "literalMeaning": "ФӀыцӀагъэ мащӀэ зыщӀыхьэу щыт (цӀыхум и фэм ехьэлӀауэ жаӀэ)."
   },
   {
     "id": "L-GUP-GUPU",
@@ -257205,7 +257273,7 @@
   {
     "id": "L-SPORT",
     "form": "спорт",
-    "literalMeaning": "aut",
+    "literalMeaning": "Ӏэпкълъэпкъым зегъэужьын, ар псыхьын мурадкӀэ ягъэзащӀэ физическэ упражненэхэр (гимнастикэ, джэгукӀэ, бэнэкӀэ зэмылӀэужьыгъуэхэр, н. къ. ); апхуэдэ физическэ упражненэхэмкӀэ зэхьэзэхуэхэмрэ егъэджэныгъэ тренировочнэ лэжьыгъэхэмрэ егъэкӀуэкӀынымрэ къызэгъэпэщынымкӀэ системэ.",
     "partOfSpeech": "noun",
     "corpusFrequency": 12,
     "dialectVariants": {
@@ -257258,7 +257326,14 @@
     "ru": "спорт",
     "ar": "الرياضة",
     "integrationPeriod": "post_diaspora_regional",
-    "donorLanguage": "ru"
+    "donorLanguage": "ru",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Ӏэпкълъэпкъым зегъэужьын, ар псыхьын мурадкӀэ ягъэзащӀэ физическэ упражненэхэр (гимнастикэ, джэгукӀэ, бэнэкӀэ зэмылӀэужьыгъуэхэр, н. къ. ); апхуэдэ физическэ упражненэхэмкӀэ зэхьэзэхуэхэмрэ егъэджэныгъэ тренировочнэ лэжьыгъэхэмрэ егъэкӀуэкӀынымрэ къызэгъэпэщынымкӀэ системэ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-KEEMYGHEKHUN",
@@ -257325,7 +257400,7 @@
   {
     "id": "L-SHOKOLAD",
     "form": "шоколад",
-    "literalMeaning": "MADLEN",
+    "literalMeaning": "Какао хьэжыгъэмрэ фошыгъумрэ къыхэщӀыкӀа кӀэнфет лӀэужьыгъуэщ.",
     "partOfSpeech": "noun",
     "corpusFrequency": 12,
     "dialectVariants": {
@@ -257379,12 +257454,19 @@
     "ru": "шоколад || шоколадный",
     "ar": "شوكولاتة",
     "integrationPeriod": "post_diaspora_regional",
-    "donorLanguage": "ru"
+    "donorLanguage": "ru",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Какао хьэжыгъэмрэ фошыгъумрэ къыхэщӀыкӀа кӀэнфет лӀэужьыгъуэщ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-ZEXEGHEUVEN",
     "form": "зэхэгъэувэн",
-    "literalMeaning": "каузатив к зэхэувэн / Зэхэувэн псал",
+    "literalMeaning": "Зэхэувэн псалъэм и каузативщ.",
     "corpusFrequency": 12,
     "dialectVariants": {
       "adyghe": "зэхэгъэуцон",
@@ -257445,12 +257527,19 @@
     "en": "put together; combine; assemble; set among",
     "ru": "каузатив к зэхэувэн / Зэхэувэн псал",
     "ar": "جمع معاً، ألّف، وضع بين",
-    "ady": "зэхэгъэуцон"
+    "ady": "зэхэгъэуцон",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Зэхэувэн псалъэм и каузативщ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-AVTOMOBIL",
     "form": "автомобиль",
-    "literalMeaning": "автомобиль Зэрызе",
+    "literalMeaning": "Езым и кӀуэцӀым ит моторым зэригъакӀуэ, цӀыху, хьэлъэ зэрызэрашэ машинэ.",
     "partOfSpeech": "noun",
     "corpusFrequency": 12,
     "dialectVariants": {
@@ -257514,7 +257603,14 @@
       "МАШИНЭ"
     ],
     "integrationPeriod": "post_diaspora_regional",
-    "donorLanguage": "ru"
+    "donorLanguage": "ru",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Езым и кӀуэцӀым ит моторым зэригъакӀуэ, цӀыху, хьэлъэ зэрызэрашэ машинэ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-UBGHUA",
@@ -257765,7 +257861,7 @@
   {
     "id": "L-GHEGUGHEN",
     "form": "гъэгугъэн",
-    "literalMeaning": "имасд.",
+    "literalMeaning": "Зыгуэрым гугъапӀэ етын.",
     "corpusFrequency": 12,
     "dialectVariants": {
       "adyghe": "гъэгугъэн",
@@ -257822,7 +257918,14 @@
     "tr": "güvendirmek",
     "en": "promise sth to sb; guarantee",
     "ru": "имасд.",
-    "ar": "يُمني، يَعِد"
+    "ar": "يُمني، يَعِد",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Зыгуэрым гугъапӀэ етын.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-ZEXEF",
@@ -258200,7 +258303,7 @@
   {
     "id": "L-TEBENEN",
     "form": "тебэнэн",
-    "literalMeaning": "имасд. нап",
+    "literalMeaning": "Теуэн, тезэрыгуэн.",
     "corpusFrequency": 12,
     "dialectVariants": {
       "adyghe": "тебэнэн",
@@ -258258,7 +258361,14 @@
     "tr": "saldırmak, üzerine atılmak, çullanmak",
     "en": "to attack, to pounce on, to rush at",
     "ru": "наброситься, напасть, навалиться",
-    "ar": "يهجم على، ينقض على/ هجوم، انقضاض"
+    "ar": "يهجم على، ينقض على/ هجوم، انقضاض",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Теуэн, тезэрыгуэн.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-UARZE",
@@ -258507,7 +258617,15 @@
     "ru": "диктант",
     "ar": "إملاء (تمرين كتابي)",
     "integrationPeriod": "post_diaspora_regional",
-    "donorLanguage": "ru"
+    "donorLanguage": "ru",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "ЕджакӀуэхэр щыуагъэ къыхэмыкӀыу тхэфрэ мытхэфрэ кърапщытэну зыгуэр къеджэурэ ирагъэтх лэжьыгъэщ.",
+        "source": "Apaşev 2008"
+      }
+    ],
+    "literalMeaning": "ЕджакӀуэхэр щыуагъэ къыхэмыкӀыу тхэфрэ мытхэфрэ кърапщытэну зыгуэр къеджэурэ ирагъэтх лэжьыгъэщ."
   },
   {
     "id": "L-LHERYMYH",
@@ -260330,7 +260448,7 @@
   {
     "id": "L-KEE",
     "form": "къэ",
-    "literalMeaning": "mezar",
+    "literalMeaning": "Глагол псалъэм къигъэлъагъуэ Ӏуэхур ар жызыӀэм къызэрыхуэунэтӀар къэзыгъэлъагъуэ префикс.",
     "partOfSpeech": "prefix",
     "corpusFrequency": 12,
     "dialectVariants": {
@@ -260390,7 +260508,14 @@
     "tr": "fiil ön eki (buraya/yakınlaşma yönü); mezar",
     "en": "verbal prefix",
     "ru": "глагольная приставка; движение; ) обозначает прибытие; приближение",
-    "ar": "قبر"
+    "ar": "قبر",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Глагол псалъэм къигъэлъагъуэ Ӏуэхур ар жызыӀэм къызэрыхуэунэтӀар къэзыгъэлъагъуэ префикс.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-UZY-ADY",
@@ -260821,7 +260946,15 @@
     "tr": "rüzgârda dalgalanmak (bayrak); uçmak, kanat çırpmak",
     "en": "wave, flutter in the wind (about a flag), fly",
     "ru": "развеваться, колыхаться, трепетать на ветру (о флаге), летать",
-    "ar": "يطير"
+    "ar": "يطير",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Жьым зэрихуэн (п. п. щэкӀыр).",
+        "source": "Apaşev 2008"
+      }
+    ],
+    "literalMeaning": "Жьым зэрихуэн (п. п. щэкӀыр)."
   },
   {
     "id": "L-ETYZHYN-ADY",
@@ -261748,7 +261881,7 @@
   {
     "id": "L-IUBGHUEN",
     "form": "иубгъуэн",
-    "literalMeaning": "расстелить что-л",
+    "literalMeaning": "Зыгуэрым и кӀуэцӀым, и кум зыгуэр щыубгъун.",
     "corpusFrequency": 11,
     "dialectVariants": {
       "adyghe": "иубгъуэн",
@@ -261805,6 +261938,13 @@
     "ar": "بسط، فرش في الداخل",
     "synonyms": [
       "ИПХЪУЭН"
+    ],
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Зыгуэрым и кӀуэцӀым, и кум зыгуэр щыубгъун.",
+        "source": "Apaşev 2008"
+      }
     ]
   },
   {
@@ -261874,12 +262014,20 @@
     "tr": "sekizinci; ağustos (Ortak, eyan)",
     "en": "eighth (8th); August",
     "ru": "восьмой, 8-й",
-    "ar": "ثامن"
+    "ar": "ثامن",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Им къытекӀа зэрызэкӀэлъыкӀуэ бжыгъэцӀэщ.",
+        "source": "Apaşev 2008"
+      }
+    ],
+    "literalMeaning": "Им къытекӀа зэрызэкӀэлъыкӀуэ бжыгъэцӀэщ."
   },
   {
     "id": "L-TEGHEZEGHEN",
     "form": "тегъэзэгъэн",
-    "literalMeaning": "уместить, поместить кого-что-л",
+    "literalMeaning": "Зыгуэрым и гущӀыӀум зыгуэрым увыӀэпӀэ щегъэгъуэтын.",
     "corpusFrequency": 11,
     "dialectVariants": {
       "adyghe": "тегъэзэгъэн",
@@ -261936,6 +262084,13 @@
     "synonyms": [
       "ТЕЛЪХЬЭН",
       "ТЕГЪЭХУЭН"
+    ],
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Зыгуэрым и гущӀыӀум зыгуэрым увыӀэпӀэ щегъэгъуэтын.",
+        "source": "Apaşev 2008"
+      }
     ]
   },
   {
@@ -262132,7 +262287,7 @@
   {
     "id": "L-TEPSHCHEGHUE",
     "form": "тепщэгъуэ",
-    "literalMeaning": "период господства, владычества, власти кого-л",
+    "literalMeaning": "Зыгуэрыр зыгуэрым и тепщэу щыщыт зэман.",
     "partOfSpeech": "noun",
     "corpusFrequency": 11,
     "dialectVariants": {
@@ -262187,7 +262342,14 @@
     "tr": "despotik",
     "en": "the period of sb's rule, reign, dominion or power",
     "ru": "период господства, владычества, власти кого-л",
-    "ar": "عهد السيادة، فترة الحكم"
+    "ar": "عهد السيادة، فترة الحكم",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Зыгуэрыр зыгуэрым и тепщэу щыщыт зэман.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-PSYGHUEU",
@@ -262254,7 +262416,7 @@
   {
     "id": "L-IDEN",
     "form": "идэн",
-    "literalMeaning": "имасд. пришить",
+    "literalMeaning": "Зыгуэрым кӀэрыдэн (щӀыӀур джанэбгъэм).",
     "corpusFrequency": 11,
     "dialectVariants": {
       "adyghe": "идэн",
@@ -262313,7 +262475,14 @@
     "tr": "i̇şlemek",
     "en": "sew on (for exmple, a button)",
     "ru": "имасд. пришить",
-    "ar": "يخيط .. إلى، لـ../ يرضى يقبل"
+    "ar": "يخيط .. إلى، لـ../ يرضى يقبل",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Зыгуэрым кӀэрыдэн (щӀыӀур джанэбгъэм).",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-PERYUEN",
@@ -262575,7 +262744,7 @@
   {
     "id": "L-EGHU",
     "form": "егъу",
-    "literalMeaning": "противник Пыи",
+    "literalMeaning": "Жагъуэгъу.",
     "partOfSpeech": "noun",
     "corpusFrequency": 11,
     "dialectVariants": {
@@ -262640,6 +262809,13 @@
     "ar": "يقضم/ يُشفق على/ يَرحم",
     "synonyms": [
       "ЖАГЪУЭГЪУ"
+    ],
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Жагъуэгъу.",
+        "source": "Apaşev 2008"
+      }
     ]
   },
   {
@@ -262702,7 +262878,7 @@
   {
     "id": "L-SHYUGHE",
     "form": "шыугъэ",
-    "literalMeaning": "лъым. был всадником, наездни",
+    "literalMeaning": "Шыгъу елеекӀыу зыхэлъ.",
     "partOfSpeech": "adj",
     "corpusFrequency": 11,
     "dialectVariants": {
@@ -262761,7 +262937,14 @@
     "tr": "tuzlu tat, tuz katılmış",
     "en": "salty",
     "ru": "солёный",
-    "ar": "مالح"
+    "ar": "مالح",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Шыгъу елеекӀыу зыхэлъ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-UELBANERILE",
