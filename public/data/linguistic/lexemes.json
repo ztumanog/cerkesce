@@ -208757,7 +208757,7 @@
   {
     "id": "L-GUZAVE",
     "form": "гузавэ",
-    "literalMeaning": "TELAŞ",
+    "literalMeaning": "ПӀейтеиныгъэ, шынагъуэ.",
     "partOfSpeech": "noun",
     "corpusFrequency": 16,
     "dialectVariants": {
@@ -208822,12 +208822,19 @@
     "tr": "telaş, kaygı, endişe (guzave)",
     "en": "anxiety, worry, uneasiness, disquiet",
     "ru": "тревога, беспокойство",
-    "ar": "قلق"
+    "ar": "قلق",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "ПӀейтеиныгъэ, шынагъуэ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-THEBZE",
     "form": "тхьэбзэ",
-    "literalMeaning": "метка в виде выреза",
+    "literalMeaning": "Ӏэщ цӀыкӀум и тхьэкӀумэр даупщӀыкӀыу нэгъуэщӀхэм яйхэм хэмыгъуэщэн щхьэкӀэ ящӀ дамыгъэ.",
     "partOfSpeech": "noun",
     "corpusFrequency": 16,
     "dialectVariants": {
@@ -208888,12 +208895,19 @@
     "en": "a cut-out mark on the ears of sheep and goats",
     "ru": "метка в виде выреза",
     "ar": "وسم، علامة قطع في أذن الماشية",
-    "ady": "тхьабзэ"
+    "ady": "тхьабзэ",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Ӏэщ цӀыкӀум и тхьэкӀумэр даупщӀыкӀыу нэгъуэщӀхэм яйхэм хэмыгъуэщэн щхьэкӀэ ящӀ дамыгъэ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-PEZHYZHEU",
     "form": "пэжыжьэу",
-    "literalMeaning": "вдали, вдалеке / Зыгуэрым пэмыгъунэгъуу, п",
+    "literalMeaning": "Зыгуэрым пэмыгъунэгъуу, пэӀэщӀэу.",
     "partOfSpeech": "adv",
     "corpusFrequency": 16,
     "dialectVariants": {
@@ -208953,7 +208967,14 @@
     "tr": "uzakta, ırakta, mesafeli",
     "en": "far away, distantly, remotely",
     "ru": "вдали, вдалеке",
-    "ar": "بعيداً، على مسافة بعيدة"
+    "ar": "بعيداً، على مسافة بعيدة",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Зыгуэрым пэмыгъунэгъуу, пэӀэщӀэу.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-DZEPSHCH",
@@ -209015,7 +209036,15 @@
     "tr": "ordu başkomutanı, serdar",
     "en": "leader of the army",
     "ru": "предводитель войска",
-    "ar": "العماد أو الفريق في الجيش/ أمير الجيش"
+    "ar": "العماد أو الفريق في الجيش/ أمير الجيش",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Дзэм я Ӏэтащхьэ, я унафэщӀ.",
+        "source": "Apaşev 2008"
+      }
+    ],
+    "literalMeaning": "Дзэм я Ӏэтащхьэ, я унафэщӀ."
   },
   {
     "id": "L-PSALHEMAKEYNSHEU",
@@ -209079,12 +209108,20 @@
     "tr": "koşulsuz, itirazsız",
     "en": "unconditionally",
     "ru": "безоговорочно",
-    "ar": "دون نقاش، بلا قيد أو شرط، بصمت"
+    "ar": "دون نقاش، بلا قيد أو شرط، بصمت",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Пэмыпсэлъэжу, жыӀэдаӀуэу.",
+        "source": "Apaşev 2008"
+      }
+    ],
+    "literalMeaning": "Пэмыпсэлъэжу, жыӀэдаӀуэу."
   },
   {
     "id": "L-SHIIN",
     "form": "шиин",
-    "literalMeaning": "а) протянуть, вытянуть что-л",
+    "literalMeaning": "Лъэныкъуэ гуэркӀэ укъуэдиин, шэщӀын (Ӏэр, лъакъуэр).",
     "corpusFrequency": 16,
     "dialectVariants": {
       "adyghe": "2.щэин",
@@ -209140,7 +209177,14 @@
     "en": "stretch out, reach out (hand, leg, etc.)",
     "ru": "протянуть, вытянуть (руку, ногу и т. п.)",
     "ar": "مدّ، بسط (اليد أو الشيء)",
-    "ady": "2.щэин"
+    "ady": "2.щэин",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Лъэныкъуэ гуэркӀэ укъуэдиин, шэщӀын (Ӏэр, лъакъуэр).",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-SHYNAKE",
@@ -209210,7 +209254,15 @@
     "tr": "kâse, tas, çukur kap",
     "en": "a cup or bowl",
     "ru": "чашка; миска",
-    "ar": "كوب"
+    "ar": "كوب",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "ЗэрышхыкӀ, махъсымэ, къалмыкъ шей сыт хуэдэхэр зэрыраф кумбыгъэ, щыкъу.",
+        "source": "Apaşev 2008"
+      }
+    ],
+    "literalMeaning": "ЗэрышхыкӀ, махъсымэ, къалмыкъ шей сыт хуэдэхэр зэрыраф кумбыгъэ, щыкъу."
   },
   {
     "id": "L-LHEKHU",
@@ -209278,7 +209330,7 @@
   {
     "id": "L-GUESHCH",
     "form": "гуэщ",
-    "literalMeaning": "Sundurma, hangar",
+    "literalMeaning": "Гу, сыт хуэдэхэр зыщӀагъэт псэуалъэ; гъущапӀэ.",
     "partOfSpeech": "noun",
     "corpusFrequency": 16,
     "dialectVariants": {
@@ -209344,12 +209396,19 @@
     "en": "shed, barn, carport, garage",
     "ru": "сарай, навес, гараж",
     "ar": "سقيفة",
-    "ady": "кощ"
+    "ady": "кощ",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Гу, сыт хуэдэхэр зыщӀагъэт псэуалъэ; гъущапӀэ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-ZHAPSHCHE",
     "form": "жьапщэ",
-    "literalMeaning": "ж",
+    "literalMeaning": "Жьы къыщепщэ зэман.",
     "partOfSpeech": "noun",
     "corpusFrequency": 16,
     "dialectVariants": {
@@ -209405,7 +209464,14 @@
     "tr": "rüzgârlı",
     "en": "windy weather",
     "ru": "ветреная погода",
-    "ar": "عاصف"
+    "ar": "عاصف",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Жьы къыщепщэ зэман.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-SHYGUN",
@@ -209595,12 +209661,20 @@
     "tr": "mecaz, mesel, kinaye",
     "en": "allegory, parable",
     "ru": "аллегория, иносказание",
-    "ar": "مجاز، كناية، مثل رمزي"
+    "ar": "مجاز، كناية، مثل رمزي",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "ГушыӀэ, ауан, щӀагъыбзэ с. ху. хэлъу зыгуэрым жраӀэ, ираутӀыпщ псалъафэ.",
+        "source": "Apaşev 2008"
+      }
+    ],
+    "literalMeaning": "ГушыӀэ, ауан, щӀагъыбзэ с. ху. хэлъу зыгуэрым жраӀэ, ираутӀыпщ псалъафэ."
   },
   {
     "id": "L-ARTIST",
     "form": "артист",
-    "literalMeaning": "артист Искусствэм ипроиз",
+    "literalMeaning": "Искусствэм и произведенэхэр утыку ихьэныр, къэгъэлъэгъуэныр зи ӀэщӀагъэ (п. п. актёр, уэрэджыӀакӀуэ, пшынауэ).",
     "partOfSpeech": "noun",
     "corpusFrequency": 16,
     "dialectVariants": {
@@ -209652,7 +209726,14 @@
     "ru": "артист Искусствэм ипроиз",
     "ar": "الأرتيست، الفنان",
     "integrationPeriod": "post_diaspora_regional",
-    "donorLanguage": "ru"
+    "donorLanguage": "ru",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Искусствэм и произведенэхэр утыку ихьэныр, къэгъэлъэгъуэныр зи ӀэщӀагъэ (п. п. актёр, уэрэджыӀакӀуэ, пшынауэ).",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-ESH-2",
@@ -209794,12 +209875,20 @@
     "tr": "dehşet, büyük korku, yılgı",
     "en": "fear, fright, horror, terror, dread",
     "ru": "страх, ужас",
-    "ar": "ذُعر"
+    "ar": "ذُعر",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Гузэвэгъуэ, шынагъуэшхуэ, пӀейтеигъэ ин.",
+        "source": "Apaşev 2008"
+      }
+    ],
+    "literalMeaning": "Гузэвэгъуэ, шынагъуэшхуэ, пӀейтеигъэ ин."
   },
   {
     "id": "L-UELBANE",
     "form": "уэлбанэ",
-    "literalMeaning": "затяжной дождь / Куэдрэ темыужу къешх уэшх",
+    "literalMeaning": "Куэдрэ темыужу къешх уэшх.",
     "partOfSpeech": "noun",
     "corpusFrequency": 16,
     "dialectVariants": {
@@ -209861,12 +209950,19 @@
     "en": "incessant rain, downpour",
     "ru": "затяжной дождь",
     "ar": "مطر",
-    "ady": "олбан"
+    "ady": "олбан",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Куэдрэ темыужу къешх уэшх.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-ZEGHESEN",
     "form": "зегъэсэн",
-    "literalMeaning": "научиться, выучиться чему-л",
+    "literalMeaning": "Зыгуэрым и пӀалъэ, и Ӏэмал зэгъэщӀэн.",
     "corpusFrequency": 16,
     "dialectVariants": {
       "adyghe": "зегъэсэн",
@@ -209926,7 +210022,14 @@
     "tr": "aliştirmak",
     "en": "learn sth, find out how to do sth",
     "ru": "научиться, выучиться чему-л",
-    "ar": "تعلّم، تدرّب على، اعتاد"
+    "ar": "تعلّم، تدرّب على، اعتاد",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Зыгуэрым и пӀалъэ, и Ӏэмал зэгъэщӀэн.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-STECHAN",
@@ -210048,7 +210151,7 @@
   {
     "id": "L-MEDAT",
     "form": "медат",
-    "literalMeaning": "устар. посредник, содействующий примирению враждующих",
+    "literalMeaning": "Зэбийхэр зэзыгъэкӀуж, судыщӀэ.",
     "partOfSpeech": "noun",
     "corpusFrequency": 16,
     "dialectVariants": {
@@ -210106,7 +210209,14 @@
     "tr": "medet, yardım",
     "en": "mediator facilitating the reconciliation of warring parties",
     "ru": "устар. посредник, содействующий примирению враждующих",
-    "ar": "وسيط، مصلح ذات البين"
+    "ar": "وسيط، مصلح ذات البين",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Зэбийхэр зэзыгъэкӀуж, судыщӀэ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-ZYZYMYKHUEZH",
@@ -210237,7 +210347,7 @@
   {
     "id": "L-KEEGHEBLEGHEN",
     "form": "къегъэблэгъэн",
-    "literalMeaning": "каузатив к къеблэгъэн / Къеблэгъэн",
+    "literalMeaning": "Къеблэгъэн псалъэм и каузатив.",
     "corpusFrequency": 16,
     "dialectVariants": {
       "adyghe": "къегъэблэгъэн",
@@ -210295,7 +210405,14 @@
     "tr": "çağirmak",
     "en": "to invite/ask to one's own place; to invite the guests to one's own house",
     "ru": "каузатив к къеблэгъэн / Къеблэгъэн",
-    "ar": "يستضيف، يدعو لزيارة"
+    "ar": "يستضيف، يدعو لزيارة",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Къеблэгъэн псалъэм и каузатив.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-DYN-2",
@@ -210427,7 +210544,7 @@
   {
     "id": "L-ZEPYGHEUN",
     "form": "зэпыгъэун",
-    "literalMeaning": "каузатив к зэпыун / Зэпыун псалъэм",
+    "literalMeaning": "Зэпыун псалъэм и каузативщ.",
     "corpusFrequency": 16,
     "dialectVariants": {
       "adyghe": "зэпыгъэун",
@@ -210487,7 +210604,14 @@
     "tr": "di̇ndi̇rmek",
     "en": "interrupt; break off; disconnect; stop",
     "ru": "каузатив к зэпыун / Зэпыун псалъэм",
-    "ar": "يوقف، يقطع، يعطل"
+    "ar": "يوقف، يقطع، يعطل",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Зэпыун псалъэм и каузативщ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-DEPSHCHYN",
@@ -210622,7 +210746,7 @@
   {
     "id": "L-UXUENYN",
     "form": "ухуэнын",
-    "literalMeaning": "заплести что-л",
+    "literalMeaning": "КӀыхьагъ зиӀэ зыгуэрхэр езыр-езыру зэблэхауэрэ, зэрылъэфауэрэ зыуэ зэрыӀыгъ щӀын; зэгуэщэн.",
     "corpusFrequency": 16,
     "dialectVariants": {
       "adyghe": "ухуэнын",
@@ -210678,7 +210802,14 @@
     "tr": "örmek, saç veya sepet örmek",
     "en": "braid or plait",
     "ru": "заплести что-л.",
-    "ar": "ضفر، جدل، نسج"
+    "ar": "ضفر، جدل، نسج",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "КӀыхьагъ зиӀэ зыгуэрхэр езыр-езыру зэблэхауэрэ, зэрылъэфауэрэ зыуэ зэрыӀыгъ щӀын; зэгуэщэн.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-THEMBYL",
@@ -210753,7 +210884,7 @@
   {
     "id": "L-ZEPYUGHUE",
     "form": "зэпыугъуэ",
-    "literalMeaning": "перерыв, перебой / Щызэпыу зэман",
+    "literalMeaning": "Щызэпыу зэман.",
     "partOfSpeech": "noun",
     "corpusFrequency": 16,
     "dialectVariants": {
@@ -210809,7 +210940,14 @@
     "tr": "ara, fasıla, kesinti, mola",
     "en": "break, interruption, intermission",
     "ru": "перерыв, перебой / Щызэпыу зэман",
-    "ar": "انقطاع، استراحة، فاصل"
+    "ar": "انقطاع، استراحة، فاصل",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Щызэпыу зэман.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-PEGHEUVYN",
@@ -211224,12 +211362,20 @@
     "ru": "лекция",
     "ar": "محاضرة",
     "integrationPeriod": "post_diaspora_regional",
-    "donorLanguage": "ru"
+    "donorLanguage": "ru",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "ЕджапӀэ нэхъыщхьэм щаджыр жьэрыӀуатэу яжеӀэныгъэ; цӀыхухэм я пащхьэм Ӏуэхугъуэ хэха гуэрым щытепсэлъыхьыныгъэ.",
+        "source": "Apaşev 2008"
+      }
+    ],
+    "literalMeaning": "ЕджапӀэ нэхъыщхьэм щаджыр жьэрыӀуатэу яжеӀэныгъэ; цӀыхухэм я пащхьэм Ӏуэхугъуэ хэха гуэрым щытепсэлъыхьыныгъэ."
   },
   {
     "id": "L-YAPON",
     "form": "япон",
-    "literalMeaning": "японец",
+    "literalMeaning": "Япониер зи хэку лъэпкъ, а лъэпкъым щыщ цӀыху.",
     "corpusFrequency": 16,
     "dialectVariants": {
       "adyghe": "япон",
@@ -211281,12 +211427,19 @@
     "tr": "ikebana",
     "en": "Japanese (man, woman, nation)",
     "ru": "японец",
-    "ar": "ياباني"
+    "ar": "ياباني",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Япониер зи хэку лъэпкъ, а лъэпкъым щыщ цӀыху.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-ZYN-2",
     "form": "зын",
-    "literalMeaning": "процедить что-л",
+    "literalMeaning": "ТкӀуаткӀуэ гуэр (кхъузанэ сыт хуэдэхэм) щӀэгъэкӀын, щӀэзыкӀын, пхыгъэжын.",
     "corpusFrequency": 16,
     "dialectVariants": {
       "adyghe": "зын",
@@ -211343,12 +211496,19 @@
     "tr": "süzmek (süt vb. sıvıyı)",
     "en": "strain (milk)",
     "ru": "процедить что-л",
-    "ar": "يصفّي، يرشّح"
+    "ar": "يصفّي، يرشّح",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "ТкӀуаткӀуэ гуэр (кхъузанэ сыт хуэдэхэм) щӀэгъэкӀын, щӀэзыкӀын, пхыгъэжын.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-NESHCHKHEYUE",
     "form": "нэщхъейуэ",
-    "literalMeaning": "грустно, печально, уныло",
+    "literalMeaning": "Нэщхъеягъуэр и нэгум щӀэту.",
     "partOfSpeech": "adv",
     "corpusFrequency": 16,
     "dialectVariants": {
@@ -211408,7 +211568,14 @@
     "tr": "sadly",
     "en": "sadly, dejectedly, despondently, sullenly",
     "ru": "грустно, печально, уныло",
-    "ar": "بحزن، بكآبة، بأسى"
+    "ar": "بحزن، بكآبة، بأسى",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Нэщхъеягъуэр и нэгум щӀэту.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-KEITKHYN",
@@ -211596,7 +211763,7 @@
   {
     "id": "L-ESYN",
     "form": "есын",
-    "literalMeaning": "Yüzmek",
+    "literalMeaning": "Псым хэлъу кӀуэн, псым щӀимылъафэу и гущӀыӀум телъын.",
     "corpusFrequency": 16,
     "dialectVariants": {
       "adyghe": "есын",
@@ -211656,7 +211823,14 @@
     "tr": "yüzmek; suda veya gemiyle yol almak",
     "en": "swim; sail",
     "ru": "плавать",
-    "ar": "يسبح، يعوم"
+    "ar": "يسبح، يعوم",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Псым хэлъу кӀуэн, псым щӀимылъафэу и гущӀыӀум телъын.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-ZERYKHU",
@@ -211726,7 +211900,15 @@
     "tr": "Eşit işareti",
     "en": "equal sign",
     "ru": "знак равенства",
-    "ar": "علامة التساوي (=)"
+    "ar": "علامة التساوي (=)",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Математикэм бжыгъитӀыр, лъэныкъуитӀыр зэрызэхуэдизыр къызэрыщагъэлъагъуэ дамыгъэ.",
+        "source": "Apaşev 2008"
+      }
+    ],
+    "literalMeaning": "Математикэм бжыгъитӀыр, лъэныкъуитӀыр зэрызэхуэдизыр къызэрыщагъэлъагъуэ дамыгъэ."
   },
   {
     "id": "L-RADIO",
