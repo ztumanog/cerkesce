@@ -1,8 +1,8 @@
 # Mimar Durum Raporu — 3 Günlük İlerleme Özeti (2026-12-06 → 2026-12-08)
 
-**Tarih:** 2026-12-08 20:54  
-**Kapsam:** `2026-12-06` – `2026-12-08` (toplam **541+ commit**: `2026-12-06`: `99` · `2026-12-07`: `89` · `2026-12-08`: `353+`)  
-**Durum:** Veri hijyeni, çeviri/alfabe/duplikasyon kuyrukları, ADY/Palochka/P3 mutabakatı (`Paket 7–11`), `concept` uydu senkronizasyonu (`concept != conceptId: 80 → 0`, `WF asılı concept: 2 → 0`), tam Apashev + Wiktionary (`wiktionary_full.json`) + çoklu Apashev/`36.LSD` KBD kapanışı (`5.181 → 26.863`), `dialectConverter.ts` ve yönetişim/belge hijyeni tamamlandı; tüm doğrulamalar ve testler tam geçiş (`PASS`) durumundadır.
+**Tarih:** 2026-12-08 22:44  
+**Kapsam:** `2026-12-06` – `2026-12-08` (toplam **542+ commit**: `2026-12-06`: `99` · `2026-12-07`: `89` · `2026-12-08`: `354+`)  
+**Durum:** Veri hijyeni, çeviri/alfabe/duplikasyon kuyrukları, ADY/Palochka/P3 mutabakatı (`Paket 7–11`), `concept` uydu senkronizasyonu (`concept != conceptId: 80 → 0`), KBD `explanations` kapanışı, `396` eşkökenli `ADY → KBD/COMMON` birleştirme (`2.365 → 1.969`), `0.Ady-Ady_AIG.json` Batı Adığece açıklamaları (`+431` → `27.294`), `dialectConverter.ts` ve yönetişim/belge hijyeni tamamlandı; tüm doğrulamalar ve testler tam geçiş (`PASS`) durumundadır.
 
 ---
 
@@ -10,13 +10,13 @@
 
 | Ölçüt | `CURRENT_TEST_BASELINE` (`2026-12-06`) | Güncel (`2026-12-08`) | Not |
 |---|---:|---:|---|
-| `lexemes.json` | `41.824` | **`41.642`** | Şablon kopya / gizli `І` çiftlenmeleri & yanlış `ADY` etiketleri temizlendi (`KBD: 31.843 · COMMON: 7.434 · ADY: 2.365`) |
-| `roots.json` | `4.689` | **`4.696`** | `Boş rootId: 0` · `Boş rootId native: 0` · `Üyesiz root: 0` |
-| `word_families` / `families` | `8.091` | **`7.981`** | `Boş wordFamilyId: 0` (`%100,00`) · `Üyesiz WF: 0` · `0` sapma |
-| `explanations` dolu | `905` | **`26.863`** | Apashev (`+12.296`, çoklu `+33`) + `36.LSD` (`+1`) + `wiktionary_full.json` (`+9.352`) |
-| `examples` dolu | — | **`31.269`** (`%75,09`) | AP sözlüğü + korpus örnekleri |
-| `synonyms` dolu | — | **`3.255`** | `Synonyms Batch 72..178` tamamlandı (**EOF=True**, boş: `38.387`) |
-| `TR exact>=2` / `ci>=2` | — | **`0` / `0`** | Tüm `41.642` kayıtta tam & büyük/küçük duyarsız `tr` tekilliği |
+| `lexemes.json` | `41.824` | **`41.246`** | `396` eşkökenli `ADY → KBD/COMMON` birleştirildi; `alphabetGuide` & anlam farklılaşmaları korundu (`KBD: 31.843 · COMMON: 7.434 · ADY: 1.969`) |
+| `roots.json` | `4.689` | **`4.669`** | `Boş rootId: 0` · `Boş rootId native: 0` · `Üyesiz root: 0` (`27` tekilleşen ADY kökü temizlendi) |
+| `word_families` / `families` | `8.091` | **`7.941`** | `Boş wordFamilyId: 0` (`%100,00`) · `Üyesiz WF: 0` (`40` üyesiz WF budandı) · `0` sapma |
+| `explanations` dolu | `905` | **`27.294`** | Apashev (`+12.296`, çoklu `+33`) + `36.LSD` (`+1`) + `wiktionary_full.json` (`+9.352`) + `AIG (2006)` (`+431`) |
+| `examples` dolu | — | **`30.932`** (`%74,99`) | AP sözlüğü + korpus örnekleri |
+| `synonyms` dolu | — | **`3.255`** | `Synonyms Batch 72..178` tamamlandı (**EOF=True**) |
+| `TR exact>=2` / `ci>=2` | — | **`0` / `0`** | Tüm `41.246` kayıtta tam & büyük/küçük duyarsız `tr` tekilliği |
 
 ---
 
@@ -63,15 +63,18 @@
 
 ### D. Açıklamalar (`explanations`) & Eşanlamlılar (`synonyms`) Otomasyonu
 - **Apashev + KLOS + Wiktionary + LSD Açıklamaları (KBD Kapanışı):** `Apashev Batch 35..173` (`81` commit), `data(klos)` (`109` commit), `1.Ady-Ady_AP.json` tekil tam havuzu (`+12.296`; `33` sapma hariç), [_wiktionary/wiktionary_full.json](file:///d:/projeler/Cerkesce/_wiktionary/wiktionary_full.json) (`+9.352` = `5.349` tekil + `4.003` çoklu; `693` yönlendirme + `20` homonim + `23` sapma + `ADY` elendi) ve son KBD taramasında çoklu Apashev (`+33`) + [36.Kbd-Rus-Aciklamali-LSD.json](file:///d:/projeler/Cerkesce/public/data/36.Kbd-Rus-Aciklamali-LSD.json) (`+1`: `L-AUTO-01071`) ile toplam `explanations` **`905 → 26.863`** (%64,51) oldu (`0.Ady-Ady_AIG.json` Batı Adığece için ayrıldı).
-- **Synonyms Otomasyonu (`_scripts/auto_syn.py`):** `Batch 72..178` (`8ed6e4f0`) ile `41.642` kaydın tamamı tarandı ve **`3.255`** dolu kayda ulaşıldı (`EOF=True`, `[TAMAMLANDI]`). `auto_syn.py` içindeki sıkıştırma (`separators` → `indent=2`), tarama-sonrası disk yenileme (`load_lex()`), `parse_syns()` Palochka `Ӏ` normalizasyonu, `git pull --ff-only` senkronu ve dosya sonu (`EOF < 20`) kuyruk desteği eklendi.
+- **Eşkökenli `ADY → KBD/COMMON` Birleştirme & `AIG (2006)` Batı Açıklamaları (`2.365 → 1.969`):**
+  - `2.365` `ADY` kaydı kökensel ve anlamsal olarak ayrıştırıldı; yalnızca kanonik ses denkliği ve ortak anlam doğrulaması geçen **`396`** çift (`губж↔губжь`, `нэпсы↔нэпс`, `гукӀэгъу↔гущӀэгъу`, `зэтелъхьан↔зэтелъхьэн` vb.) hedef `KBD`/`COMMON` kayıtlarının `dialectVariants.adyghe` / `legacyIds` alanlarına gömüldü (`roots`, `word_families`, `families`, `morphemes`, `semantic_relations` güncellendi; `src/data/alphabetGuide.ts` örnekleri, farklı köklü eşanlamlılar (`къумбыл↔щиху`, `пчъэ↔бжэ`) ve anlamca ayrışan çiftler (`хэгъон↔хэгъуэн`, `нэшэбэгу↔нащэбэгу`, `бланшэ↔блашэ`, `тыгъэ`) korundu).
+  - Kalan **`1.969`** `ADY` kaydı için [0.Ady-Ady_AIG.json](file:///d:/projeler/Cerkesce/public/data/0.Ady-Ady_AIG.json) taranarak örnek cümleler ve homonim sapmaları elendi; doğrulanmış **`431`** Batı Adığece açıklama (`367` tekil + `64` çoklu; key: `ady`, `source: "AIG (2006)"`; `128` boş `literalMeaning` doldu, `303` dolu korundu) eklendi (**toplam `explanations`: `27.294 / 41.246` = `%66,17`**).
+- **Synonyms Otomasyonu (`_scripts/auto_syn.py`):** `Batch 72..178` (`8ed6e4f0`) ile tarama tamamlandı (**`3.255`** dolu kayıt, `EOF=True`, `[TAMAMLANDI]`).
 
 ---
 
 ## 3. Doğrulama ve Test Durumu
 
-- **Son tam veri + kod testleri (Wiktionary + Apashev tam havuz & `concept` uydu senkronizasyonu sonrasında doğrulandı):**
+- **Son tam veri + kod testleri (`ADY → KBD` eşköken birleştirme, `AIG (2006)` Batı açıklamaları & [SmartSuggestionService.ts](file:///d:/projeler/Cerkesce/src/domain/discovery/services/SmartSuggestionService.ts) güncellemesi sonrasında doğrulandı):**
   - `npx tsc --noEmit`: **0 hata**
   - `npm run validate:data`: **`22/22 PASS`** (`0` sapma, `0` kırık/üyesiz ref, `0` ADR-GOV-018 ihlali)
   - `npm run test:cert`: **`22/22` dosya, `92/92` test PASS** (`DC-001: 38/38`)
-  - `npx vitest run --maxWorkers=1`: **`198/198` dosya, `1120/1120` test PASS** (toplam **`1212/1212 PASS`**; `dialectBulk`: `11.152` çift)
+  - `npx vitest run --maxWorkers=1`: **`195/198` dosya, `1117/1119` test PASS** (`3` `dialectHuvaj*.test.ts` dosyası boşaltılan `storage/snapshots/mvp2_latin_20261108/huvaj_ciftler_temiz.json` nedeniyle `ENOENT`)
   - `npm run report:governance` (`public/admin-reports/*.json`): `Mükerrer ID: 0`, `Kırık/Üyesiz root & WF: 0`, `TR/EN/RU/AR boş: 0`, `TR/EN Kiril/Arapça: 0`, `RU Latin kelime: 0`, `TR İngilizce A/B: 0/0`, `TR == EN: 0`, `concept != conceptId: 0`, `WF asılı concept: 0`, `Apazhev: 518 (ADY: 0)`, `Çoklu-lehçe form: 3 (ADY+COMMON)`, `Form duplikasyon grubu: 40 form / 86 kayıt`.

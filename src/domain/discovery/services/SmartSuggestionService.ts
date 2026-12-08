@@ -12,6 +12,10 @@ import { normalizeLatinToKiril } from '@/lib/latinNormalize';
 interface LexemeData {
   id: string;
   form: string;
+  dialectVariants?: {
+    adyghe?: string;
+    kabardian?: string;
+  };
   etymologyType?: string;
   literalMeaning?: string;
   wordFamilyId?: string;
@@ -48,40 +52,60 @@ export class SmartSuggestionService {
       return { query, suggestions: [] };
     }
 
-    const suggestions: SmartSuggestion[] = [];
+    const suggestions: Array<SmartSuggestion & { consonantMatch: boolean }> = [];
+    const seenWords = new Set<string>();
     const qLen = normalizedQuery.length;
+    const querySkeleton = this.stripVowels(normalizedQuery);
 
     for (const lex of this.lexemes) {
-      if (!lex.form) continue;
-      const normalizedForm = this.normalize(lex.form);
-      if (Math.abs(normalizedForm.length - qLen) > SmartSuggestionService.MAX_DISTANCE) {
-        continue;
+      const candidates = [
+        lex.form,
+        lex.dialectVariants?.adyghe,
+        lex.dialectVariants?.kabardian,
+      ];
+      for (const rawWord of candidates) {
+        if (!rawWord) continue;
+        const word = rawWord.trim();
+        if (!word || seenWords.has(word)) continue;
+
+        const normalizedForm = this.normalize(word);
+        if (Math.abs(normalizedForm.length - qLen) > SmartSuggestionService.MAX_DISTANCE) {
+          continue;
+        }
+
+        const distance = this.levenshtein(normalizedQuery, normalizedForm);
+        if (distance > SmartSuggestionService.MAX_DISTANCE) continue;
+        if (distance === 0) continue;
+
+        seenWords.add(word);
+        const maxLen = Math.max(qLen, normalizedForm.length);
+        const confidence = maxLen > 0 ? 1 - distance / maxLen : 0;
+
+        suggestions.push({
+          word,
+          meaningTr: lex.dictionaryEvidence?.meanings?.tr || lex.literalMeaning,
+          meaningEn: lex.dictionaryEvidence?.meanings?.en,
+          meaningRu: lex.dictionaryEvidence?.meanings?.ru,
+          distance,
+          confidence,
+          conceptId: lex.conceptId,
+          consonantMatch:
+            querySkeleton.length > 0 &&
+            querySkeleton === this.stripVowels(normalizedForm),
+        });
       }
-
-      const distance = this.levenshtein(normalizedQuery, normalizedForm);
-      if (distance > SmartSuggestionService.MAX_DISTANCE) continue;
-      if (distance === 0) continue;
-
-      const maxLen = Math.max(qLen, normalizedForm.length);
-      const confidence = maxLen > 0 ? 1 - distance / maxLen : 0;
-
-      suggestions.push({
-        word: lex.form,
-        meaningTr: lex.dictionaryEvidence?.meanings?.tr || lex.literalMeaning,
-        meaningEn: lex.dictionaryEvidence?.meanings?.en,
-        meaningRu: lex.dictionaryEvidence?.meanings?.ru,
-        distance,
-        confidence,
-        conceptId: lex.conceptId,
-      });
     }
 
     suggestions.sort((a, b) => {
       if (a.distance !== b.distance) return a.distance - b.distance;
-      return b.confidence - a.confidence;
+      if (b.confidence !== a.confidence) return b.confidence - a.confidence;
+      if (a.consonantMatch !== b.consonantMatch) return a.consonantMatch ? -1 : 1;
+      return 0;
     });
 
-    const top = suggestions.slice(0, maxSuggestions);
+    const top: SmartSuggestion[] = suggestions
+      .slice(0, maxSuggestions)
+      .map(({ consonantMatch: _, ...s }) => s);
 
     return {
       query,
@@ -102,6 +126,10 @@ export class SmartSuggestionService {
       ? trimmed
       : normalizeLatinToKiril(trimmed);
     return normalizePalochka(converted).toLowerCase();
+  }
+
+  private stripVowels(word: string): string {
+    return word.replace(/[аэыиоуеюяё]/g, '');
   }
 
   private levenshtein(a: string, b: string): number {

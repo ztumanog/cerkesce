@@ -171,7 +171,6 @@
       "HOWEVER",
       "HURRY",
       "IDLE",
-      "IJIRI_ZI_INCA_NEOKREPSI",
       "INCAPABLE",
       "INEXPERIENCED",
       "IN_A_HURRY",
@@ -903,7 +902,6 @@
       "L-1EGUSHOPS",
       "L-1EZHEKUE",
       "L-1EIZH-1ESEMEGUU",
-      "L-1EPTS11UPTS1",
       "L-1ERSER",
       "L-1ESHCHAKUE",
       "L-1ESHCHKHEDEDZEY",
@@ -1304,13 +1302,11 @@
       "L-DZHAUSHCHTEU",
       "L-DZHARY",
       "L-IHEN",
-      "L-IHAN",
       "L-IHYN",
       "L-HADEGHU",
       "L-UADE",
       "L-DZHAUR",
       "L-ZADE",
-      "L-HADE",
       "L-MADE",
       "L-DZHAREU",
       "L-BRITAN",
@@ -1520,7 +1516,6 @@
     "_source": "roots.json",
     "lexemeIds": [
       "L-AMAL",
-      "L-VERIFIED-02592",
       "L-AMALYNSHAGHE",
       "L-AMALYNSHE",
       "L-AMALSHY",
@@ -1547,7 +1542,6 @@
       "L-ANEKYLHXU",
       "L-NANE",
       "L-MEXQU",
-      "L-ZIUSHAN",
       "L-ZIUSHEN",
       "L-MEHANE",
       "L-ESHCHANE",
@@ -1565,7 +1559,6 @@
       "L-TANE",
       "L-ZIUNAGHUERE",
       "L-BELATSE",
-      "L-BELAH",
       "L-TANDZH",
       "L-ZYBZHANERE",
       "L-BELHTOKU",
@@ -1697,7 +1690,10 @@
       "WIFE_MOTHER",
       "WORN_OUT",
       "WOW",
-      "YEAR"
+      "YEAR",
+      "SIT_DOWN",
+      "BAGEL",
+      "PIECE"
     ],
     "rootForm": "анэш",
     "rootId": "R-ANA"
@@ -1954,7 +1950,6 @@
       "L-ARY",
       "L-ARYTI",
       "L-ARYGHE",
-      "L-ARYME",
       "L-ARYMI",
       "L-VERIFIED-02620",
       "L-WIKT-KBD-28104",
@@ -2428,7 +2423,8 @@
       "ARCTIC_FOX",
       "FOX",
       "FOX_HUNTER",
-      "THE_FOX_WHINES"
+      "THE_FOX_WHINES",
+      "DIARRHEA"
     ],
     "rootForm": "бажэ",
     "rootId": "R-BAZHA"
@@ -3246,7 +3242,6 @@
       "L-BGHUE",
       "L-SHCHIBL",
       "L-NUM-900",
-      "L-PKHEMBGHU",
       "L-DZHABGHU",
       "L-PKHEBGHU",
       "L-ABGHUE",
@@ -3273,7 +3268,6 @@
       "L-EBGHUANE",
       "L-EZEGHYRABGHU",
       "L-DZHABGHUMK-E",
-      "L-VERIFIED-00051",
       "L-VERIFIED-00101",
       "L-VERIFIED-00299",
       "L-VERIFIED-00473",
@@ -3289,7 +3283,6 @@
       "L-VERIFIED-02279",
       "L-VERIFIED-02625",
       "L-VERIFIED-02667",
-      "L-VERIFIED-02719",
       "L-NUM-NINETEEN",
       "L-KBD-00323",
       "L-KBD-00325",
@@ -3386,7 +3379,6 @@
       "L-APAZHEV-G12-27",
       "L-APAZHEV-XAB-18",
       "L-HAKUNOV-PLANT-180",
-      "L-ZEBGHODET-ADY",
       "L-ZEBGHEDET-KBD"
     ],
     "productivity": {
@@ -3475,7 +3467,9 @@
       "WEEPERS",
       "WIDE",
       "WIDTH",
-      "WRITE"
+      "WRITE",
+      "RUSH",
+      "NINTH"
     ],
     "rootForm": "бгъу",
     "rootId": "R-BGHW"
@@ -3493,7 +3487,6 @@
       "L-VERIFIED-00441",
       "L-VERIFIED-01324",
       "L-VERIFIED-02388",
-      "L-VERIFIED-02495",
       "L-VERIFIED-02658",
       "L-KBD-00353",
       "L-KBD-00354",
@@ -3565,7 +3558,6 @@
       "L-WIKT-KBD-28048",
       "L-BLAGUER",
       "L-HAKUNOV-PLANT-113",
-      "L-HAKUNOV-PLANT-114",
       "L-HAKUNOV-PLANT-115"
     ],
     "productivity": {
@@ -4013,7 +4005,8 @@
       "AGRICULTURE",
       "AUGERS_AND_DRILL_BITS_FOR_WOOD_O",
       "CENTERING_DRILL",
-      "TO_DRILL"
+      "TO_DRILL",
+      "DRILL"
     ],
     "morphemeIds": [],
     "notes": "Otomatik onarıldı (lexemes.json referansı)",
@@ -4411,7 +4404,10 @@
       "TEMPLATE_PATTERN",
       "TONGUE",
       "UTTERANCE",
-      "VANISH"
+      "VANISH",
+      "ALLEGORY",
+      "ARROW",
+      "RUSSIAN_LANGUAGE"
     ],
     "rootForm": "ещхь",
     "rootId": "R-BZE"
@@ -4613,8 +4609,7 @@
       "L-WIKT-KBD-28314",
       "L-WIKT-KBD-28327",
       "L-WIKT-KBD-29642",
-      "L-HAKUNOV-PLANT-109",
-      "L-HAKUNOV-PLANT-110"
+      "L-HAKUNOV-PLANT-109"
     ],
     "productivity": {
       "totalLexemes": 40,
@@ -4990,11 +4985,9 @@
     "id": "WF-BZHY",
     "_source": "roots.json",
     "lexemeIds": [
-      "L-BZHYH",
       "L-BZHYGHE",
       "L-BZHYGHEXER",
       "L-BZHYH-2",
-      "L-PCHAGHE",
       "L-BZHYN-2",
       "L-BZHY-2",
       "L-PCHAGHERE",
@@ -5141,9 +5134,7 @@
     "_source": "roots.json",
     "lexemeIds": [
       "L-BZYLKHUGHE",
-      "L-BZYLHFYGHE",
       "L-BZYLHFYGH",
-      "L-BZYU",
       "L-BZYGHE",
       "L-UKEEBZYN",
       "L-BZYUTSYF",
@@ -5215,7 +5206,8 @@
       "TO_HAVE_SOMEONE_CUT",
       "TRIM",
       "WOMAN",
-      "X_YEARS"
+      "X_YEARS",
+      "CRUSH"
     ],
     "rootForm": "бзы",
     "rootId": "R-BZY"
@@ -5326,13 +5318,11 @@
       "L-CHEM",
       "L-CHENZH",
       "L-CHESYRGEY",
-      "L-GHECHEREZYN",
       "L-CHESEY",
       "L-CHESHCHEY",
       "L-CHEU",
       "L-VERIFIED-00112",
       "L-VERIFIED-00560",
-      "L-VERIFIED-00678",
       "L-VERIFIED-00683",
       "L-VERIFIED-00708",
       "L-VERIFIED-01320",
@@ -5366,7 +5356,9 @@
       "ROTATE",
       "SHALLOW",
       "SUITCASE",
-      "YEAR"
+      "YEAR",
+      "MADAPOLAM",
+      "BOXWOOD"
     ],
     "rootForm": "чэрэ",
     "rootId": "R-CHA"
@@ -5461,11 +5453,7 @@
     "_source": "word_families.json",
     "lexemeIds": [
       "L-CHER",
-      "L-GHECHEN",
-      "L-CHEPKHYN",
-      "L-VERIFIED-00541",
-      "L-VERIFIED-02497",
-      "L-VERIFIED-02545"
+      "L-VERIFIED-02497"
     ],
     "productivity": {
       "totalLexemes": 6,
@@ -5594,7 +5582,6 @@
     "lexemeIds": [
       "L-VERIFIED-01960",
       "L-CHIYLHERYK-UE",
-      "L-K1AFECHIY",
       "L-KHEKHYGUE-37523"
     ],
     "productivity": {
@@ -5713,7 +5700,6 @@
     "lexemeIds": [
       "L-CHYN",
       "L-VERIFIED-00851",
-      "L-VERIFIED-02553",
       "L-KBD-05002",
       "L-CHYNSHCH-OPSHCH",
       "L-WIKT-KBD-28747",
@@ -5850,7 +5836,6 @@
     "_source": "word_families.json",
     "lexemeIds": [
       "L-DEMYK-YU",
-      "L-VERIFIED-02494",
       "L-VERIFIED-02578"
     ],
     "productivity": {
@@ -5903,7 +5888,6 @@
     "_source": "roots.json",
     "lexemeIds": [
       "L-DAGHUE",
-      "L-DAGHO",
       "L-DAGHYSTAN",
       "L-DAGON",
       "L-DAGHUENSHU",
@@ -6419,14 +6403,12 @@
     "_source": "roots.json",
     "lexemeIds": [
       "L-DESHXUEY",
-      "L-VERIFIED-00608",
       "L-KBD-01077",
       "L-ZEDESHX",
       "L-DESHXUE",
       "L-ZEDESHXE",
       "L-DESHKHUEYALE",
-      "L-HAKUNOV-PLANT-129",
-      "L-HAKUNOV-PLANT-130"
+      "L-HAKUNOV-PLANT-129"
     ],
     "productivity": {
       "lemmaCount": 9,
@@ -6573,7 +6555,6 @@
     "lexemeIds": [
       "L-DZHESH",
       "L-DZHENDZHESH",
-      "L-DZHERZ",
       "L-DZHENCH",
       "L-DZHELEN",
       "L-DZHEREZYN",
@@ -6822,7 +6803,8 @@
       "WOLF_HEART",
       "YESTERDAY",
       "YESTERDAY_EVENING",
-      "ZERYSCHYMYTU_KYZYF_EGESCH_YN"
+      "ZERYSCHYMYTU_KYZYF_EGESCH_YN",
+      "STRAIGHTEN"
     ],
     "morphemeIds": [],
     "notes": "Bos aile - sonra doldurulacak",
@@ -7002,7 +6984,8 @@
       "GOLDEN_LAMP",
       "GOLDSMITH",
       "SCEPTER",
-      "SILVER_THREAD"
+      "SILVER_THREAD",
+      "PEACOCK"
     ],
     "rootForm": "дыщэ",
     "rootId": "R-DYSHA"
@@ -7099,7 +7082,6 @@
       "L-XEDEN",
       "L-EDZEKEEZHYN",
       "L-IDZYN",
-      "L-BEDZER",
       "L-BEDZHYKH",
       "L-DEDZEN",
       "L-PYDZHEN",
@@ -7215,7 +7197,8 @@
       "TIN",
       "TOMATO",
       "TOOTHLESS",
-      "WILLOW"
+      "WILLOW",
+      "MOUTHFUL"
     ],
     "rootForm": "дзажэ",
     "rootId": "R-DZA"
@@ -7285,7 +7268,8 @@
       "TURKISH_ARMY",
       "TURN",
       "WITH_BIG",
-      "ZESHHUE_ZIIYETI"
+      "ZESHHUE_ZIIYETI",
+      "CASE_GRAMMAR"
     ],
     "morphemeIds": [],
     "notes": "Bos aile - sonra doldurulacak",
@@ -7741,7 +7725,8 @@
     "conceptIds": [
       "BIRDS_WLM",
       "DRINKING",
-      "DRUNKARD"
+      "DRUNKARD",
+      "TAVERN"
     ],
     "morphemeIds": [],
     "notes": "Otomatik onarıldı (lexemes.json referansı)",
@@ -8003,7 +7988,6 @@
     "notes": "Otomatik onarıldı (lexemes.json referansı)",
     "_source": "word_families.json",
     "lexemeIds": [
-      "L-EON",
       "L-VERIFIED-00703"
     ],
     "productivity": {
@@ -8786,7 +8770,6 @@
       "L-PLHYFE",
       "L-EGHEFEN",
       "L-UZYFE",
-      "L-TEFEN",
       "L-ZAFE",
       "L-IFEN",
       "L-KEEFEN",
@@ -8800,7 +8783,6 @@
       "L-MARZHE",
       "L-FEBZH",
       "L-FEDER",
-      "L-IGHEFEN",
       "L-XEFEN",
       "L-UFEN",
       "L-MARDE",
@@ -8810,7 +8792,6 @@
       "L-FETER",
       "L-FENSHE",
       "L-TAFE",
-      "L-FEGHEZEN",
       "L-FEKHUGH",
       "L-MYFEMYTS",
       "L-AZHEGHAFE",
@@ -8819,15 +8800,11 @@
       "L-MYZAXUE",
       "L-ZYUFEN",
       "L-FENDYRE",
-      "L-KEEFEXYN",
       "L-ZEFEZESHCH",
       "L-ZEMYFEGHU",
       "L-UDZXER",
       "L-MARSH",
       "L-FEKHU",
-      "L-GHEFEBEN",
-      "L-KEYSFEGHEGHU",
-      "L-TEGHEFEN",
       "L-KEYTFEGHEGHU",
       "L-MYZAFE",
       "L-LHFYGHE",
@@ -8839,7 +8816,6 @@
       "L-KEEBYFE",
       "L-MYZAGHE",
       "L-EFEREY",
-      "L-FEUSYN",
       "L-ZHAFE",
       "L-XUEFESHCHEN",
       "L-PSAFE",
@@ -8850,28 +8826,23 @@
       "L-FEGHECHEFYN",
       "L-MAFERE",
       "L-FEMYKHOU",
-      "L-FESAKEYN",
       "L-BYDZAFE",
       "L-FETYDZHEN",
       "L-DYSHCHAFE",
       "L-FEND",
       "L-UDZYZH",
       "L-FECHEFEU",
-      "L-ZEFEDIZ",
       "L-MARKE",
       "L-FEDEN",
       "L-ZEFEHYSYZH",
-      "L-ZYSHCHYFEN",
       "L-FEPEN",
       "L-KEYZYXEGHEFEN",
       "L-KUASH",
-      "L-THAMAFE",
       "L-DELAFE",
       "L-XEFYN",
       "L-HEDZHAFE",
       "L-FEGHEUTSUN",
       "L-FEMYF",
-      "L-XEGHEFEN",
       "L-FEKUELAY",
       "L-MEFEK",
       "L-UFE",
@@ -8924,7 +8895,6 @@
       "L-VERIFIED-01294",
       "L-VERIFIED-01311",
       "L-VERIFIED-01315",
-      "L-VERIFIED-01386",
       "L-VERIFIED-01399",
       "L-VERIFIED-01415",
       "L-VERIFIED-01488",
@@ -8945,12 +8915,10 @@
       "L-VERIFIED-02309",
       "L-VERIFIED-02330",
       "L-VERIFIED-02379",
-      "L-VERIFIED-02452",
       "L-VERIFIED-02490",
       "L-VERIFIED-02518",
       "L-VERIFIED-02530",
       "L-VERIFIED-02572",
-      "L-VERIFIED-02652",
       "L-VERIFIED-02654",
       "L-VERIFIED-02665",
       "L-VERIFIED-02682",
@@ -9203,7 +9171,9 @@
       "WHO",
       "WHOLLY",
       "WORTHY_EACH_OTHER",
-      "YOU"
+      "YOU",
+      "LEATHER_CORD",
+      "GREYHOUND"
     ],
     "rootForm": "фэд",
     "rootId": "R-FE"
@@ -9239,9 +9209,7 @@
       "L-MAFE",
       "L-TUTYN",
       "L-DELE",
-      "L-SYHAT",
       "L-DELAGHE",
-      "L-MAFEXER",
       "L-DELEN-KBD",
       "L-GAFE",
       "L-MYDELE",
@@ -9781,7 +9749,8 @@
       "TOGETHER",
       "TOGETHER_ADV",
       "UNSEEMLY",
-      "WITHOUT_COMPANION"
+      "WITHOUT_COMPANION",
+      "ALWAYS"
     ],
     "morphemeIds": [],
     "notes": "Bos aile - sonra doldurulacak",
@@ -9809,12 +9778,9 @@
       "L-IGHESYK-YN",
       "L-VERIFIED-00554",
       "L-VERIFIED-00658",
-      "L-VERIFIED-00669",
       "L-VERIFIED-00857",
       "L-VERIFIED-02352",
-      "L-VERIFIED-02408",
       "L-VERIFIED-02443",
-      "L-VERIFIED-02516",
       "L-VERIFIED-02552",
       "L-KBD-01531",
       "L-KBD-02054",
@@ -9887,7 +9853,6 @@
       "L-VERIFIED-02043",
       "L-VERIFIED-02208",
       "L-VERIFIED-02407",
-      "L-VERIFIED-02424",
       "L-VERIFIED-02571",
       "L-KBD-00629",
       "L-KBD-00640",
@@ -10035,7 +10000,6 @@
       "L-WIKT-KBD-37325",
       "L-WIKT-KBD-37326",
       "L-ABAZE-P4-012",
-      "L-ABAZE-P6-006",
       "L-ABAZE-P7-012",
       "L-ABAZE-P7-014",
       "L-ZYGUESH",
@@ -10152,7 +10116,6 @@
       "MEET",
       "MERCILESS",
       "METAL_SCRAP",
-      "MISTLETOE",
       "MOLD",
       "MORE_THAN",
       "MOWING_TIME",
@@ -10215,7 +10178,8 @@
       "WITHIN",
       "WORK",
       "YEAR",
-      "YELLOW"
+      "YELLOW",
+      "BASS_KEYS"
     ],
     "rootForm": "гъуэ",
     "rootId": "R-GHWALH"
@@ -10780,7 +10744,9 @@
       "WORD",
       "WORRY",
       "XIPHOID_CARTILAGE_OF_THE_CHEST",
-      "YARD"
+      "YARD",
+      "DISAGREEMENT",
+      "MUSHROOM"
     ],
     "morphemeIds": [
       "M-F1E",
@@ -10795,13 +10761,11 @@
       "L-GUF1EN",
       "L-GUBZHYGE",
       "L-GURYYUEN",
-      "L-GUBZH",
       "L-GUSH1E",
       "L-GUSHCHYE",
       "L-GURYYUEZHYN",
       "L-GUSHHUE",
       "L-GUC1YQ1U",
-      "L-GUK1EGHU",
       "L-GUKHELH",
       "L-GUPSAF",
       "L-GULHYTE",
@@ -10846,7 +10810,6 @@
       "L-SYSHCHOGUGH",
       "L-GURYH",
       "L-GUPSEXUGHUE",
-      "L-GUPSHYSE",
       "L-GUBZYGHAGHE",
       "L-GUBZHAUE",
       "L-GUZEGHEGHUE",
@@ -10854,7 +10817,6 @@
       "L-GUPSEXUU",
       "L-ZEGUHENYGHE",
       "L-EGUPSHYSEN",
-      "L-GURYT",
       "L-GULHYTENSHEU",
       "L-GUKEANE",
       "L-GUZAVEU",
@@ -10869,7 +10831,6 @@
       "L-GUGHUU",
       "L-TEGHEGUSHXUEN",
       "L-TEGUSHXUENYGHE",
-      "L-KEEUGUPSHYSYN",
       "L-EMYGUPSHYSEU",
       "L-GUZHEYAUE",
       "L-GUPEM",
@@ -10880,15 +10841,12 @@
       "L-GUZERYDZE",
       "L-GUBZYGHEU",
       "L-GUAKHUE",
-      "L-GUKEAU",
       "L-GUZAVE",
       "L-GUZHEIGHUE",
       "L-GUXAKHO",
-      "L-GUBZHYN-ADY",
       "L-MEGUZAVE",
       "L-GUSHCHHE",
       "L-GUKEINEZH",
-      "L-GUNAH",
       "L-GUAPAGHE",
       "L-GUKEYDEZHYNSHE",
       "L-GURYLH",
@@ -10898,14 +10856,12 @@
       "L-GUADZ",
       "L-KEEGHEGUGHEN",
       "L-EGUGHUNYGHE",
-      "L-EMYGUGHOU",
       "L-GURYXUE",
       "L-GULHYTENSHE",
       "L-GHEGUGHENYGHE",
       "L-EMYGUGHUU",
       "L-GHEGUGHEN",
       "L-GUZEGU",
-      "L-GUBZHYGHE",
       "L-EGUXYN",
       "L-GUANE",
       "L-GUHEN",
@@ -10915,18 +10871,15 @@
       "L-GUMYZAGHE",
       "L-GUPSHYS",
       "L-EGUGHOU",
-      "L-GHEGUBZHYN",
       "L-USHCHYGUN",
       "L-GUKEYDEMYZH",
       "L-GUBZYGH",
-      "L-GUSHXO",
       "L-KEEGUBZHAUE",
       "L-GUARTSE",
       "L-KEEGUBZHA",
       "L-GUMAXE",
       "L-GUNEF",
       "L-GUBZHYNYGHE",
-      "L-KEEGUBZHYN-ADY",
       "L-GUSHCHTE",
       "L-XEGUPSHYSYHAN",
       "L-GULHYTENYGH",
@@ -10948,12 +10901,10 @@
       "L-GUKEEK",
       "L-ZEGURYMY-UENYGHE",
       "L-GUSHCHY-EUXYGH",
-      "L-GUSHCHYK-YGHO",
       "L-GUMEK-YN",
       "L-GUEMY-U",
       "L-GUMASHCH-E",
       "L-TEGUSHXUEGHUAF-E",
-      "L-GURYGHE-ON",
       "L-GUSHCHY-EGHU",
       "L-GURY-ON",
       "L-KEEGUSHCHY-EN",
@@ -10985,12 +10936,10 @@
       "L-VERIFIED-01113",
       "L-VERIFIED-01203",
       "L-VERIFIED-01288",
-      "L-VERIFIED-01353",
       "L-VERIFIED-01361",
       "L-VERIFIED-01404",
       "L-VERIFIED-01429",
       "L-VERIFIED-01446",
-      "L-VERIFIED-01512",
       "L-VERIFIED-01529",
       "L-VERIFIED-01594",
       "L-VERIFIED-01622",
@@ -11481,7 +11430,6 @@
       "L-SHCH1EGUA",
       "L-GUAK1UASHCH1E",
       "L-GUAK1UESHCH1",
-      "L-GUAUEZHAKUE",
       "L-GUPEGU",
       "L-GUNAG",
       "L-GUNEGU",
@@ -11545,7 +11493,6 @@
       "L-GHY",
       "L-GHYUE",
       "L-GHYGHE",
-      "L-VERIFIED-02503",
       "L-GHYNANE",
       "L-GHYNTS-U",
       "L-GHYZH",
@@ -11566,27 +11513,6 @@
     },
     "rootForm": "гъын",
     "rootId": "R-GY"
-  },
-  {
-    "id": "WF-GYE",
-    "rootIds": [
-      "R-GYE"
-    ],
-    "conceptIds": [
-      "DERS"
-    ],
-    "morphemeIds": [],
-    "notes": "Otomatik onarıldı (lexemes.json referansı)",
-    "_source": "word_families.json",
-    "lexemeIds": [
-      "L-GYE-ADY"
-    ],
-    "productivity": {
-      "totalLexemes": 1,
-      "corpusFrequency": 20
-    },
-    "rootForm": "гые",
-    "rootId": "R-GYE"
   },
   {
     "id": "WF-GYN",
@@ -12180,7 +12106,8 @@
       "WORLD",
       "WORM",
       "WORRY",
-      "YELLOW"
+      "YELLOW",
+      "GREYHOUND"
     ],
     "rootForm": "хьэ",
     "rootId": "R-HAE"
@@ -12192,7 +12119,6 @@
       "L-KHEN",
       "L-ZEHEN",
       "L-ZEZYHE",
-      "L-ZEHAN",
       "L-ZEHENYGHE",
       "L-ZEHENEY",
       "L-APAZHEV-P2-006",
@@ -12207,7 +12133,6 @@
       "CARRY",
       "CARRYING",
       "MEET",
-      "SUPERVISE",
       "VISIT"
     ],
     "rootForm": "зехь",
@@ -12483,7 +12408,8 @@
       "SECRETLY",
       "STRIVE_FOR_RUSH",
       "TELL_SB",
-      "WELL"
+      "WELL",
+      "INTERJECTION"
     ],
     "morphemeIds": [],
     "notes": "Otomatik onarıldı (lexemes.json referansı)",
@@ -12638,7 +12564,6 @@
       "L-IN",
       "L-INYZH",
       "L-NESHCHXQEIN",
-      "L-ULHYIN",
       "L-DIN",
       "L-KEIN",
       "L-INU",
@@ -12655,11 +12580,9 @@
       "L-DEPKE",
       "L-DEPSHCHEIN",
       "L-KEIHAN",
-      "L-SATYU",
       "L-KEICHYN",
       "L-KEIGHEZHYN",
       "L-MASHIN",
-      "L-UGHOIN",
       "L-INYSHXUE",
       "L-KEEGHEKHEIN",
       "L-PRINTSIP",
@@ -12717,8 +12640,6 @@
       "L-DEDZEIN",
       "L-KEITKH",
       "L-MYIN",
-      "L-GHESEIN-ADY",
-      "L-KEICHYN-ADY",
       "L-KEINA",
       "L-INZHIR",
       "L-KINO",
@@ -12742,7 +12663,6 @@
       "L-KHEINYGHE",
       "L-KEISHCH-YN",
       "L-K-YIN",
-      "L-VERIFIED-00053",
       "L-VERIFIED-00177",
       "L-VERIFIED-00231",
       "L-VERIFIED-00314",
@@ -13076,7 +12996,10 @@
       "WALL",
       "WEAR_OUT",
       "WOMAN",
-      "WORRY"
+      "WORRY",
+      "LEZGIN",
+      "FIG",
+      "VITAMIN"
     ],
     "rootForm": "ин",
     "rootId": "R-IN"
@@ -13127,30 +13050,6 @@
     },
     "rootForm": "Ӏоф",
     "rootId": "R-IOF"
-  },
-  {
-    "id": "WF-ION",
-    "rootIds": [
-      "R-ON",
-      "R-ONTAGHE"
-    ],
-    "conceptIds": [
-      "CROOKED",
-      "FALL"
-    ],
-    "morphemeIds": [],
-    "notes": "Otomatik onarıldı (lexemes.json referansı)",
-    "_source": "word_families.json",
-    "lexemeIds": [
-      "L-ION",
-      "L-ONT-AGHE"
-    ],
-    "productivity": {
-      "totalLexemes": 2,
-      "corpusFrequency": 24
-    },
-    "rootForm": "ион",
-    "rootId": null
   },
   {
     "id": "WF-IS",
@@ -14042,6 +13941,7 @@
       "L-KUEDK1E",
       "L-IUZHREY",
       "L-KUEZYR",
+      "L-KEARUUSHXUE",
       "L-VERIFIED-00182",
       "L-KBD-02114",
       "L-KBD-02302",
@@ -14052,8 +13952,7 @@
       "L-WIKT-KBD-28532",
       "L-WIKT-KBD-35177",
       "L-WIKT-KBD-35178",
-      "L-WIKT-KBD-35179",
-      "L-KEARUUSHXUE"
+      "L-WIKT-KBD-35179"
     ],
     "productivity": {
       "totalLexemes": 18,
@@ -14073,7 +13972,8 @@
       "POTATO",
       "POWER",
       "STRONG",
-      "SUPPORT_AID"
+      "SUPPORT_AID",
+      "THIGH"
     ],
     "rootForm": "къару",
     "rootId": "R-KA"
@@ -15438,7 +15338,11 @@
       "WALK",
       "WARM",
       "WEAPON",
-      "WHEY"
+      "WHEY",
+      "TOUSLE",
+      "STROLL",
+      "STORAGE",
+      "SAG"
     ],
     "morphemeIds": [],
     "notes": "C-9.3 yeni aile. Korumak kok ailesi. Wiktionary kaniti.",
@@ -15483,12 +15387,10 @@
       "L-KEEKHUGHE",
       "L-KEEXUTENYGHE",
       "L-KEEMYKHUA",
-      "L-KEEGHOTYN",
       "L-KHAXE",
       "L-KHE-2",
       "L-KHUZH-2",
       "L-KEELHYKHUEN",
-      "L-KEEUBYTYN",
       "L-KEEDABE",
       "L-KEEREGHUL",
       "L-KEEBZHYN",
@@ -15503,7 +15405,6 @@
       "L-ZYSHCHYKHUMEN",
       "L-KEEGHAZE",
       "L-KEEGHEPLHYN",
-      "L-UKHUMEN",
       "L-KEEZYUKHUREIH",
       "L-KEEGHEZEZHYN",
       "L-KEENZHAL",
@@ -15571,13 +15472,11 @@
       "L-KEE-ON",
       "L-KEESHCH-YN",
       "L-KHUMAP-E",
-      "L-KEEK-ON",
       "L-KEEK-UHAN",
       "L-KEEGHEK-YZHYN",
       "L-KEEK-YN",
       "L-UKHUMAK-O",
       "L-KEEK-YRE",
-      "L-KEE-OTEN",
       "L-KEEK-UHAK-UE",
       "L-KEEK-YGH",
       "L-KEEZYSHCH",
@@ -15597,9 +15496,7 @@
       "L-VERIFIED-00559",
       "L-VERIFIED-00595",
       "L-VERIFIED-00607",
-      "L-VERIFIED-00626",
       "L-VERIFIED-00661",
-      "L-VERIFIED-00702",
       "L-VERIFIED-00822",
       "L-VERIFIED-00853",
       "L-VERIFIED-00854",
@@ -15644,7 +15541,6 @@
       "L-VERIFIED-02556",
       "L-VERIFIED-02584",
       "L-VERIFIED-02588",
-      "L-VERIFIED-02648",
       "L-KBD-00292",
       "L-KBD-00293",
       "L-KBD-00294",
@@ -16208,7 +16104,10 @@
       "WOO",
       "YARD",
       "YIGIN",
-      "YOGURT"
+      "YOGURT",
+      "SAG",
+      "SHAVE",
+      "SPICE"
     ],
     "morphemeIds": [],
     "notes": "Bos aile - sonra doldurulacak",
@@ -16230,7 +16129,6 @@
       "L-XYT1YGU",
       "L-EPXA",
       "L-XYME",
-      "L-PEGHYMBAR",
       "L-XYM",
       "L-TEXYN",
       "L-KEYXEXYN",
@@ -16242,7 +16140,6 @@
       "L-KEYTEXYN",
       "L-XEKHUE",
       "L-UXYGHE",
-      "L-XEHAN",
       "L-KEIXYN",
       "L-PXYDZA",
       "L-ZETEXYN",
@@ -16260,10 +16157,8 @@
       "L-DIHEXYN",
       "L-ISHXYN",
       "L-XYHE",
-      "L-XEKHON",
       "L-XEXYN",
       "L-ZEPKERYXYN",
-      "L-TEKHON",
       "L-EXUEXYN",
       "L-KEYDEHEXYN",
       "L-ZETELH",
@@ -16287,7 +16182,6 @@
       "L-EHEXYN",
       "L-XEKHUENYGHE",
       "L-ZETEKUETEN",
-      "L-EGHEZYXYGHEU",
       "L-SHCHXYN",
       "L-EKUEXYN",
       "L-ZETEMYXUENYGHE",
@@ -16331,7 +16225,6 @@
       "L-KEEDZYXYN",
       "L-KEYTEXYNYGHE",
       "L-PYHAN",
-      "L-XEKHO",
       "L-EPXYGH",
       "L-ZETEUTYN",
       "L-ZEBGRYXYN",
@@ -16343,7 +16236,6 @@
       "L-EXUEXYNYGHE",
       "L-KEYXEXYNYGHE",
       "L-XYN",
-      "L-ZETELHHAN",
       "L-ZYKEIXYN",
       "L-ZEPXYN",
       "L-ZETETKHYN",
@@ -16366,7 +16258,6 @@
       "L-ZEPXYNYGHE",
       "L-RIXYGH",
       "L-GOHAN",
-      "L-XYE",
       "L-EKHUENYN",
       "L-XEXYNYGHE",
       "L-KEETKHUXYN",
@@ -16408,7 +16299,6 @@
       "L-SHXY-EN",
       "L-KEE-YXYNYGHE",
       "L-ZE-YGHEHAN",
-      "L-ZE-YHAN",
       "L-VERIFIED-00031",
       "L-VERIFIED-00032",
       "L-VERIFIED-00036",
@@ -16431,7 +16321,6 @@
       "L-VERIFIED-00565",
       "L-VERIFIED-00590",
       "L-VERIFIED-00598",
-      "L-VERIFIED-00616",
       "L-VERIFIED-00728",
       "L-VERIFIED-00734",
       "L-VERIFIED-00790",
@@ -16469,7 +16358,6 @@
       "L-VERIFIED-01421",
       "L-VERIFIED-01428",
       "L-VERIFIED-01459",
-      "L-VERIFIED-01530",
       "L-VERIFIED-01591",
       "L-VERIFIED-01648",
       "L-VERIFIED-01693",
@@ -17003,19 +16891,15 @@
     "conceptIds": [
       "DISAPPEAR",
       "GO",
-      "INSIDE",
-      "PERDITION"
+      "INSIDE"
     ],
     "morphemeIds": [],
     "notes": "Otomatik onarıldı (lexemes.json referansı)",
     "_source": "word_families.json",
     "lexemeIds": [
       "L-K-O",
-      "L-K-ON",
       "L-K-OTS",
-      "L-K-OTS-YM",
-      "L-K-ODYN",
-      "L-K-ODYP-E"
+      "L-K-OTS-YM"
     ],
     "productivity": {
       "totalLexemes": 6,
@@ -17345,7 +17229,6 @@
     "_source": "word_families.json",
     "lexemeIds": [
       "L-KEO",
-      "L-KEODYY",
       "L-KEOKHU",
       "L-KEOS",
       "L-KEOGHU",
@@ -17353,7 +17236,6 @@
       "L-KEOU",
       "L-KEOSHCH",
       "L-KEOPS",
-      "L-KEOLEN",
       "L-KEOK-UE",
       "L-GHEK-ON",
       "L-KEOK-YP-E",
@@ -17562,24 +17444,6 @@
     ],
     "rootForm": "къулей",
     "rootId": "R-KU"
-  },
-  {
-    "id": "WF-KUANDZH",
-    "conceptIds": [
-      "MAGPIE"
-    ],
-    "morphemeIds": [],
-    "notes": "Kus ailesi - saksagan",
-    "_source": "roots.json",
-    "lexemeIds": [
-      "L-KUANDZH"
-    ],
-    "productivity": {
-      "totalLexemes": 1,
-      "corpusFrequency": 4
-    },
-    "rootForm": "къандж",
-    "rootId": "R-KUANDZH"
   },
   {
     "id": "WF-KUEREDERE",
@@ -17792,7 +17656,6 @@
       "L-DEK-OEN",
       "L-DEK-OYAGH",
       "L-DEK-UEIP-E",
-      "L-VERIFIED-00681",
       "L-VERIFIED-02350",
       "L-PROMPT-00012",
       "L-KBD-01031",
@@ -18369,16 +18232,13 @@
       "L-LHAGHUE",
       "L-GHELHEGHUEN",
       "L-ELHEGHU",
-      "L-KEEGHELHEGHON",
       "L-EGHELHAGHUN",
       "L-LHAGHU",
       "L-EGHELHEGHUN",
       "L-PLHAGHU",
       "L-ZYGHELHAGHUE",
       "L-YALHYTE",
-      "L-ZYLHEGHURER",
       "L-PLHYN",
-      "L-KEELHEGHON",
       "L-PLHYR",
       "L-GHELHEGHUENYGHE",
       "L-KEEGHELHEGHUENYGHE",
@@ -18387,7 +18247,6 @@
       "L-SHCHALHXUA",
       "L-LHAGHUMYKHUNYGHE",
       "L-BOLHAGHU",
-      "L-GHELHEGHON",
       "L-LHAGHUNLHAGHU",
       "L-KEEGHELHEGHUA",
       "L-KEELHAGHUN",
@@ -18447,8 +18306,7 @@
       "L-APAZHEV-P2-021",
       "L-APAZHEV-P2-037",
       "L-APAZHEV-P2-042",
-      "L-APAZHEV-G8-13",
-      "L-LHAGHUNYGH-ADY"
+      "L-APAZHEV-G8-13"
     ],
     "productivity": {
       "totalLexemes": 86,
@@ -18501,7 +18359,8 @@
       "UNPLEASANT",
       "UNTRODDEN",
       "VISIBLE",
-      "VISITATION"
+      "VISITATION",
+      "SHOW_OFF"
     ],
     "rootForm": "лъагъу",
     "rootId": "R-LA_1"
@@ -18732,7 +18591,6 @@
       "L-VERIFIED-01606",
       "L-VERIFIED-01790",
       "L-VERIFIED-01833",
-      "L-VERIFIED-02496",
       "L-KBD-01046",
       "L-KBD-01047",
       "L-KBD-01447",
@@ -19535,7 +19393,9 @@
       "WRINKLE",
       "WRITE",
       "YON",
-      "YOU"
+      "YOU",
+      "SHORT",
+      "INFANTRY"
     ],
     "morphemeIds": [],
     "notes": "Ayak/bacak ailesi (лъэ). Somatik kok. Corpus: 10.729 kullanim.",
@@ -19547,12 +19407,9 @@
       "L-LHEPS",
       "L-LHEUZHY",
       "L-LHEGUA",
-      "L-LHEMYDJ",
       "L-LHESHCH",
-      "L-LHENYQO",
       "L-LHY",
       "L-KHEZYR",
-      "L-LHEGHUN",
       "L-KUERYLHXU",
       "L-LHEPXHUAMBE",
       "L-LHEDAKHE",
@@ -19564,7 +19421,6 @@
       "L-LHEGUDYGHUE",
       "L-LHE",
       "L-LHEPQU",
-      "L-LHESHEU",
       "L-HEKUM",
       "L-HEUE",
       "L-LHESH",
@@ -19596,7 +19452,6 @@
       "L-HEZYRU",
       "L-PISMO",
       "L-LHEPED",
-      "L-LHEKHAN",
       "L-LHYTEN",
       "L-HEKU",
       "L-LHEFYN",
@@ -19609,7 +19464,6 @@
       "L-LHES",
       "L-LHEU",
       "L-LHEPSHCH",
-      "L-ILHHAN",
       "L-HETYR",
       "L-LHESHCHYDZHE",
       "L-HELYVE",
@@ -19703,7 +19557,6 @@
       "L-LHE-ES",
       "L-HESHCH-AGHE",
       "L-UZHAZHE",
-      "L-VERIFIED-00048",
       "L-VERIFIED-00096",
       "L-VERIFIED-00103",
       "L-VERIFIED-00109",
@@ -19721,11 +19574,9 @@
       "L-VERIFIED-00449",
       "L-VERIFIED-00463",
       "L-VERIFIED-00494",
-      "L-VERIFIED-00544",
       "L-VERIFIED-00588",
       "L-VERIFIED-00596",
       "L-VERIFIED-00620",
-      "L-VERIFIED-00630",
       "L-VERIFIED-00700",
       "L-VERIFIED-00763",
       "L-VERIFIED-00803",
@@ -19741,7 +19592,6 @@
       "L-VERIFIED-01334",
       "L-VERIFIED-01344",
       "L-VERIFIED-01406",
-      "L-VERIFIED-01468",
       "L-VERIFIED-01478",
       "L-VERIFIED-01493",
       "L-VERIFIED-01605",
@@ -19771,7 +19621,6 @@
       "L-VERIFIED-02604",
       "L-VERIFIED-02609",
       "L-VERIFIED-02639",
-      "L-VERIFIED-02657",
       "L-LHEGUAN",
       "L-PLANT-014",
       "L-PROMPT-00014",
@@ -20578,7 +20427,6 @@
       "L-L-ESHCH-YGHUE",
       "L-L-YK-UE",
       "L-L-YKHUZH",
-      "L-L-YK-O",
       "L-L-YUK",
       "L-L-YSHCH-E",
       "L-KBD-00015",
@@ -20865,7 +20713,6 @@
       "L-LYDU",
       "L-LYDZHE",
       "L-BASHCHLHYKE",
-      "L-VERIFIED-01544",
       "L-VERIFIED-01580",
       "L-VERIFIED-02010",
       "L-KBD-01692",
@@ -20908,7 +20755,8 @@
       "SERVANT",
       "SHINE",
       "TEAR_APART",
-      "UNITE"
+      "UNITE",
+      "BONE"
     ],
     "rootForm": "лъыкъ",
     "rootId": "R-LY"
@@ -20943,7 +20791,6 @@
       "L-ALYH-ALYH",
       "L-ALYDZH",
       "L-VERIFIED-01755",
-      "L-VERIFIED-02606",
       "L-KBD-00275",
       "L-LYGHEDZ",
       "L-LYGHEGHUA",
@@ -21392,8 +21239,7 @@
       "L-MEZASHCHKHE",
       "L-MEZESHCH1E",
       "L-MAZEDALE",
-      "L-APAZHEV-G9-06",
-      "L-MEZENYQHU-ADY"
+      "L-APAZHEV-G9-06"
     ],
     "productivity": {
       "totalLexemes": 24,
@@ -21469,7 +21315,6 @@
       "L-WIKT-KBD-34642",
       "L-WIKT-KBD-34706",
       "L-WIKT-KBD-36596",
-      "L-MEKHYGE",
       "L-APAZHEV-G9-16"
     ],
     "productivity": {
@@ -21490,7 +21335,6 @@
       "L-MELYKHUE",
       "L-MELHATE",
       "L-MELYFE",
-      "L-MELAKHO",
       "L-MELE-ICH",
       "L-MELAK-E",
       "L-VERIFIED-00265",
@@ -21931,7 +21775,6 @@
       "L-MY-ERYSE",
       "L-WIKT-KBD-29160",
       "L-ZEPYMYUU",
-      "L-MYE",
       "L-MYDEZH",
       "L-MYZHEY",
       "L-MYSYS",
@@ -21959,7 +21802,6 @@
       "L-YAMYLEYUE",
       "L-YAMYLEY",
       "L-KEAMYLYFE",
-      "L-XEMYTEU",
       "L-MEKUEAUE",
       "L-MYLYLHE",
       "L-MEKUEMYLE",
@@ -21976,7 +21818,6 @@
       "L-VERIFIED-01616",
       "L-VERIFIED-01843",
       "L-VERIFIED-02124",
-      "L-VERIFIED-02416",
       "L-VERIFIED-02598",
       "L-VERIFIED-02685",
       "L-KBD-03546",
@@ -22041,7 +21882,6 @@
       "SWARTHY",
       "TREE",
       "UNUSUAL",
-      "WITHOUT",
       "YEAR"
     ],
     "rootForm": "мэкъ",
@@ -22104,8 +21944,7 @@
       "L-WIKT-KBD-29599",
       "L-MYSHCHER",
       "L-HAKUNOV-PLANT-177",
-      "L-HAKUNOV-PLANT-178",
-      "L-HAKUNOV-PLANT-179"
+      "L-HAKUNOV-PLANT-178"
     ],
     "productivity": {
       "totalLexemes": 13,
@@ -22239,7 +22078,9 @@
       "STONE_WALL",
       "TOY",
       "TUFF_STONE",
-      "WHETSTONE"
+      "WHETSTONE",
+      "BRONZE",
+      "FOOL"
     ],
     "rootForm": "мывэ",
     "rootId": "R-MYV"
@@ -22562,7 +22403,6 @@
       "L-NEGU",
       "L-NEBZHYTS",
       "L-NE-BLIND",
-      "L-NAPS",
       "L-NEPC1Y",
       "L-NESHXH",
       "L-NEPSEY",
@@ -22614,7 +22454,6 @@
       "L-NESHKHEY",
       "L-NEZHEGUZHE",
       "L-NEKHEY",
-      "L-NERYLHEGHU",
       "L-NERYLHAGHUU",
       "L-NECHYH",
       "L-NEKHYBER",
@@ -22646,14 +22485,12 @@
       "L-NEMYSYNSHAGHE",
       "L-NEXUGHE",
       "L-NERYLHEGHOU",
-      "L-GHENEFEN",
       "L-NEPLHEGHU",
       "L-NESHKHEIN",
       "L-GHENEXUEN",
       "L-NEXUNE",
       "L-NEGHUNE",
       "L-NESHCHANE",
-      "L-NEPENCH",
       "L-NEBGYRISHCH",
       "L-EYANE",
       "L-NEMYSYNSHEU",
@@ -23006,7 +22843,6 @@
       "L-NES",
       "L-MYHENE",
       "L-MYKHUN",
-      "L-RENEU",
       "L-NESU",
       "L-SHCHEGHEZHAGHEU",
       "L-MASHINE",
@@ -23059,7 +22895,6 @@
       "L-MYKHUNYGHE",
       "L-UEZDZHYNE",
       "L-NY-ADY",
-      "L-ZENEKEOKUEN",
       "L-KEYTENEN",
       "L-MYKHUA",
       "L-SONDEDZHER",
@@ -23182,9 +23017,7 @@
       "L-VERIFIED-01444",
       "L-VERIFIED-01447",
       "L-VERIFIED-01454",
-      "L-VERIFIED-01496",
       "L-VERIFIED-01499",
-      "L-VERIFIED-01510",
       "L-VERIFIED-01521",
       "L-VERIFIED-01617",
       "L-VERIFIED-01641",
@@ -23213,7 +23046,6 @@
       "L-VERIFIED-02447",
       "L-VERIFIED-02451",
       "L-VERIFIED-02507",
-      "L-VERIFIED-02538",
       "L-VERIFIED-02559",
       "L-VERIFIED-02568",
       "L-VERIFIED-02594",
@@ -23463,8 +23295,7 @@
       "L-APAZHEV-G9-19",
       "L-APAZHEV-G10-05",
       "L-APAZHEV-G12-09",
-      "L-APAZHEV-XAB-10",
-      "L-PSHYNAO-ADY"
+      "L-APAZHEV-XAB-10"
     ],
     "productivity": {
       "totalLexemes": 468,
@@ -23717,7 +23548,11 @@
       "YELLOW",
       "YOKE_PADDING",
       "YOUNGEST",
-      "ZURNA"
+      "ZURNA",
+      "DISCIPLINE",
+      "NOT_ONLY",
+      "CLAY",
+      "WALNUT"
     ],
     "rootForm": "нэ"
   },
@@ -23748,7 +23583,6 @@
       "L-VERIFIED-01359",
       "L-VERIFIED-01582",
       "L-VERIFIED-02446",
-      "L-VERIFIED-02493",
       "L-VERIFIED-02613",
       "L-KBD-03684",
       "L-KBD-03688",
@@ -23799,7 +23633,8 @@
       "NOT",
       "SADNESS",
       "SHAME",
-      "SULLENLY"
+      "SULLENLY",
+      "UNFRIENDLY"
     ],
     "rootForm": "нэ"
   },
@@ -23820,8 +23655,6 @@
     "lexemeIds": [
       "L-NEXULHE",
       "L-NEFYN",
-      "L-KEENEFYN",
-      "L-KEENEFEN",
       "L-VERIFIED-01534",
       "L-VERIFIED-02449",
       "L-KBD-03724",
@@ -23885,7 +23718,6 @@
       "L-VERIFIED-00086",
       "L-VERIFIED-01254",
       "L-VERIFIED-01646",
-      "L-VERIFIED-02359",
       "L-VERIFIED-02400",
       "L-VERIFIED-02436",
       "L-KBD-03675",
@@ -23920,7 +23752,8 @@
       "SOCIABLE",
       "TELESCOPE",
       "VISIBILITY",
-      "VISION"
+      "VISION",
+      "INVISIBLE"
     ],
     "rootForm": "нэ"
   },
@@ -24203,7 +24036,6 @@
       "L-NYKUEAKUEE",
       "L-ZENYKUEEKUEN",
       "L-ENYKUEEKUEN",
-      "L-NYKEO",
       "L-VERIFIED-00230",
       "L-VERIFIED-01985",
       "L-VERIFIED-02317",
@@ -24325,27 +24157,6 @@
     "rootId": "R-NYK"
   },
   {
-    "id": "WF-NYO",
-    "rootIds": [
-      "R-NYO"
-    ],
-    "conceptIds": [
-      "PERSON"
-    ],
-    "morphemeIds": [],
-    "notes": "Otomatik onarıldı (lexemes.json referansı)",
-    "_source": "word_families.json",
-    "lexemeIds": [
-      "L-NYO-ADY"
-    ],
-    "productivity": {
-      "totalLexemes": 1,
-      "corpusFrequency": 16
-    },
-    "rootForm": "ныо",
-    "rootId": "R-NYO"
-  },
-  {
     "id": "WF-NYP",
     "rootIds": [
       "R-NYP"
@@ -24433,27 +24244,6 @@
     "rootId": "R-BZH"
   },
   {
-    "id": "WF-OD",
-    "rootIds": [
-      "R-OD"
-    ],
-    "conceptIds": [
-      "THIN"
-    ],
-    "morphemeIds": [],
-    "notes": "Otomatik onarıldı (lexemes.json referansı)",
-    "_source": "word_families.json",
-    "lexemeIds": [
-      "L-OD-ADY"
-    ],
-    "productivity": {
-      "totalLexemes": 1,
-      "corpusFrequency": 12
-    },
-    "rootForm": "од",
-    "rootId": "R-OD"
-  },
-  {
     "id": "WF-ODY",
     "rootIds": [
       "R-ODY"
@@ -24466,7 +24256,6 @@
     "notes": "Otomatik onarıldı (lexemes.json referansı)",
     "_source": "word_families.json",
     "lexemeIds": [
-      "L-ODYDZHYN",
       "L-ODY-ADY"
     ],
     "productivity": {
@@ -25531,7 +25320,12 @@
       "WELL",
       "WHILE",
       "WHITE_NOSED",
-      "WOOL"
+      "WOOL",
+      "CONTRADICTION",
+      "PROSTITUTE",
+      "BRAIN",
+      "LOG",
+      "GRAIN"
     ],
     "morphemeIds": [],
     "notes": "Burun/on ailesi (пэ). Somatik + mekan. Corpus: 7.184 kullanim.",
@@ -25561,7 +25355,6 @@
       "L-PEZHAGHE",
       "L-PESH",
       "L-PEZH",
-      "L-NAH",
       "L-ANAH",
       "L-NAHI",
       "L-ZYPARI",
@@ -25583,7 +25376,6 @@
       "L-PEZHYM",
       "L-ZEPYT",
       "L-MYPXUEDE",
-      "L-ZEPYMYOU",
       "L-PET",
       "L-ZEPYMYCHU",
       "L-NAHYPEM",
@@ -25620,7 +25412,6 @@
       "L-KEYPESHCHYLH",
       "L-NEPERE",
       "L-PEBLAGHE",
-      "L-KUP-KUPEU",
       "L-PECHYZHE",
       "L-ZYPEMYPLHA",
       "L-PETASHCH",
@@ -25637,11 +25428,9 @@
       "L-XEPLHYH",
       "L-ZEPYMYU",
       "L-XUEPEN",
-      "L-ZEPYTEU",
       "L-ZEPXA",
       "L-PSHAPE",
       "L-NAHYPE",
-      "L-ZYFEPEN",
       "L-PEZHYZHEU",
       "L-ZEPYGHEUN",
       "L-ZEPYUGHUE",
@@ -25650,8 +25439,6 @@
       "L-PEUVYN",
       "L-ZEPESHCHU",
       "L-KEYZEGHEPESHCHYNYGHE",
-      "L-ZEPYUTYN",
-      "L-HAYNAPE",
       "L-APEM",
       "L-NYCHEPE",
       "L-PENE",
@@ -25710,14 +25497,11 @@
       "L-EVROPEY",
       "L-PEDZHEZHYN",
       "L-APERER",
-      "L-PSHAKHO",
-      "L-ZEPYUGHO",
       "L-PE-ESHCH-E",
       "L-PEK-E",
       "L-YAPEK-E",
       "L-IAPERE",
       "L-P-ON",
-      "L-PEGHOK",
       "L-UAPEK-E",
       "L-TAPEK-E",
       "L-ZYFA-ORE",
@@ -25752,7 +25536,6 @@
       "L-VERIFIED-00396",
       "L-VERIFIED-00436",
       "L-VERIFIED-00491",
-      "L-VERIFIED-00507",
       "L-VERIFIED-00566",
       "L-VERIFIED-00579",
       "L-VERIFIED-00623",
@@ -26257,10 +26040,8 @@
       "L-ZHYLAGHUE",
       "L-PKHETEPEMYH",
       "L-KUERMENYPKHE",
-      "L-PKHEDZ",
       "L-CHYLE",
       "L-GHOMLAPKHE",
-      "L-SHAPKHE",
       "L-TXYPKHE",
       "L-PKHEXUEY",
       "L-ZHYHERME",
@@ -26277,7 +26058,6 @@
       "L-ZHYXAPKHE",
       "L-ZHYPKHE",
       "L-ZHYLAPKHE",
-      "L-SHAPKHEXER",
       "L-TEPKHEN",
       "L-PKHE-ESHCHE",
       "L-PKHENK-IY",
@@ -26400,7 +26180,6 @@
       "L-SHCHAPKHEDZHAGE",
       "L-PKHEDZHEGU",
       "L-PKHEUPSHCH1EGUABE",
-      "L-PKHESHK1U",
       "L-PKHEBRU",
       "L-PKHE1ESHCHEK1EN",
       "L-PKHE1ESHCHELEGU",
@@ -26423,7 +26202,6 @@
       "L-HAKUNOV-PLANT-187",
       "L-HAKUNOV-PLANT-188",
       "L-HAKUNOV-PLANT-189",
-      "L-HAKUNOV-PLANT-190",
       "L-PKHASHSHO-ADY"
     ],
     "productivity": {
@@ -26461,7 +26239,6 @@
       "FLOOR",
       "FOOTWEAR",
       "FOR",
-      "FOR_MORE_INFORMATION_ON_THE_APPL",
       "FURNITURE",
       "GROOVE",
       "HELL",
@@ -26563,7 +26340,6 @@
       "L-PXEN",
       "L-PXE",
       "L-PXENZH",
-      "L-PXENDZH",
       "L-VERIFIED-01450",
       "L-VERIFIED-01860",
       "L-KBD-03960",
@@ -27023,7 +26799,6 @@
       "L-THAUEGHEPSEU",
       "L-PSALHEZH",
       "L-ZYGHEZEN",
-      "L-GHEPSEFYGHO",
       "L-ZYGHEBYDEN",
       "L-SHYPSE",
       "L-KURS",
@@ -27069,9 +26844,7 @@
       "L-VERIFIED-00557",
       "L-VERIFIED-00564",
       "L-VERIFIED-00578",
-      "L-VERIFIED-00604",
       "L-VERIFIED-00659",
-      "L-VERIFIED-00688",
       "L-VERIFIED-00732",
       "L-VERIFIED-00804",
       "L-VERIFIED-00880",
@@ -27083,7 +26856,6 @@
       "L-VERIFIED-01333",
       "L-VERIFIED-01427",
       "L-VERIFIED-01492",
-      "L-VERIFIED-01502",
       "L-VERIFIED-01504",
       "L-VERIFIED-01513",
       "L-VERIFIED-01519",
@@ -27096,7 +26868,6 @@
       "L-VERIFIED-02119",
       "L-VERIFIED-02156",
       "L-VERIFIED-02301",
-      "L-VERIFIED-02427",
       "L-VERIFIED-02485",
       "L-VERIFIED-02570",
       "L-VERIFIED-02653",
@@ -27248,7 +27019,6 @@
       "L-ZEPSELHEN",
       "L-ZYTXUX",
       "L-ZEPSELHENYGHE",
-      "L-ZYTEGHEON",
       "L-ZYTELHHEN",
       "L-ZYTEPSELHYH",
       "L-ZYTEGHEUN",
@@ -27497,7 +27267,6 @@
       "L-PSELHEGHUEY",
       "L-PSELHENYGHE",
       "L-PSEUALH",
-      "L-PSEK-OD",
       "L-PSEK-E",
       "L-VERIFIED-00263",
       "L-VERIFIED-01072",
@@ -27505,7 +27274,6 @@
       "L-VERIFIED-01793",
       "L-VERIFIED-01817",
       "L-VERIFIED-01970",
-      "L-VERIFIED-02586",
       "L-KBD-00062",
       "L-KBD-00310",
       "L-KBD-00776",
@@ -27631,7 +27399,6 @@
       "L-PSHCHEDEY",
       "L-NAKYGHE",
       "L-PSHCHEN",
-      "L-DEGHU",
       "L-DEGHUE",
       "L-DEGHUEU",
       "L-DEGHUEN",
@@ -27790,7 +27557,8 @@
       "TOMORROW",
       "WELL_GOOD",
       "WHEN",
-      "WIND_INSTRUMENT"
+      "WIND_INSTRUMENT",
+      "EYE_CORNER"
     ],
     "rootForm": "пщэд",
     "rootId": "R-PSHCHA"
@@ -27809,7 +27577,6 @@
       "L-VERIFIED-00798",
       "L-VERIFIED-01683",
       "L-VERIFIED-01849",
-      "L-VERIFIED-02565",
       "L-PSHERYUE",
       "L-PSHERXUEGHASHXE",
       "L-PSHERYGHUE",
@@ -27842,7 +27609,8 @@
       "PENETRATE",
       "REMEMBER",
       "SNEAK",
-      "UNCLEAR"
+      "UNCLEAR",
+      "FERTILIZE"
     ],
     "rootForm": "пшэр",
     "rootId": "R-PSHA2"
@@ -28054,7 +27822,6 @@
       "L-KEEPSHCHYTEZHYN",
       "L-XEPSHCHYN",
       "L-KEYPXYPSHCHYN",
-      "L-PSHCHAGHO",
       "L-T-URI",
       "L-PSHCHYK-UT",
       "L-PSHCHYK-UTXU",
@@ -28217,7 +27984,8 @@
       "TWENTY",
       "TWILIGHT",
       "TWM_NUMBERS",
-      "WHIP"
+      "WHIP",
+      "IN_PAIRS"
     ],
     "rootForm": "пщы",
     "rootId": "R-PSHCHY"
@@ -28243,7 +28011,6 @@
     "_source": "roots.json",
     "lexemeIds": [
       "L-PSTEUMI",
-      "L-PSTEURI",
       "L-PSTEUMK-I",
       "L-VERIFIED-01412"
     ],
@@ -28399,7 +28166,10 @@
       "WOMAN",
       "WOOD",
       "WORM",
-      "YARD"
+      "YARD",
+      "WATERY",
+      "COOL_WATER",
+      "WATERLESS"
     ],
     "morphemeIds": [
       "M-NE"
@@ -28428,10 +28198,8 @@
       "L-PSYGHUE",
       "L-EGUPSYSYN",
       "L-UPSYN",
-      "L-PSYKHO",
       "L-GHEPSYGHE",
       "L-KEEGUPSYSYN",
-      "L-PSYGHO",
       "L-GHEPSYN",
       "L-PSYHE",
       "L-LEPS",
@@ -28655,7 +28423,6 @@
       "L-AUTO-01529",
       "L-AUTO-01530",
       "L-AUTO-01531",
-      "L-ADY-PSYNZH",
       "L-WIKT-KBD-28119",
       "L-WIKT-KBD-28186",
       "L-WIKT-KBD-30785",
@@ -28922,7 +28689,6 @@
       "L-KEASHCHTA",
       "L-KEARE",
       "L-KEAYGHE",
-      "L-KEARYU",
       "L-KEABZIY",
       "L-KEAIGHE",
       "L-KEAUGHE",
@@ -28970,9 +28736,7 @@
       "L-VERIFIED-01791",
       "L-VERIFIED-02092",
       "L-VERIFIED-02345",
-      "L-VERIFIED-02590",
       "L-VERIFIED-02663",
-      "L-VERIFIED-02681",
       "L-VERIFIED-02709",
       "L-KBD-02324",
       "L-KBD-02325",
@@ -29081,7 +28845,12 @@
       "WASP",
       "WEAK",
       "WEAPON",
-      "WHIP"
+      "WHIP",
+      "WEAKNESS",
+      "ZIGZAG",
+      "INSIST",
+      "DOWN_FEATHERS",
+      "POULTRY"
     ],
     "rootForm": "къал",
     "rootId": "R-KA"
@@ -29264,27 +29033,6 @@
     "rootId": null
   },
   {
-    "id": "WF-R-WT",
-    "rootIds": [
-      "R-UTYN"
-    ],
-    "conceptIds": [
-      "STRIKE_PRESS"
-    ],
-    "morphemeIds": [],
-    "notes": "Otomatik onarıldı (lexemes.json referansı)",
-    "_source": "word_families.json",
-    "lexemeIds": [
-      "L-IUTYN"
-    ],
-    "productivity": {
-      "totalLexemes": 1,
-      "corpusFrequency": 15
-    },
-    "rootForm": "иутын",
-    "rootId": null
-  },
-  {
     "id": "WF-R-ZANDE",
     "rootIds": [
       "R-ZANDE"
@@ -29447,7 +29195,6 @@
     "lexemeIds": [
       "L-SABIY",
       "L-SABIYXER",
-      "L-SABYY",
       "L-SABE",
       "L-SABYN",
       "L-SABYR",
@@ -29814,7 +29561,10 @@
       "VIDEO_BOTANY",
       "WASTE",
       "WIKT_KBD_37363",
-      "YEAR"
+      "YEAR",
+      "RUSTLE",
+      "GRAYING",
+      "VITRIOL"
     ],
     "rootForm": "щхъу",
     "rootId": "R-SCHKHWA"
@@ -30295,7 +30045,10 @@
       "UNCONNECTED",
       "UNEDUCATED_OR_ILLITERATE",
       "UNTRUTHFUL",
-      "WORK"
+      "WORK",
+      "BEHAVIOR",
+      "SIMILARLY",
+      "RESPECT"
     ],
     "rootForm": "пщӀы",
     "rootId": "R-SH1Y"
@@ -30541,7 +30294,6 @@
     "notes": "Otomatik onarıldı (lexemes.json referansı)",
     "_source": "word_families.json",
     "lexemeIds": [
-      "L-SERY",
       "L-SERASHCH",
       "L-SER",
       "L-KEAREKUERESHEY",
@@ -30846,7 +30598,6 @@
       "TIE_UNDER",
       "TOOL",
       "TO_BECOME_NEW",
-      "TO_CHANGE_ONE_S_MIND",
       "TREE",
       "TWILIGHT",
       "TWIST_YARN",
@@ -30865,7 +30616,9 @@
       "WORRY",
       "WRESTLER",
       "YEAR",
-      "YEARN"
+      "YEARN",
+      "SCIENTIST",
+      "BEGINNING"
     ],
     "morphemeIds": [],
     "notes": "Alt/asagi ailesi (щӀэ). Mekan koku. Corpus: 9.383 kullanim.",
@@ -31284,7 +31037,6 @@
       "L-SHCH1EGALE",
       "L-SHCH1ENYPKHE",
       "L-SHCH1ERYSHCH1EZHYN",
-      "L-SHCH1EDZHERYMEZH",
       "L-SHCH1EKHEGUE",
       "L-SHCH1ENSHCHAPKHE",
       "L-SHCH1ENPEK1UE",
@@ -31661,7 +31413,6 @@
       "L-KHUREY",
       "L-PKHASHE",
       "L-SHEMBET",
-      "L-KHULHFYGHE",
       "L-ZEXET",
       "L-SHECHYN",
       "L-SHEN",
@@ -31701,7 +31452,6 @@
       "L-ZEXEZERYHA",
       "L-NYSHEDIBE",
       "L-XESHEN",
-      "L-PKEYGHO",
       "L-KEESHEN",
       "L-SHESY",
       "L-PKEYUE",
@@ -31724,7 +31474,6 @@
       "L-SHECHYNSHEU",
       "L-ZEXEUTEN",
       "L-SHED",
-      "L-ZEXELHHAN",
       "L-USHETYN",
       "L-ZEHEZEXUE",
       "L-ISHEN",
@@ -31742,7 +31491,6 @@
       "L-XUESHEN",
       "L-ZEXUETKHUSYN",
       "L-ZEXETKHUEN",
-      "L-ZEXEGHEUTSON",
       "L-ZEXETEU",
       "L-SHEDYLHE",
       "L-DZHENDZHESHEGHU",
@@ -31753,7 +31501,6 @@
       "L-ZEKHUEZHEN",
       "L-ZEXUEKHUN",
       "L-UENSHEKU",
-      "L-ZEXEHAN",
       "L-UAKHTY",
       "L-TESHEN",
       "L-ZEXEDZYN",
@@ -31827,14 +31574,11 @@
       "L-ZEKHOK-YGHE",
       "L-TS-YXUGHENSHE",
       "L-ZEXESHCH-YK-YN",
-      "L-ZEKHOK-YNYGHE",
       "L-ZESHEZEP-EU",
-      "L-ZEKHOK-YN",
       "L-MAKEEK-E",
       "L-ZEXEK-YN",
       "L-ISHECHYN",
       "L-ZEXESHCH-A",
-      "L-VERIFIED-00006",
       "L-VERIFIED-00041",
       "L-VERIFIED-00074",
       "L-VERIFIED-00080",
@@ -31859,7 +31603,6 @@
       "L-VERIFIED-00502",
       "L-VERIFIED-00505",
       "L-VERIFIED-00516",
-      "L-VERIFIED-00526",
       "L-VERIFIED-00613",
       "L-VERIFIED-00631",
       "L-VERIFIED-00660",
@@ -31899,7 +31642,6 @@
       "L-VERIFIED-01479",
       "L-VERIFIED-01531",
       "L-VERIFIED-01538",
-      "L-VERIFIED-01548",
       "L-VERIFIED-01560",
       "L-VERIFIED-01596",
       "L-VERIFIED-01623",
@@ -32388,7 +32130,9 @@
       "WORM",
       "YARD",
       "YOUTH",
-      "ZEYTIN"
+      "ZEYTIN",
+      "PELLET",
+      "IRRELIGIOUS"
     ],
     "rootForm": "шэч",
     "rootId": "R-SHE2"
@@ -32420,27 +32164,6 @@
     ],
     "rootForm": "щабэ",
     "rootId": "R-SHABE"
-  },
-  {
-    "id": "WF-SHAO",
-    "rootIds": [
-      "R-SHAO"
-    ],
-    "conceptIds": [
-      "CARTER"
-    ],
-    "morphemeIds": [],
-    "notes": "Otomatik onarıldı (lexemes.json referansı)",
-    "_source": "word_families.json",
-    "lexemeIds": [
-      "L-VERIFIED-02405"
-    ],
-    "productivity": {
-      "totalLexemes": 1,
-      "corpusFrequency": 5
-    },
-    "rootForm": "шао",
-    "rootId": "R-SHAO"
   },
   {
     "id": "WF-SHATE",
@@ -32812,15 +32535,12 @@
       "L-YASHCHYSHCH",
       "L-SHCHYTKHU",
       "L-SHCHYT",
-      "L-ASHCHYGHUM",
       "L-SHCHYTA",
       "L-ZERYSHCHYTU",
       "L-SHCHYGHYN",
       "L-SHCHYPKEAGHE",
       "L-SHCHYTYGH",
       "L-ZHESHCHYM",
-      "L-SHCHYNAGHO",
-      "L-ZERESHCHYTEU",
       "L-SHCHYTME",
       "L-SHCHYUAGHE",
       "L-SHCHYSE",
@@ -32856,7 +32576,6 @@
       "L-SHCHYGHETYN",
       "L-SHCHYPKEESHCH",
       "L-SHCHYGUGHYN",
-      "L-GOSHCHYN",
       "L-SHCHYLYCH",
       "L-SHCHYGHE",
       "L-KEYXEGHESHCHYN",
@@ -32871,12 +32590,10 @@
       "L-SHCHYNAGHU",
       "L-KEISHCHYN",
       "L-SHCHYFE",
-      "L-SHCHYGHU",
       "L-SHCHYXUENYGHE",
       "L-SHCHYGU-2",
       "L-SHCHYUN",
       "L-ISHCHYN",
-      "L-ZERESHCHYT",
       "L-SHCHYDZYN",
       "L-USHCHYKUEEIN",
       "L-SHCHYKUEEY",
@@ -32898,7 +32615,6 @@
       "L-KEESHCHYPYN",
       "L-ZYSHCHYTKHUZHYN",
       "L-YAHSHCHYR",
-      "L-IZERESHCHYT",
       "L-SHCHYSHCHYN",
       "L-ZYSHCHYXUEN",
       "L-ERYSHCHYGHE",
@@ -32915,7 +32631,6 @@
       "L-EHSHCHYR",
       "L-SHCHYNY",
       "L-SHCHYSHCHYNEN",
-      "L-ZESHCHYKEON",
       "L-ZESHCHYDZHEU",
       "L-SHCHYMYKHUM",
       "L-SHCHYTKHUPS",
@@ -32929,7 +32644,6 @@
       "L-SHCHYGHYNYZH",
       "L-SHCHYGHUEZEN",
       "L-ZESHCHYHENYGHE",
-      "L-SHCHYGHEGHOZEN",
       "L-ZYSHCHYDZYEN",
       "L-IGHESHCHYN",
       "L-SHCHYUZHYN",
@@ -32939,7 +32653,6 @@
       "L-KEYZERYSHCHYKHUR",
       "L-SHCHYUAGHENSHE",
       "L-ESHCHYN",
-      "L-SHCHYON",
       "L-XESHCHYN",
       "L-SHCHY-EP",
       "L-SHCHYTYK-E",
@@ -32973,7 +32686,6 @@
       "L-KEYSHCHYSHCH-YN",
       "L-ZYSHCHYSHCH-YZHYN",
       "L-VERIFIED-00000",
-      "L-VERIFIED-00015",
       "L-VERIFIED-00037",
       "L-VERIFIED-00039",
       "L-VERIFIED-00044",
@@ -32995,7 +32707,6 @@
       "L-VERIFIED-00522",
       "L-VERIFIED-00562",
       "L-VERIFIED-00597",
-      "L-VERIFIED-00627",
       "L-VERIFIED-00633",
       "L-VERIFIED-00654",
       "L-VERIFIED-00679",
@@ -33013,10 +32724,7 @@
       "L-VERIFIED-01231",
       "L-VERIFIED-01283",
       "L-VERIFIED-01352",
-      "L-VERIFIED-01357",
-      "L-VERIFIED-01377",
       "L-VERIFIED-01396",
-      "L-VERIFIED-01437",
       "L-VERIFIED-01462",
       "L-VERIFIED-01463",
       "L-VERIFIED-01501",
@@ -33024,7 +32732,6 @@
       "L-VERIFIED-01506",
       "L-VERIFIED-01535",
       "L-VERIFIED-01543",
-      "L-VERIFIED-01551",
       "L-VERIFIED-01561",
       "L-VERIFIED-01581",
       "L-VERIFIED-01588",
@@ -33738,7 +33445,9 @@
       "WISELY",
       "WITHER",
       "WITHERED",
-      "WOODEN_BUCKET"
+      "WOODEN_BUCKET",
+      "THREEFOLD",
+      "HAZEL_EYED"
     ],
     "morphemeIds": [],
     "notes": "Bos aile - sonra doldurulacak",
@@ -33803,13 +33512,10 @@
       "L-CHENDZHESHCHEGHU",
       "L-SHCHEDZHASHCHE",
       "L-XUEHYN",
-      "L-ZESHCHEN",
       "L-BASHCHERE",
       "L-TESHCHEN",
       "L-GOSHCHEN",
       "L-SHCHEU",
-      "L-SHCHEREKH",
-      "L-XESHCHEN",
       "L-KEESHCHEXUZHYN",
       "L-KOMISSE",
       "L-ESHCHEN",
@@ -33941,12 +33647,10 @@
       "L-VERIFIED-02450",
       "L-VERIFIED-02460",
       "L-VERIFIED-02498",
-      "L-VERIFIED-02504",
       "L-VERIFIED-02546",
       "L-VERIFIED-02569",
       "L-VERIFIED-02580",
       "L-VERIFIED-02675",
-      "L-VERIFIED-02700",
       "L-VERIFIED-02715",
       "L-EXTRA-00013",
       "L-EXTRA-00017",
@@ -34097,7 +33801,6 @@
     "notes": "Bos aile - sonra doldurulacak",
     "_source": "roots.json",
     "lexemeIds": [
-      "L-PQYGHUE",
       "L-SHETALE",
       "L-WIKT-KBD-30191",
       "L-WIKT-KBD-32886",
@@ -34225,7 +33928,6 @@
       "L-PSHCHYHESHCHHESHXE",
       "L-KEYR",
       "L-KEYTEUEN",
-      "L-UNAGHO",
       "L-SHCHHEMYZH",
       "L-KEYPYCHYN",
       "L-SHCHHEXYNE",
@@ -34290,7 +33992,6 @@
       "L-SHCHHEXUE-SHCHHEXUEU",
       "L-GHESHCHHERYUEN",
       "L-ZYZAKUE",
-      "L-KEYTEON",
       "L-KEYTECHYN",
       "L-SHCHHEGHEUZ",
       "L-KEYTEGHEUVEN",
@@ -34375,7 +34076,6 @@
       "L-VERIFIED-00546",
       "L-VERIFIED-00548",
       "L-VERIFIED-00549",
-      "L-VERIFIED-00639",
       "L-VERIFIED-00746",
       "L-VERIFIED-00793",
       "L-VERIFIED-00830",
@@ -34451,7 +34151,6 @@
       "L-VERIFIED-02295",
       "L-VERIFIED-02305",
       "L-VERIFIED-02394",
-      "L-VERIFIED-02627",
       "L-VERIFIED-02629",
       "L-VERIFIED-02668",
       "L-EXTRA-00007",
@@ -34916,8 +34615,7 @@
       "L-APAZHEV-G14-02",
       "L-APAZHEV-G15-14",
       "L-APAZHEV-XAB-12",
-      "L-HAKUNOV-PLANT-222",
-      "L-SHSHHAP-ADY"
+      "L-HAKUNOV-PLANT-222"
     ],
     "productivity": {
       "totalLexemes": 754,
@@ -35381,7 +35079,11 @@
       "WORTHY",
       "YAWN",
       "YOU",
-      "ZEKHUESHCHKHETSPESHCHTEN"
+      "ZEKHUESHCHKHETSPESHCHTEN",
+      "INDIFFERENTLY",
+      "BARE_TEETH",
+      "UPRIGHT",
+      "KYRGYZ"
     ],
     "rootForm": "бжэ",
     "rootId": "R-SHHYE"
@@ -35706,7 +35408,6 @@
       "L-PSHCHEDDZHYZHYSHKHE",
       "L-UAGESHKHEN",
       "L-SHKHYNYF1",
-      "L-SHCHKHEPS",
       "L-F1EZYSHKH",
       "L-KHEP1ETS1ESHKH",
       "L-KHESHKHYK1",
@@ -36093,7 +35794,6 @@
       "L-SHU",
       "L-XUEYR",
       "L-HEPSHYP",
-      "L-SHYHAT",
       "L-TEREZEU",
       "L-HEPSHYPXER",
       "L-SHYNAGHE",
@@ -36104,7 +35804,6 @@
       "L-HAKUELAH",
       "L-TERCH",
       "L-HILAGHE",
-      "L-SHYU",
       "L-HALELEU",
       "L-KEEGHESHYN",
       "L-GHESHYN",
@@ -36118,7 +35817,6 @@
       "L-XUEYME",
       "L-SHYNEN",
       "L-SHYN",
-      "L-KEOSHYN",
       "L-XESHYN",
       "L-HAPS",
       "L-HAKUE-SHYKUE",
@@ -36145,7 +35843,6 @@
       "L-EZEUEN",
       "L-KEEGHEUSHYN",
       "L-XUEGHEHYN",
-      "L-HAKU",
       "L-HAS",
       "L-HADZHYGH",
       "L-NALOG",
@@ -36153,7 +35850,6 @@
       "L-SHYUAN",
       "L-KEYXESHYN",
       "L-ESHYN",
-      "L-HARAM",
       "L-TEREZYDZHEU",
       "L-HISEP",
       "L-ISHYN",
@@ -36184,9 +35880,7 @@
       "L-PSHYNYZHYN",
       "L-SHYUA",
       "L-ZYGHESHYN",
-      "L-HARYF",
       "L-MYTEREZ",
-      "L-HAMLYU",
       "L-KEEUSHYHATYN",
       "L-TERMESH",
       "L-ZEPRYSHYN",
@@ -36225,7 +35919,6 @@
       "L-VERIFIED-00349",
       "L-VERIFIED-00513",
       "L-VERIFIED-00537",
-      "L-VERIFIED-00558",
       "L-VERIFIED-00682",
       "L-VERIFIED-00719",
       "L-VERIFIED-00802",
@@ -36245,7 +35938,6 @@
       "L-VERIFIED-01289",
       "L-VERIFIED-01374",
       "L-VERIFIED-01460",
-      "L-VERIFIED-01563",
       "L-VERIFIED-01635",
       "L-VERIFIED-01737",
       "L-VERIFIED-01831",
@@ -36262,7 +35954,6 @@
       "L-VERIFIED-02479",
       "L-VERIFIED-02526",
       "L-VERIFIED-02558",
-      "L-VERIFIED-02562",
       "L-VERIFIED-02597",
       "L-VERIFIED-02634",
       "L-VERIFIED-02646",
@@ -36610,7 +36301,8 @@
       "WORLD",
       "WORRY",
       "YEAR",
-      "YEARN"
+      "YEARN",
+      "HORSE_THIEF"
     ],
     "rootForm": "шы",
     "rootId": "R-SHY"
@@ -37025,7 +36717,6 @@
       "L-SYMADZHESHCH",
       "L-SYMADZHE",
       "L-SYME",
-      "L-SYMADZH",
       "L-SYMEDZHEN",
       "L-VERIFIED-00281",
       "L-VERIFIED-00415",
@@ -37239,7 +36930,6 @@
     "id": "WF-TAMYGHE",
     "_source": "roots.json",
     "lexemeIds": [
-      "L-TAMYGHE",
       "L-TAMYGH"
     ],
     "productivity": {
@@ -37256,8 +36946,7 @@
     "id": "WF-TAQYR",
     "_source": "roots.json",
     "lexemeIds": [
-      "L-TAKEYR",
-      "L-TAKEIKE"
+      "L-TAKEYR"
     ],
     "productivity": {
       "totalLexemes": 2,
@@ -37531,7 +37220,6 @@
       "L-TESABYREN",
       "L-TESTIROVANE",
       "L-TRASA",
-      "L-TUCHANTES",
       "L-SHCHAP1ETES"
     ],
     "productivity": {
@@ -37545,7 +37233,6 @@
     "id": "WF-TET",
     "_source": "roots.json",
     "lexemeIds": [
-      "L-TETYGHO",
       "L-TETRAD",
       "L-TETEKEON",
       "L-TET-YSHEN",
@@ -37711,33 +37398,11 @@
     "rootId": "R-TEZ"
   },
   {
-    "id": "WF-TFY",
-    "rootIds": [
-      "R-TFY"
-    ],
-    "conceptIds": [
-      "FIVE"
-    ],
-    "morphemeIds": [],
-    "notes": "Otomatik onarıldı (lexemes.json referansı)",
-    "_source": "word_families.json",
-    "lexemeIds": [
-      "L-VERIFIED-02476"
-    ],
-    "productivity": {
-      "totalLexemes": 1,
-      "corpusFrequency": 5
-    },
-    "rootForm": "тфы",
-    "rootId": "R-TFY"
-  },
-  {
     "id": "WF-THA",
     "_source": "roots.json",
     "lexemeIds": [
       "L-TXYLHYLHE",
       "L-THEGHU",
-      "L-VERIFIED-00070",
       "L-VERIFIED-00492",
       "L-VERIFIED-02527",
       "L-VERIFIED-02582",
@@ -38187,8 +37852,6 @@
     "_source": "roots.json",
     "lexemeIds": [
       "L-TKHEK1UMECH1YH",
-      "L-THAK-UME",
-      "L-VERIFIED-02624",
       "L-KBD-04401",
       "L-KBD-04404",
       "L-BLETHEK-UME",
@@ -38256,7 +37919,8 @@
       "THROW",
       "THROW_THINGS_AROUND",
       "YARD",
-      "YEAR"
+      "YEAR",
+      "OAK"
     ],
     "morphemeIds": [],
     "notes": "Otomatik onarıldı (lexemes.json referansı)",
@@ -38663,9 +38327,7 @@
     "_source": "roots.json",
     "lexemeIds": [
       "L-TSY",
-      "L-TSYGHO",
       "L-TSYDZHAN",
-      "L-TSYY",
       "L-TSYZE",
       "L-TSYDY",
       "L-TSYLH",
@@ -38738,11 +38400,9 @@
       "L-C1YXUN",
       "L-TS-YF",
       "L-TS-YXUXER",
-      "L-TS-YFXER",
       "L-TS-YXUBE",
       "L-TS-YFYBE",
       "L-TS-YFY",
-      "L-TS-YFYGHE",
       "L-TS-YXUF",
       "L-TS-YV",
       "L-TS-YRKH",
@@ -38806,7 +38466,8 @@
       "SAGEBRUSH",
       "SPARSE",
       "STATE_FAMOUS",
-      "WOMAN"
+      "WOMAN",
+      "SCARLET"
     ],
     "rootForm": "цӀых",
     "rootId": "R-TSYKHU"
@@ -39180,7 +38841,8 @@
       "R-UAE"
     ],
     "conceptIds": [
-      "SNOW_RAIN"
+      "SNOW_RAIN",
+      "FROST"
     ],
     "morphemeIds": [],
     "notes": "Otomatik onarıldı (lexemes.json referansı)",
@@ -40003,7 +39665,9 @@
       "STRAIGHT",
       "TAKE",
       "TALISMAN",
-      "TIME"
+      "TIME",
+      "TRAIL",
+      "ABUNDANTLY"
     ],
     "rootForm": "уэщ",
     "rootId": "R-UESHCH"
@@ -40256,7 +39920,8 @@
       "R-UIY"
     ],
     "conceptIds": [
-      "PRONOUN"
+      "PRONOUN",
+      "INTERJECTION"
     ],
     "morphemeIds": [],
     "notes": "Otomatik onarıldı (lexemes.json referansı)",
@@ -40310,7 +39975,8 @@
       "NEED",
       "NOT",
       "SHOOT",
-      "TEAR_APART"
+      "TEAR_APART",
+      "SHY"
     ],
     "morphemeIds": [],
     "notes": "Otomatik onarıldı (lexemes.json referansı)",
@@ -41176,7 +40842,8 @@
       "METEOR",
       "PLOWING_METHOD",
       "STAR",
-      "TASTE"
+      "TASTE",
+      "FIELD"
     ],
     "rootForm": "вагъ",
     "rootId": "R-V"
@@ -41449,8 +41116,6 @@
       "L-VERIFIED-02193",
       "L-VERIFIED-02314",
       "L-VERIFIED-02381",
-      "L-VERIFIED-02426",
-      "L-VERIFIED-02434",
       "L-PROMPT-00022",
       "L-PROMPT-00023",
       "L-KBD-00110",
@@ -41566,10 +41231,8 @@
     "lexemeIds": [
       "L-PSEY",
       "L-OSTYGHE",
-      "L-OS",
       "L-OSYET",
-      "L-OSTYGH",
-      "L-VERIFIED-00689"
+      "L-OSTYGH"
     ],
     "productivity": {
       "totalLexemes": 6,
@@ -41589,11 +41252,8 @@
     "id": "WF-WBYD",
     "_source": "roots.json",
     "lexemeIds": [
-      "L-TEUBYTAGHE",
       "L-UBYDYN",
       "L-TEUBYDEN",
-      "L-UBYTYN",
-      "L-TEUBYTEN",
       "L-VERIFIED-00493",
       "L-VERIFIED-01880",
       "L-KBD-02005",
@@ -41681,25 +41341,6 @@
     "rootId": "R-WE"
   },
   {
-    "id": "WF-WEGHW",
-    "_source": "roots.json",
-    "lexemeIds": [
-      "L-OGHU"
-    ],
-    "productivity": {
-      "totalLexemes": 1,
-      "corpusFrequency": 17
-    },
-    "conceptIds": [
-      "DROUGHT"
-    ],
-    "rootForm": "огъу",
-    "rootId": "R-OGHU",
-    "rootIds": [
-      "R-OGHU"
-    ]
-  },
-  {
     "id": "WF-WNA",
     "_source": "roots.json",
     "lexemeIds": [
@@ -41730,14 +41371,12 @@
       "L-GHUNE",
       "L-GHEUNEXUNYGHE",
       "L-GHEUNEXUN",
-      "L-GHEUNEFYN",
       "L-UARDE",
       "L-DUNAY",
       "L-GHEUNEXUA",
       "L-KHELEGHUNE",
       "L-XUNESYN",
       "L-UARZE",
-      "L-UNESHXO",
       "L-IKUENEU",
       "L-KEEUNEXUN",
       "L-LEGHUPYKUE",
@@ -41850,8 +41489,7 @@
     "_source": "roots.json",
     "lexemeIds": [
       "L-UNEY",
-      "L-AUTO-01598",
-      "L-UNEPCH1E"
+      "L-AUTO-01598"
     ],
     "productivity": {
       "totalLexemes": 3,
@@ -41888,8 +41526,6 @@
     "id": "WF-WTS",
     "_source": "roots.json",
     "lexemeIds": [
-      "L-GHEUTSUN",
-      "L-UTSUN",
       "L-UTSUGHE"
     ],
     "productivity": {
@@ -42457,7 +42093,6 @@
       "L-XEK-YP-E",
       "L-XEK-YN",
       "L-XEK-EN",
-      "L-XEK-ODEN",
       "L-XEK-Y",
       "L-XEK-YGH",
       "L-VERIFIED-00917",
@@ -42486,7 +42121,6 @@
       "BREAK",
       "CONVERSE",
       "CRITICISE",
-      "DISAPPEAR_IN",
       "EXIT",
       "FEW",
       "FIGHT",
@@ -42767,7 +42401,6 @@
     "notes": "Otomatik onarıldı (lexemes.json referansı)",
     "_source": "word_families.json",
     "lexemeIds": [
-      "L-ZEON",
       "L-ZEOL"
     ],
     "productivity": {
@@ -42993,7 +42626,8 @@
     "conceptIds": [
       "PLANT_KINGDOM",
       "TREE",
-      "ZEYTIN"
+      "ZEYTIN",
+      "PRONOUN"
     ],
     "morphemeIds": [],
     "notes": "Otomatik onarıldı (lexemes.json referansı)",
@@ -43032,8 +42666,7 @@
       "L-ZEZYPX",
       "L-ZEZEGHYN",
       "L-VERIFIED-00232",
-      "L-VERIFIED-00327",
-      "L-VERIFIED-01532"
+      "L-VERIFIED-00327"
     ],
     "productivity": {
       "totalLexemes": 8,
@@ -43145,7 +42778,10 @@
       "WAR_BATTLE",
       "WEASEL",
       "WELCOME",
-      "WORKER"
+      "WORKER",
+      "ASH",
+      "KIDNEY",
+      "STEALTHY"
     ],
     "morphemeIds": [],
     "notes": "İmla düzeltmesi için eklendi",
@@ -43164,7 +42800,6 @@
       "L-ZHEN-3",
       "L-EGHEZHEN",
       "L-ZHEXEUEN",
-      "L-FEZHEN",
       "L-KEELYN",
       "L-EZHEZHYN",
       "L-CHYZHE",
@@ -43230,7 +42865,6 @@
       "L-VERIFIED-01061",
       "L-VERIFIED-01078",
       "L-VERIFIED-01265",
-      "L-VERIFIED-01422",
       "L-VERIFIED-01609",
       "L-VERIFIED-01636",
       "L-VERIFIED-01669",
@@ -43248,7 +42882,6 @@
       "L-VERIFIED-02207",
       "L-VERIFIED-02342",
       "L-VERIFIED-02370",
-      "L-VERIFIED-02508",
       "L-VERIFIED-02583",
       "L-KBD-01313",
       "L-KBD-01388",
@@ -43851,7 +43484,11 @@
     "_source": "roots.json",
     "lexemeIds": [
       "L-ZHESHCH",
+      "L-CHESHCHYM",
+      "L-CHESHCH",
+      "L-CHESHCHEU",
       "L-VERIFIED-01914",
+      "L-VERIFIED-02382",
       "L-IZHESHCH-YK-YN",
       "L-ZHESHCHAPLHE",
       "L-ZHESHCHGHUELH",
@@ -43864,11 +43501,7 @@
       "L-WIKT-KBD-29476",
       "L-APAZHEV-P3-023",
       "L-APAZHEV-P4-013",
-      "L-APAZHEV-G9-09",
-      "L-CHESHCHYM",
-      "L-CHESHCH",
-      "L-CHESHCHEU",
-      "L-VERIFIED-02382"
+      "L-APAZHEV-G9-09"
     ],
     "productivity": {
       "totalLexemes": 19,
@@ -44231,7 +43864,6 @@
       "TAMP",
       "TEXT",
       "THAT",
-      "THREE_WHIP",
       "TIME",
       "TOGETHER_ADV",
       "TO_BE_SURPASSED",
@@ -44240,7 +43872,6 @@
       "TUKETMEK",
       "UNQUENCHABLE",
       "USELESS",
-      "VAIN",
       "VAKUM",
       "VANTILATOR",
       "VICTORY",
@@ -44272,10 +43903,8 @@
       "L-GHEZHYN",
       "L-ETYN",
       "L-PCHEDYZHYM",
-      "L-TYZHYN",
       "L-ZHYUE",
       "L-EZH-EZHYREU",
-      "L-NYBDZHEGHU",
       "L-ZYUE",
       "L-EZHYR",
       "L-PCHEDYZH",
@@ -44287,7 +43916,6 @@
       "L-KHUZHYGHE",
       "L-RITYGH",
       "L-ZYUI",
-      "L-KHUZHYN-ADY",
       "L-ETYZHYN",
       "L-TEKUEZE",
       "L-KEYGHEZEZHYGH",
@@ -44320,10 +43948,8 @@
       "L-TEKUEHYN",
       "L-ZYUZHYN",
       "L-ZEGHEKHUEZHYN",
-      "L-GHEKHUZHYN-ADY",
       "L-KEEGHOTYZHYN",
       "L-ZHAU",
-      "L-SHCHYBZHYY",
       "L-UBZHYTXEN",
       "L-ZHAUER",
       "L-IDEZHYN",
@@ -44338,15 +43964,12 @@
       "L-L-EUZHYGHUE",
       "L-ZEMYL-EUZHYGHUE",
       "L-TEK-YN",
-      "L-PK-ENCHEU",
       "L-NYBZHYK-EXER",
       "L-UK-YN",
       "L-TEK-UTEN",
-      "L-TEK-ON",
       "L-NYBZHYSHCH-E",
       "L-PK-YHAP-E",
       "L-PK-ENCH",
-      "L-TEK-ONYGHE",
       "L-PK-EN",
       "L-XEK-YZHYN",
       "L-ZHAK-UE",
@@ -44373,7 +43996,6 @@
       "L-VERIFIED-00482",
       "L-VERIFIED-00512",
       "L-VERIFIED-00547",
-      "L-VERIFIED-00593",
       "L-VERIFIED-00690",
       "L-VERIFIED-00720",
       "L-VERIFIED-00838",
@@ -44387,7 +44009,6 @@
       "L-VERIFIED-01500",
       "L-VERIFIED-01511",
       "L-VERIFIED-01553",
-      "L-VERIFIED-01567",
       "L-VERIFIED-01741",
       "L-VERIFIED-01847",
       "L-VERIFIED-02007",
@@ -44398,7 +44019,6 @@
       "L-VERIFIED-02395",
       "L-VERIFIED-02406",
       "L-VERIFIED-02475",
-      "L-VERIFIED-02523",
       "L-VERIFIED-02524",
       "L-VERIFIED-02567",
       "L-VERIFIED-02593",
@@ -44540,8 +44160,6 @@
     "id": "WF-ZHYE",
     "_source": "roots.json",
     "lexemeIds": [
-      "L-CHYE",
-      "L-CHYEN",
       "L-VERIFIED-01360"
     ],
     "productivity": {
@@ -44612,8 +44230,7 @@
       "L-BRATOV-BIRD-037",
       "L-BRATOV-BIRD-038",
       "L-HAKUNOV-PLANT-132",
-      "L-HAKUNOV-PLANT-198",
-      "L-HAKUNOV-PLANT-216"
+      "L-HAKUNOV-PLANT-198"
     ],
     "productivity": {
       "totalLexemes": 53,
@@ -45084,7 +44701,6 @@
       "L-ZYRI",
       "L-ZYRYZ",
       "L-ZYRYZU",
-      "L-ZYRYZEU",
       "L-ZYRYZXER",
       "L-ZYRIK",
       "L-WIKT-KBD-28289",
@@ -45606,7 +45222,6 @@
     "notes": "къуэ vadi/koyak ailesi. R-KWE.",
     "lexemeIds": [
       "L-KUEPSE",
-      "L-KUEADZHE",
       "L-KUEEBEBZHABE",
       "L-KUEADZH",
       "L-KUEELADZHE",
@@ -45736,7 +45351,6 @@
     "status": "ACTIVE",
     "lexemeIds": [
       "L-GHOGU",
-      "L-GHOGUMAF",
       "L-IGHOGUK-E",
       "L-GHOGUK-E",
       "L-KBD-02690",
@@ -45969,7 +45583,8 @@
     "rootForm": "кӀэмыргуей",
     "rootId": null,
     "conceptIds": [
-      "JOY"
+      "JOY",
+      "ETHNONYM"
     ]
   },
   {
@@ -46137,13 +45752,11 @@
       "L-GUESHYN",
       "L-UTYKUM",
       "L-UTYN",
-      "L-MYGHO",
       "L-UDEZYHEX",
       "L-GUASHCHENE",
       "L-SHCHAGU",
       "L-SEMERKEEU",
       "L-TAZYR",
-      "L-XEGHEKHON",
       "L-MYDEN",
       "L-GUESHYNYGHE",
       "L-ZEGUET",
@@ -46157,22 +45770,17 @@
       "L-PAGEU",
       "L-GUESHCH",
       "L-MYDENYGHE",
-      "L-GHONCHEDZH",
       "L-ZEGUEPYN",
       "L-BYSLHYMEN",
       "L-SEMEGU",
-      "L-ZEGOUTYN",
       "L-ZYGUERU",
       "L-DEGUEN",
       "L-ZESHCHYGUEN",
-      "L-XEGHEHAN",
       "L-IGUEN",
       "L-GUESHA",
-      "L-XEGHEON",
       "L-XEGHEKHUENYGHE",
       "L-SHCHAGHE",
       "L-TEZERYGUEN",
-      "L-XEGHEZYHAN",
       "L-GUEN",
       "L-ZYGUERI",
       "L-XEGHEZYHYN",
@@ -46184,8 +45792,6 @@
       "L-XUEGUESHYN",
       "L-DEGUESHEN",
       "L-SEMB",
-      "L-GHOZ",
-      "L-ARGHOY",
       "L-GHONLEN",
       "L-MYDREY",
       "L-GUEGHU",
@@ -46199,18 +45805,15 @@
       "L-ZEGHESEN-KBD",
       "L-UDEFA",
       "L-ZYGUESHYN",
-      "L-ZEGHEGHOTYN",
       "L-MYGHAS",
       "L-MYDEK-E",
       "L-GUASHCH-EMASHCH-E",
-      "L-VERIFIED-00016",
       "L-VERIFIED-00150",
       "L-VERIFIED-00404",
       "L-VERIFIED-00523",
       "L-VERIFIED-00533",
       "L-VERIFIED-00534",
       "L-VERIFIED-00545",
-      "L-VERIFIED-00691",
       "L-VERIFIED-00723",
       "L-VERIFIED-00741",
       "L-VERIFIED-00988",
@@ -46218,9 +45821,7 @@
       "L-VERIFIED-01011",
       "L-VERIFIED-01239",
       "L-VERIFIED-01346",
-      "L-VERIFIED-01403",
       "L-VERIFIED-01430",
-      "L-VERIFIED-01507",
       "L-VERIFIED-01520",
       "L-VERIFIED-01649",
       "L-VERIFIED-01684",
@@ -46241,7 +45842,6 @@
       "L-VERIFIED-02312",
       "L-VERIFIED-02338",
       "L-VERIFIED-02635",
-      "L-VERIFIED-02693",
       "L-KBD-00519",
       "L-KBD-00520",
       "L-KBD-00521",
@@ -46751,7 +46351,8 @@
       "WORRY",
       "YAM",
       "YARD",
-      "YOU"
+      "YOU",
+      "FROST"
     ],
     "rootIds": []
   },
@@ -46807,7 +46408,6 @@
     "status": "ACTIVE",
     "lexemeIds": [
       "L-UGHO",
-      "L-UGHEK-OTYN",
       "L-KBD-00010",
       "L-KBD-00011",
       "L-KBD-00012",
@@ -46939,7 +46539,6 @@
       "L-THAGHEPTS-YGHE",
       "L-THARY-O",
       "L-THERY-UE",
-      "L-THERY-O",
       "L-THAGHEPTS-YGH",
       "L-AUTO-01583"
     ],
@@ -48529,7 +48128,6 @@
     "lexemeIds": [
       "L-ZAKUEE",
       "L-ZAKUEEU",
-      "L-ZAKEO",
       "L-ZAKUE",
       "L-VERIFIED-01290",
       "L-VERIFIED-01757",
@@ -48661,8 +48259,7 @@
       "L-KUELEIGHE",
       "L-KUELYKUESHCH-AP-E",
       "L-VERIFIED-00695",
-      "L-VERIFIED-00919",
-      "L-VERIFIED-01556"
+      "L-VERIFIED-00919"
     ],
     "notes": "Is/memuriyet/zenginlik ailesi. kyul.",
     "productivity": {
@@ -48750,9 +48347,7 @@
       "L-ZEKUEETYNYGHE",
       "L-ZEKUEESH",
       "L-ZEKEOTYNYGH",
-      "L-ZEKEOT",
       "L-ZEKUEEXUAUE",
-      "L-ZEKEOSH",
       "L-VERIFIED-01167",
       "L-VERIFIED-02444",
       "L-VERIFIED-02533",
@@ -48885,8 +48480,7 @@
   {
     "id": "WF-ADYGE-DIALECT",
     "lexemeIds": [
-      "L-VERIFIED-00617",
-      "L-VERIFIED-02389"
+      "L-VERIFIED-00617"
     ],
     "notes": "Adyge lehcesi (Bati Cerkesce). Kbd karsiliklari: kxwey (peynir), kxwelhhe (lokma), pxenj (suclu).",
     "_source": "faz4-split-wf-k1ue",
@@ -49417,7 +49011,8 @@
       "SHOUT",
       "SIT",
       "STAND",
-      "THROW"
+      "THROW",
+      "LAG_BEHIND"
     ],
     "rootForm": "къуэсын",
     "rootId": "R-KUE"
@@ -49801,7 +49396,6 @@
       "L-ZEK-ELHYK-UE",
       "L-ZEK-UETS-YPXEN",
       "L-ZEK-UZH-ADY",
-      "L-ZEK-OK-YN",
       "L-KBD-01609",
       "L-KBD-01611",
       "L-KBD-01613"
@@ -50739,8 +50333,6 @@
       "L-C1E",
       "L-TS-ERY-UE",
       "L-TS-ERY-U",
-      "L-TS-ERY-O",
-      "L-TS-EPAPK",
       "L-KBD-00055",
       "L-KBD-00056",
       "L-KBD-00098",
@@ -50821,7 +50413,6 @@
       "HORSE",
       "INSECTPOWDER",
       "JUMP",
-      "LANGUAGE_NAME",
       "LEAD",
       "LOOK",
       "MELODY",
@@ -52052,7 +51643,6 @@
     "lexemeIds": [
       "L-DAKYQE",
       "L-APXUEDIZU",
-      "L-ORED",
       "L-APSHCHIY",
       "L-ERAGHEU",
       "L-DELH",
@@ -52122,7 +51712,6 @@
       "L-UBYDZ",
       "L-UZAGH-E",
       "L-IZ-3",
-      "L-OTEN",
       "L-XYHEXEK-YNSHE",
       "L-KEYRKUE",
       "L-SHEDZHELHADZHE",
@@ -52272,7 +51861,6 @@
       "SHOT",
       "SIGN",
       "SNUB_NOSE",
-      "SONG",
       "SOUND",
       "SPROUT",
       "SQUARE",
@@ -52562,26 +52150,6 @@
     "rootForm": "Ӏэсэ"
   },
   {
-    "id": "WF-HERD",
-    "name": "Ӏэхъогъу (çobanlık)",
-    "conceptId": "HERD",
-    "description": "Sürü yönetimi",
-    "rootId": null,
-    "notes": "Faz 9: I4 düzeltme",
-    "status": "ACTIVE",
-    "lexemeIds": [
-      "L-EKHOGHU"
-    ],
-    "productivity": {
-      "totalLexemes": 1,
-      "corpusFrequency": 19
-    },
-    "conceptIds": [
-      "HERDSMAN_MATE"
-    ],
-    "rootForm": "Ӏэхъогъу"
-  },
-  {
     "id": "WF-MOVE",
     "name": "Ӏэпхъуэжын (göç)",
     "conceptId": "MOVE",
@@ -52788,8 +52356,6 @@
       "L-THEMPE",
       "L-THEMPEXER",
       "L-THAPSHA",
-      "L-THAPEXER",
-      "L-THAPE",
       "L-THAP",
       "L-BOTANIK-KBD-28012",
       "L-TKHEMPENSHE",
@@ -53389,7 +52955,6 @@
       "ROTATE",
       "RUN",
       "RUSH_OR_HURRY_SWH",
-      "SCIENCE",
       "SEVERAL",
       "SHOOT",
       "SIGNIFICANTLY",
@@ -53408,7 +52973,10 @@
       "WARM",
       "WICKED",
       "WISH",
-      "WRESTLE"
+      "WRESTLE",
+      "SHARP",
+      "ONE_EACH",
+      "MISCHIEF"
     ],
     "morphemeIds": [],
     "lexemeIds": [
@@ -53435,7 +53003,6 @@
       "L-ZERAN",
       "L-BZADZHE",
       "L-BZADZHAGHE",
-      "L-ZERAR",
       "L-ZERE",
       "L-ZERYT",
       "L-ZERYZEHE",
@@ -53457,7 +53024,6 @@
       "L-ZERYZEHEN",
       "L-ZERYKHEN",
       "L-ZERANSHU",
-      "L-BZAKO",
       "L-ZYKUETE",
       "L-ZERYUBYDYN",
       "L-ZERANYN",
@@ -53549,8 +53115,7 @@
       "L-APAZHEV-G9-07",
       "L-APAZHEV-G9-08",
       "L-APAZHEV-G12-24",
-      "L-APAZHEV-G14-08",
-      "L-SH1ENYGH-ADY"
+      "L-APAZHEV-G14-08"
     ],
     "notes": "null ailesi (гущӀ).",
     "productivity": {
@@ -54249,7 +53814,6 @@
       "L-TEGHEUN",
       "L-GHEUN",
       "L-TEUTYN",
-      "L-VERIFIED-00046",
       "L-VERIFIED-00160",
       "L-VERIFIED-00370",
       "L-KBD-04335",
@@ -54838,24 +54402,6 @@
     "rootForm": "тар"
   },
   {
-    "id": "WF-R",
-    "rootId": "R-R",
-    "conceptIds": [
-      "STREET"
-    ],
-    "morphemeIds": [],
-    "lexemeIds": [
-      "L-URAM"
-    ],
-    "notes": "acaba ailesi (р).",
-    "productivity": {
-      "totalLexemes": 1,
-      "corpusFrequency": 26
-    },
-    "_source": "lexemes-sync-2026",
-    "rootForm": "р"
-  },
-  {
     "id": "WF-GLAGOL",
     "rootId": "R-GLAGOL",
     "conceptIds": [
@@ -55092,7 +54638,6 @@
       "SAFETY",
       "SALESPERSON_SHOP",
       "SEE",
-      "SERVE_AS",
       "SHEEP",
       "SHOVEL",
       "STAND",
@@ -55131,7 +54676,6 @@
       "L-TAME",
       "L-XUIMYTU",
       "L-SHCHHESHCHYTYN",
-      "L-VERIFIED-01342",
       "L-VERIFIED-01974",
       "L-VERIFIED-02241",
       "L-KBD-04459",
@@ -55682,24 +55226,6 @@
     "rootForm": "спортсмен"
   },
   {
-    "id": "WF-OTE",
-    "rootId": "R-OTE",
-    "conceptIds": [
-      "HERD"
-    ],
-    "morphemeIds": [],
-    "lexemeIds": [
-      "L-OTER"
-    ],
-    "notes": "corum ailesi (отэ).",
-    "productivity": {
-      "totalLexemes": 1,
-      "corpusFrequency": 17
-    },
-    "_source": "lexemes-sync-2026",
-    "rootForm": "отэ"
-  },
-  {
     "id": "WF-GUEREN",
     "rootId": "R-GUEREN",
     "conceptIds": [
@@ -56224,24 +55750,6 @@
     },
     "_source": "lexemes-sync-2026",
     "rootForm": "еууей"
-  },
-  {
-    "id": "WF-XAKHO",
-    "rootId": "R-XAKHO",
-    "conceptIds": [
-      "INCOME"
-    ],
-    "morphemeIds": [],
-    "lexemeIds": [
-      "L-XAKHO"
-    ],
-    "notes": "приварок Фыгу дэгъу хахъо и ailesi (хахъо).",
-    "productivity": {
-      "totalLexemes": 1,
-      "corpusFrequency": 13
-    },
-    "_source": "lexemes-sync-2026",
-    "rootForm": "хахъо"
   },
   {
     "id": "WF-BYTY",
@@ -57596,24 +57104,6 @@
     "rootForm": "вэгъу"
   },
   {
-    "id": "WF-O",
-    "rootId": "R-O",
-    "conceptIds": [
-      "SHOOT"
-    ],
-    "morphemeIds": [],
-    "lexemeIds": [
-      "L-XEON"
-    ],
-    "notes": "saldirmak ailesi (о).",
-    "productivity": {
-      "totalLexemes": 1,
-      "corpusFrequency": 10
-    },
-    "_source": "lexemes-sync-2026",
-    "rootForm": "о"
-  },
-  {
     "id": "WF-YE-O-OY",
     "rootId": "R-YE-O-OY",
     "conceptIds": [
@@ -57644,8 +57134,7 @@
       "L-CHYGY",
       "L-HAKUNOV-PLANT-157",
       "L-HAKUNOV-PLANT-159",
-      "L-HAKUNOV-PLANT-160",
-      "L-HAKUNOV-PLANT-218"
+      "L-HAKUNOV-PLANT-160"
     ],
     "notes": "дерево <div style='ma ailesi (чъыгы).",
     "productivity": {
@@ -57700,24 +57189,6 @@
     },
     "_source": "lexemes-sync-2026",
     "rootForm": "мыс"
-  },
-  {
-    "id": "WF-YETSEQHE",
-    "rootId": "R-YETSEQHE",
-    "conceptIds": [
-      "BITE"
-    ],
-    "morphemeIds": [],
-    "lexemeIds": [
-      "L-ETSEKEEN"
-    ],
-    "notes": "ağizlamak ailesi (ецэкъэ).",
-    "productivity": {
-      "totalLexemes": 1,
-      "corpusFrequency": 10
-    },
-    "_source": "lexemes-sync-2026",
-    "rootForm": "ецэкъэ"
   },
   {
     "id": "WF-TSAKO",
@@ -57900,7 +57371,8 @@
       "UNLUCKY",
       "WELL_HOOK",
       "WITHER",
-      "WOUND"
+      "WOUND",
+      "MAKEUP"
     ],
     "morphemeIds": [],
     "lexemeIds": [
@@ -58466,24 +57938,6 @@
     "rootForm": "андэ"
   },
   {
-    "id": "WF-OCHYL",
-    "rootId": "R-OCHYL",
-    "conceptIds": [
-      "LAWYER"
-    ],
-    "morphemeIds": [],
-    "lexemeIds": [
-      "L-OCHYL"
-    ],
-    "notes": "avukat ailesi (очыл).",
-    "productivity": {
-      "totalLexemes": 1,
-      "corpusFrequency": 9
-    },
-    "_source": "lexemes-sync-2026",
-    "rootForm": "очыл"
-  },
-  {
     "id": "WF-OPYT",
     "rootId": "R-OPYT",
     "conceptIds": [
@@ -58525,7 +57979,8 @@
     "id": "WF-ATELYQH",
     "rootId": "R-ATELYQH",
     "conceptIds": [
-      "TEACHER"
+      "TEACHER",
+      "FOSTERAGE"
     ],
     "morphemeIds": [],
     "lexemeIds": [
@@ -58619,7 +58074,8 @@
     "id": "WF-AQHUZH",
     "rootId": "R-AQHUZH",
     "conceptIds": [
-      "RIVER"
+      "RIVER",
+      "WIND"
     ],
     "morphemeIds": [],
     "lexemeIds": [
@@ -58693,7 +58149,8 @@
     "id": "WF-RIFM",
     "rootId": "R-RIFM",
     "conceptIds": [
-      "RHYTHM"
+      "RHYTHM",
+      "RHYME"
     ],
     "morphemeIds": [],
     "lexemeIds": [
@@ -58872,7 +58329,8 @@
     "id": "WF-AQHMYQH",
     "rootId": "R-AQHMYQH",
     "conceptIds": [
-      "SLOW"
+      "SLOW",
+      "FOOL"
     ],
     "morphemeIds": [],
     "lexemeIds": [
@@ -58928,7 +58386,8 @@
     "conceptIds": [
       "JOY",
       "MEAT",
-      "NOT"
+      "NOT",
+      "WEAK"
     ],
     "morphemeIds": [],
     "lexemeIds": [
@@ -59991,26 +59450,6 @@
     "rootForm": "Ӏизын"
   },
   {
-    "id": "WF-YEKO",
-    "rootId": "R-YEKO",
-    "conceptIds": [
-      "JOURNEY",
-      "WALK"
-    ],
-    "morphemeIds": [],
-    "lexemeIds": [
-      "L-ZEK-ON",
-      "L-ZEK-O"
-    ],
-    "notes": "gitmek ailesi (екӀо).",
-    "productivity": {
-      "totalLexemes": 2,
-      "corpusFrequency": 60
-    },
-    "_source": "lexemes-sync-2026",
-    "rootForm": "екӀо"
-  },
-  {
     "id": "WF-ATE",
     "rootId": "R-ATE",
     "conceptIds": [
@@ -60212,24 +59651,21 @@
       "L-GHEGHUN",
       "L-GHEGHUA",
       "L-TYGHUASE",
-      "L-GHOGOGHU",
       "L-GHUAN-ADY",
       "L-MEGHUAGHUE",
       "L-MEGHU",
       "L-UEGHU",
       "L-UEGHUE",
       "L-DYK-YGHOU",
-      "L-VERIFIED-00601",
       "L-VERIFIED-00833",
       "L-VERIFIED-01708",
       "L-VERIFIED-02329",
-      "L-VERIFIED-02468",
       "L-VERIFIED-02514",
-      "L-VERIFIED-02626",
       "L-KBD-01532",
       "L-KBD-03535",
       "L-KBD-04648",
       "L-KBD-04940",
+      "L-GHU",
       "L-ZEK-ERYGHUEN",
       "L-KUEEGHUSHCH-YGHU",
       "L-UGHURLYN",
@@ -60250,8 +59686,7 @@
       "L-AUTO-00502",
       "L-AUTO-00562",
       "L-WIKT-KBD-30416",
-      "L-WIKT-KBD-30429",
-      "L-GHU"
+      "L-WIKT-KBD-30429"
     ],
     "notes": "null ailesi (ghu).",
     "productivity": {
@@ -60427,7 +59862,6 @@
       "INFORMER",
       "PLACE",
       "SHAKY",
-      "SLEUTH",
       "SPY",
       "STRONG"
     ],
@@ -60440,8 +59874,7 @@
       "L-WIKT-KBD-30573",
       "L-T1ASKHEGU",
       "L-T1ASKHE1UATE",
-      "L-T1ASKHEMY1UATE",
-      "L-T1ASKHESH1EKH"
+      "L-T1ASKHEMY1UATE"
     ],
     "notes": "Махэ, мыбыдэ ailesi (тӀасхъ).",
     "productivity": {
@@ -60804,7 +60237,8 @@
       "GO",
       "OFF",
       "OF_SOURCE_OF_LIGHT",
-      "UNQUENCHABLE_INEXTINGUISHABLE"
+      "UNQUENCHABLE_INEXTINGUISHABLE",
+      "GO_OUT"
     ],
     "morphemeIds": [],
     "lexemeIds": [
@@ -60872,6 +60306,7 @@
     ],
     "morphemeIds": [],
     "lexemeIds": [
+      "L-UPSHCH-E",
       "L-XUPYUPSHCH-YN",
       "L-KBD-01280",
       "L-KBD-01525",
@@ -60932,8 +60367,7 @@
       "L-PAUPSHCH1YN",
       "L-PYZUPSHCH1",
       "L-PYUPSHCH1YGUE",
-      "L-SHYZEPIUPSHCH1",
-      "L-UPSHCH-E"
+      "L-SHYZEPIUPSHCH1"
     ],
     "notes": "Kesmek ailesi (упщӀ).",
     "productivity": {
@@ -61047,7 +60481,6 @@
     ],
     "morphemeIds": [],
     "lexemeIds": [
-      "L-UPK-E",
       "L-UPK-EN",
       "L-KBD-01392",
       "L-KBD-01399",
@@ -61752,24 +61185,6 @@
     "rootForm": "цемент"
   },
   {
-    "id": "WF-JAL",
-    "rootId": "R-JAL",
-    "conceptIds": [
-      "BILLY_GOAT"
-    ],
-    "morphemeIds": [],
-    "lexemeIds": [
-      "L-VERIFIED-00509"
-    ],
-    "notes": "смерть, смертный час Хьадэгъу Аджалым рифыжьагъ</div ailesi (джал).",
-    "productivity": {
-      "totalLexemes": 1,
-      "corpusFrequency": 7
-    },
-    "_source": "lexemes-sync-2026",
-    "rootForm": "джал"
-  },
-  {
     "id": "WF-SKAZUYEM",
     "rootId": "R-SKAZUYEM",
     "conceptIds": [
@@ -61920,24 +61335,6 @@
     },
     "_source": "lexemes-sync-2026",
     "rootForm": "нибжьи"
-  },
-  {
-    "id": "WF-ORQH",
-    "rootId": "R-ORQH",
-    "conceptIds": [
-      "NOBLE"
-    ],
-    "morphemeIds": [],
-    "lexemeIds": [
-      "L-VERIFIED-00584"
-    ],
-    "notes": "уздень Пщым иоркъ Оркъыжъым ихьадэ блэ мэбэг ailesi (оркъ).",
-    "productivity": {
-      "totalLexemes": 1,
-      "corpusFrequency": 7
-    },
-    "_source": "lexemes-sync-2026",
-    "rootForm": "оркъ"
   },
   {
     "id": "WF-STATYA",
@@ -62107,24 +61504,6 @@
     "rootIds": [
       "R-YEZHE"
     ]
-  },
-  {
-    "id": "WF-SHCHAZ",
-    "rootId": "R-SHCHAZ",
-    "conceptIds": [
-      "BOOT"
-    ],
-    "morphemeIds": [],
-    "lexemeIds": [
-      "L-VERIFIED-00711"
-    ],
-    "notes": "сапоги Щырыкъу Тучаным щазмэхэр щащэх ailesi (щаз).",
-    "productivity": {
-      "totalLexemes": 1,
-      "corpusFrequency": 7
-    },
-    "_source": "lexemes-sync-2026",
-    "rootForm": "щаз"
   },
   {
     "id": "WF-GYR",
@@ -63232,24 +62611,6 @@
     },
     "_source": "lexemes-sync-2026",
     "rootForm": "быбэн"
-  },
-  {
-    "id": "WF-ESHXO",
-    "rootId": "R-ESHXO",
-    "conceptIds": [
-      "KILIC"
-    ],
-    "morphemeIds": [],
-    "lexemeIds": [
-      "L-VERIFIED-01381"
-    ],
-    "notes": "сабля Чатэ <div style='margin-left:3e ailesi (эшхо).",
-    "productivity": {
-      "totalLexemes": 1,
-      "corpusFrequency": 6
-    },
-    "_source": "lexemes-sync-2026",
-    "rootForm": "эшхо"
   },
   {
     "id": "WF-NY-T",
@@ -65384,7 +64745,6 @@
       "UNITE",
       "VISIT",
       "WAGONFUL",
-      "WATER_BEARER",
       "WAY",
       "WEAR",
       "WEDDING_FEE",
@@ -65572,7 +64932,6 @@
       "L-ZERAKHEF",
       "L-KEZYKHEK1",
       "L-MYKHEMYSHKH",
-      "L-PSYKH",
       "L-MESKH",
       "L-KHET_2",
       "L-KHELEKH",
@@ -65840,24 +65199,6 @@
     "rootForm": "пасто"
   },
   {
-    "id": "WF-BYRYU",
-    "rootId": "R-BYRYU",
-    "conceptIds": [
-      "HOLE"
-    ],
-    "morphemeIds": [],
-    "lexemeIds": [
-      "L-VERIFIED-02575"
-    ],
-    "notes": "delmek ailesi (бырыу).",
-    "productivity": {
-      "totalLexemes": 1,
-      "corpusFrequency": 5
-    },
-    "_source": "lexemes-sync-2026",
-    "rootForm": "бырыу"
-  },
-  {
     "id": "WF-BUKV",
     "rootId": "R-BUKV",
     "conceptIds": [
@@ -65884,8 +65225,7 @@
     ],
     "morphemeIds": [],
     "lexemeIds": [
-      "L-VERIFIED-02636",
-      "L-HAKUNOV-PLANT-220"
+      "L-VERIFIED-02636"
     ],
     "notes": "каштан Пхъэшъхьэ-мышъхь <div style ailesi (шхъомч).",
     "productivity": {
@@ -69911,7 +69251,8 @@
     "id": "WF-GHERIB",
     "rootId": "R-GHERIB",
     "conceptIds": [
-      "MAN"
+      "MAN",
+      "GUEST"
     ],
     "morphemeIds": [],
     "lexemeIds": [
@@ -71096,7 +70437,8 @@
       "JOY",
       "PITCHDARK",
       "VERY_DARK",
-      "YEAR"
+      "YEAR",
+      "EXTINGUISH"
     ],
     "morphemeIds": [],
     "lexemeIds": [
@@ -75018,7 +74360,8 @@
       "TIE_ATTACH",
       "VETO",
       "WEAR_CLOTHES",
-      "WRAP"
+      "WRAP",
+      "SHELF"
     ],
     "morphemeIds": [],
     "lexemeIds": [
@@ -75672,7 +75015,6 @@
       "FRIGHTENING",
       "FRIVOLOUS",
       "GET_WET_DAMP_BELOW",
-      "GRINDING_WATER_BOX",
       "HANDLE",
       "HOLSTER_STRAP",
       "HORSETAIL",
@@ -75758,7 +75100,6 @@
       "L-PSE1UKHU",
       "L-PSETENE",
       "L-PKYNEPSKHER",
-      "L-LERYPSYLE",
       "L-KHEKHYGUE-38054"
     ],
     "notes": "ışıldamak ailesi (пс).",
@@ -75847,7 +75188,8 @@
       "WOODEN_PART_HORSE_COLLAR",
       "WOODEN_RING",
       "WOODEN_STICK_THAT_USED",
-      "WORK"
+      "WORK",
+      "SCALD"
     ],
     "morphemeIds": [],
     "lexemeIds": [
@@ -79832,7 +79174,6 @@
       "L-ABRIKOSEY",
       "L-ABRIKOS",
       "L-BOTANIK-S17-27981",
-      "L-BOTANIK-S17-27982",
       "L-BOTANIK-S17-27983",
       "L-BOTANIK-S17-27985",
       "L-BOTANIK-S17-27986",
@@ -81374,7 +80715,6 @@
       "L-GEKEBZAP1E",
       "L-EGEKEBZEN",
       "L-ZEGEKEBZEN",
-      "L-KEBZAGE",
       "L-KEBZABZE"
     ],
     "notes": "soymak ailesi (къэбз).",
@@ -84392,7 +83732,8 @@
       "JOY",
       "LATE",
       "SOON",
-      "TIME"
+      "TIME",
+      "SOONER_OR_LATER"
     ],
     "morphemeIds": [],
     "lexemeIds": [
@@ -84886,7 +84227,8 @@
     "rootId": "R-TSAP",
     "conceptIds": [
       "ABOMINATION",
-      "MELODY"
+      "MELODY",
+      "VILE"
     ],
     "morphemeIds": [],
     "lexemeIds": [
@@ -85543,7 +84885,6 @@
       "L-WIKT-KBD-33996",
       "L-WIKT-KBD-35768",
       "L-WIKT-KBD-35925",
-      "L-ABAZE-P2-009",
       "L-KYRAGEBLEGA",
       "L-UKYRAGEBLEGEN",
       "L-KHEKHYGUE-37939"
@@ -86099,7 +85440,8 @@
       "MAKE_A_MISTAKE",
       "OVERDO",
       "SLY",
-      "YEAR"
+      "YEAR",
+      "DECEIVE"
     ],
     "morphemeIds": [],
     "lexemeIds": [
@@ -91087,8 +90429,7 @@
     ],
     "morphemeIds": [],
     "lexemeIds": [
-      "L-TEKHFEKH",
-      "L-TEKHEFAKHE"
+      "L-TEKHFEKH"
     ],
     "notes": "gizemli ailesi (тэхъ).",
     "productivity": {
@@ -93970,9 +93311,7 @@
       "L-WIKT-KBD-29602",
       "L-ABAZE-P2-001",
       "L-KHEKHYGUE-37521",
-      "L-HAKUNOV-PLANT-105",
       "L-HAKUNOV-PLANT-106",
-      "L-HAKUNOV-PLANT-107",
       "L-HAKUNOV-PLANT-108",
       "L-HAKUNOV-PLANT-208"
     ],
@@ -96849,12 +96188,12 @@
     "lexemeIds": [
       "L-EGHEZHYSHCH-YN",
       "L-AUTO-00703",
+      "L-AUTO-01133",
       "L-WIKT-KBD-32552",
       "L-WIKT-KBD-32773",
       "L-WIKT-KBD-34635",
       "L-WIKT-KBD-34636",
-      "L-WIKT-KBD-37392",
-      "L-AUTO-01133"
+      "L-WIKT-KBD-37392"
     ],
     "notes": "yikatmak ailesi (жьыщӀ).",
     "productivity": {
@@ -98621,7 +97960,6 @@
     "id": "WF-KEPYEYK",
     "rootId": "R-KEPYEYK",
     "conceptIds": [
-      "C_0_5_COPIES",
       "GROSH",
       "KOPECK"
     ],
@@ -98629,8 +97967,7 @@
     "lexemeIds": [
       "L-K-EP-EYK-E",
       "L-WIKT-KBD-29549",
-      "L-WIKT-KBD-29550",
-      "L-K1EP1EYCH1ENEF"
+      "L-WIKT-KBD-29550"
     ],
     "notes": "kopeck ailesi (кӀэпӀейкӀ).",
     "productivity": {
@@ -100750,7 +100087,6 @@
       "LARGE_NEEDLE",
       "LARGE_NEEDLE_WITH_A_TRIANGULAR_S",
       "NAME",
-      "NEEDLE",
       "NEEDLES_IN_ROW",
       "NEEDLE_ROUND_HEAD_DECORATING",
       "PIN",
@@ -100772,8 +100108,7 @@
       "L-WIKT-KBD-30519",
       "L-WIKT-KBD-30520",
       "L-KHEKHYGUE-37648",
-      "L-KHEKHYGUE-37764",
-      "L-MESTANE-ADY"
+      "L-KHEKHYGUE-37764"
     ],
     "notes": "IĞNELIK ailesi (маст).",
     "productivity": {
@@ -103140,7 +102475,6 @@
     "morphemeIds": [],
     "lexemeIds": [
       "L-SANTIMETR",
-      "L-SANTIMETRE",
       "L-SANTIM"
     ],
     "notes": "SANTİMETRE ailesi (сантиметр).",
@@ -103338,13 +102672,11 @@
     "id": "WF-SOZRESHCH",
     "rootId": "R-SOZRESHCH",
     "conceptIds": [
-      "MEASLES",
-      "THIS_IS_HOW_THE_ADYGS_ALLEGORICA"
+      "MEASLES"
     ],
     "morphemeIds": [],
     "lexemeIds": [
-      "L-SOZRESHCH",
-      "L-SOZYRESHCH"
+      "L-SOZRESHCH"
     ],
     "notes": "Kızamık ailesi (созрэщ).",
     "productivity": {
@@ -103772,6 +103104,7 @@
     ],
     "morphemeIds": [],
     "lexemeIds": [
+      "L-TEREZ",
       "L-GHETEREZYZHYN-2",
       "L-KBD-00802",
       "L-T-EREZYN",
@@ -103779,8 +103112,7 @@
       "L-TEREZY",
       "L-WIKT-KBD-28669",
       "L-WIKT-KBD-30755",
-      "L-TEREZ-2",
-      "L-TEREZ"
+      "L-TEREZ-2"
     ],
     "notes": "упорядочить снова что-л ailesi (тэрэз).",
     "productivity": {
@@ -104039,7 +103371,7 @@
   },
   {
     "id": "WF-TRAGYEDIY",
-    "rootId": "R-TRAGYEDIY",
+    "rootId": "R-LOAN-RUS",
     "conceptIds": [
       "TRAGEDY",
       "TRAGIC"
@@ -107076,7 +106408,8 @@
       "CEREAL",
       "CRICKET",
       "FLY",
-      "GOD"
+      "GOD",
+      "DEITY"
     ],
     "morphemeIds": [],
     "lexemeIds": [
@@ -108388,14 +107721,14 @@
     ],
     "morphemeIds": [],
     "lexemeIds": [
+      "L-XUEY",
       "L-XUEYYN",
       "L-ZYXUEY-ZYXUEF",
       "L-AUTO-00237",
       "L-AUTO-01071",
       "L-AUTO-01372",
       "L-WIKT-KBD-29482",
-      "L-WIKT-KBD-31168",
-      "L-XUEY"
+      "L-WIKT-KBD-31168"
     ],
     "notes": "obsolete. poverty, poverty ailesi (хуей).",
     "productivity": {
@@ -108500,24 +107833,6 @@
     },
     "_source": "lexemes-sync-2026",
     "rootForm": "шыр"
-  },
-  {
-    "id": "WF-ADYGEBZE",
-    "rootId": "R-ADYGEBZE",
-    "conceptIds": [
-      "LANGUAGE"
-    ],
-    "morphemeIds": [],
-    "lexemeIds": [
-      "L-AUTO-00010"
-    ],
-    "notes": "Çerkes dili, Adıgece ailesi (адыгэ + бзэ).",
-    "productivity": {
-      "totalLexemes": 1,
-      "corpusFrequency": 0
-    },
-    "_source": "lexemes-sync-2026",
-    "rootForm": "адыгэ + бзэ"
   },
   {
     "id": "WF-UDAN",
@@ -109965,10 +109280,8 @@
       "L-HAKUNOV-PLANT-029",
       "L-HAKUNOV-PLANT-139",
       "L-HAKUNOV-PLANT-140",
-      "L-HAKUNOV-PLANT-141",
       "L-HAKUNOV-PLANT-147",
-      "L-HAKUNOV-PLANT-149",
-      "L-HAKUNOV-PLANT-150"
+      "L-HAKUNOV-PLANT-149"
     ],
     "notes": "yabaniiğde ailesi (къэзмакъ).",
     "productivity": {
@@ -110826,8 +110139,7 @@
     "lexemeIds": [
       "L-EUEXYN",
       "L-AUTO-01050",
-      "L-WIKT-KBD-30418",
-      "L-OKHY-ADY"
+      "L-WIKT-KBD-30418"
     ],
     "notes": "ova ailesi (уэх).",
     "productivity": {
@@ -111589,24 +110901,6 @@
     "rootForm": "лэ"
   },
   {
-    "id": "WF-BIRD",
-    "rootId": "R-KUANDZH",
-    "conceptIds": [
-      "MAGPIE"
-    ],
-    "morphemeIds": [],
-    "lexemeIds": [
-      "L-KEANDZH"
-    ],
-    "notes": "saksagan ailesi (къандж).",
-    "productivity": {
-      "totalLexemes": 1,
-      "corpusFrequency": 0
-    },
-    "_source": "lexemes-sync-2026",
-    "rootForm": "къандж"
-  },
-  {
     "id": "WF-GUAVA",
     "conceptIds": [
       "FRUIT"
@@ -111659,7 +110953,6 @@
       "IN_THE_FOLLOWING_WAY",
       "JUMP",
       "PRINTED",
-      "PUBLISH",
       "REMOVE",
       "SCATTER",
       "SPREAD",
@@ -111694,7 +110987,6 @@
       "L-ZEBLEDZYGE",
       "L-ZE1URYDZEN",
       "L-LAKUESHCH1EDZYN",
-      "L-TYREGEDZEN",
       "L-TYRADZA",
       "L-TYRADZEN",
       "L-URADZEN",
@@ -112040,8 +111332,7 @@
       "L-WIKT-KBD-28047",
       "L-WIKT-KBD-30312",
       "L-EGEBLAGE",
-      "L-KEZYGEBLAGE",
-      "L-KEEBLAGH-ADY"
+      "L-KEZYGEBLAGE"
     ],
     "productivity": {
       "lexemeCount": 1,
@@ -112261,8 +111552,7 @@
       "L-AUTO-01575",
       "L-WIKT-KBD-30147",
       "L-WIKT-KBD-35204",
-      "L-TUTYNYBZHE",
-      "L-HAKUNOV-PLANT-195"
+      "L-TUTYNYBZHE"
     ],
     "productivity": {
       "lexemeCount": 1,
@@ -127005,8 +126295,7 @@
     "notes": "alinti govde ailesi - batch 14",
     "_source": "loan-batch14-2026-safe",
     "lexemeIds": [
-      "L-SAMOKRITIKE",
-      "L-SAMOKRITIK"
+      "L-SAMOKRITIKE"
     ],
     "productivity": {
       "lemmaCount": 2,
@@ -132565,28 +131854,6 @@
     },
     "rootForm": "адресат",
     "rootId": null
-  },
-  {
-    "id": "WF-ADYGEKEON",
-    "conceptIds": [
-      "CORIANDER"
-    ],
-    "morphemeIds": [],
-    "notes": "native govde ailesi - batch 1",
-    "_source": "native-batch1-2026-safe",
-    "lexemeIds": [
-      "L-ADYGEKEON"
-    ],
-    "productivity": {
-      "lemmaCount": 1,
-      "totalLexemes": 1,
-      "corpusFrequency": 0
-    },
-    "rootForm": "Адыгэкъон",
-    "rootId": "R-ADYG",
-    "rootIds": [
-      "R-ADYG"
-    ]
   },
   {
     "id": "WF-ADYGEKUEEN",
@@ -139490,28 +138757,6 @@
     ]
   },
   {
-    "id": "WF-YEGHEK_YL_EN",
-    "conceptIds": [
-      "LEAN_SUPPORT"
-    ],
-    "morphemeIds": [],
-    "notes": "karisik govde ailesi",
-    "_source": "mixed-batch-2026-safe",
-    "lexemeIds": [
-      "L-YEGHEK-YL-EN"
-    ],
-    "productivity": {
-      "lemmaCount": 1,
-      "totalLexemes": 1,
-      "corpusFrequency": 0
-    },
-    "rootForm": "егъэкӀылӀэн",
-    "rootId": "R-KYN",
-    "rootIds": [
-      "R-KYN"
-    ]
-  },
-  {
     "id": "WF-EGHELEISHCHE",
     "conceptIds": [
       "EXTREME"
@@ -143233,28 +142478,6 @@
     ]
   },
   {
-    "id": "WF-ZYUSHCHYHAN",
-    "conceptIds": [
-      "ACTION"
-    ],
-    "morphemeIds": [],
-    "notes": "karisik govde ailesi - batch 13",
-    "_source": "mixed-batch13-2026-safe",
-    "lexemeIds": [
-      "L-ZYUSHCHYHAN"
-    ],
-    "productivity": {
-      "lemmaCount": 1,
-      "totalLexemes": 1,
-      "corpusFrequency": 0
-    },
-    "rootForm": "зыӀушӀыхьан",
-    "rootId": "R-SH1Y-VERB",
-    "rootIds": [
-      "R-SH1Y-VERB"
-    ]
-  },
-  {
     "id": "WF-ZYUSHCHYHEN",
     "conceptIds": [
       "ACTION"
@@ -145799,28 +145022,6 @@
     "rootId": "R-FEN",
     "rootIds": [
       "R-FEN"
-    ]
-  },
-  {
-    "id": "WF-ZEFEHYSYN",
-    "conceptIds": [
-      "COLLECT"
-    ],
-    "morphemeIds": [],
-    "notes": "karisik govde ailesi - batch 15",
-    "_source": "mixed-batch15-2026-safe",
-    "lexemeIds": [
-      "L-ZEFEHYSYN"
-    ],
-    "productivity": {
-      "lemmaCount": 1,
-      "totalLexemes": 1,
-      "corpusFrequency": 0
-    },
-    "rootForm": "зэфэхьысын",
-    "rootId": "R-H",
-    "rootIds": [
-      "R-H"
     ]
   },
   {
@@ -150650,7 +149851,8 @@
   {
     "id": "WF-KHY1",
     "conceptIds": [
-      "SPARE"
+      "SPARE",
+      "PLEASE"
     ],
     "morphemeIds": [],
     "notes": "karisik govde ailesi - batch 21",
@@ -161871,7 +161073,7 @@
       "corpusFrequency": 0
     },
     "rootForm": "пщіампіэ",
-    "rootId": "R-PSHCH1AMP1"
+    "rootId": "R-PSHCHAMPE"
   },
   {
     "id": "WF-PSHCH1ANALH",
@@ -162268,28 +161470,6 @@
     },
     "rootForm": "пыухыкӀын",
     "rootId": null
-  },
-  {
-    "id": "WF-PYSHEN",
-    "conceptIds": [
-      "TIE_ATTACH"
-    ],
-    "morphemeIds": [],
-    "notes": "karisik govde ailesi - batch 36",
-    "_source": "mixed-batch36-2026-safe",
-    "lexemeIds": [
-      "L-PYSHEN"
-    ],
-    "productivity": {
-      "lemmaCount": 1,
-      "totalLexemes": 1,
-      "corpusFrequency": 0
-    },
-    "rootForm": "пышӀэн",
-    "rootId": "R-SH1Y-VERB",
-    "rootIds": [
-      "R-SH1Y-VERB"
-    ]
   },
   {
     "id": "WF-PYSHCHEN2",
@@ -166530,7 +165710,7 @@
       "corpusFrequency": 0
     },
     "rootForm": "тхып",
-    "rootId": "R-TXYP"
+    "rootId": "R-TXYPE"
   },
   {
     "id": "WF-TXYPKHE_K1YPKH",
@@ -173033,27 +172213,6 @@
     ]
   },
   {
-    "id": "WF-CHEGHEON",
-    "conceptIds": [
-      "FUMIGATE_IMMERSE",
-      "LEAN_SUPPORT"
-    ],
-    "morphemeIds": [],
-    "notes": "karisik govde ailesi - batch 50",
-    "_source": "mixed-batch50-2026-safe",
-    "lexemeIds": [
-      "L-CHEGHEON",
-      "L-CHEGHEQON"
-    ],
-    "productivity": {
-      "lemmaCount": 2,
-      "totalLexemes": 2,
-      "corpusFrequency": 0
-    },
-    "rootForm": "гъэ",
-    "rootId": "R-GHE"
-  },
-  {
     "id": "WF-SHAKEAF",
     "conceptIds": [
       "PURPLE"
@@ -173715,28 +172874,6 @@
     "rootId": "R-SHKH",
     "rootIds": [
       "R-SHKH"
-    ]
-  },
-  {
-    "id": "WF-SHYPKQENYGH",
-    "conceptIds": [
-      "TRUTHFULNESS"
-    ],
-    "morphemeIds": [],
-    "notes": "karisik govde ailesi",
-    "_source": "mixed-batch-2026-safe",
-    "lexemeIds": [
-      "L-SHYPKQENYGH"
-    ],
-    "productivity": {
-      "lemmaCount": 1,
-      "totalLexemes": 1,
-      "corpusFrequency": 0
-    },
-    "rootForm": "шъыпкъэныгъ",
-    "rootId": "R-SHCHYPKQE",
-    "rootIds": [
-      "R-SHCHYPKQE"
     ]
   },
   {
@@ -176549,28 +175686,6 @@
     ]
   },
   {
-    "id": "WF-APSHCH",
-    "conceptIds": [
-      "PARTICLE"
-    ],
-    "morphemeIds": [],
-    "notes": "auto govde ailesi - formdan uretildi",
-    "_source": "auto-batch-2026-safe",
-    "lexemeIds": [
-      "L-AUTO-00014"
-    ],
-    "productivity": {
-      "lemmaCount": 1,
-      "totalLexemes": 1,
-      "corpusFrequency": 0
-    },
-    "rootForm": "апщ",
-    "rootId": "R-APSHCH",
-    "rootIds": [
-      "R-APSHCH"
-    ]
-  },
-  {
     "id": "WF-ATAQ",
     "conceptIds": [
       "ROOSTER"
@@ -176948,7 +176063,6 @@
     "_source": "auto-batch-2026-safe",
     "lexemeIds": [
       "L-GHUDZHE",
-      "L-VERIFIED-00045",
       "L-GHUDZHENAZE",
       "L-AUTO-00038",
       "L-AUTO-00039",
@@ -176963,50 +176077,6 @@
     },
     "rootForm": "гъуджэ / гъунджэ",
     "rootId": "R-GHWEDZH"
-  },
-  {
-    "id": "WF-GHUNENCH",
-    "conceptIds": [
-      "SEA"
-    ],
-    "morphemeIds": [],
-    "notes": "auto govde ailesi - formdan uretildi",
-    "_source": "auto-batch-2026-safe",
-    "lexemeIds": [
-      "L-AUTO-00040"
-    ],
-    "productivity": {
-      "lemmaCount": 1,
-      "totalLexemes": 1,
-      "corpusFrequency": 0
-    },
-    "rootForm": "гъунэнчъ",
-    "rootId": "R-GHUN",
-    "rootIds": [
-      "R-GHUN"
-    ]
-  },
-  {
-    "id": "WF-GHUPCH",
-    "conceptIds": [
-      "TOOL"
-    ],
-    "morphemeIds": [],
-    "notes": "Batı ADY orak kökü",
-    "_source": "auto-batch-2026-safe",
-    "lexemeIds": [
-      "L-AUTO-00041"
-    ],
-    "productivity": {
-      "lemmaCount": 1,
-      "totalLexemes": 1,
-      "corpusFrequency": 0
-    },
-    "rootForm": "гъупчъ",
-    "rootId": "R-GHUPCH",
-    "rootIds": [
-      "R-GHUPCH"
-    ]
   },
   {
     "id": "WF-GHEHEBE",
@@ -177734,7 +176804,6 @@
     "notes": "auto govde ailesi - formdan uretildi",
     "_source": "auto-batch-2026-safe",
     "lexemeIds": [
-      "L-AUTO-00063",
       "L-WIKT-KBD-30187"
     ],
     "productivity": {
@@ -178007,7 +177076,6 @@
       "L-XELHYN",
       "L-PYLH",
       "L-XELHYR",
-      "L-XELHHAN",
       "L-TELHHAN",
       "L-PYLHYN",
       "L-TELHYN",
@@ -178073,7 +177141,6 @@
       "NEED",
       "PAPER",
       "PLACE",
-      "PLANT_SEED",
       "PUSH",
       "QUESTION",
       "REQUEST",
@@ -178160,7 +177227,6 @@
       "L-TEGHELHYN",
       "L-TEGHEZHYN",
       "L-TEGHECHYNYHYN",
-      "L-TEGHEUTSON",
       "L-TEGHESHCH-AP-E",
       "L-VERIFIED-00668",
       "L-KBD-04270",
@@ -178209,7 +177275,6 @@
     "lexemeIds": [
       "L-ASLHEN",
       "L-ASLHENDZHERIY",
-      "L-ASLHAN",
       "L-ASLENYR",
       "L-HAKUNOV-PLANT-099",
       "L-HAKUNOV-PLANT-100"
@@ -178870,7 +177935,6 @@
     "lexemeIds": [
       "L-METR",
       "L-METRIPSHCH1",
-      "L-METRE",
       "L-KHEKHYGUE-37743"
     ],
     "productivity": {
@@ -179609,24 +178673,6 @@
     "rootId": "R-ZYSHCHYK"
   },
   {
-    "id": "WF-KODY",
-    "conceptIds": [
-      "YEAR"
-    ],
-    "morphemeIds": [],
-    "notes": "кӀоды koku ailesi.",
-    "_source": "roots.json",
-    "lexemeIds": [
-      "L-GHEK-ODYN"
-    ],
-    "productivity": {
-      "totalLexemes": 1,
-      "corpusFrequency": 26
-    },
-    "rootForm": "кӀоды",
-    "rootId": "R-KODY"
-  },
-  {
     "id": "WF-TSEKE",
     "conceptIds": [
       "YEAR"
@@ -179810,24 +178856,6 @@
     "rootId": "R-KOSE"
   },
   {
-    "id": "WF-CHANY",
-    "conceptIds": [
-      "SHARPEN"
-    ],
-    "morphemeIds": [],
-    "notes": "чаны koku ailesi.",
-    "_source": "roots.json",
-    "lexemeIds": [
-      "L-VERIFIED-00002"
-    ],
-    "productivity": {
-      "totalLexemes": 1,
-      "corpusFrequency": 8
-    },
-    "rootForm": "чаны",
-    "rootId": "R-CHANY"
-  },
-  {
     "id": "WF-GHEBYLHYGHE",
     "conceptIds": [
       "YEAR"
@@ -179916,24 +178944,6 @@
     },
     "rootForm": "кхъуейлъалъэ",
     "rootId": "R-KHUEYLHALHE"
-  },
-  {
-    "id": "WF-TEGOLHEKHAN",
-    "conceptIds": [
-      "MELODY"
-    ],
-    "morphemeIds": [],
-    "notes": "тегъолъхьан koku ailesi.",
-    "_source": "roots.json",
-    "lexemeIds": [
-      "L-VERIFIED-00555"
-    ],
-    "productivity": {
-      "totalLexemes": 1,
-      "corpusFrequency": 7
-    },
-    "rootForm": "тегъолъхьан",
-    "rootId": "R-TEGOLHEKHAN"
   },
   {
     "id": "WF-ALTEC",
@@ -180059,7 +179069,6 @@
     "notes": "сагъэ koku ailesi.",
     "_source": "roots.json",
     "lexemeIds": [
-      "L-VERIFIED-01368",
       "L-WIKT-KBD-30562",
       "L-SAGEDZHEDYK1E"
     ],
@@ -182221,8 +181230,7 @@
       "L-WIKT-KBD-30551",
       "L-WIKT-KBD-31063",
       "L-WIKT-KBD-32803",
-      "L-WIKT-KBD-33716",
-      "L-UNEK1YN"
+      "L-WIKT-KBD-33716"
     ],
     "conceptIds": [
       "BEGINNING_OF_URAZA",
@@ -185288,8 +184296,7 @@
       "L-SHCH1EUPSHCH1EZH",
       "L-APAZHEV-G8-03",
       "L-APAZHEV-G11-09",
-      "L-UPSHCH1E-SORU",
-      "L-UPCH1E"
+      "L-UPSHCH1E-SORU"
     ],
     "notes": "WF-REBUILD-001 senkronizasyonu (soru)",
     "_source": "wf_rebuild_001"
@@ -185548,11 +184555,11 @@
     "notes": "Alfabe harfleri (sembol). Harf kayitlari icin.",
     "_source": "DIALECT-AUDIT-001",
     "lexemeIds": [
+      "L-KUE-2",
       "L-AUTO-00733",
       "L-AUTO-00734",
       "L-GU-LETTER",
-      "L-E-LETTER",
-      "L-KUE-2"
+      "L-E-LETTER"
     ],
     "productivity": {
       "totalLexemes": 5,
@@ -186303,25 +185310,6 @@
     ],
     "rootForm": "уэщхъу",
     "rootId": "R-UESHCHKH_MISS"
-  },
-  {
-    "id": "WF-ZEDZEK1",
-    "_source": "notebooklm-curation-2026",
-    "lexemeIds": [
-      "L-ZEDZEK1"
-    ],
-    "productivity": {
-      "totalLexemes": 1,
-      "corpusFrequency": 0
-    },
-    "rootIds": [
-      "R-ZEDZEK1"
-    ],
-    "conceptIds": [
-      "ONE"
-    ],
-    "rootForm": "зэдзэкӀ",
-    "rootId": "R-ZEDZEK1"
   },
   {
     "id": "WF-LHAP1E",
@@ -196220,8 +195208,8 @@
     "morphemeIds": [],
     "notes": "жагъын = huysuz, hırçın (at için — норовистый)",
     "lexemeIds": [
-      "L-ZHAGHYN-ADJ",
-      "L-VERIFIED-01651"
+      "L-VERIFIED-01651",
+      "L-ZHAGHYN-ADJ"
     ],
     "productivity": {
       "totalLexemes": 2,
@@ -196378,28 +195366,6 @@
     },
     "rootForm": "зыз",
     "rootId": "R-ZYZ"
-  },
-  {
-    "id": "WF-SHTAMYLE",
-    "_source": "temkinli_ady8_2026-12-04",
-    "rootId": "R-SHTAMYLE",
-    "rootIds": [
-      "R-SHTAMYLE"
-    ],
-    "rootForm": "штамылэ",
-    "conceptIds": [
-      "FIRE"
-    ],
-    "morphemeIds": [],
-    "notes": "Batı ADY kav kökü",
-    "lexemeIds": [
-      "L-SHTAMYLE"
-    ],
-    "productivity": {
-      "lemmaCount": 1,
-      "totalLexemes": 1,
-      "corpusFrequency": 0
-    }
   },
   {
     "id": "WF-LYKU",
@@ -206048,26 +205014,6 @@
     "rootForm": "рефлекс",
     "rootId": null,
     "primaryMeaning": "refleks, tepke"
-  },
-  {
-    "id": "WF-REFORM",
-    "conceptIds": [
-      "BEEHIVE"
-    ],
-    "morphemeIds": [],
-    "notes": "Paket 6C tekil odunc aile",
-    "_source": "curation-paket6c",
-    "lexemeIds": [
-      "L-REFORM"
-    ],
-    "productivity": {
-      "lemmaCount": 1,
-      "totalLexemes": 1,
-      "corpusFrequency": 0
-    },
-    "rootForm": "реформ",
-    "rootId": null,
-    "primaryMeaning": "reform, ıslahat"
   },
   {
     "id": "WF-RISK",
