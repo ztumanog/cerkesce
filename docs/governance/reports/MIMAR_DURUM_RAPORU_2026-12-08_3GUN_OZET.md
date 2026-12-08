@@ -1,8 +1,8 @@
 # Mimar Durum Raporu — 3 Günlük İlerleme Özeti (2026-12-06 → 2026-12-08)
 
-**Tarih:** 2026-12-08 20:32  
-**Kapsam:** `2026-12-06` – `2026-12-08` (toplam **539+ commit**: `2026-12-06`: `99` · `2026-12-07`: `89` · `2026-12-08`: `351+`)  
-**Durum:** Veri hijyeni, çeviri/alfabe/duplikasyon kuyrukları, ADY/Palochka/P3 mutabakatı (`Paket 7–11`), `concept` uydu senkronizasyonu (`concept != conceptId: 80 → 0`, `WF asılı concept: 2 → 0`), tam Apashev `explanations` taraması (`5.181 → 17.477`), `dialectConverter.ts` ve yönetişim/belge hijyeni tamamlandı; tüm doğrulamalar ve testler tam geçiş (`PASS`) durumundadır.
+**Tarih:** 2026-12-08 20:45  
+**Kapsam:** `2026-12-06` – `2026-12-08` (toplam **540+ commit**: `2026-12-06`: `99` · `2026-12-07`: `89` · `2026-12-08`: `352+`)  
+**Durum:** Veri hijyeni, çeviri/alfabe/duplikasyon kuyrukları, ADY/Palochka/P3 mutabakatı (`Paket 7–11`), `concept` uydu senkronizasyonu (`concept != conceptId: 80 → 0`, `WF asılı concept: 2 → 0`), tam Apashev + Wiktionary (`wiktionary_full.json`) `explanations` taraması (`5.181 → 26.829`), `dialectConverter.ts` ve yönetişim/belge hijyeni tamamlandı; tüm doğrulamalar ve testler tam geçiş (`PASS`) durumundadır.
 
 ---
 
@@ -13,7 +13,7 @@
 | `lexemes.json` | `41.824` | **`41.642`** | Şablon kopya / gizli `І` çiftlenmeleri & yanlış `ADY` etiketleri temizlendi (`KBD: 31.843 · COMMON: 7.434 · ADY: 2.365`) |
 | `roots.json` | `4.689` | **`4.696`** | `Boş rootId: 0` · `Boş rootId native: 0` · `Üyesiz root: 0` |
 | `word_families` / `families` | `8.091` | **`7.981`** | `Boş wordFamilyId: 0` (`%100,00`) · `Üyesiz WF: 0` · `0` sapma |
-| `explanations` dolu | `905` | **`17.477`** | Apashev (`Batch 35..173` + tam havuz `+12.296`, `33` homonim/anlam sapması hariç) + KLOS açıklamaları |
+| `explanations` dolu | `905` | **`26.829`** | Apashev (`+12.296`) + KLOS + `wiktionary_full.json` (`+9.352`: `5.349` tekil + `4.003` çoklu) |
 | `examples` dolu | — | **`31.269`** (`%75,09`) | AP sözlüğü + korpus örnekleri |
 | `synonyms` dolu | — | **`3.255`** | `Synonyms Batch 72..178` tamamlandı (**EOF=True**, boş: `38.387`) |
 | `TR exact>=2` / `ci>=2` | — | **`0` / `0`** | Tüm `41.642` kayıtta tam & büyük/küçük duyarsız `tr` tekilliği |
@@ -62,14 +62,14 @@
   - Eski çalışma ağacındaki yönetişim değişiklikleri doğrulandı ve düzeltildi ([PROJECT_STATUS.md](file:///d:/projeler/Cerkesce/docs/governance/status/PROJECT_STATUS.md) bozuk şablon kaçış karakterleri onarıldı, [ADR_INDEX.md](file:///d:/projeler/Cerkesce/docs/architecture/adr/ADR_INDEX.md) mükerrer `ADR-GOV-018` satırı tekilleştirildi; `AdrValidator`, `DocumentationConsistencyChecker`, `GovernanceRiskEngine`, `report-governance.mjs` homograf istisnaları `10/10` testten geçti).
 
 ### D. Açıklamalar (`explanations`) & Eşanlamlılar (`synonyms`) Otomasyonu
-- **Apashev + KLOS Açıklamaları:** `Apashev Batch 35..173` (`81` commit), `data(klos)` (`109` commit) ve ardından `1.Ady-Ady_AP.json` tam havuzunun yerel sözlükler (`14..21`, `36.LSD`) çapraz denetimli uygulanması (`+12.296` güvenli kayıt; `1.867` mevcut dolu `literalMeaning` korundu; `33` homonim / Roman `I-II` / `1. см.-2.` / AP yazım sapması temiz biçimde atlandı) ile toplam `explanations` **`905 → 17.477`** oldu.
+- **Apashev + KLOS + Wiktionary Açıklamaları:** `Apashev Batch 35..173` (`81` commit), `data(klos)` (`109` commit), `1.Ady-Ady_AP.json` tam havuzu (`+12.296` güvenli kayıt; `33` sapma hariç) ve ardından [_wiktionary/wiktionary_full.json](file:///d:/projeler/Cerkesce/_wiktionary/wiktionary_full.json) taraması (`+9.352` kayıt = `5.349` tekil + `4.003` çoklu; `6.038` boş `literalMeaning` doldu, `3.314` dolu korundu; `693` `"Еплъ псалъафэ зэпыщӀахэр"`/yönlendirme + `20` homonim + `23` anlam sapması + `ADY` elendi; Palochka **`Ӏ`** normalize edildi) ile toplam `explanations` **`905 → 26.829`** (%64,43) oldu.
 - **Synonyms Otomasyonu (`_scripts/auto_syn.py`):** `Batch 72..178` (`8ed6e4f0`) ile `41.642` kaydın tamamı tarandı ve **`3.255`** dolu kayda ulaşıldı (`EOF=True`, `[TAMAMLANDI]`). `auto_syn.py` içindeki sıkıştırma (`separators` → `indent=2`), tarama-sonrası disk yenileme (`load_lex()`), `parse_syns()` Palochka `Ӏ` normalizasyonu, `git pull --ff-only` senkronu ve dosya sonu (`EOF < 20`) kuyruk desteği eklendi.
 
 ---
 
 ## 3. Doğrulama ve Test Durumu
 
-- **Son tam veri + kod testleri (Apashev tam havuz & `concept` uydu senkronizasyonu sonrasında doğrulandı):**
+- **Son tam veri + kod testleri (Wiktionary + Apashev tam havuz & `concept` uydu senkronizasyonu sonrasında doğrulandı):**
   - `npx tsc --noEmit`: **0 hata**
   - `npm run validate:data`: **`22/22 PASS`** (`0` sapma, `0` kırık/üyesiz ref, `0` ADR-GOV-018 ihlali)
   - `npm run test:cert`: **`22/22` dosya, `92/92` test PASS** (`DC-001: 38/38`)
