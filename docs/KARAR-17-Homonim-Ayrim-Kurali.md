@@ -611,6 +611,22 @@ sivri!), итӀысхьэн `GRANDMOTHER→SIT_DOWN` (oturmak!), ӀэнатӀэ
 хьэгъуэлӀыгъуэ `WEDDING`, пӀын `RAISE`. Bulanık: къэгъэкӀыжын
 (homonim). **Denetim ilerlemesi:** ~485/2.875 (tur 1–9; 145 düzeltme).
 
+**KARAR-16 Concept Batch 31 (2026-12-08, UYGULANDI — denetim turu 10,
+kayıt 486–540, Amaltus KR-40k on-teyitli):** **15 düzeltme** + **6 yeni
+kavram** (TRAIL, VILE, EXTINGUISH, SOONER_OR_LATER, IN_PAIRS, SHELF) +
+CORNER değer düzeltmesi ('vadinin ucu'→'köşe'). `validate:data` PASS.
+Düzeltmeler: плӀанэпэ `GRANDMOTHER→CORNER` (угол — köşe!), кӀанэ
+`GRANDMOTHER→PIECE` (кусок — parça), лэжьапщӀэ `WORK→SALARY` (зарплата —
+ücret!), фӀыгъэ `BLACK→GOODNESS` (iyilik), ятӀагъуэ `YELLOW→CLAY` (sarı
+kil!), кӀэмыргуей `JOY→ETHNONYM` (темиргоевец — Temirgoy halkı!), зэӀухын
+`DOOR→OPEN`, щӀэгъэувэн `KNOW→PUT`, цӀапӀэ `MELODY→VILE` (мерзкий),
+гъэункӀыфӀын `YEAR→EXTINGUISH` (söndürmek!), тӀурытӀу `BOW_MUSIC→IN_PAIRS`
+(ikişer), телъхьэпӀэ `MELODY→SHELF` (полка — raf!), зыщӀыкӀэ
+`PETROLEUM→BEHAVIOR` (манеры), кӀуапӀэ `JUSTICE→TRAIL` (patika), гува-
+щӀэхами `TIME→SOONER_OR_LATER` (er geç). Amaltus teyidiyle düşen:
+епцӀыжын `BETRAY`. Bulanık: гъэпцӀэн (homonim I/II/III), къэгъэкӀыжын.
+**Denetim ilerlemesi:** ~540/2.875 (tur 1–10; 160 düzeltme).
+
 **Batch 36 düzeltmesi — тэрэз homonim ayrımı (2026-12-06, kullanıcı kaynak
 teyitli — native speaker; дыгэ-урыс + Адыгэбзэ псалъалъэ):** тэрэз **I** =
 см. тэмэм (doğru/tam) → L-TEREZ concept `CORRECT` **doğru çıktı**, Batch 36'da
