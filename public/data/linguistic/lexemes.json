@@ -273128,7 +273128,7 @@
   {
     "id": "L-EFEREY",
     "form": "ефэрей",
-    "literalMeaning": "часто пьющий, пьяница / Куэдрэ ефэ",
+    "literalMeaning": "Куэдрэ ефэ.",
     "partOfSpeech": "noun",
     "corpusFrequency": 11,
     "dialectVariants": {
@@ -273183,12 +273183,19 @@
     "tr": "i̇çki̇ci̇",
     "en": "sb who drinks very often, drunkard, boozer",
     "ru": "часто пьющий, пьяница / Куэдрэ ефэ",
-    "ar": "سكّير، مدمن على الشرب"
+    "ar": "سكّير، مدمن على الشرب",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Куэдрэ ефэ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-ZEGHEKHUEZHYN",
     "form": "зегъэхъуэжын",
-    "literalMeaning": "каузатив к зыхъуэжын / Зыхъуэжын пс",
+    "literalMeaning": "Зыхъуэжын псалъэм и каузативщ.",
     "corpusFrequency": 11,
     "dialectVariants": {
       "adyghe": "зегъэхъожьын",
@@ -273247,7 +273254,14 @@
     "en": "change oneself; transform oneself; alter oneself",
     "ru": "каузатив к зыхъуэжын / Зыхъуэжын пс",
     "ar": "غيّر نفسه، تحوّل، تبدّل",
-    "ady": "зегъэхъожьын"
+    "ady": "зегъэхъожьын",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Зыхъуэжын псалъэм и каузативщ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-KEEUH",
@@ -273627,7 +273641,7 @@
   {
     "id": "L-BETON",
     "form": "бетон",
-    "literalMeaning": "betonlamak",
+    "literalMeaning": "МывэкӀэщхъ, пшахъуэ, цемент зэхэщӀа, ухуэныгъэ лэжьыгъэхэм къыщагъэсэбэп.",
     "corpusFrequency": 11,
     "dialectVariants": {
       "adyghe": "бетон",
@@ -273684,7 +273698,14 @@
     "ru": "бетон",
     "ar": "بيتون (إسمنت مسلح، خرسانة)",
     "integrationPeriod": "post_diaspora_regional",
-    "donorLanguage": "ru"
+    "donorLanguage": "ru",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "МывэкӀэщхъ, пшахъуэ, цемент зэхэщӀа, ухуэныгъэ лэжьыгъэхэм къыщагъэсэбэп.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-NEFYN",
@@ -273821,7 +273842,7 @@
   {
     "id": "L-IDZYN",
     "form": "идзын",
-    "literalMeaning": "имасд. переброс",
+    "literalMeaning": "Дзауэ зыгуэрым илъыр ихын.",
     "corpusFrequency": 11,
     "dialectVariants": {
       "adyghe": "идзын",
@@ -273877,7 +273898,14 @@
     "tr": "içinden dışarı atmak, boşaltıp fırlatmak (arabadan odun vb.)",
     "en": "throw or toss out from inside something",
     "ru": "выбросить, вышвырнуть кого-что-л. из чего-л.",
-    "ar": "يرمي، يلقي بـ .. خارجاً، ينقل عبر"
+    "ar": "يرمي، يلقي بـ .. خارجاً، ينقل عبر",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Дзауэ зыгуэрым илъыр ихын.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-GUPSHYS",
@@ -276589,7 +276617,7 @@
   {
     "id": "L-PSHCHYGHE",
     "form": "пщыгъэ",
-    "literalMeaning": "лъым.",
+    "literalMeaning": "Пщым и хуитыныгъэхэр, лъэкӀыныгъэхэр.",
     "partOfSpeech": "noun",
     "corpusFrequency": 11,
     "dialectVariants": {
@@ -276638,7 +276666,14 @@
     "tr": "kabarik",
     "en": "the power or authority of a prince",
     "ru": "лъым.",
-    "ar": "سلطة الأمير، إمارة"
+    "ar": "سلطة الأمير، إمارة",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Пщым и хуитыныгъэхэр, лъэкӀыныгъэхэр.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-ZEPYMYURE",
@@ -277016,7 +277051,7 @@
   {
     "id": "L-DAUEDAPSHCHE",
     "form": "дауэдапщэ",
-    "literalMeaning": "хлопоты /",
+    "literalMeaning": "Гуауэм е гуфӀэгъуэм ехьэлӀауэ къекӀуэкӀ хабзэхэр, Ӏуэхухэр.",
     "partOfSpeech": "noun",
     "corpusFrequency": 10,
     "dialectVariants": {
@@ -277073,7 +277108,14 @@
     "tr": "tören, merasim (düğün veya cenaze telaşı)",
     "en": "ritual, ceremony, wedding or funeral bustle",
     "ru": "обряд, церемония; хлопоты (свадебные, похоронные)",
-    "ar": "طقس"
+    "ar": "طقس",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Гуауэм е гуфӀэгъуэм ехьэлӀауэ къекӀуэкӀ хабзэхэр, Ӏуэхухэр.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-ZYKEIXYN",
@@ -277200,7 +277242,7 @@
   {
     "id": "L-KHUZANE",
     "form": "кхъузанэ",
-    "literalMeaning": "Elek",
+    "literalMeaning": "Хьэжыгъэ зэраухуэнщӀ е нэгъуэщӀ ерыскъы зыщӀагъэкӀ (зэраз), зи щӀэр хъару щыт хьэпшып.",
     "partOfSpeech": "noun",
     "corpusFrequency": 10,
     "dialectVariants": {
@@ -277262,7 +277304,14 @@
     "en": "sieve",
     "ru": "сито, решето",
     "ar": "غربال، منخل",
-    "ady": "щыбзэ"
+    "ady": "щыбзэ",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Хьэжыгъэ зэраухуэнщӀ е нэгъуэщӀ ерыскъы зыщӀагъэкӀ (зэраз), зи щӀэр хъару щыт хьэпшып.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-ZYTELHHEN",
@@ -277580,7 +277629,7 @@
   {
     "id": "L-GHELHEKHU",
     "form": "гъэлъэхъу",
-    "literalMeaning": "годовалый холощенный ягненок",
+    "literalMeaning": "ЩынэтӀу зэгущхъуа мэл.",
     "partOfSpeech": "noun",
     "corpusFrequency": 10,
     "dialectVariants": {
@@ -277639,7 +277688,14 @@
     "tr": "iğdiş",
     "en": "a neutered, fattened ram)",
     "ru": "годовалый холощенный ягненок",
-    "ar": "خروف (عمره سنة) خصي يربى للحمه"
+    "ar": "خروف (عمره سنة) خصي يربى للحمه",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "ЩынэтӀу зэгущхъуа мэл.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-MAZEGHUE",
@@ -277903,7 +277959,7 @@
   {
     "id": "L-BEDZHYKH",
     "form": "бэджыхъ",
-    "literalMeaning": "ÖRÜMCEKLENMEK",
+    "literalMeaning": "Бэджым ищӀ хъы.",
     "partOfSpeech": "noun",
     "corpusFrequency": 10,
     "dialectVariants": {
@@ -277964,12 +278020,19 @@
     "tr": "örümceklenmek",
     "en": "spider web",
     "ru": "паутина",
-    "ar": "خيوط العنكبوت، شبكة العنكبوت ونسيجه"
+    "ar": "خيوط العنكبوت، شبكة العنكبوت ونسيجه",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Бэджым ищӀ хъы.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-GUENYHLY",
     "form": "гуэныхьлы",
-    "literalMeaning": "религ. грешный / Гуэныхь зи куэд. ◊",
+    "literalMeaning": "Гуэныхь зи куэд.",
     "partOfSpeech": "noun",
     "corpusFrequency": 10,
     "dialectVariants": {
@@ -278030,7 +278093,14 @@
     "tr": "günahkâr, kabahatli",
     "en": "sinful, wicked",
     "ru": "религ. грешный / Гуэныхь зи куэд. ◊",
-    "ar": "مذنب، آثم، خاطئ"
+    "ar": "مذنب، آثم، خاطئ",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Гуэныхь зи куэд.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-GHEIN",
@@ -278164,7 +278234,7 @@
   {
     "id": "L-DEZ",
     "form": "дэз",
-    "literalMeaning": "полный, набитый чем-л",
+    "literalMeaning": "Зыгуэрым хуэфӀу дэлъ, дэс.",
     "partOfSpeech": "noun",
     "corpusFrequency": 10,
     "dialectVariants": {
@@ -278219,12 +278289,19 @@
     "tr": "tiklim tiklim",
     "en": "filled, stuffed, packed, filled to the brim with sb or sth (for example a full suitcase of clothes)",
     "ru": "полный, набитый чем-л",
-    "ar": "ممتلئ عن آخره، مكتظّ، محشوّ"
+    "ar": "ممتلئ عن آخره، مكتظّ، محشوّ",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Зыгуэрым хуэфӀу дэлъ, дэс.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-SONE",
     "form": "сонэ",
-    "literalMeaning": "сонэхэр 1",
+    "literalMeaning": "Грузинхэм куржыхэм ящыщ лъэпкъ.",
     "partOfSpeech": "noun",
     "corpusFrequency": 10,
     "dialectVariants": {
@@ -278284,6 +278361,13 @@
     "ar": "سفاني (من شعب سفان في جورجيا)",
     "synonyms": [
       "ГРУЗИН"
+    ],
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Грузинхэм куржыхэм ящыщ лъэпкъ.",
+        "source": "Apaşev 2008"
+      }
     ]
   },
   {
@@ -278351,7 +278435,7 @@
   {
     "id": "L-DYGHERYZHE",
     "form": "дыгъэрыжьэ",
-    "literalMeaning": "пересушенный, сожжённый на солнце / Дыгъэм ижьа",
+    "literalMeaning": "Дыгъэм ижьа.",
     "partOfSpeech": "adj",
     "corpusFrequency": 10,
     "dialectVariants": {
@@ -278413,12 +278497,19 @@
     "tr": "güneşte kavrulmuş, aşırı kurumuş",
     "en": "over-dried, burnt in the sun",
     "ru": "пересушенный, сожжённый на солнце / Дыгъэм ижьа",
-    "ar": "مجفف بالشمس، محروق بأشعة الشمس"
+    "ar": "مجفف بالشمس، محروق بأشعة الشمس",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Дыгъэм ижьа.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-PSHCHEXU",
     "form": "пщэху",
-    "literalMeaning": "белошеий / Зи пщэр хужь",
+    "literalMeaning": "Зи пщэр хужь.",
     "partOfSpeech": "adj",
     "corpusFrequency": 10,
     "dialectVariants": {
@@ -278478,12 +278569,19 @@
     "tr": "ak basma",
     "en": "white-necked, having a white neck",
     "ru": "белошеий / Зи пщэр хужь",
-    "ar": "عنق بيضاء"
+    "ar": "عنق بيضاء",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Зи пщэр хужь.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-SHCHHEUKUEEN",
     "form": "щхьэукъуэн",
-    "literalMeaning": "вздремнуть / Жей къыте",
+    "literalMeaning": "Жей къытеуэн, мащӀэу жейм хилъэфэн.",
     "corpusFrequency": 10,
     "dialectVariants": {
       "adyghe": "шъхьаокъон",
@@ -278546,6 +278644,13 @@
     "ar": "غفا، نعس، أخذ قيلولة",
     "synonyms": [
       "ЖЕИН"
+    ],
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Жей къытеуэн, мащӀэу жейм хилъэфэн.",
+        "source": "Apaşev 2008"
+      }
     ]
   },
   {
@@ -278678,7 +278783,7 @@
   {
     "id": "L-DEKUEN",
     "form": "дэкуэн",
-    "literalMeaning": "запихать что-л",
+    "literalMeaning": "ЗыщӀыпӀэ зы щабэ гуэр дэлъхьэн.",
     "corpusFrequency": 10,
     "dialectVariants": {
       "adyghe": "дэкуэн",
@@ -278737,6 +278842,13 @@
     "ar": "حشر في، دسّ، عبّأ في الداخل",
     "synonyms": [
       "ДЭГУЭН"
+    ],
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "ЗыщӀыпӀэ зы щабэ гуэр дэлъхьэн.",
+        "source": "Apaşev 2008"
+      }
     ]
   },
   {
@@ -278856,12 +278968,20 @@
     "tr": "pejmürde, kılıksız, gösterişsiz, perişan",
     "en": "shabby, seedy, nondescript, squalid",
     "ru": "убогий, невзрачный, жалкий",
-    "ar": "رثّ، بائس، فقير الحال"
+    "ar": "رثّ، بائس، فقير الحال",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "ТхьэмыщкӀафэу щыт, теплъаджэ, бэлэбанэ.",
+        "source": "Apaşev 2008"
+      }
+    ],
+    "literalMeaning": "ТхьэмыщкӀафэу щыт, теплъаджэ, бэлэбанэ."
   },
   {
     "id": "L-LHXUKUEESHCHO",
     "form": "лъхукъуэщо",
-    "literalMeaning": "ист . название сословия независимых крестьян в феодальной арде",
+    "literalMeaning": "Зи щхьэ нэхъ хуиту щыта адыгэ мэкъумэшыщӀэ.",
     "partOfSpeech": "noun",
     "corpusFrequency": 10,
     "dialectVariants": {
@@ -278923,12 +279043,19 @@
     "tr": "feodal Kabardey'de özgür köylü sınıfı (tfokotl)",
     "en": "class of independent peasants in feudal Kabarda",
     "ru": "ист. название сословия независимых крестьян в феодальной Кабарде",
-    "ar": "تفوكوتل (طبقة الفلاحين الأحرار في قباردا قديماً)"
+    "ar": "تفوكوتل (طبقة الفلاحين الأحرار في قباردا قديماً)",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Зи щхьэ нэхъ хуиту щыта адыгэ мэкъумэшыщӀэ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-PSEZH",
     "form": "псэжь",
-    "literalMeaning": "OROSPU",
+    "literalMeaning": "УкӀытэншэ, укӀытэ зимыӀэ.",
     "partOfSpeech": "noun",
     "corpusFrequency": 10,
     "dialectVariants": {
@@ -278995,12 +279122,19 @@
     "synonyms": [
       "КУЭПЭЧ"
     ],
-    "ady": "псэжъ"
+    "ady": "псэжъ",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "УкӀытэншэ, укӀытэ зимыӀэ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-KEIHYN",
     "form": "къихьын",
-    "literalMeaning": "нестись, распространяться ( о запахах",
+    "literalMeaning": "Ӏугъуэ, мэ с. ху. жьыбгъэм, хьэуам хэту зыщӀыпӀэ къэсын.",
     "corpusFrequency": 10,
     "dialectVariants": {
       "adyghe": "къихьын",
@@ -279058,7 +279192,14 @@
     "tr": "yayılmak, dağılmak, gelmek (koku, ses, duman)",
     "en": "spread, propagate, circulate (about smells, sounds)",
     "ru": "нестись, распространяться (о запахах, звуках)",
-    "ar": "انتشر، فاح (عطر أو صوت)"
+    "ar": "انتشر، فاح (عطر أو صوت)",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Ӏугъуэ, мэ с. ху. жьыбгъэм, хьэуам хэту зыщӀыпӀэ къэсын.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-GHYBZE",
@@ -279252,12 +279393,20 @@
     "ar": "بشكل فظيع، للغاية، جداً",
     "synonyms": [
       "ЕГЪЭЛЕЯУЭ"
-    ]
+    ],
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Ӏей дыдэу, хьэлэчу, хуабжьу.",
+        "source": "Apaşev 2008"
+      }
+    ],
+    "literalMeaning": "Ӏей дыдэу, хьэлэчу, хуабжьу."
   },
   {
     "id": "L-SEMEGURABGHU",
     "form": "сэмэгурабгъу",
-    "literalMeaning": "левосторонний / Сэмэгу лъэныкъуэ",
+    "literalMeaning": "Сэмэгу лъэныкъуэ.",
     "partOfSpeech": "adj",
     "corpusFrequency": 10,
     "dialectVariants": {
@@ -279314,7 +279463,14 @@
     "tr": "sol",
     "en": "left, left-hand",
     "ru": "левосторонний / Сэмэгу лъэныкъуэ",
-    "ar": "الجانب الأيسر، يسار"
+    "ar": "الجانب الأيسر، يسار",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Сэмэгу лъэныкъуэ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-GHETKHEN",
@@ -279631,12 +279787,20 @@
     "ar": "نزع بالقوة، ابتزّ",
     "synonyms": [
       "КЪЫIЭЩIЭГЪЭКIЫН"
-    ]
+    ],
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "ШынагъэкӀэ, нэмыукӀытагъэкӀэ зыгуэрым зыгуэр къыпыхын.",
+        "source": "Apaşev 2008"
+      }
+    ],
+    "literalMeaning": "ШынагъэкӀэ, нэмыукӀытагъэкӀэ зыгуэрым зыгуэр къыпыхын."
   },
   {
     "id": "L-MYZHURE",
     "form": "мыжурэ",
-    "literalMeaning": "штык / Фочпэбж",
+    "literalMeaning": "Фочпэбж.",
     "partOfSpeech": "noun",
     "corpusFrequency": 10,
     "dialectVariants": {
@@ -279692,7 +279856,14 @@
     "tr": "süngü, tüfek süngüsü",
     "en": "bayonet",
     "ru": "штык / Фочпэбж",
-    "ar": "حربة البندقية، سونكي"
+    "ar": "حربة البندقية، سونكي",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Фочпэбж.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-KUEELHHEN",
@@ -279762,7 +279933,7 @@
   {
     "id": "L-SHYRE",
     "form": "шырэ",
-    "literalMeaning": "голубка, крошка, малютка",
+    "literalMeaning": "Си псэм хуэдэ, си нэху, дыгъэщыгъэ (быным зэрызыхуагъазэ гъэфӀэгъыбзэ псалъэ).",
     "partOfSpeech": "noun",
     "corpusFrequency": 10,
     "dialectVariants": {
@@ -279824,7 +279995,14 @@
     "tr": "yavrucuğum, kuzucuğum (sevgi sözü)",
     "en": "my little one, my dear, sweetie",
     "ru": "голубка, крошка, малютка",
-    "ar": "صغيري، حبيبي (نداء تحبب للأطفال)"
+    "ar": "صغيري، حبيبي (نداء تحبب للأطفال)",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Си псэм хуэдэ, си нэху, дыгъэщыгъэ (быным зэрызыхуагъазэ гъэфӀэгъыбзэ псалъэ).",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-KEEUNEXUN",
