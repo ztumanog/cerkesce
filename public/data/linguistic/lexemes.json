@@ -473500,7 +473500,7 @@
   {
     "id": "L-VERIFIED-01198",
     "form": "уфэбгъун",
-    "literalMeaning": "занять что-л",
+    "literalMeaning": "Зытегуэшауэ, техьауэ зыгуэрым псори къызэщӀиубыдэу щӀигъэнэн.",
     "corpusFrequency": 6,
     "dialectVariants": {
       "adyghe": "уфэбгъун",
@@ -473530,7 +473530,7 @@
     },
     "root": "бгъу",
     "etymologyType": "loanword",
-    "meaning": "genışlemek",
+    "meaning": "Зытегуэшауэ, техьауэ зыгуэрым псори къызэщӀиубыдэу щӀигъэнэн.",
     "rootId": "R-BGHW",
     "partOfSpeech": "verb",
     "dialect": "COMMON",
@@ -473551,12 +473551,19 @@
     "tr": "genışlemek",
     "en": "occupy sth, cover the surface of sth",
     "ru": "занять что-л",
-    "ar": "شغل مساحة، غطّى سطح شيء"
+    "ar": "شغل مساحة، غطّى سطح شيء",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Зытегуэшауэ, техьауэ зыгуэрым псори къызэщӀиубыдэу щӀигъэнэн.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-01199",
     "form": "тхыхь",
-    "literalMeaning": "Oyma, oymacılık",
+    "literalMeaning": "Дэха, дэбзыкӀа; жьэдэха хуэдэхэу винт с. ху. яӀэхэр.",
     "partOfSpeech": "noun",
     "corpusFrequency": 6,
     "dialectVariants": {
@@ -473592,7 +473599,7 @@
     ],
     "root": "тхьэ",
     "etymologyType": "native",
-    "meaning": "Oyma, oymacılık",
+    "meaning": "Дэха, дэбзыкӀа; жьэдэха хуэдэхэу винт с. ху. яӀэхэр.",
     "rootId": "R-TKH",
     "dialect": "COMMON",
     "concept": "BACK",
@@ -473612,7 +473619,14 @@
     "tr": "Oyma, oymacılık",
     "en": "threads (for example, on a bolt)",
     "ru": "резьба (напр. на болте)",
-    "ar": "أسنان اللولب (في المسمار)"
+    "ar": "أسنان اللولب (في المسمار)",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Дэха, дэбзыкӀа; жьэдэха хуэдэхэу винт с. ху. яӀэхэр.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-01200",
@@ -473674,7 +473688,7 @@
   {
     "id": "L-VERIFIED-01201",
     "form": "маркуэ",
-    "literalMeaning": "Bağırsak solucanı",
+    "literalMeaning": "Хьэмбылум ещхьу Ӏэщхэм, цӀыхухэм я кӀуэцӀым ирищӀэ.",
     "partOfSpeech": "noun",
     "corpusFrequency": 6,
     "dialectVariants": {
@@ -473711,7 +473725,7 @@
     ],
     "root": "фэ",
     "etymologyType": "native",
-    "meaning": "Bağırsak solucanı",
+    "meaning": "Хьэмбылум ещхьу Ӏэщхэм, цӀыхухэм я кӀуэцӀым ирищӀэ.",
     "rootId": "R-FE",
     "dialect": "COMMON",
     "concept": "GREEN",
@@ -473732,12 +473746,19 @@
     "en": "worm, tapeworm",
     "ru": "глист, ленточный червь",
     "ar": "دودة معوية، دودة شريطية",
-    "ady": "марко"
+    "ady": "марко",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Хьэмбылум ещхьу Ӏэщхэм, цӀыхухэм я кӀуэцӀым ирищӀэ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-01202",
     "form": "бгъэдэшэн",
-    "literalMeaning": "подвести, подвезти кого-что-л",
+    "literalMeaning": "Зыгуэр зыгуэрым ешэлӀэн, пшэурэ бгъэдэгъэхьэн, и гъунэгъу щӀын.",
     "corpusFrequency": 6,
     "dialectVariants": {
       "adyghe": "бгъодэщэн",
@@ -473770,7 +473791,7 @@
     "audioUrl": "https://upload.wikimedia.org/wikipedia/commons/3/30/%D0%91336%D0%B1%D0%B3%D1%8A%D1%8D%D0%B4%D1%8D%D1%88%D1%8D%D0%BD.ogg",
     "root": "бгъэ",
     "etymologyType": "native",
-    "meaning": "yanına kadar alıp getirmek, eşlik edip ulaştırmak",
+    "meaning": "Зыгуэр зыгуэрым ешэлӀэн, пшэурэ бгъэдэгъэхьэн, и гъунэгъу щӀын.",
     "rootId": "R-SH",
     "partOfSpeech": "verb",
     "dialect": "COMMON",
@@ -473792,7 +473813,14 @@
     "en": "lead, bring, or transport someone/something up to",
     "ru": "подвести, подвезти кого-что-л. к кому-чему-л.",
     "ar": "اقتاد أو أوصل إلى جانب شيء",
-    "ady": "бгъодэщэн"
+    "ady": "бгъодэщэн",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Зыгуэр зыгуэрым ешэлӀэн, пшэурэ бгъэдэгъэхьэн, и гъунэгъу щӀын.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-01203",
@@ -473831,11 +473859,11 @@
     "audioUrl": "https://upload.wikimedia.org/wikipedia/commons/3/37/%D0%93%D1%83385%D0%B3%D1%83%D1%80%D0%B0%D1%89%D1%8D.ogg",
     "root": "гу",
     "etymologyType": "native",
-    "meaning": "gönülde tutulan arzu, niyet, plan",
+    "meaning": "Мурад, гухэлъ, хъуапсапӀэ.",
     "dialect": "KBD",
     "dialectNote": "Kbd kaynakli",
     "frequency": 6,
-    "literalMeaning": "gizli arzu, dilek",
+    "literalMeaning": "Мурад, гухэлъ, хъуапсапӀэ.",
     "rootId": "R-GU",
     "concept": "WISH",
     "conceptId": "WISH",
@@ -473857,6 +473885,13 @@
     "ar": "أمنية دفينة، حلم القلب، غاية",
     "synonyms": [
       "ГУРЫЩӀЭ"
+    ],
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Мурад, гухэлъ, хъуапсапӀэ.",
+        "source": "Apaşev 2008"
+      }
     ]
   },
   {
@@ -473952,7 +473987,7 @@
     ],
     "root": "щхьэ",
     "etymologyType": "native",
-    "meaning": "duman zehirlenmesi, karbonmonoksit zehirlenmesi",
+    "meaning": "Хьэкум къыщӀиху Ӏугъуэ хьэлъэр щхьэм еуэныгъэ.",
     "rootId": "R-SHCHH",
     "dialect": "COMMON",
     "concept": "SMOKE_POISONING",
@@ -473995,7 +474030,15 @@
     "tr": "duman zehirlenmesi, karbonmonoksit zehirlenmesi",
     "en": "smoke poisoning, carbon monoxide fumes",
     "ru": "угар",
-    "ar": "تسمّم بغاز الفحم والدخان"
+    "ar": "تسمّم بغاز الفحم والدخان",
+    "literalMeaning": "Хьэкум къыщӀиху Ӏугъуэ хьэлъэр щхьэм еуэныгъэ.",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Хьэкум къыщӀиху Ӏугъуэ хьэлъэр щхьэм еуэныгъэ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-01206",
@@ -474117,7 +474160,7 @@
   {
     "id": "L-VERIFIED-01208",
     "form": "зэпэгъэувын",
-    "literalMeaning": "поставить кого-что-л",
+    "literalMeaning": "Я гупэ зэхуэгъэзауэ гъэувын.",
     "corpusFrequency": 6,
     "dialectVariants": {
       "adyghe": "зэпэгъэувын",
@@ -474146,7 +474189,7 @@
     },
     "root": "пэ",
     "etymologyType": "native",
-    "meaning": "birbirinin karşısına koymak, karşı karşıya getirmek; karşıt koymak; (birini birine karşı) doldurmak, kışkırtmak",
+    "meaning": "Я гупэ зэхуэгъэзауэ гъэувын.",
     "rootId": "R-UV",
     "partOfSpeech": "verb",
     "dialect": "COMMON",
@@ -474182,7 +474225,14 @@
     "tr": "birbirinin karşısına koymak, karşı karşıya getirmek; karşıt koymak; (birini birine karşı) doldurmak, kışkırtmak",
     "en": "put or place sb or sth in front of each other",
     "ru": "поставить кого-что-л",
-    "ar": "وضع وجهاً لوجه، قابل بين"
+    "ar": "وضع وجهاً لوجه، قابل بين",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Я гупэ зэхуэгъэзауэ гъэувын.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-01209",
@@ -474210,7 +474260,7 @@
       "*Военнэ авиацэ."
     ],
     "etymologyType": "loanword",
-    "meaning": "havacılık, hava kuvvetleri",
+    "meaning": "Уэгум зэрыщызекӀуэ Ӏэмалхэм (кхъухьлъатэхэм) теухуа щӀэныгъэ; уэгум къызэрыщакӀухь Ӏэмалхэр (кхъухьлъатэхэр); хьэуа флот.",
     "wordFamilyId": "WF-AVIATS",
     "rootId": "R-AVIATS",
     "rootIds": [
@@ -474241,7 +474291,15 @@
     "ru": "авиация",
     "ar": "طيران، سلاح الجو",
     "integrationPeriod": "post_diaspora_regional",
-    "donorLanguage": "ru"
+    "donorLanguage": "ru",
+    "literalMeaning": "Уэгум зэрыщызекӀуэ Ӏэмалхэм (кхъухьлъатэхэм) теухуа щӀэныгъэ; уэгум къызэрыщакӀухь Ӏэмалхэр (кхъухьлъатэхэр); хьэуа флот.",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Уэгум зэрыщызекӀуэ Ӏэмалхэм (кхъухьлъатэхэм) теухуа щӀэныгъэ; уэгум къызэрыщакӀухь Ӏэмалхэр (кхъухьлъатэхэр); хьэуа флот.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-01210",
@@ -474282,7 +474340,7 @@
     },
     "root": "пэ",
     "etymologyType": "native",
-    "meaning": "yankılanmak",
+    "meaning": "Джэм къыпэджэж, Ӏэуэлъауэм къыпэӀуж макъ.",
     "rootId": "R-J",
     "dialect": "COMMON",
     "concept": "ECHO",
@@ -474304,7 +474362,15 @@
     "tr": "yankılanmak",
     "en": "echo, reverberation",
     "ru": "эхо, отзвук",
-    "ar": "صدي"
+    "ar": "صدي",
+    "literalMeaning": "Джэм къыпэджэж, Ӏэуэлъауэм къыпэӀуж макъ.",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Джэм къыпэджэж, Ӏэуэлъауэм къыпэӀуж макъ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-01211",
@@ -474398,7 +474464,7 @@
     ],
     "root": "тхьэ",
     "etymologyType": "native",
-    "meaning": "boğularak ölmek, kendini asmak",
+    "meaning": "Уи пщэр зыгуэр фӀэптхьэлыкӀыу зыгъэлӀэжын, зыфӀэдзэжын.",
     "rootId": "R-THEL",
     "partOfSpeech": "verb",
     "dialect": "COMMON",
@@ -474422,7 +474488,15 @@
     "tr": "boğularak ölmek, kendini asmak",
     "en": "choke oneself, die by hanging",
     "ru": "удушиться, повеситься",
-    "ar": "شنق نفسه، انتحر شنقاً"
+    "ar": "شنق نفسه، انتحر شنقاً",
+    "literalMeaning": "Уи пщэр зыгуэр фӀэптхьэлыкӀыу зыгъэлӀэжын, зыфӀэдзэжын.",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Уи пщэр зыгуэр фӀэптхьэлыкӀыу зыгъэлӀэжын, зыфӀэдзэжын.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-01213",
@@ -474487,7 +474561,7 @@
   {
     "id": "L-VERIFIED-01214",
     "form": "шыкъыр",
-    "literalMeaning": "Topak",
+    "literalMeaning": "Пкъыгъуэ гуэрым щыщ Ӏыхьэ, быдэ икӀи и теплъэкӀэ хъурей хъуауэ; кӀанэ.",
     "partOfSpeech": "noun",
     "corpusFrequency": 6,
     "dialectVariants": {
@@ -474524,7 +474598,7 @@
     ],
     "root": "шы",
     "etymologyType": "native",
-    "meaning": "çamur veya toprak topağı, yumak",
+    "meaning": "Пкъыгъуэ гуэрым щыщ Ӏыхьэ, быдэ икӀи и теплъэкӀэ хъурей хъуауэ; кӀанэ.",
     "rootId": "R-SHY",
     "dialect": "COMMON",
     "concept": "PARTS_PIECES",
@@ -474544,7 +474618,14 @@
     "tr": "çamur veya toprak topağı, yumak",
     "en": "clod, lump, clump",
     "ru": "ком, комок",
-    "ar": "كتلة طين أو تراب، كُبّة"
+    "ar": "كتلة طين أو تراب، كُبّة",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Пкъыгъуэ гуэрым щыщ Ӏыхьэ, быдэ икӀи и теплъэкӀэ хъурей хъуауэ; кӀанэ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-01215",
@@ -474667,7 +474748,7 @@
   {
     "id": "L-VERIFIED-01217",
     "form": "къухьэгъуэ",
-    "literalMeaning": "gun batimi zamani, gurup vakti",
+    "literalMeaning": "Дыгъэр, мазэр щӀы гъунэм щыкъухьэ зэман.",
     "partOfSpeech": "noun",
     "corpusFrequency": 6,
     "dialectVariants": {
@@ -474701,7 +474782,7 @@
     "literalMeaningSource": "translations.tr (yuksek)",
     "root": "къуэ",
     "etymologyType": "native",
-    "meaning": "gurup",
+    "meaning": "Дыгъэр, мазэр щӀы гъунэм щыкъухьэ зэман.",
     "rootId": "R-H",
     "dialect": "COMMON",
     "concept": "GUNBATIMI",
@@ -474721,12 +474802,19 @@
     "tr": "gurup",
     "en": "time of setting, time of going down (the sun or moon)",
     "ru": "закат, время захода (солнца, луны)",
-    "ar": "غروب الشمس"
+    "ar": "غروب الشمس",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Дыгъэр, мазэр щӀы гъунэм щыкъухьэ зэман.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-01218",
     "form": "къыпхивын",
-    "literalMeaning": "проступать сквозь что-л",
+    "literalMeaning": "ТкӀуаткӀуэ гуэр мащӀэу къыпхивыкӀын.",
     "corpusFrequency": 6,
     "dialectVariants": {
       "adyghe": "къыпхивын",
@@ -474759,7 +474847,7 @@
     },
     "root": "вы",
     "etymologyType": "native",
-    "meaning": "Taşmak",
+    "meaning": "ТкӀуаткӀуэ гуэр мащӀэу къыпхивыкӀын.",
     "rootId": "R-V",
     "partOfSpeech": "verb",
     "dialect": "COMMON",
@@ -474780,7 +474868,14 @@
     "tr": "Taşmak",
     "en": "leak or seep through sth (about a liquid)",
     "ru": "проступать сквозь что-л",
-    "ar": "تسرّب، رشح من خلال (السائل)"
+    "ar": "تسرّب، رشح من خلال (السائل)",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "ТкӀуаткӀуэ гуэр мащӀэу къыпхивыкӀын.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-01219",
@@ -474877,7 +474972,7 @@
     },
     "root": "лъагъу",
     "etymologyType": "native",
-    "meaning": "dadılık",
+    "meaning": "Ӏэщ сытхэр пхъумэу жэщыр гъэкӀуэн.",
     "rootId": "R-PLH",
     "partOfSpeech": "verb",
     "dialect": "COMMON",
@@ -474900,7 +474995,15 @@
     "tr": "dadılık",
     "en": "be the watchman or guard",
     "ru": "быть дозорным",
-    "ar": "حرس، قام بدور الرقيب أو الحارس"
+    "ar": "حرس، قام بدور الرقيب أو الحارس",
+    "literalMeaning": "Ӏэщ сытхэр пхъумэу жэщыр гъэкӀуэн.",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Ӏэщ сытхэр пхъумэу жэщыр гъэкӀуэн.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-01221",
@@ -474931,7 +475034,7 @@
     "root": "ф",
     "wordFamilyId": "WF-F",
     "etymologyType": "loanword",
-    "meaning": "çiftlik, hayvancılık çiftliği (ferma)",
+    "meaning": "Ӏэщ, джэдкъаз с. ху. я хъубжэм щелэжь ӀэнатӀэ щхьэхуэ.",
     "rootId": "R-F",
     "dialect": "COMMON",
     "concept": "FARM",
@@ -474956,7 +475059,15 @@
     "ru": "ферма",
     "ar": "مزرعة",
     "integrationPeriod": "post_diaspora_regional",
-    "donorLanguage": "ru"
+    "donorLanguage": "ru",
+    "literalMeaning": "Ӏэщ, джэдкъаз с. ху. я хъубжэм щелэжь ӀэнатӀэ щхьэхуэ.",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Ӏэщ, джэдкъаз с. ху. я хъубжэм щелэжь ӀэнатӀэ щхьэхуэ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-01222",
@@ -475136,7 +475247,7 @@
   {
     "id": "L-VERIFIED-01225",
     "form": "щхьэпрылъын",
-    "literalMeaning": "перепрыгнуть, перескочить через что-л",
+    "literalMeaning": "ЩӀым къытеӀэтыкӀа лъагапӀэ гуэрым елъэн.",
     "corpusFrequency": 6,
     "dialectVariants": {
       "adyghe": "щхьэпрылъын",
@@ -475172,7 +475283,7 @@
     "rootForm": "щхьэ",
     "root": "щхьэ",
     "etymologyType": "native",
-    "meaning": "üzerinden atlamak, sıçrayıp geçmek",
+    "meaning": "ЩӀым къытеӀэтыкӀа лъагапӀэ гуэрым елъэн.",
     "rootId": "R-SHHYE",
     "partOfSpeech": "verb",
     "dialect": "COMMON",
@@ -475193,12 +475304,19 @@
     "tr": "üzerinden atlamak, sıçrayıp geçmek",
     "en": "jump or leap over/across something",
     "ru": "перепрыгнуть, перескочить через что-л",
-    "ar": "قفز فوق، وثب عبر"
+    "ar": "قفز فوق، وثب عبر",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "ЩӀым къытеӀэтыкӀа лъагапӀэ гуэрым елъэн.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-01226",
     "form": "щхьэрыкъуэн",
-    "literalMeaning": "натянуть на голову что-л",
+    "literalMeaning": "ФӀэкъуэн (щхьэм).",
     "corpusFrequency": 6,
     "dialectVariants": {
       "adyghe": "щхьэрыкъуэн",
@@ -475235,7 +475353,7 @@
     "rootForm": "щхьэ",
     "root": "щхьэ",
     "etymologyType": "native",
-    "meaning": "başını eğmek",
+    "meaning": "ФӀэкъуэн (щхьэм).",
     "rootId": "R-QHU",
     "partOfSpeech": "verb",
     "dialect": "COMMON",
@@ -475256,7 +475374,14 @@
     "tr": "başını eğmek",
     "en": "pull sth down over your head (for example, a hat)",
     "ru": "натянуть на голову что-л",
-    "ar": "سحب على رأسه (كالقبعة)"
+    "ar": "سحب على رأسه (كالقبعة)",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "ФӀэкъуэн (щхьэм).",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-01227",
@@ -475372,7 +475497,7 @@
   {
     "id": "L-VERIFIED-01229",
     "form": "нэкулъ",
-    "literalMeaning": "BUMBAR",
+    "literalMeaning": "Адыгэ шхыныгъуэ (лы пшэр убам бжьын, бжьыныху хаупщӀатэ, абыкӀэ кӀэтӀий гъэкъэбзар якудэри ягъэгъуж).",
     "partOfSpeech": "noun",
     "corpusFrequency": 6,
     "dialectVariants": {
@@ -475408,7 +475533,7 @@
     "literalMeaningSource": "translations.tr (yuksek)",
     "root": "нэ",
     "etymologyType": "native",
-    "meaning": "nekul (geleneksel Çerkes sucuğu, bumbar)",
+    "meaning": "Адыгэ шхыныгъуэ (лы пшэр убам бжьын, бжьыныху хаупщӀатэ, абыкӀэ кӀэтӀий гъэкъэбзар якудэри ягъэгъуж).",
     "dialect": "COMMON",
     "dialectNote": "Ady kaynakli",
     "kesisen": "KOK_DISI",
@@ -475430,12 +475555,19 @@
     "tr": "nekul (geleneksel Çerkes sucuğu, bumbar)",
     "en": "Adyghe traditional stuffed sausage dish",
     "ru": "национальное блюдо в виде колбасы",
-    "ar": "النقانق"
+    "ar": "النقانق",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Адыгэ шхыныгъуэ (лы пшэр убам бжьын, бжьыныху хаупщӀатэ, абыкӀэ кӀэтӀий гъэкъэбзар якудэри ягъэгъуж).",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-01230",
     "form": "тонн",
-    "literalMeaning": "тонна Метрическэ системэм тет зэрыщэчэхэрэ шапхъэу килограмм 1",
+    "literalMeaning": "Киллограмм мин хъууэ хьэлъагъ къызэрапщ щапхъэ.",
     "corpusFrequency": 6,
     "dialectVariants": {
       "adyghe": "тонн",
@@ -475454,7 +475586,7 @@
       "*Зы тонныр центнерипщӀ мэхъу."
     ],
     "etymologyType": "loanword",
-    "meaning": "ton",
+    "meaning": "Киллограмм мин хъууэ хьэлъагъ къызэрапщ щапхъэ.",
     "wordFamilyId": "WF-TONN",
     "rootId": "R-TONN",
     "partOfSpeech": "noun",
@@ -475486,12 +475618,19 @@
     "ru": "тонна Метрическэ системэм тет зэрыщэчэхэрэ шапхъэу килограмм 1",
     "ar": "الطن (وزن)",
     "integrationPeriod": "post_diaspora_regional",
-    "donorLanguage": "ru"
+    "donorLanguage": "ru",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Киллограмм мин хъууэ хьэлъагъ къызэрапщ щапхъэ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-01231",
     "form": "зэщыджэн",
-    "literalMeaning": "рыдать, плакать навзрыд / Хуабжьу, ину гъын",
+    "literalMeaning": "Хуабжьу, ину гъын.",
     "corpusFrequency": 6,
     "dialectVariants": {
       "adyghe": "зэщыджэн",
@@ -475524,7 +475663,7 @@
     "root": "щы",
     "tr_status": "fixed_manual",
     "etymologyType": "native",
-    "meaning": "feryat ederek ağlamak",
+    "meaning": "Хуабжьу, ину гъын.",
     "rootId": "R-SHCH",
     "partOfSpeech": "verb",
     "dialect": "COMMON",
@@ -475545,7 +475684,14 @@
     "tr": "feryat ederek ağlamak",
     "en": "sob, cry or weep hard, bitterly",
     "ru": "рыдать, плакать навзрыд / Хуабжьу, ину гъын",
-    "ar": "انتحب، بكى بحرقة ونشيج"
+    "ar": "انتحب، بكى بحرقة ونشيج",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Хуабжьу, ину гъын.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-01232",
