@@ -282931,7 +282931,7 @@
       "*Пщагъэ къэгъэнэн."
     ],
     "etymologyType": "native",
-    "meaning": "hamur mayası, ekşi maya",
+    "meaning": "ХупцӀынэр зэрагъэтэдж тхьэв.",
     "rootId": "R-PSHCHY",
     "dialect": "COMMON",
     "legacyIds": [
@@ -282957,7 +282957,15 @@
     "tr": "hamur mayası, ekşi maya",
     "en": "leaven",
     "ru": "закваска для теста",
-    "ar": "خميرة العجين"
+    "ar": "خميرة العجين",
+    "literalMeaning": "ХупцӀынэр зэрагъэтэдж тхьэв.",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "ХупцӀынэр зэрагъэтэдж тхьэв.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-XUEPA",
@@ -283086,7 +283094,7 @@
   {
     "id": "L-EUPSEIN",
     "form": "еупсеин",
-    "literalMeaning": "приставить что-л",
+    "literalMeaning": "Зыгуэр зыгуэрым кӀэрыгъэувэн, кӀэрыгъэщӀэн.",
     "corpusFrequency": 10,
     "dialectVariants": {
       "adyghe": "еусэин",
@@ -283117,7 +283125,7 @@
     },
     "root": "ин",
     "etymologyType": "native",
-    "meaning": "dayamak",
+    "meaning": "Зыгуэр зыгуэрым кӀэрыгъэувэн, кӀэрыгъэщӀэн.",
     "rootId": "R-IN",
     "partOfSpeech": "verb",
     "dialect": "COMMON",
@@ -283145,7 +283153,14 @@
     "synonyms": [
       "ЖЬЭХЭГЪЭКЪУЭН"
     ],
-    "ady": "еусэин"
+    "ady": "еусэин",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Зыгуэр зыгуэрым кӀэрыгъэувэн, кӀэрыгъэщӀэн.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-DEGUESHEN",
@@ -283274,7 +283289,7 @@
   {
     "id": "L-LENYSTE",
     "form": "лэныстэ",
-    "literalMeaning": "Makas",
+    "literalMeaning": "ДзитӀ зэӀубзэу зиӀэ Ӏэмэпсымэ, щӀэкӀ е нэгъуэщӀ гуэр ирызэпаупщӀу. Лэныстэ жан.",
     "partOfSpeech": "noun",
     "corpusFrequency": 10,
     "dialectVariants": {
@@ -283310,7 +283325,7 @@
       "Мэ, мамэ, лэныстэ. — Мама, возьми ножницы. — Mother, here are scissors."
     ],
     "etymologyType": "native",
-    "meaning": "Makas",
+    "meaning": "ДзитӀ зэӀубзэу зиӀэ Ӏэмэпсымэ, щӀэкӀ е нэгъуэщӀ гуэр ирызэпаупщӀу. Лэныстэ жан.",
     "rootId": "R-LEN",
     "dialect": "COMMON",
     "legacyIds": [
@@ -283333,7 +283348,14 @@
     "tr": "Makas",
     "en": "scissors",
     "ru": "ножницы",
-    "ar": "مقص"
+    "ar": "مقص",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "ДзитӀ зэӀубзэу зиӀэ Ӏэмэпсымэ, щӀэкӀ е нэгъуэщӀ гуэр ирызэпаупщӀу. Лэныстэ жан.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-BYNUNE",
@@ -283372,7 +283394,7 @@
     "audioUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9d/%D0%91857%D0%B1%D1%8B%D0%BD%D1%83%D0%BD%D1%8D.ogg",
     "root": "унэг",
     "etymologyType": "native",
-    "meaning": "evli barklı",
+    "meaning": "Бын зэрылъхузэрыпӀ.",
     "rootId": "R-BYN",
     "dialect": "COMMON",
     "legacyIds": [
@@ -283397,7 +283419,15 @@
     "tr": "evli barklı",
     "en": "family, household",
     "ru": "семья",
-    "ar": "عائلة، أسرة، أهل البيت"
+    "ar": "عائلة، أسرة، أهل البيت",
+    "literalMeaning": "Бын зэрылъхузэрыпӀ.",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Бын зэрылъхузэрыпӀ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-YAUBYDYN",
@@ -283530,7 +283560,7 @@
   {
     "id": "L-SHCHYGHUPSHCHEZHYN",
     "form": "щыгъупщэжын",
-    "literalMeaning": "забыть кого-что-л",
+    "literalMeaning": "Зыгуэр уигу ихужын, пӀэщӀэгъупщыкӀыжын.",
     "corpusFrequency": 10,
     "dialectVariants": {
       "adyghe": "щыгъупщэжын",
@@ -283565,7 +283595,7 @@
     ],
     "root": "пщэд",
     "etymologyType": "native",
-    "meaning": "yeniden unutmak",
+    "meaning": "Зыгуэр уигу ихужын, пӀэщӀэгъупщыкӀыжын.",
     "rootId": "R-GHUPSHCH",
     "partOfSpeech": "verb",
     "dialect": "COMMON",
@@ -283589,7 +283619,14 @@
     "tr": "yeniden unutmak",
     "en": "forget sb or sth again",
     "ru": "забыть кого-что-л",
-    "ar": "نسي مجدداً"
+    "ar": "نسي مجدداً",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Зыгуэр уигу ихужын, пӀэщӀэгъупщыкӀыжын.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-ZHYPKHE",
@@ -283655,7 +283692,7 @@
   {
     "id": "L-KEESETEIN",
     "form": "къэсэтеин",
-    "literalMeaning": "раскрыться, открыться, выясниться",
+    "literalMeaning": "НаӀуэ, хэӀущӀыӀу, белджылы, тафэ къэхъун.",
     "corpusFrequency": 10,
     "dialectVariants": {
       "adyghe": "къэсэтеин",
@@ -283686,7 +283723,7 @@
     },
     "root": "ин",
     "etymologyType": "native",
-    "meaning": "açığa çıkmak, aydınlanmak, belli olmak",
+    "meaning": "НаӀуэ, хэӀущӀыӀу, белджылы, тафэ къэхъун.",
     "rootId": "R-IN",
     "partOfSpeech": "verb",
     "dialect": "COMMON",
@@ -283710,7 +283747,14 @@
     "tr": "açığa çıkmak, aydınlanmak, belli olmak",
     "en": "be disclosed, become known or clear",
     "ru": "раскрыться, открыться, выясниться",
-    "ar": "انكشف، اتضح، تبيّن"
+    "ar": "انكشف، اتضح، تبيّن",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "НаӀуэ, хэӀущӀыӀу, белджылы, тафэ къэхъун.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-KEEBEGYN",
@@ -283964,7 +284008,7 @@
   {
     "id": "L-GHEGUVEN",
     "form": "гъэгувэн",
-    "literalMeaning": "каузатив к гувэн / Гувэн псалъэм и",
+    "literalMeaning": "Гувэн псалъэм и каузатив.",
     "corpusFrequency": 10,
     "dialectVariants": {
       "adyghe": "гъэгужъон",
@@ -283995,7 +284039,7 @@
     },
     "root": "гу",
     "etymologyType": "native",
-    "meaning": "geciktirmek, oyalamak, alıkoymak",
+    "meaning": "Гувэн псалъэм и каузатив.",
     "dialect": "KBD",
     "dialectNote": "Kbd kaynakli",
     "frequency": 10,
@@ -284028,12 +284072,19 @@
     "en": "to detain, delay (someone) (to prevent from leaving)",
     "ru": "каузатив к гувэн / Гувэн псалъэм и",
     "ar": "يتأخر",
-    "ady": "гъэгужъон"
+    "ady": "гъэгужъон",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Гувэн псалъэм и каузатив.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-PAZHE",
     "form": "пажэ",
-    "literalMeaning": "первенец / Бынхэм я нэхъыжь",
+    "literalMeaning": "Бынхэм я нэхъыжь.",
     "partOfSpeech": "noun",
     "corpusFrequency": 10,
     "dialectVariants": {
@@ -284053,7 +284104,7 @@
       "ar": "البِكر، أكبر الأبناء"
     },
     "etymologyType": "native",
-    "meaning": "ilk çocuk, ilk doğan evlat; öncü",
+    "meaning": "Бынхэм я нэхъыжь.",
     "wordFamilyId": "WF-PAZH",
     "rootId": "R-PAZH",
     "rootIds": [
@@ -284085,12 +284136,19 @@
     "ar": "البِكر، أكبر الأبناء",
     "synonyms": [
       "НЭХЪЫЖЬ"
+    ],
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Бынхэм я нэхъыжь.",
+        "source": "Apaşev 2008"
+      }
     ]
   },
   {
     "id": "L-PKEYNE",
     "form": "пкъынэ",
-    "literalMeaning": "хна Краскэ лъэпкъ",
+    "literalMeaning": "Дахэу гъагъэ, иӀэгъэ плъыжьыфэ къызыщӀэж удз.",
     "partOfSpeech": "noun",
     "corpusFrequency": 10,
     "dialectVariants": {
@@ -284127,7 +284185,7 @@
     ],
     "root": "нэ",
     "etymologyType": "native",
-    "meaning": "Kına, kınaağacı",
+    "meaning": "Дахэу гъагъэ, иӀэгъэ плъыжьыфэ къызыщӀэж удз.",
     "dialect": "COMMON",
     "dialectNote": "Ady kaynakli",
     "rootId": "R-PQH",
@@ -284151,7 +284209,14 @@
     "tr": "Kına, kınaağacı",
     "en": "balsam, garden balsam, rose balsam, touch-me-not, spotted snapweed",
     "ru": "хна Краскэ лъэпкъ",
-    "ar": "سلامية"
+    "ar": "سلامية",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Дахэу гъагъэ, иӀэгъэ плъыжьыфэ къызыщӀэж удз.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-PYDZHEN",
@@ -284346,7 +284411,7 @@
   {
     "id": "L-LHEY",
     "form": "лъей",
-    "literalMeaning": "Çizme",
+    "literalMeaning": "Лъэдиймрэ лъэгуажьэмрэ щӀигъанэу лъэгупс фӀэкӀ лъапэ зыпымыт щыгъын лӀэужьыгъуэ.",
     "partOfSpeech": "noun",
     "corpusFrequency": 10,
     "dialectVariants": {
@@ -284386,7 +284451,7 @@
     ],
     "root": "ин",
     "etymologyType": "native",
-    "meaning": "tozluk, keçe veya kumaş dolak",
+    "meaning": "Лъэдиймрэ лъэгуажьэмрэ щӀигъанэу лъэгупс фӀэкӀ лъапэ зыпымыт щыгъын лӀэужьыгъуэ.",
     "rootId": "R-IN",
     "dialect": "COMMON",
     "legacyIds": [
@@ -284409,12 +284474,19 @@
     "tr": "tozluk, keçe veya kumaş dolak",
     "en": "leggings, leg wrappings, gaiters",
     "ru": "ноговица, гетра",
-    "ar": "طماق، لفافة الساق"
+    "ar": "طماق، لفافة الساق",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Лъэдиймрэ лъэгуажьэмрэ щӀигъанэу лъэгупс фӀэкӀ лъапэ зыпымыт щыгъын лӀэужьыгъуэ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-ZHAFE",
     "form": "жьафэ",
-    "literalMeaning": "Alt dudak",
+    "literalMeaning": "Ӏупэ, ӀупщӀакӀэ.",
     "partOfSpeech": "noun",
     "corpusFrequency": 10,
     "dialectVariants": {
@@ -284453,7 +284525,7 @@
     "literalMeaningSource": "translations.tr (yuksek)",
     "root": "фэ",
     "etymologyType": "loanword",
-    "meaning": "alt dudak (ağız)",
+    "meaning": "Ӏупэ, ӀупщӀакӀэ.",
     "rootId": "R-ZH",
     "dialect": "COMMON",
     "legacyIds": [
@@ -284479,6 +284551,13 @@
     "ar": "الشفة السفلى",
     "synonyms": [
       "IУПЩIАКIЭ"
+    ],
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Ӏупэ, ӀупщӀакӀэ.",
+        "source": "Apaşev 2008"
+      }
     ]
   },
   {
@@ -284545,7 +284624,7 @@
   {
     "id": "L-BELDZHYLYUE",
     "form": "белджылыуэ",
-    "literalMeaning": "ясно; определённо",
+    "literalMeaning": "ӀупщӀу, наӀуэу, зэхэщӀыкӀыгъуэу.",
     "partOfSpeech": "adv",
     "corpusFrequency": 10,
     "dialectVariants": {
@@ -284571,7 +284650,7 @@
     "root": "белджылы",
     "wordFamilyId": "WF-BEL_2",
     "etymologyType": "loanword",
-    "meaning": "clearly, lucidly; definitely; certainly, with certainty",
+    "meaning": "ӀупщӀу, наӀуэу, зэхэщӀыкӀыгъуэу.",
     "rootId": "R-BEL_2",
     "dialect": "COMMON",
     "legacyIds": [
@@ -284597,6 +284676,13 @@
     "ar": "بوضوح، بيقين، بجلاء",
     "synonyms": [
       "НАIУЭУ"
+    ],
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "ӀупщӀу, наӀуэу, зэхэщӀыкӀыгъуэу.",
+        "source": "Apaşev 2008"
+      }
     ]
   },
   {
@@ -284632,7 +284718,7 @@
       "*Мэх къэщтэн."
     ],
     "etymologyType": "native",
-    "meaning": "sara hastalığı, bayılma nöbeti",
+    "meaning": "Зэман- зэманкӀэрэ тезыгъэлӀыкӀ уз.",
     "rootId": "R-MEX",
     "root": "мэх",
     "rootForm": "мэх",
@@ -284660,12 +284746,20 @@
     "tr": "sara hastalığı, bayılma nöbeti",
     "en": "epilepsy, falling sickness",
     "ru": "эпилепсия",
-    "ar": "صرع (مرض)"
+    "ar": "صرع (مرض)",
+    "literalMeaning": "Зэман- зэманкӀэрэ тезыгъэлӀыкӀ уз.",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Зэман- зэманкӀэрэ тезыгъэлӀыкӀ уз.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-SHCHENYNSHE",
     "form": "щэныншэ",
-    "literalMeaning": "невоспитанный, нетактичный",
+    "literalMeaning": "ЦӀыху мыгъасэ, щэн зыхэмылъ, хьэлыншэ.",
     "partOfSpeech": "adj",
     "corpusFrequency": 10,
     "dialectVariants": {
@@ -284691,7 +284785,7 @@
     "root": "щэ",
     "wordFamilyId": "WF-SHE",
     "etymologyType": "native",
-    "meaning": "huysuz, kaba saba, görgüsüz",
+    "meaning": "ЦӀыху мыгъасэ, щэн зыхэмылъ, хьэлыншэ.",
     "rootId": "R-SHE",
     "dialect": "COMMON",
     "legacyIds": [
@@ -284721,7 +284815,14 @@
     "synonyms": [
       "НЭМЫСЫНШЭ"
     ],
-    "ady": "шэнычъ"
+    "ady": "шэнычъ",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "ЦӀыху мыгъасэ, щэн зыхэмылъ, хьэлыншэ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-ZERYKHUN",
@@ -284855,7 +284956,7 @@
   {
     "id": "L-KEILHEFYN",
     "form": "къилъэфын",
-    "literalMeaning": "вытащить что-л",
+    "literalMeaning": "Зыгуэр плъэфурэ зыгуэрым къихын.",
     "corpusFrequency": 10,
     "dialectVariants": {
       "adyghe": "къилъэфын",
@@ -284886,7 +284987,7 @@
       "*Вакъэ лъэпсыр къилъэфын."
     ],
     "etymologyType": "loanword",
-    "meaning": "sürükleyip çekerek dışarı çıkarmak",
+    "meaning": "Зыгуэр плъэфурэ зыгуэрым къихын.",
     "rootId": "R-LHEF",
     "partOfSpeech": "verb",
     "dialect": "COMMON",
@@ -284910,7 +285011,14 @@
     "tr": "sürükleyip çekerek dışarı çıkarmak",
     "en": "drag out from somewhere by pulling",
     "ru": "вытащить что-л",
-    "ar": "سحب إلى الخارج، جرّ من"
+    "ar": "سحب إلى الخارج، جرّ من",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Зыгуэр плъэфурэ зыгуэрым къихын.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-PELHYTEU",
@@ -284950,7 +285058,7 @@
     },
     "root": "пэ",
     "etymologyType": "native",
-    "meaning": "denk olarak, aynı ölçüde, eşdeğer",
+    "meaning": "Зыгуэрым и пӀэ ирагъэувэу, ещхьу, хуэдэу ялъытэу.",
     "rootId": "R-LHYT",
     "dialect": "COMMON",
     "legacyIds": [
@@ -284976,12 +285084,20 @@
     "tr": "denk olarak, aynı ölçüde, eşdeğer",
     "en": "equivalently, similarly, alike",
     "ru": "равносильно, подобно",
-    "ar": "بالمثل، على حدٍّ سواء، بمثابة"
+    "ar": "بالمثل، على حدٍّ سواء، بمثابة",
+    "literalMeaning": "Зыгуэрым и пӀэ ирагъэувэу, ещхьу, хуэдэу ялъытэу.",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Зыгуэрым и пӀэ ирагъэувэу, ещхьу, хуэдэу ялъытэу.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-ARU-2",
     "form": "ару",
-    "literalMeaning": "бот. гречишник, горец, гречишка",
+    "literalMeaning": "ЛӀэужьыгъуэ зыбжанэу игуэш губгъуэ удз лӀэужьыгъуэ (Ӏэщым фӀыуэ яшх, хущхъуэгъуэу къагъэсэбэп).",
     "partOfSpeech": "noun",
     "corpusFrequency": 10,
     "dialectVariants": {
@@ -285015,7 +285131,7 @@
     "etymologyType": "native",
     "homonymGroupId": "HG-ару",
     "homonymIndex": 2,
-    "meaning": "öyleyse",
+    "meaning": "ЛӀэужьыгъуэ зыбжанэу игуэш губгъуэ удз лӀэужьыгъуэ (Ӏэщым фӀыуэ яшх, хущхъуэгъуэу къагъэсэбэп).",
     "rootId": "R-ARU",
     "dialect": "COMMON",
     "legacyIds": [
@@ -285042,12 +285158,19 @@
     "en": "buckwheat, knotweed, knotgrass",
     "ru": "бот. гречишник, горец, гречишка",
     "ar": "إذن / عصا الراعي (نبات)",
-    "ady": "арэу"
+    "ady": "арэу",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "ЛӀэужьыгъуэ зыбжанэу игуэш губгъуэ удз лӀэужьыгъуэ (Ӏэщым фӀыуэ яшх, хущхъуэгъуэу къагъэсэбэп).",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-DIPLOM",
     "form": "диплом",
-    "literalMeaning": "диплом",
+    "literalMeaning": "ЕджапӀэ гуэр къызэриухам, ӀэщӀагъэ гуэр зэригъэгъуэтам, цӀэ е степень гуэр къызэрыфӀащам щыхьэт техъуэ тхылъ.",
     "partOfSpeech": "noun",
     "corpusFrequency": 10,
     "dialectVariants": {
@@ -285068,7 +285191,7 @@
       "*Тхыдэ щӀэныгъэхэм я кандидатым и диплом."
     ],
     "etymologyType": "loanword",
-    "meaning": "diplomali",
+    "meaning": "ЕджапӀэ гуэр къызэриухам, ӀэщӀагъэ гуэр зэригъэгъуэтам, цӀэ е степень гуэр къызэрыфӀащам щыхьэт техъуэ тхылъ.",
     "wordFamilyId": "WF-PLO",
     "rootId": "R-PLO",
     "root": "пло",
@@ -285099,7 +285222,14 @@
     "ru": "диплом",
     "ar": "دبلوم، شهادة علمية",
     "integrationPeriod": "post_diaspora_regional",
-    "donorLanguage": "ru"
+    "donorLanguage": "ru",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "ЕджапӀэ гуэр къызэриухам, ӀэщӀагъэ гуэр зэригъэгъуэтам, цӀэ е степень гуэр къызэрыфӀащам щыхьэт техъуэ тхылъ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-DEREZHEGHUE",
@@ -285135,7 +285265,7 @@
     },
     "root": "бзэ",
     "etymologyType": "native",
-    "meaning": "şenlik, merasim, neşe ve eğlence günü",
+    "meaning": "ГуфӀэгъуэ, нэщхъыфӀагъуэ, зыгуэр зыщыгуфӀыкӀ.",
     "rootId": "R-BZE",
     "dialect": "COMMON",
     "legacyIds": [
@@ -285164,12 +285294,20 @@
     "ar": "عيد، احتفال، بهجة، فرح",
     "synonyms": [
       "ГУФIЭГЪУЭ"
+    ],
+    "literalMeaning": "ГуфӀэгъуэ, нэщхъыфӀагъуэ, зыгуэр зыщыгуфӀыкӀ.",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "ГуфӀэгъуэ, нэщхъыфӀагъуэ, зыгуэр зыщыгуфӀыкӀ.",
+        "source": "Apaşev 2008"
+      }
     ]
   },
   {
     "id": "L-ZEXUEPLHYN",
     "form": "зэхуеплъын",
-    "literalMeaning": "сравнивать, сопоставить кого-что",
+    "literalMeaning": "Зыр адрейм елъытын, егъэпщэн.",
     "corpusFrequency": 10,
     "dialectVariants": {
       "adyghe": "зэхуеплъын",
@@ -285202,7 +285340,7 @@
     ],
     "root": "шэ",
     "etymologyType": "native",
-    "meaning": "birbirine bakmak",
+    "meaning": "Зыр адрейм елъытын, егъэпщэн.",
     "rootId": "R-SHE2",
     "partOfSpeech": "verb",
     "dialect": "COMMON",
@@ -285229,6 +285367,13 @@
     "ar": "قارن بين، قابل، نظر إلى بعض",
     "synonyms": [
       "ЗЭГЪЭПЩЭН"
+    ],
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Зыр адрейм елъытын, егъэпщэн.",
+        "source": "Apaşev 2008"
+      }
     ]
   },
   {
