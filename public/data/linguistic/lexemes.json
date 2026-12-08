@@ -459511,7 +459511,7 @@
     ],
     "root": "фэ",
     "etymologyType": "loanword",
-    "meaning": "renk renk",
+    "meaning": "Фэ фи закъуэу, нэгъуэщӀ фимыгъусэу, къывдэмыӀэпыкъуӀауэ.",
     "rootId": "R-FE",
     "dialect": "COMMON",
     "concept": "YOU",
@@ -459533,7 +459533,15 @@
     "tr": "renk renk",
     "en": "[you] yourself",
     "ru": "[вы] сами, самостоятельно",
-    "ar": "أنتم بأنفسكم، مستقلّين"
+    "ar": "أنتم بأنفسكم، مستقلّين",
+    "literalMeaning": "Фэ фи закъуэу, нэгъуэщӀ фимыгъусэу, къывдэмыӀэпыкъуӀауэ.",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Фэ фи закъуэу, нэгъуэщӀ фимыгъусэу, къывдэмыӀэпыкъуӀауэ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-00962",
@@ -459596,7 +459604,7 @@
   {
     "id": "L-VERIFIED-00963",
     "form": "ежьужь",
-    "literalMeaning": "сорняк / Удзыжь",
+    "literalMeaning": "Удзыжь.",
     "partOfSpeech": "noun",
     "corpusFrequency": 6,
     "dialectVariants": {
@@ -459628,7 +459636,7 @@
     },
     "audioUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e4/%D0%950341%D0%B5%D0%B6%D1%8C%D1%83%D0%B6%D1%8C.ogg",
     "etymologyType": "native",
-    "meaning": "yabani ot, ayrık otu",
+    "meaning": "Удзыжь.",
     "rootId": "R-1EZH",
     "dialect": "COMMON",
     "concept": "SELF",
@@ -459648,7 +459656,14 @@
     "tr": "yabani ot, ayrık otu",
     "en": "weed",
     "ru": "сорняк / Удзыжь",
-    "ar": "عشب ضار، حشيشة طفيلية"
+    "ar": "عشب ضار، حشيشة طفيلية",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Удзыжь.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-00964",
@@ -459749,7 +459764,7 @@
     },
     "root": "щхьэ",
     "etymologyType": "loanword",
-    "meaning": "yüzeysel olarak, üstünkörü",
+    "meaning": "Емыгугъуу, мыкуууэ, нэхъыщхьэм и гугъу имыщӀу мыхьэнэншэхэм тепсэлъыхьу.",
     "rootId": "R-LHEF",
     "dialect": "COMMON",
     "concept": "OVER_DRAG",
@@ -459774,12 +459789,20 @@
     "ar": "بسطحية، باستخفاف، دون تعمّق",
     "synonyms": [
       "ӀЭПЭДЭГЪЭЛЭЛУ"
+    ],
+    "literalMeaning": "Емыгугъуу, мыкуууэ, нэхъыщхьэм и гугъу имыщӀу мыхьэнэншэхэм тепсэлъыхьу.",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Емыгугъуу, мыкуууэ, нэхъыщхьэм и гугъу имыщӀу мыхьэнэншэхэм тепсэлъыхьу.",
+        "source": "Apaşev 2008"
+      }
     ]
   },
   {
     "id": "L-VERIFIED-00966",
     "form": "американ",
-    "literalMeaning": "американхэр американец, американка",
+    "literalMeaning": "Нэхъыбэу США-м щыпсэу лъэпкъ, а лъэпкъым щыщ цӀыху.",
     "corpusFrequency": 6,
     "dialectVariants": {
       "adyghe": "американ",
@@ -459799,7 +459822,7 @@
     "examples": [
       "америкэм щыщ."
     ],
-    "meaning": "Amerikalı (erkek/kadın/halk)",
+    "meaning": "Нэхъыбэу США-м щыпсэу лъэпкъ, а лъэпкъым щыщ цӀыху.",
     "wordFamilyId": "WF-AMYERIKAN",
     "rootId": "R-AMYERIKAN",
     "partOfSpeech": "noun",
@@ -459829,12 +459852,19 @@
     "tr": "Amerikalı (erkek/kadın/halk)",
     "en": "American (man, woman, nation)",
     "ru": "американхэр американец, американка",
-    "ar": "أمريكاني، أمريكي"
+    "ar": "أمريكاني، أمريكي",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Нэхъыбэу США-м щыпсэу лъэпкъ, а лъэпкъым щыщ цӀыху.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-00967",
     "form": "лъэсын",
-    "literalMeaning": "мыть, промывать что-л",
+    "literalMeaning": "ПсыкӀэ тхьэщӀын, гъэкъэбзэн.",
     "corpusFrequency": 6,
     "dialectVariants": {
       "adyghe": "лъэсын",
@@ -459871,7 +459901,7 @@
     "rootForm": "лъэс",
     "root": "лъэс",
     "etymologyType": "native",
-    "meaning": "yıkamak, suyla çalkalayıp temizlemek (tahıl vb.)",
+    "meaning": "ПсыкӀэ тхьэщӀын, гъэкъэбзэн.",
     "rootId": "R-LHES",
     "partOfSpeech": "verb",
     "dialect": "COMMON",
@@ -459892,7 +459922,14 @@
     "tr": "yıkamak, suyla çalkalayıp temizlemek (tahıl vb.)",
     "en": "wash or rinse something thoroughly (such as grain)",
     "ru": "мыть, промывать что-л.",
-    "ar": "يُصَوّل، يغسل، يشطف، يرحض"
+    "ar": "يُصَوّل، يغسل، يشطف، يرحض",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "ПсыкӀэ тхьэщӀын, гъэкъэбзэн.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-00968",
@@ -459918,7 +459955,7 @@
     },
     "audioUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0b/%D0%90120%D0%B0%D0%B6%D1%8C%D0%BC%D1%8B%D0%B6%D1%8C.ogg",
     "etymologyType": "native",
-    "meaning": "bedenen ve zihnen gelişmemiş, çelimsiz ve akılsız",
+    "meaning": "Зи акъылкӀэ, узыншагъэкӀэ хуэмыщӀа.",
     "wordFamilyId": "WF-AZHMYZH",
     "rootId": "R-AZHMYZH",
     "rootIds": [
@@ -459950,12 +459987,20 @@
     "tr": "bedenen ve zihnen gelişmemiş, çelimsiz ve akılsız",
     "en": "physically and mentally underdeveloped",
     "ru": "физически и умственно недоразвитый",
-    "ar": "غير حاد"
+    "ar": "غير حاد",
+    "literalMeaning": "Зи акъылкӀэ, узыншагъэкӀэ хуэмыщӀа.",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Зи акъылкӀэ, узыншагъэкӀэ хуэмыщӀа.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-00969",
     "form": "къэгъэбыдэн",
-    "literalMeaning": "запереть, закрыть что-л",
+    "literalMeaning": "И кӀуэцӀымкӀэ къыщыгъэбыдэн.",
     "corpusFrequency": 6,
     "dialectVariants": {
       "adyghe": "къэгъэбыдэн",
@@ -459988,7 +460033,7 @@
     ],
     "root": "хъум",
     "etymologyType": "native",
-    "meaning": "kilitlemek, sıkıca kapatmak",
+    "meaning": "И кӀуэцӀымкӀэ къыщыгъэбыдэн.",
     "rootId": "R-BYD",
     "partOfSpeech": "verb",
     "dialect": "COMMON",
@@ -460009,12 +460054,19 @@
     "tr": "kilitlemek, sıkıca kapatmak",
     "en": "lock or close sth",
     "ru": "запереть, закрыть что-л.",
-    "ar": "أقفل، أغلق بإحكام"
+    "ar": "أقفل، أغلق بإحكام",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "И кӀуэцӀымкӀэ къыщыгъэбыдэн.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-00970",
     "form": "хъыданыжь",
-    "literalMeaning": "тряпье, тряпки / Жьы, хъыбий хъуа, къамыгъэсэбэпыж хъыдан",
+    "literalMeaning": "Жьы, хъыбий хъуа, къамыгъэсэбэпыж хъыдан.",
     "partOfSpeech": "noun",
     "corpusFrequency": 6,
     "dialectVariants": {
@@ -460043,7 +460095,7 @@
     },
     "root": "нэ",
     "etymologyType": "native",
-    "meaning": "besmelesiz",
+    "meaning": "Жьы, хъыбий хъуа, къамыгъэсэбэпыж хъыдан.",
     "dialect": "KBD",
     "dialectNote": "Kbd kaynakli",
     "frequency": 6,
@@ -460070,7 +460122,14 @@
     "tr": "besmelesiz",
     "en": "rags",
     "ru": "тряпье, тряпки / Жьы, хъыбий хъуа, къамыгъэсэбэпыж хъыдан",
-    "ar": "خِرق بالية، أسمال رثة"
+    "ar": "خِرق بالية، أسمال رثة",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Жьы, хъыбий хъуа, къамыгъэсэбэпыж хъыдан.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-00971",
@@ -460127,7 +460186,7 @@
   {
     "id": "L-VERIFIED-00972",
     "form": "образ",
-    "literalMeaning": "hayat, yasam",
+    "literalMeaning": "УсакӀуэм, тхакӀуэм, артистым къагъэлъэгъуа цӀыху.",
     "partOfSpeech": "noun",
     "corpusFrequency": 6,
     "dialectVariants": {
@@ -460150,7 +460209,7 @@
       "*Артистым образыр Ӏэзэу къегъэлъагъуэ."
     ],
     "etymologyType": "native",
-    "meaning": "hayat, yasam",
+    "meaning": "УсакӀуэм, тхакӀуэм, артистым къагъэлъэгъуа цӀыху.",
     "wordFamilyId": "WF-OBRAZ",
     "rootId": "R-OBRAZ",
     "rootIds": [
@@ -460176,7 +460235,14 @@
     "tr": "hayat, yasam",
     "en": "image (for example, literary)",
     "ru": "образ (напр. литературный)",
-    "ar": "صورة (أدبية أو فنية)، نموذج"
+    "ar": "صورة (أدبية أو فنية)، نموذج",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "УсакӀуэм, тхакӀуэм, артистым къагъэлъэгъуа цӀыху.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-00973",
@@ -460272,7 +460338,7 @@
       "*ЖьыщӀыгъэм купрауз щӀагъэжащ."
     ],
     "etymologyType": "native",
-    "meaning": "çi̇vi̇t",
+    "meaning": "Сэхум, жьыщӀыгъэм халъхьэ иӀэгъэ.",
     "rootId": "R-KUPR",
     "root": "купр",
     "rootForm": "купр",
@@ -460296,7 +460362,15 @@
     "tr": "çi̇vi̇t",
     "en": "blue (dye), bluing, washing blue",
     "ru": "синька (краска)",
-    "ar": "النيلة، مادة بلون أزرق، نيلي"
+    "ar": "النيلة، مادة بلون أزرق، نيلي",
+    "literalMeaning": "Сэхум, жьыщӀыгъэм халъхьэ иӀэгъэ.",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Сэхум, жьыщӀыгъэм халъхьэ иӀэгъэ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-00975",
@@ -460398,7 +460472,7 @@
     "examples": [
       "Апхуэдэщ Хьэзешэ, нэхъыкӀэжщ  Шэмхьун."
     ],
-    "meaning": "köpek yetiştiricisi, köpek bakıcısı",
+    "meaning": "Хьэ гъэхъуным, хьэ гъэсэным елэжь цӀыху.",
     "rootId": "R-HAE",
     "dialect": "COMMON",
     "concept": "DOGCATCHER",
@@ -460421,12 +460495,20 @@
     "tr": "köpek yetiştiricisi, köpek bakıcısı",
     "en": "dog breeder",
     "ru": "собаковод",
-    "ar": "مربّي كلاب"
+    "ar": "مربّي كلاب",
+    "literalMeaning": "Хьэ гъэхъуным, хьэ гъэсэным елэжь цӀыху.",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Хьэ гъэхъуным, хьэ гъэсэным елэжь цӀыху.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-00977",
     "form": "къиин",
-    "literalMeaning": "капризный, своенравный",
+    "literalMeaning": "ЩхьэзыфӀэфӀ, гурымыкъ, гугъусыгъу, арэзы щӀыгъуей.",
     "corpusFrequency": 6,
     "dialectVariants": {
       "adyghe": "къиин",
@@ -460457,7 +460539,7 @@
     ],
     "root": "ин",
     "etymologyType": "native",
-    "meaning": "kaprisli, şımarık, dik başlı",
+    "meaning": "ЩхьэзыфӀэфӀ, гурымыкъ, гугъусыгъу, арэзы щӀыгъуей.",
     "rootId": "R-IN",
     "partOfSpeech": "adj",
     "dialect": "COMMON",
@@ -460484,6 +460566,13 @@
     "ar": "متقلّب المزاج، نزق، مدلّل",
     "synonyms": [
       "ЩХЬЭЗЫФӀЭФӀ"
+    ],
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "ЩхьэзыфӀэфӀ, гурымыкъ, гугъусыгъу, арэзы щӀыгъуей.",
+        "source": "Apaşev 2008"
+      }
     ]
   },
   {
@@ -460552,7 +460641,7 @@
   {
     "id": "L-VERIFIED-00979",
     "form": "къызэпэплъыхьын",
-    "literalMeaning": "осмотреть, рассмотреть пристально кого-что-л",
+    "literalMeaning": "Зыгуэрым и хъуреягъкӀэ, зэдыщӀэкӀыу еплъын.",
     "corpusFrequency": 6,
     "dialectVariants": {
       "adyghe": "къызэпэплъыхьын",
@@ -460584,7 +460673,7 @@
     },
     "root": "пэ",
     "etymologyType": "native",
-    "meaning": "her yanından dikkatle incelemek, gözden geçirmek",
+    "meaning": "Зыгуэрым и хъуреягъкӀэ, зэдыщӀэкӀыу еплъын.",
     "rootId": "R-PLH",
     "partOfSpeech": "verb",
     "dialect": "COMMON",
@@ -460605,7 +460694,14 @@
     "tr": "her yanından dikkatle incelemek, gözden geçirmek",
     "en": "inspect or examine sb or sth closely on all sides",
     "ru": "осмотреть, рассмотреть пристально со всех сторон",
-    "ar": "تفحّص بدقة من جميع الجوانب"
+    "ar": "تفحّص بدقة من جميع الجوانب",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Зыгуэрым и хъуреягъкӀэ, зэдыщӀэкӀыу еплъын.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-00980",
@@ -460672,7 +460768,7 @@
   {
     "id": "L-VERIFIED-00981",
     "form": "ана-а",
-    "literalMeaning": "о, ну, неужто, неужели",
+    "literalMeaning": "ГъэщӀэгъуэныгъэ, мыарэзыныгъэ къызэрыкӀыу бзылъхугъэм къагъэсэбэп псалъэ.",
     "partOfSpeech": "interj",
     "corpusFrequency": 6,
     "dialectVariants": {
@@ -460707,7 +460803,7 @@
     "audioUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e0/%D0%90193%D0%B0%D0%BD%D0%B0-%D0%B0.ogg",
     "root": "пэ",
     "etymologyType": "native",
-    "meaning": "aman, sahiden mi, yoksa öyle mi (kadın konuşmasında)",
+    "meaning": "ГъэщӀэгъуэныгъэ, мыарэзыныгъэ къызэрыкӀыу бзылъхугъэм къагъэсэбэп псалъэ.",
     "rootId": "R-PE",
     "dialect": "COMMON",
     "concept": "WELL",
@@ -460730,7 +460826,14 @@
     "tr": "aman, sahiden mi, yoksa öyle mi (kadın konuşmasında)",
     "en": "oh! well! really! Is it possible? Indeed! (only in the speech of women)",
     "ru": "о, ну, неужто, неужели",
-    "ar": "أحقاً!، أيعقل ذلك! (في حديث النساء)"
+    "ar": "أحقاً!، أيعقل ذلك! (في حديث النساء)",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "ГъэщӀэгъуэныгъэ, мыарэзыныгъэ къызэрыкӀыу бзылъхугъэм къагъэсэбэп псалъэ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-00982",
@@ -460977,7 +461080,7 @@
   {
     "id": "L-VERIFIED-00986",
     "form": "ялей",
-    "literalMeaning": "muci̇ze",
+    "literalMeaning": "Зыми хуэмыдэ, псом нэхърэ нэхъыфӀ. адрейхэм ящхьэщыкӀ.",
     "partOfSpeech": "noun",
     "corpusFrequency": 6,
     "dialectVariants": {
@@ -461000,7 +461103,7 @@
       "*ФӀыгъуэ псоми ялей."
     ],
     "etymologyType": "loanword",
-    "meaning": "muci̇ze",
+    "meaning": "Зыми хуэмыдэ, псом нэхърэ нэхъыфӀ. адрейхэм ящхьэщыкӀ.",
     "wordFamilyId": "WF-LYEY",
     "rootId": "R-LYEY",
     "rootIds": [
@@ -461030,12 +461133,19 @@
     "synonyms": [
       "ГЪУЭЗЭДЖЭ"
     ],
-    "ady": "ялый"
+    "ady": "ялый",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Зыми хуэмыдэ, псом нэхърэ нэхъыфӀ. адрейхэм ящхьэщыкӀ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-00987",
     "form": "музей",
-    "literalMeaning": "MÜZECI",
+    "literalMeaning": "ЛъапӀагъ гуэр зиӀэ хьэпшыпхэр щызэхуахьэс, щахъумэ, цӀыхухэм щрагъэлъагъу ӀуэхущӀапӀэ.",
     "partOfSpeech": "noun",
     "corpusFrequency": 6,
     "dialectVariants": {
@@ -461058,7 +461168,7 @@
       "*Тхыдэм и музей."
     ],
     "etymologyType": "loanword",
-    "meaning": "müzecı",
+    "meaning": "ЛъапӀагъ гуэр зиӀэ хьэпшыпхэр щызэхуахьэс, щахъумэ, цӀыхухэм щрагъэлъагъу ӀуэхущӀапӀэ.",
     "wordFamilyId": "WF-MUZYEY",
     "rootId": "R-MUZYEY",
     "rootIds": [
@@ -461084,7 +461194,14 @@
     "tr": "müzecı",
     "en": "museum",
     "ru": "музей",
-    "ar": "متحف"
+    "ar": "متحف",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "ЛъапӀагъ гуэр зиӀэ хьэпшыпхэр щызэхуахьэс, щахъумэ, цӀыхухэм щрагъэлъагъу ӀуэхущӀапӀэ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-00988",
@@ -461153,7 +461270,7 @@
   {
     "id": "L-VERIFIED-00989",
     "form": "хъуагъэщагъэ",
-    "literalMeaning": "suç",
+    "literalMeaning": "Хьилэ, Ӏэмал зэмылӀэужьыгъуэ куэду зэгъэпцӀа.",
     "partOfSpeech": "noun",
     "corpusFrequency": 6,
     "dialectVariants": {
@@ -461189,7 +461306,7 @@
     "literalMeaningSource": "translations.ru->tr (orta)",
     "root": "шэ",
     "etymologyType": "native",
-    "meaning": "kurnazlık, hile, düzenbazlık, aldatmaca",
+    "meaning": "Хьилэ, Ӏэмал зэмылӀэужьыгъуэ куэду зэгъэпцӀа.",
     "rootId": "R-SHE2",
     "dialect": "COMMON",
     "concept": "CUNNING",
@@ -461212,12 +461329,19 @@
     "ar": "مكر، دهاء، خبث",
     "synonyms": [
       "БЗАДЖАГЪЭ"
+    ],
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Хьилэ, Ӏэмал зэмылӀэужьыгъуэ куэду зэгъэпцӀа.",
+        "source": "Apaşev 2008"
+      }
     ]
   },
   {
     "id": "L-VERIFIED-00990",
     "form": "дежьэн",
-    "literalMeaning": "отправиться в путь с кем-л",
+    "literalMeaning": "Зыгуэрым и гъусэу гъуэгу теувэн.",
     "corpusFrequency": 6,
     "dialectVariants": {
       "adyghe": "дежьэн",
@@ -461246,7 +461370,7 @@
       "ar": "انطلق في سفر برفقة شخص"
     },
     "etymologyType": "native",
-    "meaning": "biriyle birlikte yola koyulmak, sefere çıkmak",
+    "meaning": "Зыгуэрым и гъусэу гъуэгу теувэн.",
     "rootId": "R-ZH",
     "partOfSpeech": "verb",
     "root": "жь",
@@ -461269,12 +461393,19 @@
     "tr": "biriyle birlikte yola koyulmak, sefere çıkmak",
     "en": "set out on a journey together with someone",
     "ru": "отправиться в путь с кем-л.",
-    "ar": "انطلق في سفر برفقة شخص"
+    "ar": "انطلق في سفر برفقة شخص",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Зыгуэрым и гъусэу гъуэгу теувэн.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-00991",
     "form": "мел",
-    "literalMeaning": "мел / Зэрытхэ сэху тыкъыр",
+    "literalMeaning": "Зэрытхэ сэху тыкъыр.",
     "partOfSpeech": "noun",
     "corpusFrequency": 6,
     "dialectVariants": {
@@ -461305,7 +461436,7 @@
       "*МелкӀэ тхэн."
     ],
     "etymologyType": "native",
-    "meaning": "tebeşir",
+    "meaning": "Зэрытхэ сэху тыкъыр.",
     "rootId": "R-MEL_2",
     "dialect": "COMMON",
     "concept": "FAMILY",
@@ -461325,7 +461456,14 @@
     "tr": "tebeşir",
     "en": "chalk",
     "ru": "мел / Зэрытхэ сэху тыкъыр",
-    "ar": "طباشير"
+    "ar": "طباشير",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Зэрытхэ сэху тыкъыр.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-00992",
@@ -461360,12 +461498,12 @@
     ],
     "root": "гу",
     "etymologyType": "native",
-    "meaning": "birlikte koşuşmak",
+    "meaning": "Зэрыгуэу зыщӀыпӀэ дыхьэн.",
     "dialect": "KBD",
     "dialectNote": "Kbd kaynakli",
     "frequency": 6,
     "wordFamilyId": "WF-BORROWING",
-    "literalMeaning": "Hep birlikte içeri doluşmak",
+    "literalMeaning": "Зэрыгуэу зыщӀыпӀэ дыхьэн.",
     "rootId": "R-GU",
     "partOfSpeech": "verb",
     "concept": "ACTION",
@@ -461385,7 +461523,14 @@
     "tr": "birlikte koşuşmak",
     "en": "as a crowd, rush into swh; to crowd into swh",
     "ru": "гурьбой ворваться куда-л",
-    "ar": "اندفعوا حشداً إلى الداخل، اقتحموا معاً"
+    "ar": "اندفعوا حشداً إلى الداخل، اقتحموا معاً",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Зэрыгуэу зыщӀыпӀэ дыхьэн.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-VERIFIED-00993",
