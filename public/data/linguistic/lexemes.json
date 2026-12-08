@@ -217687,7 +217687,15 @@
     "ru": "планета",
     "ar": "كوكب",
     "integrationPeriod": "post_diaspora_regional",
-    "donorLanguage": "ru"
+    "donorLanguage": "ru",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Дыгъэм и хъуреягъкӀэ къекӀуэкӀ, дыгъэм и нэхум къигъэнур, хъурей щӀыкӀэу щыт уафэ пкъыгъуэ.",
+        "source": "Apaşev 2008"
+      }
+    ],
+    "literalMeaning": "Дыгъэм и хъуреягъкӀэ къекӀуэкӀ, дыгъэм и нэхум къигъэнур, хъурей щӀыкӀэу щыт уафэ пкъыгъуэ."
   },
   {
     "id": "L-GHUAKHUE",
@@ -217873,7 +217881,15 @@
     "tr": "manastir",
     "en": "monastery",
     "ru": "монастырь",
-    "ar": "دير، صومعة"
+    "ar": "دير، صومعة",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Езыхэм я мылъку (щӀы, псэупӀэ унэ, еджапӀэ н. ) ябгъэдэлъу, зи гъащӀэр диным езыпхауэ, абы хуэлажьэу зэкъуэту зэдэпсэу цӀыху гупым я псэупӀэ (хэщӀапӀэ).",
+        "source": "Apaşev 2008"
+      }
+    ],
+    "literalMeaning": "Езыхэм я мылъку (щӀы, псэупӀэ унэ, еджапӀэ н. ) ябгъэдэлъу, зи гъащӀэр диным езыпхауэ, абы хуэлажьэу зэкъуэту зэдэпсэу цӀыху гупым я псэупӀэ (хэщӀапӀэ)."
   },
   {
     "id": "L-SYDZH",
@@ -217942,7 +217958,7 @@
   {
     "id": "L-USHCHIIN",
     "form": "ущиин",
-    "literalMeaning": "наставлять, поучать кого-л",
+    "literalMeaning": "Зыгуэр зэрыпсэунум теухуауэ псалъэ щӀэгъэдэӀун.",
     "corpusFrequency": 15,
     "dialectVariants": {
       "adyghe": "ущиин",
@@ -218000,6 +218016,13 @@
     "ar": "وعظ، نصح، أرشد، علّم",
     "synonyms": [
       "ГЪЭСЭН"
+    ],
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Зыгуэр зэрыпсэунум теухуауэ псалъэ щӀэгъэдэӀун.",
+        "source": "Apaşev 2008"
+      }
     ]
   },
   {
@@ -218067,7 +218090,7 @@
   {
     "id": "L-GHEXUA",
     "form": "гъэхуа",
-    "literalMeaning": "складный, стройный / дагъуэншэ",
+    "literalMeaning": "дагъуэншэ.",
     "partOfSpeech": "adj",
     "corpusFrequency": 15,
     "dialectVariants": {
@@ -218124,7 +218147,14 @@
     "tr": "katlanır, ince / dagyuenshe",
     "en": "smooth, well-formed, harmonious, impeccable, faultless",
     "ru": "складный, стройный / дагъуэншэ",
-    "ar": "متناسق، رشيق، خالٍ من العيوب"
+    "ar": "متناسق، رشيق، خالٍ من العيوب",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "дагъуэншэ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-TUTNAKE",
@@ -218435,7 +218465,7 @@
   {
     "id": "L-TAKHTE",
     "form": "тахътэ",
-    "literalMeaning": "диван",
+    "literalMeaning": "Пащтыхь, хъан с. ху. я тепщэныгъэм и нагъыщэу, дамыгъэу щыт тетӀысхьэпӀэ гъащӀэрэщӀа.",
     "partOfSpeech": "noun",
     "corpusFrequency": 15,
     "dialectVariants": {
@@ -218484,7 +218514,14 @@
     "tr": "taht, kerevet, divan",
     "en": "throne, Ottoman, couch",
     "ru": "диван",
-    "ar": "سرير، تخت/ عرش"
+    "ar": "سرير، تخت/ عرش",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Пащтыхь, хъан с. ху. я тепщэныгъэм и нагъыщэу, дамыгъэу щыт тетӀысхьэпӀэ гъащӀэрэщӀа.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-XEKUZH",
@@ -218609,7 +218646,7 @@
   {
     "id": "L-GUSHCHHE",
     "form": "гущхьэ",
-    "literalMeaning": "гущхьэ лъы уэтэпс хъун сильно измучиться",
+    "literalMeaning": "Къес-къешхым, дыгъэм ущихъумэу гум трагъэувэ щхьэ.",
     "partOfSpeech": "noun",
     "corpusFrequency": 15,
     "dialectVariants": {
@@ -218672,7 +218709,14 @@
     "tr": "gönül, kalp, yürek",
     "en": "i: strongly exhausted. take something in one's hand close to heart. do not think, do not guess, do not think",
     "ru": "гущхьэ лъы уэтэпс хъун сильно измучиться",
-    "ar": "الأُذين (من أقسام القلب)، أُذين القلب"
+    "ar": "الأُذين (من أقسام القلب)، أُذين القلب",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Къес-къешхым, дыгъэм ущихъумэу гум трагъэувэ щхьэ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-PEUVYN",
@@ -219020,7 +219064,7 @@
   {
     "id": "L-ZEXUETKHUSYN",
     "form": "зэхуэтхъусын",
-    "literalMeaning": "сгрести, собрать в кучу что-л",
+    "literalMeaning": "Зыгуэрхэр тхъууэ зэхуэхьэсын.",
     "corpusFrequency": 15,
     "dialectVariants": {
       "adyghe": "зэхуэтхъусын",
@@ -219079,7 +219123,14 @@
     "tr": "bir şeyi tırmıklayıp yığmak, toplamak",
     "en": "raking or shovelling, pile up something",
     "ru": "сгрести, собрать в кучу что-л",
-    "ar": "كوم، جمع في كومة واحدة"
+    "ar": "كوم، جمع في كومة واحدة",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Зыгуэрхэр тхъууэ зэхуэхьэсын.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-MYZAXUE",
@@ -219146,7 +219197,7 @@
   {
     "id": "L-USHCHYKUEEIN",
     "form": "ущыкъуеин",
-    "literalMeaning": "крошить что-л",
+    "literalMeaning": "ЦӀыкӀу-цӀыкӀуу зэкӀэрыгъэлъэлъын.",
     "corpusFrequency": 15,
     "dialectVariants": {
       "adyghe": "ущыкъуеин",
@@ -219201,12 +219252,19 @@
     "tr": "ufalamak, kırıntı hâline getirmek",
     "en": "crumble sth",
     "ru": "крошить что-л",
-    "ar": "فتّت، كسّر إلى أجزاء صغيرة"
+    "ar": "فتّت، كسّر إلى أجزاء صغيرة",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "ЦӀыкӀу-цӀыкӀуу зэкӀэрыгъэлъэлъын.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-DEPLHYN",
     "form": "дэплъын",
-    "literalMeaning": "поглядеть, посмотреть во что-л",
+    "literalMeaning": "Зэхуаку гуэрым удэплъу плъэн.",
     "corpusFrequency": 15,
     "dialectVariants": {
       "adyghe": "дэплъын",
@@ -219260,12 +219318,19 @@
     "tr": "içine bakmak, pencere veya aralıktan göz atmak",
     "en": "look, glance into sth (a window, a hole, a crack, etc.)",
     "ru": "поглядеть, посмотреть во что-л.",
-    "ar": "ينظر من خلال نحو الخارج"
+    "ar": "ينظر من خلال نحو الخارج",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Зэхуаку гуэрым удэплъу плъэн.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-GHUETA",
     "form": "гъуэта",
-    "literalMeaning": "BAYAT",
+    "literalMeaning": "Куэдрэ щылъа шхын, пхъэщхьэмыщхьэ, гъэшхэкӀ сыт хуэдэхэм цым ещхьу ятрищӀэм ироджэ.",
     "partOfSpeech": "noun",
     "corpusFrequency": 15,
     "dialectVariants": {
@@ -219327,12 +219392,19 @@
     "en": "mould, mildew, fungus",
     "ru": "плесень",
     "ar": "عفن، فطر، فاسد",
-    "ady": "бгъотагъэ"
+    "ady": "бгъотагъэ",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Куэдрэ щылъа шхын, пхъэщхьэмыщхьэ, гъэшхэкӀ сыт хуэдэхэм цым ещхьу ятрищӀэм ироджэ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-LHENYKUEABE",
     "form": "лъэныкъуабэ",
-    "literalMeaning": "inclined, rickety",
+    "literalMeaning": "ЛъэныкъуэкӀэ ещӀа; зи щхьэр лъэныкъуэкӀэ иша.",
     "partOfSpeech": "adj",
     "corpusFrequency": 15,
     "dialectVariants": {
@@ -219393,7 +219465,14 @@
     "tr": "yan yatmış, eğilmiş, çarpık",
     "en": "crooked, rickety, ramshackle, sagging, lopsided",
     "ru": "покосившийся",
-    "ar": "مائل، متداعٍ، غير متوازن"
+    "ar": "مائل، متداعٍ، غير متوازن",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "ЛъэныкъуэкӀэ ещӀа; зи щхьэр лъэныкъуэкӀэ иша.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-BEGU",
@@ -219439,7 +219518,7 @@
     "dialect": "COMMON",
     "dialectNote": "Ady kaynakli",
     "wordFamilyId": "WF-BEGU",
-    "literalMeaning": "uyuz, koroza (scab)",
+    "literalMeaning": "ЩӀыфэм къыхэкӀ уз, шын, уэтэпс щӀищӀэу, шхэуэ, вэгъу техъукӀыу.",
     "audioFile": "https://upload.wikimedia.org/wikipedia/commons/1/1a/%D0%91139%D0%B1%D1%8D%D0%B3%D1%83.ogg",
     "audioStatus": "AVAILABLE",
     "audioSource": "kbd.wiktionary.org",
@@ -219470,7 +219549,14 @@
     "tr": "uyuz, uyuz hastalığı, kabuklu deri illeti",
     "en": "mange, scabies, scab",
     "ru": "короста, чесотка",
-    "ar": "الجَرَب، الحِكّة (مرض)"
+    "ar": "الجَرَب، الحِكّة (مرض)",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "ЩӀыфэм къыхэкӀ уз, шын, уэтэпс щӀищӀэу, шхэуэ, вэгъу техъукӀыу.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-KEEGHEUSHYN",
@@ -219797,7 +219883,7 @@
   {
     "id": "L-SHCHYKUEEY",
     "form": "щыкъуей",
-    "literalMeaning": "крошки, крупинки чего-л",
+    "literalMeaning": "ЦӀыкӀу-цӀыкӀуу къута, зэпэщхьэхуэ хъуа.",
     "partOfSpeech": "noun",
     "corpusFrequency": 15,
     "dialectVariants": {
@@ -219852,7 +219938,14 @@
     "tr": "ekmek kırıntısı, ufak taneler",
     "en": "crumbs, tiny grains",
     "ru": "крошки, крупинки",
-    "ar": "فتات، كِسَر صغيرة، حبيبات"
+    "ar": "فتات، كِسَر صغيرة، حبيبات",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "ЦӀыкӀу-цӀыкӀуу къута, зэпэщхьэхуэ хъуа.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-BEGHUEN",
@@ -220040,7 +220133,7 @@
   {
     "id": "L-IMPERATOR",
     "form": "император",
-    "literalMeaning": "император Монарх п",
+    "literalMeaning": "Пащтыхь, империем и Ӏэтащхьэ.",
     "partOfSpeech": "noun",
     "corpusFrequency": 15,
     "dialectVariants": {
@@ -220095,7 +220188,14 @@
       "ПАЩТЫХЬ"
     ],
     "integrationPeriod": "post_diaspora_regional",
-    "donorLanguage": "ru"
+    "donorLanguage": "ru",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Пащтыхь, империем и Ӏэтащхьэ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-ZEPSELHEN",
@@ -220416,12 +220516,20 @@
     "en": "frog, toad",
     "ru": "лягушка",
     "ar": "ضفدع",
-    "ady": "хьантӏракъо"
+    "ady": "хьантӏракъо",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Псыми щӀылъэми щыпсэу псэущхьэ цӀыкӀу лъэпкъ.",
+        "source": "Apaşev 2008"
+      }
+    ],
+    "literalMeaning": "Псыми щӀылъэми щыпсэу псэущхьэ цӀыкӀу лъэпкъ."
   },
   {
     "id": "L-XUEGHEHYN",
     "form": "хуегъэхьын",
-    "literalMeaning": "послать, отослать что-л",
+    "literalMeaning": "Зыгуэрым деж егъэхьын.",
     "corpusFrequency": 15,
     "dialectVariants": {
       "adyghe": "фегъэхьын",
@@ -220479,7 +220587,14 @@
     "en": "send or dispatch sth to sb",
     "ru": "послать, отослать что-л",
     "ar": "أرسل، بعث إلى",
-    "ady": "фегъэхьын"
+    "ady": "фегъэхьын",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Зыгуэрым деж егъэхьын.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-GHESYNYPKHE",
@@ -220543,12 +220658,20 @@
     "tr": "yakıt",
     "en": "fuel",
     "ru": "топливо, горючее",
-    "ar": "وقود"
+    "ar": "وقود",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "МафӀэ ящӀу е машинэ ирагъэлажьэу къагъэсэбэпхэр: пхъэ, фӀамыщӀ, газ, фэтыджэн, бензин, нэгъуэщӀхэри.",
+        "source": "Apaşev 2008"
+      }
+    ],
+    "literalMeaning": "МафӀэ ящӀу е машинэ ирагъэлажьэу къагъэсэбэпхэр: пхъэ, фӀамыщӀ, газ, фэтыджэн, бензин, нэгъуэщӀхэри."
   },
   {
     "id": "L-ZYKHUEZHYN",
     "form": "зыхъуэжын",
-    "literalMeaning": "DEĞİŞMEK",
+    "literalMeaning": "ЗызэгъэхъуэкӀын, зызэдзэкӀын, зэрыщымыта хъун.",
     "corpusFrequency": 15,
     "dialectVariants": {
       "adyghe": "зыхъожьын",
@@ -220606,12 +220729,19 @@
     "en": "become different, change, be altered",
     "ru": "стать иным, перемениться, измениться",
     "ar": "يختلف",
-    "ady": "зыхъожьын"
+    "ady": "зыхъожьын",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "ЗызэгъэхъуэкӀын, зызэдзэкӀын, зэрыщымыта хъун.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-GUKEINEZH",
     "form": "гукъинэж",
-    "literalMeaning": "нечто, остающееся в памяти, незабываемое / Гуимыхуж, пщымыгъупщэж",
+    "literalMeaning": "Гуимыхуж, пщымыгъупщэж.",
     "partOfSpeech": "noun",
     "corpusFrequency": 15,
     "dialectVariants": {
@@ -220674,12 +220804,19 @@
     "tr": "unutulmaz, akılda kalan, etkileyici",
     "en": "unforgettable, memorable, indelible",
     "ru": "нечто, остающееся в памяти, незабываемое / Гуимыхуж, пщымыгъупщэж",
-    "ar": "مُبهر"
+    "ar": "مُبهر",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Гуимыхуж, пщымыгъупщэж.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-KEYZEGHEPESHCHYNYGHE",
     "form": "къызэгъэпэщыныгъэ",
-    "literalMeaning": "организация чего-л",
+    "literalMeaning": "Къызэгъэпэщын псалъэм къытекӀа щыӀэцӀэщ.",
     "partOfSpeech": "noun",
     "corpusFrequency": 15,
     "dialectVariants": {
@@ -220735,7 +220872,14 @@
     "tr": "Örgütlenme",
     "en": "the organisation or organising of sth",
     "ru": "организация чего-л",
-    "ar": "تنظيم، ترتيب، إعداد"
+    "ar": "تنظيم، ترتيب، إعداد",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Къызэгъэпэщын псалъэм къытекӀа щыӀэцӀэщ.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-PKHEPS",
@@ -221059,7 +221203,7 @@
   {
     "id": "L-DZHELEN",
     "form": "джэлэн",
-    "literalMeaning": "DÜŞMEK 3",
+    "literalMeaning": "УкӀуриин, къытехуэн.",
     "corpusFrequency": 15,
     "dialectVariants": {
       "adyghe": "джэен",
@@ -221121,12 +221265,19 @@
     "en": "fall, tumble down",
     "ru": "упасть",
     "ar": "تزل قدمه، ينزلق، يتزحلق",
-    "ady": "джэен"
+    "ady": "джэен",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "УкӀуриин, къытехуэн.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-BAME",
     "form": "бамэ",
-    "literalMeaning": "KOKU",
+    "literalMeaning": "Мэ Ӏей.",
     "partOfSpeech": "noun",
     "corpusFrequency": 15,
     "dialectVariants": {
@@ -221188,7 +221339,14 @@
     "tr": "kötü koku, pis koku",
     "en": "stink, stench, bad odor",
     "ru": "вонь, смрад",
-    "ar": "نتن، رائحة كريهة"
+    "ar": "نتن، رائحة كريهة",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Мэ Ӏей.",
+        "source": "Apaşev 2008"
+      }
+    ]
   },
   {
     "id": "L-TUFLHE",
@@ -221250,7 +221408,15 @@
     "tr": "iskarpin, kundura, ayakkabı",
     "en": "shoe, shoes, dress shoes",
     "ru": "туфля, туфли",
-    "ar": "حذاء، أحذية"
+    "ar": "حذاء، أحذية",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Лъапщэ зыфӀэмыт вакъэ лӀэужьыгъуэ.",
+        "source": "Apaşev 2008"
+      }
+    ],
+    "literalMeaning": "Лъапщэ зыфӀэмыт вакъэ лӀэужьыгъуэ."
   },
   {
     "id": "L-TXYNYGHE",
@@ -222370,12 +222536,20 @@
     "tr": "onların",
     "en": "their, theirs; belonging to them",
     "ru": "их, принадлежащий им",
-    "ar": "لهم، ملكهم، خاصتهم"
+    "ar": "لهم، ملكهم، خاصتهم",
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Ещанэ щхьэм и куэд бжыгъэм яиныгъэ къегъэлъагъуэ.",
+        "source": "Apaşev 2008"
+      }
+    ],
+    "literalMeaning": "Ещанэ щхьэм и куэд бжыгъэм яиныгъэ къегъэлъагъуэ."
   },
   {
     "id": "L-MINE",
     "form": "минэ",
-    "literalMeaning": "мина / Лагъым",
+    "literalMeaning": "Лагъым.",
     "partOfSpeech": "noun",
     "corpusFrequency": 15,
     "dialectVariants": {
@@ -222437,6 +222611,13 @@
     "ar": "لغم، منجم",
     "synonyms": [
       "ЛАГЪЫМ"
+    ],
+    "explanations": [
+      {
+        "n": 1,
+        "kbd": "Лагъым.",
+        "source": "Apaşev 2008"
+      }
     ]
   },
   {
