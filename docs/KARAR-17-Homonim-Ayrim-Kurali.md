@@ -710,6 +710,35 @@ içinde commit'lendi. Gizli Kiril `а` (U+0430) düzeltmesi de aynı
 pencerede yapıldı (тебэ tr: 'tavа'→'tava').
 **Denetim ilerlemesi:** ~760/2.875 orijinal (tur 1–14; 222 düzeltme).
 
+**KARAR-16 Concept Batch 36 (2026-12-09, UYGULANDI — denetim turu 15,
+dilim 1230–1284, Amaltus KR-40k teyitli):** **27 düzeltme** + **16 yeni
+kavram** (HOARSENESS, CORN_CRIB, ICEBREAKER, SOWING_SEASON,
+PSYCHIATRIC_HOSPITAL, RESORT, REEXAMINE, ROACH, VETCH, BIRTHMARK,
+BATTALION, LATHE, SILK_KERCHIEF, DILAPIDATION, SATIN, DRIZZLE) + **2
+registry değer düzeltmesi** (SURRENDER 'ımtıyazat'→'teslim olmak,
+teslimiyet'; MOCK 'yapma'→'alay etmek, takılmak') + **7 çeviri
+düzeltmesi** (фиин 'islik çalmak'→'ıslık çalmak'; еплъыжын
+'rethink'→'yeniden incelemek'; шылэхъар 'ipekböceği'→'ipek şal' — Amaltus:
+шелковый платок, ipekböceği değil!; алътес '1. satin; 2. satin.'→'saten
+(atlas kumaşı)'; къепсэпсэуэн 'serpelemek'→'çisenti biçiminde yağmak';
+алабгъуэ 'Çamışak'→'kızkayası balığı' — Amaltus: плотва; зэмызэгъыныгъэ
+'ihtilâfli'→'anlaşmazlık, ihtilaf, çelişki'). `validate:data` PASS. Öne
+çıkanlar: ду `FOR→CORN_CRIB` (сапед — mısır ambarı), мылкъутэ
+`FOR→ICEBREAKER` (ледокол), фиин `DECAY→WHISTLE` (свистеть — ıslık!),
+анэл `GRANDMOTHER→BIRTHMARK` (родинка — ben!), батальон
+`BODY_PART→BATTALION` (tabur), лъэрыгу `AGRICULTURE→LATHE` (токарный
+станок — torna), курорт `LIFE_PARTNER→RESORT`, зытын
+`SUITOR→SURRENDER` (сдаться), хъырхъ `CONE→HOARSENESS` (хрипота), зэхэнэн
+`CONE→CATCH_FIRE` (зажечься), къащ `GARDEN→VETCH` (вика — fiğ), цыджанэ
+`LAKE_POND→SWEATER` (свитер), махагъэ `HOLIDAY→DILAPIDATION` (ветхость),
+къепсэпсэуэн `LIFE_PARTNER→DRIZZLE` (моросить — çisenti!). **Yarış
+notu:** ilk yazım denemesi paralel explanations oturumuyla aynı anda
+dosyaya yazarken Errno 22 ile başarısız oldu (dosya zarar görmedi,
+doğrulandı); paralel yazım durulunca ikinci deneme başarılı. Veri
+commit'i paralel paketle birleştirilecek (85 işlenmemiş kayıt working
+tree'de).
+**Denetim ilerlemesi:** ~815/2.875 orijinal (tur 1–15; 249 düzeltme).
+
 **Batch 36 düzeltmesi — тэрэз homonim ayrımı (2026-12-06, kullanıcı kaynak
 teyitli — native speaker; дыгэ-урыс + Адыгэбзэ псалъалъэ):** тэрэз **I** =
 см. тэмэм (doğru/tam) → L-TEREZ concept `CORRECT` **doğru çıktı**, Batch 36'da
