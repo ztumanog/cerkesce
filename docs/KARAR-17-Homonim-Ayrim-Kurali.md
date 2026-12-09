@@ -770,6 +770,34 @@ Ertelenen: чынт TRIBE (Nart halkı — genel kabul), зытехын TAKE,
 paketini bekliyor (860 kayıt working tree'de).
 **Denetim ilerlemesi:** ~870/2.875 orijinal (tur 1–16; 275 düzeltme).
 
+**KARAR-16 Concept Batch 38 (2026-12-09, UYGULANDI — denetim turu 17,
+dilim 1340–1394, Amaltus KR-40k teyitli):** **16 düzeltme** + **12 yeni
+kavram** (IN_NINES, IN_UNISON, BY_YOURSELVES, SUPERFICIALLY,
+LITERARY_IMAGE, BLUING, DOG_BREEDER, OH_SURPRISE, INCOMPARABLE, CHALK,
+BURST_IN, BACK_OF_HOUSE) + **6 çeviri düzeltmesi** (фэр-фэру 'renk
+renk'→'siz kendiniz' — Amaltus: вы сами, renk değil!; ялей 'mucize'→
+'benzersiz, eşsiz'; образ 'hayat, yasam'→'imge; tasvir edilen karakter';
+музей 'müzecı'→'müze'; ежьужь 'yabani ot'→'deve dikeni'; котлет
+'köfteci'→'köfte, pirzola'). `validate:data` PASS. Öne çıkanlar: мел
+`FAMILY→CHALK` (мел — tebeşir, aile değil!), ялей `ALL→INCOMPARABLE`
+(бесподобный), шыгъуэгу `SUGAR→BACK_OF_HOUSE` (тыльная сторона дома —
+arka avlu, şeker değil!), фэр-фэру `YOU→BY_YOURSELVES`, ана-а
+`WELL→OH_SURPRISE` (kadın konuşması ünlemi), дэзэрыгуэн
+`ACTION→BURST_IN` (гурьбой ворваться), купрауз `BLUE→BLUING` (синька —
+çivit), образ `FOR→LITERARY_IMAGE`, ежьужь `SELF→THISTLE`
+(чертополох), ажьмыжь `BLIND→UNDERDEVELOPED`, мэхъашэ
+`QUICK→HOT_TEMPERED`, бгъурыбгъу `SURFACE→IN_NINES` (по девять), фирмэ
+`GROUP→COMPANY`, щхьэтелъэфу `OVER_DRAG→SUPERFICIALLY`, хьэзешэ
+`DOGCATCHER→DOG_BREEDER` (собаковод). **Convergence:** дзыбэ
+(THROW→FLAWED_PERSON), зэхуэдэн (SOME→BE_ALIKE), едыгъуэн
+(YESTERDAY→STEAL), лэрыпс (PARALYZED→CHAIN) + котлет tr düzeltmesi
+paralel oturumun `362041bf` (P0: 14 kavram) paketinde önceden
+yapılmış — bu turda atlandı. Ertelenen: хъыданижь RAGS (Amaltus'ta
+bulunamadı), мэжджыт BUILDING_RELIGIOUS (cami — genel kabul),
+вагъуэбэ STAR (Delfin Takımyıldızı). **Veri commit'i:** Batch 37 HEAD'de
+doğrulandı; Batch 38 paralel paketi bekliyor.
+**Denetim ilerlemesi:** ~925/2.875 orijinal (tur 1–17; 295 düzeltme).
+
 **Batch 36 düzeltmesi — тэрэз homonim ayrımı (2026-12-06, kullanıcı kaynak
 teyitli — native speaker; дыгэ-урыс + Адыгэбзэ псалъалъэ):** тэрэз **I** =
 см. тэмэм (doğru/tam) → L-TEREZ concept `CORRECT` **doğru çıktı**, Batch 36'da
