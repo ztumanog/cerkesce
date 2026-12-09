@@ -798,6 +798,34 @@ bulunamadı), мэжджыт BUILDING_RELIGIOUS (cami — genel kabul),
 doğrulandı; Batch 38 paralel paketi bekliyor.
 **Denetim ilerlemesi:** ~925/2.875 orijinal (tur 1–17; 295 düzeltme).
 
+**KARAR-16 Concept Batch 39 (2026-12-10, UYGULANDI — denetim turu 18,
+dilim 1395–1449, Amaltus KR-40k teyitli):** **21 düzeltme** + **14 yeni
+kavram** (SKY_GOD, CAUL, WHIRLPOOL, KEEP_SILENT, REED_MAT, TREELESS,
+BIRD_CROP, HERD_TOGETHER, SMOKER, GRAVY_BOAT, BRIGADE, INVITE,
+SCORCHING_HEAT, STINGY) + **1 registry değer düzeltmesi** (SWEDISH
+'Swedish'→'İsveçli') + **5 çeviri düzeltmesi** (incl. хъыданижь
+'besmelesiz'→'yırtık pırtı, eskimiş bez' — kullanıcı kaynak teyidi:
+хъыдан = пелёнка/eski bez; нэгэгъу 'karin'→'kuş kursağı'; тутынафэ
+'tıryakı'→'tiryaki'; хуепсэлъэн 'hitaben konuşmak'→'birinin hatırı için
+konuşmak'; уащхъуэ tr tanım netleştirmesi). `validate:data` PASS. Öne
+çıkanlar: пшынын `DEER→REPAY` (borç ödemek — geyik değil!), хуабэвэх
+`PYATIGORSK→SCORCHING_HEAT` (жарища — şehir değil, bunaltıcı sıcak!),
+архъуанэ `GRANDMOTHER→WHIRLPOOL` (водоворот — girdap!), уащхъуэ
+`BLUE→SKY_GOD` (бог неба Уашхо — gök tanrısı), нэщыпхъуэ `FAMILY→CAUL`
+(doğum zarı), къэзэр `SPARE→STINGY` (скупой — hasis), шыпсылъэ
+`WOOD→GRAVY_BOAT` (соусник — sos kabı), тутынафэ `SKIN→SMOKER`
+(курильщик — tiryaki!), нэгэгъу `PERSON→BIRD_CROP` (kuş kursağı),
+псырылъэ `AGRICULTURE→HEMP`, хуепсэлъэн `SUITOR→INTERCEDE`, егъэблэгъэн
+`GUEST→INVITE`, бригадэ `ARMY→BRIGADE`, швед `PERSON→SWEDISH`.
+Ertelenen: зэтедэн SEW (kat kat dikmek — Amaltus teyitli, doğru), бу
+MOO, теужын STOP, гувэн LATE vb. **Yazım protokolü değişikliği
+(2026-12-10, kullanıcı talimatı):** `public/data/linguistic/*`
+dosyalarında indent YASAK — yalnızca compact yazım; 20 sn hash
+stabilite kontrolü + `.bak_YYYYMMDD-HHMMSS` yedeği + `.tmp` →
+`os.replace` atomik taşıma + validate PASS zorunlu. Bu batch'ten
+itibaren tüm betikler bu protokolle yazar.
+**Denetim ilerlemesi:** ~980/2.875 orijinal (tur 1–18; 321 düzeltme).
+
 **Batch 36 düzeltmesi — тэрэз homonim ayrımı (2026-12-06, kullanıcı kaynak
 teyitli — native speaker; дыгэ-урыс + Адыгэбзэ псалъалъэ):** тэрэз **I** =
 см. тэмэм (doğru/tam) → L-TEREZ concept `CORRECT` **doğru çıktı**, Batch 36'da
