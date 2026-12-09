@@ -1,8 +1,8 @@
 # Mimar Durum Raporu — 3 Günlük İlerleme Özeti (2026-12-06 → 2026-12-08)
 
-**Tarih:** 2026-12-09 13:16  
-**Kapsam:** `2026-12-06` – `2026-12-09` (toplam **544+ commit**)  
-**Durum:** Veri hijyeni, çeviri/alfabe/duplikasyon kuyrukları, ADY/Palochka/P3 mutabakatı (`Paket 7–11`), `concept` uydu senkronizasyonu (`concept != conceptId: 80 → 0`), KBD `explanations` kapanışı, `396` eşkökenli `ADY → KBD/COMMON` birleştirme, `0.Ady-Ady_AIG.json` Batı Adığece açıklamaları (`+431` → `27.294`), kalan `186` `dialectVariants` (`51` izole `ADY` + `16` boş `COMMON` → **`0`**) + `DRIP` & `/kavramlar` sentetik dönüşüm düzeltmesi tamamlandı; tüm doğrulamalar ve testler tam geçiş (**`1212/1212 PASS`**) durumundadır.
+**Tarih:** 2026-12-09 14:46  
+**Kapsam:** `2026-12-06` – `2026-12-09` (toplam **545+ commit**)  
+**Durum:** Veri hijyeni, çeviri/alfabe/duplikasyon kuyrukları, ADY/Palochka/P3 mutabakatı (`Paket 7–11`), `concept` uydu senkronizasyonu (`concept != conceptId: 80 → 0`), KBD `explanations` kapanışı, `396` eşkökenli `ADY → KBD/COMMON` birleştirme, `0.Ady-Ady_AIG.json` Batı Adığece açıklamaları (`+431` → `27.294`), kalan `186` `dialectVariants` + `DRIP` & `/kavramlar` + `corpus.djarez.club` + saf `ADY` sözlük eşleşmeleri (`+145`: `KBD: 31.889 · COMMON: 7.438 · ADY: 1.919`) tamamlandı; tüm doğrulamalar ve testler tam geçiş (**`1212/1212 PASS`**) durumundadır.
 
 ---
 
@@ -10,7 +10,7 @@
 
 | Ölçüt | `CURRENT_TEST_BASELINE` (`2026-12-06`) | Güncel (`2026-12-08`) | Not |
 |---|---:|---:|---|
-| `lexemes.json` | `41.824` | **`41.246`** | `396` eşkökenli `ADY → KBD/COMMON` birleştirildi; `51` izole `ADY` & `16` boş `COMMON` kapatıldı (`KBD: 31.900 · COMMON: 7.427 · ADY: 1.919`) |
+| `lexemes.json` | `41.824` | **`41.246`** | `396` eşkökenli `ADY → KBD/COMMON` birleştirildi; `51` izole `ADY` + `16` boş `COMMON` kapatıldı; Djarez & saf `ADY` sözlükleriyle `+145` köprü eklendi (`KBD: 31.889 · COMMON: 7.438 · ADY: 1.919`) |
 | `roots.json` | `4.689` | **`4.669`** | `Boş rootId: 0` · `Boş rootId native: 0` · `Üyesiz root: 0` (`27` tekilleşen ADY kökü temizlendi) |
 | `word_families` / `families` | `8.091` | **`7.941`** | `Boş wordFamilyId: 0` (`%100,00`) · `Üyesiz WF: 0` (`40` üyesiz WF budandı) · `0` sapma |
 | `explanations` dolu | `905` | **`27.294`** | Apashev (`+12.296`, çoklu `+33`) + `36.LSD` (`+1`) + `wiktionary_full.json` (`+9.352`) + `AIG (2006)` (`+431`) |
