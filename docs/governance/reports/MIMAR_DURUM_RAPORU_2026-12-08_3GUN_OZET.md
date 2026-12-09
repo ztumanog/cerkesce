@@ -1,8 +1,8 @@
 # Mimar Durum Raporu — 3 Günlük İlerleme Özeti (2026-12-06 → 2026-12-08)
 
-**Tarih:** 2026-12-10 00:31  
-**Kapsam:** `2026-12-06` – `2026-12-10` (toplam **554+ commit**)  
-**Durum:** Veri hijyeni, çeviri/alfabe/duplikasyon kuyrukları, ADY/Palochka/P3 mutabakatı (`Paket 7–11`), `concept` uydu senkronizasyonu (`concept != conceptId: 80 → 0`), KBD `explanations` kapanışı, `396` eşkökenli `ADY → KBD/COMMON` birleştirme, `0.Ady-Ady_AIG.json` (`+437` ADY, `+13` COMMON), `186` `dialectVariants` + `DRIP` & `/kavramlar` + `corpus.djarez.club` (`KBD: 31.785 · COMMON: 7.542 · ADY: 1.919`), `Şerdces Aliy` (`+972`), `AP/Bakov/Wikt/Djarez` turları, `COMMON/ADY + KBD Core` (`+187`), `KBD Core2` (`+299`) + `30.ThreeVolumes` `ADY` (`+376`) & `COMMON` (`+107`), `KBD Core3 + WIKT` Djarez (`+351`), `KBD Fiil Kökü` (`+442`) & `COMMON + KBD` Açıklamalar (`+167`), `Djarez Wave 1+2` (`+328`) & `Bakov` (`+3`) ve **`Alim Kesokov` (`+384` `explanations` / `407` anlam + `+148` `examples` / `220` cümle)** tamamlandı; toplam **`29.230` `explanations` (`%70,87`)** ve **`33.329` `examples` (`%80,81`)** düzeyine ulaşıldı, tüm doğrulamalar ve testler tam geçiş (**`1212/1212 PASS`**, `validate:data 22/22`, `tsc 0`) durumundadır.
+**Tarih:** 2026-12-10 01:18  
+**Kapsam:** `2026-12-06` – `2026-12-10` (toplam **555+ commit**)  
+**Durum:** Veri hijyeni, çeviri/alfabe/duplikasyon kuyrukları, ADY/Palochka/P3 mutabakatı (`Paket 7–11`), `concept` uydu senkronizasyonu (`concept != conceptId: 80 → 0`), KBD `explanations` kapanışı, `396` eşkökenli `ADY → KBD/COMMON` birleştirme, `0.Ady-Ady_AIG.json` (`+437` ADY, `+13` COMMON), `186` `dialectVariants` + `DRIP` & `/kavramlar` + `corpus.djarez.club` (`KBD: 31.785 · COMMON: 7.542 · ADY: 1.919`), `Şerdces Aliy` (`+972`), `AP/Bakov/Wikt/Djarez` turları, `COMMON/ADY + KBD Core` (`+187`), `KBD Core2` (`+299`) + `30.ThreeVolumes` `ADY` (`+376`) & `COMMON` (`+107`), `KBD Core3 + WIKT` Djarez (`+351`), `KBD Fiil Kökü` (`+442`) & `COMMON + KBD` Açıklamalar (`+167`), `Djarez Wave 1+2` (`+328`) & `Bakov` (`+3`), `Alim Kesokov` (`+384` `explanations` / `407` anlam + `+148` `examples` / `220` cümle) ve **Şagirov Cilt 1 (`А–Н`) etimoloji taraması (`297` madde denetimi: `+291` `etymology` özeti, `111` `etymologyType` güncellemesi: `13` `loanword→native`, `81` `native→borrowed`, `10` `loanword→borrowed`, `7` boş doldurma)** tamamlandı; toplam **`29.230` `explanations` (`%70,87`)**, **`33.329` `examples` (`%80,81`)** ve **`697` `etymology`** düzeyine ulaşıldı, tüm doğrulamalar ve testler tam geçiş (**`1212/1212 PASS`**, `validate:data 22/22`, `tsc 0`) durumundadır.
 
 ---
 
@@ -16,6 +16,7 @@
 | `explanations` dolu | `905` | **`29.230`** (`%70,87`) | Apashev (`+12.361`, çoklu `+33`) + `36.LSD` (`+1`) + `wiktionary_full.json` (`+9.367`) + `AIG (2006)` (`+450`) + `Şerdces Aliy` (`+972`) + `Adıgey Enstitüsü (2011)` (`+483`) + `Alim Kesokov` (`+384`) |
 | `examples` dolu | — | **`33.329`** (`%80,81`) | AP sözlüğü (`+141`) + Djarez korpus (`ADY +55`, `COMMON +330`, `KBD +1.655`) + `AIG`/`Bakov`/`Wikt`/`30.TV`/`33.1960`/`Alim Kesokov` (`+216`) |
 | `synonyms` dolu | — | **`3.255`** | `Synonyms Batch 72..178` tamamlandı (**EOF=True**) |
+| `etymology` dolu | — | **`697`** | Önceki kök formülleri (`406`) + Şagirov Cilt 1 (`А–Н`) denetimli Türkçe özet (`+291`) · `borrowed: 304` (`+94` `donorLanguage`, `+95` `pre_diaspora`) |
 | `TR exact>=2` / `ci>=2` | — | **`0` / `0`** | Tüm `41.246` kayıtta tam & büyük/küçük duyarsız `tr` tekilliği |
 
 ---
