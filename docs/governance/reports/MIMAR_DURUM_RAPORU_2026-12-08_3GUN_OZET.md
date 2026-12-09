@@ -1,8 +1,8 @@
 # Mimar Durum Raporu — 3 Günlük İlerleme Özeti (2026-12-06 → 2026-12-08)
 
-**Tarih:** 2026-12-09 15:02  
-**Kapsam:** `2026-12-06` – `2026-12-09` (toplam **546+ commit**)  
-**Durum:** Veri hijyeni, çeviri/alfabe/duplikasyon kuyrukları, ADY/Palochka/P3 mutabakatı (`Paket 7–11`), `concept` uydu senkronizasyonu (`concept != conceptId: 80 → 0`), KBD `explanations` kapanışı, `396` eşkökenli `ADY → KBD/COMMON` birleştirme, `0.Ady-Ady_AIG.json` Batı Adığece açıklamaları (`+431` → `27.294`), kalan `186` `dialectVariants` + `DRIP` & `/kavramlar` + `corpus.djarez.club` + saf `ADY` sözlük eşleşmeleri (`104` eşyazımlı kayıt doğrudan `COMMON`: `KBD: 31.785 · COMMON: 7.542 · ADY: 1.919`) tamamlandı; tüm doğrulamalar ve testler tam geçiş (**`1212/1212 PASS`**) durumundadır.
+**Tarih:** 2026-12-09 15:40  
+**Kapsam:** `2026-12-06` – `2026-12-09` (toplam **547+ commit**)  
+**Durum:** Veri hijyeni, çeviri/alfabe/duplikasyon kuyrukları, ADY/Palochka/P3 mutabakatı (`Paket 7–11`), `concept` uydu senkronizasyonu (`concept != conceptId: 80 → 0`), KBD `explanations` kapanışı, `396` eşkökenli `ADY → KBD/COMMON` birleştirme, `0.Ady-Ady_AIG.json` Batı Adığece açıklamaları (`+431` + `+6`), kalan `186` `dialectVariants` + `DRIP` & `/kavramlar` + `corpus.djarez.club` + saf `ADY` sözlük eşleşmeleri (`104` eşyazımlı kayıt doğrudan `COMMON`: `KBD: 31.785 · COMMON: 7.542 · ADY: 1.919`) ile `ADY` örnek/açıklama eklemeleri (`Djarez +49` & `AIG +29` örnek, `ADY` örnek eksiği `199 → 121`) tamamlandı; tüm doğrulamalar ve testler tam geçiş (**`1212/1212 PASS`**, `validate:data 22/22`, `tsc 0`) durumundadır.
 
 ---
 
@@ -13,8 +13,8 @@
 | `lexemes.json` | `41.824` | **`41.246`** | `396` eşkökenli `ADY → KBD/COMMON` birleştirildi; `51` izole `ADY` + `16` boş `COMMON` kapatıldı; Djarez & saf `ADY` sözlükleriyle `104` eşyazımlı `COMMON` + `41` ayrışan `KBD↔ADY` köprüsü kuruldu (`KBD: 31.785 · COMMON: 7.542 · ADY: 1.919`) |
 | `roots.json` | `4.689` | **`4.669`** | `Boş rootId: 0` · `Boş rootId native: 0` · `Üyesiz root: 0` (`27` tekilleşen ADY kökü temizlendi) |
 | `word_families` / `families` | `8.091` | **`7.941`** | `Boş wordFamilyId: 0` (`%100,00`) · `Üyesiz WF: 0` (`40` üyesiz WF budandı) · `0` sapma |
-| `explanations` dolu | `905` | **`27.294`** | Apashev (`+12.296`, çoklu `+33`) + `36.LSD` (`+1`) + `wiktionary_full.json` (`+9.352`) + `AIG (2006)` (`+431`) |
-| `examples` dolu | — | **`30.932`** (`%74,99`) | AP sözlüğü + korpus örnekleri |
+| `explanations` dolu | `905` | **`27.300`** | Apashev (`+12.296`, çoklu `+33`) + `36.LSD` (`+1`) + `wiktionary_full.json` (`+9.352`) + `AIG (2006)` (`+437`) |
+| `examples` dolu | — | **`31.010`** (`%75,18`) | AP sözlüğü + Djarez ADY korpus (`+49`) + `AIG` (`+29`) örnekleri |
 | `synonyms` dolu | — | **`3.255`** | `Synonyms Batch 72..178` tamamlandı (**EOF=True**) |
 | `TR exact>=2` / `ci>=2` | — | **`0` / `0`** | Tüm `41.246` kayıtta tam & büyük/küçük duyarsız `tr` tekilliği |
 
