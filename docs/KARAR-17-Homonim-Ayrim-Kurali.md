@@ -676,6 +676,40 @@ paketinin (396 silinen + 834 değişen kayıt) çalışma ağacında beklediği
 anda yapıldı; 15 düzeltme + registry değişikliği diskte, data commit'i
 paralel oturum durulunca atılacak (V-serisi yarış protokolü).
 
+**KARAR-16 Concept Batch 35 (2026-12-09, UYGULANDI — denetim turu 14,
+dilim 1175–1229, Amaltus KR-40k teyitli):** **19 düzeltme** + **9 yeni
+kavram** (STIRRUP, GALL, FRYING_PAN, THEME, DAMPER, ALBANIAN,
+GENTLENESS, ILL_MANNEREDNESS, ABA) + **3 çeviri düzeltmesi** (тебэ
+'Fırın tepsisi'→'tava'; къызыхуэтыншэу 'İhtiyaç içinde'→ters çeviri —
+Amaltus: обеспеченно; епэсын 'hakketmek'→'birini bir şeye layık görmek'
++ eksik RU tamamlaması). `validate:data` PASS. Öne çıkanlar: елъыхын
+`SEA→JUMP` (спрыгивать — atlamak!), лъэрыгъ `CRAFT→STIRRUP` (стремя —
+üzengi), зэз `BODY_PART→GALL` (желчь — öd/safra), тебэ `TONGUE→FRYING_PAN`
+(сковородка — tava), темэ `KALMYK→THEME` (тема — konu!), тегъэлъадэ
+`GRANDFATHER→DAMPER` (печная задвижка — soba sürgüsü), къыщыхутэн
+`COMPASSION→FIND_ONESELF` (оказаться), фыгъуэ `DECAY→ENVY` (зависть),
+гурымыкъ `PERSONALITY→STUBBORN` (упрямый), албан `MAN→ALBANIAN`
+(албанец), хьэрэмыгъэншагъэ `MORALITY→GENTLENESS` (бесхитростность),
+щэныншагъэ `BAD→ILL_MANNEREDNESS` (невоспитанность), абэ `CLOTHES→ABA`
+(риза — din cübbesi), шынагъэншэу `FEAR→BRAVELY` (бесстрашно),
+хуэзэшын `FOR→YEARN`, лъэбыцэ `SOLE→SHAGGY_LEGGED`, хъурджауэ
+`SCOLD→REPROACH`, къызыхуэтыншэу `WELL→PROSPEROUS`, епэсын
+`BODY_PART→DESERVE`. Ertelenen: кхъуахъуэ SHEPHERD (дом çobanı — SWINEHERD
+önerisi değerlendirilecek), штукатур PLASTER, зэрыпсэун MEANS, мае
+NUTRITIOUS (eşleşiyor).
+**Liste yeniden kurma notu (2026-12-09):** `storage/_audit_listesi.json`
+silindiği için git geçmişinden yeniden üretildi (küme farkı: `76d318f1`
+04:53 → `c886d8e8` 20:10 açıklama kazanan kayıtlar; 3.899 kayıt —
+orijinal ~2.875 + gün içi paralel seriler). Tur 13'ün bittiği içerik
+sınırı yeni listede ~1174; tur 14 dilimi 1175–1229. Kalan ~2.670 kayıt.
+**Yarış notu:** ilk uygulama 14:30'da paralel pencerede yapıldı;
+paralel oturumun dialectVariants yazımı 4 düzeltmeyi (къыщыхутэн,
+гурымыкъ, щэныншагъэ, абэ) bayat kopyadan geri yazdı — betik
+idempotent yeniden koşarak kurtardı; tüm değişiklikler `e2aebb9c`
+içinde commit'lendi. Gizli Kiril `а` (U+0430) düzeltmesi de aynı
+pencerede yapıldı (тебэ tr: 'tavа'→'tava').
+**Denetim ilerlemesi:** ~760/2.875 orijinal (tur 1–14; 222 düzeltme).
+
 **Batch 36 düzeltmesi — тэрэз homonim ayrımı (2026-12-06, kullanıcı kaynak
 teyitli — native speaker; дыгэ-урыс + Адыгэбзэ псалъалъэ):** тэрэз **I** =
 см. тэмэм (doğru/tam) → L-TEREZ concept `CORRECT` **doğru çıktı**, Batch 36'da
