@@ -1,8 +1,8 @@
 # Mimar Durum Raporu — 3 Günlük İlerleme Özeti (2026-12-06 → 2026-12-08)
 
-**Tarih:** 2026-12-09 23:10  
-**Kapsam:** `2026-12-06` – `2026-12-09` (toplam **552+ commit**)  
-**Durum:** Veri hijyeni, çeviri/alfabe/duplikasyon kuyrukları, ADY/Palochka/P3 mutabakatı (`Paket 7–11`), `concept` uydu senkronizasyonu (`concept != conceptId: 80 → 0`), KBD `explanations` kapanışı, `396` eşkökenli `ADY → KBD/COMMON` birleştirme, `0.Ady-Ady_AIG.json` (`+437` ADY, `+13` COMMON), `186` `dialectVariants` + `DRIP` & `/kavramlar` + `corpus.djarez.club` (`KBD: 31.785 · COMMON: 7.542 · ADY: 1.919`), `Şerdces Aliy` (`+972`), `AP/Bakov/Wikt/Djarez` turları, `COMMON/ADY + KBD Core` (`+187`), `KBD Core2` (`+299`) + `30.ThreeVolumes` `ADY` (`+376`) & `COMMON` (`+107`), `KBD Core3 + WIKT` Djarez (`+351`), **`KBD Fiil Kökü` (`1.612` tarama → `+442` örnek / `637` cümle)** ve **`COMMON + KBD` Sözlük Açıklamaları (`+167` kayıt)** tamamlandı; toplam **`28.846` `explanations` (`%69,94`)** ve **`32.850` `examples` (`%79,64`)** düzeyine ulaşıldı, tüm doğrulamalar ve testler tam geçiş (**`1212/1212 PASS`**, `validate:data 22/22`, `tsc 0`) durumundadır.
+**Tarih:** 2026-12-10 00:10  
+**Kapsam:** `2026-12-06` – `2026-12-10` (toplam **553+ commit**)  
+**Durum:** Veri hijyeni, çeviri/alfabe/duplikasyon kuyrukları, ADY/Palochka/P3 mutabakatı (`Paket 7–11`), `concept` uydu senkronizasyonu (`concept != conceptId: 80 → 0`), KBD `explanations` kapanışı, `396` eşkökenli `ADY → KBD/COMMON` birleştirme, `0.Ady-Ady_AIG.json` (`+437` ADY, `+13` COMMON), `186` `dialectVariants` + `DRIP` & `/kavramlar` + `corpus.djarez.club` (`KBD: 31.785 · COMMON: 7.542 · ADY: 1.919`), `Şerdces Aliy` (`+972`), `AP/Bakov/Wikt/Djarez` turları, `COMMON/ADY + KBD Core` (`+187`), `KBD Core2` (`+299`) + `30.ThreeVolumes` `ADY` (`+376`) & `COMMON` (`+107`), `KBD Core3 + WIKT` Djarez (`+351`), `KBD Fiil Kökü` (`+442`) & `COMMON + KBD` Açıklamalar (`+167`), **`Djarez Wave 1+2` (`+328` kayıt / `449` cümle: `COMMON +59`, `KBD +269`) ve `Bakov` (`+3` kayıt / `4` cümle)** tamamlandı; toplam **`28.846` `explanations` (`%69,94`)** ve **`33.181` `examples` (`%80,45`)** düzeyine ulaşıldı, tüm doğrulamalar ve testler tam geçiş (**`1212/1212 PASS`**, `validate:data 22/22`, `tsc 0`) durumundadır.
 
 ---
 
@@ -14,7 +14,7 @@
 | `roots.json` | `4.689` | **`4.669`** | `Boş rootId: 0` · `Boş rootId native: 0` · `Üyesiz root: 0` (`27` tekilleşen ADY kökü temizlendi) |
 | `word_families` / `families` | `8.091` | **`7.941`** | `Boş wordFamilyId: 0` (`%100,00`) · `Üyesiz WF: 0` (`40` üyesiz WF budandı) · `0` sapma |
 | `explanations` dolu | `905` | **`28.846`** (`%69,94`) | Apashev (`+12.361`, çoklu `+33`) + `36.LSD` (`+1`) + `wiktionary_full.json` (`+9.367`) + `AIG (2006)` (`+450`) + `Şerdces Aliy` (`+972`) + `Adıgey Enstitüsü (2011)` (`+483`) |
-| `examples` dolu | — | **`32.850`** (`%79,64`) | AP sözlüğü (`+141`) + Djarez korpus (`ADY +55`, `COMMON +271`, `KBD +1.386`) + `AIG`/`Bakov`/`Wikt`/`30.TV`/`33.1960` (`+65`) |
+| `examples` dolu | — | **`33.181`** (`%80,45`) | AP sözlüğü (`+141`) + Djarez korpus (`ADY +55`, `COMMON +330`, `KBD +1.655`) + `AIG`/`Bakov`/`Wikt`/`30.TV`/`33.1960` (`+68`) |
 | `synonyms` dolu | — | **`3.255`** | `Synonyms Batch 72..178` tamamlandı (**EOF=True**) |
 | `TR exact>=2` / `ci>=2` | — | **`0` / `0`** | Tüm `41.246` kayıtta tam & büyük/küçük duyarsız `tr` tekilliği |
 
