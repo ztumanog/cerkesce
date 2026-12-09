@@ -1,8 +1,8 @@
 # Mimar Durum Raporu — 3 Günlük İlerleme Özeti (2026-12-06 → 2026-12-08)
 
-**Tarih:** 2026-12-08 22:44  
-**Kapsam:** `2026-12-06` – `2026-12-08` (toplam **542+ commit**: `2026-12-06`: `99` · `2026-12-07`: `89` · `2026-12-08`: `354+`)  
-**Durum:** Veri hijyeni, çeviri/alfabe/duplikasyon kuyrukları, ADY/Palochka/P3 mutabakatı (`Paket 7–11`), `concept` uydu senkronizasyonu (`concept != conceptId: 80 → 0`), KBD `explanations` kapanışı, `396` eşkökenli `ADY → KBD/COMMON` birleştirme (`2.365 → 1.969`), `0.Ady-Ady_AIG.json` Batı Adığece açıklamaları (`+431` → `27.294`), `dialectConverter.ts` ve yönetişim/belge hijyeni tamamlandı; tüm doğrulamalar ve testler tam geçiş (`PASS`) durumundadır.
+**Tarih:** 2026-12-09 13:16  
+**Kapsam:** `2026-12-06` – `2026-12-09` (toplam **544+ commit**)  
+**Durum:** Veri hijyeni, çeviri/alfabe/duplikasyon kuyrukları, ADY/Palochka/P3 mutabakatı (`Paket 7–11`), `concept` uydu senkronizasyonu (`concept != conceptId: 80 → 0`), KBD `explanations` kapanışı, `396` eşkökenli `ADY → KBD/COMMON` birleştirme, `0.Ady-Ady_AIG.json` Batı Adığece açıklamaları (`+431` → `27.294`), kalan `186` `dialectVariants` (`51` izole `ADY` + `16` boş `COMMON` → **`0`**) + `DRIP` & `/kavramlar` sentetik dönüşüm düzeltmesi tamamlandı; tüm doğrulamalar ve testler tam geçiş (**`1212/1212 PASS`**) durumundadır.
 
 ---
 
@@ -10,7 +10,7 @@
 
 | Ölçüt | `CURRENT_TEST_BASELINE` (`2026-12-06`) | Güncel (`2026-12-08`) | Not |
 |---|---:|---:|---|
-| `lexemes.json` | `41.824` | **`41.246`** | `396` eşkökenli `ADY → KBD/COMMON` birleştirildi; `alphabetGuide` & anlam farklılaşmaları korundu (`KBD: 31.843 · COMMON: 7.434 · ADY: 1.969`) |
+| `lexemes.json` | `41.824` | **`41.246`** | `396` eşkökenli `ADY → KBD/COMMON` birleştirildi; `51` izole `ADY` & `16` boş `COMMON` kapatıldı (`KBD: 31.900 · COMMON: 7.427 · ADY: 1.919`) |
 | `roots.json` | `4.689` | **`4.669`** | `Boş rootId: 0` · `Boş rootId native: 0` · `Üyesiz root: 0` (`27` tekilleşen ADY kökü temizlendi) |
 | `word_families` / `families` | `8.091` | **`7.941`** | `Boş wordFamilyId: 0` (`%100,00`) · `Üyesiz WF: 0` (`40` üyesiz WF budandı) · `0` sapma |
 | `explanations` dolu | `905` | **`27.294`** | Apashev (`+12.296`, çoklu `+33`) + `36.LSD` (`+1`) + `wiktionary_full.json` (`+9.352`) + `AIG (2006)` (`+431`) |
@@ -72,9 +72,9 @@
 
 ## 3. Doğrulama ve Test Durumu
 
-- **Son tam veri + kod testleri (`ADY → KBD` eşköken birleştirme, `AIG (2006)` Batı açıklamaları & [SmartSuggestionService.ts](file:///d:/projeler/Cerkesce/src/domain/discovery/services/SmartSuggestionService.ts) güncellemesi sonrasında doğrulandı):**
+- **Son tam veri + kod testleri (`186` `dialectVariants` + `DRIP` & [app/kavramlar/page.tsx](file:///d:/projeler/Cerkesce/app/kavramlar/page.tsx) sonrasında doğrulandı):**
   - `npx tsc --noEmit`: **0 hata**
   - `npm run validate:data`: **`22/22 PASS`** (`0` sapma, `0` kırık/üyesiz ref, `0` ADR-GOV-018 ihlali)
-  - `npm run test:cert`: **`22/22` dosya, `92/92` test PASS** (`DC-001: 38/38`)
+  - `npm run test:cert -- --maxWorkers=1`: **`22/22` dosya, `92/92` test PASS** (`DC-001: 38/38`)
   - `npx vitest run --maxWorkers=1`: **`198/198` dosya, `1120/1120` test PASS** (toplam **`1212/1212 PASS`**)
-  - `npm run report:governance` (`public/admin-reports/*.json`): `Mükerrer ID: 0`, `Kırık/Üyesiz root & WF: 0`, `TR/EN/RU/AR boş: 0`, `TR/EN Kiril/Arapça: 0`, `RU Latin kelime: 0`, `TR İngilizce A/B: 0/0`, `TR == EN: 0`, `concept != conceptId: 0`, `WF asılı concept: 0`, `Apazhev: 518 (ADY: 0)`, `Çoklu-lehçe form: 3 (ADY+COMMON)`, `Form duplikasyon grubu: 40 form / 86 kayıt`.
+  - `npm run report:governance` (`public/admin-reports/*.json`): `Mükerrer ID: 0`, `Kırık/Üyesiz root & WF: 0`, `TR/EN/RU/AR boş: 0`, `TR/EN Kiril/Arapça: 0`, `RU Latin kelime: 0`, `TR İngilizce A/B: 0/0`, `TR == EN: 0`, `concept != conceptId: 0`, `WF asılı concept: 0`, `Apazhev: 518 (ADY: 0)`, `Çoklu-lehçe form: 14 (COMMON+KBD: 11, ADY+COMMON: 3)`, `Form duplikasyon grubu: 40 form / 86 kayıt`.

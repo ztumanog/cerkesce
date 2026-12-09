@@ -7,7 +7,6 @@ import KavramlarExplorer, {
   ConceptMemberLexeme,
 } from '@/components/dictionary/KavramlarExplorer';
 import { normalizePalochka } from '@/domain/utils/normalizePalochka';
-import { convertAdyToKbd, convertKbdToAdy } from '@/lib/dialectConverter';
 
 export const dynamic = 'force-dynamic';
 export const revalidate = 0;
@@ -107,12 +106,10 @@ export default function KavramlarPage() {
     const dbKbd = normalizePalochka(String(item.dialectVariants?.kabardian || '').trim());
 
     const adyForm = dbAdy
-      || (baseDialect === 'ADY' || baseDialect === 'COMMON' ? form : '')
-      || normalizePalochka(convertKbdToAdy(dbKbd || form).trim());
+      || (baseDialect === 'ADY' || baseDialect === 'COMMON' ? form : '');
 
     const kbdForm = dbKbd
-      || (baseDialect === 'KBD' || baseDialect === 'COMMON' ? form : '')
-      || normalizePalochka(convertAdyToKbd(dbAdy || form).trim());
+      || (baseDialect === 'KBD' || baseDialect === 'COMMON' ? form : '');
 
     const resolvedVariants = {
       adyghe: adyForm || undefined,

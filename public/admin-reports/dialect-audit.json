@@ -1,19 +1,97 @@
 {
-  "generatedAt": "2026-12-08T19:45:32.498Z",
+  "generatedAt": "2026-12-09T10:13:37.289Z",
   "dialectDistribution": {
-    "KBD": 31843,
-    "COMMON": 7434,
-    "ADY": 1969
+    "KBD": 31900,
+    "COMMON": 7427,
+    "ADY": 1919
   },
   "invalidDialect": 0,
   "apazhevMarked": 518,
   "apazhevAdy": 0,
   "apazhevSamples": [],
-  "multiDialectForms": 3,
+  "multiDialectForms": 14,
   "crossDialectPairs": {
+    "COMMON+KBD": 11,
     "ADY+COMMON": 3
   },
   "multiDialectSamples": [
+    {
+      "form": "шхэн",
+      "dialects": [
+        "COMMON",
+        "KBD"
+      ]
+    },
+    {
+      "form": "кӀэщӀ",
+      "dialects": [
+        "COMMON",
+        "KBD"
+      ]
+    },
+    {
+      "form": "щхьэпс",
+      "dialects": [
+        "COMMON",
+        "KBD"
+      ]
+    },
+    {
+      "form": "хуей",
+      "dialects": [
+        "COMMON",
+        "KBD"
+      ]
+    },
+    {
+      "form": "шыр",
+      "dialects": [
+        "COMMON",
+        "KBD"
+      ]
+    },
+    {
+      "form": "гуп",
+      "dialects": [
+        "COMMON",
+        "KBD"
+      ]
+    },
+    {
+      "form": "лей",
+      "dialects": [
+        "COMMON",
+        "KBD"
+      ]
+    },
+    {
+      "form": "еуэн",
+      "dialects": [
+        "COMMON",
+        "KBD"
+      ]
+    },
+    {
+      "form": "лъабжьэ",
+      "dialects": [
+        "COMMON",
+        "KBD"
+      ]
+    },
+    {
+      "form": "шу",
+      "dialects": [
+        "COMMON",
+        "KBD"
+      ]
+    },
+    {
+      "form": "дамыгъэ",
+      "dialects": [
+        "COMMON",
+        "KBD"
+      ]
+    },
     {
       "form": "тыгъэ",
       "dialects": [
