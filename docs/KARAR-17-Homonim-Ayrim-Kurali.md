@@ -739,6 +739,37 @@ commit'i paralel paketle birleştirilecek (85 işlenmemiş kayıt working
 tree'de).
 **Denetim ilerlemesi:** ~815/2.875 orijinal (tur 1–15; 249 düzeltme).
 
+**KARAR-16 Concept Batch 37 (2026-12-09, UYGULANDI — denetim turu 16,
+dilim 1285–1339, Amaltus KR-40k teyitli):** **26 düzeltme** + **14 yeni
+kavram** (FURROW, SOFTHEARTED, CORNCRAKE, NEEDLE_EYE, FULL_STOP, BEEF,
+GOOSEHERD, ARMY_COMMANDER, CONQUEST, FALL_UPON, WATER_SPRING,
+BOTTLE_GOURD, LOOK_ALIKE, LIVE_WELL) + **8 çeviri düzeltmesi**
+(цинк 'galvaniz'→'çinko'; мастэнэ 'iğnedeliği'→'iğne kulağı'; тхъэн
+'mutlu, olmak'→'rahat ve bolluk içinde yaşamak'; къэзэуныгъэ 'Savaş
+hali'→'fethetme'; псынащхьэ 'pinarbaşi'→'pınar başı'; ещхьыркъабзэ
+'tıpatıp'→'tıpatıp benzeyen'; ечэнджэщын 'tavsiye etmek'→'danışmak';
+адэжынэ 'Küçük toykuşu'→'kır kilavuzu'). `validate:data` PASS. Öne
+çıkanlar: тхъэн `BLUE→LIVE_WELL` (жить вольготно — mutlu yaşamak,
+mavi değil!), чырэ `WEREWOLF→CARAVAN` (обоз — kervan, kurt adam
+değil!), гъэпщтырын `YEAR→WARM` (разогревать — ısıtmak!), уанэгу
+`GRANDMOTHER→SADDLE_BOW` (eyer kaşı), цинк `ONE→ZINC` (çinko), былымыл
+`FOR→BEEF` (говядина), мастэнэ `CRAFT→NEEDLE_EYE` (игольное ушко),
+къытридзэн `EYEBROW→FALL_UPON` (о лучах — ışınların düşmesi),
+псынащхьэ `PLACE→WATER_SPRING` (родник), фэлъыркъэб `KITCHEN→BOTTLE_GOURD`
+(горлянка), накъырапщэ `MORNING→BUGLER` (горнист), адэжынэ
+`ANIMAL→CORNCRAKE` (коростель), дзэзешэ `DIVISION_COMMANDER→ARMY_COMMANDER`
+(полководец), къазыхъуэ `GOOSE→GOOSEHERD` (гусятница), зэхэгъэжьэн
+`MOUTH→FRY` (жарить вместе), хьэзырын `ACTION→GET_READY`, тхьэмпищ
+`LEAF→CLOVER` (клевер), пхъэгулъ `CHERRY→PLUM` (алыча), точкэ
+`STOP→FULL_STOP`, хьэулеин `ACTION→LOITER`, вагъэбдзумэ
+`STAR→FURROW` (пласт земли), гухэ `AFFECTION→SOFTHEARTED`,
+фыгъуэнэд `PERSON→ENVIOUS`, ещхьыркъабзэ `TONGUE→LOOK_ALIKE` (вылитый).
+Ertelenen: чынт TRIBE (Nart halkı — genel kabul), зытехын TAKE,
+къэгъэчэн IRRITATE (çok anlamlı). **Veri commit'i:** Batch 36
+`a8722f0d` içinde commit'lendi ve doğrulandı; Batch 37 paralel examples
+paketini bekliyor (860 kayıt working tree'de).
+**Denetim ilerlemesi:** ~870/2.875 orijinal (tur 1–16; 275 düzeltme).
+
 **Batch 36 düzeltmesi — тэрэз homonim ayrımı (2026-12-06, kullanıcı kaynak
 teyitli — native speaker; дыгэ-урыс + Адыгэбзэ псалъалъэ):** тэрэз **I** =
 см. тэмэм (doğru/tam) → L-TEREZ concept `CORRECT` **doğru çıktı**, Batch 36'da
