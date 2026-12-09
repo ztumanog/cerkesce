@@ -1,8 +1,8 @@
 # Mimar Durum Raporu — 3 Günlük İlerleme Özeti (2026-12-06 → 2026-12-08)
 
-**Tarih:** 2026-12-09 17:35  
-**Kapsam:** `2026-12-06` – `2026-12-09` (toplam **548+ commit**)  
-**Durum:** Veri hijyeni, çeviri/alfabe/duplikasyon kuyrukları, ADY/Palochka/P3 mutabakatı (`Paket 7–11`), `concept` uydu senkronizasyonu (`concept != conceptId: 80 → 0`), KBD `explanations` kapanışı, `396` eşkökenli `ADY → KBD/COMMON` birleştirme, `0.Ady-Ady_AIG.json` (`+437`), `186` `dialectVariants` + `DRIP` & `/kavramlar` + `corpus.djarez.club` (`104` `COMMON`: `KBD: 31.785 · COMMON: 7.542 · ADY: 1.919`), `ADY` örnekleri (`Djarez +49` & `AIG +29`), `COMMON` örnekleri (`Djarez +234` & `AP/AIG +6`, eksiği `809 → 569`), `Şerdces Aliy` (`+938`) ve son `KBD` turu (`AP +65 açıklama / +141 örnek`, `Bakov +10`, `Wikt +13`, `Djarez KBD +157` = **`+321` örnek**) tamamlandı; tüm doğrulamalar ve testler tam geçiş (**`1212/1212 PASS`**, `validate:data 22/22`, `tsc 0`) durumundadır.
+**Tarih:** 2026-12-09 18:40  
+**Kapsam:** `2026-12-06` – `2026-12-09` (toplam **549+ commit**)  
+**Durum:** Veri hijyeni, çeviri/alfabe/duplikasyon kuyrukları, ADY/Palochka/P3 mutabakatı (`Paket 7–11`), `concept` uydu senkronizasyonu (`concept != conceptId: 80 → 0`), KBD `explanations` kapanışı, `396` eşkökenli `ADY → KBD/COMMON` birleştirme, `0.Ady-Ady_AIG.json` (`+437`), `186` `dialectVariants` + `DRIP` & `/kavramlar` + `corpus.djarez.club` (`KBD: 31.785 · COMMON: 7.542 · ADY: 1.919`), `Şerdces Aliy` (`+938`), `AP/Bakov/Wikt/Djarez` turları ve son `COMMON/ADY + KBD Core` dilimi (`COMMON +41`, `ADY +9`, `KBD +137` = **`+187` örnek**, toplam `31.758`, `%77,00`) tamamlandı; tüm doğrulamalar ve testler tam geçiş (**`1212/1212 PASS`**, `validate:data 22/22`, `tsc 0`) durumundadır.
 
 ---
 
@@ -14,7 +14,7 @@
 | `roots.json` | `4.689` | **`4.669`** | `Boş rootId: 0` · `Boş rootId native: 0` · `Üyesiz root: 0` (`27` tekilleşen ADY kökü temizlendi) |
 | `word_families` / `families` | `8.091` | **`7.941`** | `Boş wordFamilyId: 0` (`%100,00`) · `Üyesiz WF: 0` (`40` üyesiz WF budandı) · `0` sapma |
 | `explanations` dolu | `905` | **`28.303`** (`%68,62`) | Apashev (`+12.361`, çoklu `+33`) + `36.LSD` (`+1`) + `wiktionary_full.json` (`+9.352`) + `AIG (2006)` (`+437`) + `Şerdces Aliy` (`+938`) |
-| `examples` dolu | — | **`31.571`** (`%76,54`) | AP sözlüğü (`+141` KBD dâhil) + Djarez korpus (`ADY +49`, `COMMON +234`, `KBD +157`) + `AIG`/`Bakov`/`Wikt` (`+58`) |
+| `examples` dolu | — | **`31.758`** (`%77,00`) | AP sözlüğü (`+141`) + Djarez korpus (`ADY +55`, `COMMON +271`, `KBD +294`) + `AIG`/`Bakov`/`Wikt`/`30.TV`/`33.1960` (`+65`) |
 | `synonyms` dolu | — | **`3.255`** | `Synonyms Batch 72..178` tamamlandı (**EOF=True**) |
 | `TR exact>=2` / `ci>=2` | — | **`0` / `0`** | Tüm `41.246` kayıtta tam & büyük/küçük duyarsız `tr` tekilliği |
 
