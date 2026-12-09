@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-09T15:40:15.823Z",
+  "generatedAt": "2026-12-09T16:32:27.052Z",
   "emptyConceptIds": 0,
   "legacyConceptIdRecords": 0,
   "legacyConceptIdValues": 0,
   "conceptIdMismatch": 0,
-  "conceptFieldMismatch": 27,
-  "wfDanglingConceptRefs": 1,
-  "wfDanglingConceptValues": 1,
+  "conceptFieldMismatch": 53,
+  "wfDanglingConceptRefs": 2,
+  "wfDanglingConceptValues": 2,
   "emptyConceptSamples": [],
   "legacyRecordSamples": [],
   "wfDanglingSamples": [
@@ -14,6 +14,12 @@
       "wfId": "WF-DJANA",
       "dangling": [
         "LAKE_POND"
+      ]
+    },
+    {
+      "wfId": "WF-CHYR",
+      "dangling": [
+        "WEREWOLF"
       ]
     }
   ]
