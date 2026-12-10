@@ -15993,7 +15993,8 @@
         "L-KBDNEW-41000",
         "L-APAZHEV-P1-049",
         "L-APAZHEV-P3-065",
-        "L-APAZHEV-P3-066"
+        "L-APAZHEV-P3-066",
+        "L-FE-2"
       ],
       "conceptIds": [
         "ABANDON",
@@ -16376,7 +16377,8 @@
       "L-KBDNEW-41000",
       "L-APAZHEV-P1-049",
       "L-APAZHEV-P3-065",
-      "L-APAZHEV-P3-066"
+      "L-APAZHEV-P3-066",
+      "L-FE-2"
     ]
   },
   {
@@ -195865,7 +195867,7 @@
   },
   {
     "id": "R-LOAN-STEEL",
-    "form": "жыр",
+    "form": "",
     "primaryMeaning": "celik (odunc)",
     "ipa": null,
     "semanticDomains": [],
@@ -195885,11 +195887,12 @@
     "productivity": {
       "lemmaCount": 1,
       "corpusFrequency": 0
-    }
+    },
+    "etymologyType": "borrowed"
   },
   {
     "id": "R-LOAN-GOAL",
-    "form": "мурад",
+    "form": "",
     "primaryMeaning": "hedef (Arapca odunc)",
     "ipa": null,
     "semanticDomains": [],
@@ -195909,11 +195912,12 @@
     "productivity": {
       "lemmaCount": 1,
       "corpusFrequency": 0
-    }
+    },
+    "etymologyType": "borrowed"
   },
   {
     "id": "R-LOAN-DELEGATION",
-    "form": "делегацэ",
+    "form": "",
     "primaryMeaning": "delegasyon (odunc)",
     "ipa": null,
     "semanticDomains": [],
@@ -195935,11 +195939,12 @@
     "productivity": {
       "lemmaCount": 2,
       "corpusFrequency": 0
-    }
+    },
+    "etymologyType": "borrowed"
   },
   {
     "id": "R-LOAN-HONOR",
-    "form": "намыс",
+    "form": "",
     "primaryMeaning": "onur (odunc)",
     "ipa": null,
     "semanticDomains": [],
@@ -195959,7 +195964,8 @@
     "productivity": {
       "lemmaCount": 1,
       "corpusFrequency": 2
-    }
+    },
+    "etymologyType": "borrowed"
   },
   {
     "id": "R-NUM-7",
@@ -208754,7 +208760,7 @@
   },
   {
     "id": "R-LOAN-IMAM",
-    "form": "Ӏимам",
+    "form": "",
     "primaryMeaning": "Imam, din adami (odunc)",
     "ipa": null,
     "semanticDomains": [],
@@ -208780,7 +208786,7 @@
   },
   {
     "id": "R-LOAN-MUAZIN",
-    "form": "муазин",
+    "form": "",
     "primaryMeaning": "Muezzin (odunc)",
     "ipa": null,
     "semanticDomains": [],
@@ -208806,7 +208812,7 @@
   },
   {
     "id": "R-LOAN-MUFTI",
-    "form": "муфти",
+    "form": "",
     "primaryMeaning": "Mufti (odunc)",
     "ipa": null,
     "semanticDomains": [],
@@ -208832,7 +208838,7 @@
   },
   {
     "id": "R-LOAN-KAFIR",
-    "form": "чафир",
+    "form": "",
     "primaryMeaning": "Kafir, baska dinden olan (odunc)",
     "ipa": null,
     "semanticDomains": [],
@@ -208858,7 +208864,7 @@
   },
   {
     "id": "R-LOAN-SHAHID",
-    "form": "шэхьид",
+    "form": "",
     "primaryMeaning": "Sehit (odunc)",
     "ipa": null,
     "semanticDomains": [],
@@ -208887,7 +208893,7 @@
   },
   {
     "id": "R-LOAN-ALLAH",
-    "form": "азалыхь",
+    "form": "",
     "primaryMeaning": "Allah, Ezeli (odunc)",
     "ipa": null,
     "semanticDomains": [],
@@ -208913,7 +208919,7 @@
   },
   {
     "id": "R-LOAN-DURUST",
-    "form": "дурыс",
+    "form": "",
     "primaryMeaning": "Caiz, dine gore uygun (odunc)",
     "ipa": null,
     "semanticDomains": [],
@@ -208945,7 +208951,7 @@
   },
   {
     "id": "R-LOAN-ASHURA",
-    "form": "ашрыӀу",
+    "form": "",
     "primaryMeaning": "Asure corbasi (odunc)",
     "ipa": null,
     "semanticDomains": [],
@@ -208974,7 +208980,7 @@
   },
   {
     "id": "R-LOAN-JUMA",
-    "form": "жумэ",
+    "form": "",
     "primaryMeaning": "Cuma namazi (odunc)",
     "ipa": null,
     "semanticDomains": [],
@@ -209000,7 +209006,7 @@
   },
   {
     "id": "R-LOAN-AZRAEL",
-    "form": "мэлкулимот",
+    "form": "",
     "primaryMeaning": "Azrail, olum melegi (odunc)",
     "ipa": null,
     "semanticDomains": [],
@@ -209026,7 +209032,7 @@
   },
   {
     "id": "R-LOAN-AMIN",
-    "form": "Ӏэмин",
+    "form": "",
     "primaryMeaning": "Amin (odunc)",
     "ipa": null,
     "semanticDomains": [],
@@ -209052,7 +209058,7 @@
   },
   {
     "id": "R-LOAN-MUBARAK",
-    "form": "Ӏубэрэч",
+    "form": "",
     "primaryMeaning": "Mubarek, saygideger (odunc)",
     "ipa": null,
     "semanticDomains": [],
@@ -209078,7 +209084,7 @@
   },
   {
     "id": "R-LOAN-PADISHAH",
-    "form": "пачъыхь",
+    "form": "",
     "primaryMeaning": "Padisah, kral, hukumdar (odunc)",
     "ipa": null,
     "semanticDomains": [],
@@ -209109,7 +209115,7 @@
   },
   {
     "id": "R-LOAN-MARYAM",
-    "form": "мерэм",
+    "form": "",
     "primaryMeaning": "Meryem / Cuma gunu (odunc)",
     "ipa": null,
     "semanticDomains": [],
@@ -209135,7 +209141,7 @@
   },
   {
     "id": "R-LOAN-SADAQA",
-    "form": "сэдакъэ",
+    "form": "",
     "primaryMeaning": "Sadaka, merhamet (odunc)",
     "ipa": null,
     "semanticDomains": [],
@@ -209161,7 +209167,7 @@
   },
   {
     "id": "R-LOAN-KHALIFA",
-    "form": "халиф",
+    "form": "",
     "primaryMeaning": "Halife, hilafet (odunc)",
     "ipa": null,
     "semanticDomains": [],
@@ -209193,7 +209199,7 @@
   },
   {
     "id": "R-LOAN-MUMIN",
-    "form": "мыӀумин",
+    "form": "",
     "primaryMeaning": "Mumin, mutedeyyin (odunc)",
     "ipa": null,
     "semanticDomains": [],
@@ -209219,7 +209225,7 @@
   },
   {
     "id": "R-LOAN-SULTAN",
-    "form": "султӀан",
+    "form": "",
     "primaryMeaning": "Sultan, padisah (odunc)",
     "ipa": null,
     "semanticDomains": [],
@@ -209245,7 +209251,7 @@
   },
   {
     "id": "R-LOAN-NAJAS",
-    "form": "нэжэс",
+    "form": "",
     "primaryMeaning": "Necis, atesperest (odunc)",
     "ipa": null,
     "semanticDomains": [],
@@ -209271,7 +209277,7 @@
   },
   {
     "id": "R-LOAN-ALHAMD",
-    "form": "Ӏэлъхьэм",
+    "form": "",
     "primaryMeaning": "Elham, Kur'an'dan dua (odunc)",
     "ipa": null,
     "semanticDomains": [],
@@ -209297,7 +209303,7 @@
   },
   {
     "id": "R-LOAN-ALIFBAY",
-    "form": "алыфбей",
+    "form": "",
     "primaryMeaning": "Alfabe (odunc)",
     "ipa": null,
     "semanticDomains": [],
@@ -209326,7 +209332,7 @@
   },
   {
     "id": "R-LOAN-ARABA",
-    "form": "арба",
+    "form": "",
     "primaryMeaning": "Araba (odunc)",
     "ipa": null,
     "semanticDomains": [],
@@ -209352,7 +209358,7 @@
   },
   {
     "id": "R-LOAN-BALYK",
-    "form": "балыкъ",
+    "form": "",
     "primaryMeaning": "Balik (odunc)",
     "ipa": null,
     "semanticDomains": [],
@@ -209378,7 +209384,7 @@
   },
   {
     "id": "R-LOAN-PANJARA",
-    "form": "пынджыр",
+    "form": "",
     "primaryMeaning": "Pencere cami (odunc)",
     "ipa": null,
     "semanticDomains": [],
@@ -209404,7 +209410,7 @@
   },
   {
     "id": "R-LOAN-BAYRAK",
-    "form": "быракъ",
+    "form": "",
     "primaryMeaning": "Bayrak, alem (odunc)",
     "ipa": null,
     "semanticDomains": [],
@@ -209430,7 +209436,7 @@
   },
   {
     "id": "R-LOAN-KATTAN",
-    "form": "чэтэн",
+    "form": "",
     "primaryMeaning": "Keten bezi (odunc)",
     "ipa": null,
     "semanticDomains": [],
@@ -209456,7 +209462,7 @@
   },
   {
     "id": "R-LOAN-KERPIC",
-    "form": "чырбыш",
+    "form": "",
     "primaryMeaning": "Kerpic, tugla (odunc)",
     "ipa": null,
     "semanticDomains": [],
@@ -209491,7 +209497,7 @@
   },
   {
     "id": "R-LOAN-TORBA",
-    "form": "дорбэ",
+    "form": "",
     "primaryMeaning": "Heybe, torba (odunc)",
     "ipa": null,
     "semanticDomains": [],
@@ -209517,7 +209523,7 @@
   },
   {
     "id": "R-LOAN-FENER",
-    "form": "финар",
+    "form": "",
     "primaryMeaning": "Fener (odunc)",
     "ipa": null,
     "semanticDomains": [],
@@ -209543,7 +209549,7 @@
   },
   {
     "id": "R-LOAN-IQRAR",
-    "form": "икърар",
+    "form": "",
     "primaryMeaning": "Yemin, ikrar (odunc)",
     "ipa": null,
     "semanticDomains": [],
@@ -209569,7 +209575,7 @@
   },
   {
     "id": "R-LOAN-KULASH",
-    "form": "къулаш",
+    "form": "",
     "primaryMeaning": "Kulac, mesafe (odunc)",
     "ipa": null,
     "semanticDomains": [],
@@ -209595,7 +209601,7 @@
   },
   {
     "id": "R-LOAN-SABR",
-    "form": "сабыр",
+    "form": "",
     "primaryMeaning": "Sabir, sukunet (odunc)",
     "ipa": null,
     "semanticDomains": [],
@@ -209621,7 +209627,7 @@
   },
   {
     "id": "R-LOAN-QRYMSHOQAL",
-    "form": "кърымщокъал",
+    "form": "",
     "primaryMeaning": "Kirim tufegi (odunc)",
     "ipa": null,
     "semanticDomains": [],
@@ -209647,7 +209653,7 @@
   },
   {
     "id": "R-LOAN-KHANDEQ",
-    "form": "хъандэч",
+    "form": "",
     "primaryMeaning": "Hendek, kuyu (odunc)",
     "ipa": null,
     "semanticDomains": [],
@@ -209673,7 +209679,7 @@
   },
   {
     "id": "R-LOAN-QULAY",
-    "form": "къулай",
+    "form": "",
     "primaryMeaning": "Kolaylik, yeterlilik (odunc)",
     "ipa": null,
     "semanticDomains": [],
@@ -209711,7 +209717,7 @@
   },
   {
     "id": "R-LOAN-KUSH",
-    "form": "куш",
+    "form": "",
     "primaryMeaning": "Buyuk kar, ganimet (odunc)",
     "ipa": null,
     "semanticDomains": [],
@@ -209737,7 +209743,7 @@
   },
   {
     "id": "R-LOAN-NUQSAN",
-    "form": "ныкъсан",
+    "form": "",
     "primaryMeaning": "Kusur, noksan (odunc)",
     "ipa": null,
     "semanticDomains": [],
@@ -209766,7 +209772,7 @@
   },
   {
     "id": "R-LOAN-RAHAT",
-    "form": "рэхьат",
+    "form": "",
     "primaryMeaning": "Rahat, huzur (odunc)",
     "ipa": null,
     "semanticDomains": [],
@@ -209797,7 +209803,7 @@
   },
   {
     "id": "R-LOAN-SAQAT",
-    "form": "сакъат",
+    "form": "",
     "primaryMeaning": "Sakat, kusur (odunc)",
     "ipa": null,
     "semanticDomains": [],
@@ -209823,7 +209829,7 @@
   },
   {
     "id": "R-LOAN-SAUGHET",
-    "form": "саугъэт",
+    "form": "",
     "primaryMeaning": "Armagan, anit (odunc)",
     "ipa": null,
     "semanticDomains": [],
@@ -209855,7 +209861,7 @@
   },
   {
     "id": "R-LOAN-SATRANJ",
-    "form": "сэтӀрэш",
+    "form": "",
     "primaryMeaning": "Satranc, Adige damasi (odunc)",
     "ipa": null,
     "semanticDomains": [],
@@ -209883,7 +209889,7 @@
   },
   {
     "id": "R-LOAN-QUNAN",
-    "form": "къунан",
+    "form": "",
     "primaryMeaning": "Tay (odunc)",
     "ipa": null,
     "semanticDomains": [],
@@ -209909,7 +209915,7 @@
   },
   {
     "id": "R-LOAN-AQSAQ",
-    "form": "Ӏэкъсакъ",
+    "form": "",
     "primaryMeaning": "Civar / aksak (odunc)",
     "ipa": null,
     "semanticDomains": [],
@@ -209935,7 +209941,7 @@
   },
   {
     "id": "R-LOAN-CHARDAQ",
-    "form": "шэрдакъ",
+    "form": "",
     "primaryMeaning": "Cardak, balkon (odunc)",
     "ipa": null,
     "semanticDomains": [],
@@ -209961,7 +209967,7 @@
   },
   {
     "id": "R-LOAN-QAYS",
-    "form": "къаис",
+    "form": "",
     "primaryMeaning": "Kayisi (odunc)",
     "ipa": null,
     "semanticDomains": [],
@@ -209987,7 +209993,7 @@
   },
   {
     "id": "R-LOAN-BAKHIL",
-    "form": "бэхъил",
+    "form": "",
     "primaryMeaning": "Acgozlu, bahil (odunc)",
     "ipa": null,
     "semanticDomains": [],
@@ -210013,7 +210019,7 @@
   },
   {
     "id": "R-LOAN-ALAMAT",
-    "form": "хьэлэмэт",
+    "form": "",
     "primaryMeaning": "Alamet, harikulade (odunc)",
     "ipa": null,
     "semanticDomains": [],
@@ -210044,7 +210050,7 @@
   },
   {
     "id": "R-LOAN-FAYDA",
-    "form": "фейдэ",
+    "form": "",
     "primaryMeaning": "Fayda, kar (odunc)",
     "ipa": null,
     "semanticDomains": [],
@@ -210076,7 +210082,7 @@
   },
   {
     "id": "R-LOAN-NUQTA",
-    "form": "нахътэ",
+    "form": "",
     "primaryMeaning": "Nokta, Arap harfi noktasi (odunc)",
     "ipa": null,
     "semanticDomains": [],
@@ -210102,7 +210108,7 @@
   },
   {
     "id": "R-LOAN-SHAMKHAL",
-    "form": "щаукъал",
+    "form": "",
     "primaryMeaning": "Samhal unvani (odunc)",
     "ipa": null,
     "semanticDomains": [],
@@ -210128,7 +210134,7 @@
   },
   {
     "id": "R-LOAN-MURTAZIQ",
-    "form": "муртэзакъ",
+    "form": "",
     "primaryMeaning": "Murtazak, koy zabitasi (odunc)",
     "ipa": null,
     "semanticDomains": [],
@@ -210154,7 +210160,7 @@
   },
   {
     "id": "R-LOAN-TOQMAQ",
-    "form": "токъмакъ",
+    "form": "",
     "primaryMeaning": "Tokmak, topuz (odunc)",
     "ipa": null,
     "semanticDomains": [],
@@ -210180,7 +210186,7 @@
   },
   {
     "id": "R-LOAN-ABKHAZ",
-    "form": "абхъэз",
+    "form": "",
     "primaryMeaning": "Abhaz (odunc/etnonim)",
     "ipa": null,
     "semanticDomains": [],
@@ -210206,7 +210212,7 @@
   },
   {
     "id": "R-LOAN-ALADJA",
-    "form": "алыдж",
+    "form": "",
     "primaryMeaning": "Yunan / Rum (odunc/etnonim)",
     "ipa": null,
     "semanticDomains": [],
@@ -210232,7 +210238,7 @@
   },
   {
     "id": "R-LOAN-FRANJ",
-    "form": "фрэндж",
+    "form": "",
     "primaryMeaning": "Frenk, Fransiz (odunc/etnonim)",
     "ipa": null,
     "semanticDomains": [],
@@ -210261,7 +210267,7 @@
   },
   {
     "id": "R-LOAN-QAJAR",
-    "form": "къэжэр",
+    "form": "",
     "primaryMeaning": "Kacar, Fars (odunc/etnonim)",
     "ipa": null,
     "semanticDomains": [],
@@ -210290,7 +210296,7 @@
   },
   {
     "id": "R-LOAN-ARAB",
-    "form": "хьэрып",
+    "form": "",
     "primaryMeaning": "Arap (odunc/etnonim)",
     "ipa": null,
     "semanticDomains": [],
@@ -210316,7 +210322,7 @@
   },
   {
     "id": "R-LOAN-KHOKHOL",
-    "form": "хуэхуэл",
+    "form": "",
     "primaryMeaning": "Ukrayna/-li (odunc/etnonim)",
     "ipa": null,
     "semanticDomains": [],
@@ -210345,7 +210351,7 @@
   },
   {
     "id": "R-LOAN-KUMYK",
-    "form": "къумыкъу",
+    "form": "",
     "primaryMeaning": "Kumuk (odunc/etnonim)",
     "ipa": null,
     "semanticDomains": [],
@@ -210374,7 +210380,7 @@
   },
   {
     "id": "R-LOAN-KUMAN",
-    "form": "къуман",
+    "form": "",
     "primaryMeaning": "Kuman, Kipcak (odunc/etnonim)",
     "ipa": null,
     "semanticDomains": [],
@@ -210400,7 +210406,7 @@
   },
   {
     "id": "R-LOAN-GURJI",
-    "form": "куржы",
+    "form": "",
     "primaryMeaning": "Gurcu (odunc/etnonim)",
     "ipa": null,
     "semanticDomains": [],
@@ -210426,7 +210432,7 @@
   },
   {
     "id": "R-LOAN-NEMETS",
-    "form": "немыцэ",
+    "form": "",
     "primaryMeaning": "Alman (odunc/etnonim)",
     "ipa": null,
     "semanticDomains": [],
@@ -210452,7 +210458,7 @@
   },
   {
     "id": "R-LOAN-TORGUT",
-    "form": "тыргъуэт",
+    "form": "",
     "primaryMeaning": "Torgut, Kalmik (odunc/etnonim)",
     "ipa": null,
     "semanticDomains": [],
@@ -210480,7 +210486,7 @@
   },
   {
     "id": "R-LOAN-UZBEK",
-    "form": "узбек",
+    "form": "",
     "primaryMeaning": "Ozbek (odunc/etnonim)",
     "ipa": null,
     "semanticDomains": [],
@@ -210508,7 +210514,7 @@
   },
   {
     "id": "R-LOAN-DAGESTAN",
-    "form": "дагъыстэн",
+    "form": "",
     "primaryMeaning": "Dagistanli (odunc/etnonim)",
     "ipa": null,
     "semanticDomains": [],
@@ -210537,7 +210543,7 @@
   },
   {
     "id": "R-LOAN-KARACHAY",
-    "form": "къэрэшей",
+    "form": "",
     "primaryMeaning": "Karacayli (odunc/etnonim)",
     "ipa": null,
     "semanticDomains": [],
@@ -210568,7 +210574,7 @@
   },
   {
     "id": "R-LOAN-KYRGYZ",
-    "form": "къыргъыз",
+    "form": "",
     "primaryMeaning": "Kirgiz (odunc/etnonim)",
     "ipa": null,
     "semanticDomains": [],
@@ -210594,7 +210600,7 @@
   },
   {
     "id": "R-LOAN-MUDAVEY",
-    "form": "мудавей",
+    "form": "",
     "primaryMeaning": "Abhaz, klasik ad (odunc/etnonim)",
     "ipa": null,
     "semanticDomains": [],
@@ -210620,7 +210626,7 @@
   },
   {
     "id": "R-LOAN-ZHURT",
-    "form": "журт",
+    "form": "",
     "primaryMeaning": "Yahudi (odunc/etnonim)",
     "ipa": null,
     "semanticDomains": [],
@@ -212345,7 +212351,7 @@
   },
   {
     "id": "R-LOAN-KADR",
-    "form": "кадр",
+    "form": "",
     "primaryMeaning": "Personel (odunc)",
     "ipa": null,
     "semanticDomains": [],
@@ -212371,7 +212377,7 @@
   },
   {
     "id": "R-LOAN-SHAMBUL",
-    "form": "шамбул",
+    "form": "",
     "primaryMeaning": "Hucum, saldiri (odunc)",
     "ipa": null,
     "semanticDomains": [],
@@ -212871,7 +212877,7 @@
   },
   {
     "id": "R-LOAN-BATYRBAK",
-    "form": "бэтырбакъ",
+    "form": "",
     "primaryMeaning": "Sigara tabakasi, portsigar (odunc)",
     "ipa": null,
     "semanticDomains": [],
@@ -216173,7 +216179,7 @@
   },
   {
     "id": "R-LOAN-KAZNA",
-    "form": "кӀэзонэ",
+    "form": "",
     "primaryMeaning": "Hazine, devlet mali (odunc)",
     "ipa": null,
     "semanticDomains": [],
@@ -216200,11 +216206,11 @@
   },
   {
     "id": "R-LOAN-KASHTAN-TAU",
-    "form": "каштан-тау",
+    "form": "",
     "primaryMeaning": "Kastan-Tav dagi (odunc bilesik)",
     "ipa": null,
     "semanticDomains": [],
-    "etymologyType": "loan_compound",
+    "etymologyType": "borrowed",
     "donorLanguage": "trk",
     "source": "faz2_adim73_grup5_6-2026",
     "wordFamily": {
@@ -216863,11 +216869,11 @@
   },
   {
     "id": "R-LOAN-KROLIK",
-    "form": "кролик",
+    "form": "",
     "primaryMeaning": "Tavşan (Rusça ödünçleme gövdesi)",
     "ipa": null,
     "semanticDomains": [],
-    "etymologyType": "loan_compound",
+    "etymologyType": "loanword",
     "donorLanguage": "ru",
     "source": "faz2_adim74_grup7_8-2026",
     "wordFamily": {
@@ -224233,7 +224239,7 @@
   },
   {
     "id": "R-LOAN-RUM",
-    "form": "рум",
+    "form": "",
     "ipa": "",
     "primaryMeaning": "Rum / İtalya / Bizans (etnonim, ödünç)",
     "secondaryMeanings": [
@@ -224267,7 +224273,8 @@
       "corpusFrequency": 0
     },
     "notes": "6.Sherdjes (румхэм = итальянцы) ve L-RUMEY (румей = İtalya) etnonimi.",
-    "_source": "ady53_parca5_2026-12-04"
+    "_source": "ady53_parca5_2026-12-04",
+    "etymologyType": "borrowed"
   },
   {
     "id": "R-MEUET",
@@ -228839,7 +228846,7 @@
   },
   {
     "id": "R-LOAN-QABYL",
-    "form": "къабыл",
+    "form": "",
     "primaryMeaning": "kabul, uygun görme (< Ar. qabul)",
     "ipa": "/fʹɐqʹɐbǝ'ɮǝn/",
     "lexemeIds": [
@@ -228856,11 +228863,12 @@
       "conceptIds": [
         "CONSIDER_STH_RIGHT"
       ]
-    }
+    },
+    "etymologyType": "borrowed"
   },
   {
     "id": "R-LOAN-MASJID",
-    "form": "мэжджыт",
+    "form": "",
     "primaryMeaning": "cami, mescit (< Ar. masjid)",
     "ipa": "/mɐʒdʒǝtakʷʼɐ/",
     "lexemeIds": [
@@ -228877,7 +228885,8 @@
       "conceptIds": [
         "MOSQUE_GOER"
       ]
-    }
+    },
+    "etymologyType": "borrowed"
   },
   {
     "id": "R-ALEMASTEM",
@@ -229024,7 +229033,7 @@
   },
   {
     "id": "R-LOAN-SHABBAT",
-    "form": "щэбэт",
+    "form": "",
     "primaryMeaning": "Cumartesi, Şabat (ödünç)",
     "ipa": "",
     "lexemeIds": [
@@ -229041,11 +229050,12 @@
       "conceptIds": [
         "SATURDAY"
       ]
-    }
+    },
+    "etymologyType": "borrowed"
   },
   {
     "id": "R-LOAN-HALAK",
-    "form": "хьэлэч",
+    "form": "",
     "primaryMeaning": "perişan, bitkin (< Ar. halak)",
     "ipa": "",
     "lexemeIds": [
@@ -229068,11 +229078,12 @@
         "SQUALOR",
         "TERRIBLY"
       ]
-    }
+    },
+    "etymologyType": "borrowed"
   },
   {
     "id": "R-LOAN-AZBAR",
-    "form": "азбар",
+    "form": "",
     "primaryMeaning": "ezber (< Ar./Tr. ezber)",
     "ipa": "",
     "lexemeIds": [
@@ -229092,11 +229103,12 @@
         "BY_HEART",
         "UNMEMORABLE"
       ]
-    }
+    },
+    "etymologyType": "borrowed"
   },
   {
     "id": "R-LOAN-FASAD",
-    "form": "фэсэд",
+    "form": "",
     "primaryMeaning": "fesat, ahlaksızlık (< Ar. fasad)",
     "ipa": "",
     "lexemeIds": [
@@ -229116,7 +229128,8 @@
         "ADULTERY",
         "DEPRAVITY"
       ]
-    }
+    },
+    "etymologyType": "borrowed"
   },
   {
     "id": "R-SHKHEN-2",
