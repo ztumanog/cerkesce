@@ -951,6 +951,16 @@ POS düzeltmesi** (`L-VERIFIED-01779` кхъуэн `verb → noun`: Amaltus
 sıradaki: turu 23, dilim 1670+).
 
 **KARAR-16 Concept Batch 45 (2026-12-10, UYGULANDI — denetim turu 23,
+dilim 1670–1724, Amaltus KR-40k teyitli):** **2 düzeltme** + **1 yeni
+kavram** (SHOW_MERCY) + **1 çeviri düzeltmesi**. `validate:data` PASS.
+**Dilim çok temiz: 53/55 kayıt doğru eşleşti.** Düzeltmeler: хуэгъэплъэн
+`HEAT→SHOW_MERCY` (проявить добросердечие — merhamet göstermek, ısı
+değil!), дыгъэмыхъуэ `SHADE→NORTH` (теневая сторона — gölge/kuzey tarafı;
+tr zaten 'kuzey' diyordu). Veri commit'i paralel paketi bekliyor.
+**Denetim ilerlemesi:** ~1.255/2.875 orijinal (tur 1–23; 429 düzeltme;
+sıradaki: turu 24, dilim 1725+).
+
+**KARAR-16 Concept Batch 45 (2026-12-10, UYGULANDI — denetim turu 23,
 dilim 1670–1724, Amaltus KR-40k teyitli):** **24 düzeltme** + **19 yeni
 kavram** (CONTRARILY, WATERFALL, AWAKEN_INTEREST, FEARLESSNESS, BURN_ALL,
 WELL_SEASONED, CRAYFISH, ARMENIAN, DRIVE_UP_TO, DEPARTMENT,
