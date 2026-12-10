@@ -909,6 +909,18 @@ tamamı -> `AR boş: 0`). `validate:data 22/22` PASS.
 **Denetim ilerlemesi:** ~1.145/2.875 orijinal (tur 1–21; 396 düzeltme;
 sıradaki: turu 22, dilim 1615+).
 
+**KARAR-16 Concept Batch 43 (2026-12-10, UYGULANDI — denetim turu 20
+artıkları, paralel Batch 41 ile aynı dilimden kalan, Amaltus KR-40k
+teyitli):** **3 düzeltme** + **3 yeni kavram** (FOOT_SIDE,
+FATTENED_LIVESTOCK, TAT). `validate:data` PASS. Düzeltmeler: лъэбгъу
+`FOOT→FOOT_SIDE` (наружный край ступни — ayağın dış kenarı), ехъу
+`LIVESTOCK→FATTENED_LIVESTOCK` (нагульный скот — otlatmada besilen
+hayvan), тат `ETHNONYM→TAT` (tat — Kafkas İran halkı; ALBANIAN/KYRGYZ
+örüntüsü). **Not:** İki denetim süreci aynı dilimde (1505–1559)
+çalıştı — paralel oturumun Batch 41'i 27 düzeltme uyguladıktan sonra
+bu tarama kalan 3'ü yakaladı; dilimin 52/55'i ilk geçişte doğruydu.
+Veri commit'i paralel paketi bekliyor.
+
 **Batch 36 düzeltmesi — тэрэз homonim ayrımı (2026-12-06, kullanıcı kaynak
 teyitli — native speaker; дыгэ-урыс + Адыгэбзэ псалъалъэ):** тэрэз **I** =
 см. тэмэм (doğru/tam) → L-TEREZ concept `CORRECT` **doğru çıktı**, Batch 36'da
