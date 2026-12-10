@@ -99,12 +99,14 @@
 
 | # | İş | Not |
 |---|---|---|
-| 1 | Grafik verisinin sayfaya bağlanması | `dto.graph` → `ConceptGraphCanvas`; servis hazır |
-| 2 | Sayfa tsc hataları | `app/api/kavram/[concept]/route.ts:35`, `page.tsx:53` |
+| 1 | Grafik verisinin sayfaya bağlanması — **TAMAMLANDI** | `dto.graph` → `toCytoscapeData` → `ConceptGraphCanvas`; commit `127590e4` (2026-12-11) |
+| 2 | Sayfa tsc hataları — **TAMAMLANDI** | route.ts servis DTO + page.tsx Heading düzeltmesi; commit `127590e4`, `npx tsc --noEmit` temiz |
 | 3 | **BACKLOG-CE-001** — 983 zero-lexeme sınıflaması | A-Korunacak / B-Yetim / C-Araştırılacak; veri temiz değil sınıflandırma işi |
 | 4 | concept-tr etiket şüphelileri | KILL, TURN, ATTRACT_NOTICE, PRIME (+ Amaltus teyidiyle) |
 | 5 | EN zenginleştirme | ~150 cw.en adayı (kritik çakışma dışı) |
 | 6 | Concept Identifier Normalization ADR | 29 adet >40 karakter ID (URL/API katmanı riski) |
+
+> **Güncelleme 2026-12-11 (bu oturum):** Backlog 1–2 tamamlandı (`127590e4`). Sıradaki iş: **BACKLOG-CE-001** — 983 zero-lexeme sınıflaması.
 
 ## 11. Özet Cümle
 
