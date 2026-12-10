@@ -1042,6 +1042,8 @@ senkronizasyonu (`7 → 0`)**. `validate:data 22/22` PASS.
 
 **KARAR-16 / Öncelik 2 — Concept Batch 57 (2026-12-10, UYGULANDI — Kök-yayılımlı kirli kavram kümeleri Dalgası 1: `CONE`, `DECAY`, `PLANT_JUICE`, `SEA`, `DEER`, `MELODY`, `CARTRIDGE`, `YARD`, `GREEN`, `NOT`, `SOLE`, script `_inceleme/karar16_p2_batch57.py`):** **776 kavram düzeltmesi** (`448` mevcut kanonik anahtar yeniden kullanımı + `234` yeni kavram; `concept-tr.json` toplam `16.313` anahtar, `missing_concept_tr=0`), **174 `translations.tr` düzeltmesi** (`мысакъ`→`'dikkatsiz'`, `фэн` `'sığırtmaç'`→boza, `хъуэпсырджэн` `'geyik'`→`'ceylan'`, `zhy` artıkları, `мüezzın`/`polıs`/`bordür` vb.) ve **70 `translations.en` düzeltmesi** (`word_families=165` senkron). `validate:data` 22/22 PASS.
 
+**KARAR-16 / Öncelik 2 — Concept Batch 58 (2026-12-10, UYGULANDI — Kök-yayılımlı kirli kavram kümeleri Dalgası 2: `FOR`, `ACTION`, `BODY_PART`, `JOY`, `FACE`, `SPARE`, `CRAFT`, `MILK`, `KNOW`, `CROWN_OF_HEAD`, script `_inceleme/karar16_p2_batch58.py`):** **1.201 kavram düzeltmesi** (`698` mevcut kanonik anahtar yeniden kullanımı + `503` yeni kavram; `concept-tr.json` toplam `16.816` anahtar, `missing_concept_tr=0`), **209 `translations.tr` düzeltmesi** (`bılek`/`dıkmek`/`bılımsızlık`/`mezarlık bekcisi`/İngilizce-Kiril artıkları vb.) ve **62 `translations.en` düzeltmesi** (`word_families=333` senkron). `validate:data` 22/22 PASS, `report:governance` 0 hata.
+
 **KARAR-16 Concept Batch 44 (2026-12-10, UYGULANDI — denetim turu 22
 artıkları, paralel kayıttaki düzeltmelerin ardından kalan, Amaltus
 KR-40k teyitli):** **4 düzeltme** + **3 yeni kavram** (ABLUTION,
