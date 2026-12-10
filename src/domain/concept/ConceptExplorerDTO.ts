@@ -24,4 +24,27 @@ export interface ConceptExplorerDTO {
   lexemes: ConceptLexemeSummary[]; dialectDistribution: DialectDistributionItem[];
   synonyms: string[]; examples: string[]; etymology: ConceptEtymologySummary;
   relatedConcepts?: string[];
+  /** Grafik görünümü için hazır düğüm/kenar verisi (ConceptGraphCanvas uyumlu) */
+  graph?: ConceptGraphData;
+}
+
+/** Grafik düğümü — ConceptGraphCanvas (id/label/nodeType/dialect) ile uyumlu. */
+export interface ConceptGraphNode {
+  id: string;
+  label: string;
+  nodeType: "concept" | "lexeme" | "root" | "family";
+  dialect?: string;
+}
+
+export interface ConceptGraphEdge {
+  source: string;
+  target: string;
+  relation: "HAS_LEXEME" | "HAS_ROOT" | "HAS_FAMILY" | "FAMILY_HAS_ROOT";
+}
+
+export interface ConceptGraphData {
+  nodes: ConceptGraphNode[];
+  edges: ConceptGraphEdge[];
+  /** Leksem sınırı aşıldıysa grafik kısaltılmıştır (limit: MAX_GRAPH_LEXEMES). */
+  truncated: boolean;
 }

@@ -27,4 +27,40 @@ describe("ConceptExplorerService", () => {
     expect(dto.stats.lexemeCount).toBe(0);
     expect(dto.stats.explanationCoverage).toBe(0);
   });
+
+  it("grafik verisi: dugum/kenar butunlugu ve iliski turleri dogrudur", () => {
+    const dto = getConceptExplorer("DOOR");
+    const graph = dto.graph;
+    expect(graph).toBeDefined();
+
+    // Merkez dugum kavram kendisi
+    const conceptNode = graph!.nodes.find((n) => n.id === "DOOR");
+    expect(conceptNode).toBeDefined();
+    expect(conceptNode!.nodeType).toBe("concept");
+
+    // Referans butunlugu: her kenarin uc noktasi dugum setinde olmali
+    const nodeIds = new Set(graph!.nodes.map((n) => n.id));
+    for (const edge of graph!.edges) {
+      expect(nodeIds.has(edge.source)).toBe(true);
+      expect(nodeIds.has(edge.target)).toBe(true);
+    }
+
+    // Leksem kenarlari kavramdan cikmali ve sayi (limit altinda) tutarli olmali
+    const hasLexemeEdges = graph!.edges.filter((e) => e.relation === "HAS_LEXEME");
+    expect(hasLexemeEdges.every((e) => e.source === "DOOR")).toBe(true);
+    expect(hasLexemeEdges.length).toBe(Math.min(dto.lexemes.length, 100));
+    expect(graph!.truncated).toBe(dto.lexemes.length > 100);
+
+    // Iliski turleri sinirli kumede
+    const allowed = new Set(["HAS_LEXEME", "HAS_ROOT", "HAS_FAMILY", "FAMILY_HAS_ROOT"]);
+    for (const edge of graph!.edges) {
+      expect(allowed.has(edge.relation)).toBe(true);
+    }
+
+    // Dugum tipleri sinirli kumede
+    const allowedTypes = new Set(["concept", "lexeme", "root", "family"]);
+    for (const node of graph!.nodes) {
+      expect(allowedTypes.has(node.nodeType)).toBe(true);
+    }
+  });
 });

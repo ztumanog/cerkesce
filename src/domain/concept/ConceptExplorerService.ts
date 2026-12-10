@@ -16,6 +16,9 @@ import { getConceptCatalogEntry, getConceptDisplayNameTr } from './ConceptRegist
 import type {
   ConceptEtymologySummary,
   ConceptExplorerDTO,
+  ConceptGraphData,
+  ConceptGraphEdge,
+  ConceptGraphNode,
   ConceptLexemeSummary,
   ConceptStats,
   DialectDistributionItem,
@@ -51,9 +54,13 @@ interface RawFamily {
 
 const LINGUISTIC_DIR = path.join(process.cwd(), 'public', 'data', 'linguistic');
 
+/** Grafikte gösterilecek maksimum leksem düğümü (aşılırsa truncated=true). */
+const MAX_GRAPH_LEXEMES = 100;
+
 let lexemeIndex: Map<string, RawLexeme[]> | null = null;
 let rootLabels: Map<string, string> | null = null;
 let familyLabels: Map<string, string> | null = null;
+let familyRootIds: Map<string, string[]> | null = null;
 const dtoCache = new Map<string, ConceptExplorerDTO>();
 
 function readJsonArray(fileName: string): unknown[] {
@@ -105,6 +112,23 @@ function ensureFamilyLabels(): Map<string, string> {
   return map;
 }
 
+/** families.json üzerinden aile → kök ID'leri (FAMILY_HAS_ROOT kenarları için). */
+function ensureFamilyRootIds(): Map<string, string[]> {
+  if (familyRootIds) return familyRootIds;
+  const map = new Map<string, string[]>();
+  for (const raw of readJsonArray('families.json')) {
+    const f = raw as RawFamily & { rootIds?: unknown };
+    const id = asString(f.id);
+    if (!id) continue;
+    const rootIds = Array.isArray(f.rootIds)
+      ? f.rootIds.filter((r): r is string => typeof r === 'string' && r.trim().length > 0)
+      : [];
+    if (rootIds.length > 0) map.set(id, rootIds);
+  }
+  familyRootIds = map;
+  return map;
+}
+
 function toLexemeSummary(lx: RawLexeme): ConceptLexemeSummary {
   const explanations = Array.isArray(lx.explanations) ? lx.explanations : [];
   const firstExplanation = explanations[0] as { kbd?: unknown } | undefined;
@@ -123,6 +147,59 @@ function toLexemeSummary(lx: RawLexeme): ConceptLexemeSummary {
     explanation: firstExplanation ? asString(firstExplanation.kbd) : undefined,
     example: examples.length > 0 && typeof examples[0] === 'string' ? examples[0] : undefined,
   };
+}
+
+/** Grafik verisi: kavram → leksemler → kökler/aileler; aile → kök. */
+function buildGraph(
+  conceptId: string,
+  title: string,
+  lexemeSummaries: ConceptLexemeSummary[],
+): ConceptGraphData {
+  const rootLabelMap = ensureRootLabels();
+  const familyLabelMap = ensureFamilyLabels();
+  const familyRootIdMap = ensureFamilyRootIds();
+
+  const nodes = new Map<string, ConceptGraphNode>();
+  const edges = new Map<string, ConceptGraphEdge>();
+  const addNode = (node: ConceptGraphNode) => {
+    if (!nodes.has(node.id)) nodes.set(node.id, node);
+  };
+  const addEdge = (source: string, target: string, relation: ConceptGraphEdge['relation']) => {
+    const key = `${source}\u0000${target}\u0000${relation}`;
+    if (!edges.has(key)) edges.set(key, { source, target, relation });
+  };
+
+  addNode({ id: conceptId, label: title || conceptId, nodeType: 'concept' });
+
+  const truncated = lexemeSummaries.length > MAX_GRAPH_LEXEMES;
+  for (const lx of lexemeSummaries.slice(0, MAX_GRAPH_LEXEMES)) {
+    addNode({
+      id: lx.id,
+      label: lx.lemma || lx.id,
+      nodeType: 'lexeme',
+      dialect: lx.dialects[0],
+    });
+    addEdge(conceptId, lx.id, 'HAS_LEXEME');
+
+    if (lx.rootId) {
+      addNode({ id: lx.rootId, label: rootLabelMap.get(lx.rootId) ?? lx.rootId, nodeType: 'root' });
+      addEdge(lx.id, lx.rootId, 'HAS_ROOT');
+    }
+    if (lx.familyId) {
+      addNode({
+        id: lx.familyId,
+        label: familyLabelMap.get(lx.familyId) ?? lx.familyId,
+        nodeType: 'family',
+      });
+      addEdge(lx.id, lx.familyId, 'HAS_FAMILY');
+      for (const rid of familyRootIdMap.get(lx.familyId) ?? []) {
+        addNode({ id: rid, label: rootLabelMap.get(rid) ?? rid, nodeType: 'root' });
+        addEdge(lx.familyId, rid, 'FAMILY_HAS_ROOT');
+      }
+    }
+  }
+
+  return { nodes: [...nodes.values()], edges: [...edges.values()], truncated };
 }
 
 function buildDto(conceptId: string): ConceptExplorerDTO {
@@ -201,6 +278,7 @@ function buildDto(conceptId: string): ConceptExplorerDTO {
     examples,
     etymology,
     // REV-4: relatedConcepts — Semantic Graph fazında doldurulacak
+    graph: buildGraph(conceptId, catalogEntry?.tr?.trim() || conceptId, lexemeSummaries),
   };
 }
 
