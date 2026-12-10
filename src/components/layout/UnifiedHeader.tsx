@@ -80,7 +80,8 @@ export default function UnifiedHeader() {
     pathname?.startsWith('/kavram') ||
     pathname?.startsWith('/explorer') ||
     pathname?.startsWith('/sozluk/favoriler') ||
-    pathname?.startsWith('/favoriler');
+    pathname?.startsWith('/favoriler') ||
+    pathname?.startsWith('/dialect-search');
 
   const topLink =
     'px-2.5 py-1.5 rounded-lg outline-none select-none transition-colors text-slate-700 dark:text-slate-200 hover:text-emerald-600 dark:hover:text-emerald-400';
@@ -195,6 +196,11 @@ export default function UnifiedHeader() {
                   <DropdownMenu.Item asChild onSelect={() => setOpen(false)}>
                     <Link href="/sozluk/oneri" className={itemCls}>
                       Kelime Öner
+                    </Link>
+                  </DropdownMenu.Item>
+                  <DropdownMenu.Item asChild onSelect={() => setOpen(false)}>
+                    <Link href="/dialect-search" className={itemCls}>
+                      Lehçeler Arası Arama
                     </Link>
                   </DropdownMenu.Item>
                 </DropdownMenu.Content>
