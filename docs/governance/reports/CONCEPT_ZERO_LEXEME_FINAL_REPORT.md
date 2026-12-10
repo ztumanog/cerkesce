@@ -994,9 +994,9 @@
 
 ## 4. Faz B Sonucu — Whitelist doğrulaması (2026-12-11, doğrulandı)
 
-- **ABDZAKH** — concepts.json active + whitelist VAR → KEEP doğrulandı.
-- **ABZ** — concepts.json active + whitelist VAR → KEEP doğrulandı.
-- **VERNACULAR** — concepts.json active + whitelist VAR → KEEP doğrulandı.
+- **ABDZAKH** — concepts.json active + whitelist VAR → KEEP doğrulandı. Çerkesçe: **абэдзэхэ** (ana, KBD/Doğu) / абдзах (varyant, ADY/Batı).
+- **ABZ** — concepts.json active + whitelist VAR → KEEP doğrulandı. Çerkesçe: **абазэ**.
+- **VERNACULAR** — concepts.json active + whitelist VAR → KEEP doğrulandı. Çerkesçe: **цIыхубзэ** (цIыху + бзэ = insan + dil). Not: цIыхубз (э'siz) = kadın, ayrı kelime — karıştırılmamalı.
 - **ABADZEKHI** — concepts.json'da YOK + whitelist'te YOK (yalnız concept-tr.json + A grubunda) → KEEP **doğrulanamadı**.
     - ABADZEKHI (Abzeh) ile ABDZAKH (Abazah) aynı boy ise ABADZEKHI mükerrerdir, ABDZAKH ile birleştirilmeli.
     - Ayrı kavram ise concepts.json + whitelist'e eklenmeli. Karar mimara ait.
