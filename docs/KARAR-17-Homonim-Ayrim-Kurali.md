@@ -972,6 +972,15 @@ paralel paketi bekliyor.
 **Denetim ilerlemesi:** ~1.310/2.875 orijinal (tur 1–24; 431 düzeltme;
 sıradaki: turu 25, dilim 1780+).
 
+**KARAR-16 Concept Batch 47 (2026-12-10, UYGULANDI — denetim turu 25,
+dilim 1780–1834, Amaltus KR-40k teyitli):** **1 düzeltme** + **1 yeni
+kavram** (BESLENEY). `validate:data` PASS. **Dilim en temizi: 54/55
+kayıt doğru eşleşti.** Düzeltme: беслъэней `ETHNONYM→BESLENEY`
+(бесленейцы — Besleney, Adığe etnik grubu; TAT/CZECH örüntüsü). Veri
+commit'i paralel paketi bekliyor.
+**Denetim ilerlemesi:** ~1.365/2.875 orijinal (tur 1–25; 432 düzeltme;
+sıradaki: turu 26, dilim 1835+).
+
 **KARAR-16 Concept Batch 45 (2026-12-10, UYGULANDI — denetim turu 23,
 dilim 1670–1724, Amaltus KR-40k teyitli):** **24 düzeltme** + **19 yeni
 kavram** (CONTRARILY, WATERFALL, AWAKEN_INTEREST, FEARLESSNESS, BURN_ALL,
@@ -1026,6 +1035,8 @@ senkronizasyonu (`7 → 0`)**. `validate:data 22/22` PASS.
 **KARAR-16 Concept Batch 54 (2026-12-10, UYGULANDI — denetim turu 42–46 / Slice 5–6, dilim 3287–3898, Amaltus KR-40k teyitli, script `_inceleme/karar16_concept_batch54.py`):** `validate:data` PASS (**204 düzeltme** + **100 yeni kavram** + **39 registry temizliği** + **68 çeviri düzeltmesi**).
 
 **Denetim durumu — TAMAMLANDI:** `storage/_audit_listesi.json` kuyruğunun tamamı (`3.899/3.899` kayıt; tur 1–46, Batch 1–54; toplam `1.294` kavram düzeltmesi, `Batch 52–54` içinde `341` yeni kavram, `131` registry temizliği, `257` çeviri düzeltmesi) Amaltus KR-40k ile doğrulandı ve kapatıldı.
+
+**KARAR-16 Concept Batch 55 (2026-12-10, UYGULANDI — Global `concept-tr.json` kapsam + İngilizce/bozuk registry & uydu senkron temizliği, script `_inceleme/karar16_concept_tr_batch55.py`):** `concept-tr.json` içindeki `2.840` eksik anahtar doldurulup bozuk/gürültülü kavram atamaları temizlendi (`auto_added=2.762`, `s5_added=6`, `cid_added=107`, `reg_updated=825`, `overrides=25`, `deleted_garbage=2`, `cleaned_old_c=3`; toplam `16.083` anahtar, `missing_concept_tr=0`). `lexemes.json` üzerinde **145 kavram düzeltmesi** (`CAUCASIAN_WAR`, `PLOUGH_BOIL`, `IN_THIS_*`, `ACT_OF_*`, `DOER_OF_*` vb. gürültü ve yanlış etiketler) + **1 `concept!=conceptId` senkron** + **74 `translations.tr` düzeltmesi** uygulandı; `roots.json` (`142` kök) ve `word_families.json` (`361` aile) `conceptIds` alanları güncellenerek `wfDanglingConceptRefs=0` sağlandı (`validate:data` 22/22 PASS, `translations-audit` 0 hata / 1 meşru `trEqualsEn=diploma`).
 
 **KARAR-16 Concept Batch 44 (2026-12-10, UYGULANDI — denetim turu 22
 artıkları, paralel kayıttaki düzeltmelerin ardından kalan, Amaltus
