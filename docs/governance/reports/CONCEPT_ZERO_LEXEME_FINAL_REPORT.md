@@ -992,11 +992,16 @@
 | `ZOOL_WOODPECKER` | C | REMOVE |
 | `ZOTUS` | C | REMOVE |
 
-## 4. Faz B Notu — Whitelist doğrulaması (henüz yapılmadı)
+## 4. Faz B Sonucu — Whitelist doğrulaması (2026-12-11, doğrulandı)
 
-- A grubundaki **ABDZAKH, ABZ, VERNACULAR** (ve ABADZEKHI) mimar onayıyla tekrar gözden geçirilecek.
-- Daha önce "DIL → balık" tipi yanlış pozitif görüldü — otomatik sınıflandırmaya son güven verilmez.
-- Faz B tamamlanmadan C grubundaki hiçbir REMOVE etiketi uygulamaya alınmaz.
+- **ABDZAKH** — concepts.json active + whitelist VAR → KEEP doğrulandı.
+- **ABZ** — concepts.json active + whitelist VAR → KEEP doğrulandı.
+- **VERNACULAR** — concepts.json active + whitelist VAR → KEEP doğrulandı.
+- **ABADZEKHI** — concepts.json'da YOK + whitelist'te YOK (yalnız concept-tr.json + A grubunda) → KEEP **doğrulanamadı**.
+    - ABADZEKHI (Abzeh) ile ABDZAKH (Abazah) aynı boy ise ABADZEKHI mükerrerdir, ABDZAKH ile birleştirilmeli.
+    - Ayrı kavram ise concepts.json + whitelist'e eklenmeli. Karar mimara ait.
+- DIL → balık tipi yanlış pozitif bu 4'te görülmedi; ABADZEKHI tutarsızlığı Faz B'nin yakaladığı gerçek bulgudur.
+- ABADZEKHI kararı çıkmadan C grubundaki REMOVE etiketleri uygulamaya alınmaz.
 
 ## 5. Faz C Notu — Silme kararı
 
