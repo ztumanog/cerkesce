@@ -1,628 +1,213 @@
+/**
+ * Kavram Detay (Concept Explorer MVP) — TASK-004
+ *
+ * Kanonik rota: /kavram/[conceptId]
+ * Veri kaynağı: ConceptExplorerService (concepts.json SSOT + lexemes.json).
+ * Mimari: CONCEPT_EXPLORER_ARCHITECTURE.md (REV-1 stats, REV-2 root/family
+ * nesneleri; grafik yok — TASK-005'te Cross-Dialect Section eklenir).
+ */
 import React from 'react';
-import fs from 'fs';
-import path from 'path';
 import Link from 'next/link';
-import { DiscoveryRelationType } from '@/domain/discovery/types/DiscoveryRelationType';
-import { ConceptRelationList, RelatedConceptItem } from '@/ui/components/discovery/ConceptRelationList';
-import { RelationBadge } from '@/ui/components/discovery/RelationBadge';
-import { ConceptGraphAdapter } from '@/domain/discovery/adapters/ConceptGraphAdapter';
-import { CytoscapeProjectionAdapter } from '@/domain/discovery/adapters/CytoscapeProjectionAdapter';
-import { ConceptGraphCanvas, CytoscapeElementData } from '@/ui/components/discovery/ConceptGraphCanvas';
-import { DialectConverter } from '@/domain/linguistic/DialectConverter';
-import { normalizePalochka } from '@/domain/utils/normalizePalochka';
-import { DiscoveryFacade } from '@/domain/discovery/services/DiscoveryFacade';
-import { FileBasedConceptGraphRepository } from '@/repository/FileBasedConceptGraphRepository';
-import { DialectAnalyticsService } from '@/domain/analytics/services/DialectAnalyticsService';
+import { getConceptExplorer } from '@/domain/concept/ConceptExplorerService';
+import type { ConceptExplorerDTO, DialectDistributionItem } from '@/domain/concept/ConceptExplorerDTO';
 
 interface PageProps {
   params: Promise<{ concept: string }>;
 }
 
-interface ConceptLexemeItem {
-  id: string;
-  form: string;
-  ipa?: string | null;
-  dialect?: string | null;
-  partOfSpeech?: string | null;
-  literalMeaning?: string | null;
-  wordFamilyId?: string | null;
-  rootIds?: string[];
-  translations?: {
-    tr?: string | string[];
-    en?: string | string[];
-    ru?: string | string[];
-    ar?: string | string[];
-    [key: string]: string | string[] | undefined;
-  };
-  dialectVariants?: {
-    adyghe?: string;
-    kabardian?: string;
-  } | null;
+function StatCard({ label, value }: { label: string; value: string | number }) {
+  return (
+    <div className="rounded-lg border border-slate-800 bg-slate-900/60 px-4 py-3">
+      <div className="text-xs uppercase tracking-wide text-slate-400">{label}</div>
+      <div className="mt-1 text-lg font-semibold text-slate-100">{value}</div>
+    </div>
+  );
 }
 
-function readJsonSafe<T>(filePath: string, fallback: T): T {
-  try {
-    if (!fs.existsSync(filePath)) return fallback;
-    const raw = fs.readFileSync(filePath, 'utf-8').replace(/^\uFEFF/, '');
-    return JSON.parse(raw) as T;
-  } catch {
-    return fallback;
-  }
+function DialectBar({ item }: { item: DialectDistributionItem }) {
+  const pct = Math.round(item.ratio * 100);
+  const color =
+    item.dialect === 'KBD'
+      ? 'bg-sky-500'
+      : item.dialect === 'ADY'
+        ? 'bg-emerald-500'
+        : 'bg-amber-500';
+  return (
+    <div className="flex items-center gap-3">
+      <span className="w-16 shrink-0 text-sm font-medium text-slate-300">{item.dialect}</span>
+      <div className="h-2 flex-1 overflow-hidden rounded-full bg-slate-800">
+        <div className={`h-full ${color}`} style={{ width: `${pct}%` }} />
+      </div>
+      <span className="w-28 shrink-0 text-right text-xs text-slate-400">
+        {item.lexemeCount} leksem · %{pct}
+      </span>
+    </div>
+  );
 }
 
-function formatTranslation(val?: string | string[]): string {
-  if (!val) return '';
-  if (Array.isArray(val)) return val.filter(Boolean).join(', ');
-  return String(val).trim();
-}
-
-function normalizeGlossLabel(raw: string): string {
-  const clean = String(raw || "").trim();
-  if (!clean) return "";
-  if (clean === clean.toUpperCase() && /[A-ZÇĞİÖŞÜ]/.test(clean)) {
-    return clean.toLocaleLowerCase("tr-TR");
-  }
-  return clean;
-}
-
-function isCircassianScript(text: string): boolean {
-  return /[\u0400-\u04FF]/.test(text);
-}
-
-export default async function ConceptDetailPage({ params }: PageProps) {
+export default async function KavramDetailPage({ params }: PageProps) {
   const { concept } = await params;
-  const decodedConcept = decodeURIComponent(concept).trim();
-  const conceptKey = decodedConcept.toUpperCase();
-
-  const baseDir = path.join(process.cwd(), 'public', 'data', 'linguistic');
-  const conceptWords = readJsonSafe<Record<string, { tr?: string; en?: string; ru?: string; ar?: string; words?: string[] }>>(
-    path.join(baseDir, 'concept-words.json'),
-    {}
-  );
-  const conceptTr = readJsonSafe<Record<string, string>>(
-    path.join(baseDir, 'concept-tr.json'),
-    {}
-  );
-  const rawLexemes = readJsonSafe<any>(path.join(baseDir, 'lexemes.json'), []);
-  const lexemes: ConceptLexemeItem[] = (Array.isArray(rawLexemes) ? rawLexemes : rawLexemes.lexemes ?? []).filter((l: any) => l?.status !== 'uncertain');
-
-  const meta = conceptWords[conceptKey] || conceptWords[decodedConcept] || null;
-  const seedWords = Array.isArray(meta?.words) ? meta.words : [];
-
-  const normQuery = normalizePalochka(decodedConcept).toLowerCase();
-  const normSeeds = new Set(seedWords.map((w) => normalizePalochka(w).toLowerCase()));
-
-  const matchedLexemes = lexemes.filter((l) => {
-    const lexConcept = String((l as any).conceptId || '').toUpperCase();
-    const formNorm = normalizePalochka(String(l.form || '')).toLowerCase();
-    if (lexConcept && lexConcept === conceptKey) return true;
-    if ((!lexConcept || lexConcept === 'UNCLASSIFIED') && normSeeds.has(formNorm)) return true;
-    if (isCircassianScript(decodedConcept) && formNorm === normQuery) return true;
-    return false;
-  });
-
-  // Kavram meta verisi eksikse ilk eslesen maddelerden TR, EN, RU ve AR karsiliklarini cikar
-  const inferredTr = formatTranslation(matchedLexemes.find((l) => formatTranslation(l.translations?.tr))?.translations?.tr);
-  const inferredEn = formatTranslation(matchedLexemes.find((l) => formatTranslation(l.translations?.en))?.translations?.en);
-  const inferredRu = formatTranslation(matchedLexemes.find((l) => formatTranslation(l.translations?.ru))?.translations?.ru);
-  const inferredAr = formatTranslation(matchedLexemes.find((l) => formatTranslation(l.translations?.ar))?.translations?.ar);
-
-  const trLabel = meta?.tr || conceptTr[conceptKey] || conceptTr[decodedConcept] || inferredTr || '';
-  const enLabel = meta?.en || (isCircassianScript(decodedConcept) ? inferredEn : decodedConcept);
-  const ruLabel = meta?.ru || inferredRu || '';
-  const arLabel = meta?.ar || inferredAr || '';
-
-  const existingForms = new Set(
-    matchedLexemes.map((l) => normalizePalochka(String(l.form || '')).toLowerCase())
-  );
-  const syntheticItems: ConceptLexemeItem[] = seedWords
-    .filter((w) => !existingForms.has(normalizePalochka(w).toLowerCase()))
-    .map((w, i) => ({
-      id: `SEED-${conceptKey}-${i}`,
-      form: w,
-      translations: { tr: trLabel, en: enLabel, ru: ruLabel, ar: arLabel },
-    }));
-
-  const allItems: ConceptLexemeItem[] = [...matchedLexemes, ...syntheticItems];
-
-  const familyIds = new Set(allItems.map((l) => l.wordFamilyId).filter(Boolean));
-  const rootIds = new Set(allItems.flatMap((l) => l.rootIds || []).filter(Boolean));
-  const itemIds = new Set(allItems.map((l) => l.id));
-
-  // --- Görev 1: Kavram keşif zinciri (DiscoveryFacade) ---
-  // Not: FileBasedConceptGraphRepository komşuları kürasyon katmanı (~57 tohum kavram) +
-  // lexemes.json veri katmanından (ortak aile/kök) türetir. Mapper eşleyemezse boş döner ve
-  // sayfa mevcut mantıkla devam eder (fallback).
-  let discoveryRelated: Array<{ conceptId: string; score: number; relationType?: string }> = [];
-  try {
-    const discoveryFacade = new DiscoveryFacade(new FileBasedConceptGraphRepository());
-    const discovery = await discoveryFacade.explore(conceptKey, {
-      maxDepth: 2,
-      hints: [decodedConcept, trLabel, ...seedWords.slice(0, 3)].filter(Boolean),
-    });
-    discoveryRelated = (discovery.rankedRelatedConcepts || [])
-      .filter((r: any) => r?.conceptId && String(r.conceptId).toUpperCase() !== conceptKey)
-      .map((r: any) => ({
-        conceptId: String(r.conceptId),
-        score: typeof r.score === 'number' ? r.score : 0.5,
-        relationType: r.relationType,
-      }));
-  } catch {
-    discoveryRelated = []; // keşif başarısızsa sayfa eski davranışla devam eder
-  }
-
-  const relatedLexemes =
-    familyIds.size > 0 || rootIds.size > 0
-      ? lexemes
-          .filter((l) => {
-            if (itemIds.has(l.id)) return false;
-            const sameFamily = l.wordFamilyId && familyIds.has(l.wordFamilyId);
-            const sameRoot = (l.rootIds || []).some((r) => rootIds.has(r));
-            return Boolean(sameFamily || sameRoot);
-          })
-          .slice(0, 12)
-      : [];
-
-  // Temel lemma, yüksek frekans ve kısa kök önceliği ile ana temsilci maddeyi başa al
-  allItems.sort((a: any, b: any) => {
-    const aCommon = String(a.dialect || '').toUpperCase() === 'COMMON' ? 1 : 0;
-    const bCommon = String(b.dialect || '').toUpperCase() === 'COMMON' ? 1 : 0;
-    const aLemma = a.isLemma ? 1 : 0;
-    const bLemma = b.isLemma ? 1 : 0;
-    if (bLemma !== aLemma) return bLemma - aLemma;
-    const aFreq = Number(a.corpusFrequency || 0);
-    const bFreq = Number(b.corpusFrequency || 0);
-    if (bFreq !== aFreq) return bFreq - aFreq;
-    if (bCommon !== aCommon) return bCommon - aCommon;
-    return String(a.form || '').length - String(b.form || '').length;
-  });
-
-  const converter = new DialectConverter();
-  const primaryItem: any = allItems[0] || null;
-  const primaryWord =
-    primaryItem?.form ||
-    seedWords[0] ||
-    (isCircassianScript(decodedConcept) ? decodedConcept : '');
-  const primaryDialect = String(primaryItem?.dialect || '').toUpperCase();
-
-  const adyFromPrimary =
-    primaryItem?.dialectVariants?.adyghe ||
-    (primaryDialect === 'COMMON' || primaryDialect.startsWith('ADY') ? primaryItem?.form : '');
-
-  const kbdFromPrimary =
-    primaryItem?.dialectVariants?.kabardian ||
-    (primaryDialect === 'COMMON' || primaryDialect.startsWith('KBD') ? primaryItem?.form : '');
-
-  const explicitAdy =
-    adyFromPrimary ||
-    allItems.find((l) => String(l.dialect || '').toLowerCase().startsWith('ady'))?.form ||
-    '';
-  const explicitKbd =
-    kbdFromPrimary ||
-    allItems.find((l) => String(l.dialect || '').toLowerCase().startsWith('kbd'))?.form ||
-    '';
-
-  const adyEquivalent =
-    explicitAdy || (primaryWord ? converter.convertWordReverse(primaryWord) : '—');
-  const kbdEquivalent =
-    explicitKbd || (primaryWord ? converter.convertWord(primaryWord) : '—');
-
-  // Lehçe dağılım analizi — DialectAnalyticsService ilk kez UI'a bağlanıyor
-  // (backend/UI kesişim taraması, liste kalemi 3). Servis kbd/ady ayrımı yapar;
-  // COMMON sayısını ayrıca gösteriyoruz (servis kapsamı dışı, sadece görünüm).
-  const dialectAnalysis = DialectAnalyticsService.analyzeConceptDialects(
-    conceptKey,
-    trLabel || enLabel || decodedConcept,
-    allItems.map((item) => ({
-      dialectCode: String(item.dialect || '').toUpperCase(),
-      form: String(item.form || ''),
-    }))
-  );
-  const commonCount = allItems.filter(
-    (i) => String(i.dialect || '').toUpperCase() === 'COMMON'
-  ).length;
-  const maxDialectCount = Math.max(
-    dialectAnalysis.eastDialect.length,
-    dialectAnalysis.westDialect.length,
-    commonCount,
-    1
-  );
-  const discrepancyTr: Record<string, string> = {
-    'Missing East Kabardian representation': 'Doğu (Kabardeyce) temsili eksik',
-    'Missing West Adyghe representation': 'Batı (Adıgece) temsili eksik',
-  };
-
-  const graphRelated: Array<{
-    conceptId: string;
-    label: string;
-    parentConceptId: string;
-    relationType: DiscoveryRelationType;
-    score: number;
-  }> = [];
-  const seenGraphIds = new Set<string>([conceptKey]);
-
-  allItems.slice(0, 20).forEach((item) => {
-    const nodeId = String(item.form || "").trim();
-    if (!nodeId || seenGraphIds.has(nodeId)) return;
-    seenGraphIds.add(nodeId);
-    const trRaw = formatTranslation(item.translations?.tr).split(",")[0]?.trim() || "";
-    const trHint = normalizeGlossLabel(trRaw);
-    graphRelated.push({
-      conceptId: nodeId,
-      label: trHint ? `${nodeId} (${trHint})` : nodeId,
-      parentConceptId: conceptKey,
-      relationType: DiscoveryRelationType.CHILD,
-      score: 0.98,
-    });
-  });
-
-  relatedLexemes.slice(0, 8).forEach((rel) => {
-    const nodeId = String(rel.form || "").trim();
-    if (!nodeId || seenGraphIds.has(nodeId)) return;
-    seenGraphIds.add(nodeId);
-    const relTr = normalizeGlossLabel(formatTranslation(rel.translations?.tr).split(",")[0]?.trim() || "");
-    graphRelated.push({
-      conceptId: nodeId,
-      label: relTr ? `${nodeId} (${relTr})` : nodeId,
-      parentConceptId: conceptKey,
-      relationType: DiscoveryRelationType.ROOT,
-      score: 0.82,
-    });
-  });
-
-  const trTokens = trLabel
-    .toLowerCase()
-    .split(/[,;/\s]+/)
-    .map((t) => t.trim())
-    .filter((t) => t.length >= 3);
-
-  const neighborConcepts: RelatedConceptItem[] = [];
-  if (trTokens.length > 0) {
-    for (const [cKey, cVal] of Object.entries(conceptWords)) {
-      if (cKey === conceptKey) continue;
-      const cTr = String(cVal?.tr || "").toLowerCase();
-      if (trTokens.some((tok) => cTr.includes(tok))) {
-        neighborConcepts.push({
-          targetId: cKey,
-          targetConcept: cKey,
-          relationType: DiscoveryRelationType.RELATED,
-          score: 0.85,
-        });
-        if (neighborConcepts.length >= 6) break;
-      }
-    }
-  }
-
-  neighborConcepts.forEach((nc) => {
-    if (seenGraphIds.has(nc.targetConcept)) return;
-    seenGraphIds.add(nc.targetConcept);
-    const ncTr = normalizeGlossLabel(String(conceptWords[nc.targetConcept]?.tr || ""));
-    graphRelated.push({
-      conceptId: nc.targetConcept,
-      label: ncTr ? `${ncTr} [${nc.targetConcept}]` : nc.targetConcept,
-      parentConceptId: conceptKey,
-      relationType: DiscoveryRelationType.RELATED,
-      score: 0.8,
-    });
-  });
-
-  // --- Görev 1: DiscoveryFacade sonuçlarını grafa ve ilişki listesine birleştir ---
-  discoveryRelated.forEach((dr) => {
-    const nodeId = String(dr.conceptId || '').trim();
-    if (!nodeId || seenGraphIds.has(nodeId)) return;
-    seenGraphIds.add(nodeId);
-    const drTr = normalizeGlossLabel(String(conceptTr[nodeId.toUpperCase()] || conceptWords[nodeId.toUpperCase()]?.tr || ""));
-    graphRelated.push({
-      conceptId: nodeId,
-      label: drTr ? `${drTr} [${nodeId}]` : nodeId,
-      parentConceptId: conceptKey,
-      relationType: DiscoveryRelationType.RELATED,
-      score: Math.min(0.95, Math.max(0.5, dr.score)),
-    });
-    neighborConcepts.push({
-      targetId: nodeId,
-      targetConcept: nodeId,
-      relationType: DiscoveryRelationType.RELATED,
-      score: dr.score,
-    });
-  });
-
-  const cleanRootTr = normalizeGlossLabel(trLabel);
-  const rootNodeTitle = cleanRootTr
-    ? `${cleanRootTr}${enLabel && enLabel.toLowerCase() !== cleanRootTr.toLowerCase() ? ` (${enLabel.toLowerCase()})` : ""}`
-    : decodedConcept;
-
-  const canonicalNetwork = ConceptGraphAdapter.toCanonicalNetwork({
-    rootConceptId: conceptKey,
-    canonicalName: rootNodeTitle,
-    relatedConcepts: graphRelated,
-  });
-
-  const graphData = CytoscapeProjectionAdapter.toCytoscapeFormat(
-    canonicalNetwork
-  ) as CytoscapeElementData;
-
-  const displayTitle = trLabel || enLabel || decodedConcept;
+  const conceptId = decodeURIComponent(concept).trim();
+  const dto: ConceptExplorerDTO = getConceptExplorer(conceptId);
 
   return (
-    <div className="max-w-4xl mx-auto p-6 space-y-6">
-      <div className="flex items-center justify-between gap-3 flex-wrap">
-        <Link
-          href={`/kavram-agi/${encodeURIComponent(conceptKey)}`} 
-          className="text-sm font-medium text-blue-600 hover:text-blue-800 flex items-center gap-1"
-        >
-          ← Kavram Grafiğine Dön
-        </Link>
-        <div className="flex items-center gap-2">
-          {primaryWord && (
-            <Link
-              href={`/sozluk?q=${encodeURIComponent(primaryWord)}`}
-              className="text-xs font-medium text-blue-700 bg-blue-50 hover:bg-blue-100 border border-blue-200 px-3 py-1.5 rounded-lg transition-colors"
-            >
-              📖 Sözlükte Ara ({primaryWord})
-            </Link>
+    <main className="mx-auto max-w-4xl px-4 py-8">
+      {/* Geri dönüş */}
+      <Link href="/kavramlar" className="text-sm text-slate-400 transition-colors hover:text-amber-300">
+        ← Kavramlar
+      </Link>
+
+      {/* Başlık */}
+      <header className="mt-4 border-b border-slate-800 pb-6">
+        <div className="flex flex-wrap items-baseline gap-3">
+          <h1 className="text-3xl font-bold text-slate-100">{dto.title}</h1>
+          {dto.status === 'fallback' ? (
+            <span className="rounded border border-amber-600/50 bg-amber-900/40 px-2 py-0.5 text-xs text-amber-300">
+              kayıt bulunamadı — kavram kataloğu kapsam genişletiliyor
+            </span>
+          ) : (
+            <span className="rounded border border-emerald-600/40 bg-emerald-900/30 px-2 py-0.5 text-xs text-emerald-300">
+              aktif
+            </span>
           )}
-          <Link
-            href="/sozluk/converter"
-            className="text-xs font-medium text-emerald-700 bg-emerald-50 hover:bg-emerald-100 border border-emerald-200 px-3 py-1.5 rounded-lg transition-colors"
-          >
-            ⇄ Lehçe Dönüştürücüde Aç
-          </Link>
         </div>
-      </div>
+        <p className="mt-1 font-mono text-sm text-slate-500">{dto.conceptId}</p>
+      </header>
 
-      {/* Ana Kavram Karti */}
-      <div className="bg-white dark:bg-slate-900 rounded-xl shadow-sm border border-gray-100 dark:border-slate-800 p-6 space-y-4">
-        <div className="flex items-start justify-between gap-4 flex-wrap">
-          <div>
-            <div className="flex items-center gap-2">
-              <span className="text-xs font-semibold text-blue-600 uppercase tracking-wider">
-                Kavram Ağ Detayı
-              </span>
-              <span className="rounded bg-slate-100 px-2 py-0.5 font-mono text-[11px] font-semibold text-slate-600 dark:text-slate-400">
-                #{conceptKey}
-              </span>
-            </div>
-            <h1 className="text-3xl font-bold text-gray-900 dark:text-slate-100 mt-1">{displayTitle}</h1>
-          </div>
-          <RelationBadge type={DiscoveryRelationType.ROOT} showDescription />
+      {/* İstatistikler (REV-1) */}
+      <section className="mt-6" aria-label="Kavram istatistikleri">
+        <div className="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-6">
+          <StatCard label="Leksem" value={dto.stats.lexemeCount} />
+          <StatCard label="Kök" value={dto.stats.rootCount} />
+          <StatCard label="Aile" value={dto.stats.familyCount} />
+          <StatCard label="Örnek" value={dto.stats.exampleCount} />
+          <StatCard label="Eş anlamlı" value={dto.stats.synonymCount} />
+          <StatCard label="Açıklama" value={`%${Math.round(dto.stats.explanationCoverage * 100)}`} />
         </div>
+      </section>
 
-        {/* Çok Dilli Kavram Karşılıkları (TR / EN / RU / AR) */}
-        <div className="grid grid-cols-2 sm:grid-cols-4 gap-2.5 pt-1">
-          <div className="rounded-lg border border-sky-200 bg-sky-50/70 px-3 py-2">
-            <span className="text-[10px] font-bold uppercase tracking-wider text-sky-700">TR · Türkçe</span>
-            <p className="mt-0.5 text-sm font-semibold text-slate-900 dark:text-slate-100 line-clamp-2">{trLabel || '—'}</p>
-          </div>
-          <div className="rounded-lg border border-indigo-200 bg-indigo-50/70 px-3 py-2">
-            <span className="text-[10px] font-bold uppercase tracking-wider text-indigo-700">EN · English</span>
-            <p className="mt-0.5 text-sm font-semibold text-slate-900 dark:text-slate-100 line-clamp-2">{enLabel || '—'}</p>
-          </div>
-          <div className="rounded-lg border border-rose-200 bg-rose-50/70 px-3 py-2">
-            <span className="text-[10px] font-bold uppercase tracking-wider text-rose-700">RU · Русский</span>
-            <p className="mt-0.5 text-sm font-semibold text-slate-900 dark:text-slate-100 line-clamp-2">{ruLabel || '—'}</p>
-          </div>
-          <div className="rounded-lg border border-amber-200 bg-amber-50/70 px-3 py-2">
-            <span className="text-[10px] font-bold uppercase tracking-wider text-amber-800">AR · العربية</span>
-            <p dir="rtl" className="mt-0.5 text-sm font-semibold text-slate-900 dark:text-slate-100 line-clamp-2">{arLabel || '—'}</p>
-          </div>
-        </div>
-
-        {/* Lehçe Karşılıkları */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-1">
-          <div className="rounded-lg border border-slate-200 bg-slate-50 px-4 py-3">
-            <span className="text-[11px] font-semibold uppercase tracking-wider text-slate-500">
-              Adıgece (Batı) Karşılığı
-            </span>
-            <p className="mt-1 font-mono text-lg font-semibold text-slate-900 dark:text-slate-100">{adyEquivalent}</p>
-          </div>
-          <div className="rounded-lg border border-emerald-200 bg-emerald-50/60 px-4 py-3">
-            <span className="text-[11px] font-semibold uppercase tracking-wider text-emerald-700">
-              Kabardeyce (Doğu) Karşılığı
-            </span>
-            <p className="mt-1 font-mono text-lg font-semibold text-emerald-900">
-              {kbdEquivalent}
-            </p>
-          </div>
-        </div>
-
-        {/* Lehçe Dağılımı — DialectAnalyticsService (backend/UI kesişim taraması) */}
-        {allItems.length > 0 && (
-          <div className="rounded-lg border border-violet-200 bg-violet-50/60 px-4 py-3 space-y-2.5">
-            <div className="flex items-center justify-between gap-2 flex-wrap">
-              <span className="text-[11px] font-semibold uppercase tracking-wider text-violet-700">
-                Lehçe Dağılımı
-              </span>
-              {dialectAnalysis.isPerfectMatch ? (
-                <span className="rounded-full bg-emerald-100 px-2.5 py-0.5 text-[10px] font-bold text-emerald-700">
-                  ✓ Her iki lehçe temsil ediliyor
-                </span>
-              ) : (
-                <span className="rounded-full bg-amber-100 px-2.5 py-0.5 text-[10px] font-bold text-amber-700">
-                  {dialectAnalysis.discrepancies
-                    .map((d: string) => discrepancyTr[d] || d)
-                    .join(' · ')}
-                </span>
-              )}
-            </div>
-            <div className="space-y-1.5">
-              {[
-                { label: 'KBD · Kabardeyce (Doğu)', count: dialectAnalysis.eastDialect.length, bar: 'bg-emerald-500' },
-                { label: 'ADY · Adıgece (Batı)', count: dialectAnalysis.westDialect.length, bar: 'bg-sky-500' },
-                { label: 'COMMON · Ortak', count: commonCount, bar: 'bg-slate-400' },
-              ].map((row) => (
-                <div key={row.label} className="flex items-center gap-2 text-xs">
-                  <span className="w-40 shrink-0 font-semibold text-slate-600 dark:text-slate-300">{row.label}</span>
-                  <div className="h-2 flex-1 overflow-hidden rounded-full bg-slate-200/70 dark:bg-slate-700">
-                    <div
-                      className={`h-full rounded-full ${row.bar}`}
-                      style={{ width: `${Math.round((row.count / maxDialectCount) * 100)}%` }}
-                    />
-                  </div>
-                  <span className="w-16 shrink-0 text-right font-mono text-slate-600 dark:text-slate-300">
-                    {row.count} madde
-                  </span>
+      {/* Leksemler */}
+      <section className="mt-8" aria-label="Leksemler">
+        <h2 className="mb-3 text-lg font-semibold text-slate-200">
+          Leksemler <span className="text-sm font-normal text-slate-500">({dto.lexemes.length})</span>
+        </h2>
+        {dto.lexemes.length === 0 ? (
+          <p className="rounded-lg border border-slate-800 bg-slate-900/40 px-4 py-6 text-center text-sm text-slate-500">
+            Bu kavram için henüz eşleştirilmiş kelime kaydı bulunamadı.
+          </p>
+        ) : (
+          <ul className="space-y-2">
+            {dto.lexemes.map((lx) => (
+              <li key={lx.id} className="rounded-lg border border-slate-800 bg-slate-900/40 px-4 py-3">
+                <div className="flex flex-wrap items-baseline gap-x-3 gap-y-1">
+                  <Link
+                    href={`/lexeme/${lx.id}`}
+                    className="text-lg font-semibold text-slate-100 hover:text-amber-300"
+                  >
+                    {lx.lemma}
+                  </Link>
+                  {lx.pos && (
+                    <span className="rounded bg-slate-800 px-1.5 py-0.5 text-xs text-slate-400">{lx.pos}</span>
+                  )}
+                  {lx.dialects.map((d) => (
+                    <span
+                      key={d}
+                      className={`rounded px-1.5 py-0.5 text-xs ${
+                        d === 'KBD'
+                          ? 'bg-sky-950 text-sky-300'
+                          : d === 'ADY'
+                            ? 'bg-emerald-950 text-emerald-300'
+                            : 'bg-amber-950 text-amber-300'
+                      }`}
+                    >
+                      {d}
+                    </span>
+                  ))}
                 </div>
-              ))}
-            </div>
+                {lx.explanation && <p className="mt-1 text-sm text-slate-400">{lx.explanation}</p>}
+                {lx.example && <p className="mt-1 text-sm italic text-slate-500">{lx.example}</p>}
+              </li>
+            ))}
+          </ul>
+        )}
+      </section>
+
+      {/* Kökler (REV-2) */}
+      <section className="mt-8" aria-label="Kökler">
+        <h2 className="mb-3 text-lg font-semibold text-slate-200">
+          Kökler <span className="text-sm font-normal text-slate-500">({dto.roots.length})</span>
+        </h2>
+        {dto.roots.length === 0 ? (
+          <p className="text-sm text-slate-500">Kayıt bulunamadı.</p>
+        ) : (
+          <div className="flex flex-wrap gap-2">
+            {dto.roots.map((r) => (
+              <span
+                key={r.id}
+                className="rounded-full border border-slate-700 bg-slate-900/60 px-3 py-1 text-sm text-slate-300"
+                title={r.id}
+              >
+                {r.label}
+              </span>
+            ))}
           </div>
         )}
+      </section>
 
-        <p className="text-gray-600 dark:text-slate-400 text-sm leading-relaxed">
-          Bu kavram için sözlük veritabanında{' '}
-          <strong className="text-slate-900 dark:text-slate-100">{allItems.length} Çerkesçe madde</strong>
-          {relatedLexemes.length > 0 && (
-            <>
-              {' '}
-              ve aynı kökten türeyen{' '}
-              <strong className="text-slate-900 dark:text-slate-100">{relatedLexemes.length} akraba kelime</strong>
-            </>
-          )}{' '}
-          listelenmektedir.
-        </p>
-      </div>
-
-      {/* Kavrama Bagli Cerkesce Kelimeler Listesi */}
-      {allItems.length > 0 ? (
-        <section className="bg-white dark:bg-slate-900 rounded-xl shadow-sm border border-gray-100 dark:border-slate-800 p-6 space-y-4">
-          <div className="flex items-center justify-between">
-            <h2 className="text-lg font-bold text-slate-900 dark:text-slate-100">
-              Bu Kavrama Bağlı Çerkesçe Kelimeler ({allItems.length})
-            </h2>
-            <span className="text-xs text-slate-500">Detay için kelimeye tıklayın</span>
+      {/* Kelime Aileleri (REV-2) */}
+      <section className="mt-8" aria-label="Kelime aileleri">
+        <h2 className="mb-3 text-lg font-semibold text-slate-200">
+          Kelime Aileleri <span className="text-sm font-normal text-slate-500">({dto.families.length})</span>
+        </h2>
+        {dto.families.length === 0 ? (
+          <p className="text-sm text-slate-500">Kayıt bulunamadı.</p>
+        ) : (
+          <div className="flex flex-wrap gap-2">
+            {dto.families.map((f) => (
+              <span
+                key={f.id}
+                className="rounded-full border border-slate-700 bg-slate-900/60 px-3 py-1 text-sm text-slate-300"
+                title={f.id}
+              >
+                {f.label}
+              </span>
+            ))}
           </div>
+        )}
+      </section>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
-            {allItems.map((item) => {
-              const trText = formatTranslation(item.translations?.tr) || trLabel;
-              const enText = formatTranslation(item.translations?.en);
-              const ruText = formatTranslation(item.translations?.ru);
-              const arText = formatTranslation(item.translations?.ar);
-              const isSynthetic = item.id.startsWith('SEED-');
-              const targetHref = isSynthetic
-                ? `/sozluk?q=${encodeURIComponent(item.form)}`
-                : `/lexeme/${encodeURIComponent(item.id)}`;
-
-              return (
-                <Link
-                  key={item.id}
-                  href={targetHref}
-                  className="group rounded-xl border border-slate-200 dark:border-slate-800 bg-slate-50/60 dark:bg-slate-800/60 hover:bg-blue-50/50 dark:hover:bg-indigo-950/40 hover:border-blue-300 dark:hover:border-indigo-700 p-4 transition-all flex flex-col justify-between gap-2"
-                >
-                  <div>
-                    <div className="flex items-center justify-between gap-2">
-                      <span className="text-xl font-bold text-slate-900 dark:text-slate-100 group-hover:text-blue-700">
-                        {item.form}
-                      </span>
-                      <div className="flex items-center gap-1.5">
-                        {item.dialect && (
-                          <span className="rounded bg-white border border-slate-200 px-2 py-0.5 text-[10px] font-bold uppercase text-slate-600 dark:text-slate-400">
-                            {item.dialect}
-                          </span>
-                        )}
-                        {item.partOfSpeech && (
-                          <span className="rounded bg-indigo-50 px-2 py-0.5 text-[10px] font-semibold text-indigo-700">
-                            {item.partOfSpeech}
-                          </span>
-                        )}
-                      </div>
-                    </div>
-
-                    {item.ipa && (
-                      <div className="text-xs font-mono text-slate-500 mt-0.5">[{item.ipa}]</div>
-                    )}
-
-                    {/* Çok dilli çeviri satırları */}
-                    <div className="mt-2 space-y-1">
-                      {trText && (
-                        <p className="text-sm font-medium text-slate-800 dark:text-slate-200">
-                          <span className="inline-block w-7 text-[10px] font-bold text-sky-700">TR</span>
-                          {trText}
-                        </p>
-                      )}
-                      {enText && (
-                        <p className="text-xs text-slate-600 dark:text-slate-400">
-                          <span className="inline-block w-7 text-[10px] font-bold text-indigo-700">EN</span>
-                          {enText}
-                        </p>
-                      )}
-                      {ruText && (
-                        <p className="text-xs text-slate-700 dark:text-slate-300">
-                          <span className="inline-block w-7 text-[10px] font-bold text-rose-700">RU</span>
-                          {ruText}
-                        </p>
-                      )}
-                      {arText && (
-                        <p className="text-xs text-slate-700 dark:text-slate-300 flex items-center gap-1.5">
-                          <span className="inline-block w-7 text-[10px] font-bold text-amber-800 shrink-0">AR</span>
-                          <span dir="rtl">{arText}</span>
-                        </p>
-                      )}
-                    </div>
-
-                    {item.literalMeaning && (
-                      <p className="text-xs italic text-amber-800 mt-1.5">
-                        Birebir: “{item.literalMeaning}”
-                      </p>
-                    )}
-                  </div>
-
-                  <div className="pt-2 border-t border-slate-200/70 flex items-center justify-between text-[11px] text-slate-500">
-                    <span>
-                      ADY: <strong className="text-slate-700 dark:text-slate-300">{converter.convertWordReverse(item.form)}</strong> · KBD:{' '}
-                      <strong className="text-slate-700 dark:text-slate-300">{converter.convertWord(item.form)}</strong>
-                    </span>
-                    <span className="font-semibold text-blue-600 group-hover:translate-x-0.5 transition-transform">
-                      İncele →
-                    </span>
-                  </div>
-                </Link>
-              );
-            })}
+      {/* Lehçe Dağılımı */}
+      <section className="mt-8" aria-label="Lehçe dağılımı">
+        <h2 className="mb-3 text-lg font-semibold text-slate-200">Lehçe Dağılımı</h2>
+        {dto.dialectDistribution.length === 0 ? (
+          <p className="text-sm text-slate-500">Kayıt bulunamadı.</p>
+        ) : (
+          <div className="space-y-2">
+            {dto.dialectDistribution.map((item) => (
+              <DialectBar key={item.dialect} item={item} />
+            ))}
           </div>
-        </section>
-      ) : (
-        <div className="p-4 bg-blue-50 border border-blue-100 rounded-lg text-blue-800 text-sm">
-          ℹ️ <strong>&quot;{decodedConcept}&quot;</strong> kavramı için henüz eşleştirilmiş kelime kaydı bulunamadı.
-        </div>
-      )}
+        )}
+      </section>
 
-      {relatedLexemes.length > 0 && (
-        <section className="bg-white dark:bg-slate-900 rounded-xl shadow-sm border border-gray-100 dark:border-slate-800 p-6 space-y-3">
-          <h2 className="text-base font-bold text-slate-900 dark:text-slate-100">
-            Aynı Kök ve Kelime Ailesinden İlişkili Sözcükler ({relatedLexemes.length})
+      {/* Eş anlamlılar */}
+      {dto.synonyms.length > 0 && (
+        <section className="mt-8" aria-label="Eş anlamlılar">
+          <h2 className="mb-3 text-lg font-semibold text-slate-200">
+            Eş Anlamlılar <span className="text-sm font-normal text-slate-500">({dto.synonyms.length})</span>
           </h2>
           <div className="flex flex-wrap gap-2">
-            {relatedLexemes.map((rel) => {
-              const relTr = formatTranslation(rel.translations?.tr);
-              return (
-                <Link
-                  key={rel.id}
-                  href={`/lexeme/${encodeURIComponent(rel.id)}`}
-                  className="inline-flex items-center gap-1.5 rounded-lg border border-slate-200 bg-slate-50 hover:bg-emerald-50 hover:border-emerald-300 px-3 py-1.5 text-sm transition-colors"
-                >
-                  <span className="font-bold text-slate-900 dark:text-slate-100">{rel.form}</span>
-                  {relTr && <span className="text-xs text-slate-500">— {relTr}</span>}
-                </Link>
-              );
-            })}
+            {dto.synonyms.map((s) => (
+              <span
+                key={s}
+                className="rounded-full border border-slate-700 bg-slate-900/60 px-3 py-1 text-sm text-slate-300"
+              >
+                {s}
+              </span>
+            ))}
           </div>
         </section>
       )}
-
-      
-
-      {neighborConcepts.length > 0 && (
-        <ConceptRelationList
-          title={`İlişkili Kavram Ağları (${neighborConcepts.length})`}
-          items={neighborConcepts.map((nc) => ({
-            ...nc,
-            targetConcept: conceptWords[nc.targetConcept]?.tr
-              ? `${conceptWords[nc.targetConcept].tr} (${nc.targetConcept})`
-              : nc.targetConcept,
-          }))}
-        />
-      )}
-    </div>
+    </main>
   );
 }
