@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-09T23:39:10.182Z",
+  "generatedAt": "2026-12-10T00:14:33.453Z",
   "posDistribution": {
-    "noun": 18604,
+    "noun": 18605,
     "verb": 15823,
     "adj": 3285,
     "part": 90,
@@ -19,9 +19,16 @@
   "posEmpty": 0,
   "invalidPos": 0,
   "posMismatch": 0,
-  "formDuplicateGroups": 40,
-  "formDuplicateRecords": 86,
+  "formDuplicateGroups": 41,
+  "formDuplicateRecords": 88,
   "duplicateGroups": [
+    {
+      "form": "фэ",
+      "ids": [
+        "L-FE",
+        "L-FE-2"
+      ]
+    },
     {
       "form": "тырку",
       "ids": [
