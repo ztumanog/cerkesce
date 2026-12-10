@@ -525,8 +525,13 @@ export const CONCEPT_REGISTRY = {
 export type ConceptName = keyof typeof CONCEPT_REGISTRY;
 export type ConceptId = (typeof CONCEPT_REGISTRY)[ConceptName];
 
+import conceptsData from '../../../public/data/linguistic/concepts.json';
 
-
+export interface ConceptCatalogEntry {
+  id: string;
+  tr: string;
+  status: string;
+}
 
 export interface ConceptDisplayName {
   tr: string;
@@ -534,16 +539,36 @@ export interface ConceptDisplayName {
   ady?: string;
 }
 
+const rawConcepts = Array.isArray(conceptsData)
+  ? (conceptsData as ConceptCatalogEntry[])
+  : [];
+
+const CONCEPT_CATALOG_BY_ID = new Map<string, ConceptCatalogEntry>(
+  rawConcepts
+    .filter((item) => item && typeof item.id === 'string' && item.id.trim().length > 0)
+    .map((item) => [item.id.trim(), item])
+);
+
+export function getConceptCatalogEntry(conceptId: string): ConceptCatalogEntry | undefined {
+  if (typeof conceptId !== 'string') return undefined;
+  const key = conceptId.trim();
+  if (!key) return undefined;
+  return CONCEPT_CATALOG_BY_ID.get(key);
+}
+
 export function getConceptDisplayName(conceptId: string): ConceptDisplayName | undefined {
+  const entry = getConceptCatalogEntry(conceptId);
+  const tr = entry?.tr?.trim();
+  if (tr) {
+    return { tr };
+  }
   return { tr: conceptId };
 }
 
 export function getConceptDisplayNameTr(conceptId: string): string {
-  return conceptId;
+  return getConceptDisplayName(conceptId)?.tr ?? conceptId;
 }
 
 export function getConceptDisplayNameKbd(conceptId: string): string {
-  return conceptId;
+  return getConceptDisplayName(conceptId)?.kbd ?? conceptId;
 }
-
-
