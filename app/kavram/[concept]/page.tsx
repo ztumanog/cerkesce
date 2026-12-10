@@ -26,6 +26,8 @@ import {
 } from '@radix-ui/themes';
 import { getConceptExplorer } from '@/domain/concept/ConceptExplorerService';
 import type { ConceptExplorerDTO, DialectDistributionItem } from '@/domain/concept/ConceptExplorerDTO';
+import { ConceptGraphCanvas } from '@/ui/components/discovery/ConceptGraphCanvas';
+import type { CytoscapeElementData } from '@/ui/components/discovery/ConceptGraphCanvas';
 
 interface PageProps {
   params: Promise<{ concept: string }>;
@@ -50,9 +52,9 @@ function StatCard({ label, value }: { label: string; value: string | number }) {
       >
         {label}
       </Text>
-      <Heading as="div" size="5" mt="1">
+      <Text as="div" size="5" weight="bold" mt="1">
         {value}
-      </Heading>
+      </Text>
     </Card>
   );
 }
@@ -73,6 +75,23 @@ function DialectRow({ item }: { item: DialectDistributionItem }) {
       </Text>
     </Flex>
   );
+}
+
+function toCytoscapeData(graph: NonNullable<ConceptExplorerDTO['graph']>): CytoscapeElementData {
+  const relMap: Record<string, string> = {
+    HAS_LEXEME: 'CHILD',
+    HAS_ROOT: 'ROOT',
+    HAS_FAMILY: 'ROOT',
+    FAMILY_HAS_ROOT: 'ROOT',
+  };
+  return {
+    nodes: graph.nodes.map((n) => ({
+      data: { id: n.id, label: n.label, nodeType: n.nodeType, dialect: n.dialect },
+    })),
+    edges: graph.edges.map((e) => ({
+      data: { source: e.source, target: e.target, relationType: relMap[e.relation] ?? 'CHILD' },
+    })),
+  };
 }
 
 export default async function KavramDetailPage({ params }: PageProps) {
@@ -119,6 +138,24 @@ export default async function KavramDetailPage({ params }: PageProps) {
           <StatCard label="Açıklama" value={`%${Math.round(dto.stats.explanationCoverage * 100)}`} />
         </Grid>
       </Section>
+
+      {/* Kavram Grafiği */}
+      {dto.graph && dto.graph.nodes.length > 0 && (
+        <Section size="1">
+          <Heading size="4" mb="3">
+            Kavram Grafiği{' '}
+            <Text size="2" color="gray" weight="regular">
+              ({dto.graph.nodes.length} düğüm · {dto.graph.edges.length} kenar)
+            </Text>
+          </Heading>
+          <ConceptGraphCanvas data={toCytoscapeData(dto.graph)} rootLabel={dto.title} />
+          {dto.graph.truncated && (
+            <Text as="p" size="1" color="gray" mt="2">
+              Grafik 100 leksem ile sınırlandı — tamamı gösterilmiyor.
+            </Text>
+          )}
+        </Section>
+      )}
 
       {/* Leksemler */}
       <Section size="1">
