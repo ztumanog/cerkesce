@@ -251,6 +251,26 @@ if (fs.existsSync(WORD_FAMILIES_PATH)) {
   checks.push(['Yetim concept (whitelist disi, kullanilmayan)', orphanConcepts, 0]);
   checks.push(['Mukerrer concept id (concepts.json)', conceptDup, 0]);
   checks.push(['Bos TR / gecersiz status (concepts.json)', conceptEmptyTr + conceptBadStatus, 0]);
+
+  // SPRINT-CE-ENRICH-01: cok dilli etiket kapsamasi (gerileme sinirlari)
+  // Baseline (2026-12-11): EN 11.111 / RU 10.935 / AR 9.609 dolu kayit.
+  // Eksik sayilari ust sinir olarak izleriz; kapsam buyudukce limitler
+  // asagi cekilir (veri kaybini gerileme olarak yakalar).
+  const conceptTotal = concepts.length;
+  let enMissing = 0;
+  let ruMissing = 0;
+  let arMissing = 0;
+  for (const c of concepts) {
+    if (typeof c.en !== 'string' || !c.en.trim()) enMissing += 1;
+    if (typeof c.ru !== 'string' || !c.ru.trim()) ruMissing += 1;
+    if (typeof c.ar !== 'string' || !c.ar.trim()) arMissing += 1;
+  }
+  // Izin verilen maksimum eksik: baseline eksigi + %1 serbesti (yeni kayitlar
+  // ilk anda etiketsiz gelebilir; ayni anda kucuk kayiplari yakalar)
+  const slack = Math.ceil(conceptTotal * 0.01);
+  checks.push([`EN etiketi eksik kavram (${conceptTotal - enMissing} dolu)`, enMissing, conceptTotal - 11111 + slack]);
+  checks.push([`RU etiketi eksik kavram (${conceptTotal - ruMissing} dolu)`, ruMissing, conceptTotal - 10935 + slack]);
+  checks.push([`AR etiketi eksik kavram (${conceptTotal - arMissing} dolu)`, arMissing, conceptTotal - 9609 + slack]);
 }
 
 console.log('='.repeat(60));
