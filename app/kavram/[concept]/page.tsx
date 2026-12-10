@@ -171,6 +171,27 @@ export default async function KavramDetailPage({ params }: PageProps) {
         )}
       </Section>
 
+      {/* Örnekler */}
+      {dto.examples.length > 0 && (
+        <Section size="1">
+          <Heading size="4" mb="3">
+            Örnekler{' '}
+            <Text size="2" color="gray" weight="regular">
+              ({dto.examples.length})
+            </Text>
+          </Heading>
+          <Flex direction="column" gap="2">
+            {dto.examples.map((ex, i) => (
+              <Card key={i} variant="surface">
+                <Text size="2" color="gray" style={{ fontStyle: 'italic' }}>
+                  {ex}
+                </Text>
+              </Card>
+            ))}
+          </Flex>
+        </Section>
+      )}
+
       {/* Kökler (REV-2) */}
       <Section size="1">
         <Heading size="4" mb="3">
@@ -220,6 +241,20 @@ export default async function KavramDetailPage({ params }: PageProps) {
           </Flex>
         )}
       </Section>
+
+      {/* Kökenbilim */}
+      {dto.etymology?.notes && (
+        <Section size="1">
+          <Heading size="4" mb="3">
+            Kökenbilim
+          </Heading>
+          <Card variant="surface">
+            <Text size="2" color="gray">
+              {dto.etymology.notes}
+            </Text>
+          </Card>
+        </Section>
+      )}
 
       {/* Lehçe Dağılımı */}
       <Section size="1">
@@ -314,6 +349,27 @@ export default async function KavramDetailPage({ params }: PageProps) {
           </Flex>
         </Section>
       )}
+      {/* İlgili Kavramlar */}
+      {dto.relatedConcepts && dto.relatedConcepts.length > 0 && (
+        <Section size="1">
+          <Heading size="4" mb="3">
+            İlgili Kavramlar{' '}
+            <Text size="2" color="gray" weight="regular">
+              ({dto.relatedConcepts.length})
+            </Text>
+          </Heading>
+          <Flex gap="2" wrap="wrap">
+            {dto.relatedConcepts.map((rc) => (
+              <Link key={rc} href={`/kavram/${encodeURIComponent(rc)}`} style={{ textDecoration: 'none' }}>
+                <Badge variant="soft" size="2" color="blue">
+                  {rc}
+                </Badge>
+              </Link>
+            ))}
+          </Flex>
+        </Section>
+      )}
+
     </Container>
   );
 }
