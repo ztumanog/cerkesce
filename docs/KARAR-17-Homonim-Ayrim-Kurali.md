@@ -921,6 +921,35 @@ hayvan), тат `ETHNONYM→TAT` (tat — Kafkas İran halkı; ALBANIAN/KYRGYZ
 bu tarama kalan 3'ü yakaladı; dilimin 52/55'i ilk geçişte doğruydu.
 Veri commit'i paralel paketi bekliyor.
 
+**KARAR-16 Concept Batch 44 (2026-12-10, UYGULANDI — denetim turu 22,
+dilim 1615–1669, Amaltus KR-40k teyitli):** **23 düzeltme** + **12 yeni
+kavram** (SHEPHERD_GREETING, SHOULDER, TIPTOE_LIMP, SHEEPSKIN,
+HOARSE_VOICE, PROGRAM, PARSNIP, ANGEL_OF_DEATH, CZECH, TWIG, SLAM_SHUT,
+GROW_MUDDY) + **9 registry değer düzeltmesi** (BODY_PART 'burun'→'vücut
+bölümü, organ', SOCK_LEGWARMER 'çerkes dansları'→'tozluk, yün
+çorap/dolak', BUILDING_MATERIAL 'ekipman'→'yapı/inşaat malzemesi', MONTH
+'ay (takvim'→'ay (takvim)', VEGETABLE 'Domates'→'sebze', EXHAUSTED
+'azrail'→'bitkin, tükenmiş', DOCUMENT 'liste'→'belge, evrak', FOR
+'kiz kardes'→'için, amacıyla', TUBERCULOSIS 'Verem'→'verem, tüberküloz') +
+**12 çeviri düzeltmesi** (уащхъуэ 'Uaçхъуэ'→'Uaşhuo' — son `trCyrillic:
+1 → 0`, дамащхьэ, лъапэрыфэ 'çerkes dansları', дыжь, аргъей 'BALIK
+som~ı', программэ, къайгъэншэу, гыныху, псэхэх 'soluklanma, mola',
+егъэдэн 'ikna, etmek, razı', зэтеуэн 'üst üste vurmak', къэутхъуэн) + **1
+POS düzeltmesi** (`L-VERIFIED-01779` кхъуэн `verb → noun`: Amaltus
+свиноматка). `validate:data 22/22` PASS.
+Öne çıkanlar: бохъу `PLANT_JUICE→SHEPHERD_GREETING`, дамащхьэ
+`BODY_PART→SHOULDER`, лъапэрыфэ `SOCK_LEGWARMER→TIPTOE_LIMP`, дыжь
+`SILVER→SHEEPSKIN`, макъей `PLANT_JUICE→HOARSE_VOICE`, программэ
+`YAZILIM→PROGRAM`, къайгъэншэу `KALMYK→PEACEFULLY`, къэбзеин
+`FOR→LICK_CLEAN`, поляк `MAN→POLISH`, май `MONTH→MAY`, гыныху
+`VEGETABLE→PARSNIP`, псэхэх `EXHAUSTED→ANGEL_OF_DEATH`, егъэдэн
+`BIG_WORK→PERSUADE`, чех `ETHNONYM→CZECH`, чымпэ `TREE→TWIG`, лэжьэрей
+`WORK→DILIGENT`, убэ `POOR→SLANDER`, договор `DOCUMENT→THE_CONTRACT`,
+зэтеуэн `FALL→SLAM_SHUT`, медаль `CONE→MEDAL`, мэлыжьыхь `TIME→APRIL`,
+къэутхъуэн `FOR→GROW_MUDDY`, тхьэмбылей `DISEASE→TUBERCULOSIS`.
+**Denetim ilerlemesi:** ~1.200/2.875 orijinal (tur 1–22; 422 düzeltme;
+sıradaki: turu 23, dilim 1670+).
+
 **Batch 36 düzeltmesi — тэрэз homonim ayrımı (2026-12-06, kullanıcı kaynak
 teyitli — native speaker; дыгэ-урыс + Адыгэбзэ псалъалъэ):** тэрэз **I** =
 см. тэмэм (doğru/tam) → L-TEREZ concept `CORRECT` **doğru çıktı**, Batch 36'da
