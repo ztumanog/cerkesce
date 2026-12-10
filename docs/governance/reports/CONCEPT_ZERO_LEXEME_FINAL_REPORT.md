@@ -7,8 +7,8 @@
 
 | Sınıf | Karar | Adet |
 |---|---|---|
-| A — Korunacak | KEEP | 4 |
-| B — Araştırılacak | INVESTIGATE | 28 |
+| A — Korunacak | KEEP | 3 |
+| B — Araştırılacak | INVESTIGATE | 29 |
 | C — Yetim | REMOVE (öneri, uygulanmadı) | 933 |
 | **Toplam** | | **965** |
 
@@ -21,15 +21,16 @@
 - **+19 kayıt** Yetim → Araştırılacak'a geçmiş (sınıflandırma rafine edilmiş).
 - **Düzeltme:** Konsolidasyon raporundaki "B-Yetim / C-Araştırılacak" etiketi terstir.
   Doğrusu: **B = Araştırılacak, C = Yetim** (B listesindeki CAUSATIVE/ACT/ADV örüntüsü kanıtlar).
+- Mimar kararı (2026-12-11): Dosyadaki A=4 sayımı, ABADZEKHI'nin INVESTIGATE'e alınmasıyla nihai kararda A=3, B=29 olur. Toplam değişmez (965). BACKLOG-CE-001 Faz A+B kabul edildi.
 
 ## 3. Karar Tablosu (tam liste — 965 kayıt)
 
 | Concept ID | Sınıf | Karar |
 |---|---|---|
-| `ABADZEKHI` | A | KEEP |
 | `ABDZAKH` | A | KEEP |
 | `ABZ` | A | KEEP |
 | `VERNACULAR` | A | KEEP |
+| `ABADZEKHI` | B | INVESTIGATE |
 | `ABLE_TO_GATHER` | B | INVESTIGATE |
 | `ABOUT` | B | INVESTIGATE |
 | `ACCIDENTAL_ENTANGLE` | B | INVESTIGATE |
@@ -997,11 +998,10 @@
 - **ABDZAKH** — concepts.json active + whitelist VAR → KEEP doğrulandı. Çerkesçe: **абэдзэхэ** (ana, KBD/Doğu) / абдзах (varyant, ADY/Batı).
 - **ABZ** — concepts.json active + whitelist VAR → KEEP doğrulandı. Çerkesçe: **абазэ**.
 - **VERNACULAR** — concepts.json active + whitelist VAR → KEEP doğrulandı. Çerkesçe: **цIыхубзэ** (цIыху + бзэ = insan + dil). Not: цIыхубз (э'siz) = kadın, ayrı kelime — karıştırılmamalı.
-- **ABADZEKHI** — concepts.json'da YOK + whitelist'te YOK (yalnız concept-tr.json + A grubunda) → KEEP **doğrulanamadı**.
-    - ABADZEKHI (Abzeh) ile ABDZAKH (Abazah) aynı boy ise ABADZEKHI mükerrerdir, ABDZAKH ile birleştirilmeli.
-    - Ayrı kavram ise concepts.json + whitelist'e eklenmeli. Karar mimara ait.
-- DIL → balık tipi yanlış pozitif bu 4'te görülmedi; ABADZEKHI tutarsızlığı Faz B'nin yakaladığı gerçek bulgudur.
-- ABADZEKHI kararı çıkmadan C grubundaki REMOVE etiketleri uygulamaya alınmaz.
+- **ABADZEKHI** — concepts.json'da YOK + whitelist'te YOK → Mimar kararı (2026-12-11): **INVESTIGATE** (KEEP de REMOVE de değil; B grubuna alındı).
+    - Soruşturma sorusu: ABADZEKHI (Abzeh) ile ABDZAKH (Abazah) aynı boy mu (mükerrer → birleştir) yoksa ayrı kavram mı (concepts.json + whitelist'e ekle)?
+  - DIL → balık tipi yanlış pozitif bu 4'te görülmedi; ABADZEKHI tutarsızlığı Faz B'nin yakaladığı gerçek bulgudur.
+- C grubundaki REMOVE etiketleri, mimarın ayrı onayı olmadan uygulamaya alınmaz.
 
 ## 5. Faz C Notu — Silme kararı
 
