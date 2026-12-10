@@ -1,15 +1,27 @@
 {
-  "generatedAt": "2026-12-10T13:29:41.995Z",
+  "generatedAt": "2026-12-10T13:40:40.654Z",
   "emptyConceptIds": 0,
   "legacyConceptIdRecords": 0,
   "legacyConceptIdValues": 0,
   "conceptIdMismatch": 0,
   "conceptFieldMismatch": 0,
-  "wfDanglingConceptRefs": 15,
-  "wfDanglingConceptValues": 14,
+  "wfDanglingConceptRefs": 19,
+  "wfDanglingConceptValues": 19,
   "emptyConceptSamples": [],
   "legacyRecordSamples": [],
   "wfDanglingSamples": [
+    {
+      "wfId": "WF-1E",
+      "dangling": [
+        "APPLY_TO_MOUTH"
+      ]
+    },
+    {
+      "wfId": "WF-1UEKHU",
+      "dangling": [
+        "BE_BUSY"
+      ]
+    },
     {
       "wfId": "WF-BZA",
       "dangling": [
@@ -43,6 +55,7 @@
     {
       "wfId": "WF-PE",
       "dangling": [
+        "PALE_LIPPED",
         "SOCK_LEGWARMER"
       ]
     },
@@ -71,9 +84,21 @@
       ]
     },
     {
+      "wfId": "WF-WA",
+      "dangling": [
+        "IN_SPEECH"
+      ]
+    },
+    {
       "wfId": "WF-1U-",
       "dangling": [
         "MAKE_HIT_TARGET_AT"
+      ]
+    },
+    {
+      "wfId": "WF-TS1E",
+      "dangling": [
+        "ACT_IMPUDENT"
       ]
     },
     {
