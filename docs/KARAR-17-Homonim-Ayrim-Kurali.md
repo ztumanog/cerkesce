@@ -1040,6 +1040,8 @@ senkronizasyonu (`7 → 0`)**. `validate:data 22/22` PASS.
 
 **KARAR-16 / Öncelik 2 — Concept Batch 56 (2026-12-10, UYGULANDI — Denetim dışı `37.349` kayıt içi ilk tarama: İngilizce/gürültü `tr` + Türkçe sızmış `en` + `CH_`/`AUTO_`/`PH_` kavram ID temizliği, script `_inceleme/karar16_p2_batch56.py`):** **225 `translations.tr` düzeltmesi** (`experience`, `written`, `yawn`, `bellow`, `honey. pox`, `adverb. twice`, `wuç`→`uc`, `sırkülâsyon`, `ankastıre` vb.), **135 `translations.en` düzeltmesi** (İngilizce alana sızmış Türkçe kelimeler temizlendi) ve **205 kavram düzeltmesi** (`CH_*`/`AUTO_*`/`PH_*`/`USED_TO_*` kazıma kalıntıları + bariz yanlış `DEER`/`DECAY`/`CONE`/`SEA` etiketleri; `concept-tr.json` içinde `53` ölü gürültü anahtarı budandı, `16.079` anahtar, `missing_concept_tr=0`, `roots=52`, `word_families=123` senkron). `validate:data` 22/22 PASS.
 
+**KARAR-16 / Öncelik 2 — Concept Batch 57 (2026-12-10, UYGULANDI — Kök-yayılımlı kirli kavram kümeleri Dalgası 1: `CONE`, `DECAY`, `PLANT_JUICE`, `SEA`, `DEER`, `MELODY`, `CARTRIDGE`, `YARD`, `GREEN`, `NOT`, `SOLE`, script `_inceleme/karar16_p2_batch57.py`):** **776 kavram düzeltmesi** (`448` mevcut kanonik anahtar yeniden kullanımı + `234` yeni kavram; `concept-tr.json` toplam `16.313` anahtar, `missing_concept_tr=0`), **174 `translations.tr` düzeltmesi** (`мысакъ`→`'dikkatsiz'`, `фэн` `'sığırtmaç'`→boza, `хъуэпсырджэн` `'geyik'`→`'ceylan'`, `zhy` artıkları, `мüezzın`/`polıs`/`bordür` vb.) ve **70 `translations.en` düzeltmesi** (`word_families=165` senkron). `validate:data` 22/22 PASS.
+
 **KARAR-16 Concept Batch 44 (2026-12-10, UYGULANDI — denetim turu 22
 artıkları, paralel kayıttaki düzeltmelerin ardından kalan, Amaltus
 KR-40k teyitli):** **4 düzeltme** + **3 yeni kavram** (ABLUTION,
