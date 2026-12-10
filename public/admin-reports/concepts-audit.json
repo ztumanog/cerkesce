@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-10T01:03:59.689Z",
+  "generatedAt": "2026-12-10T09:41:20.760Z",
   "emptyConceptIds": 0,
   "legacyConceptIdRecords": 0,
   "legacyConceptIdValues": 0,
   "conceptIdMismatch": 0,
   "conceptFieldMismatch": 0,
-  "wfDanglingConceptRefs": 4,
-  "wfDanglingConceptValues": 4,
+  "wfDanglingConceptRefs": 5,
+  "wfDanglingConceptValues": 5,
   "emptyConceptSamples": [],
   "legacyRecordSamples": [],
   "wfDanglingSamples": [
@@ -32,6 +32,12 @@
       "wfId": "WF-CHYR",
       "dangling": [
         "WEREWOLF"
+      ]
+    },
+    {
+      "wfId": "WF-KLUB",
+      "dangling": [
+        "KULUP"
       ]
     }
   ]

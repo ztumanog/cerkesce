@@ -878,6 +878,37 @@ conceptId` senkronizasyonu (`111 → 0`)**. `validate:data 22/22` PASS.
 **Denetim ilerlemesi:** ~1.090/2.875 orijinal (tur 1–20; 374 düzeltme;
 sıradaki: turu 21, dilim 1560+).
 
+**KARAR-16 Concept Batch 42 (2026-12-10, UYGULANDI — denetim turu 21,
+dilim 1560–1614, Amaltus KR-40k teyitli):** **22 düzeltme** + **16 yeni
+kavram** (GOALKEEPER, WOODEN_MALLET, TEETOTALER, NASAL_VOICED, PHILOLOGY,
+ROAM, CRAWL_BEHIND, DESPITE, FIELD_BORDER, PHILOSOPHY, FLOW_OFF,
+MULTIPLICAND, TRIANGULAR_PIECE, FEMALE, LIBZHA, UNHARVESTED_GRAIN) + **5
+registry değer düzeltmesi** (DOG 'Arpa'→'köpek', ENCOUNTER
+'cevap'→'karşılaşma, buluşma, karşılama', TEXTILE 'tarla sınırı'→'kumaş,
+dokuma, tekstil', DEGERLENDIRME 'bes'→'değerlendirme, not, puan',
+QUANTITY 'onca'→'miktar, nicelik') + **12 çeviri düzeltmesi**
+(гъуащхьэтет 'goalkeeper'→'kaleci', ур 'şu'→'ahşap tokmak', клуб
+'klüb, klüp'→'kulüp, dernek', емыфэ 'sober'→'içki içmeyen, ayık kimse',
+нормэ 'düzgülü', бэкъу 'groin'→'kasık bölgesi, apış arası', оценкэ
+'bes'→'not, puan, değerlendirme', къыпыжын 'expire'→'üzerinden akıp
+süzülmek', хуэгубжьын 'DARILMAK birine ~', зэрыуэн 'birbirine
+vurmak'→'çıkmak, burkulmak (eklem)', жьуджалэ 'Deve elması', гъасэ
+'terbiye, eğitim'→'biçilmiş fakat henüz harmanlanmamış ekin') +
+`L-PCHEY` (`etymologyType: 'native'`, `etymology`, `ar: 'زان شرقي'`
+tamamı -> `AR boş: 0`). `validate:data 22/22` PASS.
+Öne çıkanlar: гъуащхьэтет `CROWN_OF_HEAD→GOALKEEPER`, ур
+`UNPLEASANT→WOODEN_MALLET`, емыфэ `SKIN→TEETOTALER`, пэгъым
+`COMPANION→NASAL_VOICED`, къэзан `MAN→ETHNONYM`, филологие
+`DECAY→PHILOLOGY`, къэущыхьын `COMPASSION→ROAM`, къуэпщхьэн
+`CROWN_OF_HEAD→CRAWL_BEHIND`, бэкъу `STEP→GROIN`, къыпэмынэу `NOT→DESPITE`,
+дэнагъэ `TEXTILE→FIELD_BORDER`, философие `DECAY→PHILOSOPHY`, къыпыжын
+`RUN→FLOW_OFF`, ягъэбагъуэ `PLANT_JUICE→MULTIPLICAND`, хьэбзыпэ
+`QUANTITY→TRIANGULAR_PIECE`, бзы `BARLEY→FEMALE`, хуэгубжьын
+`SHOUT→SCOLD`, жьуджалэ `PLANT→THISTLE`, зэрыуэн `LOVE→DISLOCATE`,
+лыбжьэ `TIME→LIBZHA`, гъасэ `WRITE→UNHARVESTED_GRAIN`.
+**Denetim ilerlemesi:** ~1.145/2.875 orijinal (tur 1–21; 396 düzeltme;
+sıradaki: turu 22, dilim 1615+).
+
 **Batch 36 düzeltmesi — тэрэз homonim ayrımı (2026-12-06, kullanıcı kaynak
 teyitli — native speaker; дыгэ-урыс + Адыгэбзэ псалъалъэ):** тэрэз **I** =
 см. тэмэм (doğru/tam) → L-TEREZ concept `CORRECT` **doğru çıktı**, Batch 36'da
