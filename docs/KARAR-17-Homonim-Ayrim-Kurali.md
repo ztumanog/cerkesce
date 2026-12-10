@@ -950,6 +950,16 @@ POS düzeltmesi** (`L-VERIFIED-01779` кхъуэн `verb → noun`: Amaltus
 **Denetim ilerlemesi:** ~1.200/2.875 orijinal (tur 1–22; 422 düzeltme;
 sıradaki: turu 23, dilim 1670+).
 
+**KARAR-16 Concept Batch 44 (2026-12-10, UYGULANDI — denetim turu 22
+artıkları, paralel kayıttaki düzeltmelerin ardından kalan, Amaltus
+KR-40k teyitli):** **4 düzeltme** + **3 yeni kavram** (ABLUTION,
+SOVEREIGN, ILL_FATED_LINEAGE) + **2 çeviri düzeltmesi**. `validate:data`
+PASS. Düzeltmeler: андез `PRAYER→ABLUTION` (омовение — abdest, dua
+değil; tr 'aptes'→'abdest'), уэлий `KING→SOVEREIGN` (властитель —
+hükümdar), чыфыр `YOGURT→KEFIR` (кефир), лъапсей
+`CLAN_LINEAGE→ILL_FATED_LINEAGE` (род, причиняющий вред — uğursuz soy).
+Veri commit'i paralel paketi bekliyor.
+
 **Batch 36 düzeltmesi — тэрэз homonim ayrımı (2026-12-06, kullanıcı kaynak
 teyitli — native speaker; дыгэ-урыс + Адыгэбзэ псалъалъэ):** тэрэз **I** =
 см. тэмэм (doğru/tam) → L-TEREZ concept `CORRECT` **doğru çıktı**, Batch 36'da
