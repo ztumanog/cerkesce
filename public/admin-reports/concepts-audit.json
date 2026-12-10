@@ -1,18 +1,20 @@
 {
-  "generatedAt": "2026-12-10T13:46:41.810Z",
+  "generatedAt": "2026-12-10T14:16:14.719Z",
   "emptyConceptIds": 0,
   "legacyConceptIdRecords": 0,
   "legacyConceptIdValues": 0,
   "conceptIdMismatch": 0,
   "conceptFieldMismatch": 0,
-  "wfDanglingConceptRefs": 19,
-  "wfDanglingConceptValues": 23,
+  "wfDanglingConceptRefs": 30,
+  "wfDanglingConceptValues": 42,
   "emptyConceptSamples": [],
   "legacyRecordSamples": [],
   "wfDanglingSamples": [
     {
       "wfId": "WF-1E",
       "dangling": [
+        "ACCIDENTAL_ENTER",
+        "ACCIDENTAL_SET",
         "APPLY_TO_MOUTH",
         "ARM_HAIR",
         "HAND_REST",
@@ -27,9 +29,30 @@
       ]
     },
     {
+      "wfId": "WF-ADE",
+      "dangling": [
+        "HERITAGE"
+      ]
+    },
+    {
+      "wfId": "WF-AKT",
+      "dangling": [
+        "VARLIK"
+      ]
+    },
+    {
       "wfId": "WF-BZA",
       "dangling": [
         "FOOT_SOLE_NAIL"
+      ]
+    },
+    {
+      "wfId": "WF-DJADU",
+      "dangling": [
+        "FANCY_DRESS",
+        "SHORT_FUR",
+        "WHITE_BRIGHT",
+        "WOODEN_LADLE"
       ]
     },
     {
@@ -51,15 +74,41 @@
       ]
     },
     {
+      "wfId": "WF-DZHED",
+      "dangling": [
+        "EGGLESS"
+      ]
+    },
+    {
+      "wfId": "WF-LHE",
+      "dangling": [
+        "LOW_SHORT"
+      ]
+    },
+    {
+      "wfId": "WF-LY",
+      "dangling": [
+        "BLOOD_STAIN"
+      ]
+    },
+    {
       "wfId": "WF-NE-DIGER",
       "dangling": [
+        "BRIGHT_TOE",
         "YAZILIM"
+      ]
+    },
+    {
+      "wfId": "WF-P1E",
+      "dangling": [
+        "LIMPING_ACTION"
       ]
     },
     {
       "wfId": "WF-PE",
       "dangling": [
         "PALE_LIPPED",
+        "SHUFFLING_FEET",
         "SOCK_LEGWARMER"
       ]
     },
@@ -67,6 +116,12 @@
       "wfId": "WF-PSHCHY",
       "dangling": [
         "SERVANT_SLAVE"
+      ]
+    },
+    {
+      "wfId": "WF-PSY",
+      "dangling": [
+        "BLOOD_PRESSURE"
       ]
     },
     {
@@ -106,9 +161,22 @@
       ]
     },
     {
+      "wfId": "WF-KY-",
+      "dangling": [
+        "GUNESLENME"
+      ]
+    },
+    {
       "wfId": "WF-K1E",
       "dangling": [
+        "BROOM",
         "SCATTERING"
+      ]
+    },
+    {
+      "wfId": "WF-FOOD-",
+      "dangling": [
+        "OKSAMAK"
       ]
     },
     {
@@ -121,6 +189,12 @@
       "wfId": "WF-KLUB",
       "dangling": [
         "KULUP"
+      ]
+    },
+    {
+      "wfId": "WF-KITAY",
+      "dangling": [
+        "CINCE"
       ]
     },
     {
