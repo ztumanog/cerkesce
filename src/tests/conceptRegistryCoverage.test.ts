@@ -68,14 +68,14 @@ describe("concepts.json v1 Registry Coverage", () => {
   ]);
 
   it("lexemes.json icindeki tum aktif conceptId degerlerinin concepts.json ile eslestigini dogrular", () => {
-    expect(activeLexemeConceptIds.size).toBe(17569);
+    expect(activeLexemeConceptIds.size).toBe(17829);
 
     const missingInConcepts = [...activeLexemeConceptIds].filter(
       (id) => !conceptMap.has(id),
     );
 
     expect(missingInConcepts).toEqual([]);
-    expect(conceptMap.size).toBe(17572);
+    expect(conceptMap.size).toBe(17832);
   });
 
   it("concepts.json icinde whitelist disinda kalan kullanilmayan veya yetim kayit olmadigini dogrular", () => {
