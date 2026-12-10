@@ -77,7 +77,7 @@ function DialectRow({ item }: { item: DialectDistributionItem }) {
 
 export default async function KavramDetailPage({ params }: PageProps) {
   const { concept } = await params;
-  const conceptId = decodeURIComponent(concept).trim();
+  const conceptId = decodeURIComponent(concept).trim().toUpperCase();
   const dto: ConceptExplorerDTO = getConceptExplorer(conceptId);
 
   return (
