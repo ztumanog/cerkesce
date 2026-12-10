@@ -849,6 +849,35 @@ düzeltildi), егъэуэн MAKE_STRIKE (kausatif). **Veri commit'i:** Batch 39
 HEAD'de doğrulandı; Batch 40 paralel paketi bekliyor.
 **Denetim ilerlemesi:** ~1.035/2.875 orijinal (tur 1–19; 347 düzeltme).
 
+**KARAR-16 Concept Batch 41 (2026-12-10, UYGULANDI — denetim turu 20,
+dilim 1505–1559, Amaltus KR-40k teyitli):** **27 düzeltme** + **15 yeni
+kavram** (BE_CURED, POULTRY_FOOT_MARK, CONTEMPLATION, SPLEEN,
+DINING_COMPANION, COFFIN, KISS_SB, YOURS_PL, LEPROSY, FAIR_HAIRED,
+WORDLESSLY, WATER_MINT, BIG_DIPPER, CARGO_LOADER, MORALIZE) + **6
+registry değer düzeltmesi** (ANIMAL 'öküz'→'hayvan', PROFESSION
+'çoban'→'meslek', BED_COVER 'Kırım yarımadası'→'yatak örtüsü, pike', ITEM
+'damkoruğuıspanyol'→'nesne, öğe', FOOT_SOLE_NAIL 'sterılızasyon'→'ayak
+tabanı işareti', AUGUST 'yaz sonu'→'Ağustos') + **14 çeviri düzeltmesi**
+(зызэхэуфэн 'büzülmek'→'kaşlarını çatmak', лъабзэ
+'sterılızasyon'→'kümes hayvanlarının ayak işareti', дытэн 'sirimak',
+егъэшхын 'iaşe', шхэгъу 'dıne'→'yemek arkadaşı', бэн 'anitkabir'→'tabut',
+басмэ 'basmaci', чыржын 'mecac', нэхутхьэху 'blond, fair',
+мэлыхъуэсабын 'damkoruğuıspanyol'→'su nanesi', хъупэн 'istenmek'→'tam
+olgunlaşmak', шыгъажэш 'racehorse...') + **`111` eski `concept !=
+conceptId` senkronizasyonu (`111 → 0`)**. `validate:data 22/22` PASS.
+Öne çıkanlar: зыжьэдэшэн `MOUTH→INHALE_MOUTH`, зызэхэуфэн `SKIN→FROWN`,
+зыгъэхъужын `LIFE_PARTNER→BE_CURED`, дытэн `FOR→STITCH_QUILT`, чэ
+`CHERRY→SPLEEN`, шхэгъу `TIME→DINING_COMPANION`, хъупхъэ
+`PLANT_KINGDOM→DILIGENT`, бэн `BED_COVER→COFFIN`, ебэун
+`ACTION→KISS_SB`, чыржын `FOOD→CORN_BREAD_PASTRY`, хъэрахъэ
+`BREEZE→FRIVOLOUS`, фыфей `DECAY→YOURS_PL`, лышх `MEAT→LEPROSY`,
+нэхутхьэху `LIGHT→FAIR_HAIRED`, мэлыхъуэсабын `ITEM→WATER_MINT`, щомыщ
+`ANIMAL→LYNX`, вагъуэзэшибл `STAR→BIG_DIPPER`, хъуахуэ
+`PLANT_JUICE→SAWDUST`, хьэлъэзехьэ `PROFESSION→CARGO_LOADER`, хъупэн
+`BODY_PART→RIPEN`, ущиен `ONE→MORALIZE`, гузэвэх `EMOTION→RESTLESS`.
+**Denetim ilerlemesi:** ~1.090/2.875 orijinal (tur 1–20; 374 düzeltme;
+sıradaki: turu 21, dilim 1560+).
+
 **Batch 36 düzeltmesi — тэрэз homonim ayrımı (2026-12-06, kullanıcı kaynak
 teyitli — native speaker; дыгэ-урыс + Адыгэбзэ псалъалъэ):** тэрэз **I** =
 см. тэмэм (doğru/tam) → L-TEREZ concept `CORRECT` **doğru çıktı**, Batch 36'da
