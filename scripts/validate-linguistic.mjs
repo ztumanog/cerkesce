@@ -204,6 +204,55 @@ if (fs.existsSync(WORD_FAMILIES_PATH)) {
   checks.push(['word_families.lexemeIds sapmasi', wfMemberDrift, 0]);
 }
 
+// === P0: Concept Registry (concepts.json) kontrolleri ===
+{
+  const CONCEPTS_PATH = path.join(ROOT_DIR, 'public', 'data', 'linguistic', 'concepts.json');
+  const CONCEPT_WHITELIST_PATH = path.join(ROOT_DIR, 'public', 'data', 'linguistic', 'concept-whitelist.json');
+  if (!fs.existsSync(CONCEPTS_PATH)) {
+    console.error('[FAIL] concepts.json bulunamadi: ' + CONCEPTS_PATH);
+    process.exit(1);
+  }
+  const concepts = readJson(CONCEPTS_PATH);
+  const conceptIds = new Set();
+  let conceptDup = 0;
+  let conceptEmptyTr = 0;
+  let conceptBadStatus = 0;
+  for (const c of concepts) {
+    const id = (c && typeof c.id === 'string') ? c.id.trim() : '';
+    if (!id) { conceptDup += 1; continue; }
+    if (conceptIds.has(id)) conceptDup += 1;
+    conceptIds.add(id);
+    if (typeof c.tr !== 'string' || !c.tr.trim()) conceptEmptyTr += 1;
+    if (c.status !== 'active') conceptBadStatus += 1;
+  }
+  // Kural 1: her lexeme conceptId concepts.json icinde olmali
+  let missingConceptRef = 0;
+  const activeConceptIds = new Set();
+  for (const x of lexemes) {
+    const cid = typeof x.conceptId === 'string' ? x.conceptId.trim() : '';
+    if (!cid) continue;
+    activeConceptIds.add(cid);
+    if (!conceptIds.has(cid)) missingConceptRef += 1;
+  }
+  // Kural 2: concepts.json kayitlari aktif veya whitelist'te olmali
+  const whitelistIds = new Set();
+  if (fs.existsSync(CONCEPT_WHITELIST_PATH)) {
+    const wl = readJson(CONCEPT_WHITELIST_PATH);
+    for (const w of wl) {
+      const wid = (w && typeof w === 'object') ? String(w.id || '').trim() : String(w || '').trim();
+      if (wid) whitelistIds.add(wid);
+    }
+  }
+  let orphanConcepts = 0;
+  for (const id of conceptIds) {
+    if (!activeConceptIds.has(id) && !whitelistIds.has(id)) orphanConcepts += 1;
+  }
+  checks.push(['Kirik conceptId (concepts.json eksigi)', missingConceptRef, 0]);
+  checks.push(['Yetim concept (whitelist disi, kullanilmayan)', orphanConcepts, 0]);
+  checks.push(['Mukerrer concept id (concepts.json)', conceptDup, 0]);
+  checks.push(['Bos TR / gecersiz status (concepts.json)', conceptEmptyTr + conceptBadStatus, 0]);
+}
+
 console.log('='.repeat(60));
 console.log(`VALIDATE LINGUISTIC (${lexemes.length} lexeme, ${roots.length} root)`);
 console.log('='.repeat(60));

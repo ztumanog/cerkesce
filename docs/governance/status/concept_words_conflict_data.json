@@ -1,0 +1,994 @@
+[
+ {
+  "id": "ABUNDANCE",
+  "ct": "Bolluk",
+  "cw": "Bolluk, Bereket",
+  "en": "Abundance",
+  "kat": "yakin",
+  "lexli": true
+ },
+ {
+  "id": "ACCEPTANCE",
+  "ct": "kabul",
+  "cw": "Kabul Olma, Dilek",
+  "en": "Acceptance",
+  "kat": "yakin",
+  "lexli": true
+ },
+ {
+  "id": "AGE",
+  "ct": "yaş",
+  "cw": "Erkeklik Çağı, Olgunluk",
+  "en": "Age / Maturity",
+  "kat": "kritik",
+  "lexli": true
+ },
+ {
+  "id": "ALONE",
+  "ct": "yalnız",
+  "cw": "Tek, Yalnız",
+  "en": "Alone / Single",
+  "kat": "yakin",
+  "lexli": true
+ },
+ {
+  "id": "ATTENTION",
+  "ct": "dikkat",
+  "cw": "Göz Kulak Olma, İlgi",
+  "en": "Attention / Care",
+  "kat": "kritik",
+  "lexli": true
+ },
+ {
+  "id": "ATTRACT_NOTICE",
+  "ct": "nefes almak, solumak; iç çekmek",
+  "cw": "Dikkat Çekmek",
+  "en": "Attract Notice",
+  "kat": "kritik",
+  "lexli": true
+ },
+ {
+  "id": "A_LITTLE",
+  "ct": "Biraz",
+  "cw": "Birazcık, Azıcık",
+  "en": "A Little",
+  "kat": "kritik",
+  "lexli": true
+ },
+ {
+  "id": "BARLEY_SOUP",
+  "ct": "arpa çorbası",
+  "cw": "Arpa Çorbası",
+  "en": "Barley Soup",
+  "kat": "ayni",
+  "lexli": true
+ },
+ {
+  "id": "BARRICADE",
+  "ct": "barikat",
+  "cw": "Kapıyı Barikatlama",
+  "en": "Barricade",
+  "kat": "kritik",
+  "lexli": true
+ },
+ {
+  "id": "BEDRIDDEN",
+  "ct": "yatalak, yatağa bağımlı",
+  "cw": "Yatağa Bağlı Olma",
+  "en": "Bedridden",
+  "kat": "kritik",
+  "lexli": true
+ },
+ {
+  "id": "BINDING",
+  "ct": "ciltleme",
+  "cw": "El Ayak Bağlamak",
+  "en": "Binding",
+  "kat": "kritik",
+  "lexli": true
+ },
+ {
+  "id": "BUILD",
+  "ct": "inşa etmek, kurmak",
+  "cw": "Dikmek, İnşa Etmek",
+  "en": "Build / Place",
+  "kat": "kritik",
+  "lexli": true
+ },
+ {
+  "id": "CHARGE",
+  "ct": "suçlama, görev, ücret, şarj",
+  "cw": "Hesabına Yazmak",
+  "en": "Charge / Attribute",
+  "kat": "kritik",
+  "lexli": true
+ },
+ {
+  "id": "CHASE",
+  "ct": "kovalamak, peşine düşmek",
+  "cw": "Kovalatmak, Boğdurmak",
+  "en": "Chase / Hunt",
+  "kat": "kritik",
+  "lexli": true
+ },
+ {
+  "id": "CLOAK",
+  "ct": "palto, kaput",
+  "cw": "Omuza Giysi Atmak",
+  "en": "Wear Cloak",
+  "kat": "kritik",
+  "lexli": true
+ },
+ {
+  "id": "COMPLAIN",
+  "ct": "şikayet",
+  "cw": "Şikayet Ettirmek",
+  "en": "Complain",
+  "kat": "yakin",
+  "lexli": true
+ },
+ {
+  "id": "COMPLETELY",
+  "ct": "eksiksiz, tamamen",
+  "cw": "Tamamen, Bütünüyle",
+  "en": "Completely",
+  "kat": "kritik",
+  "lexli": true
+ },
+ {
+  "id": "CONFUSE",
+  "ct": "karıştırmak, altüst etmek",
+  "cw": "Kafasını Karıştırmak",
+  "en": "Confuse",
+  "kat": "kritik",
+  "lexli": true
+ },
+ {
+  "id": "CONTENTED",
+  "ct": "memnun, hoşnut",
+  "cw": "Gönlü Rahat",
+  "en": "Contented",
+  "kat": "kritik",
+  "lexli": true
+ },
+ {
+  "id": "CONVINCE",
+  "ct": "ikna etmek, inandırmak",
+  "cw": "İkna Etmek",
+  "en": "Convince",
+  "kat": "kritik",
+  "lexli": true
+ },
+ {
+  "id": "COUNT",
+  "ct": "saymak",
+  "cw": "Saydırmak, Hesaplatmak",
+  "en": "Count",
+  "kat": "kritik",
+  "lexli": true
+ },
+ {
+  "id": "CREAK_SOUND",
+  "ct": "gıcırtı sesi",
+  "cw": "Çatırtı, Gıcırtı Ses",
+  "en": "Creak Sound",
+  "kat": "kritik",
+  "lexli": true
+ },
+ {
+  "id": "CRUSH",
+  "ct": "dövmek",
+  "cw": "Ezmek, Pestil Çıkarmak",
+  "en": "Crush",
+  "kat": "kritik",
+  "lexli": true
+ },
+ {
+  "id": "CRY",
+  "ct": "ağlamak",
+  "cw": "Ağlamak, Feryat Etmek",
+  "en": "Cry / Weep",
+  "kat": "yakin",
+  "lexli": true
+ },
+ {
+  "id": "DAWN",
+  "ct": "şafak, tan",
+  "cw": "Şafak Öncesi Vakit",
+  "en": "Dawn",
+  "kat": "kritik",
+  "lexli": true
+ },
+ {
+  "id": "DEFLATE",
+  "ct": "havası inmek, sönmek (top/lastik)",
+  "cw": "Havası Sönmek",
+  "en": "Deflate",
+  "kat": "yakin",
+  "lexli": true
+ },
+ {
+  "id": "DEW",
+  "ct": "çiy, şebnem",
+  "cw": "Çiy Damlası",
+  "en": "Dew",
+  "kat": "kritik",
+  "lexli": true
+ },
+ {
+  "id": "DISGUST",
+  "ct": "tiksinti",
+  "cw": "Tiksinme",
+  "en": "Disgust",
+  "kat": "kritik",
+  "lexli": true
+ },
+ {
+  "id": "DISGUSTING",
+  "ct": "tiksindirici",
+  "cw": "İğrenç",
+  "en": "Disgusting",
+  "kat": "kritik",
+  "lexli": true
+ },
+ {
+  "id": "DISORDER",
+  "ct": "düzensizlik, kargaşa, bozukluk",
+  "cw": "Kargaşa",
+  "en": "Disorder",
+  "kat": "yakin",
+  "lexli": true
+ },
+ {
+  "id": "DREAM",
+  "ct": "rüya, hayal",
+  "cw": "Rüyada Melihat",
+  "en": "Dream",
+  "kat": "kritik",
+  "lexli": true
+ },
+ {
+  "id": "DROUGHT",
+  "ct": "kuraklık",
+  "cw": "Kuraklık",
+  "en": "Drought",
+  "kat": "ayni",
+  "lexli": true
+ },
+ {
+  "id": "EMBROIL",
+  "ct": "bulaştırmak, karıştırmak",
+  "cw": "Belaya Sokmak",
+  "en": "Embroil / Trouble",
+  "kat": "kritik",
+  "lexli": true
+ },
+ {
+  "id": "ENVY",
+  "ct": "kıskanmak, çekememek",
+  "cw": "Özenmek, İmrenmek",
+  "en": "Envy / Desire",
+  "kat": "kritik",
+  "lexli": true
+ },
+ {
+  "id": "ERROR",
+  "ct": "hata",
+  "cw": "Yanılmak, Hata",
+  "en": "Error / Mistake",
+  "kat": "yakin",
+  "lexli": true
+ },
+ {
+  "id": "ESCAPE",
+  "ct": "kurtulmak, kaçmak, ayrılmak",
+  "cw": "Gizlice Kaçırtmak",
+  "en": "Escape",
+  "kat": "kritik",
+  "lexli": true
+ },
+ {
+  "id": "EXCEED",
+  "ct": "aşmak, haddinden fazla artırmak",
+  "cw": "Sınırı Aştırmak",
+  "en": "Exceed",
+  "kat": "kritik",
+  "lexli": true
+ },
+ {
+  "id": "EXCHANGE",
+  "ct": "değişim, döviz",
+  "cw": "Takas Etmek",
+  "en": "Exchange",
+  "kat": "kritik",
+  "lexli": true
+ },
+ {
+  "id": "EXPAND",
+  "ct": "artırmak",
+  "cw": "Genişletmek, Artırmak",
+  "en": "Expand / Increase",
+  "kat": "yakin",
+  "lexli": true
+ },
+ {
+  "id": "FEED",
+  "ct": "yem, besin",
+  "cw": "Hayvan Otlatmak",
+  "en": "Feed / Nurture",
+  "kat": "kritik",
+  "lexli": true
+ },
+ {
+  "id": "FERTILIZE",
+  "ct": "gübrelemek",
+  "cw": "Toprak Gübrelemek",
+  "en": "Fertilize",
+  "kat": "yakin",
+  "lexli": true
+ },
+ {
+  "id": "FIND",
+  "ct": "bulmak",
+  "cw": "Bulmak",
+  "en": "Find",
+  "kat": "ayni",
+  "lexli": true
+ },
+ {
+  "id": "FLATTER",
+  "ct": "pohpohlamak, dalkavukluk etmek, kur yapmak",
+  "cw": "Yaltaklandırmak",
+  "en": "Flatter",
+  "kat": "kritik",
+  "lexli": true
+ },
+ {
+  "id": "FOOT",
+  "ct": "ayak",
+  "cw": "Bacak, Ayak",
+  "en": "Leg / Foot",
+  "kat": "yakin",
+  "lexli": true
+ },
+ {
+  "id": "FORTIFY",
+  "ct": "sağlamlaştırmak",
+  "cw": "Sağlamlaştırmak",
+  "en": "Fortify",
+  "kat": "ayni",
+  "lexli": true
+ },
+ {
+  "id": "FROWN",
+  "ct": "kaş çatmak",
+  "cw": "Kaş Çatmak",
+  "en": "Frown",
+  "kat": "ayni",
+  "lexli": true
+ },
+ {
+  "id": "GAS",
+  "ct": "gaz",
+  "cw": "Duman, Gaz",
+  "en": "Gas / Vapor",
+  "kat": "yakin",
+  "lexli": true
+ },
+ {
+  "id": "GO",
+  "ct": "gitmek",
+  "cw": "Birlikte Gitmek",
+  "en": "Go Together",
+  "kat": "yakin",
+  "lexli": true
+ },
+ {
+  "id": "GRAPPLE",
+  "ct": "kapışmak, birbirinin üstüne atılmak",
+  "cw": "Kavgada Kapışmak",
+  "en": "Grapple",
+  "kat": "kritik",
+  "lexli": true
+ },
+ {
+  "id": "GREEDY",
+  "ct": "açgözlü",
+  "cw": "Doyumsuz, Açgözlü",
+  "en": "Greedy",
+  "kat": "yakin",
+  "lexli": true
+ },
+ {
+  "id": "HERDING_TIME",
+  "ct": "sürü zamanı",
+  "cw": "Sürü / Otlatma Zamanı",
+  "en": "Herding Time",
+  "kat": "yakin",
+  "lexli": true
+ },
+ {
+  "id": "HOLD",
+  "ct": "tutmak",
+  "cw": "Elinde Tutturmak",
+  "en": "Hold / Keep",
+  "kat": "kritik",
+  "lexli": true
+ },
+ {
+  "id": "HOSPITALITY",
+  "ct": "misafirperverlik",
+  "cw": "Misafirperverlik",
+  "en": "Hospitality",
+  "kat": "ayni",
+  "lexli": true
+ },
+ {
+  "id": "HOWEVER",
+  "ct": "Her ne kadar, ne kadar olursa olsun",
+  "cw": "Nitekim, Ne de Olsa",
+  "en": "However",
+  "kat": "kritik",
+  "lexli": true
+ },
+ {
+  "id": "HUNCHBACKED",
+  "ct": "kambur",
+  "cw": "Kambur",
+  "en": "Hunchbacked",
+  "kat": "ayni",
+  "lexli": true
+ },
+ {
+  "id": "INACCESSIBLE",
+  "ct": "ulaşılmaz, erişilmez",
+  "cw": "Ulaşılamaz Olma",
+  "en": "Inaccessible",
+  "kat": "kritik",
+  "lexli": true
+ },
+ {
+  "id": "INCAPABLE",
+  "ct": "beceriksiz",
+  "cw": "Beceriksiz",
+  "en": "Incapable",
+  "kat": "ayni",
+  "lexli": true
+ },
+ {
+  "id": "INCLUDE",
+  "ct": "dahil etmek, kapsamak",
+  "cw": "İçine Kattırmak",
+  "en": "Include",
+  "kat": "kritik",
+  "lexli": true
+ },
+ {
+  "id": "INFORM",
+  "ct": "bilgilendirmek",
+  "cw": "Bilgilendirmek",
+  "en": "Inform",
+  "kat": "ayni",
+  "lexli": true
+ },
+ {
+  "id": "INSULT",
+  "ct": "tahkir, aşağılama, hakaret",
+  "cw": "Kaba Söz, Küfür",
+  "en": "Insult",
+  "kat": "kritik",
+  "lexli": true
+ },
+ {
+  "id": "INTERJECTION",
+  "ct": "ünlem",
+  "cw": "Ünlem (Tüh, Hayda)",
+  "en": "Interjection",
+  "kat": "ayni",
+  "lexli": true
+ },
+ {
+  "id": "JOIN",
+  "ct": "birleştirmek",
+  "cw": "Birleştirmek",
+  "en": "Join / Combine",
+  "kat": "ayni",
+  "lexli": true
+ },
+ {
+  "id": "KICK",
+  "ct": "tekmelemek",
+  "cw": "Çifte Atmak",
+  "en": "Kick",
+  "kat": "kritik",
+  "lexli": true
+ },
+ {
+  "id": "KILL",
+  "ct": "bağırtmak",
+  "cw": "Canını Çıkarttırmak",
+  "en": "Kill / Slay",
+  "kat": "kritik",
+  "lexli": true
+ },
+ {
+  "id": "LAY_DOWN",
+  "ct": "uzanmak, yatmak",
+  "cw": "Uzanmak",
+  "en": "Lay Down",
+  "kat": "yakin",
+  "lexli": true
+ },
+ {
+  "id": "LETTER",
+  "ct": "harf",
+  "cw": "",
+  "en": "",
+  "kat": "farkli",
+  "lexli": true
+ },
+ {
+  "id": "LIGHTEN",
+  "ct": "aydınlatmak",
+  "cw": "Hafifletmek",
+  "en": "Lighten",
+  "kat": "kritik",
+  "lexli": true
+ },
+ {
+  "id": "LIMPING_WALK",
+  "ct": "topallayarak yürümek",
+  "cw": "Topallayarak Yürümek",
+  "en": "Limping Walk",
+  "kat": "ayni",
+  "lexli": false
+ },
+ {
+  "id": "LOCATION",
+  "ct": "konum, yer",
+  "cw": "Yol",
+  "en": "Road / Way",
+  "kat": "kritik",
+  "lexli": true
+ },
+ {
+  "id": "LOOKOUT",
+  "ct": "gözcü, gözlemci, nöbetçi",
+  "cw": "Gözetleme Tepesi",
+  "en": "Lookout / High Ground",
+  "kat": "kritik",
+  "lexli": true
+ },
+ {
+  "id": "LOOSE_FINGERS",
+  "ct": "gevşek parmaklar",
+  "cw": "Göz Yummak, Gevşek",
+  "en": "Loose Fingers",
+  "kat": "kritik",
+  "lexli": true
+ },
+ {
+  "id": "LOVE",
+  "ct": "Aşk",
+  "cw": "Sevmek, Aşk",
+  "en": "Love",
+  "kat": "yakin",
+  "lexli": true
+ },
+ {
+  "id": "LUCKY_HOUSE",
+  "ct": "uğurlu ev",
+  "cw": "Huzurlu Yuva",
+  "en": "Lucky House",
+  "kat": "kritik",
+  "lexli": true
+ },
+ {
+  "id": "MEDITATE",
+  "ct": "meditasyon yapmak, düşünmek",
+  "cw": "Çeneyi Elin Üstüne Koyup Düşünmek",
+  "en": "Ponder / Meditate",
+  "kat": "kritik",
+  "lexli": true
+ },
+ {
+  "id": "MESSENGER",
+  "ct": "elçi, haberci, temsilci",
+  "cw": "Elçi, Haberci",
+  "en": "Messenger",
+  "kat": "yakin",
+  "lexli": true
+ },
+ {
+  "id": "MOO",
+  "ct": "böğürmek",
+  "cw": "Sığır Böğürmesi",
+  "en": "Moo",
+  "kat": "kritik",
+  "lexli": true
+ },
+ {
+  "id": "MORTAL_ENEMY",
+  "ct": "ölümcül düşman, can düşmanı",
+  "cw": "Can Düşmanı",
+  "en": "Mortal Enemy",
+  "kat": "yakin",
+  "lexli": true
+ },
+ {
+  "id": "MOVE_AWAY",
+  "ct": "uzaklaşmak, kenara çekilmek",
+  "cw": "Uzaklaştırmak",
+  "en": "Move Away",
+  "kat": "kritik",
+  "lexli": true
+ },
+ {
+  "id": "MUSIC",
+  "ct": "müzik",
+  "cw": "Şarkı",
+  "en": "Song / Music",
+  "kat": "kritik",
+  "lexli": true
+ },
+ {
+  "id": "NARRATE",
+  "ct": "anlatmak",
+  "cw": "Tekrar Anlattırmak",
+  "en": "Narrate / Recount",
+  "kat": "kritik",
+  "lexli": true
+ },
+ {
+  "id": "NATURE",
+  "ct": "doğa",
+  "cw": "Kır, Ova",
+  "en": "Nature / Field",
+  "kat": "kritik",
+  "lexli": true
+ },
+ {
+  "id": "NESTING",
+  "ct": "kuş yavrularının yuvada kalma dönemi; çocuğun yatakta doyasıya uyuyup keyif yapması",
+  "cw": "Yuvada Palazlanmak",
+  "en": "Nesting",
+  "kat": "kritik",
+  "lexli": true
+ },
+ {
+  "id": "OATH",
+  "ct": "yemin",
+  "cw": "Yemin",
+  "en": "Oath",
+  "kat": "ayni",
+  "lexli": true
+ },
+ {
+  "id": "OPPORTUNITY",
+  "ct": "fırsat",
+  "cw": "Rüzgar Esme Zamanı / Fırsat",
+  "en": "Opportunity",
+  "kat": "yakin",
+  "lexli": true
+ },
+ {
+  "id": "PARALYZED",
+  "ct": "felçli, inme inmiş",
+  "cw": "Dizlerinin Bağı Çözülmek",
+  "en": "Paralyzed Feet",
+  "kat": "kritik",
+  "lexli": true
+ },
+ {
+  "id": "POISON",
+  "ct": "zehir, ağu",
+  "cw": "Zehir, Zehirlenmek",
+  "en": "Poison",
+  "kat": "kritik",
+  "lexli": true
+ },
+ {
+  "id": "PRIME",
+  "ct": "prime minister",
+  "cw": "Gücünün Zirvesinde",
+  "en": "Prime / Power",
+  "kat": "kritik",
+  "lexli": true
+ },
+ {
+  "id": "PULSE",
+  "ct": "nabız",
+  "cw": "Nabız",
+  "en": "Pulse",
+  "kat": "ayni",
+  "lexli": true
+ },
+ {
+  "id": "RAISE",
+  "ct": "büyütmek, yetiştirmek",
+  "cw": "Çocuğu Büyüttüttürmek",
+  "en": "Raise / Foster",
+  "kat": "kritik",
+  "lexli": true
+ },
+ {
+  "id": "REACH",
+  "ct": "uzanmak, el uzatmak",
+  "cw": "Ulaştırmak, Duyurmak",
+  "en": "Reach / Inform",
+  "kat": "kritik",
+  "lexli": true
+ },
+ {
+  "id": "REGRET",
+  "ct": "pişman olmak, esef etmek",
+  "cw": "Pişman Ettirmek",
+  "en": "Regret",
+  "kat": "kritik",
+  "lexli": true
+ },
+ {
+  "id": "RESTLESS",
+  "ct": "huzursuz, sabırsız",
+  "cw": "Huzursuz Olmak",
+  "en": "Restless",
+  "kat": "kritik",
+  "lexli": true
+ },
+ {
+  "id": "REVOLVE_AWAY",
+  "ct": "dönerek uzaklaşmak",
+  "cw": "Etrafında Dolanmak",
+  "en": "Revolve Away",
+  "kat": "kritik",
+  "lexli": true
+ },
+ {
+  "id": "RIVER",
+  "ct": "nehir",
+  "cw": "Nehir, Dere",
+  "en": "River",
+  "kat": "yakin",
+  "lexli": true
+ },
+ {
+  "id": "ROAR",
+  "ct": "kükremek",
+  "cw": "Kükreme, Böğürme",
+  "en": "Roar / Bellow",
+  "kat": "kritik",
+  "lexli": true
+ },
+ {
+  "id": "ROTATE",
+  "ct": "kendi etrafında döndürmek, çevirmek",
+  "cw": "Döndürmek",
+  "en": "Rotate",
+  "kat": "yakin",
+  "lexli": true
+ },
+ {
+  "id": "RUB",
+  "ct": "ovmak, sürtmek",
+  "cw": "Ovalamak",
+  "en": "Rub",
+  "kat": "kritik",
+  "lexli": true
+ },
+ {
+  "id": "SEAT",
+  "ct": "oturtmak, bindirmek",
+  "cw": "Oturtmak",
+  "en": "Seat",
+  "kat": "yakin",
+  "lexli": true
+ },
+ {
+  "id": "SEAT_IN_FRONT",
+  "ct": "önüne oturtmak",
+  "cw": "Önüne Oturtmak",
+  "en": "Seat In Front",
+  "kat": "ayni",
+  "lexli": true
+ },
+ {
+  "id": "SEE_OFF",
+  "ct": "uğurlamak, yolcu etmek",
+  "cw": "Kapıya Kadar Geçirmek",
+  "en": "See Off",
+  "kat": "kritik",
+  "lexli": true
+ },
+ {
+  "id": "SIDEWAYS",
+  "ct": "yan yan, yanlamasına",
+  "cw": "Yan Dönmek",
+  "en": "Sideways",
+  "kat": "kritik",
+  "lexli": true
+ },
+ {
+  "id": "SIN",
+  "ct": "günah",
+  "cw": "Günah",
+  "en": "Sin",
+  "kat": "ayni",
+  "lexli": true
+ },
+ {
+  "id": "SISTER",
+  "ct": "Kız Kardeş",
+  "cw": "Kız Kardeşler",
+  "en": "Sisters",
+  "kat": "kritik",
+  "lexli": true
+ },
+ {
+  "id": "SKY",
+  "ct": "gökyüzü",
+  "cw": "Gökyüzü",
+  "en": "Sky",
+  "kat": "ayni",
+  "lexli": true
+ },
+ {
+  "id": "SNOW",
+  "ct": "kar",
+  "cw": "Kar (Yağış)",
+  "en": "Snow",
+  "kat": "ayni",
+  "lexli": true
+ },
+ {
+  "id": "SOUR",
+  "ct": "ekşi",
+  "cw": "Ekşimek",
+  "en": "Sour",
+  "kat": "kritik",
+  "lexli": true
+ },
+ {
+  "id": "SPREAD",
+  "ct": "sermek, yaymak, germek",
+  "cw": "Üzerine Sermek",
+  "en": "Spread",
+  "kat": "kritik",
+  "lexli": true
+ },
+ {
+  "id": "STAND_IN_FRONT",
+  "ct": "önünde durmak",
+  "cw": "Önünde Durdurmak",
+  "en": "Stand In Front",
+  "kat": "kritik",
+  "lexli": true
+ },
+ {
+  "id": "STATE_FAMOUS",
+  "ct": "ünlü olmak",
+  "cw": "Ünlü, Meşhur",
+  "en": "Famous",
+  "kat": "kritik",
+  "lexli": true
+ },
+ {
+  "id": "STATUS",
+  "ct": "durum",
+  "cw": "Durumun Özü",
+  "en": "Status / Situation",
+  "kat": "kritik",
+  "lexli": true
+ },
+ {
+  "id": "STRICT",
+  "ct": "sert, katı",
+  "cw": "Sert, Tavizsiz Kişi",
+  "en": "Strict",
+  "kat": "kritik",
+  "lexli": true
+ },
+ {
+  "id": "STUCK",
+  "ct": "takılıp kalmak, sıkışmak",
+  "cw": "Kıpırdamamak",
+  "en": "Stuck",
+  "kat": "kritik",
+  "lexli": true
+ },
+ {
+  "id": "SWING",
+  "ct": "sallanmak, savrulmak",
+  "cw": "Sallamak",
+  "en": "Swing",
+  "kat": "kritik",
+  "lexli": true
+ },
+ {
+  "id": "TALKATIVE",
+  "ct": "konuşkan, geveze",
+  "cw": "Çok Konuşmak, Geveze",
+  "en": "Talkative",
+  "kat": "kritik",
+  "lexli": true
+ },
+ {
+  "id": "TELL",
+  "ct": "anlatmak, söylemek, nakletmek",
+  "cw": "Anlattırmak",
+  "en": "Tell",
+  "kat": "kritik",
+  "lexli": true
+ },
+ {
+  "id": "TERRIFYING",
+  "ct": "Korkutucu",
+  "cw": "Korkunç, Yürek Hoplatan",
+  "en": "Terrifying",
+  "kat": "kritik",
+  "lexli": false
+ },
+ {
+  "id": "THROW_OVER",
+  "ct": "üzerinden atmak",
+  "cw": "Üzerinden Aşırmak",
+  "en": "Throw Over",
+  "kat": "kritik",
+  "lexli": true
+ },
+ {
+  "id": "TOAST",
+  "ct": "kadeh kaldırmak, şeref duası",
+  "cw": "İyi Dilek, Kadeh Kaldırma",
+  "en": "Toast",
+  "kat": "kritik",
+  "lexli": true
+ },
+ {
+  "id": "TURN",
+  "ct": "Satır",
+  "cw": "Döndürtmek",
+  "en": "Turn",
+  "kat": "kritik",
+  "lexli": true
+ },
+ {
+  "id": "UNDERSTAND",
+  "ct": "anlamak, kavramak",
+  "cw": "Anlamak",
+  "en": "Understand",
+  "kat": "yakin",
+  "lexli": true
+ },
+ {
+  "id": "VERY_WELL",
+  "ct": "pek iyi bir şekilde, mükemmelce",
+  "cw": "Çok İyi Bir Şekilde",
+  "en": "Very Well",
+  "kat": "kritik",
+  "lexli": true
+ },
+ {
+  "id": "WEAKEN",
+  "ct": "zayıflamak, gevşemek",
+  "cw": "Şiddeti Azalmak",
+  "en": "Weaken / Subside",
+  "kat": "kritik",
+  "lexli": true
+ },
+ {
+  "id": "WELL",
+  "ct": "kuyu",
+  "cw": "Güzelce, İyi",
+  "en": "Well / Good",
+  "kat": "kritik",
+  "lexli": true
+ },
+ {
+  "id": "WOBBLY",
+  "ct": "titrek",
+  "cw": "Sallanan Direk Vb.",
+  "en": "Wobbly",
+  "kat": "kritik",
+  "lexli": true
+ }
+]
