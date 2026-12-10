@@ -950,6 +950,38 @@ POS düzeltmesi** (`L-VERIFIED-01779` кхъуэн `verb → noun`: Amaltus
 **Denetim ilerlemesi:** ~1.200/2.875 orijinal (tur 1–22; 422 düzeltme;
 sıradaki: turu 23, dilim 1670+).
 
+**KARAR-16 Concept Batch 45 (2026-12-10, UYGULANDI — denetim turu 23,
+dilim 1670–1724, Amaltus KR-40k teyitli):** **24 düzeltme** + **19 yeni
+kavram** (CONTRARILY, WATERFALL, AWAKEN_INTEREST, FEARLESSNESS, BURN_ALL,
+WELL_SEASONED, CRAYFISH, ARMENIAN, DRIVE_UP_TO, DEPARTMENT,
+SMELL_OF_MOULD, BRIDAL_CHAMBER, ROLL_BEHIND, ARSHIN, QUINCE,
+GLUE_ADHESIVE, BE_ILL_MANNERED, GUNPOWDER_CHARGE, RUN_AWAY_FROM) + **6
+registry değer düzeltmesi** (EARTH_GLOBE 'Şelale'→'yerküre, dünya
+küresi', CRAB 'ormana'→'yengeç', SOUP_BROTH 'Zamk'→'et suyu, çorba',
+SHADE 'kuzey'→'gölge, güneşsiz/kuzey taraf', CIGARETTECASE 'cigarette
+case'→'sigara tabakası, tütün kutusu', FIRST_MEETING 'first meeting'→'ilk
+buluşma, ilk karşılaşma') + **12 çeviri düzeltmesi** (пхэнжу, зэтегъэсхьэн
+'üst üste bindirmek'→'hepsini yakıp kül etmek', бгъэдэхуэн, пытхэн
+'yazili', ашэху 'akdari', гъуэтэрымэ 'bulunursa'→'küf kokusu', лэгъунэ
+'oda, yatak'→'gelin-damat odası', шхэпс 'Zamk', бдзумэ 'Tokmak', хьэлыншэн
+'terbıyesız', узэдыгъуэ 'charge, cartridge'→'bir atımlık barut hakkı',
+къыбгъэдэжын) + **`7` eski/paralel `concept != conceptId`
+senkronizasyonu (`7 → 0`)**. `validate:data 22/22` PASS.
+Öne çıkanlar: пхэнжу `NOT→CONTRARILY`, псыкъелъэ `EARTH_GLOBE→WATERFALL`,
+мэхъыч `GRANDMOTHER→CLOVE`, хуэгъэушын `FOR→AWAKEN_INTEREST`, пежьэн
+`MOUTH→GO_MEET`, шынагъэншагъэ `DEER→FEARLESSNESS`, зэтегъэсхьэн
+`SEA→BURN_ALL`, зэщыщхъу `COMPASSION→WELL_SEASONED`, елыркъэш
+`CRAB→CRAYFISH`, армян `MAN→ARMENIAN`, бгъэдэхуэн `EAGLE→DRIVE_UP_TO`,
+отдел `BINDING→DEPARTMENT`, гъуэтэрымэ `YELLOW→SMELL_OF_MOULD`, лэгъунэ
+`HOUSEWIFE→BRIDAL_CHAMBER`, къуэгъэлъэдэн `HOUSE→ROLL_BEHIND`, арщын
+`OLD→ARSHIN`, хьэиуэ `PLANT_KINGDOM→QUINCE`, шхэпс
+`SOUP_BROTH→GLUE_ADHESIVE`, бдзумэ `EYEBROW→WOODEN_MALLET`, хьэлыншэн
+`ACTION→BE_ILL_MANNERED`, гъуабжафэ `SKIN→BROWN`, узэдыгъуэ
+`FOR→GUNPOWDER_CHARGE`, къыбгъэдэжын `EAGLE→RUN_AWAY_FROM`, зыхэхун
+`PETROLEUM→EXPEL`.
+**Denetim ilerlemesi:** ~1.255/2.875 orijinal (tur 1–23; 446 düzeltme;
+sıradaki: turu 24, dilim 1725+).
+
 **KARAR-16 Concept Batch 44 (2026-12-10, UYGULANDI — denetim turu 22
 artıkları, paralel kayıttaki düzeltmelerin ardından kalan, Amaltus
 KR-40k teyitli):** **4 düzeltme** + **3 yeni kavram** (ABLUTION,
