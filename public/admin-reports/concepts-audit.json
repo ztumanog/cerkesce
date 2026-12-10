@@ -1,19 +1,23 @@
 {
-  "generatedAt": "2026-12-10T13:40:40.654Z",
+  "generatedAt": "2026-12-10T13:46:41.810Z",
   "emptyConceptIds": 0,
   "legacyConceptIdRecords": 0,
   "legacyConceptIdValues": 0,
   "conceptIdMismatch": 0,
   "conceptFieldMismatch": 0,
   "wfDanglingConceptRefs": 19,
-  "wfDanglingConceptValues": 19,
+  "wfDanglingConceptValues": 23,
   "emptyConceptSamples": [],
   "legacyRecordSamples": [],
   "wfDanglingSamples": [
     {
       "wfId": "WF-1E",
       "dangling": [
-        "APPLY_TO_MOUTH"
+        "APPLY_TO_MOUTH",
+        "ARM_HAIR",
+        "HAND_REST",
+        "HAND_TRICK",
+        "SWIFTNESS"
       ]
     },
     {
