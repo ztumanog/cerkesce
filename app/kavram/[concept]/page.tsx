@@ -1,13 +1,29 @@
 /**
- * Kavram Detay (Concept Explorer MVP) — TASK-004
+ * Kavram Detay (Concept Explorer MVP) — TASK-004 + TASK-005
  *
  * Kanonik rota: /kavram/[conceptId]
  * Veri kaynağı: ConceptExplorerService (concepts.json SSOT + lexemes.json).
  * Mimari: CONCEPT_EXPLORER_ARCHITECTURE.md (REV-1 stats, REV-2 root/family
- * nesneleri; grafik yok — TASK-005'te Cross-Dialect Section eklenir).
+ * nesneleri, TASK-005 Lehçeler Arası).
+ * Tasarım: Radix Themes — KelimeKarti / KelimeDetayDrawer ile aynı dil.
+ * Eski sürüm koyu Tailwind sınıfları kullanıyordu, açık temada silik
+ * görünüyordu; bu sürüm Radix ile temaya uyumlu.
  */
 import React from 'react';
 import Link from 'next/link';
+import {
+  Badge,
+  Box,
+  Card,
+  Container,
+  Flex,
+  Grid,
+  Heading,
+  Progress,
+  Section,
+  Table,
+  Text,
+} from '@radix-ui/themes';
 import { getConceptExplorer } from '@/domain/concept/ConceptExplorerService';
 import type { ConceptExplorerDTO, DialectDistributionItem } from '@/domain/concept/ConceptExplorerDTO';
 
@@ -15,33 +31,47 @@ interface PageProps {
   params: Promise<{ concept: string }>;
 }
 
+function dialectBadgeColor(d: string): 'blue' | 'green' | 'amber' | 'gray' {
+  if (d === 'KBD') return 'blue';
+  if (d === 'ADY') return 'green';
+  if (d === 'COMMON') return 'amber';
+  return 'gray';
+}
+
 function StatCard({ label, value }: { label: string; value: string | number }) {
   return (
-    <div className="rounded-lg border border-slate-800 bg-slate-900/60 px-4 py-3">
-      <div className="text-xs uppercase tracking-wide text-slate-400">{label}</div>
-      <div className="mt-1 text-lg font-semibold text-slate-100">{value}</div>
-    </div>
+    <Card variant="surface">
+      <Text
+        as="div"
+        size="1"
+        weight="medium"
+        color="gray"
+        style={{ textTransform: 'uppercase', letterSpacing: '0.06em' }}
+      >
+        {label}
+      </Text>
+      <Heading as="div" size="5" mt="1">
+        {value}
+      </Heading>
+    </Card>
   );
 }
 
-function DialectBar({ item }: { item: DialectDistributionItem }) {
+function DialectRow({ item }: { item: DialectDistributionItem }) {
   const pct = Math.round(item.ratio * 100);
-  const color =
-    item.dialect === 'KBD'
-      ? 'bg-sky-500'
-      : item.dialect === 'ADY'
-        ? 'bg-emerald-500'
-        : 'bg-amber-500';
+  const color = item.dialect === 'KBD' ? 'blue' : item.dialect === 'ADY' ? 'green' : 'amber';
   return (
-    <div className="flex items-center gap-3">
-      <span className="w-16 shrink-0 text-sm font-medium text-slate-300">{item.dialect}</span>
-      <div className="h-2 flex-1 overflow-hidden rounded-full bg-slate-800">
-        <div className={`h-full ${color}`} style={{ width: `${pct}%` }} />
-      </div>
-      <span className="w-28 shrink-0 text-right text-xs text-slate-400">
+    <Flex align="center" gap="3">
+      <Text size="2" weight="medium" style={{ width: 64 }}>
+        {item.dialect}
+      </Text>
+      <Box style={{ flex: 1 }}>
+        <Progress value={pct} color={color} />
+      </Box>
+      <Text size="1" color="gray" style={{ width: 116, textAlign: 'right' }}>
         {item.lexemeCount} leksem · %{pct}
-      </span>
-    </div>
+      </Text>
+    </Flex>
   );
 }
 
@@ -51,163 +81,239 @@ export default async function KavramDetailPage({ params }: PageProps) {
   const dto: ConceptExplorerDTO = getConceptExplorer(conceptId);
 
   return (
-    <main className="mx-auto max-w-4xl px-4 py-8">
+    <Container size="3" py="6">
       {/* Geri dönüş */}
-      <Link href="/kavramlar" className="text-sm text-slate-400 transition-colors hover:text-amber-300">
-        ← Kavramlar
+      <Link href="/kavramlar" style={{ textDecoration: 'none' }}>
+        <Text size="2" color="gray">
+          ← Kavramlar
+        </Text>
       </Link>
 
       {/* Başlık */}
-      <header className="mt-4 border-b border-slate-800 pb-6">
-        <div className="flex flex-wrap items-baseline gap-3">
-          <h1 className="text-3xl font-bold text-slate-100">{dto.title}</h1>
+      <Box mt="4" pb="5" style={{ borderBottom: '1px solid var(--gray-6)' }}>
+        <Flex align="baseline" gap="3" wrap="wrap">
+          <Heading size="8">{dto.title}</Heading>
           {dto.status === 'fallback' ? (
-            <span className="rounded border border-amber-600/50 bg-amber-900/40 px-2 py-0.5 text-xs text-amber-300">
+            <Badge color="amber" variant="soft">
               kayıt bulunamadı — kavram kataloğu kapsam genişletiliyor
-            </span>
+            </Badge>
           ) : (
-            <span className="rounded border border-emerald-600/40 bg-emerald-900/30 px-2 py-0.5 text-xs text-emerald-300">
+            <Badge color="green" variant="soft">
               aktif
-            </span>
+            </Badge>
           )}
-        </div>
-        <p className="mt-1 font-mono text-sm text-slate-500">{dto.conceptId}</p>
-      </header>
+        </Flex>
+        <Text as="div" size="2" color="gray" mt="1" style={{ fontFamily: 'monospace' }}>
+          {dto.conceptId}
+        </Text>
+      </Box>
 
       {/* İstatistikler (REV-1) */}
-      <section className="mt-6" aria-label="Kavram istatistikleri">
-        <div className="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-6">
+      <Section size="1">
+        <Grid columns={{ initial: '2', sm: '3', md: '6' }} gap="3">
           <StatCard label="Leksem" value={dto.stats.lexemeCount} />
           <StatCard label="Kök" value={dto.stats.rootCount} />
           <StatCard label="Aile" value={dto.stats.familyCount} />
           <StatCard label="Örnek" value={dto.stats.exampleCount} />
           <StatCard label="Eş anlamlı" value={dto.stats.synonymCount} />
           <StatCard label="Açıklama" value={`%${Math.round(dto.stats.explanationCoverage * 100)}`} />
-        </div>
-      </section>
+        </Grid>
+      </Section>
 
       {/* Leksemler */}
-      <section className="mt-8" aria-label="Leksemler">
-        <h2 className="mb-3 text-lg font-semibold text-slate-200">
-          Leksemler <span className="text-sm font-normal text-slate-500">({dto.lexemes.length})</span>
-        </h2>
+      <Section size="1">
+        <Heading size="4" mb="3">
+          Leksemler{' '}
+          <Text size="2" color="gray" weight="regular">
+            ({dto.lexemes.length})
+          </Text>
+        </Heading>
         {dto.lexemes.length === 0 ? (
-          <p className="rounded-lg border border-slate-800 bg-slate-900/40 px-4 py-6 text-center text-sm text-slate-500">
-            Bu kavram için henüz eşleştirilmiş kelime kaydı bulunamadı.
-          </p>
+          <Card variant="surface">
+            <Text size="2" color="gray">
+              Bu kavram için henüz eşleştirilmiş kelime kaydı bulunamadı.
+            </Text>
+          </Card>
         ) : (
-          <ul className="space-y-2">
+          <Flex direction="column" gap="2">
             {dto.lexemes.map((lx) => (
-              <li key={lx.id} className="rounded-lg border border-slate-800 bg-slate-900/40 px-4 py-3">
-                <div className="flex flex-wrap items-baseline gap-x-3 gap-y-1">
-                  <Link
-                    href={`/lexeme/${lx.id}`}
-                    className="text-lg font-semibold text-slate-100 hover:text-amber-300"
-                  >
-                    {lx.lemma}
+              <Card key={lx.id} variant="surface">
+                <Flex align="baseline" gap="2" wrap="wrap">
+                  <Link href={`/lexeme/${lx.id}`} style={{ textDecoration: 'none' }}>
+                    <Text size="4" weight="bold">
+                      {lx.lemma}
+                    </Text>
                   </Link>
                   {lx.pos && (
-                    <span className="rounded bg-slate-800 px-1.5 py-0.5 text-xs text-slate-400">{lx.pos}</span>
+                    <Badge variant="soft" color="gray">
+                      {lx.pos}
+                    </Badge>
                   )}
                   {lx.dialects.map((d) => (
-                    <span
-                      key={d}
-                      className={`rounded px-1.5 py-0.5 text-xs ${
-                        d === 'KBD'
-                          ? 'bg-sky-950 text-sky-300'
-                          : d === 'ADY'
-                            ? 'bg-emerald-950 text-emerald-300'
-                            : 'bg-amber-950 text-amber-300'
-                      }`}
-                    >
+                    <Badge key={d} variant="soft" color={dialectBadgeColor(d)}>
                       {d}
-                    </span>
+                    </Badge>
                   ))}
-                </div>
-                {lx.explanation && <p className="mt-1 text-sm text-slate-400">{lx.explanation}</p>}
-                {lx.example && <p className="mt-1 text-sm italic text-slate-500">{lx.example}</p>}
-              </li>
+                </Flex>
+                {lx.explanation && (
+                  <Text as="p" size="2" color="gray" mt="1">
+                    {lx.explanation}
+                  </Text>
+                )}
+                {lx.example && (
+                  <Text as="p" size="2" color="gray" mt="1" style={{ fontStyle: 'italic' }}>
+                    {lx.example}
+                  </Text>
+                )}
+              </Card>
             ))}
-          </ul>
+          </Flex>
         )}
-      </section>
+      </Section>
 
       {/* Kökler (REV-2) */}
-      <section className="mt-8" aria-label="Kökler">
-        <h2 className="mb-3 text-lg font-semibold text-slate-200">
-          Kökler <span className="text-sm font-normal text-slate-500">({dto.roots.length})</span>
-        </h2>
+      <Section size="1">
+        <Heading size="4" mb="3">
+          Kökler{' '}
+          <Text size="2" color="gray" weight="regular">
+            ({dto.roots.length})
+          </Text>
+        </Heading>
         {dto.roots.length === 0 ? (
-          <p className="text-sm text-slate-500">Kayıt bulunamadı.</p>
+          <Text size="2" color="gray">
+            Kayıt bulunamadı.
+          </Text>
         ) : (
-          <div className="flex flex-wrap gap-2">
+          <Flex gap="2" wrap="wrap">
             {dto.roots.map((r) => (
-              <span
-                key={r.id}
-                className="rounded-full border border-slate-700 bg-slate-900/60 px-3 py-1 text-sm text-slate-300"
-                title={r.id}
-              >
-                {r.label}
+              <span key={r.id} title={r.id}>
+                <Badge variant="soft" size="2">
+                  {r.label}
+                </Badge>
               </span>
             ))}
-          </div>
+          </Flex>
         )}
-      </section>
+      </Section>
 
       {/* Kelime Aileleri (REV-2) */}
-      <section className="mt-8" aria-label="Kelime aileleri">
-        <h2 className="mb-3 text-lg font-semibold text-slate-200">
-          Kelime Aileleri <span className="text-sm font-normal text-slate-500">({dto.families.length})</span>
-        </h2>
+      <Section size="1">
+        <Heading size="4" mb="3">
+          Kelime Aileleri{' '}
+          <Text size="2" color="gray" weight="regular">
+            ({dto.families.length})
+          </Text>
+        </Heading>
         {dto.families.length === 0 ? (
-          <p className="text-sm text-slate-500">Kayıt bulunamadı.</p>
+          <Text size="2" color="gray">
+            Kayıt bulunamadı.
+          </Text>
         ) : (
-          <div className="flex flex-wrap gap-2">
+          <Flex gap="2" wrap="wrap">
             {dto.families.map((f) => (
-              <span
-                key={f.id}
-                className="rounded-full border border-slate-700 bg-slate-900/60 px-3 py-1 text-sm text-slate-300"
-                title={f.id}
-              >
-                {f.label}
+              <span key={f.id} title={f.id}>
+                <Badge variant="soft" size="2">
+                  {f.label}
+                </Badge>
               </span>
             ))}
-          </div>
+          </Flex>
         )}
-      </section>
+      </Section>
 
       {/* Lehçe Dağılımı */}
-      <section className="mt-8" aria-label="Lehçe dağılımı">
-        <h2 className="mb-3 text-lg font-semibold text-slate-200">Lehçe Dağılımı</h2>
+      <Section size="1">
+        <Heading size="4" mb="3">
+          Lehçe Dağılımı
+        </Heading>
         {dto.dialectDistribution.length === 0 ? (
-          <p className="text-sm text-slate-500">Kayıt bulunamadı.</p>
+          <Text size="2" color="gray">
+            Kayıt bulunamadı.
+          </Text>
         ) : (
-          <div className="space-y-2">
+          <Flex direction="column" gap="2">
             {dto.dialectDistribution.map((item) => (
-              <DialectBar key={item.dialect} item={item} />
+              <DialectRow key={item.dialect} item={item} />
             ))}
-          </div>
+          </Flex>
         )}
-      </section>
+      </Section>
+
+      {/* Lehçeler Arası (TASK-005) */}
+      <Section size="1">
+        <Heading size="4" mb="3">
+          Lehçeler Arası{' '}
+          <Text size="2" color="gray" weight="regular">
+            ({dto.lexemes.length})
+          </Text>
+        </Heading>
+        {dto.lexemes.length === 0 ? (
+          <Text size="2" color="gray">
+            Kayıt bulunamadı.
+          </Text>
+        ) : (
+          <Table.Root variant="surface">
+            <Table.Header>
+              <Table.Row>
+                <Table.ColumnHeaderCell>Madde</Table.ColumnHeaderCell>
+                <Table.ColumnHeaderCell>KBD</Table.ColumnHeaderCell>
+                <Table.ColumnHeaderCell>ADY</Table.ColumnHeaderCell>
+                <Table.ColumnHeaderCell />
+              </Table.Row>
+            </Table.Header>
+            <Table.Body>
+              {dto.lexemes.map((lx) => {
+                const hasKbd = lx.dialects.includes('KBD') || lx.dialects.includes('COMMON');
+                const hasAdy = lx.dialects.includes('ADY') || lx.dialects.includes('COMMON');
+                return (
+                  <Table.Row key={lx.id}>
+                    <Table.Cell>
+                      <Link href={`/lexeme/${lx.id}`} style={{ textDecoration: 'none' }}>
+                        <Text weight="bold">{lx.lemma}</Text>
+                      </Link>
+                    </Table.Cell>
+                    <Table.Cell>
+                      {hasKbd ? <Text color="green">✓</Text> : <Text color="gray">—</Text>}
+                    </Table.Cell>
+                    <Table.Cell>
+                      {hasAdy ? <Text color="green">✓</Text> : <Text color="gray">—</Text>}
+                    </Table.Cell>
+                    <Table.Cell>
+                      <Link
+                        href={`/dialect-search?q=${encodeURIComponent(lx.lemma)}`}
+                        style={{ textDecoration: 'none' }}
+                      >
+                        <Text size="2" color="blue">
+                          Lehçede Ara →
+                        </Text>
+                      </Link>
+                    </Table.Cell>
+                  </Table.Row>
+                );
+              })}
+            </Table.Body>
+          </Table.Root>
+        )}
+      </Section>
 
       {/* Eş anlamlılar */}
       {dto.synonyms.length > 0 && (
-        <section className="mt-8" aria-label="Eş anlamlılar">
-          <h2 className="mb-3 text-lg font-semibold text-slate-200">
-            Eş Anlamlılar <span className="text-sm font-normal text-slate-500">({dto.synonyms.length})</span>
-          </h2>
-          <div className="flex flex-wrap gap-2">
+        <Section size="1">
+          <Heading size="4" mb="3">
+            Eş Anlamlılar{' '}
+            <Text size="2" color="gray" weight="regular">
+              ({dto.synonyms.length})
+            </Text>
+          </Heading>
+          <Flex gap="2" wrap="wrap">
             {dto.synonyms.map((s) => (
-              <span
-                key={s}
-                className="rounded-full border border-slate-700 bg-slate-900/60 px-3 py-1 text-sm text-slate-300"
-              >
+              <Badge key={s} variant="soft" size="2">
                 {s}
-              </span>
+              </Badge>
             ))}
-          </div>
-        </section>
+          </Flex>
+        </Section>
       )}
-    </main>
+    </Container>
   );
 }
