@@ -960,6 +960,18 @@ tr zaten 'kuzey' diyordu). Veri commit'i paralel paketi bekliyor.
 **Denetim ilerlemesi:** ~1.255/2.875 orijinal (tur 1–23; 429 düzeltme;
 sıradaki: turu 24, dilim 1725+).
 
+**KARAR-16 Concept Batch 46 (2026-12-10, UYGULANDI — denetim turu 24,
+dilim 1725–1779, Amaltus KR-40k teyitli):** **2 düzeltme** + **2 yeni
+kavram** (LOOK_AT_THAT, EVEN_MORE). `validate:data` PASS. **Dilim yine
+çok temiz: 53/55.** Düzeltmeler: арелъ `LOOK→LOOK_AT_THAT` (частица
+вишь — "bak hele!" edatı), нэхъыбэж `COMPARISON→EVEN_MORE` (ещё
+больше). **Araç notu:** `_scripts/Almatus_Sozlukleri.py` paralel
+oturumca güncelleyiciye dönüştürüldüğü için teyitler
+`_scripts/Almatus_Sozlukleri_Yedek.py` ile yapılıyor. Veri commit'i
+paralel paketi bekliyor.
+**Denetim ilerlemesi:** ~1.310/2.875 orijinal (tur 1–24; 431 düzeltme;
+sıradaki: turu 25, dilim 1780+).
+
 **KARAR-16 Concept Batch 45 (2026-12-10, UYGULANDI — denetim turu 23,
 dilim 1670–1724, Amaltus KR-40k teyitli):** **24 düzeltme** + **19 yeni
 kavram** (CONTRARILY, WATERFALL, AWAKEN_INTEREST, FEARLESSNESS, BURN_ALL,
