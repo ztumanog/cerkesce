@@ -826,6 +826,29 @@ stabilite kontrolü + `.bak_YYYYMMDD-HHMMSS` yedeği + `.tmp` →
 itibaren tüm betikler bu protokolle yazar.
 **Denetim ilerlemesi:** ~980/2.875 orijinal (tur 1–18; 321 düzeltme).
 
+**KARAR-16 Concept Batch 40 (2026-12-10, UYGULANDI — denetim turu 19,
+dilim 1450–1504, Amaltus KR-40k teyitli):** **21 düzeltme** + **15 yeni
+kavram** (SLEDGEHAMMER, RACEHORSE, AWN, TO_BITS, MEADOW, SULLEN, ENVELOP,
+SCREW_THREAD, INTESTINAL_WORM, OPPOSE, NIGHT_WATCH, PUT_ON_HEAD,
+MAKE_STRIKE, SUBTRAHEND, BINOCULARS) + **1 registry değer düzeltmesi**
+(WORM 'olmak'→'solucan, kurt' — çöp değer) + **6 çeviri düzeltmesi**
+(хьэрш 'space'→'ahiret, öteki dünya' — Amaltus: загробный мир; плъырын
+'dadılık'→'gece nöbetinde hayvanları korumak'; дэфтэр 'dokümanli'→
+'belge (eski kullanım)'; хьэцыпэ; удзылъэ; тхыхь). `validate:data` PASS.
+Öne çıkanlar: шыгъажэш `DEER→RACEHORSE` (скаковая лошадь — yarış atı,
+geyik değil!), маркуэ `GREEN→INTESTINAL_WORM` (глист — bağırsak
+solucanı, yeşil değil!), хьэрш `EXPENSE→AFTERLIFE` (загробный мир —
+ahiret!), вагъэмбэкъу `STAR→FURROW` (борозда — karık), къыхах
+`CROWN_OF_HEAD→SUBTRAHEND` (вычитаемое — matematik çıkanı!), нэрыплъэ
+`VISIBILITY→BINOCULARS` (бинокль — dürbün), зытедзын
+`SUITOR→THROW_OFF`, зэкъуэувэн `OTHER→UNITE`, рецензэ
+`CRITICISE→REVIEW`, уадэшхуэ `CRAFT→SLEDGEHAMMER`, плъырын
+`SEE_LOVE→NIGHT_WATCH`, щхьэрыкъуэн `HEAD_COVER→PUT_ON_HEAD`.
+Ertelenen: дэфтэр DOCUMENT (Amaltus: устар. документ — doğru, tr
+düzeltildi), егъэуэн MAKE_STRIKE (kausatif). **Veri commit'i:** Batch 39
+HEAD'de doğrulandı; Batch 40 paralel paketi bekliyor.
+**Denetim ilerlemesi:** ~1.035/2.875 orijinal (tur 1–19; 347 düzeltme).
+
 **Batch 36 düzeltmesi — тэрэз homonim ayrımı (2026-12-06, kullanıcı kaynak
 teyitli — native speaker; дыгэ-урыс + Адыгэбзэ псалъалъэ):** тэрэз **I** =
 см. тэмэм (doğru/tam) → L-TEREZ concept `CORRECT` **doğru çıktı**, Batch 36'da
