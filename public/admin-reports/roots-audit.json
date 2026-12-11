@@ -1,33 +1,12 @@
 {
-  "generatedAt": "2026-12-11T15:33:06.799Z",
+  "generatedAt": "2026-12-11T15:34:29.485Z",
   "rootIdMissing": 0,
   "rootIdsMissing": 0,
   "rootIdMissingWhenRootIdsPresent": 0,
   "rootIdMismatch": 0,
   "brokenRootRefs": 0,
-  "unusedRoots": 4,
-  "orphanRoots": [
-    {
-      "id": "R-ROMAN",
-      "form": "роман",
-      "primaryMeaning": "роман Художественнэ произв"
-    },
-    {
-      "id": "R-RAB",
-      "form": "раб",
-      "primaryMeaning": "arap"
-    },
-    {
-      "id": "R-CHYRZHYN",
-      "form": "чыржын",
-      "primaryMeaning": "mecac"
-    },
-    {
-      "id": "R-PROTSYENT",
-      "form": "процент",
-      "primaryMeaning": "Faiz, yüzdelik"
-    }
-  ],
+  "unusedRoots": 0,
+  "orphanRoots": [],
   "unusedWordFamilies": 0,
   "orphanWordFamilies": [],
   "rootIdMissingSamples": []
