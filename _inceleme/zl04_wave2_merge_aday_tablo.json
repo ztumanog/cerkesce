@@ -1,0 +1,296 @@
+[
+ {
+  "a": "SUFFICIENT",
+  "b": "ENOUGH",
+  "trA": "yeterli",
+  "trB": "yetmek, kâfi gelmek",
+  "nA": 4,
+  "nB": 8,
+  "kok": [
+   "R-QHU"
+  ]
+ },
+ {
+  "a": "BARN",
+  "b": "SHED",
+  "trA": "ahır, ambar, sundurma",
+  "trB": "sundurma, çardak",
+  "nA": 6,
+  "nB": 6,
+  "kok": [
+   "R-GU"
+  ]
+ },
+ {
+  "a": "ORDINARY",
+  "b": "SIMPLE",
+  "trA": "alışılmış, olağan, sırad",
+  "trB": "sade, gösterişsiz, basit",
+  "nA": 2,
+  "nB": 6,
+  "kok": [
+   "R-SHHYE"
+  ]
+ },
+ {
+  "a": "EXCESS",
+  "b": "EXCESSIVE",
+  "trA": "aşırıya kaçmak",
+  "trB": "aşırı",
+  "nA": 2,
+  "nB": 5,
+  "kok": [
+   "R-SHE"
+  ]
+ },
+ {
+  "a": "SULLEN",
+  "b": "GLOOMY",
+  "trA": "somurtkan, öfkeli bakışl",
+  "trB": "Üzgün",
+  "nA": 3,
+  "nB": 6,
+  "kok": [
+   "R-NE"
+  ]
+ },
+ {
+  "a": "AGITATE",
+  "b": "FUSS",
+  "trA": "dalgalanmak, çalkalanmak",
+  "trB": "telaş, yaygara",
+  "nA": 2,
+  "nB": 11,
+  "kok": [
+   "R-LHE"
+  ]
+ },
+ {
+  "a": "FRIEND",
+  "b": "COMPANION",
+  "trA": "arkadaş, ahbap, dost",
+  "trB": "yoldaş, yol arkadaşı, or",
+  "nA": 13,
+  "nB": 11,
+  "kok": [
+   "R-GU"
+  ]
+ },
+ {
+  "a": "CONTENT",
+  "b": "CONTENTMENT",
+  "trA": "memnuniyet",
+  "trB": "hoşnut",
+  "nA": 8,
+  "nB": 4,
+  "kok": [
+   "R-AREZY_2"
+  ]
+ },
+ {
+  "a": "SCATTER",
+  "b": "PLANT",
+  "trA": "dağıtmak, serpmek",
+  "trB": "dikmek, ekmek, yetiştirm",
+  "nA": 59,
+  "nB": 31,
+  "kok": [
+   "R-1E"
+  ]
+ },
+ {
+  "a": "MONKEY",
+  "b": "APE",
+  "trA": "maymun",
+  "trB": "maymun",
+  "nA": 2,
+  "nB": 0,
+  "kok": []
+ },
+ {
+  "a": "HERE_IS",
+  "b": "THERE",
+  "trA": "işte",
+  "trB": "orada",
+  "nA": 2,
+  "nB": 9,
+  "kok": []
+ },
+ {
+  "a": "WHOLE_SOUND",
+  "b": "HEALTHY",
+  "trA": "sağlam, tam, sağ salim",
+  "trB": "sağlıklı, sıhhatli",
+  "nA": 3,
+  "nB": 8,
+  "kok": []
+ },
+ {
+  "a": "MOO",
+  "b": "HOWL",
+  "trA": "böğürmek",
+  "trB": "ulumak, hep birlikte ulu",
+  "nA": 6,
+  "nB": 15,
+  "kok": []
+ },
+ {
+  "a": "SPEECH",
+  "b": "INTERLOCUTOR",
+  "trA": "konuşma",
+  "trB": "muhatap, sohbet arkadaşı",
+  "nA": 10,
+  "nB": 7,
+  "kok": [
+   "R-PSA",
+   "R-PSE"
+  ]
+ },
+ {
+  "a": "ABUNDANCE",
+  "b": "RICH",
+  "trA": "Bolluk",
+  "trB": "zengin, varlıklı",
+  "nA": 15,
+  "nB": 12,
+  "kok": [
+   "R-BEV",
+   "R-ZH"
+  ]
+ },
+ {
+  "a": "PLAY",
+  "b": "ENTERTAIN",
+  "trA": "oynamak, çalmak",
+  "trB": "eğlendirmek, canını sıkm",
+  "nA": 22,
+  "nB": 2,
+  "kok": [
+   "R-U"
+  ]
+ },
+ {
+  "a": "ACHIEVEMENT",
+  "b": "SUCCESS",
+  "trA": "başarı, kazanım",
+  "trB": "başarı",
+  "nA": 0,
+  "nB": 2,
+  "kok": []
+ },
+ {
+  "a": "FULFILL",
+  "b": "MAKE",
+  "trA": "uygulama",
+  "trB": "yapmak",
+  "nA": 4,
+  "nB": 41,
+  "kok": [
+   "R-SH1Y-VERB"
+  ]
+ },
+ {
+  "a": "THUS",
+  "b": "SO",
+  "trA": "böylece",
+  "trB": "öyleyse, o halde",
+  "nA": 10,
+  "nB": 4,
+  "kok": [
+   "R-A"
+  ]
+ },
+ {
+  "a": "IMMEDIATELY",
+  "b": "NOW",
+  "trA": "hemen",
+  "trB": "şimdi",
+  "nA": 8,
+  "nB": 8,
+  "kok": []
+ },
+ {
+  "a": "SOWING",
+  "b": "PLANT",
+  "trA": "ekim",
+  "trB": "dikmek, ekmek, yetiştirm",
+  "nA": 3,
+  "nB": 31,
+  "kok": [
+   "R-KHES"
+  ]
+ },
+ {
+  "a": "SINGLE",
+  "b": "BACHELOR",
+  "trA": "bekar",
+  "trB": "bekâr",
+  "nA": 2,
+  "nB": 5,
+  "kok": []
+ },
+ {
+  "a": "HIDE",
+  "b": "HIDE_SELF",
+  "trA": "saklamak",
+  "trB": "saklanmak, gizlenmek",
+  "nA": 31,
+  "nB": 13,
+  "kok": [
+   "R-BZEX",
+   "R-PSHCHKU"
+  ]
+ },
+ {
+  "a": "FIGHTER",
+  "b": "SOLDIER",
+  "trA": "dövüşçü, kavgacı",
+  "trB": "asker, savaş eri",
+  "nA": 2,
+  "nB": 7,
+  "kok": [
+   "R-ZEU"
+  ]
+ },
+ {
+  "a": "SPLIT",
+  "b": "BREAK",
+  "trA": "yarmak, ikiye parçalamak",
+  "trB": "kırmak, kırılmak; ara, m",
+  "nA": 12,
+  "nB": 83,
+  "kok": [
+   "R-GU",
+   "R-LHE"
+  ]
+ },
+ {
+  "a": "TEAR_APART",
+  "b": "SHRED",
+  "trA": "yırtmak",
+  "trB": "didiklemek, parçalamak",
+  "nA": 10,
+  "nB": 1,
+  "kok": []
+ },
+ {
+  "a": "COLUMN",
+  "b": "POST_SUPPORT",
+  "trA": "sütun, kolon",
+  "trB": "direk, payanda, destek",
+  "nA": 8,
+  "nB": 2,
+  "kok": [
+   "R-SHE2"
+  ]
+ },
+ {
+  "a": "POSTPOSITION",
+  "b": "PURPOSE",
+  "trA": "İçin\"",
+  "trB": "için, amacıyla, uğruna",
+  "nA": 0,
+  "nB": 4,
+  "kok": []
+ }
+]
