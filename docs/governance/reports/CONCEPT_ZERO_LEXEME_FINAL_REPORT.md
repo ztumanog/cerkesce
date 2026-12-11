@@ -27,7 +27,7 @@ Not: INTERSECTION 40 (tamamı NEPEREH_ önekli) RELINK içinde sayıldı (Seçen
 - **+19 kayıt** Yetim → Araştırılacak'a geçmiş (sınıflandırma rafine edilmiş).
 - **Düzeltme:** Konsolidasyon raporundaki "B-Yetim / C-Araştırılacak" etiketi terstir.
   Doğrusu: **B = Araştırılacak, C = Yetim** (B listesindeki CAUSATIVE/ACT/ADV örüntüsü kanıtlar).
-- Mimar final kararı (2026-12-11) + TASK-ZL-01 değerlendirmesi: ABADZEKHI MERGE_TO(ABADZEKH) onaylandı, merge uygulanabilir; ABZ bağımsız kalacak; ABAZIN etiketi CONCEPT_LABEL_NORMALIZATION backlog'una alındı; TASK-ZL-01 kabul edildi: RELINK_APPROVED 178, MANUAL_REVIEW 2 (ALONG_COAST, ASH_TREE); C grubu 612 REMOVE_CANDIDATE + 141 PREFIX_REVIEW (INTERSECTION 40 RELINK içinde), öncelik RELINK > PREFIX > REMOVE. Toplam 965. BEKLEYEN: Paralel oturum 59'luk kümede etiket hataları buldu (LAKE_POND→'Gömlek', TO_WET→'Top', THREE_WHIP→'Biber') — 178 sayısı revize edilebilir, üç katmanlı analiz + mimar revizyonu bekleniyor. Sıradaki sprint: Concept Translation Quality Audit.
+- Mimar final kararı (2026-12-11) + TASK-ZL-01 değerlendirmesi: ABADZEKHI MERGE_TO(ABADZEKH) onaylandı, merge uygulanabilir; ABZ bağımsız kalacak; ABAZIN etiketi CONCEPT_LABEL_NORMALIZATION backlog'una alındı; TASK-ZL-01 kabul edildi: RELINK_APPROVED 178, MANUAL_REVIEW 2 (ALONG_COAST, ASH_TREE); C grubu 612 REMOVE_CANDIDATE + 141 PREFIX_REVIEW (INTERSECTION 40 RELINK içinde), öncelik RELINK > PREFIX > REMOVE. Toplam 965. BEKLEYEN: Paralel oturum üç katmanlı analizi tamamladı (045c2d8c): 121 medium / 59 low, etiket hatası örnekleri 4'e çıktı (UPLAND_SLOPE→'Çizme' eklendi), ambiguous_tr = 0. Mimar revizyonu bekleniyor (önerilen: RELINK_APPROVED 121, LABEL_REVIEW 59). Relink betiği yazılmaz. Sıradaki sprint: Concept Translation Quality Audit.
 
 ## 3. Karar Tablosu (tam liste — 965 kayıt, mimar final kararı 2026-12-11, Seçenek A)
 
@@ -1010,7 +1010,7 @@ Not: INTERSECTION 40 (tamamı NEPEREH_ önekli) RELINK içinde sayıldı (Seçen
   - DIL → balık tipi yanlış pozitif bu 4'te görülmedi; ABADZEKHI tutarsızlığı Faz B'nin yakaladığı gerçek bulgudur.
 - C grubu final: 612 REMOVE_CANDIDATE + 180 RELINK + 141 PREFIX_REVIEW (INTERSECTION 40 RELINK içinde). Öncelik: 1. RELINK, 2. PREFIX, 3. REMOVE. Hiçbiri mimarın P2 kararı olmadan uygulanmaz.
 - TASK-ZL-01 Zero-Lexeme Relink Analysis: KABUL EDİLDİ (mimar değerlendirmesi). RELINK_APPROVED 178, MANUAL_REVIEW 2 (ALONG_COAST → LOWER_LIP, ASH_TREE → MAPLE). Tablo: docs/governance/reports/TASK_ZL01_RELINK_ANALYSIS.json (commit e3169e63).
-- BEKLEYEN (paralel oturum bulgusu): 59'luk case-insensitive kümede etiket hataları var (LAKE_POND→'Gömlek', TO_WET→'Top', THREE_WHIP→'Biber') — bunlar relink değil, etiket incelemesi. 178 onay sayısı revize edilebilir. Paralel oturum üç katmanlı nihai analizi yazıyor; mimar revizyonu bekleniyor. Relink uygulanmaz.
+- BEKLEYEN (paralel oturum, tamamlandı): Üç katmanlı analiz yazıldı (commit 045c2d8c, docs/governance/reports/ZERO_LEXEME_RELINK_ANALYSIS.md): 121 medium (exact) / 59 low (case-only + etiket hatası), ambiguous_tr = 0. Etiket hatası örnekleri: LAKE_POND→'Gömlek', TO_WET→'Top', THREE_WHIP→'Biber', UPLAND_SLOPE→'Çizme'. Önerilen revize: RELINK_APPROVED 121, MANUAL_REVIEW 2, LABEL_REVIEW 59. Mimar revizyonu bekleniyor. Relink betiği yazılmaz.
 - TASK-EN-001 (backlog): Concept Explorer başlığında TR + EN + RU + AR gösterimi.
 - Sonraki büyük sprint: Concept Translation Quality Audit (EN 11.111, RU 10.935, AR 9.609 — miktar tamam, kalite ön planda).
 
