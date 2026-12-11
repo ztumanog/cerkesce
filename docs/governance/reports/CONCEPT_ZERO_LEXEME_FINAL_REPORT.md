@@ -1086,3 +1086,13 @@ Not: INTERSECTION 40 (tamamı NEPEREH_ önekli) RELINK içinde sayıldı (Seçen
 - Satir 42 (Ехъырэхъышэн/шэч): Otorite — ехъырэхъыщэн = isteksizce ustlenmek / undertake sth unwillingly (sozluk girisi). SUPHELI -> YANLIS+DUZELT. ADY ехъырэхъышэн (ш) ve KBD ехъырэхъыщэн (щ) ayni kelimenin lehce varyanti, kavrami RELUCTANT_TO_UNDERTAKE (Ingilizce). Eslesme шэч ile degil.
 - Etimoloji (otorite): шэч (seç) Arapca sek (suphe) kelimesinden girmis — Arapca alinma (R-BORROWED-AR). шэч = suphe, ехъырэхъыщэн = isteksizce ustlenmek; iki ayri kavram.
 - Guncel dagilim: VARYANT 25, AYRI 11, YANLIS 12, SUPHELI 2.
+
+### Bas Mimar Karari — RELUCTANT_TO_UNDERTAKE + Batch 1 Kabulu (2026-12-11)
+
+- RELUCTANT_TO_UNDERTAKE onaylandi. Kanit: ехъырэхъыщэн = isteksizce ustlenmek (kullanici beyani); ADY ехъырэхъышэн / KBD ехъырэхъыщэн ayni leksik birim, ш ↔ щ farki lehcesel/fonetik varyasyon.
+- Etimoloji ayrimi: шэч <- Arapca sek <- suphe ile ехъырэхъыщэн <- isteksizce ustlenmek ayni semantik alan degil. Onceki eslestirme (ехъырэхъыщэн -> шэч) yanlis. YANLIS + DUZELT kabul edildi.
+- Satir 24: VARYANT + DUZELT onaylandi. Satir 28: VARYANT + DUZELT onaylandi. Satir 42: YANLIS + DUZELT onaylandi.
+- Batch 1 dagilimi (VARYANT 25, AYRI 11, YANLIS 12, SUPHELI 2) mimari acidan kabul edildi. VARYANT baskinligi: cogu sorunun ayni kavram + lehce varyasyonu oldugunu dusunduruyor.
+- Kanonik kural (mimar): CONCEPT_ID = INGILIZCE = UPPER_SNAKE_CASE. Ornek: RELUCTANT_TO_UNDERTAKE, ABANDON, FUNERAL, COPPER. EGLENDIRMEK gibi Turkce ID'ler standart disi.
+- Sonraki talimat (mimar): Batch 1 raporunda VARYANT/AYRI/YANLIS/SUPHELI ayrimi korunarak ilerlenecek. YANLIS 12 kumesi Label Integrity acisindan yuksek oncelikli.
+- Kanit duzeyi: Kullanici beyani.
