@@ -1077,3 +1077,12 @@ Not: INTERSECTION 40 (tamamı NEPEREH_ önekli) RELINK içinde sayıldı (Seçen
 - SNUB_NOSED kontrolu: Kaynak lexeme L-VERIFIED-02433 пакъ (ADY) "kalkık burunlu; geniş, enli". Hedef lexeme L-PETINE пэтӀинэ (COMMON) "kalkık burunlu". Iki FARKLI kelime, ayni anlam — temiz sinonim birlesmesi. Relink пакъ'i TURNED_UP_NOSE altina tasir (2 lexeme olur). пакъ'in ikinci anlami "geniş, enli" lexeme ile birlikte tasinir (birincil anlam kalkık burunlu). KARAR: KANIT TAMAM - mimar onayi bekleniyor.
 - Tum 22 son durum: 20 KANIT TAMAM, 2 SUPHELI (KALIN, PEREH_DEMAND).
 - Gishev analizi: curation/gishev_diff_concepts.csv yazildi (143 satir). Tek lexeme degil, ADY-KBD karsilastirma analizi — kurasyon listesi olarak kullanilacak. Dogrudan lexeme aktarimi yok.
+
+### Gishev Batch 1 — Otorite Duzeltmeleri (2026-12-11)
+
+- Kavram ID'leri Ingilizce olacak (otorite teyidi). EGLENDIRMEK gibi Turkce ID'ler standart disi, duzeltilecek.
+- Satir 24 (Дыин/дыкъын): Otorite — дыкъын'da donmak anlami var. SUPHELI -> VARYANT+DUZELT. Ikisi de sertlesmek (kemiklesmek/donmak). ADY conceptId ONE yanlis.
+- Satir 28 (Джадэ/иныщэ): Otorite — джадэ Turkcesi "iri, azman, kocaman" daha dogru. SUPHELI -> VARYANT+DUZELT. Ikisi de kocaman. WADDLED kavrami yaniltici, Turkce glos duzeltilecek.
+- Satir 42 (Ехъырэхъышэн/шэч): Otorite — ехъырэхъыщэн = isteksizce ustlenmek / undertake sth unwillingly (sozluk girisi). SUPHELI -> YANLIS+DUZELT. ADY ехъырэхъышэн (ш) ve KBD ехъырэхъыщэн (щ) ayni kelimenin lehce varyanti, kavrami RELUCTANT_TO_UNDERTAKE (Ingilizce). Eslesme шэч ile degil.
+- Etimoloji (otorite): шэч (seç) Arapca sek (suphe) kelimesinden girmis — Arapca alinma (R-BORROWED-AR). шэч = suphe, ехъырэхъыщэн = isteksizce ustlenmek; iki ayri kavram.
+- Guncel dagilim: VARYANT 25, AYRI 11, YANLIS 12, SUPHELI 2.
