@@ -1,22 +1,22 @@
 import fs from 'fs';
 import path from 'path';
 
+const VERB_CONJUGATIONS_PATH = path.join(
+  process.cwd(),
+  'public',
+  'data',
+  'linguistic',
+  'verb-conjugations.json',
+);
+
 function loadVerbConjugations(): Record<string, unknown> {
-  const candidates = [
-    path.join(process.cwd(), 'public', 'data', 'linguistic', 'verb-conjugations.json'),
-    path.resolve(__dirname, '../../../public/data/linguistic/verb-conjugations.json'),
-  ];
-  for (const filePath of candidates) {
-    try {
-      if (fs.existsSync(filePath)) {
-        const raw = fs.readFileSync(filePath, 'utf-8').replace(/^\uFEFF/, '');
-        return JSON.parse(raw) as Record<string, unknown>;
-      }
-    } catch {
-      // Fallback to next candidate or empty object
-    }
+  try {
+    const raw = fs.readFileSync(VERB_CONJUGATIONS_PATH, 'utf-8').replace(/^\uFEFF/, '');
+    return JSON.parse(raw) as Record<string, unknown>;
+  } catch {
+    // Dosya yoksa veya bozuksa bos sozluk doner; cekim uretimi basit yonteme duser.
+    return {};
   }
-  return {};
 }
 
 const verbConjugationsData = loadVerbConjugations();
