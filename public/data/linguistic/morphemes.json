@@ -2569,5 +2569,141 @@
     "function": "agent",
     "meaningTr": "atli, suvari",
     "meaningEn": "horseman, rider"
+  },
+  {
+    "id": "M-ZERE",
+    "form": "зэрэ-",
+    "ipa": "/zara/",
+    "gloss": "tarz / nasıl / karşılıklılık öneki",
+    "meaningTr": "tarz, nasıl, -diği gibi (birleşik önek)",
+    "meaningEn": "manner / how / reciprocal prefix",
+    "type": "grammatical",
+    "function": "manner",
+    "dialect": "common",
+    "equivalent": {
+      "adyghe": "зэрэ-",
+      "kabardian": "зэрэ-"
+    },
+    "exampleLexemeIds": [],
+    "notes": "Urusov (1980) Bölüm 4: tarz/karşılıklılık öneki (örn. зэрэщыт, зэрэхъун)."
+  },
+  {
+    "id": "M-ZERY",
+    "form": "зэры-",
+    "ipa": "/zarə/",
+    "gloss": "karşılıklılık-vasıta birleşik öneki",
+    "meaningTr": "ile, aracılığıyla, karşılıklı vasıta öneki",
+    "meaningEn": "instrumental-manner / reciprocal prefix",
+    "type": "grammatical",
+    "function": "instrumental",
+    "dialect": "common",
+    "equivalent": {
+      "adyghe": "зэры-",
+      "kabardian": "зэры-"
+    },
+    "exampleLexemeIds": [],
+    "notes": "Urusov (1980) Bölüm 4: зэ- + ры- birleşik öneki (örn. зэрыкӏуэ, зэрыгъуэт)."
+  },
+  {
+    "id": "M-ZY",
+    "form": "зы-",
+    "ipa": "/zə/",
+    "gloss": "dönüşlülük (reflexive) öneki",
+    "meaningTr": "kendi kendine, dönüşlülük öneki",
+    "meaningEn": "reflexive prefix (self)",
+    "type": "grammatical",
+    "function": "reflexive",
+    "dialect": "common",
+    "equivalent": {
+      "adyghe": "зы-",
+      "kabardian": "зы-"
+    },
+    "exampleLexemeIds": [],
+    "notes": "Urusov (1980) Bölüm 4: dönüşlü fiil öneki (örn. зытхьэщӏын, зыгъэбылъын)."
+  },
+  {
+    "id": "M-GUE",
+    "form": "гуэ-",
+    "ipa": "/gʷa/",
+    "gloss": "yanından ayrılma / bölme preverbü",
+    "meaningTr": "yanından, ayrılma, bölme preverbü",
+    "meaningEn": "beside / separation / division preverb",
+    "type": "grammatical",
+    "function": "preverb",
+    "dialect": "common",
+    "equivalent": {
+      "adyghe": "го-",
+      "kabardian": "гуэ-"
+    },
+    "exampleLexemeIds": [],
+    "notes": "Urusov (1980) Bölüm 4: yerel/yönelme preverbü (örn. гуэшын, гуэхын)."
+  },
+  {
+    "id": "M-ZEBGYRY",
+    "form": "зэбгыры-",
+    "ipa": "/zabʁərə/",
+    "gloss": "dağılma / her yana preverbü",
+    "meaningTr": "her yana, dağılma preverbü",
+    "meaningEn": "dispersal / scattering preverb (apart in all directions)",
+    "type": "grammatical",
+    "function": "preverb",
+    "dialect": "common",
+    "equivalent": {
+      "adyghe": "зэбгыры-",
+      "kabardian": "зэбгыры-"
+    },
+    "exampleLexemeIds": [],
+    "notes": "Urusov (1980) Bölüm 4: bileşik dağılma preverbü (örn. зэбгырыкӏын, зэбгырыдзын)."
+  },
+  {
+    "id": "M-SHCHY",
+    "form": "щы-",
+    "ipa": "/ɕə/",
+    "gloss": "yer / konum (locative) preverbü",
+    "meaningTr": "orada, bir yerde bulunma preverbü",
+    "meaningEn": "locative preverb (there / at a place)",
+    "type": "grammatical",
+    "function": "preverb",
+    "dialect": "common",
+    "equivalent": {
+      "adyghe": "шъы-",
+      "kabardian": "щы-"
+    },
+    "exampleLexemeIds": [],
+    "notes": "Urusov (1980) Bölüm 4: yer/konum preverbü (örn. щылъын, щысын, щытын)."
+  },
+  {
+    "id": "M-ZHYEY",
+    "form": "-жьей",
+    "ipa": "/ʑej/",
+    "gloss": "küçültme (diminutive) soneki",
+    "meaningTr": "küçültme soneki (-cik, küçük)",
+    "meaningEn": "diminutive suffix",
+    "type": "grammatical",
+    "function": "diminutive",
+    "dialect": "common",
+    "equivalent": {
+      "adyghe": "-жъый",
+      "kabardian": "-жьей"
+    },
+    "exampleLexemeIds": [],
+    "notes": "Urusov (1980) Bölüm 4: standart küçültme soneki (örn. бгъэжьей, цӏыкӏужьей)."
+  },
+  {
+    "id": "M-PKHE",
+    "form": "-пхъэ",
+    "ipa": "/pχa/",
+    "gloss": "malzeme / nesne yapım soneki",
+    "meaningTr": "malzeme, gereç yapım soneki",
+    "meaningEn": "material / substance derivational suffix",
+    "type": "grammatical",
+    "function": "derivational",
+    "dialect": "common",
+    "equivalent": {
+      "adyghe": "-пхъ",
+      "kabardian": "-пхъэ"
+    },
+    "exampleLexemeIds": [],
+    "notes": "Urusov (1980) Bölüm 4: malzeme/nesne yapım soneki (örn. унапхъэ, пхъапхъэ)."
   }
 ]
