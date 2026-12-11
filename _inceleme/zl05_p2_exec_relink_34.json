@@ -1,0 +1,634 @@
+[
+ {
+  "source": "BEGIN_CRYING_WHILE_AMIDST_OR_AMONG_SB",
+  "sourceTr": "topraktan çıkmak",
+  "target": "START_CRYING",
+  "targetTr": "topraktan çıkmak",
+  "targetEn": "",
+  "sourceEn": "",
+  "hedefOrnekLex": [
+   [
+    "хэгъэн",
+    "topraktan çıkmak"
+   ]
+  ],
+  "hukum": "BAYRAK",
+  "not": "iki etiket de bozuk: START_CRYING=\"topraktan çıkmak\" olamaz; хэгъэн (çıkmak) hedefte yanlış yerde"
+ },
+ {
+  "source": "BIRD_TYPE",
+  "sourceTr": "kuş",
+  "target": "BIRD",
+  "targetTr": "Kuş",
+  "targetEn": "",
+  "sourceEn": "",
+  "hedefOrnekLex": [
+   [
+    "бзу",
+    "kuş"
+   ],
+   [
+    "къуацэщӀэж",
+    "ağaç incir kuşu"
+   ]
+  ],
+  "hukum": "GUVENLI",
+  "not": "kuş=kuş; birebir"
+ },
+ {
+  "source": "BREAK_OFF_VERB",
+  "sourceTr": "koparmak, kırmak",
+  "target": "TEAR",
+  "targetTr": "gözyaşı",
+  "targetEn": "",
+  "sourceEn": "",
+  "hedefOrnekLex": [
+   [
+    "нэпс",
+    "gözyaşı, ağlama hıçkırığı (Doğ"
+   ],
+   [
+    "къыхэтхъын",
+    "kökünden koparmak, söküp çıkar"
+   ]
+  ],
+  "hukum": "BAYRAK",
+  "not": "homograf tuzağı: kaynak \"koparmak\" (yırtma), hedef TEAR=\"gözyaşı\" (ağlama) — TEAR_APART/RIP olmalı"
+ },
+ {
+  "source": "C_SUCK_OUT",
+  "sourceTr": "emerek çıkarmak",
+  "target": "SUCK_OUT",
+  "targetTr": "emerek çıkarmak",
+  "targetEn": "",
+  "sourceEn": "",
+  "hedefOrnekLex": [
+   [
+    "щӀэфыкӀын",
+    "emerek çıkarmak"
+   ],
+   [
+    "къыщӀэфыкӀын",
+    "içinden emip çekmek, çekip çık"
+   ]
+  ],
+  "hukum": "GUVENLI",
+  "not": "emerek çıkarmak; birebir"
+ },
+ {
+  "source": "EXCHANGE_WITH_BENEFIT",
+  "sourceTr": "peki",
+  "target": "GOOD",
+  "targetTr": "iyi",
+  "targetEn": "",
+  "sourceEn": "",
+  "hedefOrnekLex": [
+   [
+    "дэгъуэ",
+    "iyi, güzel, kaliteli, sağlam v"
+   ],
+   [
+    "дэгъуэу",
+    "iyi, güzel, pek âlâ, mükemmel "
+   ]
+  ],
+  "hukum": "BAYRAK",
+  "not": "kaynak etiketi \"peki\" bozuk; ID \"exchange with benefit\" ≠ GOOD — semantik köprü zayıf"
+ },
+ {
+  "source": "EXIST",
+  "sourceTr": "var olmak, bulunmak",
+  "target": "EXISTENCE",
+  "targetTr": "var olmak",
+  "targetEn": "",
+  "sourceEn": "",
+  "hedefOrnekLex": [
+   [
+    "щыӀэн",
+    "var olmak, bulunmak"
+   ],
+   [
+    "щыӀагъэр",
+    "varlık, yaşamışlık (Adığece)"
+   ]
+  ],
+  "hukum": "GUVENLI",
+  "not": "var olmak; birebir"
+ },
+ {
+  "source": "FOOTBALLPLAYER",
+  "sourceTr": "futbolcu",
+  "target": "FOOTBALL_PLAYER",
+  "targetTr": "futbolcu",
+  "targetEn": "",
+  "sourceEn": "",
+  "hedefOrnekLex": [
+   [
+    "футболист",
+    "futbolcu"
+   ],
+   [
+    "футболтист",
+    "futbol oyuncusu (varyant)"
+   ]
+  ],
+  "hukum": "GUVENLI",
+  "not": "futbolcu; yazım varyantı"
+ },
+ {
+  "source": "FOREHEAD_DUTY",
+  "sourceTr": "ışyarlık",
+  "target": "DUTY",
+  "targetTr": "görev, borç",
+  "targetEn": "",
+  "sourceEn": "",
+  "hedefOrnekLex": [
+   [
+    "къалэн",
+    "görev, vazife, yükümlülük, öde"
+   ],
+   [
+    "пщэрылъ",
+    "görev, ödev, sorumluluk; boyun"
+   ]
+  ],
+  "hukum": "GUVENLI",
+  "not": "etiket \"ışyarlık\"≈görev; hedef DUTY doğru (kaynak ID çöp ama bağ doğru)"
+ },
+ {
+  "source": "GATHER_SB_OR_STH_TOGETHER_IN_ONE_PLACE",
+  "sourceTr": "sağlamak",
+  "target": "GATHER_TOGETHER",
+  "targetTr": "sağlamak",
+  "targetEn": "",
+  "sourceEn": "",
+  "hedefOrnekLex": [
+   [
+    "зэгъэуӀун",
+    "sağlamak"
+   ]
+  ],
+  "hukum": "BAYRAK",
+  "not": "iki etiket de bozuk: GATHER_TOGETHER=\"sağlamak\" olamaz (toplamak olmalı)"
+ },
+ {
+  "source": "GEOG_1_TROPIC",
+  "sourceTr": "dönence",
+  "target": "TROPIC",
+  "targetTr": "dönence",
+  "targetEn": "geog. 1. tropic; 2. the tropics",
+  "sourceEn": "",
+  "hedefOrnekLex": [
+   [
+    "тропик",
+    "dönence"
+   ]
+  ],
+  "hukum": "GUVENLI",
+  "not": "dönence; birebir"
+ },
+ {
+  "source": "HEAD_COVER",
+  "sourceTr": "başını eğmek",
+  "target": "PUT_ON_HEAD",
+  "targetTr": "başına geçirmek (şapka vb.)",
+  "targetEn": "",
+  "sourceEn": "",
+  "hedefOrnekLex": [
+   [
+    "щхьэрыкъуэн",
+    "başını eğmek"
+   ],
+   [
+    "щхьэрыгъэсын",
+    "başına giydirmek, takmak"
+   ]
+  ],
+  "hukum": "BAYRAK",
+  "not": "kaynak etiketi \"başını eğmek\" bozuk; hedef PUT_ON_HEAD farklı eylem"
+ },
+ {
+  "source": "HERITAGE",
+  "sourceTr": "miras, kalıt",
+  "target": "INHERITANCE",
+  "targetTr": "miras, kalıt",
+  "targetEn": "",
+  "sourceEn": "",
+  "hedefOrnekLex": [
+   [
+    "щӀэин",
+    "iz"
+   ],
+   [
+    "щӀеин",
+    "miras, kalıt"
+   ]
+  ],
+  "hukum": "GUVENLI",
+  "not": "miras, kalıt; birebir"
+ },
+ {
+  "source": "HONEY_CLOVER",
+  "sourceTr": "ak taş yoncası",
+  "target": "SWEET_CLOVER",
+  "targetTr": "ak taş yoncası",
+  "targetEn": "Melilotus albus",
+  "sourceEn": "",
+  "hedefOrnekLex": [
+   [
+    "Шэфтыхунэ",
+    "ak taş yoncası"
+   ]
+  ],
+  "hukum": "GUVENLI",
+  "not": "ak taş yoncası; botanik eş ad"
+ },
+ {
+  "source": "INTENT",
+  "sourceTr": "niyet",
+  "target": "INTENTION",
+  "targetTr": "Niyet, Amaç",
+  "targetEn": "",
+  "sourceEn": "",
+  "hedefOrnekLex": [
+   [
+    "гущӀей",
+    "gizli acı, içte tutulan kin ve"
+   ],
+   [
+    "гуилъхьэныгъэ",
+    "niyet, kasıt, maksat"
+   ]
+  ],
+  "hukum": "GUVENLI",
+  "not": "niyet; birebir"
+ },
+ {
+  "source": "JEANS",
+  "sourceTr": "blucin",
+  "target": "BLUCIN",
+  "targetTr": "blucin",
+  "targetEn": "jeans; noun definitions: 1. jeans; kot",
+  "sourceEn": "",
+  "hedefOrnekLex": [
+   [
+    "ДЖИНС",
+    "blucin"
+   ]
+  ],
+  "hukum": "BAYRAK-yon",
+  "not": "blucin=blucin eşleşir ama yön ters: BLUCIN (Türkçe ID) JEANS'e merge edilmeli"
+ },
+ {
+  "source": "KUBAN_RIVER",
+  "sourceTr": "Kuban Nehri",
+  "target": "RIVER",
+  "targetTr": "nehir",
+  "targetEn": "River",
+  "sourceEn": "",
+  "hedefOrnekLex": [
+   [
+    "псыежэх",
+    "nehir"
+   ],
+   [
+    "псыжапӀэ",
+    "nehir yatagi"
+   ]
+  ],
+  "hukum": "BAYRAK",
+  "not": "özgül ad: Kuban Nehri genel RIVER'a indirgenmemeli (псыжь özgül ad)"
+ },
+ {
+  "source": "MED_1_THERAPY",
+  "sourceTr": "terapi",
+  "target": "THERAPY",
+  "targetTr": "terapi",
+  "targetEn": "med. 1. therapy; 2. therapeutics",
+  "sourceEn": "",
+  "hedefOrnekLex": [
+   [
+    "терапие",
+    "terapi"
+   ]
+  ],
+  "hukum": "GUVENLI",
+  "not": "terapi; birebir"
+ },
+ {
+  "source": "MED_CONFERENCE_OF_SPECIALIST_DOCTORS",
+  "sourceTr": "konsulto",
+  "target": "MEDICAL_CONSILIUM",
+  "targetTr": "konsulto",
+  "targetEn": "med. conference of specialist doctors",
+  "sourceEn": "",
+  "hedefOrnekLex": [
+   [
+    "консилиум",
+    "konsulto"
+   ]
+  ],
+  "hukum": "GUVENLI",
+  "not": "konsulto; birebir"
+ },
+ {
+  "source": "MIN_1_QUARTZ",
+  "sourceTr": "kuars",
+  "target": "QUARTZ",
+  "targetTr": "kuars",
+  "targetEn": "min. 1. quartz; 2. quartz",
+  "sourceEn": "",
+  "hedefOrnekLex": [
+   [
+    "кварц",
+    "kuars"
+   ]
+  ],
+  "hukum": "GUVENLI",
+  "not": "kuars; birebir"
+ },
+ {
+  "source": "NEPEREH_CH_BURN",
+  "sourceTr": "sızlamak",
+  "target": "STING_BURN",
+  "targetTr": "sızlamak, yanmak",
+  "targetEn": "burn, sverbet",
+  "sourceEn": "",
+  "hedefOrnekLex": [
+   [
+    "бжьыбжьын",
+    "sızlamak"
+   ]
+  ],
+  "hukum": "GUVENLI",
+  "not": "sızlamak; birebir"
+ },
+ {
+  "source": "NEPEREH_CH_RELENT",
+  "sourceTr": "yumuşamak",
+  "target": "SOFTEN",
+  "targetTr": "yumuşamak, sertliği geçmek",
+  "targetEn": "",
+  "sourceEn": "",
+  "hedefOrnekLex": [
+   [
+    "гъэщэбэн",
+    "yumuşatmak (deri); toprağı kab"
+   ],
+   [
+    "къэщэбэжын",
+    "yeniden yumuşamak, katılığı ve"
+   ]
+  ],
+  "hukum": "GUVENLI",
+  "not": "yumuşamak; birebir"
+ },
+ {
+  "source": "NEPEREH_SCREAM",
+  "sourceTr": "Bağırak çıkmak",
+  "target": "SCREAM",
+  "targetTr": "çığrışmak",
+  "targetEn": "",
+  "sourceEn": "",
+  "hedefOrnekLex": [
+   [
+    "пыхьэ",
+    "çuf"
+   ],
+   [
+    "хэкӀиикӀын",
+    "Bağırak çıkmak"
+   ]
+  ],
+  "hukum": "GUVENLI",
+  "not": "bağırmak/çığrışmak; yakın"
+ },
+ {
+  "source": "NEPEREH_SIGH",
+  "sourceTr": "dem",
+  "target": "SIGH",
+  "targetTr": "iç çekiş",
+  "targetEn": "",
+  "sourceEn": "",
+  "hedefOrnekLex": [
+   [
+    "щатэ",
+    "derin iç çekiş, soluk; kaymak "
+   ],
+   [
+    "Ӏыхь",
+    "gik"
+   ]
+  ],
+  "hukum": "GUVENLI",
+  "not": "dem=iç çekiş (kısa biçim); yakın"
+ },
+ {
+  "source": "NOVEL",
+  "sourceTr": "roman",
+  "target": "ASK",
+  "targetTr": "sormak, danışmak",
+  "targetEn": "",
+  "sourceEn": "",
+  "hedefOrnekLex": [
+   [
+    "упщӀэн",
+    "danışmak, sormak"
+   ],
+   [
+    "къегъэблэгъэн",
+    "evine davet etmek, misafir çağ"
+   ]
+  ],
+  "hukum": "BAYRAK",
+  "not": "tamamen yanlış: roman (kitap) ≠ sormak — hedef ASK yanlış"
+ },
+ {
+  "source": "OBSOLETE_CHARM",
+  "sourceTr": "çekicilik",
+  "target": "ATTRACTIVENESS",
+  "targetTr": "çekicilik",
+  "targetEn": "",
+  "sourceEn": "",
+  "hedefOrnekLex": [
+   [
+    "гуакӀуэгъ",
+    "cazibe, hoşluk, sevimlilik"
+   ],
+   [
+    "жагъыщагъэ",
+    "eski dilde çekicilik, albeni"
+   ]
+  ],
+  "hukum": "GUVENLI",
+  "not": "çekicilik; birebir"
+ },
+ {
+  "source": "SPITTLE",
+  "sourceTr": "tükürmek",
+  "target": "SPIT",
+  "targetTr": "tükürmek",
+  "targetEn": "",
+  "sourceEn": "",
+  "hedefOrnekLex": [
+   [
+    "убжьытхэн",
+    "tükürmek"
+   ],
+   [
+    "къэубжьытхын",
+    "tükürmek, ağzından tükürük atm"
+   ]
+  ],
+  "hukum": "GUVENLI",
+  "not": "tükürmek; isim/fiil yakınlığı"
+ },
+ {
+  "source": "TYPE_ADJECTIVE_DEFINITIONS_1_FULL",
+  "sourceTr": "dolu",
+  "target": "FULL",
+  "targetTr": "dolu, ağzına kadar dolu",
+  "targetEn": "",
+  "sourceEn": "",
+  "hedefOrnekLex": [
+   [
+    "из",
+    "dolu"
+   ],
+   [
+    "тиз",
+    "dolu, dolup taşmak, dizili olm"
+   ]
+  ],
+  "hukum": "GUVENLI",
+  "not": "dolu; birebir"
+ },
+ {
+  "source": "TYPE_NOUN_DEFINITIONS_1_CRACK",
+  "sourceTr": "çatlak",
+  "target": "CRACK",
+  "targetTr": "çatlak, çatlamak",
+  "targetEn": "",
+  "sourceEn": "",
+  "hedefOrnekLex": [
+   [
+    "чэн",
+    "çatlamak, yarılmak, patlamak"
+   ],
+   [
+    "къэча",
+    "çatlak"
+   ]
+  ],
+  "hukum": "GUVENLI",
+  "not": "çatlak; birebir"
+ },
+ {
+  "source": "TYPE_NOUN_DEFINITIONS_1_SUBTRACTION",
+  "sourceTr": "çıkarma (matematik)",
+  "target": "SUBTRACTION",
+  "targetTr": "çıkarma (matematik)",
+  "targetEn": "",
+  "sourceEn": "",
+  "hedefOrnekLex": [
+   [
+    "къыхэдзыныгъэ",
+    "ayırma, çıkarma, ihraç"
+   ],
+   [
+    "зэхэхыныгъэ",
+    "çıkarma (matematik)"
+   ]
+  ],
+  "hukum": "GUVENLI",
+  "not": "çıkarma (mat.); birebir"
+ },
+ {
+  "source": "TYPE_NUMBER_DEFINITIONS_1_SIXTEENTH",
+  "sourceTr": "on altıncı",
+  "target": "SIXTEENTH",
+  "targetTr": "on altıncı",
+  "targetEn": "",
+  "sourceEn": "",
+  "hedefOrnekLex": [
+   [
+    "епщыкӀуханэ",
+    "on altıncı"
+   ],
+   [
+    "епщыкӀуханэу",
+    "sixteenth"
+   ]
+  ],
+  "hukum": "GUVENLI",
+  "not": "on altıncı; birebir"
+ },
+ {
+  "source": "UPPER_AND_LINING_OF_THE_SAME_MATERIAL",
+  "sourceTr": "astarlamak",
+  "target": "MATCHING_LINING",
+  "targetTr": "astarlamak",
+  "targetEn": "upper and lining of the same material",
+  "sourceEn": "",
+  "hedefOrnekLex": [
+   [
+    "зэщӀагъщӀэбзэ",
+    "astarlamak"
+   ]
+  ],
+  "hukum": "GUVENLI",
+  "not": "astarlamak; birebir"
+ },
+ {
+  "source": "WHITEWASH_OR_SMEAR_STH_FROM_TOP_TO_BOTTOM",
+  "sourceTr": "sürtmek",
+  "target": "SMEAR_COAT",
+  "targetTr": "sürtmek",
+  "targetEn": "with mud",
+  "sourceEn": "",
+  "hedefOrnekLex": [
+   [
+    "къеихын",
+    "sürtmek"
+   ]
+  ],
+  "hukum": "GUVENLI",
+  "not": "sürtmek; birebir"
+ },
+ {
+  "source": "ZHY_EMBOSSED_ON_THE_SKIN_IN_THE_FORM_OF_ORNAMENT",
+  "sourceTr": "deri süsleme baskısı",
+  "target": "LEATHER_EMBOSSING",
+  "targetTr": "deri süsleme baskısı",
+  "targetEn": "zhy embossed on the skin in the form of ornament",
+  "sourceEn": "",
+  "hedefOrnekLex": [
+   [
+    "жьэрыкуэ",
+    "deri süsleme baskısı"
+   ]
+  ],
+  "hukum": "GUVENLI",
+  "not": "deri süsleme baskısı; birebir"
+ },
+ {
+  "source": "ZHY_MUSICIAN_PLAYING_THE_FLUTE_ADYGSKOJ",
+  "sourceTr": "müzisyen",
+  "target": "FLUTE_PLAYER",
+  "targetTr": "kavalcı, bжами çalan müzisyen",
+  "targetEn": "",
+  "sourceEn": "",
+  "hedefOrnekLex": [
+   [
+    "бжьамияпщэ",
+    "kamış kaval (Çerkes kavalı) ça"
+   ],
+   [
+    "къанцӀуапщэ",
+    "müzisyen"
+   ]
+  ],
+  "hukum": "GUVENLI",
+  "not": "müzisyen/kavalcı; yakın"
+ }
+]
