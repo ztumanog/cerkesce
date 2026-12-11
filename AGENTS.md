@@ -16,7 +16,7 @@
 | MVP-1.1 — Öneriler | CLOSED (KARAR-14, 2026-11-08) |
 | MVP-2 — Latin Arama | CLOSED (KARAR-15, 2026-11-11) |
 | Kürasyon | lexemes.json'a doğrudan yazım (KARAR-16, 2026-11-14) |
-| Veri & Yönetişim (ADR-GOV-016/017/018, ROOTS-007) | **41.384 lexeme** (`KBD: 31.814 · COMMON: 7.542 · ADY: 2.028`) · **4.670 kök** · **7.941 WF/family** · **18.028 kavram** (`18.025` aktif + `3` whitelist) · **19.071 `concept-tr`** · **223 morfem** · `validate:data` **29/29 PASS** (`0` senkron sapması · `0` üyesiz kök/WF · Dalga 1–7 / Batch 56–63 kirli kavram temizliği + Batch 64–71 4 akademik PDF OCR kürasyonu tamamlandı) |
+| Veri & Yönetişim (ADR-GOV-016/017/018, ROOTS-007) | **41.384 lexeme** (`KBD: 31.814 · COMMON: 7.542 · ADY: 2.028`) · **4.670 kök** · **7.941 WF/family** · **18.035 kavram** (`18.032` aktif + `3` whitelist) · **18.993 `concept-tr`** · **223 morfem** · `validate:data` **29/29 PASS** (`0` senkron sapması · `0` üyesiz kök/WF · Dalga 1–7 / Batch 56–63 + 4 akademik PDF Batch 64–71 + **TASK-ZL-04 & TASK-ZL-05 Label Fix Batch** tamamlandı) |
 
 **Test:** Ana 1126/1126 (200 dosya) + Cert 92/92 (22 dosya) = **1218/1218 PASS** (2026-12-11)
 
