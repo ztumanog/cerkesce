@@ -1,0 +1,1733 @@
+{
+ "uygulama": [
+  {
+   "label": "güçlü hafıza",
+   "degisiklik": {
+    "ABILITY_TO_REMEMBER": "güçlü hafıza, kavrama yeteneği",
+    "RETENTIVE_MEMORY": "hafıza"
+   }
+  },
+  {
+   "label": "bol",
+   "degisiklik": {
+    "BIRCOK": "birçoğu, çokları"
+   }
+  },
+  {
+   "label": "kaza",
+   "degisiklik": {
+    "COMPRESS": "bir şeyi sıkıştırmak, preslemek"
+   }
+  },
+  {
+   "label": "armonikada subaplı delikler",
+   "degisiklik": {
+    "ACCORDION_MIZIKA": "mızıka ve akordeondaki supaplı ses deliği",
+    "MUSIC_INSTRUMENT": "müzik aleti teli, kiriş; çubuk"
+   }
+  },
+  {
+   "label": "utanmak",
+   "degisiklik": {
+    "ASHAMED_OR_EMBARRASSED": "sıkılmak, utanıp büzülmek"
+   },
+   "kalan": [
+    "ACTION_KILL",
+    "BE_ASHAMED_OF"
+   ]
+  },
+  {
+   "label": "güzelleştirmek, süslemek",
+   "degisiklik": {
+    "ADORN": "güzelleştirmek, bayındırlaştırmak, kalkındırmak"
+   }
+  },
+  {
+   "label": "danışman",
+   "degisiklik": {
+    "ADVISOR": "danışman, akıl hocası, müşavir"
+   },
+   "kalan": [
+    "ADVISER",
+    "CONSULTANT",
+    "MENTOR"
+   ]
+  },
+  {
+   "label": "kantarma",
+   "degisiklik": {
+    "ADV_WITH_A_LARGE_BURDEN": "büyük yük ve denklerle, ağır eşyayla"
+   }
+  },
+  {
+   "label": "etkilemek",
+   "degisiklik": {
+    "IMPRESS": "gönlüne işlemek, derin etki bırakmak"
+   }
+  },
+  {
+   "label": "eyvah, yazık",
+   "degisiklik": {
+    "ALAS_PITY": "eyvah, vah vah, yazık (üzüntü ve şefkat ünlemi)"
+   }
+  },
+  {
+   "label": "şaşırtıcı biçimde",
+   "degisiklik": {
+    "SURPRISINGLY": "şaşırtıcı biçimde, hayret verici şekilde"
+   }
+  },
+  {
+   "label": "canını sıkmak",
+   "degisiklik": {
+    "ANNOY": "bıktırmak, usandırmak, canından bezdirmek (Doğu)",
+    "MAKE_SB_BORED": "canını sıkmak, usandırmak, bıktırmak"
+   }
+  },
+  {
+   "label": "yıllık",
+   "degisiklik": {
+    "ANNUAL": "yıllık, senelik (sıfat)",
+    "YEARLY": "her yıl, yıldan yıla"
+   }
+  },
+  {
+   "label": "kimse",
+   "degisiklik": {
+    "BIRSEY": "birisi, bir kimse, bir şey"
+   }
+  },
+  {
+   "label": "önlük",
+   "degisiklik": {
+    "APRON": "önlük, mutfak önlüğü",
+    "BIB_POCKET": "göğüslük, yandan iliklemeli ön kısım"
+   }
+  },
+  {
+   "label": "sanatçı",
+   "degisiklik": {
+    "ARTISTE": "sanatçı, sahne sanatçısı, aktör, oyuncu",
+    "SANATCI": "sanatçı, güzel sanatlar emekçisi (Batı Adıgece)"
+   }
+  },
+  {
+   "label": "biraz",
+   "degisiklik": {
+    "A_LITTLE": "birkaç, bir miktar, biraz (Batı Çerkesçesi)",
+    "SOMEWHAT": "bir bakıma, kısmen, bir yönüyle"
+   }
+  },
+  {
+   "label": "akçıl",
+   "degisiklik": {
+    "WHITISH": "akçıl, beyazımsı, açık renkli"
+   }
+  },
+  {
+   "label": "fıçı",
+   "degisiklik": {
+    "BARREL": "ahşap tekne, şarap veya turşu fıçısı"
+   }
+  },
+  {
+   "label": "utanç",
+   "degisiklik": {
+    "BASHFULNESS": "gözbebeği, göz kapağı; mahcup, utangaç",
+    "EMOTION_SHAME": "utanç, ayıp, sıkılma"
+   }
+  },
+  {
+   "label": "körfez, koy",
+   "degisiklik": {
+    "BAY": "körfez, koy (coğrafya)"
+   }
+  },
+  {
+   "label": "duygulanmak",
+   "degisiklik": {
+    "BE_MOVED": "duygulanıp üzülmek, içi kabarmak"
+   }
+  },
+  {
+   "label": "dağılmak",
+   "degisiklik": {
+    "BECOME_TOUSLED": "dağılmak, karışmak, keçeleşmek (saç vb.)",
+    "SCATTER_OR_DISPERSE": "dağılmak, saçılmak; (saç) dökülmek, dağılmak"
+   }
+  },
+  {
+   "label": "açılmak",
+   "degisiklik": {
+    "BE_UNPACKED": "açılmak, çözülmek (bohça, paket)",
+    "CLEAR_UP": "aydınlanmak, görünür hale gelmek, açığa kavuşmak"
+   }
+  },
+  {
+   "label": "eskimek",
+   "degisiklik": {
+    "BECOME_WORN_OUT": "eskimek, dağılmak, parçalanmak (ayakkabı)"
+   }
+  },
+  {
+   "label": "böcek",
+   "degisiklik": {
+    "BUG": "küçük böcek, kınkanatlı böcek",
+    "INSECT": "çift kanatlılar (sinek ve sivrisinek takımı)"
+   }
+  },
+  {
+   "label": "konuşmaya başlamak (genel kararsızlık ve durgunluk içinde)",
+   "degisiklik": {
+    "BEGIN_SPEAKING_ABOUT": "konuşmaya başlamak (tereddütle)",
+    "START_SAYING": "çekingenlik içinde söze başlamak"
+   }
+  },
+  {
+   "label": "ağlamaya başlamak",
+   "degisiklik": {
+    "BEGIN_WEEPING": "ağlamaya başlamak, hıçkırmaya başlamak"
+   }
+  },
+  {
+   "label": "cömert",
+   "degisiklik": {
+    "BENEFICIAL": "hayırlı, yararlı, cömert ve iyi yürekli"
+   }
+  },
+  {
+   "label": "nişanlı",
+   "degisiklik": {
+    "BETROTHED": "nişanlı genç kız, sözlü kız",
+    "MARKED": "nişanli"
+   }
+  },
+  {
+   "label": "bir şeyle kaplanmak",
+   "degisiklik": {
+    "BE_COVERED_IN": "bir şeyle kaplanmak, örtülmek",
+    "BE_COVERED_WITH": "bir şeyle kaplanmak, dolmak (yüzey)"
+   }
+  },
+  {
+   "label": "uzaklaşmak",
+   "degisiklik": {
+    "BE_DISTANT": "birinin veya bir şeyin yanından uzağa çekilmek",
+    "STEP_AWAY": "önünden uzaklaşmak, önünden çekilmek"
+   }
+  },
+  {
+   "label": "yaramazlık yapmak",
+   "degisiklik": {
+    "MISCHIEVOUS_OR_NAUGHTY": "yaramazlık yapmak, şımarmak, haşarılık etmek"
+   },
+   "kalan": [
+    "BE_NAUGHTY",
+    "INDULGE_IN_MISCHIEF"
+   ]
+  },
+  {
+   "label": "kuş tüyü",
+   "degisiklik": {
+    "BIRD_DOWN": "kuş tüyü, kuş teleği",
+    "POULTRY_DOWN": "tavuk tüyü, kuş tüyü"
+   }
+  },
+  {
+   "label": "parça",
+   "degisiklik": {
+    "BIT": "küçük parça, kırıntı, yama"
+   },
+   "kalan": [
+    "LOT",
+    "PIECE"
+   ]
+  },
+  {
+   "label": "körlük",
+   "degisiklik": {
+    "BLINDNESS": "Topallık, körlük"
+   }
+  },
+  {
+   "label": "hunharlık",
+   "degisiklik": {
+    "BLOOD_TIME": "savaş ve kan dökme zamanı"
+   }
+  },
+  {
+   "label": "esmek",
+   "degisiklik": {
+    "BLOW_FROM_BEHIND_STH": "bir şeyin arkasından esip gelmek (rüzgâr)",
+    "BLOW_ON_SB_OR_STH": "birine veya bir şeye doğru esmek, üfürmek",
+    "COME_UP": "esmek, bastırmak (rüzgâr, fırtına hakkında)"
+   }
+  },
+  {
+   "label": "kızarmak",
+   "degisiklik": {
+    "BLUSH": "yüzü kızarmak, pembeleşmek (Adığece)"
+   }
+  },
+  {
+   "label": "kaynamak",
+   "degisiklik": {
+    "BOIL": "köpürmek",
+    "GROW_ONTO_STH": "kaynamak, yapışıp büyümek"
+   }
+  },
+  {
+   "label": "heyecanlı",
+   "degisiklik": {
+    "EXCITED": "aşırı heyecanlanmak, ateşi yükselmek"
+   }
+  },
+  {
+   "label": "dizgin, yular",
+   "degisiklik": {
+    "REIN": "dizgin, koşum kayışı"
+   }
+  },
+  {
+   "label": "okul çantası",
+   "degisiklik": {
+    "BRIEFCASE": "omza asılan çanta, okul çantası",
+    "PACK": "sırt çantası, heybe, omuz yükü"
+   }
+  },
+  {
+   "label": "bir şeye yaklaştırmak",
+   "degisiklik": {
+    "BRING_STH_TO": "bir şeye yaklaştırmak; uygulamak, kullanmak",
+    "BRING_STSH_SWH": "bir şeye yaklaştırmak, götürmek"
+   }
+  },
+  {
+   "label": "yayın",
+   "degisiklik": {
+    "BROADCASTING": "radyo yayını, yayıncılık"
+   }
+  },
+  {
+   "label": "elmacık kemikli",
+   "degisiklik": {
+    "BROAD_CHEEKBONED": "çıkık elmacık kemikli",
+    "WITH_BROAD_CHEEKBONES": "elmacık kemikli, geniş yüzlü"
+   }
+  },
+  {
+   "label": "cinayet",
+   "degisiklik": {
+    "BRUTAL_MURDER": "vahşi cinayet, acımasızca öldürme",
+    "KILLED": "öldürülmüş, katledilmiş"
+   }
+  },
+  {
+   "label": "hamburger",
+   "degisiklik": {
+    "BURGER": "burger, köfte ekmeği"
+   }
+  },
+  {
+   "label": "yakmak",
+   "degisiklik": {
+    "BURN_OR_SCALD": "yüzdürmek"
+   }
+  },
+  {
+   "label": "tünek",
+   "degisiklik": {
+    "PERCH": "tünek, tavukların tünediği yer"
+   }
+  },
+  {
+   "label": "şeker",
+   "degisiklik": {
+    "CANDY": "şekerleme, akide veya çikolata şekeri"
+   }
+  },
+  {
+   "label": "okşamak",
+   "degisiklik": {
+    "CARESS_SB": "okşamak, tatlı sözle gönlünü almak"
+   }
+  },
+  {
+   "label": "barutluk",
+   "degisiklik": {
+    "CARTRIDGE": "hazırlık cebi, Çerkes giysisi fişeklik yuvaları"
+   }
+  },
+  {
+   "label": "aşağı dökülmek",
+   "degisiklik": {
+    "CASCADE_DOWN": "aşağı dökülmek, şarıl şarıl akmak",
+    "POUR_DOWNWARDS": "aşağı doğru kaymak"
+   }
+  },
+  {
+   "label": "yanına yatırmak",
+   "degisiklik": {
+    "CAUSATIVE_OF": "yanına yatırmak, yanına uzatmak"
+   }
+  },
+  {
+   "label": "cennet",
+   "degisiklik": {
+    "CENNET": "Baştankara"
+   }
+  },
+  {
+   "label": "darı",
+   "degisiklik": {
+    "MILLET": "kabuğu soyulmuş darı, ak darı"
+   }
+  },
+  {
+   "label": "mayıs böceği",
+   "degisiklik": {
+    "CHAFER": "mayıs böceği (genel)",
+    "JUNE_BUG": "mayıs böceği, haziran böceği",
+    "ZOOL_MAYBUG": "mayıs böceği (zooloji)"
+   }
+  },
+  {
+   "label": "papatya",
+   "degisiklik": {
+    "CHAMOMILE": "tıbbî papatya, kır papatyası",
+    "DAISY": "bahçe papatyası, koyungözü çiçeği"
+   }
+  },
+  {
+   "label": "silah",
+   "degisiklik": {
+    "GUN": "topçu-, silahlı",
+    "WEAPON": "Eski (bir) tüfek türü"
+   }
+  },
+  {
+   "label": "satranç",
+   "degisiklik": {
+    "CHESS": "satranç (oyun ve taşları)",
+    "GRANDMASTER": "satranç büyük ustası"
+   }
+  },
+  {
+   "label": "çiğnemek",
+   "degisiklik": {
+    "CHEW": "çiğnemek, ağızda ezmek"
+   }
+  },
+  {
+   "label": "bebek",
+   "degisiklik": {
+    "EMBROIDERED_BIB": "işlemeli göğüslük, geleneksel kadın yaka süsü"
+   }
+  },
+  {
+   "label": "soğutmak",
+   "degisiklik": {
+    "CHILL_COOL": "uyuşturmak",
+    "MAKE_COLD": "havayı soğutmak, üşütmek"
+   }
+  },
+  {
+   "label": "durmak",
+   "degisiklik": {
+    "CHOKE": "boğazına sıvı kaçıp tıkanmak; gaf yapmak"
+   },
+   "kalan": [
+    "STAND",
+    "STOP"
+   ]
+  },
+  {
+   "label": "doğramak",
+   "degisiklik": {
+    "CHOP_OR_DICE_STH_INTO_STH": "içine küp küp veya ince doğramak",
+    "CHOP_UP": "parça parça doğramak, kesip parçalamak",
+    "CUT_UP_IN_SLICES_OR_PIECES_IN_STH": "bir şeyin içine dilimleyip doğramak"
+   }
+  },
+  {
+   "label": "tabaka",
+   "degisiklik": {
+    "SHEET": "çarşaf, yatak çarşafı"
+   }
+  },
+  {
+   "label": "çizme",
+   "degisiklik": {
+    "FOOTWEAR": "Çorap yerine ayağa sarılan kumaş parçası"
+   }
+  },
+  {
+   "label": "karşılaşmak",
+   "degisiklik": {
+    "GORUSMEK": "karşılaşmak, buluşmak"
+   }
+  },
+  {
+   "label": "şapka",
+   "degisiklik": {
+    "CLOTHING_HEADWEAR": "geleneksel Adığe kadın takkesi, başlık",
+    "HAT": "şapka, kalpak, börk"
+   }
+  },
+  {
+   "label": "kumru",
+   "degisiklik": {
+    "TURTLEDOVE": "kumru, üveyik kuşu"
+   }
+  },
+  {
+   "label": "ayrılmak",
+   "degisiklik": {
+    "DETACH_ONESELF": "kendini bir topluluktan çekip ayırmak"
+   }
+  },
+  {
+   "label": "çözülmek",
+   "degisiklik": {
+    "COME_UNTIED": "çözülmek, bağından kurtulmak; açılmak, çiçek açmak"
+   }
+  },
+  {
+   "label": "komünist",
+   "degisiklik": {
+    "COMMUNISM": "komünizm",
+    "COMMUNIST": "komünist, Komünist Partisi"
+   }
+  },
+  {
+   "label": "şikayet",
+   "degisiklik": {
+    "COMPLAINT": "şikâyet, sızlanma"
+   }
+  },
+  {
+   "label": "eğilim",
+   "degisiklik": {
+    "PREDILECTION": "eğilim, düşkünlük, tutku",
+    "TENDENCY": "eğilim, temayül, gidişat"
+   }
+  },
+  {
+   "label": "mısır",
+   "degisiklik": {
+    "CORN_MAIZE": "mısır (sarı)"
+   },
+   "kalan": [
+    "CORN",
+    "LEA_MAYS_EVERTA"
+   ]
+  },
+  {
+   "label": "kurumsal",
+   "degisiklik": {
+    "ORGANIZATIONAL": "örgütsel, teşkilatla ilgili"
+   },
+   "kalan": [
+    "CORPORATE",
+    "INSTITUTIONAL"
+   ]
+  },
+  {
+   "label": "saymak",
+   "degisiklik": {
+    "COUNT": "sayı"
+   }
+  },
+  {
+   "label": "karı koca",
+   "degisiklik": {
+    "COUPLE": "evli çift, eşler",
+    "MAN_AND_WIFE": "karı koca, eşler"
+   }
+  },
+  {
+   "label": "süreç",
+   "degisiklik": {
+    "COURSE": "öğretim yılı, sınıf, kurs; istikamet",
+    "EMIGRATION": "göç, dış göç süreci",
+    "PROCESS_OF_COATING_WITH_CLAY": "duvarı çamurla sıvama veya badana yapma işi"
+   }
+  },
+  {
+   "label": "kuzen",
+   "degisiklik": {
+    "MILK_SIBLINGS": "süt kardeşi"
+   }
+  },
+  {
+   "label": "gizemli",
+   "degisiklik": {
+    "FUZZY": "karmaşık, anlaşılmaz, bulanık"
+   }
+  },
+  {
+   "label": "küp",
+   "degisiklik": {
+    "KUP": "büyük toprak küp"
+   }
+  },
+  {
+   "label": "sosyokültürel",
+   "degisiklik": {
+    "CULTURAL": "kültürel, kültürlü",
+    "UYGAR": "kültürlülük, uygarlık"
+   }
+  },
+  {
+   "label": "kıvırcık saçlı",
+   "degisiklik": {
+    "CURLY": "kıvrılmış, bukleli, kıvırcık",
+    "CURLY_HAIR": "dalgalı, kıvırcık; kabarık ve dağınık (saç)"
+   }
+  },
+  {
+   "label": "keserek delip geçmek",
+   "degisiklik": {
+    "CUT_THROUGH": "yumuşak bir şeyi kesip ayırmak"
+   }
+  },
+  {
+   "label": "sarkmak",
+   "degisiklik": {
+    "HANG": "Atılmak, fırlamak"
+   }
+  },
+  {
+   "label": "içinden hızla geçmek",
+   "degisiklik": {
+    "DART_THROUGH": "bir şeyin içinden hızla süzülüp geçmek",
+    "QUICKLY_GO": "içinden hızla geçmek, içinden hızla koşmak"
+   }
+  },
+  {
+   "label": "sağır",
+   "degisiklik": {
+    "DEAF": "sağır, işitmez, sessiz",
+    "HARD_TO_TALK_TO": "ağzı sıkı, az konuşan"
+   }
+  },
+  {
+   "label": "çürümek",
+   "degisiklik": {
+    "DECAY": "çürümek, bozulmak, kokuşmak",
+    "ROT": "çürümek, dağılmak"
+   }
+  },
+  {
+   "label": "aralık",
+   "degisiklik": {
+    "DECEMBER": "Aralık ayı"
+   }
+  },
+  {
+   "label": "ustalıkla",
+   "degisiklik": {
+    "DEFTLY": "ustalıkla, hızla sökmek, parçalara ayırmak"
+   },
+   "kalan": [
+    "SKILLFULLY",
+    "WITH_SKILL"
+   ]
+  },
+  {
+   "label": "büyük mağaza",
+   "degisiklik": {
+    "DEPARTMENT_STORE": "büyük mağaza, çarşı dükkânı",
+    "STORE": "mağaza, dükkân"
+   }
+  },
+  {
+   "label": "özgür olmayan",
+   "degisiklik": {
+    "DEPENDENT": "özgür olmayan, bağımlı"
+   }
+  },
+  {
+   "label": "tatlı",
+   "degisiklik": {
+    "DESSERT": "tatlı, yemek sonrası tatlısı",
+    "VERY_SWEET": "enfes, çok tatlı (Batı)"
+   }
+  },
+  {
+   "label": "gelişen",
+   "degisiklik": {
+    "THRIVING": "gelişen, serpilip büyüyen, müreffeh"
+   }
+  },
+  {
+   "label": "baştan başa kazmak",
+   "degisiklik": {
+    "DIG_THROUGH": "kazarak öte yana geçmek, tünel açmak",
+    "DIG_THROUGH_STH": "beriye doğru tünel kazmak, baştan başa kazmak"
+   }
+  },
+  {
+   "label": "güvensizlik, kuşkuculuk",
+   "degisiklik": {
+    "INCREDULITY": "güvensizlik, şüpheyle yaklaşma"
+   }
+  },
+  {
+   "label": "sağanak yağmur",
+   "degisiklik": {
+    "DOWNPOUR": "sağanak, şiddetli yağmur",
+    "HEAVY_RAIN": "sağanak, aralıksız yağan uzun yağmur"
+   }
+  },
+  {
+   "label": "baskı",
+   "degisiklik": {
+    "DOWNTRODDEN": "ezilmiş, baskı altında kalmış, sinmiş",
+    "EXIT_TIME_FROM_L": "baskı; dışarı çıkış vakti (sürüler)",
+    "REPRESSION": "baskı, sindirme, zulüm"
+   }
+  },
+  {
+   "label": "çekmece",
+   "degisiklik": {
+    "DRAWER": "sandık, kutu, çekmece (aşık)"
+   }
+  },
+  {
+   "label": "süslü",
+   "degisiklik": {
+    "DRESS_SB_UP": "süslü, şık giydirmek",
+    "SUSLU": "gösterişli, şık, dikkat çekici"
+   }
+  },
+  {
+   "label": "süslenmek",
+   "degisiklik": {
+    "DRESS_UP": "süslemek, kuşanmak",
+    "MAKE_ONESELF_UP": "süslenmek, makyaj yapmak, allık sürmek",
+    "PRIMP": "süslenmek, çekidüzen vermek"
+   }
+  },
+  {
+   "label": "mesken",
+   "degisiklik": {
+    "MATERNITY_HOSPITAL": "doğum yeri, doğumevi"
+   }
+  },
+  {
+   "label": "toprak",
+   "degisiklik": {
+    "EARTH": "Dünya, yeryüzü, toprak; memleket; kış"
+   }
+  },
+  {
+   "label": "basit",
+   "degisiklik": {
+    "EASY_PAINLESS_COUGH": "hafif ve ağrısız öksürük"
+   }
+  },
+  {
+   "label": "saçak",
+   "degisiklik": {
+    "EAVE": "saçak, korniş, çatı kenarı",
+    "MARGIN": "dış kenar, taşra, kırsal çevre"
+   }
+  },
+  {
+   "label": "düzeltmek",
+   "degisiklik": {
+    "PUT_RIGHT": "düzeltmek, hatayı düzeltmek",
+    "SMOOTH_STH": "düzeltmek, sıvazlamak"
+   }
+  },
+  {
+   "label": "eğitim",
+   "degisiklik": {
+    "EDUCATIONAL": "öğretim, eğitimle ilgili, derslik (Rusça alıntı)"
+   }
+  },
+  {
+   "label": "etki",
+   "degisiklik": {
+    "IMPACT": "tesir etme, nüfuz ve etki altında bırakma"
+   }
+  },
+  {
+   "label": "coşkulu",
+   "degisiklik": {
+    "INSPIRED": "coşkulu, heyecanlanmış, hevesli"
+   }
+  },
+  {
+   "label": "andız otu",
+   "degisiklik": {
+    "ELECAMPANE": "andız otu, yüksek andız otu (andıdz)"
+   }
+  },
+  {
+   "label": "göçmen",
+   "degisiklik": {
+    "EMIGRANT": "muhacir, göçmen; hicret ve göç olayı",
+    "IMMIGRANT": "yabancı ülkeden gelip yerleşen göçmen (imigrant)",
+    "MIGRATORY": "göçmen, göçücü"
+   }
+  },
+  {
+   "label": "peşinden içeri girmek",
+   "degisiklik": {
+    "GO_IN": "arkasından içeri girmek (kelıdıhyen)"
+   }
+  },
+  {
+   "label": "giriş",
+   "degisiklik": {
+    "ENTRANCE": "giriş kapısı, içeri girilecek yer",
+    "GIRIS": "giriş bölümü, önsöz (kitap)"
+   }
+  },
+  {
+   "label": "destan",
+   "degisiklik": {
+    "EPIC": "destan, sözlü anlatı"
+   }
+  },
+  {
+   "label": "tahmin",
+   "degisiklik": {
+    "ESTIMATE": "değer biçmek"
+   }
+  },
+  {
+   "label": "ünlem",
+   "degisiklik": {
+    "EXCLAMATION": "hım (düşünme veya onaylama ünlemi)"
+   }
+  },
+  {
+   "label": "seçkin",
+   "degisiklik": {
+    "EXCLUSIVE": "benzersiz, eşsiz, münhasır",
+    "UNPRECEDENTED": "görülmemiş"
+   }
+  },
+  {
+   "label": "tüketmek",
+   "degisiklik": {
+    "EXHAUST": "bitkinleştirmek"
+   }
+  },
+  {
+   "label": "ham",
+   "degisiklik": {
+    "UNSPOILED": "kimsenin dokunmadığı, bozulmamış, işlenmemiş"
+   },
+   "kalan": [
+    "EXHAUSTION",
+    "UNTOUCHED"
+   ]
+  },
+  {
+   "label": "açıklama",
+   "degisiklik": {
+    "EXPOSITION": "açıklama, anlatım, serimleme",
+    "INTERPRETATION": "açıklama, izahat, anlayışı sağlama"
+   }
+  },
+  {
+   "label": "tıkamak",
+   "degisiklik": {
+    "EX_CORK": "tıpayla tıkamak, kapatmak",
+    "INSERT": "tıkamak, tıkanmak",
+    "PLUG_UP": "tıkamak, tıkaç sokmak"
+   },
+   "kalan": [
+    "PERCEIVE_NOTICE",
+    "STUFF"
+   ]
+  },
+  {
+   "label": "başarısızlık",
+   "degisiklik": {
+    "FAILURE": "çukur, yarık, uçurum",
+    "MISHAP": "başarısızlık, terslik, şanssızlık"
+   }
+  },
+  {
+   "label": "düşmek, yuvarlanmak",
+   "degisiklik": {
+    "FALL": "içine düşmek, karışmak, akmak (nehir)",
+    "OVER_FALL": "başından kayıp düşmek (şapka, başlık)"
+   }
+  },
+  {
+   "label": "çiftlik",
+   "degisiklik": {
+    "FARM": "çiftlik, hayvancılık çiftliği (ferma)",
+    "RANCH": "çiftlik, büyük sığır çiftliği (ranço)"
+   }
+  },
+  {
+   "label": "baba",
+   "degisiklik": {
+    "SPITTING_IMAGE": "tıpkısı, kopyası, hık demiş burnundan düşmüş"
+   }
+  },
+  {
+   "label": "karının babası",
+   "degisiklik": {
+    "WIFE_FATHER": "karının babası, kayınpeder"
+   }
+  },
+  {
+   "label": "favori",
+   "degisiklik": {
+    "FAVORITE": "gönlün en çok sevdiği, favori, gözde"
+   }
+  },
+  {
+   "label": "seks",
+   "degisiklik": {
+    "FEMININITY": "kadınlık, kadın zarafeti"
+   }
+  },
+  {
+   "label": "incelik",
+   "degisiklik": {
+    "SOFTNESS": "yumuşaklık, uysallık, kibarlık"
+   },
+   "kalan": [
+    "FINENESS",
+    "INTRICACY"
+   ]
+  },
+  {
+   "label": "ağırlık",
+   "degisiklik": {
+    "FISHTRAP": "söğüt dalından örülü balık ağı sepeti"
+   }
+  },
+  {
+   "label": "bir balık türü",
+   "degisiklik": {
+    "FISH_SPECIES": "kurşun madeni; bir tatlısu balığı türü",
+    "KIND_OF_FISH": "sürt balığı, eğrez balığı (Vimba vimba)"
+   }
+  },
+  {
+   "label": "beş",
+   "degisiklik": {
+    "FIVELAYERED": "beş katlı, beş sıralı"
+   }
+  },
+  {
+   "label": "düztabanlık",
+   "degisiklik": {
+    "FLATFOOT": "düztabanlık (ayak rahatsızlığı)",
+    "FLAT_FEET": "düztabanlık (Doğu, ayı tabanı)"
+   }
+  },
+  {
+   "label": "işitme",
+   "degisiklik": {
+    "HEARING": "işitme duyusu, duyuş"
+   }
+  },
+  {
+   "label": "öngörülebilir",
+   "degisiklik": {
+    "FORESEEABLE": "öngörülebilir, görülebilir"
+   }
+  },
+  {
+   "label": "enkaz",
+   "degisiklik": {
+    "FRAGMENTS": "enkaz, yıkıntı, kırık dökük parçalar",
+    "WRECK": "kaza geçirmek, yıkıma uğramak"
+   }
+  },
+  {
+   "label": "korkmuş",
+   "degisiklik": {
+    "FRIGHTENED": "korkmuş, ürkmüş (şına)",
+    "SCARED": "korkmuş, ürkmüş; donmuş, buz kesmiş"
+   }
+  },
+  {
+   "label": "astar",
+   "degisiklik": {
+    "LINING": "iç yüz, astar tarafı, et yüzü (kumaş, deri)"
+   }
+  },
+  {
+   "label": "çöp kovası",
+   "degisiklik": {
+    "GARBAGE_CAN": "bulaşık suyu kovası, çöp kovası",
+    "WASTEBASKET": "çöp kovası, süprüntü sepeti"
+   }
+  },
+  {
+   "label": "general",
+   "degisiklik": {
+    "GENERAL": "genel, başlıca, baş-"
+   }
+  },
+  {
+   "label": "tanışmak",
+   "degisiklik": {
+    "GET_ACQUAINTED": "tanışmak, birbirini tanımak"
+   }
+  },
+  {
+   "label": "dışarı çıkmak",
+   "degisiklik": {
+    "GET_OUT": "dışarı çıkmak; baştan sona okumak; içinden geçmek",
+    "STICK_OUT_OF": "dışarı çıkmak, dışarı sarkmak (örn. pencereden)"
+   }
+  },
+  {
+   "label": "ışıldamak",
+   "degisiklik": {
+    "GLIMMER": "ışıldamak, ağarmak; hapşırmak",
+    "LIGHT_UP": "ışıldamak, parlamaya başlamak"
+   }
+  },
+  {
+   "label": "yapıştırmak",
+   "degisiklik": {
+    "GLUE_STH_TO": "arasına yapıştırmak, içine yapıştırıp eklemek",
+    "STICK_STH_TO": "yapıştırmak, bir şeye yapıştırmak"
+   }
+  },
+  {
+   "label": "göstermek",
+   "degisiklik": {
+    "GORUNTULEMEK": "göstermek, gözler önüne sermek",
+    "SHOW": "göstermek, sergilemek, açıklamak"
+   }
+  },
+  {
+   "label": "yumuşak",
+   "degisiklik": {
+    "GOSSIP": "gizlice göndermek (örneğin keşfe); söylenti yaymak",
+    "VISCOUS": "gevşek, yumuşak, akışkan kıvamlı"
+   }
+  },
+  {
+   "label": "üzüm",
+   "degisiklik": {
+    "GRAPE": "üzüm (jızum)",
+    "PLANTS_BITIOLER": "öyleyse"
+   }
+  },
+  {
+   "label": "oburluk, açgözlülük",
+   "degisiklik": {
+    "GREEDINESS": "açgözlülük, bir şeye tamah etme"
+   }
+  },
+  {
+   "label": "açgözlü",
+   "degisiklik": {
+    "HOARDER": "açgözlü, cimri, istifçi"
+   }
+  },
+  {
+   "label": "ızgara",
+   "degisiklik": {
+    "GRILL": "ızgara, ateş ızgarası",
+    "GRILLED": "ızgarada pişmiş, ızgara yapılmış"
+   }
+  },
+  {
+   "label": "rehber",
+   "degisiklik": {
+    "GUIDE": "rehber, önder; nişangâh arpacığı (Adığece)",
+    "TOUR_GUIDE": "yol gösterici, kılavuz"
+   }
+  },
+  {
+   "label": "birlikte",
+   "degisiklik": {
+    "HARNESS_TOGETHER": "birlikte, çift koşmak"
+   }
+  },
+  {
+   "label": "atlı",
+   "degisiklik": {
+    "HEAD_DISEASE": "baş ağrısı (tamlama)",
+    "HORSEMAN": "atlı, süvari"
+   }
+  },
+  {
+   "label": "helikopter",
+   "degisiklik": {
+    "HELICOPTER": "helikopter, dönerkanat (öz Çerkesçe)"
+   }
+  },
+  {
+   "label": "çoban",
+   "degisiklik": {
+    "HERDER": "buzağı çobanı"
+   }
+  },
+  {
+   "label": "kırağı",
+   "degisiklik": {
+    "HOARFROST": "üzerine düşmek/çökmek",
+    "WEATHER": "açık, güneşli güzel hava"
+   }
+  },
+  {
+   "label": "doğru",
+   "degisiklik": {
+    "HONESTY": "doğru, dürüst",
+    "TOWARDS": "karşıya doğru, istikametinde, yönüne",
+    "TRUE": "hakikat, gerçek, doğru söz"
+   }
+  },
+  {
+   "label": "saat",
+   "degisiklik": {
+    "SAAT": "saat, zaman ölçer (Doğu Çerkesçe)"
+   }
+  },
+  {
+   "label": "ha",
+   "degisiklik": {
+    "INT_UM": "hımm, şey... (duraksama ünlemi)"
+   }
+  },
+  {
+   "label": "kambur",
+   "degisiklik": {
+    "HUNCHBACKED": "kamburlaşmış, eğilmiş",
+    "SLOUCHING": "kambur, eğik sırtlı"
+   }
+  },
+  {
+   "label": "boşuna",
+   "degisiklik": {
+    "USELESSLY": "boşuna, faydasız biçimde, nafile yere"
+   }
+  },
+  {
+   "label": "çok",
+   "degisiklik": {
+    "IF_MANY": "çok, pek çok, birçoğu",
+    "STRONGLY": "güçlü biçimde, şiddetle, kuvvetlice"
+   }
+  },
+  {
+   "label": "aydınlatmak",
+   "degisiklik": {
+    "ILLUMINATE": "ışıklandırmak",
+    "LIGHTEN": "hafifletmek, kolaylaştırmak, hızlandırmak"
+   }
+  },
+  {
+   "label": "göç",
+   "degisiklik": {
+    "IMMIGRATION": "dışarıdan içeri göç, muhaceret",
+    "MIGRATION": "göç, nüfus veya kuş göçü (migrasyon)"
+   }
+  },
+  {
+   "label": "bağışıklık",
+   "degisiklik": {
+    "IMMUNE": "bağışık, bağışıklıkla ilgili",
+    "IMMUNE_SYSTEM": "bağışıklık, bağışıklık sistemi"
+   }
+  },
+  {
+   "label": "uğursuz",
+   "degisiklik": {
+    "INAUSPICIOUS": "uğursuz, hayırsız",
+    "UNSUCCESSFUL": "olgunlaşmamış, ham; başarısız"
+   }
+  },
+  {
+   "label": "bölünmez",
+   "degisiklik": {
+    "INDIVISIBLE": "bölünmez, paylaşılamaz"
+   }
+  },
+  {
+   "label": "iş",
+   "degisiklik": {
+    "INITIATIVE": "iş, çaba",
+    "PHENOMENON": "olağanüstülük"
+   }
+  },
+  {
+   "label": "mürekkep",
+   "degisiklik": {
+    "INK": "is ve bitki özü karışımı geleneksel mürekkep",
+    "MASCARA": "çini mürekkebi; rimel"
+   }
+  },
+  {
+   "label": "eskiden",
+   "degisiklik": {
+    "IN_OLD_TIMES": "eskiden, evvelce, geçmişte (Batı Adıgece)"
+   }
+  },
+  {
+   "label": "bekletmek",
+   "degisiklik": {
+    "MAKE_WAIT": "gözlemek"
+   }
+  },
+  {
+   "label": "materyal",
+   "degisiklik": {
+    "MATERIAL_HAT": "kalpaklık veya şapkalık kumaş"
+   }
+  },
+  {
+   "label": "kefen",
+   "degisiklik": {
+    "SHROUD": "kefen, ölü örtüsü"
+   }
+  },
+  {
+   "label": "tatula",
+   "degisiklik": {
+    "JIMSONWEED": "boru çiçeği, şeytan elması, tatula"
+   }
+  },
+  {
+   "label": "şakacı, nüktedan",
+   "degisiklik": {
+    "JOKER": "şakacı, neşeli, nüktedan",
+    "WAG": "nüktedan, şakacı, hazırcevap kimse"
+   }
+  },
+  {
+   "label": "mantı",
+   "degisiklik": {
+    "KHINKALI": "kıymalı mantı, kuruze",
+    "MANTI": "Çerkes mantısı, haşlama etli hamur (hınkal)"
+   }
+  },
+  {
+   "label": "mutfak",
+   "degisiklik": {
+    "ZHY_LITTLE_KITCHEN": "küçük mutfak, aş odası"
+   }
+  },
+  {
+   "label": "yaslamak, dayamak",
+   "degisiklik": {
+    "LEANING": "bir şeye sıkıca dayamak, sıkıştırmak"
+   }
+  },
+  {
+   "label": "hayat arkadaşı",
+   "degisiklik": {
+    "SOULMATE": "hayat arkadaşı, eş"
+   }
+  },
+  {
+   "label": "aslan",
+   "degisiklik": {
+    "LION": "aslan (Doğu Çerkesçesi)"
+   }
+  },
+  {
+   "label": "dudak",
+   "degisiklik": {
+    "WITH_CLEFT_LIP": "tavşan dudaklı, yarık dudaklı"
+   }
+  },
+  {
+   "label": "gevşetmek",
+   "degisiklik": {
+    "LOOSEN": "gevşetmek, salmak, sarkıtmak",
+    "SLACK": "laçka"
+   }
+  },
+  {
+   "label": "böğürmek",
+   "degisiklik": {
+    "LOW_OR_MOO_OVER_SB_OR_STH": "üzerinde durup böğürmek (inek, buzağısı için)"
+   }
+  },
+  {
+   "label": "ayrılmasını, uzaklaşmasını sağlamak",
+   "degisiklik": {
+    "MAKE_SEPARATE": "birbirinden sıçratıp ayırmak, uzaklaştırmak"
+   }
+  },
+  {
+   "label": "ucunu",
+   "degisiklik": {
+    "SCORCH": "ateşte, soğukta kavrulmak"
+   }
+  },
+  {
+   "label": "akçaağaç",
+   "degisiklik": {
+    "MAPLE": "Çıngıraklı yılan"
+   }
+  },
+  {
+   "label": "dehrı",
+   "degisiklik": {
+    "SELFISH": "çıkarcı, menfaatçi, maddeci"
+   }
+  },
+  {
+   "label": "congress",
+   "degisiklik": {
+    "OUT_OF_ORDER": "sıra dışı, olağanüstü (toplantı vb.)"
+   }
+  },
+  {
+   "label": "ozan",
+   "degisiklik": {
+    "PLAYFUL": "şakacı, nüktedan, latifeci"
+   }
+  },
+  {
+   "label": "naughtiness",
+   "degisiklik": {
+    "MISCHIEVOUSNESS": "haşarılık, yaramazlık, taşkınlık"
+   }
+  },
+  {
+   "label": "özlemek",
+   "degisiklik": {
+    "YEARN": "özlemek, hasret çekmek; sıkılmak"
+   }
+  },
+  {
+   "label": "pala bıyık",
+   "degisiklik": {
+    "MOUSTACHE": "kıvrık bıyıklı",
+    "TWISTED_MUSTACHE": "pala bıyık, ucu kıvrık bıyık"
+   }
+  },
+  {
+   "label": "birbirine sokulmak",
+   "degisiklik": {
+    "MOVE_CLOSER_TOGETHER": "birbirine iyice yaklaşmak, sıkışmak (çok sayıda)"
+   }
+  },
+  {
+   "label": "ilişki",
+   "degisiklik": {
+    "MUTUAL_RELATIONS": "karşılıklı ilişki, münasebet"
+   }
+  },
+  {
+   "label": "yaramaz çocuk",
+   "degisiklik": {
+    "NAUGHTY_CHILD": "zararsızca",
+    "SPOILED": "yaramaz çocuk; tarım zararlısı"
+   }
+  },
+  {
+   "label": "mahalle",
+   "degisiklik": {
+    "QUARTER": "mahalle, sokak adası; çeyrek yıl"
+   }
+  },
+  {
+   "label": "şok",
+   "degisiklik": {
+    "SHOCK": "şok, sarsıntı"
+   }
+  },
+  {
+   "label": "gözlemci",
+   "degisiklik": {
+    "OBSERVER": "gözlemci, izleyici, gözetleyen"
+   }
+  },
+  {
+   "label": "sebze ekimi için ayrılan yer",
+   "degisiklik": {
+    "PEEPHOLE": "gözetleme deliği, mazgal",
+    "SLIT": "yarık, aralık, delik"
+   }
+  },
+  {
+   "label": "yağ",
+   "degisiklik": {
+    "OIL": "yağ, sıvı yağ",
+    "YAG": "sade yağ, eritilmiş tereyağı"
+   }
+  },
+  {
+   "label": "çift",
+   "degisiklik": {
+    "PAIR": "eş, çift, arkadaş"
+   }
+  },
+  {
+   "label": "paraşüt",
+   "degisiklik": {
+    "PARACHUTE_JUMPER": "paraşütçü",
+    "PARASUT": "paraşüt (paraşyut)"
+   }
+  },
+  {
+   "label": "felç",
+   "degisiklik": {
+    "PARALYSIS": "felç hastalığı, inme",
+    "STROKE": "beyin kanamasına bağlı inme, felç"
+   }
+  },
+  {
+   "label": "ortaklık",
+   "degisiklik": {
+    "SLAVEHOLDING": "köleci, köleliğe dayalı"
+   },
+   "kalan": [
+    "PARTNERSHIP",
+    "SOCIETY"
+   ]
+  },
+  {
+   "label": "şeftali ağacı",
+   "degisiklik": {
+    "PEACH_TREE": "şeftali ağacı (yeşil tür, botanik)",
+    "PERSICA_VULGARIS": "şeftali ağacı, şeftali"
+   }
+  },
+  {
+   "label": "emekli",
+   "degisiklik": {
+    "RETIRED": "işten çekilmiş, emekliye ayrılmış (Batı)"
+   }
+  },
+  {
+   "label": "baştan başa delmek",
+   "degisiklik": {
+    "PIERCE": "vurup delmek, öte yanından çıkarmak",
+    "PIERCE_STH_THROUGH": "baştan başa delip geçmek, şişlemek"
+   }
+  },
+  {
+   "label": "domuz",
+   "degisiklik": {
+    "SOW": "damızlık dişi domuz, anaç domuz"
+   }
+  },
+  {
+   "label": "pembe",
+   "degisiklik": {
+    "ROSE": "gül çiçeği"
+   }
+  },
+  {
+   "label": "şiir",
+   "degisiklik": {
+    "POETRY": "şiir, manzum söz, nazım"
+   }
+  },
+  {
+   "label": "hazırlamak",
+   "degisiklik": {
+    "PREPARE": "hazırlanmak, kendini hazırlamak",
+    "READY": "hazır, kullanıma hazır, hazırlanmış"
+   }
+  },
+  {
+   "label": "sıkıca",
+   "degisiklik": {
+    "PULL_ON": "sıkıca, dar biçimde üzerine geçirmek, giymek",
+    "TIGHTLY": "sıkı sıkı, sık düğümlü"
+   }
+  },
+  {
+   "label": "oldukça",
+   "degisiklik": {
+    "QUITE_VERY": "oldukça, çok, pek"
+   }
+  },
+  {
+   "label": "önden uzanmak, engellemek",
+   "degisiklik": {
+    "REACH_FROM_FRONT_HINDER": "bir şeye önden uzanmak; birini bir işte engellemek"
+   }
+  },
+  {
+   "label": "kurtarma",
+   "degisiklik": {
+    "RECOVERY": "kendi ayakları üstünde toparlanma, iyileşme",
+    "REVIVAL": "canlandırmak, yeniden ayağa kaldırıp diriltmek"
+   }
+  },
+  {
+   "label": "kırmızı",
+   "degisiklik": {
+    "RED": "kırmızı, kızıl"
+   }
+  },
+  {
+   "label": "bölge",
+   "degisiklik": {
+    "ZONE": "bölge, mıntıka, alan"
+   }
+  },
+  {
+   "label": "kemerini çözmek",
+   "degisiklik": {
+    "REMOVE_YOUR_BELT": "kemerini çözmek; belinden bir şey çıkarmak",
+    "UNBELT": "kemerini çözmek, kuşağını çıkarmak",
+    "UNBUCKLE": "kemerini çözmek, çıkarmak"
+   }
+  },
+  {
+   "label": "dayanıklı",
+   "degisiklik": {
+    "RESILIENT": "canı pek, dayanıklı",
+    "TENACIOUS": "dayanıklı, sağlam (demir canlı)"
+   }
+  },
+  {
+   "label": "içinde çalkalamak",
+   "degisiklik": {
+    "RINSE_STH_IN": "içinde çalkalamak, durulamak",
+    "SHAKE_STH_INSIDE": "bir şeyi silkeleyip içine dökmek"
+   }
+  },
+  {
+   "label": "olgun",
+   "degisiklik": {
+    "RIPE": "olgunlaşmış, ermiş, hazır",
+    "TO_BECOME_OVERRIPE": "aşırı olgunlaşmak, yumuşamak (meyve)"
+   }
+  },
+  {
+   "label": "içine yuvarlanmak",
+   "degisiklik": {
+    "ROLL_INSIDE": "içine yuvarlanmak; içinde, önünde bulunmak"
+   }
+  },
+  {
+   "label": "kuşburnu, yaban gülü",
+   "degisiklik": {
+    "ROSEHIP_BRIAR": "yaban gülü, kuşburnu çalısı",
+    "WILD_ROSE": "kuşburnu, yaban gülü (Adığece Goşenaptse)"
+   }
+  },
+  {
+   "label": "kronik",
+   "degisiklik": {
+    "RUNNING": "koşu, hız, sürat",
+    "UNUSED": "terk edilmiş, kullanımdan düşmüş"
+   }
+  },
+  {
+   "label": "kaçmak",
+   "degisiklik": {
+    "RUN_AWAY": "yanından koşarak uzaklaşmak, kaçmak"
+   }
+  },
+  {
+   "label": "maaş",
+   "degisiklik": {
+    "SALARY": "emeğin karşılığı, kazanç, maaş",
+    "UCRETLER": "maaş, aylık ücret"
+   }
+  },
+  {
+   "label": "eşyaları etrafa saçmak (temizlik sırasında)",
+   "degisiklik": {
+    "SCATTER_THINGS_AROUND": "toparlanırken eşyaları sağa sola savurmak",
+    "THROW_THINGS_AROUND": "temizlik sırasında eşyaları etrafa saçmak"
+   }
+  },
+  {
+   "label": "aramak",
+   "degisiklik": {
+    "SEARCH_VERB": "aramak, soruşturup araştırmak"
+   }
+  },
+  {
+   "label": "seçim",
+   "degisiklik": {
+    "SECIM": "seçip ayırma, çıkarma işlemi, tercih"
+   }
+  },
+  {
+   "label": "kullanılmış",
+   "degisiklik": {
+    "USED": "kullanılmış, yararlanılmış"
+   }
+  },
+  {
+   "label": "alttan dikmek",
+   "degisiklik": {
+    "SEW_UNDERNEATH": "dıkmek"
+   }
+  },
+  {
+   "label": "alık",
+   "degisiklik": {
+    "TUPID": "alık, budala, kıt akıllı"
+   }
+  },
+  {
+   "label": "masa",
+   "degisiklik": {
+    "TABLE": "üç ayaklı Çerkes sofrası; ot yığını"
+   }
+  },
+  {
+   "label": "eşek marulu",
+   "degisiklik": {
+    "SOW_THISTLE": "eşek marulu, sütotu"
+   }
+  },
+  {
+   "label": "konuşmak",
+   "degisiklik": {
+    "SPEAK": "konuşmak, söz söylemek"
+   }
+  },
+  {
+   "label": "beklemek",
+   "degisiklik": {
+    "STAND_BEFORE": "bir işle uğraşmak, başında bekleyip meşgul olmak"
+   }
+  },
+  {
+   "label": "yapı",
+   "degisiklik": {
+    "STRUCTURE_BUILDING": "yapı, kuruluş biçimi"
+   }
+  },
+  {
+   "label": "içine süpürmek",
+   "degisiklik": {
+    "SWEEP_STH_INSIDE": "arasına veya içeri doğru süpürmek"
+   }
+  },
+  {
+   "label": "yazılı",
+   "degisiklik": {
+    "TEXT": "yazı, eser, metin, yazılı parça",
+    "WRITTEN": "hamaylı"
+   }
+  },
+  {
+   "label": "böylece",
+   "degisiklik": {
+    "THUS": "velhasıl, nitekim, böylece"
+   }
+  },
+  {
+   "label": "oybirliğiyle",
+   "degisiklik": {
+    "UNANIMUSLY": "oybirliğiyle, gönül rızasıyla, mutabakatla"
+   },
+   "kalan": [
+    "UNANIMOUS",
+    "UNANIMOUSLY"
+   ]
+  },
+  {
+   "label": "belirsiz",
+   "degisiklik": {
+    "UNCLEAR": "belırsız",
+    "VAGUE": "belirsiz, müphem, anlaşılmaz"
+   }
+  },
+  {
+   "label": "gelişmemiş",
+   "degisiklik": {
+    "UNDERDEVELOPED": "bedenen ve zihnen gelişmemiş, çelimsiz ve akılsız",
+    "UNDEVELOPED": "gelişmemiş, işlenmemiş, bakir"
+   }
+  },
+  {
+   "label": "eğitimsiz",
+   "degisiklik": {
+    "UNEDUCATED": "kültürsüz, görgüsüz"
+   }
+  },
+  {
+   "label": "kanıt",
+   "degisiklik": {
+    "WITNESS": "tanık, şahit, kanıt"
+   }
+  },
+  {
+   "label": "içine örmek",
+   "degisiklik": {
+    "WEAVE_STH_INTO": "içine örmek, dokumak (Batı)"
+   }
+  }
+ ],
+ "merge_adaylari": [
+  {
+   "label": "hamal, yük taşıyıcı",
+   "cift": [
+    [
+     "CARGO_LOADER",
+     "LOADER"
+    ]
+   ],
+   "uyeler": {
+    "CARGO_LOADER": "yük taşıyıcısı, hamal, nakliyeci",
+    "LOADER": "hamal, yük taşıyıcısı"
+   }
+  },
+  {
+   "label": "birbirinin yanından uçup geçmek",
+   "cift": [
+    [
+     "FLY_PAST_EACH_OTHER",
+     "FLY_RUSH_PAST_EACH_OTHER"
+    ]
+   ],
+   "uyeler": {
+    "FLY_PAST_EACH_OTHER": "birbirinin yanından hızla uçup geçmek",
+    "FLY_RUSH_PAST_EACH_OTHER": "birbirinin yanından hızla uçup veya koşup geçmek"
+   }
+  },
+  {
+   "label": "uyluk",
+   "cift": [
+    [
+     "HIP",
+     "THIGH"
+    ]
+   ],
+   "uyeler": {
+    "HIP": "kalça ve uyluk kemiği bölgesi",
+    "THIGH": "uyluk, kalça kemiği bölgesi"
+   }
+  },
+  {
+   "label": "sakız kabağı",
+   "cift": [
+    [
+     "MARROW_SQUASH",
+     "ZUCCHINI"
+    ]
+   ],
+   "uyeler": {
+    "MARROW_SQUASH": "sakız kabağı, adi kabak",
+    "ZUCCHINI": "kabak, sakız kabağı"
+   }
+  },
+  {
+   "label": "tüf taşı",
+   "cift": [
+    [
+     "TUFA",
+     "TUFF_STONE"
+    ]
+   ],
+   "uyeler": {
+    "TUFA": "tüf, volkanik tüf taşı",
+    "TUFF_STONE": "tüf taşı (volkanik, Kabardeyce)"
+   }
+  }
+ ]
+}
