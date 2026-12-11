@@ -1039,3 +1039,12 @@ Not: INTERSECTION 40 (tamamı NEPEREH_ önekli) RELINK içinde sayıldı (Seçen
 - ABADZEKHI → ABADZEKH kararı bağımsız, korundu, TASK-ZL-03 sonucundan etkilenmedi.
 - En büyük teknik risk artık zero-lexeme değil; concept-tr kataloğundaki semantik etiket doğruluğu. Bu katman temizlenirse sonraki relink ve enrichment işlemleri daha güvenilir olacak.
 - Revert itildi: f6917c86 (concept-tr + mapping), --force-with-lease. Paralel Batch 64 (3d6a2bbc) alındı.
+
+### Mimar: SAFE 22 Toplu Onay Yok + TASK-ZL-03A/B — 2026-12-11
+
+- Mimar kararı (kullanıcı beyanı): (a) SAFE 22 relink: ONAYLANMADI (henüz). Gerekçe: "Etiket doğru → Exact eşleşme var → Relink güvenli" varsayımı çöktü (FOUNDING→ELECTROMECHANICAL, NEARSIGHTED→FAR, NOVEL→ASK). SAFE 22 olması yeterli değil. Artık "toplu güven" verilmiyor; her kayıt tek tek sözlük kanıtıyla değerlendirilecek. İstenen: SAFE_22_TABLE.md veya source/label/target/Amaltus/evidence tablosu (AGED→ELDERLY, BAKIR→COPPER, NINE_HUNDRED→NUM_900 örnekleri ayrı ayrı listelensin).
+- (b) MERGE 2: ŞARTLI ONAY. AGIT→FUNERAL: şartlı onay — Amaltus teyidi (хьэдагъэ) gerçekten tek kavrama işaret ediyorsa canonicalization olarak kabul edilir. BROOM→BROOM_SORGHUM: şartlı onay — ama dikkat: BROOM = genel süpürge mi, yoksa sorghum broom = süpürge darısı mı? İkincisiyse merge yanlış olur. Kaynak sözlük alıntısı rapora eklenmeli.
+- Yeni karar matrisi: SAFE_CANDIDATE 22 / MERGE_REVIEW 2 / LABEL_REVIEW 59 / MANUAL_REVIEW 2 / REMOVE_CAND 612. (Eski SAFE 22 / MERGE 2 etiketleri yerine.)
+- Sonraki talimat: TASK-ZL-03A → SAFE_22_EVIDENCE_REPORT.md (her kayıt: SOURCE, SOURCE LABEL, TARGET, TARGET LABEL, AMALTUS, KARAR). TASK-ZL-03B → MERGE_2_EVIDENCE.md (AGIT + BROOM için doğrudan sözlük kanıtı).
+- Label Integrity sprinti henüz kapanmadı.
+- Ders: Exact eşleşme güven üretmez; semantik kanıt güven üretir. Bundan sonraki her relink veya merge kararı doğrudan sözlük kanıtına bağlanmalı.
