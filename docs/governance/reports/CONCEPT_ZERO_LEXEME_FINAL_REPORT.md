@@ -1130,3 +1130,10 @@ Not: INTERSECTION 40 (tamamı NEPEREH_ önekli) RELINK içinde sayıldı (Seçen
     - L-SHTEN-ADY (штэн) -> GATHER, tr='alim' — supheli, 'alim' (bilgin) yerine 'alim' (alma) olmali. Ayrica штэн'in "urkmek" duyusu var (satir 130 notu) — iki duyu tek kayit mi, otorite bakacak.
     - L-KEESHTEN (къэштэн) -> TAKE, tr='kirala' — къэштэн = almak/toplamak (genel), 'kirala' dar olabilir.
 - Gishev taramasi DB dogrulamasi ile kapandi (Batch 1 karar sutunu haric — o bende).
+
+### P4 — Dogrulama: zaten uygulanmis (2026-12-11)
+
+- DRY-RUN: concept-tr ABADZEKHI zaten yok, mapping ABADZEKHI->ABADZEKH zaten ayarlı. Merge daha once uygulanmis (paralel / onceki oturum). --uygula no-op, yedekler alindi.
+- validate:data: TUM KONTROLLER GECTI.
+- NOT: concept-tr.json ve concept_mapping.json gitignored (public/data) — P4 canli veride, git'te degil. Commit 9506803b (mesaj P4_EXEC) bu dosyalari icermiyor; icerik git show ile dogrulandi.
+- P4 KAPANDI. Abazekhi defteri kapandi.
