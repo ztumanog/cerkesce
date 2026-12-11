@@ -6,7 +6,7 @@
 
 ## FAZ DURUMU
 
-**Tarih:** 2026-12-06
+**Tarih:** 2026-12-11
 **Durum:** Faz 1-15 CLOSED · MVP-1 / MVP-1.1 / MVP-2 CLOSED · Veri Kalitesi, ADR-GOV-016 / 017 / 018 & ADR-ROOTS-007 Aktif
 
 | Dönem | Durum |
@@ -16,12 +16,12 @@
 | MVP-1.1 — Öneriler | CLOSED (KARAR-14, 2026-11-08) |
 | MVP-2 — Latin Arama | CLOSED (KARAR-15, 2026-11-11) |
 | Kürasyon | lexemes.json'a doğrudan yazım (KARAR-16, 2026-11-14) |
-| Veri & Yönetişim (ADR-GOV-016/017/018, ROOTS-007) | 41.642 lexeme · 4.689 kök · 8.091 WF/family · `validate:data` 22/22 PASS (`0` senkron sapması · `0` köksüz `borrowed` · kök kapsama `%97,13` · KARAR-17 30/30 + KARAR-16 concept kuyruğu (`79` düzeltme + `17` yeni kavram, Amaltus teyitli) · Apashev Batch 35–41 = `140` kayıt) |
+| Veri & Yönetişim (ADR-GOV-016/017/018, ROOTS-007) | **41.384 lexeme** (`KBD: 31.814 · COMMON: 7.542 · ADY: 2.028`) · **4.670 kök** · **7.941 WF/family** · **18.028 kavram** (`18.025` aktif + `3` whitelist) · **19.071 `concept-tr`** · **223 morfem** · `validate:data` **29/29 PASS** (`0` senkron sapması · `0` üyesiz kök/WF · Dalga 1–7 / Batch 56–63 kirli kavram temizliği + Batch 64–71 4 akademik PDF OCR kürasyonu tamamlandı) |
 
-**Test:** Ana 1120/1120 + Cert 92/92 = **1212/1212 PASS** (2026-12-06)
+**Test:** Ana 1126/1126 (200 dosya) + Cert 92/92 (22 dosya) = **1218/1218 PASS** (2026-12-11)
 
 > Kanonik kaynak: docs/governance/status/CURRENT_TEST_BASELINE.md
-**Kritik Teknik Borc:** 0 (P0–P3, T1, Adım 70–80, tek kelimelik `ADY` (`205 → 0`), Öncelik 1 tek kelimelik `KBD + COMMON` (`361 → 0`), **P4 `Boş rootId native` (`68 → 0`)**, **`Boş wordFamilyId` (`523 → 0`)** & **Paket 7 (`26` KARAR-17 homonim → `0`)** kapandı: `docs/governance/reports/MIMAR_DURUM_RAPORU_2026-12-05_P4_P6_KAPANIS.md`)
+**Kritik Teknik Borc:** 0 (P0–P3, T1, Adım 70–80, tek kelimelik `ADY` (`205 → 0`), Öncelik 1 tek kelimelik `KBD + COMMON` (`361 → 0`), P4–P7 kapanışı, **Dalga 1–7 kirli kavram kümeleri (Batch 56–63)** ve **4 akademik PDF OCR kürasyonu (Batch 64–71)** kapandı: `docs/governance/reports/MIMAR_DURUM_RAPORU_2026-12-11_DALGA_1_7_VE_4_KAYNAK_KAPANIS.md`)
 
 
 
