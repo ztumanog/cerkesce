@@ -9,7 +9,8 @@
 |---|---|---|
 | KEEP | KEEP | 3 |
 | MERGE | MERGE_TO(ABADZEKH) | 1 |
-| RELINK_CANDIDATE | RELINK | 180 |
+| RELINK_APPROVED | RELINK | 178 |
+| MANUAL_REVIEW | MANUAL_REVIEW | 2 |
 | PREFIX_REVIEW | PREFIX_REVIEW | 141 |
 | REMOVE_CANDIDATE | REMOVE | 612 |
 | INVESTIGATE | INVESTIGATE | 28 |
@@ -26,7 +27,7 @@ Not: INTERSECTION 40 (tamamı NEPEREH_ önekli) RELINK içinde sayıldı (Seçen
 - **+19 kayıt** Yetim → Araştırılacak'a geçmiş (sınıflandırma rafine edilmiş).
 - **Düzeltme:** Konsolidasyon raporundaki "B-Yetim / C-Araştırılacak" etiketi terstir.
   Doğrusu: **B = Araştırılacak, C = Yetim** (B listesindeki CAUSATIVE/ACT/ADV örüntüsü kanıtlar).
-- Mimar final kararı (2026-12-11): ABADZEKHI MERGE_TO(ABADZEKH) onaylandı (sadece concept-tr kalıntısı; uygulama tr+mapping dosyaları); ABZ bağımsız kalacak; ABAZIN etiketi CONCEPT_LABEL_NORMALIZATION backlog'una alındı; C grubu 612 REMOVE_CANDIDATE + 180 RELINK + 141 PREFIX_REVIEW (INTERSECTION 40 RELINK içinde), öncelik RELINK > PREFIX > REMOVE. Toplam 965. Sıradaki: TASK-ZL-01 Relink Analizi (P0), sonra Concept Translation Quality Audit.
+- Mimar final kararı (2026-12-11) + TASK-ZL-01 değerlendirmesi: ABADZEKHI MERGE_TO(ABADZEKH) onaylandı, merge uygulanabilir; ABZ bağımsız kalacak; ABAZIN etiketi CONCEPT_LABEL_NORMALIZATION backlog'una alındı; TASK-ZL-01 kabul edildi: RELINK_APPROVED 178, MANUAL_REVIEW 2 (ALONG_COAST, ASH_TREE); C grubu 612 REMOVE_CANDIDATE + 141 PREFIX_REVIEW (INTERSECTION 40 RELINK içinde), öncelik RELINK > PREFIX > REMOVE. Toplam 965. BEKLEYEN: Paralel oturum 59'luk kümede etiket hataları buldu (LAKE_POND→'Gömlek', TO_WET→'Top', THREE_WHIP→'Biber') — 178 sayısı revize edilebilir, üç katmanlı analiz + mimar revizyonu bekleniyor. Sıradaki sprint: Concept Translation Quality Audit.
 
 ## 3. Karar Tablosu (tam liste — 965 kayıt, mimar final kararı 2026-12-11, Seçenek A)
 
@@ -66,9 +67,9 @@ Not: INTERSECTION 40 (tamamı NEPEREH_ önekli) RELINK içinde sayıldı (Seçen
 | `SPECIAL_RAISED` | B | INVESTIGATE |
 | `AGED` | C | RELINK_CANDIDATE |
 | `AGIT` | C | RELINK_CANDIDATE |
-| `ALONG_COAST` | C | RELINK_CANDIDATE |
+| `ALONG_COAST` | C | MANUAL_REVIEW |
 | `ANIMAL_BIRD` | C | RELINK_CANDIDATE |
-| `ASH_TREE` | C | RELINK_CANDIDATE |
+| `ASH_TREE` | C | MANUAL_REVIEW |
 | `ATIS` | C | RELINK_CANDIDATE |
 | `A_PICTURE_FRAME` | C | RELINK_CANDIDATE |
 | `A_TWENTYSYSTEM_ACCOUNT_SYSTEM` | C | RELINK_CANDIDATE |
@@ -1004,11 +1005,12 @@ Not: INTERSECTION 40 (tamamı NEPEREH_ önekli) RELINK içinde sayıldı (Seçen
 - **ABZ** — concepts.json active + whitelist VAR → KEEP doğrulandı. Çerkesçe: **абазэ**. Bağımsız kalacak, birleştirilmeyecek (mimar kararı).
 - **ABAZIN** — etiketi 'ABAZA' (büyük harf yankısı) → **CONCEPT_LABEL_NORMALIZATION** backlog'una alındı (prensip: ID ≠ Display Label; mimar kararı).
 - **VERNACULAR** — concepts.json active + whitelist VAR → KEEP doğrulandı. Çerkesçe: **цIыхубзэ** (цIыху + бзэ = insan + dil). Not: цIыхубз (э'siz) = kadın, ayrı kelime — karıştırılmamalı.
-- **ABADZEKHI** — sadece concept-tr kalıntısı (concept-tr etiketi + concept_mapping self-mapping; concepts.json'da YOK, bağlı lexeme 0) → Mimar final kararı (2026-12-11): **MERGE_TO(ABADZEKH)** onaylandı. Uygulama: Registry Migration DEĞİL, sadece concept-tr.json + concept_mapping.json. Lexeme relink gerekmez. Risk çok düşük.
+- **ABADZEKHI** — sadece concept-tr kalıntısı (concept-tr etiketi + concept_mapping self-mapping; concepts.json'da YOK, bağlı lexeme 0) → Mimar final kararı (2026-12-11): **MERGE_TO(ABADZEKH)** onaylandı. Uygulama: Registry Migration DEĞİL, sadece concept-tr.json + concept_mapping.json. Lexeme relink gerekmez. Risk çok düşük. Mimar değerlendirmesi: merge uygulanabilir (lexeme relink yok, düşük risk). Uygulama, paralel oturumun TASK-006 raporuyla çakışmaması için koordinasyonla yapılacak.
     - Canonical: ABADZEKH (canlı registry kaydı, 4 bağlı lexeme).
   - DIL → balık tipi yanlış pozitif bu 4'te görülmedi; ABADZEKHI tutarsızlığı Faz B'nin yakaladığı gerçek bulgudur.
 - C grubu final: 612 REMOVE_CANDIDATE + 180 RELINK + 141 PREFIX_REVIEW (INTERSECTION 40 RELINK içinde). Öncelik: 1. RELINK, 2. PREFIX, 3. REMOVE. Hiçbiri mimarın P2 kararı olmadan uygulanmaz.
-- TASK-ZL-01 Zero-Lexeme Relink Analysis (P0): 180 relink adayı için source/target/confidence/evidence tablosu. Tablo gelmeden 612 REMOVE kümesine dokunulmaz.
+- TASK-ZL-01 Zero-Lexeme Relink Analysis: KABUL EDİLDİ (mimar değerlendirmesi). RELINK_APPROVED 178, MANUAL_REVIEW 2 (ALONG_COAST → LOWER_LIP, ASH_TREE → MAPLE). Tablo: docs/governance/reports/TASK_ZL01_RELINK_ANALYSIS.json (commit e3169e63).
+- BEKLEYEN (paralel oturum bulgusu): 59'luk case-insensitive kümede etiket hataları var (LAKE_POND→'Gömlek', TO_WET→'Top', THREE_WHIP→'Biber') — bunlar relink değil, etiket incelemesi. 178 onay sayısı revize edilebilir. Paralel oturum üç katmanlı nihai analizi yazıyor; mimar revizyonu bekleniyor. Relink uygulanmaz.
 - TASK-EN-001 (backlog): Concept Explorer başlığında TR + EN + RU + AR gösterimi.
 - Sonraki büyük sprint: Concept Translation Quality Audit (EN 11.111, RU 10.935, AR 9.609 — miktar tamam, kalite ön planda).
 
