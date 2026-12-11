@@ -1048,3 +1048,12 @@ Not: INTERSECTION 40 (tamamı NEPEREH_ önekli) RELINK içinde sayıldı (Seçen
 - Sonraki talimat: TASK-ZL-03A → SAFE_22_EVIDENCE_REPORT.md (her kayıt: SOURCE, SOURCE LABEL, TARGET, TARGET LABEL, AMALTUS, KARAR). TASK-ZL-03B → MERGE_2_EVIDENCE.md (AGIT + BROOM için doğrudan sözlük kanıtı).
 - Label Integrity sprinti henüz kapanmadı.
 - Ders: Exact eşleşme güven üretmez; semantik kanıt güven üretir. Bundan sonraki her relink veya merge kararı doğrudan sözlük kanıtına bağlanmalı.
+
+### Mimar: SAFE 22 Toplu Onay Yok + TASK-ZL-03A/B Sonuc — 2026-12-11
+
+- Mimar kararı (kullanıcı beyanı): (a) SAFE 22 relink: ONAYLANMADI (henüz). "Etiket doğru → Exact eşleşme → Relink güvenli" varsayımı çöktü (FOUNDING→ELECTROMECHANICAL, NEARSIGHTED→FAR, NOVEL→ASK). Artık "toplu güven" yok; her kayıt tek tek sözlük kanıtıyla. İstenen: SAFE_22_TABLE.md (source/label/target/Amaltus/evidence), AGED→ELDERLY, BAKIR→COPPER, NINE_HUNDRED→NUM_900 ayrı ayrı.
+- (b) MERGE 2: ŞARTLI ONAY. AGIT→FUNERAL: Amaltus (хьэдагъэ) tek kavrama işaret ediyorsa canonicalization. BROOM→BROOM_SORGHUM: BROOM genel süpürge mi, sorghum broom (süpürge darısı) mı? İkincisiyse merge yanlış. Kaynak sözlük alıntısı rapora eklenmeli.
+- Yeni karar matrisi: SAFE_CANDIDATE 22 / MERGE_REVIEW 2 / LABEL_REVIEW 59 / MANUAL_REVIEW 2 / REMOVE_CAND 612.
+- TASK-ZL-03A üretildi (SAFE_22_EVIDENCE_REPORT.md): 22 kayıt. AMALTUS sütunu boş (audit artefaktında SAFE kayıtlarında ayrı Amaltus alanı yok; kanıt reason alanında / Amaltus yedeğinde). Ön analiz: 16 temiz görünüyor. 6'sı dikkat istiyor: KALIN→INTENSE (kalın vs yoğun), NEPEREH_1_DRY_PLACES→DRY (sıfat vs fiil), NEPEREH_CH_BLOW_THROUGH→BLOW (dar vs genel), NEPEREH_CH_FAWN→CRAWL (emeklemek vs sürünmek), PEREH_CH_BE_IN_HIGH_DEMAND→BIG (talep vs büyük), HAZEL→HAZELNUT (ağaç vs yemiş). Bu 6'sı için lexeme kanıtı toplanıyor, karar mimar/otoritede.
+- TASK-ZL-03B üretildi (MERGE_2_EVIDENCE.md): AGIT→FUNERAL — Amaltus alıntısı var (хьэдагъэ=обряд оплакивания), ama AGIT'in tek lexemi гъыбзэ (ağıtçı, kişi) — kişi-vs-olay nüansı not edildi. BROOM→BROOM_SORGHUM — Amaltus alıntısı var (жыхапхъэ=сорго веничное), ama жыхапхъэ aynı zamanda genel "Süpürge" diye de geçiyor; alıntı tek başına genel-vs-sorghum sorusunu çözmüyor. BROOM 0 lexeme. Karar mimar/otoritede.
+- Label Integrity sprinti henüz kapanmadı. Ders: Exact eşleşme güven üretmez; semantik kanıt güven üretir. Her relink/merge kararı doğrudan sözlük kanıtına bağlanmalı.
