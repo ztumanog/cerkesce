@@ -1020,3 +1020,11 @@ Not: INTERSECTION 40 (tamamı NEPEREH_ önekli) RELINK içinde sayıldı (Seçen
 - C grubundaki 933 REMOVE etiketi **öneridir**; silme için mimarın FINAL_REPORT sonrası ayrı onayı gerekir.
 - Mimar eşiği: FINAL_REPORT çıktıktan sonra, toplu silme ancak ayrı onayla.
 
+### TASK-ZL-02 Revert + Mimar Kararı — 2026-12-11
+
+- Mimar kararı (kullanıcı beyanı): TASK-ZL-02 STATUS: REVERTED. Revert ONAYLANDI, UYGULANDI. 121 relink onayı İPTAL. Eski RELINK_APPROVED 178 geçersiz. Yeni sınıflandırma: RELINK_CANDIDATE 121, LABEL_REVIEW 59, MANUAL_REVIEW (ALONG_COAST, ASH_TREE vb.).
+- Mimarın mimari tespiti: Hata relink algoritmasında değil, Concept ID → TR Label eşleşmesinde. Exact Match tek başına relink için güven ölçütü değil. Yeni darboğaz: Concept Label Integrity.
+- Yeni yol: P0 Revert 6fae1791 → P1 TASK-ZL-03 Label Integrity Audit (çıktı: LABEL_CORRECT / LABEL_SUSPECT / LABEL_BROKEN; 59 LABEL_REVIEW Amaltus + sözlük kaynaklarıyla doğrulanacak; bilinen kırmızı bayraklar ayrı liste) → P2 Bilinen etiket hataları (MOON, MAPLE, KNIFE, LAKE_POND, TO_WET, THREE_WHIP, UPLAND_SLOPE) → P3 TASK-ZL-02b Relink Rebuild (etiket seti stabilize olduktan sonra) → P4 REMOVE_CAND değerlendirmesi. Etiket kataloğu temizlenmeden hiçbir toplu relink yeniden onaylanmayacak. 612 REMOVE_CAND kümesine dokunulmayacak.
+- ABADZEKHI → MERGE_TO(ABADZEKH) kararı korundu (lexeme relink gerektirmediği için etiket denetiminden bağımsız ilerleyebilir).
+- Diff: 120 uygulanan relink'in ~26'sı açıkça yanlış, ~14'ü sınırda (toplam ~40, üçte bir). Örnekler: FOUNDING→ELECTROMECHANICAL, GORUMCE→DEATH, INANC→GROWTH, EMBER→JUMP, NEARSIGHTED→FAR (zıt), NOVEL→ASK; sistematik 3× "peki"→GOOD, 2× "gecikmek"→LACK, 2× "uzamak"→NEEDED; kaynak etiketi yanlış (EX_CORK→DOOR, OKUL→BOOK, ZAMAN→ONE); hedef etiketi yanlış (SONG→SINGER, AUSTRALIA "Avrasya").
+- Revert uygulaması: concept-tr.json Batch 63 (18.927) + pre-relink'ten 120 anahtar = 19.047 anahtar; mapping'deki 120 redirect pre-relink değerine döndürüldü. Amend'li commit (90eedd0d) reset --soft ile normal iki commit'e çevrildi, force-push kullanılmadı. Veri kaybı yok.
