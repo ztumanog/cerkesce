@@ -1096,3 +1096,10 @@ Not: INTERSECTION 40 (tamamı NEPEREH_ önekli) RELINK içinde sayıldı (Seçen
 - Kanonik kural (mimar): CONCEPT_ID = INGILIZCE = UPPER_SNAKE_CASE. Ornek: RELUCTANT_TO_UNDERTAKE, ABANDON, FUNERAL, COPPER. EGLENDIRMEK gibi Turkce ID'ler standart disi.
 - Sonraki talimat (mimar): Batch 1 raporunda VARYANT/AYRI/YANLIS/SUPHELI ayrimi korunarak ilerlenecek. YANLIS 12 kumesi Label Integrity acisindan yuksek oncelikli.
 - Kanit duzeyi: Kullanici beyani.
+
+### Gishev Batch 1 — Hedef Kavramlar (sozluk kaniti, 2026-12-11)
+
+- Satir 1 (Арыти/арати): Bagh (Adige Sozlugu) — "ara soz" (inserted word), ru "itak, takim obrazom; sledovatelno" (so, in this way; consequently). ONCE yanlis. Hedef: THEREFORE (oneri, hukum otoritede). Eslesme абы (HIM) yanlis.
+- Satir 23 (Дакӏо): Huvaj (Turkce-Adigece Sozluk) — ADY дакӏо = KBD дакӏуэ = "diken, dikici" (thorn, one who plants). CSV tr "beraber giderek" yanlis, TERZI yanlis, ACCOMPANY onerisi geri cekildi. Hedef: THORN (diken; dikici ikinci duyu). Dogru KBD varyant дакӏуэ, дэрбзэр degil. Eslesme дэрбзэр (TAILOR) yanlis.
+- Satir 42 (Ехъырэхъыщэн): Mimar onayli. Hedef: RELUCTANT_TO_UNDERTAKE.
+- Hedef kavramlar CSV'ye 'hedef' sutununa yazildi (1, 23, 42). Veritabanina yazma yok, hedef onayi bekleniyor.
