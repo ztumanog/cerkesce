@@ -1028,3 +1028,14 @@ Not: INTERSECTION 40 (tamamı NEPEREH_ önekli) RELINK içinde sayıldı (Seçen
 - ABADZEKHI → MERGE_TO(ABADZEKH) kararı korundu (lexeme relink gerektirmediği için etiket denetiminden bağımsız ilerleyebilir).
 - Diff: 120 uygulanan relink'in ~26'sı açıkça yanlış, ~14'ü sınırda (toplam ~40, üçte bir). Örnekler: FOUNDING→ELECTROMECHANICAL, GORUMCE→DEATH, INANC→GROWTH, EMBER→JUMP, NEARSIGHTED→FAR (zıt), NOVEL→ASK; sistematik 3× "peki"→GOOD, 2× "gecikmek"→LACK, 2× "uzamak"→NEEDED; kaynak etiketi yanlış (EX_CORK→DOOR, OKUL→BOOK, ZAMAN→ONE); hedef etiketi yanlış (SONG→SINGER, AUSTRALIA "Avrasya").
 - Revert uygulaması: concept-tr.json Batch 63 (18.927) + pre-relink'ten 120 anahtar = 19.047 anahtar; mapping'deki 120 redirect pre-relink değerine döndürüldü. Amend'li commit (90eedd0d) reset --soft ile normal iki commit'e çevrildi, force-push kullanılmadı. Veri kaybı yok.
+
+### TASK-ZL-03 Kabul + TASK-ZL-04 — 2026-12-11
+
+- Mimar kararı (kullanıcı beyanı): TASK-ZL-03 KABUL EDİLDİ. 59 kayıt tek küme değil, en az üç ayrı küme: SAFE / MERGE / LABEL_BROKEN / INVESTIGATE.
+- MERGE sınıfı: AGIT→FUNERAL, BROOM→BROOM_SORGHUM. Amaltus teyidi varsa bunlar relink değil, Concept Canonicalization adayı. MERGE_APPROVED_CANDIDATE olarak işaretlendi. Uygulamadan önce kaynak kanıtları raporda kalmalı.
+- SAFE sınıfı: 22 SAFE. SAFE = etiket doğrulandı + hedef doğrulandı. Bir sonraki relink turunun çekirdeği. 22 SAFE aday havuzuna alındı. Relink yeniden başlatılmayacak.
+- Yeni mimari: PHASE A Registry Consolidation ✅ / PHASE B Relink Discovery ✅ / PHASE C Label Integrity Audit ✅ / PHASE D Safe Relink Rebuild ⏳.
+- Yeni öncelik: TASK-ZL-04 Global Label Integrity Audit (Safe Relink Rebuild yerine). Sebep: MOON/MAPLE gösteriyor ki problem 59 kayıtla sınırlı olmayabilir. Dalga 1: bilinen bozuklar (MOON, MAPLE, KNIFE, SONG, SINGER, AUSTRALIA, LAKE_POND, TO_WET, THREE_WHIP, UPLAND_SLOPE). Dalga 2: 949 duplicate label analizi (same label, different concept).
+- ABADZEKHI → ABADZEKH kararı bağımsız, korundu, TASK-ZL-03 sonucundan etkilenmedi.
+- En büyük teknik risk artık zero-lexeme değil; concept-tr kataloğundaki semantik etiket doğruluğu. Bu katman temizlenirse sonraki relink ve enrichment işlemleri daha güvenilir olacak.
+- Revert itildi: f6917c86 (concept-tr + mapping), --force-with-lease. Paralel Batch 64 (3d6a2bbc) alındı.
