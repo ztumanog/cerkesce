@@ -1,0 +1,2162 @@
+[
+ {
+  "sourceConcept": "AGED",
+  "sourceTr": "Yaşlı",
+  "matchMethod": "case-insensitive",
+  "lexemeCount": 1,
+  "lexemeIds": [
+   "L-AUTO-01360"
+  ],
+  "targetConcept": "ELDERLY",
+  "confidence": "MEDIUM",
+  "evidence": "1 lexeme tr eslesmesi (case-insensitive): lexeme tr=['yaşlı'] -> hepsi conceptId=ELDERLY"
+ },
+ {
+  "sourceConcept": "AGIT",
+  "sourceTr": "ağıt",
+  "matchMethod": "case-insensitive",
+  "lexemeCount": 1,
+  "lexemeIds": [
+   "L-HEDAGHE"
+  ],
+  "targetConcept": "FUNERAL",
+  "confidence": "MEDIUM",
+  "evidence": "1 lexeme tr eslesmesi (case-insensitive): lexeme tr=['Ağıt'] -> hepsi conceptId=FUNERAL"
+ },
+ {
+  "sourceConcept": "ALONG_COAST",
+  "sourceTr": "Alt dudak",
+  "matchMethod": "case-insensitive",
+  "lexemeCount": 1,
+  "lexemeIds": [
+   "L-WIKT-KBD-29775"
+  ],
+  "targetConcept": "LOWER_LIP",
+  "confidence": "MEDIUM",
+  "evidence": "1 lexeme tr eslesmesi (case-insensitive): lexeme tr=['alt dudak'] -> hepsi conceptId=LOWER_LIP"
+ },
+ {
+  "sourceConcept": "ANIMAL_BIRD",
+  "sourceTr": "Kuş",
+  "matchMethod": "case-insensitive",
+  "lexemeCount": 1,
+  "lexemeIds": [
+   "L-BZU"
+  ],
+  "targetConcept": "BIRD",
+  "confidence": "MEDIUM",
+  "evidence": "1 lexeme tr eslesmesi (case-insensitive): lexeme tr=['kuş'] -> hepsi conceptId=BIRD"
+ },
+ {
+  "sourceConcept": "ASH_TREE",
+  "sourceTr": "Dişbudak Ağacı",
+  "matchMethod": "case-insensitive",
+  "lexemeCount": 1,
+  "lexemeIds": [
+   "L-K1EY"
+  ],
+  "targetConcept": "MAPLE",
+  "confidence": "MEDIUM",
+  "evidence": "1 lexeme tr eslesmesi (case-insensitive): lexeme tr=['Dişbudak ağacı'] -> hepsi conceptId=MAPLE"
+ },
+ {
+  "sourceConcept": "ATIS",
+  "sourceTr": "tevdıat",
+  "matchMethod": "exact",
+  "lexemeCount": 1,
+  "lexemeIds": [
+   "L-ETYNYGHE"
+  ],
+  "targetConcept": "FURY",
+  "confidence": "MEDIUM",
+  "evidence": "1 lexeme tr eslesmesi (exact): lexeme tr=['tevdıat'] -> hepsi conceptId=FURY"
+ },
+ {
+  "sourceConcept": "A_PICTURE_FRAME",
+  "sourceTr": "albüm",
+  "matchMethod": "exact",
+  "lexemeCount": 1,
+  "lexemeIds": [
+   "L-ALBOM"
+  ],
+  "targetConcept": "ALBUM",
+  "confidence": "MEDIUM",
+  "evidence": "1 lexeme tr eslesmesi (exact): lexeme tr=['albüm'] -> hepsi conceptId=ALBUM"
+ },
+ {
+  "sourceConcept": "A_TWENTYSYSTEM_ACCOUNT_SYSTEM",
+  "sourceTr": "Sayı",
+  "matchMethod": "case-insensitive",
+  "lexemeCount": 1,
+  "lexemeIds": [
+   "L-BZHYGHE"
+  ],
+  "targetConcept": "COUNT",
+  "confidence": "MEDIUM",
+  "evidence": "1 lexeme tr eslesmesi (case-insensitive): lexeme tr=['sayı'] -> hepsi conceptId=COUNT"
+ },
+ {
+  "sourceConcept": "BAKIR",
+  "sourceTr": "bakır",
+  "matchMethod": "case-insensitive",
+  "lexemeCount": 1,
+  "lexemeIds": [
+   "L-GHUAPLHE"
+  ],
+  "targetConcept": "COPPER",
+  "confidence": "MEDIUM",
+  "evidence": "1 lexeme tr eslesmesi (case-insensitive): lexeme tr=['Bakır'] -> hepsi conceptId=COPPER"
+ },
+ {
+  "sourceConcept": "BATI",
+  "sourceTr": "batı",
+  "matchMethod": "case-insensitive",
+  "lexemeCount": 1,
+  "lexemeIds": [
+   "L-ZAPAD"
+  ],
+  "targetConcept": "WEST",
+  "confidence": "MEDIUM",
+  "evidence": "1 lexeme tr eslesmesi (case-insensitive): lexeme tr=['Batı'] -> hepsi conceptId=WEST"
+ },
+ {
+  "sourceConcept": "BEGIN_CRYING_WHILE_AMIDST_OR_AMONG_SB",
+  "sourceTr": "topraktan çıkmak",
+  "matchMethod": "exact",
+  "lexemeCount": 1,
+  "lexemeIds": [
+   "L-AUTO-00047"
+  ],
+  "targetConcept": "START_CRYING",
+  "confidence": "MEDIUM",
+  "evidence": "1 lexeme tr eslesmesi (exact): lexeme tr=['topraktan çıkmak'] -> hepsi conceptId=START_CRYING"
+ },
+ {
+  "sourceConcept": "BILL",
+  "sourceTr": "Gaga",
+  "matchMethod": "case-insensitive",
+  "lexemeCount": 1,
+  "lexemeIds": [
+   "L-BZUUPE"
+  ],
+  "targetConcept": "BEAK",
+  "confidence": "MEDIUM",
+  "evidence": "1 lexeme tr eslesmesi (case-insensitive): lexeme tr=['gaga'] -> hepsi conceptId=BEAK"
+ },
+ {
+  "sourceConcept": "BIRD_TYPE",
+  "sourceTr": "kuş",
+  "matchMethod": "exact",
+  "lexemeCount": 1,
+  "lexemeIds": [
+   "L-BZU"
+  ],
+  "targetConcept": "BIRD",
+  "confidence": "MEDIUM",
+  "evidence": "1 lexeme tr eslesmesi (exact): lexeme tr=['kuş'] -> hepsi conceptId=BIRD"
+ },
+ {
+  "sourceConcept": "BOS",
+  "sourceTr": "belirli",
+  "matchMethod": "exact",
+  "lexemeCount": 1,
+  "lexemeIds": [
+   "L-TEGUSHXUA"
+  ],
+  "targetConcept": "CERTAIN",
+  "confidence": "MEDIUM",
+  "evidence": "1 lexeme tr eslesmesi (exact): lexeme tr=['belirli'] -> hepsi conceptId=CERTAIN"
+ },
+ {
+  "sourceConcept": "BREAK_OFF_VERB",
+  "sourceTr": "koparmak, kırmak",
+  "matchMethod": "exact",
+  "lexemeCount": 1,
+  "lexemeIds": [
+   "L-WIKT-KBD-36698"
+  ],
+  "targetConcept": "TEAR",
+  "confidence": "MEDIUM",
+  "evidence": "1 lexeme tr eslesmesi (exact): lexeme tr=['koparmak, kırmak'] -> hepsi conceptId=TEAR"
+ },
+ {
+  "sourceConcept": "BRIGHT_TOE",
+  "sourceTr": "miyop, uzağı göremeyen",
+  "matchMethod": "exact",
+  "lexemeCount": 1,
+  "lexemeIds": [
+   "L-KBD-03346"
+  ],
+  "targetConcept": "MYOPIC",
+  "confidence": "MEDIUM",
+  "evidence": "1 lexeme tr eslesmesi (exact): lexeme tr=['miyop, uzağı göremeyen'] -> hepsi conceptId=MYOPIC"
+ },
+ {
+  "sourceConcept": "BROOM",
+  "sourceTr": "süpürge",
+  "matchMethod": "case-insensitive",
+  "lexemeCount": 1,
+  "lexemeIds": [
+   "L-ZHYXAPKHE"
+  ],
+  "targetConcept": "BROOM_SORGHUM",
+  "confidence": "MEDIUM",
+  "evidence": "1 lexeme tr eslesmesi (case-insensitive): lexeme tr=['Süpürge'] -> hepsi conceptId=BROOM_SORGHUM"
+ },
+ {
+  "sourceConcept": "CALFSPITTLE",
+  "sourceTr": "tükürmek",
+  "matchMethod": "exact",
+  "lexemeCount": 1,
+  "lexemeIds": [
+   "L-UBZHYTXEN"
+  ],
+  "targetConcept": "SPIT",
+  "confidence": "MEDIUM",
+  "evidence": "1 lexeme tr eslesmesi (exact): lexeme tr=['tükürmek'] -> hepsi conceptId=SPIT"
+ },
+ {
+  "sourceConcept": "CCOONNTTIINNEENNTTSS_MMAAIINNLLAANNDDSS",
+  "sourceTr": "Avustralya",
+  "matchMethod": "exact",
+  "lexemeCount": 1,
+  "lexemeIds": [
+   "L-AVSTRALIE"
+  ],
+  "targetConcept": "AUSTRALIA",
+  "confidence": "MEDIUM",
+  "evidence": "1 lexeme tr eslesmesi (exact): lexeme tr=['Avustralya'] -> hepsi conceptId=AUSTRALIA"
+ },
+ {
+  "sourceConcept": "CEKINMEK",
+  "sourceTr": "çekinmek",
+  "matchMethod": "exact",
+  "lexemeCount": 1,
+  "lexemeIds": [
+   "L-KBD-05524"
+  ],
+  "targetConcept": "SHAME",
+  "confidence": "MEDIUM",
+  "evidence": "1 lexeme tr eslesmesi (exact): lexeme tr=['çekinmek'] -> hepsi conceptId=SHAME"
+ },
+ {
+  "sourceConcept": "CESITLI",
+  "sourceTr": "muhtelif",
+  "matchMethod": "exact",
+  "lexemeCount": 1,
+  "lexemeIds": [
+   "L-ZEMYSHCHH"
+  ],
+  "targetConcept": "DIFFERENT",
+  "confidence": "MEDIUM",
+  "evidence": "1 lexeme tr eslesmesi (exact): lexeme tr=['muhtelif'] -> hepsi conceptId=DIFFERENT"
+ },
+ {
+  "sourceConcept": "CLUTTER",
+  "sourceTr": "dağınıklık",
+  "matchMethod": "exact",
+  "lexemeCount": 1,
+  "lexemeIds": [
+   "L-ZEXETKHUA"
+  ],
+  "targetConcept": "DAGINIKLIK",
+  "confidence": "MEDIUM",
+  "evidence": "1 lexeme tr eslesmesi (exact): lexeme tr=['dağınıklık'] -> hepsi conceptId=DAGINIKLIK"
+ },
+ {
+  "sourceConcept": "CROTCH",
+  "sourceTr": "Çatal",
+  "matchMethod": "case-insensitive",
+  "lexemeCount": 1,
+  "lexemeIds": [
+   "L-ZEBLEK-YP-E"
+  ],
+  "targetConcept": "CROSSROADS",
+  "confidence": "MEDIUM",
+  "evidence": "1 lexeme tr eslesmesi (case-insensitive): lexeme tr=['çatal'] -> hepsi conceptId=CROSSROADS"
+ },
+ {
+  "sourceConcept": "C_SUCK_OUT",
+  "sourceTr": "emerek çıkarmak",
+  "matchMethod": "exact",
+  "lexemeCount": 1,
+  "lexemeIds": [
+   "L-SH1EFYQ1YN"
+  ],
+  "targetConcept": "SUCK_OUT",
+  "confidence": "MEDIUM",
+  "evidence": "1 lexeme tr eslesmesi (exact): lexeme tr=['emerek çıkarmak'] -> hepsi conceptId=SUCK_OUT"
+ },
+ {
+  "sourceConcept": "DARK_KORICHNEY",
+  "sourceTr": "Kırmızı",
+  "matchMethod": "case-insensitive",
+  "lexemeCount": 1,
+  "lexemeIds": [
+   "L-PLHYZHYFE"
+  ],
+  "targetConcept": "REDDISH",
+  "confidence": "MEDIUM",
+  "evidence": "1 lexeme tr eslesmesi (case-insensitive): lexeme tr=['kırmızı'] -> hepsi conceptId=REDDISH"
+ },
+ {
+  "sourceConcept": "DIL",
+  "sourceTr": "balık",
+  "matchMethod": "exact",
+  "lexemeCount": 1,
+  "lexemeIds": [
+   "L-BDZEZHEY"
+  ],
+  "targetConcept": "FISH",
+  "confidence": "MEDIUM",
+  "evidence": "1 lexeme tr eslesmesi (exact): lexeme tr=['balık'] -> hepsi conceptId=FISH"
+ },
+ {
+  "sourceConcept": "DISEASE_IN_HORSES",
+  "sourceTr": "arazî",
+  "matchMethod": "case-insensitive",
+  "lexemeCount": 1,
+  "lexemeIds": [
+   "L-SYMADZHE"
+  ],
+  "targetConcept": "SICK",
+  "confidence": "MEDIUM",
+  "evidence": "1 lexeme tr eslesmesi (case-insensitive): lexeme tr=['ARAZÎ'] -> hepsi conceptId=SICK"
+ },
+ {
+  "sourceConcept": "DRUZHINNIK",
+  "sourceTr": "kim",
+  "matchMethod": "case-insensitive",
+  "lexemeCount": 1,
+  "lexemeIds": [
+   "L-KHET"
+  ],
+  "targetConcept": "WHO",
+  "confidence": "MEDIUM",
+  "evidence": "1 lexeme tr eslesmesi (case-insensitive): lexeme tr=['Kim'] -> hepsi conceptId=WHO"
+ },
+ {
+  "sourceConcept": "EG_THE_HAIR",
+  "sourceTr": "Saç",
+  "matchMethod": "case-insensitive",
+  "lexemeCount": 1,
+  "lexemeIds": [
+   "L-SHHYETS"
+  ],
+  "targetConcept": "HAIR",
+  "confidence": "MEDIUM",
+  "evidence": "1 lexeme tr eslesmesi (case-insensitive): lexeme tr=['saç'] -> hepsi conceptId=HAIR"
+ },
+ {
+  "sourceConcept": "EMBER",
+  "sourceTr": "kor",
+  "matchMethod": "exact",
+  "lexemeCount": 1,
+  "lexemeIds": [
+   "L-DEP-2"
+  ],
+  "targetConcept": "JUMP",
+  "confidence": "MEDIUM",
+  "evidence": "1 lexeme tr eslesmesi (exact): lexeme tr=['kor'] -> hepsi conceptId=JUMP"
+ },
+ {
+  "sourceConcept": "EXCHANGE_WITH_BENEFIT",
+  "sourceTr": "peki",
+  "matchMethod": "exact",
+  "lexemeCount": 1,
+  "lexemeIds": [
+   "L-DEGHUESHCH"
+  ],
+  "targetConcept": "GOOD",
+  "confidence": "MEDIUM",
+  "evidence": "1 lexeme tr eslesmesi (exact): lexeme tr=['peki'] -> hepsi conceptId=GOOD"
+ },
+ {
+  "sourceConcept": "EXIST",
+  "sourceTr": "var olmak, bulunmak",
+  "matchMethod": "exact",
+  "lexemeCount": 1,
+  "lexemeIds": [
+   "L-SHCHY1EN"
+  ],
+  "targetConcept": "EXISTENCE",
+  "confidence": "MEDIUM",
+  "evidence": "1 lexeme tr eslesmesi (exact): lexeme tr=['var olmak, bulunmak'] -> hepsi conceptId=EXISTENCE"
+ },
+ {
+  "sourceConcept": "EX_CORK_FROM_THE_BOTTLE",
+  "sourceTr": "kapı",
+  "matchMethod": "exact",
+  "lexemeCount": 1,
+  "lexemeIds": [
+   "L-BZHE-2"
+  ],
+  "targetConcept": "DOOR",
+  "confidence": "MEDIUM",
+  "evidence": "1 lexeme tr eslesmesi (exact): lexeme tr=['kapı'] -> hepsi conceptId=DOOR"
+ },
+ {
+  "sourceConcept": "FIELDMARSHAL",
+  "sourceTr": "mareşal",
+  "matchMethod": "exact",
+  "lexemeCount": 1,
+  "lexemeIds": [
+   "L-MARSHAL"
+  ],
+  "targetConcept": "MARSHAL",
+  "confidence": "MEDIUM",
+  "evidence": "1 lexeme tr eslesmesi (exact): lexeme tr=['mareşal'] -> hepsi conceptId=MARSHAL"
+ },
+ {
+  "sourceConcept": "FOOTBALLPLAYER",
+  "sourceTr": "futbolcu",
+  "matchMethod": "exact",
+  "lexemeCount": 1,
+  "lexemeIds": [
+   "L-FUTBOLIST"
+  ],
+  "targetConcept": "FOOTBALL_PLAYER",
+  "confidence": "MEDIUM",
+  "evidence": "1 lexeme tr eslesmesi (exact): lexeme tr=['futbolcu'] -> hepsi conceptId=FOOTBALL_PLAYER"
+ },
+ {
+  "sourceConcept": "FOREHEAD_DUTY",
+  "sourceTr": "ışyarlık",
+  "matchMethod": "exact",
+  "lexemeCount": 1,
+  "lexemeIds": [
+   "L-ENAT-E"
+  ],
+  "targetConcept": "DUTY",
+  "confidence": "MEDIUM",
+  "evidence": "1 lexeme tr eslesmesi (exact): lexeme tr=['ışyarlık'] -> hepsi conceptId=DUTY"
+ },
+ {
+  "sourceConcept": "FOUNDING",
+  "sourceTr": "dükkancı",
+  "matchMethod": "exact",
+  "lexemeCount": 1,
+  "lexemeIds": [
+   "L-ELEKTROMEXANICHESKE"
+  ],
+  "targetConcept": "ELECTROMECHANICAL",
+  "confidence": "MEDIUM",
+  "evidence": "1 lexeme tr eslesmesi (exact): lexeme tr=['dükkancı'] -> hepsi conceptId=ELECTROMECHANICAL"
+ },
+ {
+  "sourceConcept": "GATHER_SB_OR_STH_TOGETHER_IN_ONE_PLACE",
+  "sourceTr": "sağlamak",
+  "matchMethod": "exact",
+  "lexemeCount": 1,
+  "lexemeIds": [
+   "L-ZEGHEU-UN"
+  ],
+  "targetConcept": "GATHER_TOGETHER",
+  "confidence": "MEDIUM",
+  "evidence": "1 lexeme tr eslesmesi (exact): lexeme tr=['sağlamak'] -> hepsi conceptId=GATHER_TOGETHER"
+ },
+ {
+  "sourceConcept": "GEOG_1_TROPIC",
+  "sourceTr": "dönence",
+  "matchMethod": "exact",
+  "lexemeCount": 1,
+  "lexemeIds": [
+   "L-TROPIK"
+  ],
+  "targetConcept": "TROPIC",
+  "confidence": "MEDIUM",
+  "evidence": "1 lexeme tr eslesmesi (exact): lexeme tr=['dönence'] -> hepsi conceptId=TROPIC"
+ },
+ {
+  "sourceConcept": "GIYIM",
+  "sourceTr": "gömlek",
+  "matchMethod": "exact",
+  "lexemeCount": 1,
+  "lexemeIds": [
+   "L-K-Y-UTELH"
+  ],
+  "targetConcept": "OUTER_GARMENT",
+  "confidence": "MEDIUM",
+  "evidence": "1 lexeme tr eslesmesi (exact): lexeme tr=['gömlek'] -> hepsi conceptId=OUTER_GARMENT"
+ },
+ {
+  "sourceConcept": "GOMLEK",
+  "sourceTr": "Gömlek",
+  "matchMethod": "case-insensitive",
+  "lexemeCount": 1,
+  "lexemeIds": [
+   "L-K-Y-UTELH"
+  ],
+  "targetConcept": "OUTER_GARMENT",
+  "confidence": "MEDIUM",
+  "evidence": "1 lexeme tr eslesmesi (case-insensitive): lexeme tr=['gömlek'] -> hepsi conceptId=OUTER_GARMENT"
+ },
+ {
+  "sourceConcept": "GORUMCE",
+  "sourceTr": "görümce",
+  "matchMethod": "exact",
+  "lexemeCount": 1,
+  "lexemeIds": [
+   "L-L-EXUK-E"
+  ],
+  "targetConcept": "DEATH",
+  "confidence": "MEDIUM",
+  "evidence": "1 lexeme tr eslesmesi (exact): lexeme tr=['görümce'] -> hepsi conceptId=DEATH"
+ },
+ {
+  "sourceConcept": "HAWK_NOSED",
+  "sourceTr": "Kartal Burunlu",
+  "matchMethod": "case-insensitive",
+  "lexemeCount": 1,
+  "lexemeIds": [
+   "L-PEKURSH"
+  ],
+  "targetConcept": "HAWK",
+  "confidence": "MEDIUM",
+  "evidence": "1 lexeme tr eslesmesi (case-insensitive): lexeme tr=['kartal burunlu'] -> hepsi conceptId=HAWK"
+ },
+ {
+  "sourceConcept": "HAZEL",
+  "sourceTr": "Fındık",
+  "matchMethod": "case-insensitive",
+  "lexemeCount": 1,
+  "lexemeIds": [
+   "L-PLANT-008"
+  ],
+  "targetConcept": "HAZELNUT",
+  "confidence": "MEDIUM",
+  "evidence": "1 lexeme tr eslesmesi (case-insensitive): lexeme tr=['fındık'] -> hepsi conceptId=HAZELNUT"
+ },
+ {
+  "sourceConcept": "HEAD_COVER",
+  "sourceTr": "başını eğmek",
+  "matchMethod": "exact",
+  "lexemeCount": 1,
+  "lexemeIds": [
+   "L-VERIFIED-01226"
+  ],
+  "targetConcept": "PUT_ON_HEAD",
+  "confidence": "MEDIUM",
+  "evidence": "1 lexeme tr eslesmesi (exact): lexeme tr=['başını eğmek'] -> hepsi conceptId=PUT_ON_HEAD"
+ },
+ {
+  "sourceConcept": "HERITAGE",
+  "sourceTr": "miras, kalıt",
+  "matchMethod": "exact",
+  "lexemeCount": 1,
+  "lexemeIds": [
+   "L-SHCH1EIN"
+  ],
+  "targetConcept": "INHERITANCE",
+  "confidence": "MEDIUM",
+  "evidence": "1 lexeme tr eslesmesi (exact): lexeme tr=['miras, kalıt'] -> hepsi conceptId=INHERITANCE"
+ },
+ {
+  "sourceConcept": "HONEY_CLOVER",
+  "sourceTr": "ak taş yoncası",
+  "matchMethod": "exact",
+  "lexemeCount": 1,
+  "lexemeIds": [
+   "L-BITKI-00222"
+  ],
+  "targetConcept": "SWEET_CLOVER",
+  "confidence": "MEDIUM",
+  "evidence": "1 lexeme tr eslesmesi (exact): lexeme tr=['ak taş yoncası'] -> hepsi conceptId=SWEET_CLOVER"
+ },
+ {
+  "sourceConcept": "HORSE_RACE",
+  "sourceTr": "at yarışı",
+  "matchMethod": "case-insensitive",
+  "lexemeCount": 1,
+  "lexemeIds": [
+   "L-SHYGHAZHE"
+  ],
+  "targetConcept": "PLANT",
+  "confidence": "MEDIUM",
+  "evidence": "1 lexeme tr eslesmesi (case-insensitive): lexeme tr=['At yarışı'] -> hepsi conceptId=PLANT"
+ },
+ {
+  "sourceConcept": "IMPORTANT",
+  "sourceTr": "Önemli",
+  "matchMethod": "case-insensitive",
+  "lexemeCount": 1,
+  "lexemeIds": [
+   "L-UEIM"
+  ],
+  "targetConcept": "TAKE",
+  "confidence": "MEDIUM",
+  "evidence": "1 lexeme tr eslesmesi (case-insensitive): lexeme tr=['önemli'] -> hepsi conceptId=TAKE"
+ },
+ {
+  "sourceConcept": "INANC",
+  "sourceTr": "inanç",
+  "matchMethod": "exact",
+  "lexemeCount": 1,
+  "lexemeIds": [
+   "L-KHUNYGHE"
+  ],
+  "targetConcept": "GROWTH",
+  "confidence": "MEDIUM",
+  "evidence": "1 lexeme tr eslesmesi (exact): lexeme tr=['inanç'] -> hepsi conceptId=GROWTH"
+ },
+ {
+  "sourceConcept": "INTENT",
+  "sourceTr": "niyet",
+  "matchMethod": "exact",
+  "lexemeCount": 1,
+  "lexemeIds": [
+   "L-AUTO-01038"
+  ],
+  "targetConcept": "INTENTION",
+  "confidence": "MEDIUM",
+  "evidence": "1 lexeme tr eslesmesi (exact): lexeme tr=['niyet'] -> hepsi conceptId=INTENTION"
+ },
+ {
+  "sourceConcept": "IREPIYTIYH",
+  "sourceTr": "buharlaşmak",
+  "matchMethod": "exact",
+  "lexemeCount": 1,
+  "lexemeIds": [
+   "L-KEBEKHEN"
+  ],
+  "targetConcept": "TO_EVAPORATE",
+  "confidence": "MEDIUM",
+  "evidence": "1 lexeme tr eslesmesi (exact): lexeme tr=['buharlaşmak'] -> hepsi conceptId=TO_EVAPORATE"
+ },
+ {
+  "sourceConcept": "IYI",
+  "sourceTr": "iyi",
+  "matchMethod": "exact",
+  "lexemeCount": 1,
+  "lexemeIds": [
+   "L-F1Y"
+  ],
+  "targetConcept": "GOOD",
+  "confidence": "MEDIUM",
+  "evidence": "1 lexeme tr eslesmesi (exact): lexeme tr=['iyi'] -> hepsi conceptId=GOOD"
+ },
+ {
+  "sourceConcept": "I_NEPEREH_CH_APPEAR_IN_LARGE_NUMBERS",
+  "sourceTr": "koytak",
+  "matchMethod": "exact",
+  "lexemeCount": 1,
+  "lexemeIds": [
+   "L-KEEUN"
+  ],
+  "targetConcept": "APPEAR_MANY",
+  "confidence": "MEDIUM",
+  "evidence": "1 lexeme tr eslesmesi (exact): lexeme tr=['koytak'] -> hepsi conceptId=APPEAR_MANY"
+ },
+ {
+  "sourceConcept": "I_NEPEREH_CH_BOILIN_THAN_L",
+  "sourceTr": "yolmak",
+  "matchMethod": "exact",
+  "lexemeCount": 1,
+  "lexemeIds": [
+   "L-VERIFIED-00894"
+  ],
+  "targetConcept": "PLUCK",
+  "confidence": "MEDIUM",
+  "evidence": "1 lexeme tr eslesmesi (exact): lexeme tr=['yolmak'] -> hepsi conceptId=PLUCK"
+ },
+ {
+  "sourceConcept": "JEANS",
+  "sourceTr": "blucin",
+  "matchMethod": "exact",
+  "lexemeCount": 1,
+  "lexemeIds": [
+   "L-DZHINS"
+  ],
+  "targetConcept": "BLUCIN",
+  "confidence": "MEDIUM",
+  "evidence": "1 lexeme tr eslesmesi (exact): lexeme tr=['blucin'] -> hepsi conceptId=BLUCIN"
+ },
+ {
+  "sourceConcept": "KAFASINI_KARISTIRMAK",
+  "sourceTr": "dallandırmak",
+  "matchMethod": "exact",
+  "lexemeCount": 1,
+  "lexemeIds": [
+   "L-ZEXEGHEZERYHYN"
+  ],
+  "targetConcept": "MIX",
+  "confidence": "MEDIUM",
+  "evidence": "1 lexeme tr eslesmesi (exact): lexeme tr=['dallandırmak'] -> hepsi conceptId=MIX"
+ },
+ {
+  "sourceConcept": "KALIN",
+  "sourceTr": "Yoğun",
+  "matchMethod": "case-insensitive",
+  "lexemeCount": 1,
+  "lexemeIds": [
+   "L-XUABZHE"
+  ],
+  "targetConcept": "INTENSE",
+  "confidence": "MEDIUM",
+  "evidence": "1 lexeme tr eslesmesi (case-insensitive): lexeme tr=['yoğun'] -> hepsi conceptId=INTENSE"
+ },
+ {
+  "sourceConcept": "KAN",
+  "sourceTr": "kan",
+  "matchMethod": "exact",
+  "lexemeCount": 1,
+  "lexemeIds": [
+   "L-LHY"
+  ],
+  "targetConcept": "BLOOD",
+  "confidence": "MEDIUM",
+  "evidence": "1 lexeme tr eslesmesi (exact): lexeme tr=['kan'] -> hepsi conceptId=BLOOD"
+ },
+ {
+  "sourceConcept": "KARINCA",
+  "sourceTr": "karınca",
+  "matchMethod": "exact",
+  "lexemeCount": 1,
+  "lexemeIds": [
+   "L-KEAMZEGU"
+  ],
+  "targetConcept": "ANT",
+  "confidence": "MEDIUM",
+  "evidence": "1 lexeme tr eslesmesi (exact): lexeme tr=['karınca'] -> hepsi conceptId=ANT"
+ },
+ {
+  "sourceConcept": "KAVUN",
+  "sourceTr": "kavun",
+  "matchMethod": "case-insensitive",
+  "lexemeCount": 1,
+  "lexemeIds": [
+   "L-VERIFIED-00158"
+  ],
+  "targetConcept": "MELON",
+  "confidence": "MEDIUM",
+  "evidence": "1 lexeme tr eslesmesi (case-insensitive): lexeme tr=['Kavun'] -> hepsi conceptId=MELON"
+ },
+ {
+  "sourceConcept": "KIND_OF_SHOES_WITHOUT_BACKS",
+  "sourceTr": "Boğaz",
+  "matchMethod": "exact",
+  "lexemeCount": 1,
+  "lexemeIds": [
+   "L-SHCH-YXUELY"
+  ],
+  "targetConcept": "THROAT",
+  "confidence": "MEDIUM",
+  "evidence": "1 lexeme tr eslesmesi (exact): lexeme tr=['Boğaz'] -> hepsi conceptId=THROAT"
+ },
+ {
+  "sourceConcept": "KUBAN_RIVER",
+  "sourceTr": "Kuban Nehri",
+  "matchMethod": "exact",
+  "lexemeCount": 1,
+  "lexemeIds": [
+   "L-PSYZHY"
+  ],
+  "targetConcept": "RIVER",
+  "confidence": "MEDIUM",
+  "evidence": "1 lexeme tr eslesmesi (exact): lexeme tr=['Kuban Nehri'] -> hepsi conceptId=RIVER"
+ },
+ {
+  "sourceConcept": "KURU",
+  "sourceTr": "kuru",
+  "matchMethod": "exact",
+  "lexemeCount": 1,
+  "lexemeIds": [
+   "L-GHUSHCHE"
+  ],
+  "targetConcept": "DRY",
+  "confidence": "MEDIUM",
+  "evidence": "1 lexeme tr eslesmesi (exact): lexeme tr=['kuru'] -> hepsi conceptId=DRY"
+ },
+ {
+  "sourceConcept": "LAKE_POND",
+  "sourceTr": "Gömlek",
+  "matchMethod": "case-insensitive",
+  "lexemeCount": 1,
+  "lexemeIds": [
+   "L-K-Y-UTELH"
+  ],
+  "targetConcept": "OUTER_GARMENT",
+  "confidence": "MEDIUM",
+  "evidence": "1 lexeme tr eslesmesi (case-insensitive): lexeme tr=['gömlek'] -> hepsi conceptId=OUTER_GARMENT"
+ },
+ {
+  "sourceConcept": "MAT_TERM",
+  "sourceTr": "Sayı",
+  "matchMethod": "case-insensitive",
+  "lexemeCount": 1,
+  "lexemeIds": [
+   "L-BZHYGHE"
+  ],
+  "targetConcept": "COUNT",
+  "confidence": "MEDIUM",
+  "evidence": "1 lexeme tr eslesmesi (case-insensitive): lexeme tr=['sayı'] -> hepsi conceptId=COUNT"
+ },
+ {
+  "sourceConcept": "MED_1_THERAPY",
+  "sourceTr": "terapi",
+  "matchMethod": "exact",
+  "lexemeCount": 1,
+  "lexemeIds": [
+   "L-TERAPIE"
+  ],
+  "targetConcept": "THERAPY",
+  "confidence": "MEDIUM",
+  "evidence": "1 lexeme tr eslesmesi (exact): lexeme tr=['terapi'] -> hepsi conceptId=THERAPY"
+ },
+ {
+  "sourceConcept": "MED_CONFERENCE_OF_SPECIALIST_DOCTORS",
+  "sourceTr": "konsulto",
+  "matchMethod": "exact",
+  "lexemeCount": 1,
+  "lexemeIds": [
+   "L-KONSILIUM"
+  ],
+  "targetConcept": "MEDICAL_CONSILIUM",
+  "confidence": "MEDIUM",
+  "evidence": "1 lexeme tr eslesmesi (exact): lexeme tr=['konsulto'] -> hepsi conceptId=MEDICAL_CONSILIUM"
+ },
+ {
+  "sourceConcept": "MEZARLIK",
+  "sourceTr": "Mezar",
+  "matchMethod": "case-insensitive",
+  "lexemeCount": 1,
+  "lexemeIds": [
+   "L-KHASHHE"
+  ],
+  "targetConcept": "GRAVE",
+  "confidence": "MEDIUM",
+  "evidence": "1 lexeme tr eslesmesi (case-insensitive): lexeme tr=['mezar'] -> hepsi conceptId=GRAVE"
+ },
+ {
+  "sourceConcept": "MILK_ANIMAL",
+  "sourceTr": "korkmak",
+  "matchMethod": "exact",
+  "lexemeCount": 1,
+  "lexemeIds": [
+   "L-SHYNEN"
+  ],
+  "targetConcept": "FEAR",
+  "confidence": "MEDIUM",
+  "evidence": "1 lexeme tr eslesmesi (exact): lexeme tr=['korkmak'] -> hepsi conceptId=FEAR"
+ },
+ {
+  "sourceConcept": "MIN_1_QUARTZ",
+  "sourceTr": "kuars",
+  "matchMethod": "exact",
+  "lexemeCount": 1,
+  "lexemeIds": [
+   "L-KVARTS"
+  ],
+  "targetConcept": "QUARTZ",
+  "confidence": "MEDIUM",
+  "evidence": "1 lexeme tr eslesmesi (exact): lexeme tr=['kuars'] -> hepsi conceptId=QUARTZ"
+ },
+ {
+  "sourceConcept": "MOUNTAIN_BASE_WATER",
+  "sourceTr": "i rennet",
+  "matchMethod": "exact",
+  "lexemeCount": 1,
+  "lexemeIds": [
+   "L-KBD-03354"
+  ],
+  "targetConcept": "RENNET",
+  "confidence": "MEDIUM",
+  "evidence": "1 lexeme tr eslesmesi (exact): lexeme tr=['i rennet'] -> hepsi conceptId=RENNET"
+ },
+ {
+  "sourceConcept": "NAKOSTNITSA",
+  "sourceTr": "bilgi",
+  "matchMethod": "exact",
+  "lexemeCount": 1,
+  "lexemeIds": [
+   "L-INFORMATSE"
+  ],
+  "targetConcept": "INFORMATION",
+  "confidence": "MEDIUM",
+  "evidence": "1 lexeme tr eslesmesi (exact): lexeme tr=['bilgi'] -> hepsi conceptId=INFORMATION"
+ },
+ {
+  "sourceConcept": "NEARSIGHTED",
+  "sourceTr": "miyop",
+  "matchMethod": "exact",
+  "lexemeCount": 1,
+  "lexemeIds": [
+   "L-CHYZHEU"
+  ],
+  "targetConcept": "FAR",
+  "confidence": "MEDIUM",
+  "evidence": "1 lexeme tr eslesmesi (exact): lexeme tr=['miyop'] -> hepsi conceptId=FAR"
+ },
+ {
+  "sourceConcept": "NEEDLES_ARRANGED_IN_A_ROW",
+  "sourceTr": "Satır",
+  "matchMethod": "case-insensitive",
+  "lexemeCount": 1,
+  "lexemeIds": [
+   "L-TXYGHEDYZE"
+  ],
+  "targetConcept": "SATIR",
+  "confidence": "MEDIUM",
+  "evidence": "1 lexeme tr eslesmesi (case-insensitive): lexeme tr=['satır'] -> hepsi conceptId=SATIR"
+ },
+ {
+  "sourceConcept": "NEPEREH_1_BE_DELAYED",
+  "sourceTr": "gecikmek",
+  "matchMethod": "exact",
+  "lexemeCount": 1,
+  "lexemeIds": [
+   "L-KEETYN"
+  ],
+  "targetConcept": "LACK",
+  "confidence": "MEDIUM",
+  "evidence": "1 lexeme tr eslesmesi (exact): lexeme tr=['gecikmek'] -> hepsi conceptId=LACK"
+ },
+ {
+  "sourceConcept": "NEPEREH_1_DIE_EARLIER_THAN_OTHERS",
+  "sourceTr": "ileride",
+  "matchMethod": "exact",
+  "lexemeCount": 1,
+  "lexemeIds": [
+   "L-TAPEK-E"
+  ],
+  "targetConcept": "HENCEFORTH",
+  "confidence": "MEDIUM",
+  "evidence": "1 lexeme tr eslesmesi (exact): lexeme tr=['ileride'] -> hepsi conceptId=HENCEFORTH"
+ },
+ {
+  "sourceConcept": "NEPEREH_1_DRY_PLACES",
+  "sourceTr": "Kuru",
+  "matchMethod": "case-insensitive",
+  "lexemeCount": 1,
+  "lexemeIds": [
+   "L-GHUSHCHE"
+  ],
+  "targetConcept": "DRY",
+  "confidence": "MEDIUM",
+  "evidence": "1 lexeme tr eslesmesi (case-insensitive): lexeme tr=['kuru'] -> hepsi conceptId=DRY"
+ },
+ {
+  "sourceConcept": "NEPEREH_CH_ADHERE_TO_THE_SMTH",
+  "sourceTr": "ankastıre",
+  "matchMethod": "exact",
+  "lexemeCount": 1,
+  "lexemeIds": [
+   "L-K-ERYK-EN"
+  ],
+  "targetConcept": "GROW_ONTO",
+  "confidence": "MEDIUM",
+  "evidence": "1 lexeme tr eslesmesi (exact): lexeme tr=['ankastıre'] -> hepsi conceptId=GROW_ONTO"
+ },
+ {
+  "sourceConcept": "NEPEREH_CH_BECOME_VISCOUS",
+  "sourceTr": "Kalın",
+  "matchMethod": "case-insensitive",
+  "lexemeCount": 1,
+  "lexemeIds": [
+   "L-UVYP-E-KBD"
+  ],
+  "targetConcept": "BULGE",
+  "confidence": "MEDIUM",
+  "evidence": "1 lexeme tr eslesmesi (case-insensitive): lexeme tr=['kalın'] -> hepsi conceptId=BULGE"
+ },
+ {
+  "sourceConcept": "NEPEREH_CH_BEWARE",
+  "sourceTr": "beware",
+  "matchMethod": "exact",
+  "lexemeCount": 1,
+  "lexemeIds": [
+   "L-ZYXUESAKEYZHYN"
+  ],
+  "targetConcept": "GUARD_SELF",
+  "confidence": "MEDIUM",
+  "evidence": "1 lexeme tr eslesmesi (exact): lexeme tr=['beware'] -> hepsi conceptId=GUARD_SELF"
+ },
+ {
+  "sourceConcept": "NEPEREH_CH_BLEND",
+  "sourceTr": "Top",
+  "matchMethod": "case-insensitive",
+  "lexemeCount": 1,
+  "lexemeIds": [
+   "L-AUTO-01114"
+  ],
+  "targetConcept": "HOCKEY_STICK",
+  "confidence": "MEDIUM",
+  "evidence": "1 lexeme tr eslesmesi (case-insensitive): lexeme tr=['top'] -> hepsi conceptId=HOCKEY_STICK"
+ },
+ {
+  "sourceConcept": "NEPEREH_CH_BLOW_THROUGH",
+  "sourceTr": "Üfürmek",
+  "matchMethod": "case-insensitive",
+  "lexemeCount": 1,
+  "lexemeIds": [
+   "L-VERIFIED-00277"
+  ],
+  "targetConcept": "BLOW",
+  "confidence": "MEDIUM",
+  "evidence": "1 lexeme tr eslesmesi (case-insensitive): lexeme tr=['üfürmek'] -> hepsi conceptId=BLOW"
+ },
+ {
+  "sourceConcept": "NEPEREH_CH_BURN",
+  "sourceTr": "sızlamak",
+  "matchMethod": "exact",
+  "lexemeCount": 1,
+  "lexemeIds": [
+   "L-BZHYBZHYN"
+  ],
+  "targetConcept": "STING_BURN",
+  "confidence": "MEDIUM",
+  "evidence": "1 lexeme tr eslesmesi (exact): lexeme tr=['sızlamak'] -> hepsi conceptId=STING_BURN"
+ },
+ {
+  "sourceConcept": "NEPEREH_CH_BYPASS",
+  "sourceTr": "sırkülâsyon",
+  "matchMethod": "exact",
+  "lexemeCount": 1,
+  "lexemeIds": [
+   "L-KEEK-UEK-YN"
+  ],
+  "targetConcept": "WALK_AROUND",
+  "confidence": "MEDIUM",
+  "evidence": "1 lexeme tr eslesmesi (exact): lexeme tr=['sırkülâsyon'] -> hepsi conceptId=WALK_AROUND"
+ },
+ {
+  "sourceConcept": "NEPEREH_CH_CLICK",
+  "sourceTr": "klıklemek",
+  "matchMethod": "exact",
+  "lexemeCount": 1,
+  "lexemeIds": [
+   "L-ET-YRKEYN"
+  ],
+  "targetConcept": "TAP_LIGHTLY",
+  "confidence": "MEDIUM",
+  "evidence": "1 lexeme tr eslesmesi (exact): lexeme tr=['klıklemek'] -> hepsi conceptId=TAP_LIGHTLY"
+ },
+ {
+  "sourceConcept": "NEPEREH_CH_CM_BZHEM_ZYGUER_KOUIU",
+  "sourceTr": "kapı",
+  "matchMethod": "exact",
+  "lexemeCount": 1,
+  "lexemeIds": [
+   "L-BZHE-2"
+  ],
+  "targetConcept": "DOOR",
+  "confidence": "MEDIUM",
+  "evidence": "1 lexeme tr eslesmesi (exact): lexeme tr=['kapı'] -> hepsi conceptId=DOOR"
+ },
+ {
+  "sourceConcept": "NEPEREH_CH_CM_BZHE_BYNHEM_TEPSCHIYKIASCH",
+  "sourceTr": "Vermek",
+  "matchMethod": "case-insensitive",
+  "lexemeCount": 1,
+  "lexemeIds": [
+   "L-RETY"
+  ],
+  "targetConcept": "GIVE",
+  "confidence": "MEDIUM",
+  "evidence": "1 lexeme tr eslesmesi (case-insensitive): lexeme tr=['vermek'] -> hepsi conceptId=GIVE"
+ },
+ {
+  "sourceConcept": "NEPEREH_CH_DELAYED",
+  "sourceTr": "be confused",
+  "matchMethod": "exact",
+  "lexemeCount": 1,
+  "lexemeIds": [
+   "L-ZERYLHEDEN"
+  ],
+  "targetConcept": "GET_CONFUSED",
+  "confidence": "MEDIUM",
+  "evidence": "1 lexeme tr eslesmesi (exact): lexeme tr=['be confused'] -> hepsi conceptId=GET_CONFUSED"
+ },
+ {
+  "sourceConcept": "NEPEREH_CH_EXPERIENCE_A_BURNING_SENSATION",
+  "sourceTr": "tingle",
+  "matchMethod": "exact",
+  "lexemeCount": 1,
+  "lexemeIds": [
+   "L-IBZHEN"
+  ],
+  "targetConcept": "STING_OR_TINGLE",
+  "confidence": "MEDIUM",
+  "evidence": "1 lexeme tr eslesmesi (exact): lexeme tr=['tingle'] -> hepsi conceptId=STING_OR_TINGLE"
+ },
+ {
+  "sourceConcept": "NEPEREH_CH_FAWN",
+  "sourceTr": "Emeklemek",
+  "matchMethod": "case-insensitive",
+  "lexemeCount": 1,
+  "lexemeIds": [
+   "L-TSOXUON-ADY"
+  ],
+  "targetConcept": "CRAWL",
+  "confidence": "MEDIUM",
+  "evidence": "1 lexeme tr eslesmesi (case-insensitive): lexeme tr=['emeklemek'] -> hepsi conceptId=CRAWL"
+ },
+ {
+  "sourceConcept": "NEPEREH_CH_FISHERY_PRODUCTS",
+  "sourceTr": "sımak",
+  "matchMethod": "exact",
+  "lexemeCount": 1,
+  "lexemeIds": [
+   "L-PYK-YK-YN"
+  ],
+  "targetConcept": "GROW_EXCESSIVELY_LONG",
+  "confidence": "MEDIUM",
+  "evidence": "1 lexeme tr eslesmesi (exact): lexeme tr=['sımak'] -> hepsi conceptId=GROW_EXCESSIVELY_LONG"
+ },
+ {
+  "sourceConcept": "NEPEREH_CH_FLARE_UP",
+  "sourceTr": "Top",
+  "matchMethod": "case-insensitive",
+  "lexemeCount": 1,
+  "lexemeIds": [
+   "L-AUTO-01114"
+  ],
+  "targetConcept": "HOCKEY_STICK",
+  "confidence": "MEDIUM",
+  "evidence": "1 lexeme tr eslesmesi (case-insensitive): lexeme tr=['top'] -> hepsi conceptId=HOCKEY_STICK"
+ },
+ {
+  "sourceConcept": "NEPEREH_CH_GROW",
+  "sourceTr": "kanatlanmak",
+  "matchMethod": "exact",
+  "lexemeCount": 1,
+  "lexemeIds": [
+   "L-KEYGUEK-EN"
+  ],
+  "targetConcept": "SPROUT_FROM_SIDE",
+  "confidence": "MEDIUM",
+  "evidence": "1 lexeme tr eslesmesi (exact): lexeme tr=['kanatlanmak'] -> hepsi conceptId=SPROUT_FROM_SIDE"
+ },
+ {
+  "sourceConcept": "NEPEREH_CH_HANG",
+  "sourceTr": "eklemek",
+  "matchMethod": "case-insensitive",
+  "lexemeCount": 1,
+  "lexemeIds": [
+   "L-VERIFIED-00829"
+  ],
+  "targetConcept": "ADD",
+  "confidence": "MEDIUM",
+  "evidence": "1 lexeme tr eslesmesi (case-insensitive): lexeme tr=['Eklemek'] -> hepsi conceptId=ADD"
+ },
+ {
+  "sourceConcept": "NEPEREH_CH_HOWL_OVER_SOMEONE_SMTH",
+  "sourceTr": "Kurt",
+  "matchMethod": "exact",
+  "lexemeCount": 1,
+  "lexemeIds": [
+   "L-TEKUEGHEN"
+  ],
+  "targetConcept": "HOWL_AT",
+  "confidence": "MEDIUM",
+  "evidence": "1 lexeme tr eslesmesi (exact): lexeme tr=['Kurt'] -> hepsi conceptId=HOWL_AT"
+ },
+ {
+  "sourceConcept": "NEPEREH_CH_INSTANT",
+  "sourceTr": "birden",
+  "matchMethod": "exact",
+  "lexemeCount": 1,
+  "lexemeIds": [
+   "L-KBD-04789"
+  ],
+  "targetConcept": "FAST",
+  "confidence": "MEDIUM",
+  "evidence": "1 lexeme tr eslesmesi (exact): lexeme tr=['birden'] -> hepsi conceptId=FAST"
+ },
+ {
+  "sourceConcept": "NEPEREH_CH_INSTANTLY_EXTINGUISHED_OVER_SOMEONE_SMTH",
+  "sourceTr": "birden",
+  "matchMethod": "exact",
+  "lexemeCount": 1,
+  "lexemeIds": [
+   "L-KBD-04789"
+  ],
+  "targetConcept": "FAST",
+  "confidence": "MEDIUM",
+  "evidence": "1 lexeme tr eslesmesi (exact): lexeme tr=['birden'] -> hepsi conceptId=FAST"
+ },
+ {
+  "sourceConcept": "NEPEREH_CH_INTERTWINE",
+  "sourceTr": "Saç",
+  "matchMethod": "case-insensitive",
+  "lexemeCount": 1,
+  "lexemeIds": [
+   "L-SHHYETS"
+  ],
+  "targetConcept": "HAIR",
+  "confidence": "MEDIUM",
+  "evidence": "1 lexeme tr eslesmesi (case-insensitive): lexeme tr=['saç'] -> hepsi conceptId=HAIR"
+ },
+ {
+  "sourceConcept": "NEPEREH_CH_ITCHING",
+  "sourceTr": "hart",
+  "matchMethod": "exact",
+  "lexemeCount": 1,
+  "lexemeIds": [
+   "L-ZET-EKHUN"
+  ],
+  "targetConcept": "SCRATCH_ONESELF",
+  "confidence": "MEDIUM",
+  "evidence": "1 lexeme tr eslesmesi (exact): lexeme tr=['hart'] -> hepsi conceptId=SCRATCH_ONESELF"
+ },
+ {
+  "sourceConcept": "NEPEREH_CH_LEARN_TOGETHER",
+  "sourceTr": "çağrışmak",
+  "matchMethod": "exact",
+  "lexemeCount": 1,
+  "lexemeIds": [
+   "L-ZEDEDZHEN"
+  ],
+  "targetConcept": "STUDY_TOGETHER",
+  "confidence": "MEDIUM",
+  "evidence": "1 lexeme tr eslesmesi (exact): lexeme tr=['çağrışmak'] -> hepsi conceptId=STUDY_TOGETHER"
+ },
+ {
+  "sourceConcept": "NEPEREH_CH_MAKE_UP",
+  "sourceTr": "hesaplaşmak",
+  "matchMethod": "exact",
+  "lexemeCount": 1,
+  "lexemeIds": [
+   "L-ZEGURY-UEZHYN"
+  ],
+  "targetConcept": "RECONCILE",
+  "confidence": "MEDIUM",
+  "evidence": "1 lexeme tr eslesmesi (exact): lexeme tr=['hesaplaşmak'] -> hepsi conceptId=RECONCILE"
+ },
+ {
+  "sourceConcept": "NEPEREH_CH_RELENT",
+  "sourceTr": "yumuşamak",
+  "matchMethod": "exact",
+  "lexemeCount": 1,
+  "lexemeIds": [
+   "L-KEESHCHEBEN"
+  ],
+  "targetConcept": "SOFTEN",
+  "confidence": "MEDIUM",
+  "evidence": "1 lexeme tr eslesmesi (exact): lexeme tr=['yumuşamak'] -> hepsi conceptId=SOFTEN"
+ },
+ {
+  "sourceConcept": "NEPEREH_CH_REL_CONJURE_SOMEONE_SMTH",
+  "sourceTr": "saymak",
+  "matchMethod": "exact",
+  "lexemeCount": 1,
+  "lexemeIds": [
+   "L-TEBZHEN"
+  ],
+  "targetConcept": "CONJURE_OR_REPROACH",
+  "confidence": "MEDIUM",
+  "evidence": "1 lexeme tr eslesmesi (exact): lexeme tr=['saymak'] -> hepsi conceptId=CONJURE_OR_REPROACH"
+ },
+ {
+  "sourceConcept": "NEPEREH_CH_SWISH",
+  "sourceTr": "kıkırdak",
+  "matchMethod": "exact",
+  "lexemeCount": 1,
+  "lexemeIds": [
+   "L-KHYPTS"
+  ],
+  "targetConcept": "CARTILAGE",
+  "confidence": "MEDIUM",
+  "evidence": "1 lexeme tr eslesmesi (exact): lexeme tr=['kıkırdak'] -> hepsi conceptId=CARTILAGE"
+ },
+ {
+  "sourceConcept": "NEPEREH_CH_THEN_TO_ROLL_INWARDLYL",
+  "sourceTr": "buharlaşmak",
+  "matchMethod": "exact",
+  "lexemeCount": 1,
+  "lexemeIds": [
+   "L-KEBEKHEN"
+  ],
+  "targetConcept": "TO_EVAPORATE",
+  "confidence": "MEDIUM",
+  "evidence": "1 lexeme tr eslesmesi (exact): lexeme tr=['buharlaşmak'] -> hepsi conceptId=TO_EVAPORATE"
+ },
+ {
+  "sourceConcept": "NEPEREH_CH_TO_GROW",
+  "sourceTr": "uzamak",
+  "matchMethod": "exact",
+  "lexemeCount": 1,
+  "lexemeIds": [
+   "L-UZYXUEY"
+  ],
+  "targetConcept": "NEEDED",
+  "confidence": "MEDIUM",
+  "evidence": "1 lexeme tr eslesmesi (exact): lexeme tr=['uzamak'] -> hepsi conceptId=NEEDED"
+ },
+ {
+  "sourceConcept": "NEPEREH_CH_TREMBLE",
+  "sourceTr": "zangırdatmak",
+  "matchMethod": "exact",
+  "lexemeCount": 1,
+  "lexemeIds": [
+   "L-ZESHCH-EK-EZYZEN"
+  ],
+  "targetConcept": "TREMBLE",
+  "confidence": "MEDIUM",
+  "evidence": "1 lexeme tr eslesmesi (exact): lexeme tr=['zangırdatmak'] -> hepsi conceptId=TREMBLE"
+ },
+ {
+  "sourceConcept": "NEPEREH_CH_WHEREIN_DIE_L",
+  "sourceTr": "buharlaşmak",
+  "matchMethod": "exact",
+  "lexemeCount": 1,
+  "lexemeIds": [
+   "L-KEBEKHEN"
+  ],
+  "targetConcept": "TO_EVAPORATE",
+  "confidence": "MEDIUM",
+  "evidence": "1 lexeme tr eslesmesi (exact): lexeme tr=['buharlaşmak'] -> hepsi conceptId=TO_EVAPORATE"
+ },
+ {
+  "sourceConcept": "NEPEREH_CH_WRITE_VERNACULAR",
+  "sourceTr": "Saz",
+  "matchMethod": "case-insensitive",
+  "lexemeCount": 1,
+  "lexemeIds": [
+   "L-BITKI-00105"
+  ],
+  "targetConcept": "CATTAIL",
+  "confidence": "MEDIUM",
+  "evidence": "1 lexeme tr eslesmesi (case-insensitive): lexeme tr=['saz'] -> hepsi conceptId=CATTAIL"
+ },
+ {
+  "sourceConcept": "NEPEREH_CH_ZAGUDET",
+  "sourceTr": "Erkek arı",
+  "matchMethod": "case-insensitive",
+  "lexemeCount": 1,
+  "lexemeIds": [
+   "L-KBD-00380"
+  ],
+  "targetConcept": "DRONE_BEE",
+  "confidence": "MEDIUM",
+  "evidence": "1 lexeme tr eslesmesi (case-insensitive): lexeme tr=['erkek arı'] -> hepsi conceptId=DRONE_BEE"
+ },
+ {
+  "sourceConcept": "NEPEREH_GROW",
+  "sourceTr": "uzamak",
+  "matchMethod": "exact",
+  "lexemeCount": 1,
+  "lexemeIds": [
+   "L-UZYXUEY"
+  ],
+  "targetConcept": "NEEDED",
+  "confidence": "MEDIUM",
+  "evidence": "1 lexeme tr eslesmesi (exact): lexeme tr=['uzamak'] -> hepsi conceptId=NEEDED"
+ },
+ {
+  "sourceConcept": "NEPEREH_SAG",
+  "sourceTr": "eğmek",
+  "matchMethod": "case-insensitive",
+  "lexemeCount": 1,
+  "lexemeIds": [
+   "L-KBD-01134"
+  ],
+  "targetConcept": "BREED_KABARDIAN_HORSE",
+  "confidence": "MEDIUM",
+  "evidence": "1 lexeme tr eslesmesi (case-insensitive): lexeme tr=['Eğmek'] -> hepsi conceptId=BREED_KABARDIAN_HORSE"
+ },
+ {
+  "sourceConcept": "NEPEREH_SCREAM",
+  "sourceTr": "Bağırak çıkmak",
+  "matchMethod": "exact",
+  "lexemeCount": 1,
+  "lexemeIds": [
+   "L-XEK-IIK-YN"
+  ],
+  "targetConcept": "SCREAM",
+  "confidence": "MEDIUM",
+  "evidence": "1 lexeme tr eslesmesi (exact): lexeme tr=['Bağırak çıkmak'] -> hepsi conceptId=SCREAM"
+ },
+ {
+  "sourceConcept": "NEPEREH_SIGH",
+  "sourceTr": "dem",
+  "matchMethod": "exact",
+  "lexemeCount": 1,
+  "lexemeIds": [
+   "L-XESHCHETYK-YN"
+  ],
+  "targetConcept": "SIGH",
+  "confidence": "MEDIUM",
+  "evidence": "1 lexeme tr eslesmesi (exact): lexeme tr=['dem'] -> hepsi conceptId=SIGH"
+ },
+ {
+  "sourceConcept": "NINE_HUNDRED",
+  "sourceTr": "Dokuz Yüz",
+  "matchMethod": "case-insensitive",
+  "lexemeCount": 1,
+  "lexemeIds": [
+   "L-NUM-900"
+  ],
+  "targetConcept": "NUM_900",
+  "confidence": "MEDIUM",
+  "evidence": "1 lexeme tr eslesmesi (case-insensitive): lexeme tr=['Dokuz yüz'] -> hepsi conceptId=NUM_900"
+ },
+ {
+  "sourceConcept": "NOSE_HAIR",
+  "sourceTr": "Burun deliği",
+  "matchMethod": "case-insensitive",
+  "lexemeCount": 1,
+  "lexemeIds": [
+   "L-PESHCHXQYN"
+  ],
+  "targetConcept": "NOSE",
+  "confidence": "MEDIUM",
+  "evidence": "1 lexeme tr eslesmesi (case-insensitive): lexeme tr=['burun deliği'] -> hepsi conceptId=NOSE"
+ },
+ {
+  "sourceConcept": "NOSE_PART",
+  "sourceTr": "iş",
+  "matchMethod": "exact",
+  "lexemeCount": 1,
+  "lexemeIds": [
+   "L-WIKT-KBD-28123"
+  ],
+  "targetConcept": "PHENOMENON",
+  "confidence": "MEDIUM",
+  "evidence": "1 lexeme tr eslesmesi (exact): lexeme tr=['iş'] -> hepsi conceptId=PHENOMENON"
+ },
+ {
+  "sourceConcept": "NOVEL",
+  "sourceTr": "roman",
+  "matchMethod": "exact",
+  "lexemeCount": 1,
+  "lexemeIds": [
+   "L-ROMAN"
+  ],
+  "targetConcept": "ASK",
+  "confidence": "MEDIUM",
+  "evidence": "1 lexeme tr eslesmesi (exact): lexeme tr=['roman'] -> hepsi conceptId=ASK"
+ },
+ {
+  "sourceConcept": "OATMEAL",
+  "sourceTr": "yulaf ezmesi",
+  "matchMethod": "exact",
+  "lexemeCount": 1,
+  "lexemeIds": [
+   "L-AUTO-00535"
+  ],
+  "targetConcept": "OATS",
+  "confidence": "MEDIUM",
+  "evidence": "1 lexeme tr eslesmesi (exact): lexeme tr=['yulaf ezmesi'] -> hepsi conceptId=OATS"
+ },
+ {
+  "sourceConcept": "OBSOLETE_CHARM",
+  "sourceTr": "çekicilik",
+  "matchMethod": "exact",
+  "lexemeCount": 1,
+  "lexemeIds": [
+   "L-WIKT-KBD-28057"
+  ],
+  "targetConcept": "ATTRACTIVENESS",
+  "confidence": "MEDIUM",
+  "evidence": "1 lexeme tr eslesmesi (exact): lexeme tr=['çekicilik'] -> hepsi conceptId=ATTRACTIVENESS"
+ },
+ {
+  "sourceConcept": "ODD",
+  "sourceTr": "Sayı",
+  "matchMethod": "case-insensitive",
+  "lexemeCount": 1,
+  "lexemeIds": [
+   "L-BZHYGHE"
+  ],
+  "targetConcept": "COUNT",
+  "confidence": "MEDIUM",
+  "evidence": "1 lexeme tr eslesmesi (case-insensitive): lexeme tr=['sayı'] -> hepsi conceptId=COUNT"
+ },
+ {
+  "sourceConcept": "OKUL",
+  "sourceTr": "kitap",
+  "matchMethod": "exact",
+  "lexemeCount": 1,
+  "lexemeIds": [
+   "L-TX"
+  ],
+  "targetConcept": "BOOK",
+  "confidence": "MEDIUM",
+  "evidence": "1 lexeme tr eslesmesi (exact): lexeme tr=['kitap'] -> hepsi conceptId=BOOK"
+ },
+ {
+  "sourceConcept": "ON",
+  "sourceTr": "on (10)",
+  "matchMethod": "exact",
+  "lexemeCount": 1,
+  "lexemeIds": [
+   "L-PSH1Y"
+  ],
+  "targetConcept": "TEN",
+  "confidence": "MEDIUM",
+  "evidence": "1 lexeme tr eslesmesi (exact): lexeme tr=['on (10)'] -> hepsi conceptId=TEN"
+ },
+ {
+  "sourceConcept": "ORAL",
+  "sourceTr": "yemin",
+  "matchMethod": "exact",
+  "lexemeCount": 1,
+  "lexemeIds": [
+   "L-WIKT-KBD-28262"
+  ],
+  "targetConcept": "OATH",
+  "confidence": "MEDIUM",
+  "evidence": "1 lexeme tr eslesmesi (exact): lexeme tr=['yemin'] -> hepsi conceptId=OATH"
+ },
+ {
+  "sourceConcept": "PATRONAGE",
+  "sourceTr": "himaye",
+  "matchMethod": "exact",
+  "lexemeCount": 1,
+  "lexemeIds": [
+   "L-KYSHCHKHESHYZHYN"
+  ],
+  "targetConcept": "AUSPICES",
+  "confidence": "MEDIUM",
+  "evidence": "1 lexeme tr eslesmesi (exact): lexeme tr=['himaye'] -> hepsi conceptId=AUSPICES"
+ },
+ {
+  "sourceConcept": "PEREH_CH_BE_IN_HIGH_DEMAND",
+  "sourceTr": "Büyük",
+  "matchMethod": "case-insensitive",
+  "lexemeCount": 1,
+  "lexemeIds": [
+   "L-SHXUE"
+  ],
+  "targetConcept": "BIG",
+  "confidence": "MEDIUM",
+  "evidence": "1 lexeme tr eslesmesi (case-insensitive): lexeme tr=['büyük'] -> hepsi conceptId=BIG"
+ },
+ {
+  "sourceConcept": "PEREH_CH_BE_LATE_WITH_SOMETHING",
+  "sourceTr": "gecikmek",
+  "matchMethod": "exact",
+  "lexemeCount": 1,
+  "lexemeIds": [
+   "L-KEETYN"
+  ],
+  "targetConcept": "LACK",
+  "confidence": "MEDIUM",
+  "evidence": "1 lexeme tr eslesmesi (exact): lexeme tr=['gecikmek'] -> hepsi conceptId=LACK"
+ },
+ {
+  "sourceConcept": "PEREH_CH_MASSAGE",
+  "sourceTr": "massage",
+  "matchMethod": "exact",
+  "lexemeCount": 1,
+  "lexemeIds": [
+   "L-SHYT-EN"
+  ],
+  "targetConcept": "MASSAGE",
+  "confidence": "MEDIUM",
+  "evidence": "1 lexeme tr eslesmesi (exact): lexeme tr=['massage'] -> hepsi conceptId=MASSAGE"
+ },
+ {
+  "sourceConcept": "POINTED_NOSED",
+  "sourceTr": "Sivri Burunlu",
+  "matchMethod": "case-insensitive",
+  "lexemeCount": 1,
+  "lexemeIds": [
+   "L-PETS-URE"
+  ],
+  "targetConcept": "NOSE",
+  "confidence": "MEDIUM",
+  "evidence": "1 lexeme tr eslesmesi (case-insensitive): lexeme tr=['sivri burunlu'] -> hepsi conceptId=NOSE"
+ },
+ {
+  "sourceConcept": "REL_WAKE_WITH_THE_READING_OF_THE_KORAN",
+  "sourceTr": "Mezar",
+  "matchMethod": "case-insensitive",
+  "lexemeCount": 1,
+  "lexemeIds": [
+   "L-KHASHHE"
+  ],
+  "targetConcept": "GRAVE",
+  "confidence": "MEDIUM",
+  "evidence": "1 lexeme tr eslesmesi (case-insensitive): lexeme tr=['mezar'] -> hepsi conceptId=GRAVE"
+ },
+ {
+  "sourceConcept": "ROOT_FOUNDATION",
+  "sourceTr": "Kök",
+  "matchMethod": "case-insensitive",
+  "lexemeCount": 1,
+  "lexemeIds": [
+   "L-LHABZHE"
+  ],
+  "targetConcept": "ROOT",
+  "confidence": "MEDIUM",
+  "evidence": "1 lexeme tr eslesmesi (case-insensitive): lexeme tr=['kök'] -> hepsi conceptId=ROOT"
+ },
+ {
+  "sourceConcept": "SCISSORS",
+  "sourceTr": "makas",
+  "matchMethod": "case-insensitive",
+  "lexemeCount": 1,
+  "lexemeIds": [
+   "L-LENYSTE"
+  ],
+  "targetConcept": "CRAFT",
+  "confidence": "MEDIUM",
+  "evidence": "1 lexeme tr eslesmesi (case-insensitive): lexeme tr=['Makas'] -> hepsi conceptId=CRAFT"
+ },
+ {
+  "sourceConcept": "SERUM",
+  "sourceTr": "Ekşitilmiş ayran",
+  "matchMethod": "exact",
+  "lexemeCount": 1,
+  "lexemeIds": [
+   "L-KUENDEPSO"
+  ],
+  "targetConcept": "WHEY",
+  "confidence": "MEDIUM",
+  "evidence": "1 lexeme tr eslesmesi (exact): lexeme tr=['Ekşitilmiş ayran'] -> hepsi conceptId=WHEY"
+ },
+ {
+  "sourceConcept": "SEVEN_HUNDRED",
+  "sourceTr": "Yedi Yüz",
+  "matchMethod": "case-insensitive",
+  "lexemeCount": 1,
+  "lexemeIds": [
+   "L-NUM-700"
+  ],
+  "targetConcept": "NUM_700",
+  "confidence": "MEDIUM",
+  "evidence": "1 lexeme tr eslesmesi (case-insensitive): lexeme tr=['yedi yüz'] -> hepsi conceptId=NUM_700"
+ },
+ {
+  "sourceConcept": "SIKI",
+  "sourceTr": "Dar",
+  "matchMethod": "case-insensitive",
+  "lexemeCount": 1,
+  "lexemeIds": [
+   "L-BGHUZE"
+  ],
+  "targetConcept": "SURFACE",
+  "confidence": "MEDIUM",
+  "evidence": "1 lexeme tr eslesmesi (case-insensitive): lexeme tr=['dar'] -> hepsi conceptId=SURFACE"
+ },
+ {
+  "sourceConcept": "SIRA",
+  "sourceTr": "Satır",
+  "matchMethod": "case-insensitive",
+  "lexemeCount": 1,
+  "lexemeIds": [
+   "L-TXYGHEDYZE"
+  ],
+  "targetConcept": "SATIR",
+  "confidence": "MEDIUM",
+  "evidence": "1 lexeme tr eslesmesi (case-insensitive): lexeme tr=['satır'] -> hepsi conceptId=SATIR"
+ },
+ {
+  "sourceConcept": "SNIFF_CONTINUOUS",
+  "sourceTr": "abes",
+  "matchMethod": "case-insensitive",
+  "lexemeCount": 1,
+  "lexemeIds": [
+   "L-HEULEY"
+  ],
+  "targetConcept": "IDLENESS",
+  "confidence": "MEDIUM",
+  "evidence": "1 lexeme tr eslesmesi (case-insensitive): lexeme tr=['ABES'] -> hepsi conceptId=IDLENESS"
+ },
+ {
+  "sourceConcept": "SNUB_NOSED",
+  "sourceTr": "Kalkık Burunlu",
+  "matchMethod": "case-insensitive",
+  "lexemeCount": 1,
+  "lexemeIds": [
+   "L-PETINE"
+  ],
+  "targetConcept": "TURNED_UP_NOSE",
+  "confidence": "MEDIUM",
+  "evidence": "1 lexeme tr eslesmesi (case-insensitive): lexeme tr=['kalkık burunlu'] -> hepsi conceptId=TURNED_UP_NOSE"
+ },
+ {
+  "sourceConcept": "SOMURMEK",
+  "sourceTr": "sömürmek",
+  "matchMethod": "exact",
+  "lexemeCount": 1,
+  "lexemeIds": [
+   "L-KEEGHESEBEPYN"
+  ],
+  "targetConcept": "USE",
+  "confidence": "MEDIUM",
+  "evidence": "1 lexeme tr eslesmesi (exact): lexeme tr=['sömürmek'] -> hepsi conceptId=USE"
+ },
+ {
+  "sourceConcept": "SONG",
+  "sourceTr": "şarkı, ezgi",
+  "matchMethod": "exact",
+  "lexemeCount": 1,
+  "lexemeIds": [
+   "L-UERED"
+  ],
+  "targetConcept": "SINGER",
+  "confidence": "MEDIUM",
+  "evidence": "1 lexeme tr eslesmesi (exact): lexeme tr=['şarkı, ezgi'] -> hepsi conceptId=SINGER"
+ },
+ {
+  "sourceConcept": "SO_WITHERED_LEGS",
+  "sourceTr": "peki",
+  "matchMethod": "exact",
+  "lexemeCount": 1,
+  "lexemeIds": [
+   "L-DEGHUESHCH"
+  ],
+  "targetConcept": "GOOD",
+  "confidence": "MEDIUM",
+  "evidence": "1 lexeme tr eslesmesi (exact): lexeme tr=['peki'] -> hepsi conceptId=GOOD"
+ },
+ {
+  "sourceConcept": "SPITTLE",
+  "sourceTr": "tükürmek",
+  "matchMethod": "exact",
+  "lexemeCount": 1,
+  "lexemeIds": [
+   "L-UBZHYTXEN"
+  ],
+  "targetConcept": "SPIT",
+  "confidence": "MEDIUM",
+  "evidence": "1 lexeme tr eslesmesi (exact): lexeme tr=['tükürmek'] -> hepsi conceptId=SPIT"
+ },
+ {
+  "sourceConcept": "STOOD_FORWARD",
+  "sourceTr": "devam etti",
+  "matchMethod": "exact",
+  "lexemeCount": 1,
+  "lexemeIds": [
+   "L-PETASHCH"
+  ],
+  "targetConcept": "BARELY",
+  "confidence": "MEDIUM",
+  "evidence": "1 lexeme tr eslesmesi (exact): lexeme tr=['devam etti'] -> hepsi conceptId=BARELY"
+ },
+ {
+  "sourceConcept": "TER",
+  "sourceTr": "avlu",
+  "matchMethod": "case-insensitive",
+  "lexemeCount": 1,
+  "lexemeIds": [
+   "L-KBD-00109"
+  ],
+  "targetConcept": "YARD",
+  "confidence": "MEDIUM",
+  "evidence": "1 lexeme tr eslesmesi (case-insensitive): lexeme tr=['Avlu'] -> hepsi conceptId=YARD"
+ },
+ {
+  "sourceConcept": "THREE_WHIP",
+  "sourceTr": "Biber",
+  "matchMethod": "case-insensitive",
+  "lexemeCount": 1,
+  "lexemeIds": [
+   "L-SHYBZHIY"
+  ],
+  "targetConcept": "PEPPER",
+  "confidence": "MEDIUM",
+  "evidence": "1 lexeme tr eslesmesi (case-insensitive): lexeme tr=['biber'] -> hepsi conceptId=PEPPER"
+ },
+ {
+  "sourceConcept": "TO_ENGAGE_IN_ROBBERY",
+  "sourceTr": "peki",
+  "matchMethod": "exact",
+  "lexemeCount": 1,
+  "lexemeIds": [
+   "L-DEGHUESHCH"
+  ],
+  "targetConcept": "GOOD",
+  "confidence": "MEDIUM",
+  "evidence": "1 lexeme tr eslesmesi (exact): lexeme tr=['peki'] -> hepsi conceptId=GOOD"
+ },
+ {
+  "sourceConcept": "TO_WET",
+  "sourceTr": "Top",
+  "matchMethod": "case-insensitive",
+  "lexemeCount": 1,
+  "lexemeIds": [
+   "L-AUTO-01114"
+  ],
+  "targetConcept": "HOCKEY_STICK",
+  "confidence": "MEDIUM",
+  "evidence": "1 lexeme tr eslesmesi (case-insensitive): lexeme tr=['top'] -> hepsi conceptId=HOCKEY_STICK"
+ },
+ {
+  "sourceConcept": "TUGLA",
+  "sourceTr": "tuğla",
+  "matchMethod": "exact",
+  "lexemeCount": 1,
+  "lexemeIds": [
+   "L-GHURYZHEK1ANE"
+  ],
+  "targetConcept": "BRICK",
+  "confidence": "MEDIUM",
+  "evidence": "1 lexeme tr eslesmesi (exact): lexeme tr=['tuğla'] -> hepsi conceptId=BRICK"
+ },
+ {
+  "sourceConcept": "TUKURMEK",
+  "sourceTr": "tükürmek",
+  "matchMethod": "exact",
+  "lexemeCount": 1,
+  "lexemeIds": [
+   "L-UBZHYTXEN"
+  ],
+  "targetConcept": "SPIT",
+  "confidence": "MEDIUM",
+  "evidence": "1 lexeme tr eslesmesi (exact): lexeme tr=['tükürmek'] -> hepsi conceptId=SPIT"
+ },
+ {
+  "sourceConcept": "TWISTED_MUSTACHE_STICKING_OUT_TO_THE_SIDE",
+  "sourceTr": "bıyık",
+  "matchMethod": "exact",
+  "lexemeCount": 1,
+  "lexemeIds": [
+   "L-PASHCH-E"
+  ],
+  "targetConcept": "MUSTACHE",
+  "confidence": "MEDIUM",
+  "evidence": "1 lexeme tr eslesmesi (exact): lexeme tr=['bıyık'] -> hepsi conceptId=MUSTACHE"
+ },
+ {
+  "sourceConcept": "TYPE_ADJECTIVE_DEFINITIONS_1_CONTINENTAL",
+  "sourceTr": "continental",
+  "matchMethod": "exact",
+  "lexemeCount": 1,
+  "lexemeIds": [
+   "L-KONTINENTALNE"
+  ],
+  "targetConcept": "CONTINENTAL",
+  "confidence": "MEDIUM",
+  "evidence": "1 lexeme tr eslesmesi (exact): lexeme tr=['continental'] -> hepsi conceptId=CONTINENTAL"
+ },
+ {
+  "sourceConcept": "TYPE_ADJECTIVE_DEFINITIONS_1_CONVENTIONAL",
+  "sourceTr": "conventional",
+  "matchMethod": "exact",
+  "lexemeCount": 1,
+  "lexemeIds": [
+   "L-ZERAUXYL-A"
+  ],
+  "targetConcept": "CONVENTIONAL",
+  "confidence": "MEDIUM",
+  "evidence": "1 lexeme tr eslesmesi (exact): lexeme tr=['conventional'] -> hepsi conceptId=CONVENTIONAL"
+ },
+ {
+  "sourceConcept": "TYPE_ADJECTIVE_DEFINITIONS_1_FLUENT",
+  "sourceTr": "fluent",
+  "matchMethod": "exact",
+  "lexemeCount": 1,
+  "lexemeIds": [
+   "L-IRIZHEU"
+  ],
+  "targetConcept": "FLUENT",
+  "confidence": "MEDIUM",
+  "evidence": "1 lexeme tr eslesmesi (exact): lexeme tr=['fluent'] -> hepsi conceptId=FLUENT"
+ },
+ {
+  "sourceConcept": "TYPE_ADJECTIVE_DEFINITIONS_1_FULL",
+  "sourceTr": "dolu",
+  "matchMethod": "exact",
+  "lexemeCount": 1,
+  "lexemeIds": [
+   "L-IZ-2"
+  ],
+  "targetConcept": "FULL",
+  "confidence": "MEDIUM",
+  "evidence": "1 lexeme tr eslesmesi (exact): lexeme tr=['dolu'] -> hepsi conceptId=FULL"
+ },
+ {
+  "sourceConcept": "TYPE_ADJECTIVE_DEFINITIONS_1_HABITUAL",
+  "sourceTr": "habitual",
+  "matchMethod": "exact",
+  "lexemeCount": 1,
+  "lexemeIds": [
+   "L-ZESEZHA"
+  ],
+  "targetConcept": "HABITUAL",
+  "confidence": "MEDIUM",
+  "evidence": "1 lexeme tr eslesmesi (exact): lexeme tr=['habitual'] -> hepsi conceptId=HABITUAL"
+ },
+ {
+  "sourceConcept": "TYPE_ADJECTIVE_DEFINITIONS_1_STICKY",
+  "sourceTr": "sticky",
+  "matchMethod": "exact",
+  "lexemeCount": 1,
+  "lexemeIds": [
+   "L-KEYPK-ERYPSHCH-EU"
+  ],
+  "targetConcept": "STICKY",
+  "confidence": "MEDIUM",
+  "evidence": "1 lexeme tr eslesmesi (exact): lexeme tr=['sticky'] -> hepsi conceptId=STICKY"
+ },
+ {
+  "sourceConcept": "TYPE_ADJECTIVE_DEFINITIONS_1_TERRITORIAL",
+  "sourceTr": "territorial",
+  "matchMethod": "exact",
+  "lexemeCount": 1,
+  "lexemeIds": [
+   "L-TERRITORIALNE"
+  ],
+  "targetConcept": "TERRITORIAL",
+  "confidence": "MEDIUM",
+  "evidence": "1 lexeme tr eslesmesi (exact): lexeme tr=['territorial'] -> hepsi conceptId=TERRITORIAL"
+ },
+ {
+  "sourceConcept": "TYPE_ADJECTIVE_DEFINITIONS_1_UNAWARE",
+  "sourceTr": "bılınmeyen",
+  "matchMethod": "exact",
+  "lexemeCount": 1,
+  "lexemeIds": [
+   "L-KEAMYXUTA"
+  ],
+  "targetConcept": "UNAWARE",
+  "confidence": "MEDIUM",
+  "evidence": "1 lexeme tr eslesmesi (exact): lexeme tr=['bılınmeyen'] -> hepsi conceptId=UNAWARE"
+ },
+ {
+  "sourceConcept": "TYPE_EXCLAMATION_DEFINITIONS_1_ALAS",
+  "sourceTr": "alas!",
+  "matchMethod": "exact",
+  "lexemeCount": 1,
+  "lexemeIds": [
+   "L-AU-UEY"
+  ],
+  "targetConcept": "ALAS",
+  "confidence": "MEDIUM",
+  "evidence": "1 lexeme tr eslesmesi (exact): lexeme tr=['alas!'] -> hepsi conceptId=ALAS"
+ },
+ {
+  "sourceConcept": "TYPE_NOUN_DEFINITIONS_1_ANNOYANCE",
+  "sourceTr": "annoyance",
+  "matchMethod": "exact",
+  "lexemeCount": 1,
+  "lexemeIds": [
+   "L-KEEETENYGHE"
+  ],
+  "targetConcept": "ANNOYANCE",
+  "confidence": "MEDIUM",
+  "evidence": "1 lexeme tr eslesmesi (exact): lexeme tr=['annoyance'] -> hepsi conceptId=ANNOYANCE"
+ },
+ {
+  "sourceConcept": "TYPE_NOUN_DEFINITIONS_1_BELONGINGS",
+  "sourceTr": "belongings",
+  "matchMethod": "exact",
+  "lexemeCount": 1,
+  "lexemeIds": [
+   "L-ZEXUEPLHEFESA"
+  ],
+  "targetConcept": "BELONGINGS",
+  "confidence": "MEDIUM",
+  "evidence": "1 lexeme tr eslesmesi (exact): lexeme tr=['belongings'] -> hepsi conceptId=BELONGINGS"
+ },
+ {
+  "sourceConcept": "TYPE_NOUN_DEFINITIONS_1_CRACK",
+  "sourceTr": "çatlak",
+  "matchMethod": "exact",
+  "lexemeCount": 1,
+  "lexemeIds": [
+   "L-VERIFIED-02280"
+  ],
+  "targetConcept": "CRACK",
+  "confidence": "MEDIUM",
+  "evidence": "1 lexeme tr eslesmesi (exact): lexeme tr=['çatlak'] -> hepsi conceptId=CRACK"
+ },
+ {
+  "sourceConcept": "TYPE_NOUN_DEFINITIONS_1_DIFFERENCE",
+  "sourceTr": "fark",
+  "matchMethod": "exact",
+  "lexemeCount": 1,
+  "lexemeIds": [
+   "L-KEYZERYSHCHHESHCHYK"
+  ],
+  "targetConcept": "DISTINCTION",
+  "confidence": "MEDIUM",
+  "evidence": "1 lexeme tr eslesmesi (exact): lexeme tr=['fark'] -> hepsi conceptId=DISTINCTION"
+ },
+ {
+  "sourceConcept": "TYPE_NOUN_DEFINITIONS_1_IMPATIENCE",
+  "sourceTr": "impatience",
+  "matchMethod": "exact",
+  "lexemeCount": 1,
+  "lexemeIds": [
+   "L-P-ASHCH-ERYSHCH-E"
+  ],
+  "targetConcept": "IMPATIENCE",
+  "confidence": "MEDIUM",
+  "evidence": "1 lexeme tr eslesmesi (exact): lexeme tr=['impatience'] -> hepsi conceptId=IMPATIENCE"
+ },
+ {
+  "sourceConcept": "TYPE_NOUN_DEFINITIONS_1_INNOVATOR",
+  "sourceTr": "innovator",
+  "matchMethod": "exact",
+  "lexemeCount": 1,
+  "lexemeIds": [
+   "L-NOVATOR"
+  ],
+  "targetConcept": "INNOVATOR",
+  "confidence": "MEDIUM",
+  "evidence": "1 lexeme tr eslesmesi (exact): lexeme tr=['innovator'] -> hepsi conceptId=INNOVATOR"
+ },
+ {
+  "sourceConcept": "TYPE_NOUN_DEFINITIONS_1_INTERVIEW",
+  "sourceTr": "interview",
+  "matchMethod": "exact",
+  "lexemeCount": 1,
+  "lexemeIds": [
+   "L-INTERVYU"
+  ],
+  "targetConcept": "INTERVIEW",
+  "confidence": "MEDIUM",
+  "evidence": "1 lexeme tr eslesmesi (exact): lexeme tr=['interview'] -> hepsi conceptId=INTERVIEW"
+ },
+ {
+  "sourceConcept": "TYPE_NOUN_DEFINITIONS_1_SUBTRACTION",
+  "sourceTr": "çıkarma (matematik)",
+  "matchMethod": "exact",
+  "lexemeCount": 1,
+  "lexemeIds": [
+   "L-ZEXEXYNYGHE"
+  ],
+  "targetConcept": "SUBTRACTION",
+  "confidence": "MEDIUM",
+  "evidence": "1 lexeme tr eslesmesi (exact): lexeme tr=['çıkarma (matematik)'] -> hepsi conceptId=SUBTRACTION"
+ },
+ {
+  "sourceConcept": "TYPE_NUMBER_DEFINITIONS_1_SIXTEENTH",
+  "sourceTr": "on altıncı",
+  "matchMethod": "exact",
+  "lexemeCount": 1,
+  "lexemeIds": [
+   "L-EPSHCHYK-UXANE"
+  ],
+  "targetConcept": "SIXTEENTH",
+  "confidence": "MEDIUM",
+  "evidence": "1 lexeme tr eslesmesi (exact): lexeme tr=['on altıncı'] -> hepsi conceptId=SIXTEENTH"
+ },
+ {
+  "sourceConcept": "TYPE_OF_MELON",
+  "sourceTr": "kavun çeşidi",
+  "matchMethod": "exact",
+  "lexemeCount": 1,
+  "lexemeIds": [
+   "L-WIKT-KBD-29886"
+  ],
+  "targetConcept": "MELON_VARIETY",
+  "confidence": "MEDIUM",
+  "evidence": "1 lexeme tr eslesmesi (exact): lexeme tr=['kavun çeşidi'] -> hepsi conceptId=MELON_VARIETY"
+ },
+ {
+  "sourceConcept": "UPLAND_SLOPE",
+  "sourceTr": "Çizme",
+  "matchMethod": "case-insensitive",
+  "lexemeCount": 1,
+  "lexemeIds": [
+   "L-LHEYSHYRYKUE"
+  ],
+  "targetConcept": "CIZME",
+  "confidence": "MEDIUM",
+  "evidence": "1 lexeme tr eslesmesi (case-insensitive): lexeme tr=['çizme'] -> hepsi conceptId=CIZME"
+ },
+ {
+  "sourceConcept": "UPPER_AND_LINING_OF_THE_SAME_MATERIAL",
+  "sourceTr": "astarlamak",
+  "matchMethod": "exact",
+  "lexemeCount": 1,
+  "lexemeIds": [
+   "L-AUTO-00690"
+  ],
+  "targetConcept": "MATCHING_LINING",
+  "confidence": "MEDIUM",
+  "evidence": "1 lexeme tr eslesmesi (exact): lexeme tr=['astarlamak'] -> hepsi conceptId=MATCHING_LINING"
+ },
+ {
+  "sourceConcept": "VERNACULAR_SOLID",
+  "sourceTr": "zoka",
+  "matchMethod": "case-insensitive",
+  "lexemeCount": 1,
+  "lexemeIds": [
+   "L-PYTE"
+  ],
+  "targetConcept": "SOLID_FIRM",
+  "confidence": "MEDIUM",
+  "evidence": "1 lexeme tr eslesmesi (case-insensitive): lexeme tr=['ZOKA'] -> hepsi conceptId=SOLID_FIRM"
+ },
+ {
+  "sourceConcept": "WHITEWASH_OR_SMEAR_STH_FROM_TOP_TO_BOTTOM",
+  "sourceTr": "sürtmek",
+  "matchMethod": "exact",
+  "lexemeCount": 1,
+  "lexemeIds": [
+   "L-AUTO-00753"
+  ],
+  "targetConcept": "SMEAR_COAT",
+  "confidence": "MEDIUM",
+  "evidence": "1 lexeme tr eslesmesi (exact): lexeme tr=['sürtmek'] -> hepsi conceptId=SMEAR_COAT"
+ },
+ {
+  "sourceConcept": "XABZE",
+  "sourceTr": "Saygı",
+  "matchMethod": "case-insensitive",
+  "lexemeCount": 1,
+  "lexemeIds": [
+   "L-GHAF1E"
+  ],
+  "targetConcept": "SAYGI",
+  "confidence": "MEDIUM",
+  "evidence": "1 lexeme tr eslesmesi (case-insensitive): lexeme tr=['saygı'] -> hepsi conceptId=SAYGI"
+ },
+ {
+  "sourceConcept": "YAKA",
+  "sourceTr": "yaka",
+  "matchMethod": "case-insensitive",
+  "lexemeCount": 1,
+  "lexemeIds": [
+   "L-PSHCHEPKE"
+  ],
+  "targetConcept": "COLLAR",
+  "confidence": "MEDIUM",
+  "evidence": "1 lexeme tr eslesmesi (case-insensitive): lexeme tr=['Yaka'] -> hepsi conceptId=COLLAR"
+ },
+ {
+  "sourceConcept": "ZAMAN",
+  "sourceTr": "Bir (1)",
+  "matchMethod": "exact",
+  "lexemeCount": 1,
+  "lexemeIds": [
+   "L-ZY"
+  ],
+  "targetConcept": "ONE",
+  "confidence": "MEDIUM",
+  "evidence": "1 lexeme tr eslesmesi (exact): lexeme tr=['Bir (1)'] -> hepsi conceptId=ONE"
+ },
+ {
+  "sourceConcept": "ZHY_EMBOSSED_ON_THE_SKIN_IN_THE_FORM_OF_ORNAMENT",
+  "sourceTr": "deri süsleme baskısı",
+  "matchMethod": "exact",
+  "lexemeCount": 1,
+  "lexemeIds": [
+   "L-ZHERYKUE"
+  ],
+  "targetConcept": "LEATHER_EMBOSSING",
+  "confidence": "MEDIUM",
+  "evidence": "1 lexeme tr eslesmesi (exact): lexeme tr=['deri süsleme baskısı'] -> hepsi conceptId=LEATHER_EMBOSSING"
+ },
+ {
+  "sourceConcept": "ZHY_MUSICIAN_PLAYING_THE_FLUTE_ADYGSKOJ",
+  "sourceTr": "müzisyen",
+  "matchMethod": "exact",
+  "lexemeCount": 1,
+  "lexemeIds": [
+   "L-AUTO-00745"
+  ],
+  "targetConcept": "FLUTE_PLAYER",
+  "confidence": "MEDIUM",
+  "evidence": "1 lexeme tr eslesmesi (exact): lexeme tr=['müzisyen'] -> hepsi conceptId=FLUTE_PLAYER"
+ },
+ {
+  "sourceConcept": "ZOOL_WOODPECKER",
+  "sourceTr": "Ağaçkakan",
+  "matchMethod": "case-insensitive",
+  "lexemeCount": 1,
+  "lexemeIds": [
+   "L-WIKT-KBD-30250"
+  ],
+  "targetConcept": "WOODPECKER",
+  "confidence": "MEDIUM",
+  "evidence": "1 lexeme tr eslesmesi (case-insensitive): lexeme tr=['ağaçkakan'] -> hepsi conceptId=WOODPECKER"
+ }
+]
