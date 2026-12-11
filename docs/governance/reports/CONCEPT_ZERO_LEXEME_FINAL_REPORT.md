@@ -1103,3 +1103,12 @@ Not: INTERSECTION 40 (tamamı NEPEREH_ önekli) RELINK içinde sayıldı (Seçen
 - Satir 23 (Дакӏо): Huvaj (Turkce-Adigece Sozluk) — ADY дакӏо = KBD дакӏуэ = "diken, dikici" (thorn, one who plants). CSV tr "beraber giderek" yanlis, TERZI yanlis, ACCOMPANY onerisi geri cekildi. Hedef: THORN (diken; dikici ikinci duyu). Dogru KBD varyant дакӏуэ, дэрбзэр degil. Eslesme дэрбзэр (TAILOR) yanlis.
 - Satir 42 (Ехъырэхъыщэн): Mimar onayli. Hedef: RELUCTANT_TO_UNDERTAKE.
 - Hedef kavramlar CSV'ye 'hedef' sutununa yazildi (1, 23, 42). Veritabanina yazma yok, hedef onayi bekleniyor.
+
+### Gishev Batch 2 (satir 51-100) — 2026-12-11
+
+- Karar dagilimi (on okuma, hukum otoritede): VARYANT 24 (tamami +DUZELT), AYRI 7 (2'si +DUZELT), YANLIS 14, SUPHELI 5 (1'i +DUZELT).
+- Toplam (1-100): VARYANT 49, AYRI 18, YANLIS 26, SUPHELI 7. YANLIS orani %26 — Gishev listesi yanlis eslesme kayniyor.
+- Dikkat ceken YANLIS deseni: KBD kelime ayni kokten ama farkli anlam (ку/гу, къопс/къу, кӏо/иӏэ, кӏэ/жылэ, лъэтэн/дэлъеин, ма/мэ, псынэ/псыкъуий, пцел/дзэл, пчэгу/хъурей, стын/сын). Gishev notlari bazi dogru KBD formlari veriyor (ныджэ = sığlık, псынэ = pınar) — eslesme bunlari atlamis.
+- Kavram hatasi bulgulari (DUZELT): COMPANION (игъэкъун), DEAD (къэхъужын), SURFACE (мыжурэ), FALL (уэнжакъ -> CHIMNEY), DUSMAN (Turkce ID -> ENEMY), KONUSMA (Turkce ID -> Ingilizce), MIKYAS (Turkce ID -> MEASURE), THREE (къунажын), PRONOUN (сэсый -> MY).
+- Kavram birlestirme adaylari: SUFFICIENT/ENOUGH, BARN/SHED, ORDINARY/SIMPLE, EXCESS/EXCESSIVE, MONKEY/APE, HERE_IS/THERE, SULLEN/GLOOMY, AGITATE/FUSS, POSTPOSITION/PURPOSE, COLUMN/POST_SUPPORT, WHOLE_SOUND/HEALTHY, SCATTER/PLANT, FRIEND/COMPANION, CONTENT/CONTENTMENT.
+- Karar sutunu CSV'ye on okuma olarak yazildi (hukum otoritede).
