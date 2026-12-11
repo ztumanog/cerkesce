@@ -34,3 +34,12 @@
 - **Onerilen Faz A kapsami:** Non-WIKT + isLemma + ADY eksik = **835 kayit** (ady_gap_faz_a_ONERILEN.json).
 - Mimar 1.147 listesini verirse o liste bu oneriyi ezer.
 - Kapsam mimar onayina kadar UYGULAMA YOK — sadece tarama.
+
+
+## Iki Hat Iliskisi (2026-12-11, Duzeltme)
+
+- 835 listesi CALISTIRILDI ve commitlendi (23781317). Onceki "calistirilmadi" ifadesi hataliydi — duzeltildi.
+- **Hat 1 — Onerilen kapsam (835):** lexemes.json taramasi, Non-WIKT + isLemma + ADY eksik. Oneri durumunda, UYGULANMADI, mimar onayi bekliyor.
+- **Hat 2 — Gishev hatti (1.147 havuz):** Paralel oturum. Pilot 42 (f6bb7c1c) + OCR kurtarma 1 = 43 uygulandi. Kalan ~1.283 ikinci es anlamli, adygheAlt sema kararinda takili (5a0234fb).
+- **Kural:** Hat 1 uygulanmadan once Hat 2 havuzuyla ortusme kontrolu zorunlu — ayni kayda iki kez ADY yazilmaz.
+- **Oncelik:** Mimar adygheAlt sema karari. Karar cikmadan Hat 1'e uygulama yok.
