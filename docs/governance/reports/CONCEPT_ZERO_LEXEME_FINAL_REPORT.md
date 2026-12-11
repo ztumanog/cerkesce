@@ -1071,3 +1071,9 @@ Not: INTERSECTION 40 (tamamı NEPEREH_ önekli) RELINK içinde sayıldı (Seçen
 - Temiz (13 yeni): AGED, ANIMAL_BIRD, BAKIR, BATI, BILL, KAVUN, NEPEREH_CH_CM_...->GIVE (uzun ID ADR), NEPEREH_CH_ZAGUDET->DRONE_BEE, NINE_HUNDRED, ROOT_FOUNDATION (hedefteki лъабжьэ hem kok hem temel kapsiyor — guclu), SEVEN_HUNDRED, YAKA, ZOOL_WOODPECKER. KARAR: KANIT TAMAM.
 - SNUB_NOSED: 22 icinde kaynaginda lexeme olan tek kayit (1 lx). Hedef TURNED_UP_NOSE'da 1 lx (пэтӀинэ). Ayni lexeme mi farkli mi kontrol ediliyor — relink bir lexeme tasiyor. KARAR: LEXEME VAR - kontrol ediliyor.
 - Yan notlar: ROOT altinda щӀэкӀэ "blöf" (yanlis yer suphesi); BATI altinda запад Rusca odunc (mesru); GIVE uzun ID ADR.
+
+### TASK-ZL-03A SNUB_NOSED Karari + Gishev CSV — 2026-12-11
+
+- SNUB_NOSED kontrolu: Kaynak lexeme L-VERIFIED-02433 пакъ (ADY) "kalkık burunlu; geniş, enli". Hedef lexeme L-PETINE пэтӀинэ (COMMON) "kalkık burunlu". Iki FARKLI kelime, ayni anlam — temiz sinonim birlesmesi. Relink пакъ'i TURNED_UP_NOSE altina tasir (2 lexeme olur). пакъ'in ikinci anlami "geniş, enli" lexeme ile birlikte tasinir (birincil anlam kalkık burunlu). KARAR: KANIT TAMAM - mimar onayi bekleniyor.
+- Tum 22 son durum: 20 KANIT TAMAM, 2 SUPHELI (KALIN, PEREH_DEMAND).
+- Gishev analizi: curation/gishev_diff_concepts.csv yazildi (143 satir). Tek lexeme degil, ADY-KBD karsilastirma analizi — kurasyon listesi olarak kullanilacak. Dogrudan lexeme aktarimi yok.

@@ -23,7 +23,7 @@
 | PEREH_CH_BE_IN_HIGH_DEMAND | Büyük | BIG | büyük | — | SUPHELI - ID/etiket celiskisi |
 | ROOT_FOUNDATION | Kök | ROOT | kök | — | KANIT TAMAM - mimar onayi bekleniyor |
 | SEVEN_HUNDRED | Yedi Yüz | NUM_700 | yedi yüz | — | KANIT TAMAM - mimar onayi bekleniyor |
-| SNUB_NOSED | Kalkık Burunlu | TURNED_UP_NOSE | kalkık burunlu | — | LEXEME VAR - kontrol ediliyor |
+| SNUB_NOSED | Kalkık Burunlu | TURNED_UP_NOSE | kalkık burunlu | — | KANIT TAMAM - mimar onayi bekleniyor |
 | YAKA | yaka | COLLAR | yaka, tasma | — | KANIT TAMAM - mimar onayi bekleniyor |
 | ZOOL_WOODPECKER | Ağaçkakan | WOODPECKER | Ağaçkakan | — | KANIT TAMAM - mimar onayi bekleniyor |
 
