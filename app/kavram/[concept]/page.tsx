@@ -28,6 +28,11 @@ import { getConceptExplorer } from '@/domain/concept/ConceptExplorerService';
 import type { ConceptExplorerDTO, DialectDistributionItem } from '@/domain/concept/ConceptExplorerDTO';
 import { ConceptGraphCanvas } from '@/ui/components/discovery/ConceptGraphCanvas';
 import type { CytoscapeElementData } from '@/ui/components/discovery/ConceptGraphCanvas';
+/** Level 1C - relatedConcepts tip etiketleri (ConceptExplorerDTO). */
+const RELATED_TYPE_LABELS: Record<string, string> = {
+  same_concept_group: 'Ayni kavram grubu',
+  dialect_variant: 'Lehce varyanti',
+};
 
 interface PageProps {
   params: Promise<{ concept: string }>;
@@ -397,9 +402,13 @@ export default async function KavramDetailPage({ params }: PageProps) {
           </Heading>
           <Flex gap="2" wrap="wrap">
             {dto.relatedConcepts.map((rc) => (
-              <Link key={rc} href={`/kavram/${encodeURIComponent(rc)}`} style={{ textDecoration: 'none' }}>
-                <Badge variant="soft" size="2" color="blue">
-                  {rc}
+              <Link
+                key={`${rc.type}::${rc.conceptId}`}
+                href={`/kavram/${encodeURIComponent(rc.conceptId)}`}
+                style={{ textDecoration: 'none' }}
+              >
+                <Badge variant="soft" size="2" color="blue" title={rc.conceptId}>
+                  {RELATED_TYPE_LABELS[rc.type] ?? rc.type}
                 </Badge>
               </Link>
             ))}

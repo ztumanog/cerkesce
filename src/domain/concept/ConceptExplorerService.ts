@@ -23,6 +23,7 @@ import type {
   ConceptStats,
   DialectDistributionItem,
   RelatedFamily,
+  RelatedConceptItem,
   RelatedRoot,
 } from './ConceptExplorerDTO';
 
@@ -38,6 +39,7 @@ interface RawLexeme {
   synonyms?: unknown;
   examples?: unknown;
   explanations?: unknown;
+  relatedConcepts?: unknown;
   dialectVariants?: unknown;
 }
 
@@ -64,7 +66,7 @@ let familyRootIds: Map<string, string[]> | null = null;
 const dtoCache = new Map<string, ConceptExplorerDTO>();
 
 function readJsonArray(fileName: string): unknown[] {
-  const raw = fs.readFileSync(path.join(LINGUISTIC_DIR, fileName), 'utf8').replace(/^﻿/, '');
+  const raw = fs.readFileSync(path.join(LINGUISTIC_DIR, fileName), 'utf8').replace(/^\uFEFF/, '');
   const parsed = JSON.parse(raw);
   return Array.isArray(parsed) ? parsed : [];
 }
@@ -147,6 +149,45 @@ function toLexemeSummary(lx: RawLexeme): ConceptLexemeSummary {
     explanation: firstExplanation ? asString(firstExplanation.kbd) : undefined,
     example: examples.length > 0 && typeof examples[0] === 'string' ? examples[0] : undefined,
   };
+}
+
+/**
+ * Level 1C — anlamsal ilişkiler: yalnızca same_concept_group + dialect_variant.
+ * lexemes[].relatedConcepts alanından türetilir; (type, conceptId) ile tekilleştirilir.
+ */
+function collectSemanticRelated(lexemes: RawLexeme[]): RelatedConceptItem[] {
+  const semanticRelated: RelatedConceptItem[] = [];
+  const seenRelated = new Set<string>();
+
+  for (const lx of lexemes) {
+    const rawRelated = lx.relatedConcepts;
+    if (!Array.isArray(rawRelated)) continue;
+
+    for (const r of rawRelated) {
+      if (!r || typeof r !== 'object') continue;
+      const cid = (r as { conceptId?: unknown }).conceptId;
+      const typ = (r as { type?: unknown }).type;
+      const via = (r as { via?: unknown }).via;
+
+      if (typeof cid !== 'string' || !cid) continue;
+      if (typeof typ !== 'string' || !typ) continue;
+
+      const key = `${typ}::${cid}`;
+      if (seenRelated.has(key)) continue;
+      seenRelated.add(key);
+
+      const item: RelatedConceptItem = {
+        conceptId: cid,
+        // ConceptExplorerDTO'daki type birleşimi (same_concept_group | dialect_variant).
+        type: typ as RelatedConceptItem['type'],
+      };
+      if (typeof via === 'string' && via) item.via = via;
+
+      semanticRelated.push(item);
+    }
+  }
+
+  return semanticRelated;
 }
 
 /** Grafik verisi: kavram → leksemler → kökler/aileler; aile → kök. */
@@ -265,20 +306,24 @@ function buildDto(conceptId: string): ConceptExplorerDTO {
 
   const etymology: ConceptEtymologySummary = { roots, families };
 
+  // Hesaplamalar return nesnesinden ÖNCE yapılır; nesne içinde yalnızca atama yer alır.
+  const relatedConcepts = collectSemanticRelated(lexemes);
+  const title = catalogEntry?.tr?.trim() || getConceptDisplayNameTr(conceptId) || conceptId;
+
   return {
     conceptId,
-    title: catalogEntry?.tr?.trim() || getConceptDisplayNameTr(conceptId) || conceptId,
+    title,
     status: catalogEntry ? 'active' : 'fallback',
     stats,
     roots,
     families,
     lexemes: lexemeSummaries,
+    relatedConcepts,
     dialectDistribution,
     synonyms: [...synonyms],
     examples,
     etymology,
-    // REV-4: relatedConcepts — Semantic Graph fazında doldurulacak
-    graph: buildGraph(conceptId, catalogEntry?.tr?.trim() || conceptId, lexemeSummaries),
+    graph: buildGraph(conceptId, title, lexemeSummaries),
   };
 }
 
@@ -302,5 +347,6 @@ export function clearConceptExplorerCache(): void {
   lexemeIndex = null;
   rootLabels = null;
   familyLabels = null;
+  familyRootIds = null;
   dtoCache.clear();
 }
