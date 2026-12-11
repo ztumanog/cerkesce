@@ -1,0 +1,415 @@
+[
+ {
+  "source": "AGED",
+  "label": "Yaşlı",
+  "target": "ELDERLY",
+  "class": "SAFE",
+  "reason": "ID-uyumlu"
+ },
+ {
+  "source": "ANIMAL_BIRD",
+  "label": "Kuş",
+  "target": "BIRD",
+  "class": "SAFE",
+  "reason": "ID-uyumlu"
+ },
+ {
+  "source": "BAKIR",
+  "label": "bakır",
+  "target": "COPPER",
+  "class": "SAFE",
+  "reason": "ID-uyumlu"
+ },
+ {
+  "source": "BATI",
+  "label": "batı",
+  "target": "WEST",
+  "class": "SAFE",
+  "reason": "ID-uyumlu; not: lexeme formu запад Rusça"
+ },
+ {
+  "source": "BILL",
+  "label": "Gaga",
+  "target": "BEAK",
+  "class": "SAFE",
+  "reason": "ID-uyumlu"
+ },
+ {
+  "source": "EG_THE_HAIR",
+  "label": "Saç",
+  "target": "HAIR",
+  "class": "SAFE",
+  "reason": "Amaltus: щхьэц=волосы"
+ },
+ {
+  "source": "HAZEL",
+  "label": "Fındık",
+  "target": "HAZELNUT",
+  "class": "SAFE",
+  "reason": "ID-uyumlu"
+ },
+ {
+  "source": "KALIN",
+  "label": "Yoğun",
+  "target": "INTENSE",
+  "class": "SAFE",
+  "reason": "ID-uyumlu"
+ },
+ {
+  "source": "KAVUN",
+  "label": "kavun",
+  "target": "MELON",
+  "class": "SAFE",
+  "reason": "ID-uyumlu"
+ },
+ {
+  "source": "NEPEREH_1_DRY_PLACES",
+  "label": "Kuru",
+  "target": "DRY",
+  "class": "SAFE",
+  "reason": "Amaltus: гъущэ=сухой (ADY)"
+ },
+ {
+  "source": "NEPEREH_CH_BLOW_THROUGH",
+  "label": "Üfürmek",
+  "target": "BLOW",
+  "class": "SAFE",
+  "reason": "ID-uyumlu"
+ },
+ {
+  "source": "NEPEREH_CH_CM_BZHE_BYNHEM_TEPSCHIYKIASCH",
+  "label": "Vermek",
+  "target": "GIVE",
+  "class": "SAFE",
+  "reason": "ID-uyumlu; uzun ID → ADR"
+ },
+ {
+  "source": "NEPEREH_CH_FAWN",
+  "label": "Emeklemek",
+  "target": "CRAWL",
+  "class": "SAFE",
+  "reason": "ID-uyumlu"
+ },
+ {
+  "source": "NEPEREH_CH_HANG",
+  "label": "eklemek",
+  "target": "ADD",
+  "class": "SAFE",
+  "reason": "ID-uyumlu"
+ },
+ {
+  "source": "NEPEREH_CH_ZAGUDET",
+  "label": "Erkek arı",
+  "target": "DRONE_BEE",
+  "class": "SAFE",
+  "reason": "ID-uyumlu"
+ },
+ {
+  "source": "NINE_HUNDRED",
+  "label": "Dokuz Yüz",
+  "target": "NUM_900",
+  "class": "SAFE",
+  "reason": "ID-uyumlu"
+ },
+ {
+  "source": "PEREH_CH_BE_IN_HIGH_DEMAND",
+  "label": "Büyük",
+  "target": "BIG",
+  "class": "SAFE",
+  "reason": "ID-uyumlu"
+ },
+ {
+  "source": "ROOT_FOUNDATION",
+  "label": "Kök",
+  "target": "ROOT",
+  "class": "SAFE",
+  "reason": "ID-uyumlu"
+ },
+ {
+  "source": "SEVEN_HUNDRED",
+  "label": "Yedi Yüz",
+  "target": "NUM_700",
+  "class": "SAFE",
+  "reason": "ID-uyumlu"
+ },
+ {
+  "source": "SNUB_NOSED",
+  "label": "Kalkık Burunlu",
+  "target": "TURNED_UP_NOSE",
+  "class": "SAFE",
+  "reason": "ID-uyumlu"
+ },
+ {
+  "source": "YAKA",
+  "label": "yaka",
+  "target": "COLLAR",
+  "class": "SAFE",
+  "reason": "ID-uyumlu"
+ },
+ {
+  "source": "ZOOL_WOODPECKER",
+  "label": "Ağaçkakan",
+  "target": "WOODPECKER",
+  "class": "SAFE",
+  "reason": "ID-uyumlu"
+ },
+ {
+  "source": "AGIT",
+  "label": "ağıt",
+  "target": "FUNERAL",
+  "class": "MERGE",
+  "reason": "Amaltus: хьэдагъэ=обряд оплакивания (matem ağıtı)"
+ },
+ {
+  "source": "BROOM",
+  "label": "süpürge",
+  "target": "BROOM_SORGHUM",
+  "class": "MERGE",
+  "reason": "Amaltus: жыхапхъэ=сорго веничное"
+ },
+ {
+  "source": "LAKE_POND",
+  "label": "Gömlek",
+  "target": "OUTER_GARMENT",
+  "class": "CORRECT_LABEL",
+  "reason": "etiket bozuk → Göl, Gölet"
+ },
+ {
+  "source": "TO_WET",
+  "label": "Top",
+  "target": "HOCKEY_STICK",
+  "class": "CORRECT_LABEL",
+  "reason": "etiket bozuk → Islatmak"
+ },
+ {
+  "source": "NEPEREH_CH_BLEND",
+  "label": "Top",
+  "target": "HOCKEY_STICK",
+  "class": "CORRECT_LABEL",
+  "reason": "etiket bozuk (хьэншакъ=köklü sopa)"
+ },
+ {
+  "source": "NEPEREH_CH_FLARE_UP",
+  "label": "Top",
+  "target": "HOCKEY_STICK",
+  "class": "CORRECT_LABEL",
+  "reason": "etiket bozuk"
+ },
+ {
+  "source": "DARK_KORICHNEY",
+  "label": "Kırmızı",
+  "target": "REDDISH",
+  "class": "CORRECT_LABEL",
+  "reason": "→ Kızıl, kızımsı (плъыжьыфэ=красноватый)"
+ },
+ {
+  "source": "MEZARLIK",
+  "label": "Mezar",
+  "target": "GRAVE",
+  "class": "CORRECT_LABEL",
+  "reason": "kaynak ayrı kalmalı (кхъащхьэ=могила)"
+ },
+ {
+  "source": "DISEASE_IN_HORSES",
+  "label": "arazî",
+  "target": "SICK",
+  "class": "CORRECT_LABEL",
+  "reason": "Amaltus: сымаджэ=hasta; ID çöp"
+ },
+ {
+  "source": "DRUZHINNIK",
+  "label": "kim",
+  "target": "WHO",
+  "class": "CORRECT_LABEL",
+  "reason": "Amaltus: хэт=кто; ID çöp"
+ },
+ {
+  "source": "IMPORTANT",
+  "label": "Önemli",
+  "target": "TAKE",
+  "class": "CORRECT_LABEL",
+  "reason": "Amaltus: уэим=gönüne yakın almak"
+ },
+ {
+  "source": "SNIFF_CONTINUOUS",
+  "label": "abes",
+  "target": "IDLENESS",
+  "class": "CORRECT_LABEL",
+  "reason": "Amaltus: хьэулей=başıboş; etiket çöp"
+ },
+ {
+  "source": "NOSE_HAIR",
+  "label": "Burun deliği",
+  "target": "NOSE",
+  "class": "CORRECT_LABEL",
+  "reason": "Amaltus: пэщхъын=burun alt kısmı"
+ },
+ {
+  "source": "NEPEREH_CH_INTERTWINE",
+  "label": "Saç",
+  "target": "HAIR",
+  "class": "CORRECT_LABEL",
+  "reason": "ID saç örgüsü istiyor"
+ },
+ {
+  "source": "NEPEREH_CH_WRITE_VERNACULAR",
+  "label": "Saz",
+  "target": "CATTAIL",
+  "class": "CORRECT_LABEL",
+  "reason": "Amaltus: къамылыхъу=bitki (арджэнудз)"
+ },
+ {
+  "source": "THREE_WHIP",
+  "label": "Biber",
+  "target": "PEPPER",
+  "class": "CORRECT_LABEL",
+  "reason": "Amaltus: шыбжий=перец doğru ama ID çöp"
+ },
+ {
+  "source": "XABZE",
+  "label": "Saygı",
+  "target": "SAYGI",
+  "class": "CORRECT_LABEL",
+  "reason": "→ Хабзе: Adige töre sistemi (kendi kavramı)"
+ },
+ {
+  "source": "HORSE_RACE",
+  "label": "at yarışı",
+  "target": "PLANT",
+  "class": "INVESTIGATE",
+  "reason": "Amaltus: шыгъажэ=скачки — LEXEME YANLIŞ HEDEFTE"
+ },
+ {
+  "source": "SCISSORS",
+  "label": "makas",
+  "target": "CRAFT",
+  "class": "INVESTIGATE",
+  "reason": "Amaltus: лэныстэ=ножницы — LEXEME YANLIŞ HEDEFTE"
+ },
+ {
+  "source": "HAWK_NOSED",
+  "label": "Kartal Burunlu",
+  "target": "HAWK",
+  "class": "INVESTIGATE",
+  "reason": "Amaltus: пэкъурш=горбоносый — LEXEME YANLIŞ HEDEFTE"
+ },
+ {
+  "source": "SIKI",
+  "label": "Dar",
+  "target": "SURFACE",
+  "class": "INVESTIGATE",
+  "reason": "Amaltus: бгъузэ=узкий — LEXEME YANLIŞ HEDEFTE (NARROW olmalı)"
+ },
+ {
+  "source": "POINTED_NOSED",
+  "label": "Sivri Burunlu",
+  "target": "NOSE",
+  "class": "INVESTIGATE",
+  "reason": "пэцӀурэ doğrulanamadı; muhtemel aynı desen"
+ },
+ {
+  "source": "CROTCH",
+  "label": "Çatal",
+  "target": "CROSSROADS",
+  "class": "INVESTIGATE",
+  "reason": "зэблэкӀыпӀэ doğrulanamadı"
+ },
+ {
+  "source": "GOMLEK",
+  "label": "Gömlek",
+  "target": "OUTER_GARMENT",
+  "class": "INVESTIGATE",
+  "reason": "кӀыӀутелъ Amaltus yok"
+ },
+ {
+  "source": "TER",
+  "label": "avlu",
+  "target": "YARD",
+  "class": "INVESTIGATE",
+  "reason": "Ӏуэгу Amaltus yok"
+ },
+ {
+  "source": "UPLAND_SLOPE",
+  "label": "Çizme",
+  "target": "CIZME",
+  "class": "INVESTIGATE",
+  "reason": "лъейшырыкъу Amaltus yok"
+ },
+ {
+  "source": "SIRA",
+  "label": "Satır",
+  "target": "SATIR",
+  "class": "INVESTIGATE",
+  "reason": "ТХЫГЪЭДЫЗЭ yok; büyük harf formu şüpheli"
+ },
+ {
+  "source": "NEEDLES_ARRANGED_IN_A_ROW",
+  "label": "Satır",
+  "target": "SATIR",
+  "class": "INVESTIGATE",
+  "reason": "aynı form"
+ },
+ {
+  "source": "A_TWENTYSYSTEM_ACCOUNT_SYSTEM",
+  "label": "Sayı",
+  "target": "COUNT",
+  "class": "INVESTIGATE",
+  "reason": "etiket çok genel; ID uzun"
+ },
+ {
+  "source": "MAT_TERM",
+  "label": "Sayı",
+  "target": "COUNT",
+  "class": "INVESTIGATE",
+  "reason": "etiket çok genel"
+ },
+ {
+  "source": "ODD",
+  "label": "Sayı",
+  "target": "COUNT",
+  "class": "INVESTIGATE",
+  "reason": "etiket çok genel"
+ },
+ {
+  "source": "REL_WAKE_WITH_THE_READING_OF_THE_KORAN",
+  "label": "Mezar",
+  "target": "GRAVE",
+  "class": "INVESTIGATE",
+  "reason": "uzun ID; etiket uydurma"
+ },
+ {
+  "source": "NEPEREH_CH_BECOME_VISCOUS",
+  "label": "Kalın",
+  "target": "BULGE",
+  "class": "INVESTIGATE",
+  "reason": "ӀувыпӀэ doğrulanamadı"
+ },
+ {
+  "source": "NEPEREH_SAG",
+  "label": "eğmek",
+  "target": "BREED_KABARDIAN_HORSE",
+  "class": "INVESTIGATE",
+  "reason": "егъэн→агъэн dolaylı; hedef şüpheli"
+ },
+ {
+  "source": "VERNACULAR_SOLID",
+  "label": "zoka",
+  "target": "SOLID_FIRM",
+  "class": "INVESTIGATE",
+  "reason": "пытэ doğrulanamadı; etiket Rusça kalıntı"
+ },
+ {
+  "source": "ALONG_COAST",
+  "label": "Alt dudak",
+  "target": "LOWER_LIP",
+  "class": "INVESTIGATE",
+  "reason": "mimar MANUAL_REVIEW kararı"
+ },
+ {
+  "source": "ASH_TREE",
+  "label": "Dişbudak Ağacı",
+  "target": "MAPLE",
+  "class": "INVESTIGATE",
+  "reason": "mimar MANUAL_REVIEW kararı (кӀей=клён=akçaağaç)"
+ }
+]
