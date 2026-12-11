@@ -1112,3 +1112,10 @@ Not: INTERSECTION 40 (tamamı NEPEREH_ önekli) RELINK içinde sayıldı (Seçen
 - Kavram hatasi bulgulari (DUZELT): COMPANION (игъэкъун), DEAD (къэхъужын), SURFACE (мыжурэ), FALL (уэнжакъ -> CHIMNEY), DUSMAN (Turkce ID -> ENEMY), KONUSMA (Turkce ID -> Ingilizce), MIKYAS (Turkce ID -> MEASURE), THREE (къунажын), PRONOUN (сэсый -> MY).
 - Kavram birlestirme adaylari: SUFFICIENT/ENOUGH, BARN/SHED, ORDINARY/SIMPLE, EXCESS/EXCESSIVE, MONKEY/APE, HERE_IS/THERE, SULLEN/GLOOMY, AGITATE/FUSS, POSTPOSITION/PURPOSE, COLUMN/POST_SUPPORT, WHOLE_SOUND/HEALTHY, SCATTER/PLANT, FRIEND/COMPANION, CONTENT/CONTENTMENT.
 - Karar sutunu CSV'ye on okuma olarak yazildi (hukum otoritede).
+
+### Gishev — YANLIS sozluk kaniti (106, 108, 130) — 2026-12-11
+
+- 106 Унэ/пэш: YANLIS dogrulandi. Sozluk: унэ = ev, aile. унэ кIуэцI = evin ici, oda (пэш). Oda evin parcasi — унэ != пэш. Dogru ADY "oda" = унэ кIуэцI (Gishev bunu atlamis, унэ ile пэш'i eslestirmis).
+- 108 Уфэн/къэгъэшын: YANLIS dogrulandi. Sozluk: уфэн = ortmek, kaplamak; kaslari catmak. Ailesi (уфэнщIын, зэщIэуфэн, зыщIэуфэн) hep ortmek/sarmak — hicbiri "egmek" degil.
+- 130 Шынэн/псы1э: YANLIS dogrulandi. Sozluk: шынэн = korkmak, urkmek. Ailesi: гъэшынэн (korkutmak), къэшынэн (korku hissetmek). Ek: штэн = urkmek, korkmak.
+- Desen: Gishev YANLIS'larinin bir kismi "butun-parca" veya "kok ailesi" karisikligi — dogru form notlari CSV not sutununda.
