@@ -4,27 +4,27 @@
 
 | SOURCE | SOURCE LABEL | TARGET | TARGET LABEL | AMALTUS | KARAR |
 | --- | --- | --- | --- | --- | --- |
-| AGED | Yaşlı | ELDERLY | yaşlı | — | BEKLİYOR |
-| ANIMAL_BIRD | Kuş | BIRD | Kuş | — | BEKLİYOR |
-| BAKIR | bakır | COPPER | bakır | — | BEKLİYOR |
-| BATI | batı | WEST | batı | — | BEKLİYOR |
-| BILL | Gaga | BEAK | gaga | — | BEKLİYOR |
+| AGED | Yaşlı | ELDERLY | yaşlı | — | KANIT TAMAM - mimar onayi bekleniyor |
+| ANIMAL_BIRD | Kuş | BIRD | Kuş | — | KANIT TAMAM - mimar onayi bekleniyor |
+| BAKIR | bakır | COPPER | bakır | — | KANIT TAMAM - mimar onayi bekleniyor |
+| BATI | batı | WEST | batı | — | KANIT TAMAM - mimar onayi bekleniyor |
+| BILL | Gaga | BEAK | gaga | — | KANIT TAMAM - mimar onayi bekleniyor |
 | EG_THE_HAIR | Saç | HAIR | saç, baş kılı | — | KANIT TAMAM - mimar onayi bekleniyor |
 | HAZEL | Fındık | HAZELNUT | fındık | — | KANIT TAMAM - mimar onayi bekleniyor |
 | KALIN | Yoğun | INTENSE | yoğun, şiddetli | — | SUPHELI - ID/etiket celiskisi |
-| KAVUN | kavun | MELON | kavun | — | BEKLİYOR |
+| KAVUN | kavun | MELON | kavun | — | KANIT TAMAM - mimar onayi bekleniyor |
 | NEPEREH_1_DRY_PLACES | Kuru | DRY | kurumak, kurutmak | — | KANIT TAMAM - mimar onayi bekleniyor |
 | NEPEREH_CH_BLOW_THROUGH | Üfürmek | BLOW | üflemek; üflemeli çalgı çalmak | — | KANIT TAMAM - mimar onayi bekleniyor |
-| NEPEREH_CH_CM_BZHE_BYNHEM_TEPSCHIYKIASCH | Vermek | GIVE | vermek | — | BEKLİYOR |
+| NEPEREH_CH_CM_BZHE_BYNHEM_TEPSCHIYKIASCH | Vermek | GIVE | vermek | — | KANIT TAMAM - mimar onayi bekleniyor |
 | NEPEREH_CH_FAWN | Emeklemek | CRAWL | sürünmek | — | KANIT TAMAM - mimar onayi bekleniyor |
 | NEPEREH_CH_HANG | eklemek | ADD | Eklemek | — | KANIT TAMAM - mimar onayi bekleniyor |
-| NEPEREH_CH_ZAGUDET | Erkek arı | DRONE_BEE | erkek arı | — | BEKLİYOR |
-| NINE_HUNDRED | Dokuz Yüz | NUM_900 | dokuz yüz (900) | — | BEKLİYOR |
+| NEPEREH_CH_ZAGUDET | Erkek arı | DRONE_BEE | erkek arı | — | KANIT TAMAM - mimar onayi bekleniyor |
+| NINE_HUNDRED | Dokuz Yüz | NUM_900 | dokuz yüz (900) | — | KANIT TAMAM - mimar onayi bekleniyor |
 | PEREH_CH_BE_IN_HIGH_DEMAND | Büyük | BIG | büyük | — | SUPHELI - ID/etiket celiskisi |
-| ROOT_FOUNDATION | Kök | ROOT | kök | — | BEKLİYOR |
-| SEVEN_HUNDRED | Yedi Yüz | NUM_700 | yedi yüz | — | BEKLİYOR |
-| SNUB_NOSED | Kalkık Burunlu | TURNED_UP_NOSE | kalkık burunlu | — | BEKLİYOR |
-| YAKA | yaka | COLLAR | yaka, tasma | — | BEKLİYOR |
-| ZOOL_WOODPECKER | Ağaçkakan | WOODPECKER | Ağaçkakan | — | BEKLİYOR |
+| ROOT_FOUNDATION | Kök | ROOT | kök | — | KANIT TAMAM - mimar onayi bekleniyor |
+| SEVEN_HUNDRED | Yedi Yüz | NUM_700 | yedi yüz | — | KANIT TAMAM - mimar onayi bekleniyor |
+| SNUB_NOSED | Kalkık Burunlu | TURNED_UP_NOSE | kalkık burunlu | — | LEXEME VAR - kontrol ediliyor |
+| YAKA | yaka | COLLAR | yaka, tasma | — | KANIT TAMAM - mimar onayi bekleniyor |
+| ZOOL_WOODPECKER | Ağaçkakan | WOODPECKER | Ağaçkakan | — | KANIT TAMAM - mimar onayi bekleniyor |
 
 Toplam SAFE_CANDIDATE: 22

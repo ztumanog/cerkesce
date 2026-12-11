@@ -1064,3 +1064,10 @@ Not: INTERSECTION 40 (tamamı NEPEREH_ önekli) RELINK içinde sayıldı (Seçen
 - Kabul edilebilir (6): NEPEREH_1_DRY_PLACES→DRY (Amaltus гъущэ=сухой + hedefte гъущэ "kuru"); NEPEREH_CH_BLOW_THROUGH→BLOW (hedefte къызэприхун "içinden esip geçmek"); NEPEREH_CH_FAWN→CRAWL (hedefte къепщыхын "emekleyerek veya sürünerek"); HAZEL→HAZELNUT (hedefte дэжьейӀэрысэ "fındık ağacı"); EG_THE_HAIR→HAIR (Amaltus щхьэц=волосы + hedefte щхьэц "saç"); NEPEREH_CH_HANG→ADD (hedefte къыпыщэн "iliştirmek" asmak/eklemek köprüsü). Bu 6'sinin KARAR'i "KANIT TAMAM - mimar onayi bekleniyor" oldu.
 - Şüpheli (2): KALIN→INTENSE (ID kalın/thick vs etiket yoğun/dense, hedefte tek lexeme хуабжьэ "yoğun"; KALIN kalın mı yoğun mu belli değil — kalın ise hedef THICK olmalı); PEREH_CH_BE_IN_HIGH_DEMAND→BIG (ID talep görmek vs etiket büyük, auditin "ID-uyumlu" demesi şüpheli, PEREH kaynağı bilinmeden karar verilemez). Bu 2'sinin KARAR'i "SUPHELI - ID/etiket celiskisi" oldu.
 - Yan notlar (engelleyici değil): CRAWL altında къэпщын "üflemek" (yanlış yer), BLOW altında утын "vuruş, darbe" (BLOW iki anlamlı), HAZELNUT'ta дэжьей'in anlamı Çerkesçe tanım.
+
+### TASK-ZL-03A Tum 22 Kanit Sonucu — 2026-12-11
+
+- Tum 22 icin hedef lexeme kaniti toplandi. Sonuc: 19 kabul edilebilir/temiz, 2 supheli (KALIN, PEREH_DEMAND), 1 kontrol (SNUB_NOSED).
+- Temiz (13 yeni): AGED, ANIMAL_BIRD, BAKIR, BATI, BILL, KAVUN, NEPEREH_CH_CM_...->GIVE (uzun ID ADR), NEPEREH_CH_ZAGUDET->DRONE_BEE, NINE_HUNDRED, ROOT_FOUNDATION (hedefteki лъабжьэ hem kok hem temel kapsiyor — guclu), SEVEN_HUNDRED, YAKA, ZOOL_WOODPECKER. KARAR: KANIT TAMAM.
+- SNUB_NOSED: 22 icinde kaynaginda lexeme olan tek kayit (1 lx). Hedef TURNED_UP_NOSE'da 1 lx (пэтӀинэ). Ayni lexeme mi farkli mi kontrol ediliyor — relink bir lexeme tasiyor. KARAR: LEXEME VAR - kontrol ediliyor.
+- Yan notlar: ROOT altinda щӀэкӀэ "blöf" (yanlis yer suphesi); BATI altinda запад Rusca odunc (mesru); GIVE uzun ID ADR.
