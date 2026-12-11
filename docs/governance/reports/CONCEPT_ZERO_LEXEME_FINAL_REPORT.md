@@ -1119,3 +1119,14 @@ Not: INTERSECTION 40 (tamamı NEPEREH_ önekli) RELINK içinde sayıldı (Seçen
 - 108 Уфэн/къэгъэшын: YANLIS dogrulandi. Sozluk: уфэн = ortmek, kaplamak; kaslari catmak. Ailesi (уфэнщIын, зэщIэуфэн, зыщIэуфэн) hep ortmek/sarmak — hicbiri "egmek" degil.
 - 130 Шынэн/псы1э: YANLIS dogrulandi. Sozluk: шынэн = korkmak, urkmek. Ailesi: гъэшынэн (korkutmak), къэшынэн (korku hissetmek). Ek: штэн = urkmek, korkmak.
 - Desen: Gishev YANLIS'larinin bir kismi "butun-parca" veya "kok ailesi" karisikligi — dogru form notlari CSV not sutununda.
+
+### Gishev — Paralel DB capraz dogrulamasi (106, 108, 130) — 2026-12-11
+
+- Paralel oturum (Klos/Gemos) uc YANLIS kararini DB'den capraz dogruladi — ucu de YANLIS hukum ile mutabik.
+- 106 Унэ/пэш: пэш -> ROOM ('oda') dogru. унэ кIуэцI DB'de yok — ROOM'a ADY varyant adayi, yazma donuk oldugu icin kuyruga not edildi (islem yok, onay bekleniyor). Bonus: пэш/пэшэ ayrimi dogru kurulu (oda != onder).
+- 108 Уфэн/къэгъэшын: L-UFEN -> COVER zaten dogru. Gishev 'egmek' eslestirmesi hatali, DB'de duzeltilecek sey yok.
+- 130 Шынэн/псы1э: шынэн->FEAR, гъэшынэн->FRIGHTEN, къэшынэн->BE_FRIGHTENED zaten dogru. DB'de duzeltilecek sey yok.
+- Bonus bulgular (takip, duzeltme yok — otorite onayi bekleniyor):
+    - L-SHTEN-ADY (штэн) -> GATHER, tr='alim' — supheli, 'alim' (bilgin) yerine 'alim' (alma) olmali. Ayrica штэн'in "urkmek" duyusu var (satir 130 notu) — iki duyu tek kayit mi, otorite bakacak.
+    - L-KEESHTEN (къэштэн) -> TAKE, tr='kirala' — къэштэн = almak/toplamak (genel), 'kirala' dar olabilir.
+- Gishev taramasi DB dogrulamasi ile kapandi (Batch 1 karar sutunu haric — o bende).
