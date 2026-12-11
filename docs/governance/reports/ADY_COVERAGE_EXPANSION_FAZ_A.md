@@ -24,3 +24,13 @@
 - Uygulama henuz baslamadi — once tarama dogrulanacak.
 
 **Durum:** Faz A ACILDI. Tarama tamam, uygulama bekleniyor.
+
+
+## Kapsam Tespiti (2026-12-11)
+
+- Ham tarama: ADY eksik 13.129 (WIKT 8.910 dahil). ady_gap_list.json ham liste olarak kayitta.
+- Mimar beyanindaki 1.147, mevcut veriden hicbir filtreyle turetilemedi (835 / 1.475 / 4.219 / 13.129 hicbiri 1.147 degil).
+- ady-kbd-eslestirme-ozet.csv 51 satir, ADY kolonu yok — 1.147'nin kaynagi degil.
+- **Onerilen Faz A kapsami:** Non-WIKT + isLemma + ADY eksik = **835 kayit** (ady_gap_faz_a_ONERILEN.json).
+- Mimar 1.147 listesini verirse o liste bu oneriyi ezer.
+- Kapsam mimar onayina kadar UYGULAMA YOK — sadece tarama.
