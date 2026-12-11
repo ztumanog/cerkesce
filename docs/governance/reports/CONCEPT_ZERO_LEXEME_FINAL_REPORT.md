@@ -1137,3 +1137,11 @@ Not: INTERSECTION 40 (tamamı NEPEREH_ önekli) RELINK içinde sayıldı (Seçen
 - validate:data: TUM KONTROLLER GECTI.
 - NOT: concept-tr.json ve concept_mapping.json gitignored (public/data) — P4 canli veride, git'te degil. Commit 9506803b (mesaj P4_EXEC) bu dosyalari icermiyor; icerik git show ile dogrulandi.
 - P4 KAPANDI. Abazekhi defteri kapandi.
+
+### P3 — Dogrulama: zaten uygulanmis (2026-12-11)
+
+- AGIT -> FUNERAL: concept-tr AGIT yok, concepts AGIT yok, lexeme AGIT 0, mapping AGIT->FUNERAL zaten ayarlı. Merge daha once uygulanmis.
+- BROOM -> BROOM_SORGHUM: concept-tr BROOM yok, concepts BROOM yok, lexeme BROOM 0, mapping BROOM->BROOM_SORGHUM zaten ayarlı. Merge daha once uygulanmis.
+- FUNERAL (canon): concept-tr "cenaze, ağıt", concepts active, lexeme 4 (хьэдагъэ, гъыбзэ, щӀэлъхьэ, хьэдэӀусашхэ). Amaltus хьэдагъэ FUNERAL'a bagli — kosul saglanmis.
+- BROOM_SORGHUM (canon): concept-tr "süpürge darısı", concepts active, lexeme 4 (жыхапхъэ vb. sorghum bitkileri).
+- P3 KAPANDI. Islem gerekmez.
