@@ -56,3 +56,10 @@
 - **Not:** 1.283 ham satir -> 702 uygulanan. Fark, paralel oturum beyanina gore uygulanabilir olmayan satirlar (tekrar + kurtarilamayan OCR). Mutabakat teyidi paralel oturumda.
 - **Sayfa tarafi:** Lehceler Arasi bolumu artik dialectVariants.adygheAlt dizisini de gosterebilir.
 - **Hat 1 (835 onerilen kapsam):** Hala oneri durumunda, uygulanmadi. Gishev hatti kapandigi icin 835 ile Gishev havuzu ortusme kontrolu yapildiktan sonra degerlendirilecek.
+
+
+## OCR Duzeltme: U+0406 -> U+0456 Bugi (2026-12-11)
+
+- Ilk uygulamada (5aaa60b2, lexemes.json ICERIYOR) SAFE_MAP'ta U+0406 (Kiril I) eksikti; circ_lower onu U+0456'ya cevirdi.
+- 17 formun son harfi U+0456 (і) olarak yazildi; dogrusu U+04C0 (Ӏ, palochka). Takip commitinde duzeltildi.
+- Kok neden cozumu: Gelecek scriptlerde SAFE_MAP'a U+0406 -> U+04C0 eklenecek, U+0406 OCR_CHARS'a eklenecek.
