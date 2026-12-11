@@ -43,3 +43,16 @@
 - **Hat 2 — Gishev hatti (1.147 havuz):** Paralel oturum. Pilot 42 (f6bb7c1c) + OCR kurtarma 1 = 43 uygulandi. Kalan ~1.283 ikinci es anlamli, adygheAlt sema kararinda takili (5a0234fb).
 - **Kural:** Hat 1 uygulanmadan once Hat 2 havuzuyla ortusme kontrolu zorunlu — ayni kayda iki kez ADY yazilmaz.
 - **Oncelik:** Mimar adygheAlt sema karari. Karar cikmadan Hat 1'e uygulama yok.
+
+
+## ADY Gap Programi Tamamlandi (2026-12-11, efa0d91b)
+
+- **Pilot (f6bb7c1c + 5a0234fb):** 43 yeni adyghe varyanti.
+- **Dalga 3 (efa0d91b):** 702 ek es anlamli, 624 lexeme (560 tek, 64 iki+, en fazla 6).
+- **Toplam:** 745 yeni Adige karsiligi.
+- **Sema:** dialectVariants.adygheAlt: string[] — geriye donuk uyumlu, mevcut adyghe tek dizge kaliyor.
+- **Yapi karari:** Veri dagilimina gore belirlendi (64 lexeme 2+ ek form tasidigi icin tek dizge yetmezdi, dizi secildi).
+- **Dogrulama:** stabilite kontrolu + .bak + atomik compact, validate:data 29/29 PASS, service testleri PASS.
+- **Not:** 1.283 ham satir -> 702 uygulanan. Fark, paralel oturum beyanina gore uygulanabilir olmayan satirlar (tekrar + kurtarilamayan OCR). Mutabakat teyidi paralel oturumda.
+- **Sayfa tarafi:** Lehceler Arasi bolumu artik dialectVariants.adygheAlt dizisini de gosterebilir.
+- **Hat 1 (835 onerilen kapsam):** Hala oneri durumunda, uygulanmadi. Gishev hatti kapandigi icin 835 ile Gishev havuzu ortusme kontrolu yapildiktan sonra degerlendirilecek.
