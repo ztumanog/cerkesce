@@ -1,0 +1,797 @@
+{
+  "loan_compound": {
+    "count": 46,
+    "records": [
+      {
+        "index": 17205,
+        "id": "L-PIONERVOZHATE",
+        "form": "пионервожатэ",
+        "pos": "noun",
+        "root": null,
+        "derivation": null,
+        "meaning": "izci lideri, piyoner önderi",
+        "notes": "Kaynak: 5.Ady-Rus_Qarden.json"
+      },
+      {
+        "index": 20022,
+        "id": "L-FORMENSHE",
+        "form": "формэншэ",
+        "pos": "adj",
+        "root": null,
+        "derivation": null,
+        "meaning": "biçimsiz, şekilsiz",
+        "notes": "Kaynak: 5.Ady-Rus_Qarden.json"
+      },
+      {
+        "index": 20147,
+        "id": "L-PODGUZNIK",
+        "form": "подгузник",
+        "pos": "noun",
+        "root": null,
+        "derivation": null,
+        "meaning": "bebek bezi, kundak bezi",
+        "notes": "Kaynak: 19.Kbd-Ru-2-Jonty.json"
+      },
+      {
+        "index": 20205,
+        "id": "L-PAPIROSYLHE",
+        "form": "папиросылъэ",
+        "pos": "noun",
+        "root": null,
+        "derivation": null,
+        "meaning": "sigaralık, sigara mahfazası",
+        "notes": "Kaynak: 5.Ady-Rus_Qarden.json"
+      },
+      {
+        "index": 21403,
+        "id": "L-PARTEGHU",
+        "form": "партэгъу",
+        "pos": "noun",
+        "root": null,
+        "derivation": null,
+        "meaning": "sıra arkadaşı; kapı komşusu",
+        "notes": "Kaynak: 5.Ady-Rus_Qarden.json"
+      },
+      {
+        "index": 21755,
+        "id": "L-PERVOBYTNE",
+        "form": "первобытнэ",
+        "pos": "noun",
+        "root": null,
+        "derivation": null,
+        "meaning": "ilkel, iptidai, ilk çağlara ait",
+        "notes": "Kaynak: 5.Ady-Rus_Qarden.json"
+      },
+      {
+        "index": 22576,
+        "id": "L-POLITBYURO",
+        "form": "политбюро",
+        "pos": "noun",
+        "root": null,
+        "derivation": null,
+        "meaning": "politbüro",
+        "notes": "Kaynak: 19.Kbd-Ru-2-Jonty.json"
+      },
+      {
+        "index": 22594,
+        "id": "L-PRISYAZHNEXER",
+        "form": "присяжнэхэр",
+        "pos": "noun",
+        "root": null,
+        "derivation": null,
+        "meaning": "jüri heyeti, yeminli yargı kurulu",
+        "notes": "Kaynak: 19.Kbd-Ru-2-Jonty.json"
+      },
+      {
+        "index": 23026,
+        "id": "L-FASTFUD",
+        "form": "фастфуд",
+        "pos": "noun",
+        "root": null,
+        "derivation": null,
+        "meaning": "hazır yemek",
+        "notes": "Kaynak: 19.Kbd-Ru-2-Jonty.json"
+      },
+      {
+        "index": 23037,
+        "id": "L-FINANSXER",
+        "form": "финансхэр",
+        "pos": "noun",
+        "root": null,
+        "derivation": null,
+        "meaning": "finans",
+        "notes": "Kaynak: 19.Kbd-Ru-2-Jonty.json"
+      },
+      {
+        "index": 23378,
+        "id": "L-PROFSOYUZ",
+        "form": "профсоюз",
+        "pos": "noun",
+        "root": null,
+        "derivation": null,
+        "meaning": "sendıka",
+        "notes": "Kaynak: 20.Kbd-Ru-Jonty.json"
+      },
+      {
+        "index": 23379,
+        "id": "L-PROFSOYUZNE",
+        "form": "профсоюзнэ",
+        "pos": "noun",
+        "root": null,
+        "derivation": null,
+        "meaning": "sendikal, sendikaya ait",
+        "notes": "Kaynak: 5.Ady-Rus_Qarden.json"
+      },
+      {
+        "index": 24268,
+        "id": "L-PERVOISTOCHNIK",
+        "form": "первоисточник",
+        "pos": "noun",
+        "root": null,
+        "derivation": null,
+        "meaning": "ana kaynak, birincil kaynak, asıl menşe",
+        "notes": "Kaynak: 5.Ady-Rus_Qarden.json"
+      },
+      {
+        "index": 24285,
+        "id": "L-PODSTANTSIE",
+        "form": "подстанцие",
+        "pos": "noun",
+        "root": null,
+        "derivation": null,
+        "meaning": "trafo merkezi, elektrik alt istasyonu",
+        "notes": "Kaynak: 5.Ady-Rus_Qarden.json"
+      },
+      {
+        "index": 24286,
+        "id": "L-PODSTROCHNIK",
+        "form": "подстрочник",
+        "pos": "noun",
+        "root": null,
+        "derivation": null,
+        "meaning": "kelimesi kelimesine çeviri, satır altı çeviri",
+        "notes": "Kaynak: 5.Ady-Rus_Qarden.json"
+      },
+      {
+        "index": 24287,
+        "id": "L-PODSHIPNIK",
+        "form": "подшипник",
+        "pos": "noun",
+        "root": null,
+        "derivation": null,
+        "meaning": "rulman, yatak",
+        "notes": "Kaynak: 5.Ady-Rus_Qarden.json"
+      },
+      {
+        "index": 24289,
+        "id": "L-POLIGRAFIE",
+        "form": "полиграфие",
+        "pos": "noun",
+        "root": null,
+        "derivation": null,
+        "meaning": "matbaacılık, basım sanayii (poligrafi)",
+        "notes": "Kaynak: 5.Ady-Rus_Qarden.json"
+      },
+      {
+        "index": 24291,
+        "id": "L-POLITOTDEL",
+        "form": "политотдел",
+        "pos": "noun",
+        "root": null,
+        "derivation": null,
+        "meaning": "siyasi şube, siyaset dairesi",
+        "notes": "Kaynak: 5.Ady-Rus_Qarden.json"
+      },
+      {
+        "index": 24292,
+        "id": "L-POLITRUK",
+        "form": "политрук",
+        "pos": "noun",
+        "root": null,
+        "derivation": null,
+        "meaning": "siyasi komiser, ordu siyasi rehberi (tar.)",
+        "notes": "Kaynak: 5.Ady-Rus_Qarden.json"
+      },
+      {
+        "index": 24293,
+        "id": "L-POLITSOSTAV",
+        "form": "политсостав",
+        "pos": "noun",
+        "root": null,
+        "derivation": null,
+        "meaning": "siyasi kadro, siyasi görevli heyeti",
+        "notes": "Kaynak: 5.Ady-Rus_Qarden.json"
+      },
+      {
+        "index": 24294,
+        "id": "L-POLITSHKOL",
+        "form": "политшкол",
+        "pos": "noun",
+        "root": null,
+        "derivation": null,
+        "meaning": "siyaset okulu, siyasi eğitim kursu",
+        "notes": "Kaynak: 5.Ady-Rus_Qarden.json"
+      },
+      {
+        "index": 24295,
+        "id": "L-POLITEKONOMIE",
+        "form": "политэкономие",
+        "pos": "noun",
+        "root": null,
+        "derivation": null,
+        "meaning": "siyasi iktisat, ekonomi politik",
+        "notes": "Kaynak: 5.Ady-Rus_Qarden.json"
+      },
+      {
+        "index": 24296,
+        "id": "L-POLITEMIGRANT",
+        "form": "политэмигрант",
+        "pos": "noun",
+        "root": null,
+        "derivation": null,
+        "meaning": "siyasi mülteci, siyasi sürgün",
+        "notes": "Kaynak: 5.Ady-Rus_Qarden.json"
+      },
+      {
+        "index": 24297,
+        "id": "L-POLPRED",
+        "form": "полпред",
+        "pos": "noun",
+        "root": null,
+        "derivation": null,
+        "meaning": "sefır",
+        "notes": "Kaynak: 5.Ady-Rus_Qarden.json"
+      },
+      {
+        "index": 24298,
+        "id": "L-POLPREDSTVE",
+        "form": "полпредствэ",
+        "pos": "noun",
+        "root": null,
+        "derivation": null,
+        "meaning": "yetkili temsilcilik, büyükelçilik heyeti",
+        "notes": "Kaynak: 5.Ady-Rus_Qarden.json"
+      },
+      {
+        "index": 24299,
+        "id": "L-POLUSTANOK",
+        "form": "полустанок",
+        "pos": "noun",
+        "root": null,
+        "derivation": null,
+        "meaning": "halt (small railway-station).",
+        "notes": "Kaynak: 5.Ady-Rus_Qarden.json"
+      },
+      {
+        "index": 24301,
+        "id": "L-PORTVEYN",
+        "form": "портвейн",
+        "pos": "verb",
+        "root": null,
+        "derivation": null,
+        "meaning": "Porto şarabı, tatlı kırmızı şarap",
+        "notes": "Kaynak: 5.Ady-Rus_Qarden.json"
+      },
+      {
+        "index": 24306,
+        "id": "L-POCHVOVED",
+        "form": "почвовед",
+        "pos": "noun",
+        "root": null,
+        "derivation": null,
+        "meaning": "pedolog",
+        "notes": "Kaynak: 5.Ady-Rus_Qarden.json"
+      },
+      {
+        "index": 24307,
+        "id": "L-PRAVOVED",
+        "form": "правовед",
+        "pos": "noun",
+        "root": null,
+        "derivation": null,
+        "meaning": "hukukçu, hukuk bilgini, fakih",
+        "notes": "Kaynak: 5.Ady-Rus_Qarden.json"
+      },
+      {
+        "index": 24313,
+        "id": "L-PRINTSIPYNSHE",
+        "form": "принципыншэ",
+        "pos": "adj",
+        "root": null,
+        "derivation": null,
+        "meaning": "ilkesiz, prensipsiz, tutarsız",
+        "notes": "Kaynak: 5.Ady-Rus_Qarden.json"
+      },
+      {
+        "index": 24324,
+        "id": "L-PROFKOM",
+        "form": "профком",
+        "pos": "noun",
+        "root": null,
+        "derivation": null,
+        "meaning": "yerel sendika komitesi",
+        "notes": "Kaynak: 5.Ady-Rus_Qarden.json"
+      },
+      {
+        "index": 24325,
+        "id": "L-PROFORG",
+        "form": "профорг",
+        "pos": "noun",
+        "root": null,
+        "derivation": null,
+        "meaning": "sendika örgütleyicisi, sendika temsilcisi",
+        "notes": "Kaynak: 5.Ady-Rus_Qarden.json"
+      },
+      {
+        "index": 24554,
+        "id": "L-FABZAVKOM",
+        "form": "фабзавком",
+        "pos": "noun",
+        "root": null,
+        "derivation": null,
+        "meaning": "fabrika sendika komitesi",
+        "notes": "Kaynak: 5.Ady-Rus_Qarden.json"
+      },
+      {
+        "index": 24578,
+        "id": "L-FILANTROPIE",
+        "form": "филантропие",
+        "pos": "noun",
+        "root": null,
+        "derivation": null,
+        "meaning": "fılantropı",
+        "notes": "Kaynak: 5.Ady-Rus_Qarden.json"
+      },
+      {
+        "index": 24580,
+        "id": "L-FININSPEKTOR",
+        "form": "фининспектор",
+        "pos": "noun",
+        "root": null,
+        "derivation": null,
+        "meaning": "maliye müfettişi, vergi denetmeni",
+        "notes": "Kaynak: 5.Ady-Rus_Qarden.json"
+      },
+      {
+        "index": 24581,
+        "id": "L-FLAGMAN",
+        "form": "флагман",
+        "pos": "verb",
+        "root": null,
+        "derivation": null,
+        "meaning": "amiral gemisi, sancak gemisi, önder",
+        "notes": "Kaynak: 5.Ady-Rus_Qarden.json"
+      },
+      {
+        "index": 24583,
+        "id": "L-FLOTOVODETS",
+        "form": "флотоводец",
+        "pos": "noun",
+        "root": null,
+        "derivation": null,
+        "meaning": "donanma komutanı, amiral",
+        "notes": "Kaynak: 5.Ady-Rus_Qarden.json"
+      },
+      {
+        "index": 24596,
+        "id": "L-FRAZEOLOGIE",
+        "form": "фразеологие",
+        "pos": "noun",
+        "root": null,
+        "derivation": null,
+        "meaning": "frazeolojı",
+        "notes": "Kaynak: 5.Ady-Rus_Qarden.json"
+      },
+      {
+        "index": 25203,
+        "id": "L-PLEY-OFF",
+        "form": "плей-офф",
+        "pos": "noun",
+        "root": null,
+        "derivation": null,
+        "meaning": "rövanş",
+        "notes": "Kaynak: 19.Kbd-Ru-2-Jonty.json | öncelik: 3 | kavram: 1 | POS otomatik (doğrulanmalı)"
+      },
+      {
+        "index": 25205,
+        "id": "L-POLITSAY-TS-YXUBZ",
+        "form": "полицай-цӀыхубз",
+        "pos": "noun",
+        "root": null,
+        "derivation": null,
+        "meaning": "kadın polis, polis memuresi",
+        "notes": "Kaynak: 20.Kbd-Ru-Jonty.json | öncelik: 3 | kavram: 1 | POS otomatik (doğrulanmalı)"
+      },
+      {
+        "index": 27459,
+        "id": "L-WIKT-KBD-28419",
+        "form": "французхэр",
+        "pos": "noun",
+        "root": null,
+        "derivation": null,
+        "meaning": "Fransızlar, Fransız ulusu",
+        "notes": "Paket 6B: WF-FRANTS (французхэр)."
+      },
+      {
+        "index": 28344,
+        "id": "L-WIKT-KBD-29305",
+        "form": "фейдэншэ",
+        "pos": "adj",
+        "root": null,
+        "derivation": null,
+        "meaning": "kârsız, verimsiz, faydasız",
+        "notes": "Wiktionary doğrulamalı aktarım. Фейдэ зимыӀэ, хэхъуэ гуэр къэзымыхь."
+      },
+      {
+        "index": 28345,
+        "id": "L-WIKT-KBD-29306",
+        "form": "фейдэншэу",
+        "pos": "adv",
+        "root": null,
+        "derivation": null,
+        "meaning": "boşuna, faydasız yere, nafile",
+        "notes": "Wiktionary doğrulamalı aktarım. Сэбэпыншэу, къикӀ щымыӀэу."
+      },
+      {
+        "index": 28972,
+        "id": "L-WIKT-KBD-29945",
+        "form": "фейдэншагъэ",
+        "pos": "noun",
+        "root": null,
+        "derivation": null,
+        "meaning": "kârsızlık, verimsizlik, faydasızlık",
+        "notes": "Wiktionary doğrulamalı aktarım. Фейдэншэ псалъэм къытекӀа щыӀэцӀэ."
+      },
+      {
+        "index": 38510,
+        "id": "L-FOTOKOPI",
+        "form": "фотокопи",
+        "pos": "noun",
+        "root": null,
+        "derivation": null,
+        "meaning": "fotokopi çekimi, suret çıkarma",
+        "notes": "Uluslararası / Rusça ödünç | Paket 6C: WF-FOTOKOPI ödünç kelime ailesi."
+      },
+      {
+        "index": 38537,
+        "id": "L-FETYDZHENYPSHCH",
+        "form": "фэтыджэныпщ",
+        "pos": "noun",
+        "root": null,
+        "derivation": null,
+        "meaning": "gazölçer, akaryakıt sayacı",
+        "notes": "Paket 3D: R-FE / WF-FA (фэтыджэн loanword + пщ ölçü; adigebze.org Abaze: gazölçer)."
+      }
+    ]
+  },
+  "borrowed": {
+    "count": 11,
+    "records": [
+      {
+        "index": 976,
+        "id": "L-PACHYHE",
+        "form": "пачъыхьэ",
+        "pos": "noun",
+        "root": "пачъ",
+        "derivation": {
+          "rootIds": [],
+          "morphemeIds": [],
+          "rule": "root"
+        },
+        "meaning": "sultan, hakan, hükümdar (Adığece)",
+        "notes": "Corpus v1.0 (freq: 232, lang: ady, source: 30.Ady-Rus_ThreeVolumes)"
+      },
+      {
+        "index": 1971,
+        "id": "L-PACHYH",
+        "form": "пачъыхь",
+        "pos": "noun",
+        "root": "пачъ",
+        "derivation": {
+          "rootIds": [],
+          "morphemeIds": [],
+          "rule": "borrowed"
+        },
+        "meaning": "hudavendıgâr",
+        "notes": "Corpus v1.0 (freq: 30, lang: ady, source: 0.Ady-Ady_AIG)"
+      },
+      {
+        "index": 4452,
+        "id": "L-PACHYHAGHU",
+        "form": "пачъыхьагъу",
+        "pos": "noun",
+        "root": "пачъ",
+        "derivation": {
+          "rootIds": [],
+          "morphemeIds": [],
+          "rule": "borrowed+suffix"
+        },
+        "meaning": "hükümdarlık",
+        "notes": "Corpus v1.0 (freq: 9, lang: ady, source: 0.Ady-Ady_AIG)"
+      },
+      {
+        "index": 23038,
+        "id": "L-FINAR",
+        "form": "финар",
+        "pos": "noun",
+        "root": null,
+        "derivation": null,
+        "meaning": "fener, asma lamba",
+        "notes": "Kaynak: 19.Kbd-Ru-2-Jonty.json"
+      },
+      {
+        "index": 23052,
+        "id": "L-FRANDZHEY",
+        "form": "франджей",
+        "pos": "propn",
+        "root": null,
+        "derivation": null,
+        "meaning": "Fransa (yerli telaffuz)",
+        "notes": "Kaynak: 6.Ady-Rus_Sherdjes.json"
+      },
+      {
+        "index": 25321,
+        "id": "L-AUTO-00090",
+        "form": "пынджыр",
+        "pos": "noun",
+        "root": null,
+        "derivation": null,
+        "meaning": "pencere camı",
+        "notes": "[PDF] Abaze + Teshu + Huvaj (ev+kalp)"
+      },
+      {
+        "index": 27458,
+        "id": "L-WIKT-KBD-28418",
+        "form": "франджы",
+        "pos": "noun",
+        "root": null,
+        "derivation": null,
+        "meaning": "Fransız, Fransız halkı",
+        "notes": null
+      },
+      {
+        "index": 29582,
+        "id": "L-WIKT-KBD-30559",
+        "form": "пӀэтӀрэжуз",
+        "pos": "noun",
+        "root": null,
+        "derivation": null,
+        "meaning": "Mart sonu veya Nisan başında görülen bahar soğuğu",
+        "notes": "Wiktionary doğrulamalı aktarım. Гъатхэпэм деж (мартым и кӀэухым) къэхъуж щӀыӀэ кӀапэ, бэдрэжуз. | Paket 6C: WF-P1ET1REZHUZ ödünç kelime ailesi."
+      },
+      {
+        "index": 29610,
+        "id": "L-WIKT-KBD-30589",
+        "form": "фасикъ",
+        "pos": "noun",
+        "root": null,
+        "derivation": null,
+        "meaning": "üstüpürcü, kılıksız kimse; bağnaz, fanatik",
+        "notes": "Wiktionary doğrulamalı aktarım. Хуабжьу фейцей, теплъаджэ. | Paket 6C: WF-FASIK ödünç kelime ailesi."
+      },
+      {
+        "index": 37785,
+        "id": "L-PASTYRMA",
+        "form": "пастырма",
+        "pos": "noun",
+        "root": null,
+        "derivation": null,
+        "meaning": "pastırma",
+        "notes": null
+      },
+      {
+        "index": 39383,
+        "id": "L-FRENDZHKHEM",
+        "form": "фрэнджхэм",
+        "pos": "noun",
+        "root": null,
+        "derivation": null,
+        "meaning": "Fransızlar",
+        "notes": null
+      }
+    ]
+  },
+  "proper_noun": {
+    "count": 9,
+    "records": [
+      {
+        "index": 12602,
+        "id": "L-PKHETS-YCH",
+        "form": "ПхъэцӀыч",
+        "pos": "noun",
+        "root": null,
+        "derivation": null,
+        "meaning": "Kastanet",
+        "notes": "Kaynak: 1.Ady-Ady_AP.json, 5.Ady-Rus_Qarden.json"
+      },
+      {
+        "index": 12684,
+        "id": "L-P-ASTE",
+        "form": "ПӀастэ",
+        "pos": "noun",
+        "root": "пӀаст",
+        "derivation": null,
+        "meaning": "Kaçamak",
+        "notes": "Kaynak: 1.Ady-Ady_AP.json"
+      },
+      {
+        "index": 12685,
+        "id": "L-P-UR",
+        "form": "ПӀур",
+        "pos": "noun",
+        "root": "пӀ",
+        "derivation": null,
+        "meaning": "Evlatlık",
+        "notes": null
+      },
+      {
+        "index": 12686,
+        "id": "L-P-YZHYN",
+        "form": "ПӀыжын",
+        "pos": "verb",
+        "root": "пӀ",
+        "derivation": null,
+        "meaning": "Yetiştirip büyütmek",
+        "notes": null
+      },
+      {
+        "index": 12687,
+        "id": "L-P-EGU",
+        "form": "ПӀэгу",
+        "pos": "propn",
+        "root": null,
+        "derivation": null,
+        "meaning": "Yatak ortası",
+        "notes": null
+      },
+      {
+        "index": 12689,
+        "id": "L-P-EP-E",
+        "form": "ПӀэпӀэ",
+        "pos": "propn",
+        "root": null,
+        "derivation": null,
+        "meaning": "Narin, hassas",
+        "notes": null
+      },
+      {
+        "index": 12690,
+        "id": "L-P-UNYGHE",
+        "form": "ПӀуныгъэ",
+        "pos": "propn",
+        "root": "пӀу",
+        "derivation": null,
+        "meaning": "Eğitme, yetiştirme",
+        "notes": null
+      },
+      {
+        "index": 13970,
+        "id": "L-F-ESHCHYN",
+        "form": "фӀэщын",
+        "pos": "verb",
+        "root": null,
+        "derivation": null,
+        "meaning": "ad koymak, isim veya lakap takmak",
+        "notes": "Kaynak: 1.Ady-Ady_AP.json, 19.Kbd-Ru-2-Jonty.json"
+      },
+      {
+        "index": 26695,
+        "id": "L-PSHCHYZHY",
+        "form": "Пщыжьы",
+        "pos": "propn",
+        "root": null,
+        "derivation": null,
+        "meaning": "Erik",
+        "notes": "Bitki. Latince: Prunus domestica. Kaynak: Hakun Beresbiy 1992 (OCR)"
+      }
+    ]
+  },
+  "affix": {
+    "count": 3,
+    "records": [
+      {
+        "index": 25017,
+        "id": "L-PXY",
+        "form": "пхы-",
+        "pos": "prefix",
+        "root": null,
+        "derivation": null,
+        "meaning": "içinden, arasından geçme hareketini belirten fiil öneki",
+        "notes": "Kaynak: 1.Ady-Ady_AP.json, 5.Ady-Rus_Qarden.json | öncelik: 8 | kavram: 4 | POS otomatik (doğrulanmalı) | Paket 4A: Yeni kök R-PXY; WF-PXY bağlandı; bozuk tr='olumsuzluk' düzeltildi (adigebze.org Багъы П.М.)."
+      },
+      {
+        "index": 25088,
+        "id": "L-F-E-KBD",
+        "form": "фӀэ-",
+        "pos": "prefix",
+        "root": null,
+        "derivation": null,
+        "meaning": "fiil öneki: üstünde/ucunda olma, ayrılma veya irade dışı eylem",
+        "notes": "Kaynak: 5.Ady-Rus_Qarden.json | öncelik: 4 | kavram: 2 | POS otomatik (doğrulanmalı) | Paket 4A: Yeni kök R-F-E; WF-F-E-KBD bağlandı (adigebze.org Багъы П.М.)."
+      },
+      {
+        "index": 25210,
+        "id": "L-PYRY",
+        "form": "пыры-",
+        "pos": "prefix",
+        "root": null,
+        "derivation": null,
+        "meaning": "üstünden, ötesine geçme/aşma belirten fiil öneki",
+        "notes": "Kaynak: 5.Ady-Rus_Qarden.json | öncelik: 3 | kavram: 1 | POS otomatik (doğrulanmalı) | Paket 4A: Yeni kök R-PYRY; WF-PYRY bağlandı; bozuk tr='olumsuzluk' düzeltildi."
+      }
+    ]
+  },
+  "hybrid": {
+    "count": 2,
+    "records": [
+      {
+        "index": 31524,
+        "id": "L-WIKT-KBD-32504",
+        "form": "фӀэкъабылын",
+        "pos": "verb",
+        "root": null,
+        "derivation": null,
+        "meaning": "doğru ve makul bulmak, hak vermek",
+        "notes": "Wiktionary dogrulamali aktarim. Зыгуэрым тэмэму, захуэу, хъуну къилъытэн, абы игу нэсын. | Paket 4A: Yeni ödünç kök R-LOAN-QABYL + WF-LOAN-QABYL (adigebze.org Багъы П.М. + БищӀо Б.Ч.)."
+      },
+      {
+        "index": 31558,
+        "id": "L-WIKT-KBD-32538",
+        "form": "фӀэхьэлэмэтын",
+        "pos": "verb",
+        "root": null,
+        "derivation": null,
+        "meaning": "ilginç veya şaşırtıcı gelmek",
+        "notes": "Wiktionary dogrulamali aktarim. Зыгуэрым телъыджэ, гъэщӀэгъуэн щыхъун. | Paket 4A: R-LOAN-ALAMAT / WF-LOAN-ALAMAT (хьэлэмэт + фӀэ-; adigebze.org Багъы П.М. + БищӀо Б.Ч.)."
+      }
+    ]
+  },
+  "variant": {
+    "count": 2,
+    "records": [
+      {
+        "index": 40254,
+        "id": "L-KBDNEW-40963",
+        "form": "пщӀэнукъым",
+        "pos": "adv",
+        "root": "щӀэ",
+        "derivation": {
+          "rootIds": [
+            "R-SH1E"
+          ]
+        },
+        "meaning": "belki, olabilir, ola ki",
+        "notes": "KBD-101-150 curate, kaynak: 13.Kbd-Ar-Jonty.json;14.Kbd-En-2-Jonty.json;15.Kbd-En-Jonty.json;19.Kbd-Ru-2-Jonty.json;20.Kbd-Ru-Jonty.json;21.Kbd-Tu-Jonty.json, POS dogrulanacak"
+      },
+      {
+        "index": 40259,
+        "id": "L-KBDNEW-40971",
+        "form": "пӀэщӀэрыщӀэ",
+        "pos": "adv",
+        "root": "пӀащӀ",
+        "derivation": {
+          "rootIds": [
+            "R-P1ASHCH1"
+          ]
+        },
+        "meaning": "sabırsızca, aceleyle",
+        "notes": "KBD-101-150 curate, kaynak: 15.Kbd-En-Jonty.json;20.Kbd-Ru-Jonty.json, POS dogrulanacak"
+      }
+    ]
+  },
+  "noise": {
+    "count": 1,
+    "records": [
+      {
+        "index": 2015,
+        "id": "L-P",
+        "form": "п",
+        "pos": "symbol",
+        "root": "п",
+        "derivation": null,
+        "meaning": "Kabardey-Çerkes alfabesinin 33. harfi",
+        "notes": "Corpus v1.0 (freq: 28, lang: kbd, source: 1.Ady-Ady_AP)"
+      }
+    ]
+  }
+}

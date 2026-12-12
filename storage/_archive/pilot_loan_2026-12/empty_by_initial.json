@@ -1,0 +1,823 @@
+{
+  "total_empty": 11305,
+  "counts": {
+    "к": 2633,
+    "з": 2365,
+    "х": 1029,
+    "щ": 699,
+    "г": 520,
+    "т": 423,
+    "е": 409,
+    "д": 398,
+    "ӏ": 307,
+    "у": 304,
+    "л": 303,
+    "б": 291,
+    "и": 277,
+    "ш": 269,
+    "м": 264,
+    "н": 219,
+    "ж": 217,
+    "а": 86,
+    "ц": 75,
+    "с": 73,
+    "я": 56,
+    "в": 43,
+    "ч": 37,
+    "о": 4,
+    "э": 2,
+    "р": 2
+  },
+  "samples": {
+    "х": [
+      {
+        "index": 26988,
+        "id": "L-KBD-HELHHAUE",
+        "form": "хэлъхьауэ",
+        "meaning": "eklenmiş olarak, içine konulmuş halde, (başını) eğmiş olarak"
+      },
+      {
+        "index": 27018,
+        "id": "L-BOTANIK-KBD-28013",
+        "form": "хъуамбэ",
+        "meaning": "yaprak lopu"
+      },
+      {
+        "index": 27049,
+        "id": "L-WIKT-KBD-28007",
+        "form": "хьэпӀацӀэ",
+        "meaning": "kurtçuk, larva, tırtıl; ipek böceği tırtılı"
+      },
+      {
+        "index": 27050,
+        "id": "L-WIKT-KBD-28008",
+        "form": "хьэщхъурыӀуэ",
+        "meaning": "kuduz"
+      },
+      {
+        "index": 27051,
+        "id": "L-WIKT-KBD-28009",
+        "form": "хэщӀапӀэ",
+        "meaning": "sığınak, barınak"
+      }
+    ],
+    "г": [
+      {
+        "index": 26989,
+        "id": "L-ADY-GOYUN",
+        "form": "гоӀун",
+        "meaning": "geçimli, tatlı dilli, hoşgörülü, sempatik"
+      },
+      {
+        "index": 26999,
+        "id": "L-BOTANIK-KBD-27991",
+        "form": "гъэгъэсхьэн",
+        "meaning": "fide"
+      },
+      {
+        "index": 27035,
+        "id": "L-WIKT-KBD-27993",
+        "form": "гущӀэгъуншэ",
+        "meaning": "merhametsiz"
+      },
+      {
+        "index": 27098,
+        "id": "L-WIKT-KBD-28057",
+        "form": "гуакӀуагъ",
+        "meaning": "çekicilik"
+      },
+      {
+        "index": 27099,
+        "id": "L-WIKT-KBD-28058",
+        "form": "гуакӀуагъэ",
+        "meaning": "çekicilik, gönül çelicilik"
+      }
+    ],
+    "а": [
+      {
+        "index": 26990,
+        "id": "L-BOTANIK-S17-27980",
+        "form": "абазэкхъуей",
+        "meaning": "Mauritanya ebegümeci"
+      },
+      {
+        "index": 26991,
+        "id": "L-BOTANIK-S17-27981",
+        "form": "абрикосжыг",
+        "meaning": "adi kayısı ağacı (KBD, Prunus armeniaca)"
+      },
+      {
+        "index": 26992,
+        "id": "L-BOTANIK-S17-27983",
+        "form": "абрикозей",
+        "meaning": "kayısı ağacı (ağız)"
+      },
+      {
+        "index": 26993,
+        "id": "L-BOTANIK-S17-27984",
+        "form": "абрикозжыг",
+        "meaning": "kayısı ağacı (diyalekt)"
+      },
+      {
+        "index": 26995,
+        "id": "L-BOTANIK-S17-27986",
+        "form": "аблэкосей",
+        "meaning": "kayısı ağacı (Besleney)"
+      }
+    ],
+    "б": [
+      {
+        "index": 26998,
+        "id": "L-BOTANIK-KBD-27990",
+        "form": "бынжь",
+        "meaning": "embriyo, tohum taslağı"
+      },
+      {
+        "index": 27026,
+        "id": "L-BOTANIK-S30-28016",
+        "form": "балийжыг",
+        "meaning": "vişne ağacı (baliyjığ)"
+      },
+      {
+        "index": 27027,
+        "id": "L-BOTANIK-S30-28017",
+        "form": "балийбэрысей",
+        "meaning": "kuş kirazı ağacı (bot. Prunus avium)"
+      },
+      {
+        "index": 27028,
+        "id": "L-BOTANIK-S30-28018",
+        "form": "балыджашхуэ",
+        "meaning": "kara turp, iri turp"
+      },
+      {
+        "index": 27029,
+        "id": "L-BOTANIK-S30-28019",
+        "form": "банадэгу",
+        "meaning": "domuz pıtrağı"
+      }
+    ],
+    "ж": [
+      {
+        "index": 27000,
+        "id": "L-BOTANIK-KBD-27992",
+        "form": "жалкъ",
+        "meaning": "kurumuş mısır veya ayçiçeği sapı"
+      },
+      {
+        "index": 27001,
+        "id": "L-BOTANIK-KBD-27993",
+        "form": "жыгдажей",
+        "meaning": "sarmaşık, liana"
+      },
+      {
+        "index": 27002,
+        "id": "L-BOTANIK-KBD-27995",
+        "form": "жыг гъэрысэ",
+        "meaning": "kültür ağaçları"
+      },
+      {
+        "index": 27131,
+        "id": "L-WIKT-KBD-28091",
+        "form": "жузымей",
+        "meaning": "üzüm asması"
+      },
+      {
+        "index": 27132,
+        "id": "L-WIKT-KBD-28092",
+        "form": "жумартагъ",
+        "meaning": "cömertlik, iyilikseverlik (jumartağ)"
+      }
+    ],
+    "к": [
+      {
+        "index": 27003,
+        "id": "L-BOTANIK-KBD-27996",
+        "form": "куанда",
+        "meaning": "çalı, otsu bitki çalılığı"
+      },
+      {
+        "index": 27004,
+        "id": "L-BOTANIK-KBD-27997",
+        "form": "кумыла",
+        "meaning": "bitki özü"
+      },
+      {
+        "index": 27005,
+        "id": "L-BOTANIK-KBD-27999",
+        "form": "купса",
+        "meaning": "çiçek sapı sürgünü"
+      },
+      {
+        "index": 27006,
+        "id": "L-BOTANIK-KBD-28001",
+        "form": "кърабзий",
+        "meaning": "telek yaprak"
+      },
+      {
+        "index": 27007,
+        "id": "L-BOTANIK-KBD-28002",
+        "form": "къыкӀыкӀа",
+        "meaning": "filiz"
+      }
+    ],
+    "л": [
+      {
+        "index": 27011,
+        "id": "L-BOTANIK-KBD-28006",
+        "form": "лъабжьажь",
+        "meaning": "köksap, rizom"
+      },
+      {
+        "index": 27012,
+        "id": "L-BOTANIK-KBD-28007",
+        "form": "лъабжьщӀэкӀэ",
+        "meaning": "yumru, yumrulu bitki"
+      },
+      {
+        "index": 27013,
+        "id": "L-BOTANIK-KBD-28008",
+        "form": "лъэпкъыщӀэ",
+        "meaning": "familya adı"
+      },
+      {
+        "index": 27014,
+        "id": "L-BOTANIK-KBD-28009",
+        "form": "лъэпкъыгъуэцӀэ",
+        "meaning": "cins adı"
+      },
+      {
+        "index": 27015,
+        "id": "L-BOTANIK-KBD-28010",
+        "form": "лӀэужьыгъуэцӀэ",
+        "meaning": "tür adı"
+      }
+    ],
+    "н": [
+      {
+        "index": 27016,
+        "id": "L-BOTANIK-KBD-28011",
+        "form": "нартыхущхьэц",
+        "meaning": "mısır püskülü"
+      },
+      {
+        "index": 27042,
+        "id": "L-WIKT-KBD-28000",
+        "form": "нэгъу",
+        "meaning": "kuş taşlığı, kursak"
+      },
+      {
+        "index": 27197,
+        "id": "L-WIKT-KBD-28157",
+        "form": "накӀэф",
+        "meaning": "ağızlı"
+      },
+      {
+        "index": 27198,
+        "id": "L-WIKT-KBD-28158",
+        "form": "напэтехыгъэ",
+        "meaning": "yüz kızartıcı durum, kepazelik"
+      },
+      {
+        "index": 27199,
+        "id": "L-WIKT-KBD-28159",
+        "form": "натӀэрыщӀэплъу",
+        "meaning": "kaşları çatık, somurtkan"
+      }
+    ],
+    "т": [
+      {
+        "index": 27017,
+        "id": "L-BOTANIK-KBD-28012",
+        "form": "тхьэмпэцӀыку",
+        "meaning": "yaprakçık"
+      },
+      {
+        "index": 27217,
+        "id": "L-WIKT-KBD-28177",
+        "form": "тхыдэтх",
+        "meaning": "tarih yazarı, vakayinameci"
+      },
+      {
+        "index": 27218,
+        "id": "L-WIKT-KBD-28178",
+        "form": "тӀасхъащӀэ",
+        "meaning": "casus, gözcü, keşifçi"
+      },
+      {
+        "index": 27219,
+        "id": "L-WIKT-KBD-28179",
+        "form": "тӀэурытӀэ",
+        "meaning": "ikişer kez, her biri iki defa"
+      },
+      {
+        "index": 27297,
+        "id": "L-WIKT-KBD-28257",
+        "form": "тэмэмыгъэ",
+        "meaning": "doğruluk, kesinlik, şaşmazlık, tamlık"
+      }
+    ],
+    "щ": [
+      {
+        "index": 27019,
+        "id": "L-BOTANIK-KBD-28014",
+        "form": "щхьэкӀэ",
+        "meaning": "tepe, bitkinin üst kısmı"
+      },
+      {
+        "index": 27020,
+        "id": "L-BOTANIK-KBD-28015",
+        "form": "щхъэлъан",
+        "meaning": "tomurcuklanma"
+      },
+      {
+        "index": 27021,
+        "id": "L-BOTANIK-KBD-28016",
+        "form": "щхьэмыжцыкӀу",
+        "meaning": "başakçık"
+      },
+      {
+        "index": 27054,
+        "id": "L-WIKT-KBD-28012",
+        "form": "щэкӀ",
+        "meaning": "kumaş, dokuma"
+      },
+      {
+        "index": 27055,
+        "id": "L-WIKT-KBD-28013",
+        "form": "щӀагъуэ",
+        "meaning": "iyi, güzel, harika"
+      }
+    ],
+    "з": [
+      {
+        "index": 27036,
+        "id": "L-WIKT-KBD-27994",
+        "form": "зыхуэдиз",
+        "meaning": "miktar, fiyat"
+      },
+      {
+        "index": 27037,
+        "id": "L-WIKT-KBD-27995",
+        "form": "зэхъуэкӀыныгъэ",
+        "meaning": "değişiklik (değişim)"
+      },
+      {
+        "index": 27145,
+        "id": "L-WIKT-KBD-28105",
+        "form": "зехьэкӀэ",
+        "meaning": "idare etme biçimi, yöntem, tarz"
+      },
+      {
+        "index": 27147,
+        "id": "L-WIKT-KBD-28107",
+        "form": "зэзэмызэххэ",
+        "meaning": "pek seyrek, çok nadir olarak, kırk yılda bir"
+      },
+      {
+        "index": 27148,
+        "id": "L-WIKT-KBD-28108",
+        "form": "зэрымыщӀэкӀэ",
+        "meaning": "yanlışlıkla, kasıtsız olarak, kazara"
+      }
+    ],
+    "м": [
+      {
+        "index": 27041,
+        "id": "L-WIKT-KBD-27999",
+        "form": "матэжьажьэ",
+        "meaning": "ağırkanlı, hantal, miskin"
+      },
+      {
+        "index": 27185,
+        "id": "L-WIKT-KBD-28145",
+        "form": "матыху",
+        "meaning": "uyuşuk, ağırkanlı, hantal"
+      },
+      {
+        "index": 27186,
+        "id": "L-WIKT-KBD-28146",
+        "form": "махуей",
+        "meaning": "kara gün, uğursuz gün"
+      },
+      {
+        "index": 27187,
+        "id": "L-WIKT-KBD-28147",
+        "form": "монтёр",
+        "meaning": "elektrikçi"
+      },
+      {
+        "index": 27188,
+        "id": "L-WIKT-KBD-28148",
+        "form": "мывэзэтелъхьэ",
+        "meaning": "duvarcı ustası, kâgir yapı ustası"
+      }
+    ],
+    "о": [
+      {
+        "index": 27043,
+        "id": "L-WIKT-KBD-28001",
+        "form": "отчёт",
+        "meaning": "hesap raporu, mali rapor"
+      },
+      {
+        "index": 29575,
+        "id": "L-WIKT-KBD-30552",
+        "form": "ордензехьэ",
+        "meaning": "nişan sahibi, madalya ile taltif edilmiş kimse"
+      },
+      {
+        "index": 36494,
+        "id": "L-WIKT-KBD-37475",
+        "form": "осетинхэр",
+        "meaning": "Oset, Osetler"
+      },
+      {
+        "index": 37657,
+        "id": "L-OPERA",
+        "form": "опера",
+        "meaning": "opera sahne sanatı"
+      }
+    ],
+    "с": [
+      {
+        "index": 27045,
+        "id": "L-WIKT-KBD-28003",
+        "form": "сурэтыщӀ",
+        "meaning": "ressam, heykeltıraş, tasvir sanatçısı"
+      },
+      {
+        "index": 27211,
+        "id": "L-WIKT-KBD-28171",
+        "form": "сызижэгъуэн",
+        "meaning": "düşman, hasım, sevmediği kimse"
+      },
+      {
+        "index": 27212,
+        "id": "L-WIKT-KBD-28172",
+        "form": "сызижэгъуэну",
+        "meaning": "aşırı kötü, son derece fena"
+      },
+      {
+        "index": 27213,
+        "id": "L-WIKT-KBD-28173",
+        "form": "сэбэпагъ",
+        "meaning": "yararlılık, faydalılık derecesi, menfaat"
+      },
+      {
+        "index": 27214,
+        "id": "L-WIKT-KBD-28174",
+        "form": "сэбэпыгъэ",
+        "meaning": "fayda, yarar, kullanılabilirlik"
+      }
+    ],
+    "у": [
+      {
+        "index": 27046,
+        "id": "L-WIKT-KBD-28004",
+        "form": "унапӀэ",
+        "meaning": "çiftlik, evlek"
+      },
+      {
+        "index": 27047,
+        "id": "L-WIKT-KBD-28005",
+        "form": "уэрэдыфэ",
+        "meaning": "müzik"
+      },
+      {
+        "index": 27221,
+        "id": "L-WIKT-KBD-28181",
+        "form": "укӀ",
+        "meaning": "idam cezası, ölüm cezası"
+      },
+      {
+        "index": 27222,
+        "id": "L-WIKT-KBD-28182",
+        "form": "унагъуэцӀэ",
+        "meaning": "hane adı, soyadı (Kabardeyce)"
+      },
+      {
+        "index": 27223,
+        "id": "L-WIKT-KBD-28183",
+        "form": "уэгъущӀыгъу",
+        "meaning": "kuraklık"
+      }
+    ],
+    "ц": [
+      {
+        "index": 27052,
+        "id": "L-WIKT-KBD-28010",
+        "form": "цӀу",
+        "meaning": "parıltı, parlaklık"
+      },
+      {
+        "index": 27053,
+        "id": "L-WIKT-KBD-28011",
+        "form": "цӀэпапщӀэ",
+        "meaning": "adil (zamir)"
+      },
+      {
+        "index": 27244,
+        "id": "L-WIKT-KBD-28204",
+        "form": "цӀуугъэ",
+        "meaning": "pırıltı"
+      },
+      {
+        "index": 27246,
+        "id": "L-WIKT-KBD-28206",
+        "form": "цӀыкӀужь",
+        "meaning": "ufaklık, bücür"
+      },
+      {
+        "index": 27248,
+        "id": "L-WIKT-KBD-28208",
+        "form": "цӀэрымыӀуэ",
+        "meaning": "anonim, adsız"
+      }
+    ],
+    "в": [
+      {
+        "index": 27097,
+        "id": "L-WIKT-KBD-28056",
+        "form": "выхэпщ",
+        "meaning": "otlatma, gece otlatması"
+      },
+      {
+        "index": 28125,
+        "id": "L-WIKT-KBD-29084",
+        "form": "вэсмахуэ",
+        "meaning": "önceki gün, iki gün önce, evvelsi gün"
+      },
+      {
+        "index": 28694,
+        "id": "L-WIKT-KBD-29659",
+        "form": "вабдзэӀулъхьэ",
+        "meaning": "saban demiri, pulluk bıçağı"
+      },
+      {
+        "index": 28695,
+        "id": "L-WIKT-KBD-29660",
+        "form": "вакъащӀэ",
+        "meaning": "ayakkabıcı, kunduracı"
+      },
+      {
+        "index": 28696,
+        "id": "L-WIKT-KBD-29661",
+        "form": "вакӀуэихьэж",
+        "meaning": "saban sürme mevsiminin bitiş şenliği"
+      }
+    ],
+    "д": [
+      {
+        "index": 27113,
+        "id": "L-WIKT-KBD-28073",
+        "form": "дадий",
+        "meaning": "mercanköşk, kekik (dadiy)"
+      },
+      {
+        "index": 27114,
+        "id": "L-WIKT-KBD-28074",
+        "form": "дахагъ",
+        "meaning": "güzellik, alımlılık ve zarafet"
+      },
+      {
+        "index": 27115,
+        "id": "L-WIKT-KBD-28075",
+        "form": "дахэгъэпс",
+        "meaning": "sanatsal, edebi (daheğeps)"
+      },
+      {
+        "index": 27116,
+        "id": "L-WIKT-KBD-28076",
+        "form": "дахэлынэ",
+        "meaning": "yaban kekiği (dahelıne)"
+      },
+      {
+        "index": 27118,
+        "id": "L-WIKT-KBD-28078",
+        "form": "джырмэпэж",
+        "meaning": "lotarya"
+      }
+    ],
+    "е": [
+      {
+        "index": 27128,
+        "id": "L-WIKT-KBD-28088",
+        "form": "ерагъкӀэ",
+        "meaning": "güçlükle, ancak, kıt kanaat"
+      },
+      {
+        "index": 27129,
+        "id": "L-WIKT-KBD-28089",
+        "form": "ерейуэ",
+        "meaning": "zar zor, büyük zahmetle"
+      },
+      {
+        "index": 27130,
+        "id": "L-WIKT-KBD-28090",
+        "form": "ерууагъ",
+        "meaning": "zalimlik, gaddarlık, acımasızlık"
+      },
+      {
+        "index": 27393,
+        "id": "L-WIKT-KBD-28353",
+        "form": "екӀу",
+        "meaning": "çekici, yakışıklı, güzel"
+      },
+      {
+        "index": 27394,
+        "id": "L-WIKT-KBD-28354",
+        "form": "емыгугъуныгъэ",
+        "meaning": "ihmal, ihmalkarlık, dikkatsizlik"
+      }
+    ],
+    "и": [
+      {
+        "index": 27150,
+        "id": "L-WIKT-KBD-28110",
+        "form": "иджыпступцӀэ",
+        "meaning": "hemen şimdi, şu anda, derhâl"
+      },
+      {
+        "index": 27151,
+        "id": "L-WIKT-KBD-28111",
+        "form": "ингушхэр",
+        "meaning": "İnguşlar, İnguş ulusu"
+      },
+      {
+        "index": 27152,
+        "id": "L-WIKT-KBD-28112",
+        "form": "ищхьэмкӀэ",
+        "meaning": "yukarıda, üstte, yukarıya doğru"
+      },
+      {
+        "index": 27405,
+        "id": "L-WIKT-KBD-28365",
+        "form": "икӀэщӀыпӀэкӀэ",
+        "meaning": "acilen, tez elden, hemen şu dakikada"
+      },
+      {
+        "index": 27406,
+        "id": "L-WIKT-KBD-28366",
+        "form": "испанхэр",
+        "meaning": "İspanyol, İspanyollar"
+      }
+    ],
+    "ч": [
+      {
+        "index": 27249,
+        "id": "L-WIKT-KBD-28209",
+        "form": "чувашхэр",
+        "meaning": "Çuvaşlar, Çuvaş halkı"
+      },
+      {
+        "index": 28380,
+        "id": "L-WIKT-KBD-29341",
+        "form": "чэзууншэу",
+        "meaning": "sırasız, sıraya uymadan"
+      },
+      {
+        "index": 28381,
+        "id": "L-WIKT-KBD-29342",
+        "form": "чэзууэ",
+        "meaning": "sıra ile, birbiri ardınca"
+      },
+      {
+        "index": 28382,
+        "id": "L-WIKT-KBD-29343",
+        "form": "чэзууэрэ",
+        "meaning": "sırayla, birbiri ardınca"
+      },
+      {
+        "index": 28383,
+        "id": "L-WIKT-KBD-29344",
+        "form": "чэму",
+        "meaning": "eksik olarak, noksan biçimde"
+      }
+    ],
+    "ш": [
+      {
+        "index": 27250,
+        "id": "L-WIKT-KBD-28210",
+        "form": "шажьэ",
+        "meaning": "ağırkanlı, uyuşuk"
+      },
+      {
+        "index": 27289,
+        "id": "L-WIKT-KBD-28249",
+        "form": "шэехух",
+        "meaning": "harbi (tüfek harbisi)"
+      },
+      {
+        "index": 27290,
+        "id": "L-WIKT-KBD-28250",
+        "form": "шэкъиж",
+        "meaning": "yabani marul (sütleğen cinsi)"
+      },
+      {
+        "index": 27296,
+        "id": "L-WIKT-KBD-28256",
+        "form": "шэнтыкъу",
+        "meaning": "kol dayama, dirsek dayanağı"
+      },
+      {
+        "index": 27305,
+        "id": "L-WIKT-KBD-28265",
+        "form": "шэрыуагъ",
+        "meaning": "nişancılık isabeti, keskin atıcılık, tam vuruş"
+      }
+    ],
+    "э": [
+      {
+        "index": 27260,
+        "id": "L-WIKT-KBD-28220",
+        "form": "эстонхэр",
+        "meaning": "Estonyalı"
+      },
+      {
+        "index": 29089,
+        "id": "L-WIKT-KBD-30063",
+        "form": "электричествэ",
+        "meaning": "elektrik, elektrik aydınlatması"
+      }
+    ],
+    "я": [
+      {
+        "index": 27261,
+        "id": "L-WIKT-KBD-28221",
+        "form": "языныкъуэкӀэ",
+        "meaning": "bazen, kimi zaman"
+      },
+      {
+        "index": 27262,
+        "id": "L-WIKT-KBD-28222",
+        "form": "языныкъуэкӀэрэ",
+        "meaning": "bazen, ara sıra"
+      },
+      {
+        "index": 27263,
+        "id": "L-WIKT-KBD-28223",
+        "form": "японхэр",
+        "meaning": "Japonca, Japon"
+      },
+      {
+        "index": 27264,
+        "id": "L-WIKT-KBD-28224",
+        "form": "яужькӀэ",
+        "meaning": "ardından, daha sonra, bilahare"
+      },
+      {
+        "index": 27503,
+        "id": "L-WIKT-KBD-28463",
+        "form": "ябгагъ",
+        "meaning": "azgın öfke, kudurmuşluk, hiddet nöbeti"
+      }
+    ],
+    "ӏ": [
+      {
+        "index": 27265,
+        "id": "L-WIKT-KBD-28225",
+        "form": "Ӏузагъ",
+        "meaning": "darlık (nesneler için)"
+      },
+      {
+        "index": 27266,
+        "id": "L-WIKT-KBD-28226",
+        "form": "ӀуитӀбзитӀыгъэ",
+        "meaning": "ikiyüzlülük, riyakarlık"
+      },
+      {
+        "index": 27267,
+        "id": "L-WIKT-KBD-28227",
+        "form": "ӀумацӀагъ",
+        "meaning": "açgözlülük, oburluk, harislik"
+      },
+      {
+        "index": 27268,
+        "id": "L-WIKT-KBD-28228",
+        "form": "Ӏумыгъуэ",
+        "meaning": "kötü dilli, bedduacı, şirret"
+      },
+      {
+        "index": 27269,
+        "id": "L-WIKT-KBD-28229",
+        "form": "Ӏуплъаджэ",
+        "meaning": "çirkin"
+      }
+    ],
+    "р": [
+      {
+        "index": 28931,
+        "id": "L-WIKT-KBD-29903",
+        "form": "руматӀ",
+        "meaning": "ispinoz, saka kuşu"
+      },
+      {
+        "index": 36495,
+        "id": "L-WIKT-KBD-37476",
+        "form": "румынхэр",
+        "meaning": "Rumen, Rumenler"
+      }
+    ]
+  }
+}
