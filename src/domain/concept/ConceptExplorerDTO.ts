@@ -1,4 +1,4 @@
-// Semantic Graph iliski ogesi
+// Semantic Graph - relatedConcepts ogesi (domain DTO)
 export interface RelatedConceptItem {
   conceptId: string;
   type: "same_concept_group" | "dialect_variant" | string;

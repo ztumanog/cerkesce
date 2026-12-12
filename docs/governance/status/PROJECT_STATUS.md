@@ -180,3 +180,24 @@ analytics/services/* grubu arşiv adayı (KARAR-14).
 | **Boş `rootId` / `rootIds`** | `0` | Kök kapsama `%100,00` |
 | **Boş `wordFamilyId`** | `0` | WF kuyruğu kapalı |
 | **Test & Doğrulama Tabanı** | **1212/1212 PASS** (`1120` ana + `92` cert), `validate:data` **22/22 PASS** | Kanonik kaynak: `docs/governance/status/CURRENT_TEST_BASELINE.md` ve `AGENTS.md` |
+
+---
+
+## Semantic Graph MVP ve Canlı Repo Doğrulaması (2026-12-12 · HEAD `e6cd706e`)
+
+> Doğrulama düzeyi: **Depodan doğrudan doğrulandı** (`e6cd706e`, 2026-12-12) · Detay rapor: `docs/governance/reports/SEMANTIC_GRAPH_MVP_DOGRULAMA_RAPORU_2026-12-12.md`
+
+| Kontrol / Metrik | Sonuç (`HEAD e6cd706e`) | Durum |
+|---|---|---|
+| **Faz Statüsü** | `IMPLEMENTED / ACCEPTANCE PENDING` | Kapanış askıda (P0 semantik bulgu) |
+| **Veri Büyüklüğü** | `41.753` lexeme · `4.674` kök · `17.990` concept (`17.987` aktif + `3` whitelist) | ✅ PASS |
+| **`npx tsc --noEmit`** | `0` hata | ✅ PASS |
+| **`npm run build`** | Next.js 16.4.6 (Turbopack), 63/63 statik sayfa, `0` Turbopack trace uyarısı (`a40233f1` ile giderildi) | ✅ PASS |
+| **`npm run validate:data`** | **29/29 PASS** (`0` senkron sapması, `0` kırık ref) | ✅ PASS |
+| **Graph & Registry Testleri** | `conceptRegistryCoverage` **3/3 PASS** + 5 graph/explorer test dosyası **16/16 PASS** | ✅ PASS |
+| **`relatedConcepts` Kapsamı** | `1.232` lexeme · `3.732` bağlantı (`same_concept_group: 3.628` · `dialect_variant: 104`) | ✅ Ölçüldü |
+| **Teknik Grafik Bütünlüğü** | Geçersiz hedef: `0` · Self-link: `0` · Mükerrer: `0` · `same_root`: `0` · `same_word_family`: `0` · `concept_mapping`: `0` | ✅ PASS |
+| **Semantik Kalite (`same_concept_group`)** | Örneklem (`JOY → SOUL_DEPTH, DREAM, CALM, GRIEF, HOPE`) anlamca tutarlı | 🟡 Geniş örneklem onayı bekleniyor |
+| **Semantik Kalite (`dialect_variant`)** | **BLOKLAYICI BULGU:** 104 bağlantıda homonim çarpışma gürültüsü tespit edildi (`TURK → TUMOR`, `WIDE → NINE_TIMES/RAM`, `HEART → LETTER`, `EAT → PLASTER/SCRATCH`) | ❌ FAIL (Kapanış engeli) |
+
+> **Tarihsel Not:** İlk Level 1 üretimindeki `342.819` ve ara üretimdeki `159.755` (`157.196 same_word_family`) bağlantı sayıları semantik gürültü nedeniyle geçersiz kılınmıştır (`TASK-GRAPH-001C`, commit `4bda75bc`). `same_root` ve `same_word_family` morfolojik katmanda kalır; semantik `relatedConcepts` içinde yer almaz.

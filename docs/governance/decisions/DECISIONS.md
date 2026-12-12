@@ -200,6 +200,23 @@ Phase 7 (Analytics & Export) resmi olarak COMPLETED kabul edilmistir.
 
 ---
 
+---
+
+### ÖNERİ (ADR ID BEKLEMEDE): Semantic Graph ve Morphology Graph Ayrımı
+**Durum:** PROPOSED (ADR numarası Mimar onayı bekliyor)
+**Tarih:** 2026-12-12
+**Kategori:** Governance / Semantic Graph
+**Taslak:** `docs/governance/taslaklar/Semantic Graph ADR taslağı.md`
+**ADR_INDEX Kontrolü:** 2026-12-12 tarihinde doğrulandı (`ADR-GOV-018` ve `ADR-0041` sonrası çakışan kimlik yok; yeni ADR numarası Baş Mimar onayı olmadan atanmaz).
+
+**Önerilen Karar:**
+- Semantic Graph ile Morphology Graph ayrı sorumluluklar taşır.
+- `same_root` ve `same_word_family` morfolojik ilişki olarak korunur; semantik `relatedConcepts` içinde gösterilmez.
+- `concept_mapping.json` üzerinden otomatik semantik bağlantı üretimi yasaktır.
+- Kabul için hedef geçerliliği (`0` geçersiz), `0` self-link, `0` mükerrer, kaynak/semantik kanıt ve UI ayrımı zorunludur.
+
+---
+
 ## ARSIV
 
 - ADR-P2-012: ARSIVLENDI (ADR-P2-013 ile degistirildi)

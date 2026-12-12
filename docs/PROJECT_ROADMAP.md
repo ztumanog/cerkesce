@@ -248,3 +248,18 @@
 **Imza:** Mimari Ekip
 **Tarih:** 2026-10-02
 
+---
+
+## 12. SEMANTIC GRAPH MVP VE LEVEL 2 YOL HARİTASI (2026-12-12)
+
+> Kanonik durum ve doğrulama kanıtı: `docs/governance/reports/SEMANTIC_GRAPH_MVP_DOGRULAMA_RAPORU_2026-12-12.md`
+
+1. **TASK-GOV-GRAPH-001 (Kanonik Karar & ADR Onayı):** `docs/governance/taslaklar/Semantic Graph ADR taslağı.md` belgesinin Baş Mimar onayıyla resmî ADR numarası alması (`ADR_INDEX.md` kontrol edildi; en son `ADR-GOV-018` / `ADR-0041`, çakışma yok — numara ataması Mimar onayı bekliyor).
+2. **TASK-GRAPH-001C-VERIFY (P0 Semantik Kapanış Kapısı):**
+   - Teknik kapılar `HEAD e6cd706e` üzerinde PASS (`tsc`, `build`, `validate:data 29/29`, `0` geçersiz hedef/self-link/mükerrer, `0` `same_root`/`same_word_family`).
+   - **Bloklayıcı P0:** `dialect_variant` (104 bağlantı) içinde tespit edilen homonim çarpışmalarının (`TURK → TUMOR`, `HEART → LETTER`, `EAT → PLASTER/SCRATCH`, `WIDE → RAM/NINE_TIMES`) temizlenmesi ve `same_concept_group` (3.628) için sistematik örneklem kabulü.
+   - Concept Explorer'da `ABANDON` dışındaki ilişkili/ilişkisiz/boş kavram senaryolarının canlı UI kabulü.
+3. **Semantic Graph MVP Kapanış Kapısı:** Yukarıdaki P0 kalemleri tamamlandıktan sonra `IMPLEMENTED / ACCEPTANCE PENDING` → `CLOSED`.
+4. **TASK-GRAPH-002 (Semantic Graph Level 2):** Kanıt tabanlı concept-to-concept ilişkiler (yakın anlam / karşıt anlam / üst-alt kavram); aynı etiket, aynı kök veya `concept_mapping` üzerinden otomatik semantik yakınlık üretilmeyecek.
+5. **Performans Backlog'u (Tamamlanan):** `InflectionHandler` Turbopack dinamik dosya erişimi uyarısı `a40233f1` commit'i ile giderildi (`npm run build` 0 uyarı ile PASS).
+

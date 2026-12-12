@@ -168,3 +168,23 @@ Mimar, **Faz 5'in acilmasini** onayladi.
 **Imza:** Mimar
 **Tarih:** 2026-09-25
 
+---
+
+## MIMAR KARARI (2026-12-12) — Semantic Graph MVP Koşullu Kabul / Kapanış Askıda
+
+### Resmi Durum
+- **TASK-GRAPH-001C Kod/DTO/Veri Teslimi (`4bda75bc`, `a40233f1`, `e6cd706e`):** Teknik kapılar repo üzerinden doğrulandı (`tsc PASS`, `npm run build PASS`, `validate:data 29/29 PASS`, `conceptRegistryCoverage 3/3 PASS`, 5 graph/explorer test dosyası `16/16 PASS`, `0` geçersiz hedef/self-link/mükerrer/`same_root`/`same_word_family`).
+- **Semantic Graph MVP Resmî Kapanışı:** **AÇIK (`IMPLEMENTED / ACCEPTANCE PENDING`)** — `CLOSED` ilan edilmedi.
+
+### Kapanışı Bloke Eden Doğrulanmış Bulgu (2026-12-12)
+- `public/data/linguistic/lexemes.json` üzerindeki canlı denetimde `relatedConcepts` toplam `1.232` lexeme / `3.732` bağlantı (`same_concept_group: 3.628`, `dialect_variant: 104`) olarak ölçüldü.
+- `dialect_variant` (104) örneklemi gerçek ADY/KBD kavram eşleştirmesi yerine homonim çarpışması üretti (`тырку` `TURK → TUMOR`, `бгъуэ` `WIDE → NINE_TIMES/RAM`, `гу` `HEART → LETTER`, `шхэн` `EAT → PLASTER/SCRATCH`).
+- Bu 104 kaydın temizlenmesi, `same_concept_group` için sistematik insan/semantik örneklem onayı ve çoklu kavram canlı UI smoke testi tamamlanmadan MVP kapanış kapısı açılmaz.
+
+### Yönetişim Kuralı
+- `ADR_INDEX.md` kontrol edildi (`ADR-GOV-018` / `ADR-0041` sonrası boş); yeni ADR numarası Baş Mimar onayı olmadan atanmaz.
+- Mevcut kararlar ezilmez; kanıtlanmamış faz kapanışı ilan edilmez.
+
+**Kanıt Raporu:** `docs/governance/reports/SEMANTIC_GRAPH_MVP_DOGRULAMA_RAPORU_2026-12-12.md`
+**Tarih:** 2026-12-12
+

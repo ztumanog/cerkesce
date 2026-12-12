@@ -41,6 +41,7 @@ P1 servisleri donduruldu, P2 grubu arsiv adayi (KARAR-14).
 | MVP-1 | Arama → Sonuç Listesi → Kelime Detayı | CLOSED | KARAR-13 + KARAR-14 (2026-11-08) |
 | MVP-1.1 | Öneriler (/api/search yan ürünü) | CLOSED | KARAR-14 (2026-11-08) |
 | MVP-2 | Latin Arama (normalize katmanı, KARAR-15 test tablosu) | CLOSED | KARAR-15 + Mimar onayı (2026-11-11) |
+| Semantic Graph MVP | Kavramlar arası anlamsal ağ (`relatedConcepts` + Concept Explorer ayrımı, `TASK-GRAPH-001C`) | IMPLEMENTED / ACCEPTANCE PENDING | `e6cd706e` (2026-12-12) — teknik kapılar PASS; `dialect_variant` (104) homonim gürültüsü temizlenmeden `CLOSED` işaretlenmez |
 
 **İlke (KARAR-14):** Yeni özellikler mevcut MVP-1 akışına eklenir; yeni paralel sistem kurulmaz.
 **Kürasyon yazma yeri:** doğrudan `lexemes.json` (KARAR-16, 2026-11-14).
@@ -62,6 +63,7 @@ Amaç: depodaki tüm faz tanımlarına tek bakışta ulaşmak.
 | Faz 17A/17B | 2026-11-05 | 17A: salt okunur envanter; 17B: backup/.gitignore düzeni | TAMAMLANDI (commit 80be4f4) | governance/decisions/DECISIONS_FAZ16_17.md |
 | MVP Dönemi | 2026-11-08/11 | MVP-1 / MVP-1.1 / MVP-2 (yukarıdaki tablo) | CLOSED | KARAR-13/14/15 |
 | Kürasyon dönemi | 2026-11-14 → | lexemes.json'a doğrudan yazım (KARAR-16), navigasyon/curation iyileştirmeleri | AKTİF | KARAR-16, governance/reports/CURATION_AND_NAVIGATION_UPDATE_2026-11-15.md |
+| Semantic Graph MVP | 2026-12-11 → | `TASK-GRAPH-001` / `001C` semantik ve morfolojik ayrım (`e6cd706e`) | IMPLEMENTED / ACCEPTANCE PENDING | `docs/governance/reports/SEMANTIC_GRAPH_MVP_DOGRULAMA_RAPORU_2026-12-12.md` |
 
 ---
 
@@ -84,4 +86,4 @@ Bundan sonraki tüm geliştirmeler Capability Track modeliyle yürütülür.
 
 ---
 
-**Son Güncelleme:** 2026-11-23
+**Son Güncelleme:** 2026-12-12
