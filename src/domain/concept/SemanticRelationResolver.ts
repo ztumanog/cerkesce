@@ -9,7 +9,8 @@
  * - Gecersiz hedef, kendine baglanti (self-link, alias sonrasi dahi) ve mukerrer kenar reddedilir.
  */
 
-export type ConceptRelationType = "antonym" | "related" | "semantic_field";
+export type { ConceptRelationType } from '../../types/dictionary';
+import type { ConceptRelationType } from '../../types/dictionary';
 
 export interface SemanticRelationRecord {
   id: string;
@@ -25,6 +26,9 @@ export type ConceptAliasMap = Record<string, string>;
 export interface ResolvedConceptRelation {
   type: ConceptRelationType;
   conceptId: string;
+  /** semantic_relations.json kaynak kayit kimligi (provenance). */
+  relationId?: string;
+  confidence?: number;
 }
 
 const ALLOWED_TYPES: ReadonlySet<string> = new Set([
@@ -64,7 +68,8 @@ export function resolveSemanticRelations(
   aliases: ConceptAliasMap,
   isValidConceptId: (id: string) => boolean,
 ): ResolvedConceptRelation[] {
-  const seen = new Set<string>();
+  const canonicalCurrentId = resolveCanonicalConceptId(currentConceptId, aliases);
+const seen = new Set<string>();
   const out: ResolvedConceptRelation[] = [];
 
   for (const rec of records) {
@@ -74,15 +79,20 @@ export function resolveSemanticRelations(
     const source = resolveCanonicalConceptId(rec.source, aliases);
     const target = resolveCanonicalConceptId(rec.target, aliases);
 
-    if (source !== currentConceptId) continue;      // yalniz bu kavramin kenarlari
-    if (target === currentConceptId) continue;      // self-link (alias sonrasi dahi)
+    if (source !== canonicalCurrentId) continue;      // yalniz bu kavramin kenarlari
+    if (target === canonicalCurrentId) continue;      // self-link (alias sonrasi dahi)
     if (!isValidConceptId(target)) continue;        // gecersiz hedef
 
     const key = `${rec.type}::${target}`;
     if (seen.has(key)) continue;                    // mukerrer kenar
     seen.add(key);
 
-    out.push({ type: rec.type, conceptId: target });
+    out.push({
+      type: rec.type,
+      conceptId: target,
+      relationId: typeof rec.id === 'string' && rec.id ? rec.id : undefined,
+      confidence: typeof rec.confidence === 'number' ? rec.confidence : undefined,
+    });
   }
 
   return out;
