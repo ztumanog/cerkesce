@@ -1,0 +1,452 @@
+{
+  "skipped_json": [
+    [
+      "data\\grammar\\roots-concepts.json",
+      "EMPTY_FILE"
+    ]
+  ],
+  "concept_mismatches": [],
+  "hanging_wf_concepts": [
+    {
+      "file": "_backups\\word_families_20261101_215550.bak.json",
+      "wf_id": "WF-GUSHY1E",
+      "field": "conceptId",
+      "concept_ref": "COMMUNICATION",
+      "plan": "CLEAR_OR_REMAP_HANGING_WF_CONCEPT"
+    },
+    {
+      "file": "_scripts\\arsiv-20261101\\storage\\snapshots\\20261028_171830_wf-k1ue-kapatildi_word_families.json",
+      "wf_id": "WF-GUSHY1E",
+      "field": "conceptId",
+      "concept_ref": "COMMUNICATION",
+      "plan": "CLEAR_OR_REMAP_HANGING_WF_CONCEPT"
+    },
+    {
+      "file": "_scripts\\arsiv-20261101\\storage\\snapshots\\20261028_173809_faz4-nyk-split_word_families.json",
+      "wf_id": "WF-GUSHY1E",
+      "field": "conceptId",
+      "concept_ref": "COMMUNICATION",
+      "plan": "CLEAR_OR_REMAP_HANGING_WF_CONCEPT"
+    },
+    {
+      "file": "_scripts\\arsiv-20261101\\storage\\snapshots\\20261028_174947_faz4-nyk-kapandi_word_families.json",
+      "wf_id": "WF-GUSHY1E",
+      "field": "conceptId",
+      "concept_ref": "COMMUNICATION",
+      "plan": "CLEAR_OR_REMAP_HANGING_WF_CONCEPT"
+    },
+    {
+      "file": "_scripts\\arsiv-20261101\\storage\\snapshots\\20261028_175940_faz4-i4-kapandi_word_families.json",
+      "wf_id": "WF-GUSHY1E",
+      "field": "conceptId",
+      "concept_ref": "COMMUNICATION",
+      "plan": "CLEAR_OR_REMAP_HANGING_WF_CONCEPT"
+    },
+    {
+      "file": "_scripts\\arsiv-20261101\\storage\\snapshots\\20261028_191832_faz4-nape-kapandi_word_families.json",
+      "wf_id": "WF-GUSHY1E",
+      "field": "conceptId",
+      "concept_ref": "COMMUNICATION",
+      "plan": "CLEAR_OR_REMAP_HANGING_WF_CONCEPT"
+    },
+    {
+      "file": "_scripts\\arsiv-20261101\\storage\\snapshots\\20261028_195537_faz4-i6-i10-fix_word_families.json",
+      "wf_id": "WF-GUSHY1E",
+      "field": "conceptId",
+      "concept_ref": "COMMUNICATION",
+      "plan": "CLEAR_OR_REMAP_HANGING_WF_CONCEPT"
+    },
+    {
+      "file": "_scripts\\arsiv-20261101\\storage\\snapshots\\20261028_200144_faz4-final_word_families.json",
+      "wf_id": "WF-GUSHY1E",
+      "field": "conceptId",
+      "concept_ref": "COMMUNICATION",
+      "plan": "CLEAR_OR_REMAP_HANGING_WF_CONCEPT"
+    },
+    {
+      "file": "_scripts\\arsiv-20261101\\storage\\snapshots\\20261028_200332_faz4-i10-final_word_families.json",
+      "wf_id": "WF-GUSHY1E",
+      "field": "conceptId",
+      "concept_ref": "COMMUNICATION",
+      "plan": "CLEAR_OR_REMAP_HANGING_WF_CONCEPT"
+    },
+    {
+      "file": "_scripts\\arsiv-20261101\\storage\\snapshots\\20261028_202054_faz4-k1ue-asama1_word_families.json",
+      "wf_id": "WF-GUSHY1E",
+      "field": "conceptId",
+      "concept_ref": "COMMUNICATION",
+      "plan": "CLEAR_OR_REMAP_HANGING_WF_CONCEPT"
+    },
+    {
+      "file": "_scripts\\arsiv-20261101\\storage\\snapshots\\20261028_202929_faz4-k1ue-asama1-bilesik_word_families.json",
+      "wf_id": "WF-GUSHY1E",
+      "field": "conceptId",
+      "concept_ref": "COMMUNICATION",
+      "plan": "CLEAR_OR_REMAP_HANGING_WF_CONCEPT"
+    },
+    {
+      "file": "_scripts\\arsiv-20261101\\storage\\snapshots\\20261028_204131_kukhue_word_families.json",
+      "wf_id": "WF-GUSHY1E",
+      "field": "conceptId",
+      "concept_ref": "COMMUNICATION",
+      "plan": "CLEAR_OR_REMAP_HANGING_WF_CONCEPT"
+    },
+    {
+      "file": "_scripts\\arsiv-20261101\\storage\\snapshots\\20261028_204820_i7-231_word_families.json",
+      "wf_id": "WF-GUSHY1E",
+      "field": "conceptId",
+      "concept_ref": "COMMUNICATION",
+      "plan": "CLEAR_OR_REMAP_HANGING_WF_CONCEPT"
+    },
+    {
+      "file": "_scripts\\arsiv-20261101\\storage\\snapshots\\20261028_205737_kir-is_word_families.json",
+      "wf_id": "WF-GUSHY1E",
+      "field": "conceptId",
+      "concept_ref": "COMMUNICATION",
+      "plan": "CLEAR_OR_REMAP_HANGING_WF_CONCEPT"
+    },
+    {
+      "file": "_scripts\\arsiv-20261101\\storage\\snapshots\\20261028_211201_kir-is_word_families.json",
+      "wf_id": "WF-GUSHY1E",
+      "field": "conceptId",
+      "concept_ref": "COMMUNICATION",
+      "plan": "CLEAR_OR_REMAP_HANGING_WF_CONCEPT"
+    },
+    {
+      "file": "_scripts\\arsiv-20261101\\storage\\snapshots\\20261028_211304_vadi-kardes_word_families.json",
+      "wf_id": "WF-GUSHY1E",
+      "field": "conceptId",
+      "concept_ref": "COMMUNICATION",
+      "plan": "CLEAR_OR_REMAP_HANGING_WF_CONCEPT"
+    },
+    {
+      "file": "_scripts\\arsiv-20261101\\storage\\snapshots\\20261028_212257_vadi-kalan_word_families.json",
+      "wf_id": "WF-GUSHY1E",
+      "field": "conceptId",
+      "concept_ref": "COMMUNICATION",
+      "plan": "CLEAR_OR_REMAP_HANGING_WF_CONCEPT"
+    },
+    {
+      "file": "_scripts\\arsiv-20261101\\storage\\snapshots\\20261028_212930_diger-1_word_families.json",
+      "wf_id": "WF-GUSHY1E",
+      "field": "conceptId",
+      "concept_ref": "COMMUNICATION",
+      "plan": "CLEAR_OR_REMAP_HANGING_WF_CONCEPT"
+    },
+    {
+      "file": "_scripts\\arsiv-20261101\\storage\\snapshots\\20261028_214603_diger-2-qw_word_families.json",
+      "wf_id": "WF-GUSHY1E",
+      "field": "conceptId",
+      "concept_ref": "COMMUNICATION",
+      "plan": "CLEAR_OR_REMAP_HANGING_WF_CONCEPT"
+    },
+    {
+      "file": "_scripts\\arsiv-20261101\\storage\\snapshots\\20261028_220954_diger-3_word_families.json",
+      "wf_id": "WF-GUSHY1E",
+      "field": "conceptId",
+      "concept_ref": "COMMUNICATION",
+      "plan": "CLEAR_OR_REMAP_HANGING_WF_CONCEPT"
+    },
+    {
+      "file": "_scripts\\arsiv-20261101\\storage\\snapshots\\20261028_223114_kue99_word_families.json",
+      "wf_id": "WF-GUSHY1E",
+      "field": "conceptId",
+      "concept_ref": "COMMUNICATION",
+      "plan": "CLEAR_OR_REMAP_HANGING_WF_CONCEPT"
+    },
+    {
+      "file": "_scripts\\arsiv-20261101\\storage\\snapshots\\20261028_223747_kue-temizlik_word_families.json",
+      "wf_id": "WF-GUSHY1E",
+      "field": "conceptId",
+      "concept_ref": "COMMUNICATION",
+      "plan": "CLEAR_OR_REMAP_HANGING_WF_CONCEPT"
+    },
+    {
+      "file": "_scripts\\arsiv-20261101\\storage\\snapshots\\20261028_224228_kue99-1_word_families.json",
+      "wf_id": "WF-GUSHY1E",
+      "field": "conceptId",
+      "concept_ref": "COMMUNICATION",
+      "plan": "CLEAR_OR_REMAP_HANGING_WF_CONCEPT"
+    },
+    {
+      "file": "_scripts\\arsiv-20261101\\storage\\snapshots\\20261028_224924_kue99-fix2_word_families.json",
+      "wf_id": "WF-GUSHY1E",
+      "field": "conceptId",
+      "concept_ref": "COMMUNICATION",
+      "plan": "CLEAR_OR_REMAP_HANGING_WF_CONCEPT"
+    },
+    {
+      "file": "_scripts\\arsiv-20261101\\storage\\snapshots\\20261028_224939_kue99-fix2_word_families.json",
+      "wf_id": "WF-GUSHY1E",
+      "field": "conceptId",
+      "concept_ref": "COMMUNICATION",
+      "plan": "CLEAR_OR_REMAP_HANGING_WF_CONCEPT"
+    },
+    {
+      "file": "_scripts\\arsiv-20261101\\storage\\snapshots\\20261028_225709_grup-h-3a_word_families.json",
+      "wf_id": "WF-GUSHY1E",
+      "field": "conceptId",
+      "concept_ref": "COMMUNICATION",
+      "plan": "CLEAR_OR_REMAP_HANGING_WF_CONCEPT"
+    },
+    {
+      "file": "_scripts\\arsiv-20261101\\storage\\snapshots\\20261028_230424_grup-h-3b_word_families.json",
+      "wf_id": "WF-GUSHY1E",
+      "field": "conceptId",
+      "concept_ref": "COMMUNICATION",
+      "plan": "CLEAR_OR_REMAP_HANGING_WF_CONCEPT"
+    },
+    {
+      "file": "_scripts\\arsiv-20261101\\storage\\snapshots\\20261028_230850_asama-3c-final_word_families.json",
+      "wf_id": "WF-GUSHY1E",
+      "field": "conceptId",
+      "concept_ref": "COMMUNICATION",
+      "plan": "CLEAR_OR_REMAP_HANGING_WF_CONCEPT"
+    },
+    {
+      "file": "_scripts\\arsiv-20261101\\storage\\snapshots\\20261028_231253_i8i9-fix_word_families.json",
+      "wf_id": "WF-GUSHY1E",
+      "field": "conceptId",
+      "concept_ref": "COMMUNICATION",
+      "plan": "CLEAR_OR_REMAP_HANGING_WF_CONCEPT"
+    },
+    {
+      "file": "_scripts\\arsiv-20261101\\storage\\snapshots\\20261028_231557_ipa-fix_word_families.json",
+      "wf_id": "WF-GUSHY1E",
+      "field": "conceptId",
+      "concept_ref": "COMMUNICATION",
+      "plan": "CLEAR_OR_REMAP_HANGING_WF_CONCEPT"
+    },
+    {
+      "file": "_scripts\\arsiv-20261101\\storage\\snapshots\\20261028_231936_wik-ipa_word_families.json",
+      "wf_id": "WF-GUSHY1E",
+      "field": "conceptId",
+      "concept_ref": "COMMUNICATION",
+      "plan": "CLEAR_OR_REMAP_HANGING_WF_CONCEPT"
+    },
+    {
+      "file": "_scripts\\arsiv-20261101\\storage\\snapshots\\20261028_231958_wik-ipa_word_families.json",
+      "wf_id": "WF-GUSHY1E",
+      "field": "conceptId",
+      "concept_ref": "COMMUNICATION",
+      "plan": "CLEAR_OR_REMAP_HANGING_WF_CONCEPT"
+    },
+    {
+      "file": "_scripts\\arsiv-20261101\\storage\\snapshots\\20261028_232301_onek-ipa_word_families.json",
+      "wf_id": "WF-GUSHY1E",
+      "field": "conceptId",
+      "concept_ref": "COMMUNICATION",
+      "plan": "CLEAR_OR_REMAP_HANGING_WF_CONCEPT"
+    },
+    {
+      "file": "_scripts\\arsiv-20261101\\storage\\snapshots\\20261028_232413_ipa-100_word_families.json",
+      "wf_id": "WF-GUSHY1E",
+      "field": "conceptId",
+      "concept_ref": "COMMUNICATION",
+      "plan": "CLEAR_OR_REMAP_HANGING_WF_CONCEPT"
+    },
+    {
+      "file": "_scripts\\arsiv-20261101\\storage\\snapshots\\20261028_232614_pos2_word_families.json",
+      "wf_id": "WF-GUSHY1E",
+      "field": "conceptId",
+      "concept_ref": "COMMUNICATION",
+      "plan": "CLEAR_OR_REMAP_HANGING_WF_CONCEPT"
+    },
+    {
+      "file": "_scripts\\arsiv-20261101\\storage\\snapshots\\20261029_195801_faz6-lhe-kapanis_word_families.json",
+      "wf_id": "WF-GUSHY1E",
+      "field": "conceptId",
+      "concept_ref": "COMMUNICATION",
+      "plan": "CLEAR_OR_REMAP_HANGING_WF_CONCEPT"
+    },
+    {
+      "file": "_scripts\\arsiv-20261101\\storage\\snapshots\\20261029_211402_faz7-kok-anlam_word_families.json",
+      "wf_id": "WF-GUSHY1E",
+      "field": "conceptId",
+      "concept_ref": "COMMUNICATION",
+      "plan": "CLEAR_OR_REMAP_HANGING_WF_CONCEPT"
+    },
+    {
+      "file": "_archive\\public_data_eski\\linguistic\\word_families_yeni.json",
+      "wf_id": "WF-GUSHY1E",
+      "field": "conceptId",
+      "concept_ref": "COMMUNICATION",
+      "plan": "CLEAR_OR_REMAP_HANGING_WF_CONCEPT"
+    },
+    {
+      "file": "_archive\\adim_698_700\\_backups\\word_families_yeni_pre_304_20261117-122058.json",
+      "wf_id": "WF-GUSHY1E",
+      "field": "conceptId",
+      "concept_ref": "COMMUNICATION",
+      "plan": "CLEAR_OR_REMAP_HANGING_WF_CONCEPT"
+    },
+    {
+      "file": "_archive\\adim_698_700\\_backups\\pre_679_20261118-041520\\linguistic\\word_families_yeni.json",
+      "wf_id": "WF-GUSHY1E",
+      "field": "conceptId",
+      "concept_ref": "COMMUNICATION",
+      "plan": "CLEAR_OR_REMAP_HANGING_WF_CONCEPT"
+    },
+    {
+      "file": "storage\\snapshots\\20261103_183057_faz9-kapanis_word_families.json",
+      "wf_id": "WF-GUSHY1E",
+      "field": "conceptId",
+      "concept_ref": "COMMUNICATION",
+      "plan": "CLEAR_OR_REMAP_HANGING_WF_CONCEPT"
+    },
+    {
+      "file": "storage\\snapshots\\20261103_185153_faz10-kapanis_word_families.json",
+      "wf_id": "WF-GUSHY1E",
+      "field": "conceptId",
+      "concept_ref": "COMMUNICATION",
+      "plan": "CLEAR_OR_REMAP_HANGING_WF_CONCEPT"
+    },
+    {
+      "file": "storage\\snapshots\\20261103_202957_faz11b-kapanis_word_families.json",
+      "wf_id": "WF-GUSHY1E",
+      "field": "conceptId",
+      "concept_ref": "COMMUNICATION",
+      "plan": "CLEAR_OR_REMAP_HANGING_WF_CONCEPT"
+    },
+    {
+      "file": "storage\\snapshots\\20261103_205139_faz12-kapanis_word_families.json",
+      "wf_id": "WF-GUSHY1E",
+      "field": "conceptId",
+      "concept_ref": "COMMUNICATION",
+      "plan": "CLEAR_OR_REMAP_HANGING_WF_CONCEPT"
+    },
+    {
+      "file": "storage\\snapshots\\20261103_205405_faz13-kapanis_word_families.json",
+      "wf_id": "WF-GUSHY1E",
+      "field": "conceptId",
+      "concept_ref": "COMMUNICATION",
+      "plan": "CLEAR_OR_REMAP_HANGING_WF_CONCEPT"
+    },
+    {
+      "file": "storage\\snapshots\\20261103_205541_faz13-final_word_families.json",
+      "wf_id": "WF-GUSHY1E",
+      "field": "conceptId",
+      "concept_ref": "COMMUNICATION",
+      "plan": "CLEAR_OR_REMAP_HANGING_WF_CONCEPT"
+    },
+    {
+      "file": "storage\\snapshots\\20261103_210429_faz14-final_word_families.json",
+      "wf_id": "WF-GUSHY1E",
+      "field": "conceptId",
+      "concept_ref": "COMMUNICATION",
+      "plan": "CLEAR_OR_REMAP_HANGING_WF_CONCEPT"
+    },
+    {
+      "file": "storage\\snapshots\\20261103_210813_faz14-kapanis_word_families.json",
+      "wf_id": "WF-GUSHY1E",
+      "field": "conceptId",
+      "concept_ref": "COMMUNICATION",
+      "plan": "CLEAR_OR_REMAP_HANGING_WF_CONCEPT"
+    },
+    {
+      "file": "storage\\snapshots\\20261103_210817_faz14-kapanis_word_families.json",
+      "wf_id": "WF-GUSHY1E",
+      "field": "conceptId",
+      "concept_ref": "COMMUNICATION",
+      "plan": "CLEAR_OR_REMAP_HANGING_WF_CONCEPT"
+    },
+    {
+      "file": "storage\\snapshots\\20261103_211701_faz15a-kapanis_word_families.json",
+      "wf_id": "WF-GUSHY1E",
+      "field": "conceptId",
+      "concept_ref": "COMMUNICATION",
+      "plan": "CLEAR_OR_REMAP_HANGING_WF_CONCEPT"
+    },
+    {
+      "file": "storage\\snapshots\\20261103_211703_faz15a-kapanis_word_families.json",
+      "wf_id": "WF-GUSHY1E",
+      "field": "conceptId",
+      "concept_ref": "COMMUNICATION",
+      "plan": "CLEAR_OR_REMAP_HANGING_WF_CONCEPT"
+    },
+    {
+      "file": "storage\\snapshots\\20261103_212624_faz15b-duzeltme_word_families.json",
+      "wf_id": "WF-GUSHY1E",
+      "field": "conceptId",
+      "concept_ref": "COMMUNICATION",
+      "plan": "CLEAR_OR_REMAP_HANGING_WF_CONCEPT"
+    },
+    {
+      "file": "storage\\snapshots\\20261103_225410_faz16c_i10_word_families.json",
+      "wf_id": "WF-GUSHY1E",
+      "field": "conceptId",
+      "concept_ref": "COMMUNICATION",
+      "plan": "CLEAR_OR_REMAP_HANGING_WF_CONCEPT"
+    },
+    {
+      "file": ".backups\\reset-sonrasi\\word_families.json",
+      "wf_id": "WF-GUSHY1E",
+      "field": "conceptId",
+      "concept_ref": "COMMUNICATION",
+      "plan": "CLEAR_OR_REMAP_HANGING_WF_CONCEPT"
+    },
+    {
+      "file": ".backups\\yedek_20261103_004543\\linguistic\\lexemes.backup_a7_wordfamily_20261029_163232.json",
+      "wf_id": "L-D0B3D183D0B1",
+      "field": "conceptId",
+      "concept_ref": "OFKE",
+      "plan": "CLEAR_OR_REMAP_HANGING_WF_CONCEPT"
+    },
+    {
+      "file": ".backups\\yedek_20261103_004543\\linguistic\\lexemes.backup_a7_wordfamily_20261029_163232.json",
+      "wf_id": "L-CORPUS-00333",
+      "field": "conceptId",
+      "concept_ref": "KUCUK",
+      "plan": "CLEAR_OR_REMAP_HANGING_WF_CONCEPT"
+    },
+    {
+      "file": ".backups\\yedek_20261103_004543\\linguistic\\lexemes.backup_a7_wordfamily_20261029_163232.json",
+      "wf_id": "L-CORPUS-01333",
+      "field": "conceptId",
+      "concept_ref": "BILESIK",
+      "plan": "CLEAR_OR_REMAP_HANGING_WF_CONCEPT"
+    },
+    {
+      "file": ".backups\\yedek_20261103_004543\\linguistic\\lexemes.backup_a7_wordfamily_20261029_163232.json",
+      "wf_id": "HUV6-ДЖЭДЫГУ",
+      "field": "conceptId",
+      "concept_ref": "KURK_KABAN",
+      "plan": "CLEAR_OR_REMAP_HANGING_WF_CONCEPT"
+    },
+    {
+      "file": ".backups\\yedek_20261103_004543\\linguistic\\lexemes.backup_a7_wordfamily_20261029_163232.json",
+      "wf_id": "HUV6-ДЖЭДЫКІЭВЫНШ",
+      "field": "conceptId",
+      "concept_ref": "CEDIC_EVINS",
+      "plan": "CLEAR_OR_REMAP_HANGING_WF_CONCEPT"
+    },
+    {
+      "file": ".backups\\yedek_20261103_004543\\linguistic\\lexemes.backup_a7_wordfamily_20261029_163232.json",
+      "wf_id": "L-CORPUS-HAVUZ",
+      "field": "conceptId",
+      "concept_ref": "UNRESOLVED",
+      "plan": "CLEAR_OR_REMAP_HANGING_WF_CONCEPT"
+    },
+    {
+      "file": ".backups\\yedek_20261103_004543\\linguistic\\lexemes.backup_a7_wordfamily_20261029_163232.json",
+      "wf_id": "L-SHCH",
+      "field": "conceptId",
+      "concept_ref": "MULTI",
+      "plan": "CLEAR_OR_REMAP_HANGING_WF_CONCEPT"
+    },
+    {
+      "file": ".backups\\yedek_20261103_004543\\linguistic\\word_families.json",
+      "wf_id": "WF-GUSHY1E",
+      "field": "conceptId",
+      "concept_ref": "COMMUNICATION",
+      "plan": "CLEAR_OR_REMAP_HANGING_WF_CONCEPT"
+    },
+    {
+      "file": ".backups\\yedek_20261103_004543\\linguistic\\word_families_yeni.json",
+      "wf_id": "WF-GUSHY1E",
+      "field": "conceptId",
+      "concept_ref": "COMMUNICATION",
+      "plan": "CLEAR_OR_REMAP_HANGING_WF_CONCEPT"
+    }
+  ]
+}
