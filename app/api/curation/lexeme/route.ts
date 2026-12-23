@@ -9,6 +9,7 @@ import path from "path";
 
 const LEXEMES_PATH = path.join(process.cwd(), "public", "data", "linguistic", "lexemes.json");
 const ROOTS_PATH = path.join(process.cwd(), "public", "data", "linguistic", "roots.json");
+const BACKUP_DIR = path.join(process.cwd(), "storage", "backups", "curation");
 
 function str(v: unknown) { return typeof v === "string" ? v : v == null ? "" : String(v); }
 
@@ -53,7 +54,8 @@ export async function PATCH(req: Request) {
 
     // 2) YEDEK — iki dosya da
     const stamp = new Date().toISOString().replace(/[:.]/g, "-");
-    const bakLex = LEXEMES_PATH + ".bak-" + stamp;
+    fs.mkdirSync(BACKUP_DIR, { recursive: true });
+    const bakLex = path.join(BACKUP_DIR, `${path.basename(LEXEMES_PATH)}.bak-${stamp}`);
     fs.copyFileSync(LEXEMES_PATH, bakLex);
     let bakRoot: string | null = null;
     let roots: ReturnType<typeof loadList> | null = null;
@@ -62,7 +64,7 @@ export async function PATCH(req: Request) {
     // Sadece rootIds gelirse roots.json'u aç
     if (newRootIds !== undefined) {
       roots = loadList(ROOTS_PATH);
-      bakRoot = ROOTS_PATH + ".bak-" + stamp;
+      bakRoot = path.join(BACKUP_DIR, `${path.basename(ROOTS_PATH)}.bak-${stamp}`);
       fs.copyFileSync(ROOTS_PATH, bakRoot);
     }
 

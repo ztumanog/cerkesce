@@ -26,7 +26,7 @@ export async function POST(req: Request) {
     const rawData = fs.readFileSync(filePath, 'utf-8');
 
     // Yazma öncesi otomatik yedek
-    const backupDir = path.join(process.cwd(), 'public', 'data', 'linguistic', '_backups');
+    const backupDir = path.join(process.cwd(), 'storage', 'backups', 'curation');
     fs.mkdirSync(backupDir, { recursive: true });
     const stamp = new Date().toISOString().replace(/[:.]/g, '-');
     fs.writeFileSync(path.join(backupDir, `lexemes_batch_${stamp}.json`), rawData, 'utf-8');

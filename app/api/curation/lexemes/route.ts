@@ -70,6 +70,10 @@ function familiesFile(): string {
   return path.join(process.cwd(), 'public', 'data', 'linguistic', 'word_families.json');
 }
 
+function backupDir(): string {
+  return path.join(process.cwd(), 'storage', 'backups', 'curation');
+}
+
 function readRows(): any[] {
   const raw = fs.readFileSync(dataFile(), 'utf8').replace(/^\uFEFF/, '');
   const parsed = JSON.parse(raw);
@@ -106,7 +110,9 @@ function readArrayFile(file: string, keys: string[]): { rows: any[]; containerKe
 function writeArrayFile(file: string, data: any, containerKey: string | null, rows: any[]) {
   const stamp = new Date().toISOString().replace(/[:.]/g, '-');
   if (fs.existsSync(file)) {
-    fs.copyFileSync(file, `${file}.bak-${stamp}`);
+    const dir = backupDir();
+    fs.mkdirSync(dir, { recursive: true });
+    fs.copyFileSync(file, path.join(dir, `${path.basename(file)}.bak-${stamp}`));
   }
   const out = containerKey ? { ...data, [containerKey]: rows } : rows;
   fs.writeFileSync(file, JSON.stringify(out, null, 2) + '\n', 'utf8');
@@ -233,7 +239,9 @@ export async function PATCH(req: NextRequest) {
     }
 
     const stamp = new Date().toISOString().replace(/[:.]/g, '-');
-    const backupPath = `${file}.bak-${stamp}`;
+    const dir = backupDir();
+    fs.mkdirSync(dir, { recursive: true });
+    const backupPath = path.join(dir, `${path.basename(file)}.bak-${stamp}`);
     fs.copyFileSync(file, backupPath);
 
     const nextRows = rows.slice();

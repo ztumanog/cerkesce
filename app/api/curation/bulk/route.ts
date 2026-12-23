@@ -8,6 +8,7 @@ import { scheduleReportRefresh } from "@/infra/governance/reportRefresh";
 import { syncWordFamiliesFromLexemes } from "../../../../src/lib/curation/syncWordFamilies";
 const LEX_PATH = path.join(process.cwd(), "public/data/linguistic/lexemes.json");
 const ROOTS_PATH = path.join(process.cwd(), "public/data/linguistic/roots.json");
+const BACKUP_DIR = path.join(process.cwd(), "storage", "backups", "curation");
 const s = (v: unknown) => (typeof v === "string" ? v : v == null ? "" : String(v));
 export async function POST(req: Request) {
   const denied = await verifyCurationAccess(req);
@@ -189,16 +190,26 @@ export async function POST(req: Request) {
         }
         if (rootsChanged) {
           const rootsStamp = new Date().toISOString().replace(/[:.]/g, "-");
-          bakRoot = ROOTS_PATH + ".bak-" + rootsStamp;
-          fs.copyFileSync(ROOTS_PATH, bakRoot);
+          bakRoot = path.join(BACKUP_DIR, `${path.basename(ROOTS_PATH)}.bak-${rootsStamp}`);
+          try {
+            fs.mkdirSync(BACKUP_DIR, { recursive: true });
+            fs.copyFileSync(ROOTS_PATH, bakRoot);
+          } catch (bakErr: any) {
+            const err = new Error(`roots.json yedeği oluşturulamadı: ${bakErr?.message ?? bakErr}`);
+            (err as any).code = "BACKUP_FAILED";
+            throw err;
+          }
           const rootsOut = Array.isArray(rootsData) ? rootsList : { ...rootsData, roots: rootsList };
           fs.writeFileSync(ROOTS_PATH, JSON.stringify(rootsOut, null, 2), "utf-8");
         }
       }
-    } catch {}
+    } catch (rootErr: any) {
+      if (rootErr?.code === "BACKUP_FAILED") throw rootErr;
+    }
 
     const stamp = new Date().toISOString().replace(/[:.]/g, "-");
-    const bak = LEX_PATH + ".bak-" + stamp;
+    fs.mkdirSync(BACKUP_DIR, { recursive: true });
+    const bak = path.join(BACKUP_DIR, `${path.basename(LEX_PATH)}.bak-${stamp}`);
     fs.copyFileSync(LEX_PATH, bak);
     const out = Array.isArray(data) ? list : { ...(data as any), lexemes: list };
     fs.writeFileSync(LEX_PATH, JSON.stringify(out), "utf-8");

@@ -30,7 +30,7 @@ function checkFile(name: string, label: string): FileCheck {
   try {
     const p = path.join(LING_DIR, name);
     if (!fs.existsSync(p)) {
-      return { name, label, exists: false, sizeMb: '—', modified: '—', fixHint: `${name} dosyası eksik — public/data/linguistic/ altındaki .bak-* yedeklerinden en yeni olanı geri yükleyin.` };
+      return { name, label, exists: false, sizeMb: '—', modified: '—', fixHint: `${name} dosyası eksik — storage/backups/ altındaki yedeklerden en yeni olanı geri yükleyin.` };
     }
     const st = fs.statSync(p);
     return {

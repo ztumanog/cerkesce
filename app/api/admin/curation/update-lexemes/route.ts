@@ -8,6 +8,7 @@ import { serializeLexemesPreservingFormat } from "@/lib/curation/lexemesFileForm
 import { syncWordFamiliesFromLexemes } from "@/lib/curation/syncWordFamilies";
 
 const LEX_PATH = path.join(process.cwd(), "public/data/linguistic/lexemes.json");
+const BACKUP_DIR = path.join(process.cwd(), "storage", "backups", "curation");
 
 function sha256Hex(buf: Buffer): string {
   return crypto.createHash("sha256").update(buf).digest("hex").toUpperCase();
@@ -122,7 +123,8 @@ export async function POST(req: Request) {
 
     // Yedek al ve yaz
     const stamp = new Date().toISOString().replace(/[:.]/g, "-");
-    const bak = LEX_PATH + ".bak-" + stamp;
+    fs.mkdirSync(BACKUP_DIR, { recursive: true });
+    const bak = path.join(BACKUP_DIR, `${path.basename(LEX_PATH)}.bak-${stamp}`);
     fs.copyFileSync(LEX_PATH, bak);
 
     const out = isArray ? list : { ...data, lexemes: list };

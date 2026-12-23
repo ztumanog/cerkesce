@@ -21,6 +21,7 @@ const PROPOSALS_PATH = path.join(
   process.cwd(),
   'public/data/linguistic/moderation_proposals.json'
 );
+const BACKUP_DIR = path.join(process.cwd(), 'storage', 'backups', 'moderation');
 
 const VALID_STATUSES = new Set(['PENDING', 'APPROVED', 'REJECTED']);
 
@@ -57,7 +58,11 @@ export function loadProposals(): ConceptProposal[] {
 export function saveProposals(proposals: ConceptProposal[]): string | null {
   let backup: string | null = null;
   if (fs.existsSync(PROPOSALS_PATH)) {
-    backup = PROPOSALS_PATH + '.bak-' + new Date().toISOString().replace(/[:.]/g, '-');
+    fs.mkdirSync(BACKUP_DIR, { recursive: true });
+    backup = path.join(
+      BACKUP_DIR,
+      `${path.basename(PROPOSALS_PATH)}.bak-${new Date().toISOString().replace(/[:.]/g, '-')}`
+    );
     fs.copyFileSync(PROPOSALS_PATH, backup);
   }
   fs.writeFileSync(PROPOSALS_PATH, JSON.stringify(proposals, null, 2) + '\n', 'utf-8');

@@ -2,6 +2,7 @@ import fs from 'fs';
 import path from 'path';
 
 const LING_DIR = path.resolve('./public/data/linguistic');
+const BACKUP_DIR = path.resolve('./storage/backups/satellite-sync');
 const APPLY_MODE = process.argv.includes('--apply');
 const PALOCHKA_ALL_REGEX = /(?<=[А-Яа-яЁёӀӏ])[1Ilӏ]|(?=[А-Яа-яЁёӀӏ])[1Ilӏ]/g;
 
@@ -229,12 +230,13 @@ if (APPLY_MODE) {
     ...(lexemeRoots ? [['lexeme_roots.json', lexemeRoots]] : []),
     ['morphemes.json', morphemes],
   ];
+  fs.mkdirSync(BACKUP_DIR, { recursive: true });
   for (const [name, data] of targets) {
     const full = path.join(LING_DIR, name);
-    fs.copyFileSync(full, `${full}.sync-backup-${ts}`);
+    fs.copyFileSync(full, path.join(BACKUP_DIR, `${name}.sync-backup-${ts}`));
     fs.writeFileSync(full, JSON.stringify(data, null, 2), 'utf8');
   }
-  console.log(`\n✅ 4 uydu indeks dosyası yedeklenerek güncellendi (timestamp: ${ts}).`);
+  console.log(`\n✅ 4 uydu indeks dosyası storage/backups/satellite-sync altına yedeklenerek güncellendi (timestamp: ${ts}).`);
 } else {
   console.log('\nℹ️ Uygulamak için: node scripts/sync-satellite-indexes.mjs --apply');
 }

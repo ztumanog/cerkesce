@@ -70,6 +70,7 @@ const LEXEMES_PATH = path.join(DATA_DIR, "lexemes.json");
 const ROOTS_PATH = path.join(DATA_DIR, "roots.json");
 const FAMILIES_PATH = path.join(DATA_DIR, "word_families.json");
 const AUDIT_LOG_PATH = path.join(DATA_DIR, "audit_log.jsonl");
+const BACKUP_DIR = path.join(process.cwd(), "storage", "backups", "curation");
 
 // ============================================================
 // OKUMA KATMANI (2A.1 + Value Object Normalizasyonu)
@@ -352,7 +353,8 @@ export function updateLexeme(
   }
 
   const ts = new Date().toISOString().replace(/[^0-9]/g, "").slice(0, 14);
-  const backupPath = `${LEXEMES_PATH}.bak_${ts}`;
+  fs.mkdirSync(BACKUP_DIR, { recursive: true });
+  const backupPath = path.join(BACKUP_DIR, `${path.basename(LEXEMES_PATH)}.bak_${ts}`);
   fs.copyFileSync(LEXEMES_PATH, backupPath);
 
   for (const d of diff) {
@@ -451,7 +453,8 @@ export function upsertLexeme(
   }
 
   const ts = new Date().toISOString().replace(/[^0-9]/g, "").slice(0, 14);
-  fs.copyFileSync(LEXEMES_PATH, `${LEXEMES_PATH}.bak_${ts}`);
+  fs.mkdirSync(BACKUP_DIR, { recursive: true });
+  fs.copyFileSync(LEXEMES_PATH, path.join(BACKUP_DIR, `${path.basename(LEXEMES_PATH)}.bak_${ts}`));
 
   rawCache!.push(newRecord);
   fs.writeFileSync(LEXEMES_PATH, JSON.stringify(rawCache, null, 2), "utf-8");

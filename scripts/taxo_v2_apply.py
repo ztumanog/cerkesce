@@ -25,6 +25,7 @@ STAGING_YOL = os.path.join(KOK, "storage", "taxonomy_v2_staging.json")
 HEDEF_YOL = os.path.join(KOK, "public", "data", "linguistic", "taxonomy_v2.json")
 CONCEPTS_YOL = os.path.join(KOK, "public", "data", "linguistic", "concepts.json")
 MANIFEST_YOL = os.path.join(KOK, "storage", "graph_taxo_v2_manifest.json")
+BACKUP_DIR = os.path.join(KOK, "storage", "backups", "taxonomy-v2")
 
 
 def sha256_dosya(yol):
@@ -151,7 +152,8 @@ def main():
     yedek_yolu = None
     if os.path.exists(HEDEF_YOL):
         zaman = datetime.datetime.now().strftime("%Y%m%d-%H%M%S")
-        yedek_yolu = HEDEF_YOL + ".bak_" + zaman
+        os.makedirs(BACKUP_DIR, exist_ok=True)
+        yedek_yolu = os.path.join(BACKUP_DIR, f"{os.path.basename(HEDEF_YOL)}.bak_{zaman}")
         # TOCTOU: yazım öncesi hedef hash'ini doğrula
         mevcut_sha = sha256_dosya(HEDEF_YOL)
         with open(HEDEF_YOL, "rb") as f:
@@ -160,6 +162,9 @@ def main():
             f.write(yedek_veri)
             f.flush()
             os.fsync(f.fileno())
+        yedek_sha = sha256_dosya(yedek_yolu)
+        if yedek_sha != mevcut_sha:
+            raise RuntimeError(f"Yedek SHA-256 uyusmazligi: {yedek_yolu} ({yedek_sha} != {mevcut_sha})")
         print(f"[YEDEK] {os.path.relpath(yedek_yolu, KOK)} (önceki SHA-256: {mevcut_sha})")
 
     gecici = HEDEF_YOL + ".tmp"

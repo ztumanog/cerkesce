@@ -254,10 +254,21 @@ export function syncWordFamiliesFromLexemes(
     if (!changed || options?.dryRun) return summary;
 
     if (options?.backupDir !== null) {
-      const bakDir = typeof options?.backupDir === "string" ? options.backupDir : path.join(lingDir, "_backups");
-      fs.mkdirSync(bakDir, { recursive: true });
-      const stamp = new Date().toISOString().replace(/[:.]/g, "-");
-      fs.writeFileSync(path.join(bakDir, `word_families_${stamp}.json`), famRaw, "utf-8");
+      const bakDir =
+        typeof options?.backupDir === "string"
+          ? options.backupDir
+          : path.join(process.cwd(), "storage", "backups", "word-families");
+      try {
+        fs.mkdirSync(bakDir, { recursive: true });
+        const stamp = new Date().toISOString().replace(/[:.]/g, "-");
+        fs.writeFileSync(path.join(bakDir, `word_families_${stamp}.json`), famRaw, "utf-8");
+      } catch (bakErr) {
+        const err = new Error(
+          `word_families.json yedeği oluşturulamadı (${bakDir}): ${bakErr instanceof Error ? bakErr.message : String(bakErr)}`
+        );
+        (err as any).code = "BACKUP_FAILED";
+        throw err;
+      }
     }
 
     const out = isArray ? families : { ...famParsed, families };
@@ -265,8 +276,9 @@ export function syncWordFamiliesFromLexemes(
     const serialized = isCompact ? JSON.stringify(out) : JSON.stringify(out, null, 2) + "\n";
     fs.writeFileSync(famPath, serialized, "utf-8");
     return summary;
-  } catch (e) {
+  } catch (e: any) {
     console.error("syncWordFamiliesFromLexemes hatasi:", e);
+    if (e?.code === "BACKUP_FAILED") throw e;
     return summary;
   }
 }
