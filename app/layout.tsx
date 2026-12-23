@@ -24,9 +24,13 @@ export const metadata: Metadata = {
     title: 'Çerkesce',
   },
   icons: {
-    icon: '/icons/favicon.ico',
-    shortcut: '/icons/favicon.ico',
-    apple: '/icons/icon-192.png',
+    icon: [
+      { url: '/favicon.ico', sizes: 'any' },
+      { url: '/icons/favicon.svg', type: 'image/svg+xml' },
+      { url: '/icons/icon-192.png', sizes: '192x192', type: 'image/png' },
+    ],
+    shortcut: '/favicon.ico',
+    apple: [{ url: '/icons/icon-192.png', sizes: '192x192', type: 'image/png' }],
   },
 };
 
@@ -38,12 +42,10 @@ export default function RootLayout({
   return (
     <html lang="tr" suppressHydrationWarning>
       <head>
-        <link rel="manifest" href="/manifest.webmanifest" />
         <meta name="theme-color" content="#d97706" />
         <meta name="apple-mobile-web-app-capable" content="yes" />
         <meta name="apple-mobile-web-app-status-bar-style" content="default" />
         <meta name="apple-mobile-web-app-title" content="Çerkesce" />
-        <link rel="apple-touch-icon" href="/icons/favicon.svg" />
       </head>
       <body
         suppressHydrationWarning
