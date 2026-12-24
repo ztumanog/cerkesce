@@ -327,11 +327,16 @@ export class MorphologyAnalyzer {
     const prefixRes = this.verbPrefixDecompiler.parse(input);
     const verbSuffRes = this.verbSuffixDecompiler.parse(prefixRes.stem, (prefixRes.prefixes?.length ?? 0) > 0);
     const fullDictEntry = this.safeFindEntry(input);
-    const isKnownVerbInDict = fullDictEntry?.pos?.toLowerCase() === 'verb';
+    const fullPos = fullDictEntry?.pos?.toLowerCase() ?? '';
+    const isKnownVerbInDict = fullPos === 'verb';
+    const isKnownNonVerbInDict = Boolean(fullPos && fullPos !== 'verb' && fullPos !== 'unknown');
+    const hasVerbSuffix = Boolean(verbSuffRes.suffixes && verbSuffRes.suffixes.length > 0);
+    const hasVerbPrefix = Boolean(prefixRes.prefixes && prefixRes.prefixes.length > 0);
+    const hasExplicitVerbMoodPrefix = Boolean(prefixRes.prefixes?.some((p) => p.morpheme === 'ире'));
     const isVerbCandidate =
       isKnownVerbInDict ||
-      (verbSuffRes.suffixes && verbSuffRes.suffixes.length > 0) ||
-      (prefixRes.prefixes && prefixRes.prefixes.length > 0);
+      hasVerbSuffix ||
+      (hasVerbPrefix && (!isKnownNonVerbInDict || hasExplicitVerbMoodPrefix));
 
     if (isVerbCandidate) {
       const stemCandidate = verbSuffRes.stem;

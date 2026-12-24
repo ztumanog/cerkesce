@@ -74,4 +74,40 @@ describe('API Route /api/morphology/analyze E2E Test', () => {
     expect(data2.root).toBe('хьэ');
   });
 
+  it('M1A düzeltmelerini gerçek lexemes.json üzerinde (/api/morphology/analyze) doğrular', async () => {
+    const analyzeWord = async (word: string) => {
+      const req = new Request('http://localhost:3000/api/morphology/analyze', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ word }),
+      });
+      const res = await POST(req);
+      expect(res.status).toBe(200);
+      return res.json();
+    };
+
+    const ire = await analyzeWord('ирехъу');
+    expect(ire.root).toBe('хъу');
+    expect(ire.morphemes.map((m: any) => m.morpheme)).toEqual(['ире', 'хъу']);
+    expect(ire.prefixCount).toBe(1);
+
+    const iri = await analyzeWord('ирикӀуэн');
+    expect(iri.root).toBe('кӀуэ');
+    expect(iri.morphemes.map((m: any) => m.morpheme)).toEqual(['и', 'ри', 'кӀу', 'э', 'н']);
+    expect(iri.morphemes[0].type).toBe('directional');
+    expect(iri.morphemes[1].type).toBe('applicative');
+
+    const zepq = await analyzeWord('зэпкъырыкӀын');
+    expect(zepq.morphemes[0].morpheme).toBe('зэпкъыры');
+    expect(zepq.morphemes[0].type).toBe('locative');
+    expect(zepq.prefixCount).toBe(1);
+    expect(zepq.suffixCount).toBe(2);
+
+    const zentkh = await analyzeWord('зэнтхъ');
+    expect(zentkh.lemmaPos).toBe('NOUN');
+    expect(zentkh.prefixCount).toBe(0);
+    expect(zentkh.suffixCount).toBe(0);
+    expect(zentkh.morphemes.map((m: any) => m.morpheme)).toEqual(['зэнтхъ']);
+  });
+
 });

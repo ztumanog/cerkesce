@@ -89,4 +89,36 @@ describe('MorphologyAnalyzer Çekirdek & Sözlük Entegrasyon Testleri', () => {
     expect(r4.source).toBe('compound');
     expect(r4.morphemes?.map((m) => m.morpheme)).toEqual(['адыг', 'э', 'бз', 'э', 'у']);
   });
+
+  it('M1A: ирехъу, ирикӀуэн, зэпкъырыкӀын ve sözlük isim koruması (зэнтхъ)', () => {
+    const ire = analyzer.analyze('ирехъу');
+    expect(ire.source).toBe('verb');
+    expect(ire.root).toBe('хъу');
+    expect(ire.morphemes?.map((m) => m.morpheme)).toEqual(['ире', 'хъу']);
+    expect(ire.prefixCount).toBe(1);
+    expect(ire.suffixCount).toBe(0);
+
+    const iri = analyzer.analyze('ирикӀуэн');
+    expect(iri.source).toBe('verb');
+    expect(iri.morphemes?.map((m) => m.morpheme)).toEqual(['и', 'ри', 'кӀу', 'э', 'н']);
+    expect(iri.morphemes?.[0].type).toBe('directional');
+    expect(iri.morphemes?.[0].type).not.toBe('person');
+    expect(iri.morphemes?.[1].type).toBe('applicative');
+
+    const zepq = analyzer.analyze('зэпкъырыкӀын');
+    expect(zepq.source).toBe('verb');
+    expect(zepq.morphemes?.map((m) => m.morpheme)).toEqual(['зэпкъыры', 'кӀ', 'ы', 'н']);
+    expect(zepq.prefixCount).toBe(1);
+    expect(zepq.suffixCount).toBe(2);
+
+    const dictAnalyzer = new MorphologyAnalyzer([
+      { lemma: 'зэнтхъ', root: 'зэнтхъ', pos: 'noun', meaningTr: 'yulaf' },
+    ]);
+    const zentkh = dictAnalyzer.analyze('зэнтхъ');
+    expect(zentkh.source).toBe('noun');
+    expect(zentkh.root).toBe('зэнтхъ');
+    expect(zentkh.prefixCount).toBe(0);
+    expect(zentkh.suffixCount).toBe(0);
+    expect(zentkh.morphemes?.map((m) => m.morpheme)).toEqual(['зэнтхъ']);
+  });
 });
