@@ -148,7 +148,25 @@ export class MorphologyAnalyzer {
     let rootId: string | null | undefined; let rootType: string | undefined;
     try {
       if (this.rootExtractor) {
-        const r = this.rootExtractor.extract(input);
+        // M2-F1 (MORPHOLOGY-M2-FIX-001): kanonik rootIds baglamini (sozluk
+        // girdisinden) ve morfolojik kok adayini birlikte gec — RootExtractor
+        // iki katmani ayri degerlendirip uyusmazlikta rootId uretmez.
+        // Stem/eski bicimli sozluk girdileri (statik sozluk) rootIds
+        // tasiymadiginda, analiz edilen kelimenin KENDI lexeme kaydindan
+        // (lexemeIndex) kanonik baglam tamamlanir.
+        let contextEntry: any = dictEntry;
+        if (!contextEntry?.rootIds?.length && !contextEntry?.lexemeId) {
+          const fullEntry = this.safeFindEntry(input);
+          if (fullEntry?.rootIds?.length || fullEntry?.lexemeId) contextEntry = fullEntry;
+        }
+        const r = this.rootExtractor.extract(
+          {
+            lexemeId: contextEntry?.lexemeId ?? 'UNKNOWN',
+            form: input,
+            rootIds: contextEntry?.rootIds?.length ? contextEntry.rootIds : undefined,
+          },
+          root,
+        );
         if (r && r.rootId) { rootId = r.rootId; rootType = r.rootType; }
       }
     } catch { /* extractor yoksa sessiz gec */ }

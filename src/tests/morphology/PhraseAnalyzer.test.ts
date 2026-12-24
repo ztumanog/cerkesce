@@ -1,5 +1,6 @@
 ﻿import { describe, it, expect } from 'vitest';
 import { PhraseAnalyzer } from '@/domain/morphology/PhraseAnalyzer';
+import { MorphologyAnalyzer } from '@/domain/morphology/MorphologyAnalyzer';
 
 describe('PhraseAnalyzer Cümle ve Öbek Çözümleme Testleri', () => {
   const analyzer = new PhraseAnalyzer();
@@ -28,5 +29,17 @@ describe('PhraseAnalyzer Cümle ve Öbek Çözümleme Testleri', () => {
     
     expect(result.tokens).toHaveLength(2);
     expect(result.tokens[1].role).toBe('conditional_clause');
+  });
+
+  // M2-F4 (MORPHOLOGY-M2-FIX-001): PhraseAnalyzer'a gecilen sozluk destekli
+  // analyzer ornegi, icteki SyntaxAnalyzer tarafindan da ayni sekilde
+  // kullanilmalidir (5 kayitlik varsayilan sozluge dusus olmamali).
+  it('M2-F4: SyntaxAnalyzer, PhraseAnalyzer analyzer ornegini paylasmalidir', () => {
+    const inner = new MorphologyAnalyzer();
+    const pa = new PhraseAnalyzer(inner);
+    const paAny = pa as any;
+    expect(paAny.analyzer).toBe(inner);
+    expect(paAny.syntaxAnalyzer).toBeDefined();
+    expect(paAny.syntaxAnalyzer.analyzer).toBe(inner);
   });
 });

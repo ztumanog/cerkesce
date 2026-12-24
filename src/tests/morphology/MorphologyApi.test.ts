@@ -110,4 +110,64 @@ describe('API Route /api/morphology/analyze E2E Test', () => {
     expect(zentkh.morphemes.map((m: any) => m.morpheme)).toEqual(['зэнтхъ']);
   });
 
+  // M2-F1 (MORPHOLOGY-M2-FIX-001): kanonik rootIds baglami olmayan heuristik
+  // rootId atamalari (R-NUM 'и'/'sekiz', R-RY 'ры'/'evet', R-BZHYE gibi)
+  // kesilmeli; kanonik kanit varsa rootId korunmali.
+  it('M2-F1: yanlis pozitif rootId atamalarini kesmeli, kanonik baglantilari korumali', async () => {
+    const analyzeWord = async (word: string) => {
+      const req = new Request('http://localhost:3000/api/morphology/analyze', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ word }),
+      });
+      const res = await POST(req);
+      expect(res.status).toBe(200);
+      return res.json();
+    };
+
+    // ирикӀуэн: 'и' oneki yanlislikla R-NUM ('sekiz') bagliyordu; kelimenin
+    // kendi lexeme kaydi (L-WIKT-KBD-31863) R-KWA'ya bagli — kanonik korunur.
+    const iri = await analyzeWord('ирикӀуэн');
+    expect(iri.rootId).toBe('R-KWA');
+    expect(iri.root).toBe('кӀуэ');
+
+    // пырыплъын: 'ры' oneki yanlislikla R-RY ('evet') bagliyordu; kanonik
+    // kanit yok → rootId uretilmez.
+    const pyry = await analyzeWord('пырыплъын');
+    expect(pyry.rootId).toBeNull();
+
+    // зэнтхъ: heuristik R-BZHYE ('бжьэ') baglantisina karsi kanonik kanit yok.
+    const zentkh2 = await analyzeWord('зэнтхъ');
+    expect(zentkh2.rootId).toBeNull();
+  });
+
+  // M2-F2: sahte 'цӀыху' kok fallback'i kaldirildi — bilinmeyen sozcuklerde
+  // uydurma kok degeri uretilmez.
+  it('M2-F2: bilinmeyen sozcuk icin uydurma kok uretmemeli', async () => {
+    const req = new Request('http://localhost:3000/api/morphology/analyze', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ word: 'къхьэмэрыпщтӀыгъэжь' }),
+    });
+    const data = await (await POST(req)).json();
+    expect(data.root).not.toBe('цӀыху');
+    expect(data.rootId).toBeNull();
+  });
+
+  // M2-F3: sozluk POS'u (dictionaryPos) ile analiz POS'u (analysisPos)
+  // ayri alanlarda donmeli; lemmaPos geriye uyumluluk icin korunmali.
+  it('M2-F3: dictionaryPos ile analysisPos ayimini ve lemmaPos uyumlulugunu saglamali', async () => {
+    const req = new Request('http://localhost:3000/api/morphology/analyze', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ word: 'ирехъу' }),
+    });
+    const data = await (await POST(req)).json();
+    // Sozlukte 'хъу' isim (noun), morfolojik analiz fiil (verb) diyor.
+    expect(data.analysisPos).toBe('verb');
+    expect(data.dictionaryPos).toBe('noun');
+    // Geriye uyumluluk: lemmaPos analiz POS'unu buyuk harfle tasimaya devam eder.
+    expect(data.lemmaPos).toBe('VERB');
+  });
+
 });
