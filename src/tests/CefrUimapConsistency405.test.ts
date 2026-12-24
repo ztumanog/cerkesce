@@ -14,8 +14,8 @@ const LINKED = "LINKED";
 // taxonomyStatus != LINKED olan girdiler kavram dugumu olmayan islev/ozdeyis
 // kayitlaridir; canonicalConceptId sanal olabilir. Bunlar hata DEGILDIR.
 // Asagidaki liste yalnizca gercek acik hatalari tutar ve SADECE daralabilir.
-// A_CAFE: LINKED oldugu halde concepts.json karsiligi yok -> CEFR-ORPHAN-CONCEPTS-AUDIT
-const KNOWN_BUGS = new Set(["A_CAFE"]);
+// A_CAFE: COZULDU — kayit CAFE kavramina baglandi (CEFR-UNLESS-REGRESSION-FIX-001)
+const KNOWN_BUGS = new Set<string>([]);
 
 function readJson(p: string): any {
   const txt = readFileSync(join(ROOT, p), "utf-8").replace(/^\uFEFF/, "");
@@ -65,7 +65,8 @@ it("acik hatalar cogalmemeli", () => {
 });
 
 it("sanal kimlikler hata sayilmamali, LINKED muaf tutulmamali", () => {
-  expect(exempt.has("UNLESS")).toBe(true);
+  // UNLESS kaydi CONJ_UNLESS kanonik kavramina baglandi (CEFR-UNLESS-REGRESSION-FIX-001)
+  expect(exempt.has("CONJ_UNLESS")).toBe(true);
   expect(exempt.has("ALREADY_READY_SOME_TIME")).toBe(true);
   expect(exempt.has("A_CAFE")).toBe(false);
 });
