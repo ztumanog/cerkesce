@@ -44,9 +44,25 @@ export type RootId = `R-${string}`;
 
 /**
  * Eski (geçiş öncesi) morfem kimliği: `M-*` veya `R-*` olabilir.
- * Yalnızca `legacyIds` izlenebilirlik alanında yaşar.
+ * Root (`roots.json`) ve Morfem ad uzayları kavramsal olarak ayrı tutulur:
+ * `legacyId` alanı bilinçli olarak `RootId` değil `LegacyMorphemeId` kullanır.
  */
-export type LegacyMorphemeId = MorphemeId | RootId;
+export type LegacyMorphemeId = `M-${string}` | `R-${string}`;
+
+/**
+ * V2 envanterindeki kimlik yaşam döngüsü durumu (MSD-1.1).
+ * - `CONFIRMED`: Uzman/envanter onaylı kesin `M-*` kimliği.
+ * - `PROPOSED`: Aday `M-*` kimliği önerilmiş, uzman onayı bekleniyor (`id: null`).
+ * - `HOLD`: Çakışma/eşdeğerlik nedeniyle dondurulmuş, aday kimlik dahi atanmamış (`id: null`, `proposedId: null`).
+ */
+export type MorphemeIdStatus = 'CONFIRMED' | 'PROPOSED' | 'HOLD';
+
+/**
+ * Geçici kimlik kayıtlarında raporlanan ad uzayı çakışma türleri.
+ */
+export type MorphemeCollisionType =
+  | 'ROOT_ID_COLLISION'     // roots.json'da aynı R-* kimliği mevcut
+  | 'NAIVE_M_ID_COLLISION'; // saf R->M dönüşümü mevcut M-* kaydıyla çakışıyor (ör. R-GE -> M-GE)
 
 // ============================================================
 // A. MORFOLOJİK ROL — morfemin sistemdeki işlevi
@@ -261,16 +277,10 @@ export interface MorphemeLegacy {
 // ============================================================
 
 /**
- * Morfem kaydı — Şema Nesli 2.
- *
- * `role` / `autonomy` / `attachment` / `wordClass` / `dialectScope`
- * alanları KÜRASYON ÖNERİSİ olarak doldurulur; onaya kadar otoriter
- * değer `legacy` bloğundaki özgün kayıttır.
+ * Kimlik alanları dışındaki tüm sürümlü morfem boyutları (kayıpsız ortak taban).
+ * MSD-1.1 (Seçenek B: Katmanlı Discriminated Union).
  */
-export interface MorphemeV2 {
-  /** Morfem kimliği — yalnızca `M-*` ad uzayı */
-  id: MorphemeId;
-
+export interface MorphemeV2Base {
   /** Biçimbirim formu: 'зэхэ' */
   form: string;
 
@@ -343,8 +353,71 @@ export interface MorphemeV2 {
   legacyIds?: LegacyMorphemeId[];
 }
 
+/**
+ * Morfem kaydı — Şema Nesli 2 (geriye uyumlu kesin kayıt görünümü).
+ *
+ * `role` / `autonomy` / `attachment` / `wordClass` / `dialectScope`
+ * alanları KÜRASYON ÖNERİSİ olarak doldurulur; onaya kadar otoriter
+ * değer `legacy` bloğundaki özgün kayıttır.
+ */
+export interface MorphemeV2 extends MorphemeV2Base {
+  /** İsteğe bağlı durum ayrıştırıcısı — geriye uyumluluk için opsiyoneldir */
+  idStatus?: 'CONFIRMED';
+  /** Morfem kimliği — yalnızca `M-*` ad uzayı */
+  id: MorphemeId;
+}
+
+/** 1) Kesinleşmiş `M-*` morfem kaydı (envanterde 358 kayıt). */
+export interface ConfirmedMorphemeV2 extends MorphemeV2Base {
+  idStatus: 'CONFIRMED';
+  id: MorphemeId;
+  legacyId?: never;
+  proposedId?: never;
+  holdReason?: never;
+}
+
+/** 2) Uzman onayı bekleyen aday `M-*` morfem kaydı (envanterde 14 kayıt). */
+export interface ProposedMorphemeV2 extends MorphemeV2Base {
+  idStatus: 'PROPOSED';
+  /** Kesin kimlik henüz atanmamıştır — `M-*` gibi tüketilemez. */
+  id: null;
+  /** V1 morfem envanterinden devralınan eski kimlik (`RootId` değildir). */
+  legacyId: LegacyMorphemeId;
+  legacyIds: [LegacyMorphemeId, ...LegacyMorphemeId[]];
+  /** MSD-4 alias defterinden gelen, uzman onayı bekleyen aday kimlik. */
+  proposedId: MorphemeId;
+  collisionTypes?: MorphemeCollisionType[];
+  expertApproval: 'PENDING';
+  holdReason?: never;
+}
+
+/** 3) Çakışma/eşdeğerlik nedeniyle dondurulmuş kayıt (envanterde 1 kayıt: `R-GE`). */
+export interface HoldMorphemeV2 extends MorphemeV2Base {
+  idStatus: 'HOLD';
+  /** Kesin kimlik YOKTUR. */
+  id: null;
+  /** V1 morfem envanterinden devralınan eski kimlik (`RootId` değildir). */
+  legacyId: LegacyMorphemeId;
+  legacyIds: [LegacyMorphemeId, ...LegacyMorphemeId[]];
+  /** Aday kimlik dahi bağlanmamıştır (Seçenek C — otomatik atama/birleştirme yasak). */
+  proposedId: null;
+  collisionTypes?: MorphemeCollisionType[];
+  holdReason: string;
+  /** İncelenecek ilişkili morfem adayı (ör. `M-GA`); kesin eşdeğerlik DEĞİLDİR. */
+  relatedMorphemeId?: MorphemeId;
+  /** Kanıt doğrulaması yapılmadan `'UNVERIFIED'` dışında değer alamaz. */
+  equivalenceStatus: 'UNVERIFIED';
+  expertDecision: 'REQUIRED';
+}
+
+/** MSD-5 envanterindeki (373 kayıt) tam discriminated union sözleşmesi. */
+export type MorphemeV2Record =
+  | ConfirmedMorphemeV2
+  | ProposedMorphemeV2
+  | HoldMorphemeV2;
+
 // ============================================================
-// AD UZAYI DENETİMLERİ — dürüst dizgi kontrolleri
+// AD UZAYI VE DURUM DENETİMLERİ — dürüst dizgi/ayrıştırıcı kontrolleri
 // ============================================================
 
 /**
@@ -360,8 +433,36 @@ export function isMorphemeId(id: string): id is MorphemeId {
 /**
  * `id` değerinin kök ad uzayında (`R-*`) olduğunu denetler.
  * Morfem envanterinde YENİ kayıt kimliği olarak kullanılamaz;
- * yalnızca `legacyIds` çözümlemesinde anlamlıdır.
+ * yalnızca kök referansları (`roots.json`) için anlamlıdır.
  */
 export function isRootId(id: string): id is RootId {
   return typeof id === 'string' && id.startsWith('R-') && id.length > 2;
+}
+
+/**
+ * `id` değerinin eski morfem kimliği (`M-*` veya `R-*`) biçiminde olduğunu denetler.
+ * `RootId`'den kavramsal olarak ayrı tutulur.
+ */
+export function isLegacyMorphemeId(id: string): id is LegacyMorphemeId {
+  return isMorphemeId(id) || (typeof id === 'string' && id.startsWith('R-') && id.length > 2);
+}
+
+export function isConfirmedMorphemeV2(record: MorphemeV2Record): record is ConfirmedMorphemeV2 {
+  return record.idStatus === 'CONFIRMED';
+}
+
+export function isProposedMorphemeV2(record: MorphemeV2Record): record is ProposedMorphemeV2 {
+  return record.idStatus === 'PROPOSED';
+}
+
+export function isHoldMorphemeV2(record: MorphemeV2Record): record is HoldMorphemeV2 {
+  return record.idStatus === 'HOLD';
+}
+
+/**
+ * 373 kayıt genelinde tekil ve deterministik kayıt anahtarı üretir.
+ * Kesin `M-*` kimlikleri ile geçici `PROVISIONAL:<legacyId>` anahtarları çarpışmaz.
+ */
+export function getMorphemeRecordKey(record: MorphemeV2Record): string {
+  return record.idStatus === 'CONFIRMED' ? record.id : `PROVISIONAL:${record.legacyId}`;
 }

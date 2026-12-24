@@ -12,10 +12,17 @@ export type { Root, SemanticDomain } from './Root';
 export type { Morpheme, MorphemeType, DialectMark } from './Morpheme';
 export type { Lexeme } from './Lexeme';
 
-// MorphemeV2 — sürümlü morfem veri sözleşmesi (MSD-1, MORPHEME-SCHEMA-DESIGN-001)
+// MorphemeV2 — sürümlü morfem veri sözleşmesi (MSD-1 + MSD-1.1, MORPHEME-SCHEMA-DESIGN-001)
 // Bağımsız tip katmanı: mevcut Morpheme tüketicileri V2'ye geçirilmez.
 export type {
   MorphemeV2,
+  MorphemeV2Base,
+  ConfirmedMorphemeV2,
+  ProposedMorphemeV2,
+  HoldMorphemeV2,
+  MorphemeV2Record,
+  MorphemeIdStatus,
+  MorphemeCollisionType,
   MorphemeId,
   RootId,
   LegacyMorphemeId,
@@ -34,7 +41,15 @@ export type {
   AllomorphConditionType,
   MorphemeLegacy,
 } from './MorphemeV2';
-export { isMorphemeId, isRootId } from './MorphemeV2';
+export {
+  isMorphemeId,
+  isRootId,
+  isLegacyMorphemeId,
+  isConfirmedMorphemeV2,
+  isProposedMorphemeV2,
+  isHoldMorphemeV2,
+  getMorphemeRecordKey,
+} from './MorphemeV2';
 
 // Diyalekt donusturucu (veri uretimi icin)
 export { DialectConverter } from './DialectConverter';
