@@ -6,6 +6,7 @@ import { Card, Badge, Heading, Text, Flex, Box, Grid, Separator } from '@radix-u
 import {
   ClipboardList, Scale, Lightbulb, HeartPulse, BookOpenCheck, Database,
   ShieldCheck, GitBranch, Network, Languages, Tag, Map,
+  Table,
 } from 'lucide-react';
 
 /**
@@ -99,6 +100,13 @@ const yonetisimKartlari = [
     desc: 'Dialect dağılımı, Apazhev işaretleri, çoklu-lehçe formlar (v3)',
     icon: Map,
     bg: '#eff6ff', border: '#0ea5e9', color: '#0284c7',
+  },
+  {
+    href: '/admin/yonetim/cefr-envanteri',
+    title: 'CEFR Envanteri',
+    desc: 'Kavram bazında TR/EN/KBD/ADY kapsaması + CSV/XLSX export',
+    icon: Table,
+    bg: '#fefce8', border: '#eab308', color: '#a16207',
   },
 ];
 

@@ -11,9 +11,16 @@ import {
   Layers,
   FileEdit,
   FileSpreadsheet,
+  Table,
 } from 'lucide-react';
 
 const kurasyonKartlari = [
+  {
+    href: '/admin/yonetim/cefr-envanteri',
+    baslik: 'CEFR Envanteri',
+    aciklama: 'Kavram bazında TR/EN/KBD/ADY kapsaması + CSV/XLSX',
+    ikon: Table,
+  },
   {
     href: '/admin/curation',
     baslik: 'Lexeme Kürasyonu',
