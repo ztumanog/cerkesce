@@ -1,283 +1,133 @@
 'use client';
+
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
+import { Badge, Button, Flex, Separator, Text } from '@radix-ui/themes';
+import {
+  BookOpenCheck,
+  ClipboardList,
+  Database,
+  FileEdit,
+  FileSpreadsheet,
+  GitBranch,
+  HeartPulse,
+  Languages,
+  Layers,
+  Lightbulb,
+  Map,
+  Network,
+  Scale,
+  Settings,
+  ShieldCheck,
+  Table,
+  Tag,
+  type LucideIcon,
+} from 'lucide-react';
+
+type MenuItem = {
+  href: string;
+  label: string;
+  icon: LucideIcon;
+};
+
+type MenuGroup = {
+  label: string;
+  items: MenuItem[];
+};
+
+const groups: MenuGroup[] = [
+  {
+    label: 'Merkez',
+    items: [
+      { href: '/admin/yonetim', label: 'Yönetim Merkezi', icon: Settings },
+    ],
+  },
+  {
+    label: 'Sözlük verisi',
+    items: [
+      { href: '/admin/curation/roots', label: 'Kökler', icon: GitBranch },
+      { href: '/admin/curation/family', label: 'Aileler', icon: Layers },
+      { href: '/admin/curation/concepts', label: 'Kavramlar', icon: Network },
+      { href: '/admin/curation/lexemes', label: 'Tüm kelimeler', icon: Database },
+    ],
+  },
+  {
+    label: 'Kürasyon',
+    items: [
+      { href: '/admin/curation/single', label: 'Tekil düzenleme', icon: FileEdit },
+      { href: '/admin/curation/new', label: 'Yeni kelime', icon: BookOpenCheck },
+      { href: '/admin/curation/bulk', label: 'Toplu işlem', icon: Layers },
+      { href: '/admin/curation/csv', label: 'CSV aktarımı', icon: FileSpreadsheet },
+    ],
+  },
+  {
+    label: 'İş akışı',
+    items: [
+      { href: '/admin/moderasyon', label: 'Kelime önerileri', icon: BookOpenCheck },
+      { href: '/admin/yonetim/executive', label: 'Günlük özet', icon: ClipboardList },
+      { href: '/admin/yonetim/governance', label: 'Kararlar ve işler', icon: Scale },
+      { href: '/admin/yonetim/intelligence', label: 'Öneri değerlendirme', icon: Lightbulb },
+      { href: '/admin/yonetim/operations', label: 'Sistem sağlığı', icon: HeartPulse },
+    ],
+  },
+  {
+    label: 'Veri denetimleri',
+    items: [
+      { href: '/admin/yonetim/veri-sagligi', label: 'Veri sağlığı', icon: ShieldCheck },
+      { href: '/admin/yonetim/kok-denetimi', label: 'Kök denetimi', icon: GitBranch },
+      { href: '/admin/yonetim/kavram-denetimi', label: 'Kavram denetimi', icon: Network },
+      { href: '/admin/yonetim/ceviri-denetimi', label: 'Çeviri denetimi', icon: Languages },
+      { href: '/admin/yonetim/pos-denetimi', label: 'Sözcük türü denetimi', icon: Tag },
+      { href: '/admin/yonetim/lehce-denetimi', label: 'Lehçe denetimi', icon: Map },
+      { href: '/admin/yonetim/cefr-envanteri', label: 'CEFR envanteri', icon: Table },
+    ],
+  },
+];
 
 export default function CurationSidebar() {
-  const path = usePathname();
-  const isActive = (h: string) => path === h || path?.startsWith(h + '/');
+  const pathname = usePathname();
 
   return (
-    <div
-      style={{
-        width: '100%',
-        background: 'white',
-        borderRight: '1px solid #e5e7eb',
-        display: 'flex',
-        flexDirection: 'column',
-        height: '100vh',
-        position: 'sticky',
-        top: 0,
-      }}
-    >
-      {/* Header */}
-      <div
-        style={{
-          padding: '16px',
-          borderBottom: '1px solid #f3f4f6',
-          display: 'flex',
-          gap: '10px',
-          alignItems: 'center',
-        }}
-      >
-        <div
-          style={{
-            width: '36px',
-            height: '36px',
-            background: '#8b5cf6',
-            borderRadius: '10px',
-            display: 'grid',
-            placeItems: 'center',
-            color: 'white',
-            fontWeight: 'bold',
-          }}
-        >
-          Ç
-        </div>
-        <div>
-          <div style={{ fontWeight: '800', fontSize: '13px' }}>Circassian Lexicon</div>
-          <div style={{ fontSize: '11px', opacity: 0.6 }}>Admin Curation · v0.3</div>
-        </div>
-      </div>
+    <nav aria-label="Yönetim gezinmesi">
+      <Flex direction="column" gap="4" p="3">
+        {groups.map((group, index) => (
+          <section key={group.label} aria-label={group.label}>
+            <Text as="p" size="1" weight="bold" color="gray" className="px-3 uppercase tracking-wider">
+              {group.label}
+            </Text>
+            <Flex direction="column" gap="1" mt="2">
+              {group.items.map(({ href, label, icon: Icon }) => {
+                const active = pathname === href
+                  || (href !== '/admin/yonetim' && pathname.startsWith(`${href}/`));
 
-      {/* Content */}
-      <div style={{ padding: '12px', flex: 1, overflow: 'auto' }}>
-        {/* SÖZLÜK */}
-        <div style={{ fontSize: '10px', letterSpacing: '1px', opacity: 0.4, fontWeight: '800', margin: '12px 8px' }}>
-          SÖZLÜK
-        </div>
-        <Link
-          href="/admin/curation/roots"
-          style={{
-            display: 'flex',
-            padding: '8px 12px',
-            borderRadius: '10px',
-            textDecoration: 'none',
-            color: '#374151',
-            fontSize: '13px',
-            gap: '8px',
-            background: isActive('/admin/curation/roots') ? '#ecfdf5' : 'transparent',
-            fontWeight: isActive('/admin/curation/roots') ? '600' : 'normal',
-          }}
-        >
-          🌿 Kökler
-        </Link>
-        <Link
-          href="/admin/curation/family"
-          style={{
-            display: 'flex',
-            padding: '8px 12px',
-            borderRadius: '10px',
-            textDecoration: 'none',
-            color: '#374151',
-            fontSize: '13px',
-            gap: '8px',
-            background: isActive('/admin/curation/family') ? '#eff6ff' : 'transparent',
-            fontWeight: isActive('/admin/curation/family') ? '600' : 'normal',
-          }}
-        >
-          👨‍👩‍👧 Aileler
-        </Link>
-        <Link
-          href="/admin/curation/concepts"
-          style={{
-            display: 'flex',
-            padding: '8px 12px',
-            borderRadius: '10px',
-            background: isActive('/admin/curation/concepts') ? '#0f172a' : 'transparent',
-            color: isActive('/admin/curation/concepts') ? 'white' : '#374151',
-            textDecoration: 'none',
-            fontSize: '13px',
-            gap: '8px',
-            justifyContent: 'space-between',
-            alignItems: 'center',
-            fontWeight: '600',
-          }}
-        >
-          <span>💡 Kavramlar</span>
-          <span style={{ background: '#8b5cf6', color: 'white', padding: '2px 8px', borderRadius: '999px', fontSize: '11px' }}>
-            7387
-          </span>
-        </Link>
-
-        {/* KÜRASYON */}
-        <div style={{ fontSize: '10px', letterSpacing: '1px', opacity: 0.4, fontWeight: '800', margin: '20px 8px 12px' }}>
-          KÜRASYON
-        </div>
-        <Link
-          href="/admin/curation"
-          style={{
-            display: 'flex',
-            padding: '8px 12px',
-            borderRadius: '10px',
-            textDecoration: 'none',
-            color: '#374151',
-            fontSize: '13px',
-            gap: '8px',
-            background: path === '/admin/curation' ? '#f3f4f6' : 'transparent',
-            fontWeight: path === '/admin/curation' ? '600' : 'normal',
-          }}
-        >
-          📁 Kürasyon Paneli
-        </Link>
-
-        <div style={{ marginLeft: '16px', borderLeft: '1px solid #f3f4f6', paddingLeft: '12px', display: 'flex', flexDirection: 'column', gap: '2px' }}>
-          <Link
-            href="/admin/curation/new"
-            style={{
-              display: 'flex',
-              padding: '6px 12px',
-              borderRadius: '8px',
-              textDecoration: 'none',
-              fontSize: '13px',
-              color: '#059669',
-              fontWeight: '600',
-              gap: '6px',
-              background: isActive('/admin/curation/new') ? '#ecfdf5' : 'transparent',
-            }}
-          >
-            ➕ Yeni Kelime
-          </Link>
-          <Link
-            href="/admin/curation/single"
-            style={{
-              display: 'flex',
-              justifyContent: 'space-between',
-              padding: '6px 12px',
-              borderRadius: '8px',
-              textDecoration: 'none',
-              fontSize: '13px',
-              color: '#374151',
-              background: isActive('/admin/curation/single') ? '#fff7ed' : 'transparent',
-            }}
-          >
-            <span>· Tekli</span>
-            <span style={{ background: '#8b5cf6', color: 'white', padding: '2px 6px', borderRadius: '999px', fontSize: '10px' }}>28437</span>
-          </Link>
-          <Link
-            href="/admin/curation/bulk"
-            style={{
-              display: 'flex',
-              padding: '6px 12px',
-              borderRadius: '8px',
-              textDecoration: 'none',
-              fontSize: '13px',
-              color: '#374151',
-              gap: '6px',
-              background: isActive('/admin/curation/bulk') ? '#f3f4f6' : 'transparent',
-            }}
-          >
-            ≋ Toplu
-          </Link>
-          <Link
-            href="/admin/curation/csv"
-            style={{
-              display: 'flex',
-              padding: '6px 12px',
-              borderRadius: '8px',
-              textDecoration: 'none',
-              fontSize: '13px',
-              color: '#374151',
-              gap: '6px',
-              background: isActive('/admin/curation/csv') ? '#f3f4f6' : 'transparent',
-            }}
-          >
-            📄 Csv
-          </Link>
-        </div>
-
-        {/* SYSTEM */}
-        <div style={{ fontSize: '10px', letterSpacing: '1px', opacity: 0.4, fontWeight: '800', margin: '20px 8px 12px' }}>
-          SYSTEM
-        </div>
-        <div style={{ display: 'flex', flexDirection: 'column', gap: '4px' }}>
-          <Link
-            href="/admin/moderasyon"
-            style={{
-              display: 'flex',
-              justifyContent: 'space-between',
-              padding: '8px 12px',
-              borderRadius: '10px',
-              textDecoration: 'none',
-              color: '#7c3aed',
-              fontSize: '13px',
-              fontWeight: '600',
-              background: '#f5f3ff',
-            }}
-          >
-            <span>💡 Kelime Önerileri</span>
-          </Link>
-          {/* YÖNETİM — tek giriş, altında 4 pano açılır liste */}
-          <details
-            style={{
-              padding: '8px 12px',
-              borderRadius: '10px',
-              background: '#f8fafc',
-              border: '1px solid #e2e8f0',
-            }}
-          >
-            <summary
-              style={{
-                display: 'flex',
-                justifyContent: 'space-between',
-                cursor: 'pointer',
-                fontSize: '13px',
-                fontWeight: '600',
-                color: '#0f172a',
-                listStyle: 'none',
-              }}
-            >
-              <span>📊 Yönetim</span>
-              <span style={{ background: '#0f172a', color: 'white', padding: '2px 8px', borderRadius: '999px', fontSize: '10px' }}>4 pano</span>
-            </summary>
-            <div style={{ display: 'flex', flexDirection: 'column', gap: '4px', marginTop: '8px' }}>
-              <Link
-                href="/admin/yonetim"
-                style={{ padding: '6px 10px', borderRadius: '8px', textDecoration: 'none', color: '#0f172a', fontSize: '12px', fontWeight: '600', background: '#eef2ff' }}
-              >
-                🏠 Yönetim Merkezi
-              </Link>
-              <Link
-                href="/admin/yonetim/executive"
-                style={{ padding: '6px 10px', borderRadius: '8px', textDecoration: 'none', color: '#6d28d9', fontSize: '12px', fontWeight: '500' }}
-              >
-                📋 Günlük Özet
-              </Link>
-              <Link
-                href="/admin/yonetim/governance"
-                style={{ padding: '6px 10px', borderRadius: '8px', textDecoration: 'none', color: '#2563eb', fontSize: '12px', fontWeight: '500' }}
-              >
-                ⚖️ Kararlar ve İşler
-              </Link>
-              <Link
-                href="/admin/yonetim/intelligence"
-                style={{ padding: '6px 10px', borderRadius: '8px', textDecoration: 'none', color: '#b45309', fontSize: '12px', fontWeight: '500' }}
-              >
-                💡 Öneriler
-              </Link>
-              <Link
-                href="/admin/yonetim/operations"
-                style={{ padding: '6px 10px', borderRadius: '8px', textDecoration: 'none', color: '#059669', fontSize: '12px', fontWeight: '500' }}
-              >
-                ❤️ Sistem Sağlığı
-              </Link>
-            </div>
-          </details>
-          <div style={{ height: '1px', background: '#f3f4f6', margin: '8px 12px' }} />
-          <div style={{ padding: '6px 12px', fontSize: '12px', opacity: 0.6 }}>🗄 _meta · v0.3</div>
-          <div style={{ padding: '6px 12px', fontSize: '12px', opacity: 0.6 }}>🕒 Audit Log</div>
-          <div style={{ padding: '6px 12px', fontSize: '12px', color: '#8b5cf6' }}>🛡 Dry-run zorunlu</div>
-        </div>
-      </div>
-    </div>
+                return (
+                  <Button
+                    key={href}
+                    asChild
+                    size="2"
+                    variant={active ? 'soft' : 'ghost'}
+                    color={active ? 'indigo' : 'gray'}
+                    style={{ width: '100%', justifyContent: 'flex-start' }}
+                  >
+                    <Link href={href} aria-current={active ? 'page' : undefined}>
+                      <Flex align="center" gap="3" style={{ width: '100%' }}>
+                        <Icon
+                          aria-hidden="true"
+                          className="h-4 w-4 shrink-0"
+                          style={{ color: active ? 'var(--accent-9)' : 'var(--gray-9)' }}
+                        />
+                        <Text size="2" weight={active ? 'bold' : 'medium'}>{label}</Text>
+                        {active && <Badge color="indigo" variant="soft" size="1">Açık</Badge>}
+                      </Flex>
+                    </Link>
+                  </Button>
+                );
+              })}
+            </Flex>
+            {index < groups.length - 1 && <Separator size="4" mt="4" />}
+          </section>
+        ))}
+      </Flex>
+    </nav>
   );
 }

@@ -2,6 +2,8 @@
 
 import { useEffect, useState } from 'react';
 import { usePathname } from 'next/navigation';
+import { Menu, X } from 'lucide-react';
+import { Badge, Button, Flex, Heading, Text } from '@radix-ui/themes';
 import CurationSidebar from './CurationSidebar';
 
 export default function CurationShell({ children }: { children: React.ReactNode }) {
@@ -21,47 +23,81 @@ export default function CurationShell({ children }: { children: React.ReactNode 
     return () => window.removeEventListener('keydown', onKeyDown);
   }, [drawerOpen]);
 
+  useEffect(() => {
+    if (!drawerOpen) return;
+    const previousOverflow = document.body.style.overflow;
+    document.body.style.overflow = 'hidden';
+    return () => { document.body.style.overflow = previousOverflow; };
+  }, [drawerOpen]);
+
   return (
     <div className="min-h-screen flex flex-col bg-slate-100">
-      {/* Slim sticky top bar with Menü trigger only */}
-      <div className="sticky top-0 z-30 flex items-center border-b border-slate-200 bg-white/95 backdrop-blur px-3 py-1.5">
-        <button
-          type="button"
+      {/* Slim sticky top bar with the admin menu trigger */}
+      <div
+        className="sticky top-0 z-30 flex items-center border-b px-4 py-2 backdrop-blur"
+        style={{ backgroundColor: 'var(--color-panel)', borderColor: 'var(--gray-6)' }}
+      >
+        <Button
           onClick={() => setDrawerOpen(true)}
-          aria-label="Kürasyon menüsünü aç"
+          aria-label="Yönetim menüsünü aç"
           aria-expanded={drawerOpen}
-          className="inline-flex items-center gap-1.5 rounded-lg border border-slate-200 bg-slate-50 px-3 py-1.5 text-xs font-bold text-slate-800 hover:bg-slate-100 cursor-pointer"
+          variant="outline"
+          color="gray"
+          size="2"
         >
-          ☰ Menü
-        </button>
+          <Menu aria-hidden="true" className="h-4 w-4" />
+          <Text size="2" weight="medium">Yönetim</Text>
+        </Button>
       </div>
 
       {/* Slide-over navigation drawer */}
       {drawerOpen && (
-        <div className="fixed inset-0 z-50 flex" role="dialog" aria-modal="true" aria-label="Kürasyon menüsü">
-          <div
-            className="fixed inset-0 bg-slate-900/50"
+        <div className="fixed inset-0 z-50 flex" role="dialog" aria-modal="true" aria-labelledby="curation-menu-title">
+          <button
+            type="button"
+            aria-label="Yönetim menüsünü kapat"
+            className="absolute inset-0 cursor-default border-0 bg-slate-950/40 p-0 backdrop-blur-sm"
             onClick={() => setDrawerOpen(false)}
-            aria-hidden="true"
           />
-          <div className="relative z-10 flex h-full w-64 max-w-[85vw] flex-col bg-white shadow-2xl">
-            <div className="flex items-center justify-between border-b border-slate-200 px-3 py-2">
-              <span className="text-xs font-extrabold uppercase tracking-wider text-slate-500">
-                Yönetim Menüsü
-              </span>
-              <button
-                type="button"
+          <aside
+            className="relative z-10 flex h-full w-80 max-w-[90vw] flex-col border-r shadow-2xl"
+            style={{ backgroundColor: 'var(--color-panel)', borderColor: 'var(--gray-6)' }}
+          >
+            <Flex
+              align="center"
+              justify="between"
+              p="4"
+              className="shrink-0 border-b"
+              style={{ borderColor: 'var(--gray-6)' }}
+            >
+              <Flex align="center" gap="3" className="min-w-0">
+                <Badge
+                  color="indigo"
+                  variant="solid"
+                  size="2"
+                  style={{ width: 40, height: 40, display: 'grid', placeItems: 'center', borderRadius: 12 }}
+                >
+                  Ç
+                </Badge>
+                <div className="min-w-0">
+                  <Heading id="curation-menu-title" size="3">Yönetim</Heading>
+                  <Text as="p" size="1" color="gray" mt="1">Çerkesce Sözlük</Text>
+                </div>
+              </Flex>
+              <Button
                 onClick={() => setDrawerOpen(false)}
-                aria-label="Menüyü kapat"
-                className="rounded-lg border border-slate-200 px-2 py-1 text-xs font-bold text-slate-600 hover:bg-slate-100 cursor-pointer"
+                aria-label="Yönetim menüsünü kapat"
+                variant="ghost"
+                color="gray"
+                size="2"
               >
-                ✕
-              </button>
-            </div>
+                <X aria-hidden="true" className="h-4 w-4" />
+              </Button>
+            </Flex>
             <div className="min-h-0 flex-1 overflow-y-auto">
               <CurationSidebar />
             </div>
-          </div>
+          </aside>
         </div>
       )}
 
