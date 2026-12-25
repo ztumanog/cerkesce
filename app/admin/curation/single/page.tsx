@@ -268,7 +268,7 @@ function SinglePageContent() {
         )}
 
         <Flex gap="4" align="start" wrap="wrap">
-          <Card style={{ width: 330, maxWidth: "100%", flexShrink: 0, position: "sticky", top: 56 }}>
+          <Card className="lg:sticky lg:top-14" style={{ width: 330, maxWidth: "100%", flexShrink: 0 }}>
             <Flex justify="between" align="start" gap="2">
               <Box>
                 <Heading size="3">
