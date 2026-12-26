@@ -379,4 +379,3 @@ Sıra, **engel çözme değeri + kanıt kesinliği + bağımlılık** ilkesine g
 **NO-GO durumları (yürürlükte):** eksik/tutarsız form; doğrulamasız R-GE Seçenek B; tek yazıcı dışı doğrudan JSON düzenlemesi; paralel oturumun aynı yazım yüzeyinde aktif olması (sahiplik kontrolü yapılmadan geçilmez).
 
 **Kapsam dışı:** M3 canlı entegrasyonu — ayrı ve açık GO ister (mevcut NO-GO sürer). `validate:data`'ya V2 şema kapıları — ayrı CONTROLLED IMPLEMENTATION emri.
-

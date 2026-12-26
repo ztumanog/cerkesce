@@ -1,8 +1,8 @@
 # AG-DICT-FINAL-INTEGRATION-089 — Batch C1 Raporu (`audit_log.jsonl`)
 
-**Tarih:** 2026-12-27  
-**Commit SHA:** `6a219d040b02cbf777e8f146b56728d0e3cdefa5`  
-**Parent SHA:** `c9711cfa7a2bf315d42c2c23739b93d0d9b57243`  
+**Tarih:** 2026-12-27
+**Commit SHA:** `6a219d040b02cbf777e8f146b56728d0e3cdefa5`
+**Parent SHA:** `c9711cfa7a2bf315d42c2c23739b93d0d9b57243`
 **Dosya:** `public/data/linguistic/audit_log.jsonl` (`+1` satır)
 
 ## Provenance Kanıtı

@@ -1,8 +1,8 @@
 # AG-DICT-FINAL-INTEGRATION-089 — Batch B1 Raporu (`public/admin-reports/*.json`)
 
-**Tarih:** 2026-12-27  
-**Commit SHA:** `3d07797b500f16dbd961e6a2f25e81c725a07f61`  
-**Parent SHA:** `b64c6da67f04448e9f02ae5bb19e090cdacbc51c`  
+**Tarih:** 2026-12-27
+**Commit SHA:** `3d07797b500f16dbd961e6a2f25e81c725a07f61`
+**Parent SHA:** `b64c6da67f04448e9f02ae5bb19e090cdacbc51c`
 **Dosyalar (6):**
 - `public/admin-reports/concepts-audit.json`
 - `public/admin-reports/dialect-audit.json`

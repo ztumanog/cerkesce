@@ -1,8 +1,8 @@
 # AG-DICT-FINAL-INTEGRATION-089 — Batch A2 Raporu (`AdminShell`)
 
-**Tarih:** 2026-12-27  
-**Commit SHA:** `143fe4c1143c53c177d298d640af2bc857b68aec`  
-**Parent SHA:** `a4a9b01107f8933b51e8c270f7c7416658ef03ce`  
+**Tarih:** 2026-12-27
+**Commit SHA:** `143fe4c1143c53c177d298d640af2bc857b68aec`
+**Parent SHA:** `a4a9b01107f8933b51e8c270f7c7416658ef03ce`
 **Dosyalar:**
 - `app/admin/{curation/CurationShell.tsx => AdminShell.tsx}` (`91%` rename)
 - `app/admin/curation/layout.tsx` (silindi — çift shell önlendi)
