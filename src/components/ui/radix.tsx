@@ -2,12 +2,13 @@
 
 import React from 'react';
 import Link from 'next/link';
+import * as AccordionPrimitive from '@radix-ui/react-accordion';
 import * as DialogPrimitive from '@radix-ui/react-dialog';
 import * as DropdownMenuPrimitive from '@radix-ui/react-dropdown-menu';
 import * as ScrollAreaPrimitive from '@radix-ui/react-scroll-area';
 import * as TooltipPrimitive from '@radix-ui/react-tooltip';
 import { Popover, Select, Switch, Tabs } from '@radix-ui/themes';
-import { Menu, X } from 'lucide-react';
+import { ChevronDown, Menu, X } from 'lucide-react';
 
 /**
  * AG-DICT-RADIX-DESIGN-SYSTEM-081R — Merkezi Radix UI sarmalayıcıları.
@@ -15,7 +16,70 @@ import { Menu, X } from 'lucide-react';
  * Açık tema + koyu footer tasarım değişkenleri (`--ds-*`) ile uyumludur.
  */
 
-export { Tabs as RadixTabs };
+export { AccordionPrimitive as RadixAccordion, Tabs as RadixTabs };
+
+export interface RadixAccordionSectionProps {
+  value?: string;
+  defaultOpen?: boolean;
+  open?: boolean;
+  onOpenChange?: (open: boolean) => void;
+  trigger: React.ReactNode;
+  children: React.ReactNode;
+  className?: string;
+  triggerClassName?: string;
+  contentClassName?: string;
+  triggerAriaLabel?: string;
+}
+
+export function RadixAccordionSection({
+  value = 'section',
+  defaultOpen = false,
+  open,
+  onOpenChange,
+  trigger,
+  children,
+  className = '',
+  triggerClassName = '',
+  contentClassName = '',
+  triggerAriaLabel,
+}: RadixAccordionSectionProps) {
+  const rootProps =
+    open !== undefined
+      ? {
+          value: open ? value : '',
+          onValueChange: (next: string) => onOpenChange?.(next === value),
+        }
+      : {
+          defaultValue: defaultOpen ? value : undefined,
+        };
+
+  return (
+    <AccordionPrimitive.Root
+      type="single"
+      collapsible
+      className={`min-w-0 ${className}`}
+      {...rootProps}
+    >
+      <AccordionPrimitive.Item value={value} className="min-w-0 overflow-hidden">
+        <AccordionPrimitive.Header className="flex min-w-0">
+          <AccordionPrimitive.Trigger
+            aria-label={triggerAriaLabel}
+            className={`group flex w-full min-w-0 items-center justify-between gap-2 text-left transition focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-600 ${triggerClassName}`}
+          >
+            <div className="min-w-0 flex-1">{trigger}</div>
+            <ChevronDown
+              className="h-4 w-4 shrink-0 text-[var(--gray-10)] transition-transform duration-200 group-data-[state=open]:rotate-180"
+              aria-hidden="true"
+            />
+          </AccordionPrimitive.Trigger>
+        </AccordionPrimitive.Header>
+        <AccordionPrimitive.Content className={`min-w-0 overflow-hidden ${contentClassName}`}>
+          {children}
+        </AccordionPrimitive.Content>
+      </AccordionPrimitive.Item>
+    </AccordionPrimitive.Root>
+  );
+}
 
 export interface RadixTooltipProps {
   content: React.ReactNode;
