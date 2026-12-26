@@ -29,12 +29,17 @@
  */
 import fs from 'node:fs';
 import path from 'node:path';
+import { execSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 
 const ROOT_DIR = process.cwd();
 const LEXEMES_PATH = path.join(ROOT_DIR, 'public', 'data', 'linguistic', 'lexemes.json');
 const ROOTS_PATH = path.join(ROOT_DIR, 'public', 'data', 'linguistic', 'roots.json');
 const WORD_FAMILIES_PATH = path.join(ROOT_DIR, 'public', 'data', 'linguistic', 'word_families.json');
+const CONCEPTS_PATH = path.join(ROOT_DIR, 'public', 'data', 'linguistic', 'concepts.json');
+const MORPHEMES_V1_PATH = path.join(ROOT_DIR, 'public', 'data', 'linguistic', 'morphemes.json');
+const MORPHEMES_V2_PATH = path.join(ROOT_DIR, 'public', 'data', 'linguistic', 'morphemes_v2.json');
+const EVIDENCE_031_DIR = path.join(ROOT_DIR, 'storage', 'ag_dict_ady_morph_evidence_031');
 const REPORTS_DIR = path.join(ROOT_DIR, 'public', 'admin-reports');
 
 const SAMPLE_LIMIT = 50;
@@ -556,6 +561,454 @@ export function computeDialectAudit(lexemes) {
   };
 }
 // ---------------------------------------------------------------------------
+// data-health.json — AG-DICT-DATA-HEALTH-032 (data-health-v2)
+// ---------------------------------------------------------------------------
+function makeFieldCounter() {
+  return { filled: 0, absent: 0, empty: 0 };
+}
+
+function finalizeFieldCounter(c, total) {
+  const totalMissing = c.absent + c.empty;
+  return {
+    filled: c.filled,
+    absent: c.absent,
+    empty: c.empty,
+    totalMissing,
+    fillPct: pct(c.filled, total),
+  };
+}
+
+function countScalarField(bucket, obj, key) {
+  if (!obj || !(key in obj) || obj[key] === undefined || obj[key] === null) {
+    bucket.absent += 1;
+  } else if (String(obj[key]).trim() === '') {
+    bucket.empty += 1;
+  } else {
+    bucket.filled += 1;
+  }
+}
+
+function countTranslationField(bucket, obj, lang) {
+  const tr = obj && typeof obj.translations === 'object' && obj.translations !== null ? obj.translations : null;
+  if (!tr || !(lang in tr) || tr[lang] === undefined || tr[lang] === null) {
+    bucket.absent += 1;
+  } else if (String(tr[lang]).trim() === '') {
+    bucket.empty += 1;
+  } else {
+    bucket.filled += 1;
+  }
+}
+
+function countExamplesField(bucket, obj) {
+  if (!obj || !('examples' in obj) || obj.examples === undefined || obj.examples === null) {
+    bucket.absent += 1;
+  } else if (!Array.isArray(obj.examples) || obj.examples.length === 0) {
+    bucket.empty += 1;
+  } else {
+    bucket.filled += 1;
+  }
+}
+
+function hasLexemeSourceAttestation(x) {
+  if (!x || typeof x !== 'object') return false;
+  if (typeof x.source === 'string' && x.source.trim().length > 0) return true;
+  if (typeof x._source === 'string' && x._source.trim().length > 0) return true;
+  if (Array.isArray(x.sources) && x.sources.length > 0) return true;
+  if (Array.isArray(x.corroboratingSources) && x.corroboratingSources.length > 0) return true;
+  if (Array.isArray(x.sourceFamilies) && x.sourceFamilies.length > 0) return true;
+  if (x.dictionaryEvidence && (Array.isArray(x.dictionaryEvidence) ? x.dictionaryEvidence.length > 0 : Object.keys(x.dictionaryEvidence).length > 0)) {
+    return true;
+  }
+  return false;
+}
+
+function emptyDialectAcc(dialect) {
+  return {
+    dialect,
+    lexemes: 0,
+    brokenRefs: 0,
+    fill: {
+      root: makeFieldCounter(),
+      wordFamily: makeFieldCounter(),
+      concept: makeFieldCounter(),
+      tr: makeFieldCounter(),
+      en: makeFieldCounter(),
+      ru: makeFieldCounter(),
+      ar: makeFieldCounter(),
+      examples: makeFieldCounter(),
+      ipa: makeFieldCounter(),
+    },
+  };
+}
+
+function finalizeDialectAcc(acc) {
+  const n = acc.lexemes;
+  return {
+    dialect: acc.dialect,
+    lexemes: n,
+    brokenRefs: acc.brokenRefs,
+    fill: {
+      root: finalizeFieldCounter(acc.fill.root, n),
+      wordFamily: finalizeFieldCounter(acc.fill.wordFamily, n),
+      concept: finalizeFieldCounter(acc.fill.concept, n),
+      tr: finalizeFieldCounter(acc.fill.tr, n),
+      en: finalizeFieldCounter(acc.fill.en, n),
+      ru: finalizeFieldCounter(acc.fill.ru, n),
+      ar: finalizeFieldCounter(acc.fill.ar, n),
+      examples: finalizeFieldCounter(acc.fill.examples, n),
+      ipa: finalizeFieldCounter(acc.fill.ipa, n),
+    },
+  };
+}
+
+function isDialectCompatForMorpheme(scope, lexDialect) {
+  if (!lexDialect || lexDialect === 'COMMON') return true;
+  if (!scope || scope === 'both' || scope === 'unspecified') return true;
+  if (lexDialect === 'KBD' && scope === 'adyghe') return false;
+  if (lexDialect === 'ADY' && scope === 'kabardian') return false;
+  return true;
+}
+
+function emptyAdy031() {
+  return {
+    available: false,
+    taskId: 'AG-DICT-ADY-MORPH-EVIDENCE-031',
+    lastVerifiedDate: null,
+    candidates453Total: null,
+    explicit104Total: null,
+    confirmedNewAdygheMorphemes: null,
+    duplicateMatches453: null,
+    duplicateMatches104: null,
+    proposedCount: null,
+    reviewCount: null,
+    holdCount: null,
+    homonymConflictsCount: null,
+    falsePositives453: null,
+  };
+}
+
+export function computeDataHealthV2(
+  lexemes,
+  roots,
+  wordFamilies,
+  concepts = [],
+  morphemesV2 = [],
+  options = {},
+) {
+  const rootIdSet = new Set(asArray(roots).map((r) => String(r.id)));
+  const wfIdSet = new Set(asArray(wordFamilies).map((w) => String(w.id)));
+
+  const conceptList = Array.isArray(concepts)
+    ? concepts
+    : concepts && typeof concepts === 'object'
+      ? Object.values(concepts)
+      : [];
+  const activeConceptIdSet = new Set(
+    conceptList
+      .filter((c) => c && (c.status === 'active' || c.status === undefined))
+      .map((c) => String(c.id)),
+  );
+  const checkConcepts = activeConceptIdSet.size > 0;
+
+  // M3 V2 envanteri & mükerrer CONFIRMED ID kontrolü
+  const m3List = asArray(morphemesV2);
+  const confirmedMorphemeMap = new Map();
+  let duplicateMorphemeIds = 0;
+  let v2Confirmed = 0;
+  let v2Proposed = 0;
+  let v2Hold = 0;
+  let v2AdygheScope = 0;
+  let v2BothScope = 0;
+  let v2KabardianScope = 0;
+  let v2UnspecifiedScope = 0;
+  let v2AdygheEquivalents = 0;
+
+  for (const m of m3List) {
+    if (!m || typeof m !== 'object') continue;
+    const st = m.idStatus || (m.id ? 'CONFIRMED' : 'HOLD');
+    if (st === 'CONFIRMED') {
+      v2Confirmed += 1;
+      const mid = String(m.id || '');
+      if (mid) {
+        if (confirmedMorphemeMap.has(mid)) duplicateMorphemeIds += 1;
+        confirmedMorphemeMap.set(mid, m);
+      }
+      if (m.dialectScope === 'adyghe') v2AdygheScope += 1;
+      else if (m.dialectScope === 'both') v2BothScope += 1;
+      else if (m.dialectScope === 'kabardian') v2KabardianScope += 1;
+      else v2UnspecifiedScope += 1;
+      if (m.dialectEquivalents && typeof m.dialectEquivalents.adyghe === 'string' && m.dialectEquivalents.adyghe.trim()) {
+        v2AdygheEquivalents += 1;
+      }
+    } else if (st === 'PROPOSED') {
+      v2Proposed += 1;
+    } else if (st === 'HOLD') {
+      v2Hold += 1;
+    }
+  }
+  const checkMorphemes = m3List.length > 0;
+
+  let duplicateLexemeIds = 0;
+  let brokenRootRefs = 0;
+  let brokenWordFamilyRefs = 0;
+  let brokenConceptRefs = 0;
+  let brokenMorphemeRefs = 0;
+  let invalidDerivationLinks = 0;
+  let emptyRootLinksNotAnError = 0;
+  let emptyWordFamilyLinksNotAnError = 0;
+  let otherOrInvalidDialectCount = 0;
+  let attestedCount = 0;
+  let canonicalMorphemeLinkedLexemes = 0;
+
+  const seenLex = new Set();
+  const buckets = {
+    ALL: emptyDialectAcc('ALL'),
+    ADY: emptyDialectAcc('ADY'),
+    KBD: emptyDialectAcc('KBD'),
+    COMMON: emptyDialectAcc('COMMON'),
+  };
+
+  for (const x of asArray(lexemes)) {
+    const id = String(x.id ?? '');
+    if (seenLex.has(id)) duplicateLexemeIds += 1;
+    seenLex.add(id);
+
+    const dKey = x.dialect === 'ADY' || x.dialect === 'KBD' || x.dialect === 'COMMON' ? x.dialect : null;
+    if (!dKey) otherOrInvalidDialectCount += 1;
+
+    let lexBroken = 0;
+
+    // Boş root/WF bağlantıları yapısal hata DEĞİLDİR (dolulukta sayılır)
+    if (!x.rootId || String(x.rootId).trim() === '') {
+      emptyRootLinksNotAnError += 1;
+    } else if (!rootIdSet.has(String(x.rootId))) {
+      brokenRootRefs += 1;
+      lexBroken += 1;
+    }
+    for (const r of asArray(x.rootIds)) {
+      if (r && !rootIdSet.has(String(r))) {
+        brokenRootRefs += 1;
+        lexBroken += 1;
+      }
+    }
+
+    if (!x.wordFamilyId || String(x.wordFamilyId).trim() === '') {
+      emptyWordFamilyLinksNotAnError += 1;
+    } else if (!wfIdSet.has(String(x.wordFamilyId))) {
+      brokenWordFamilyRefs += 1;
+      lexBroken += 1;
+    }
+
+    if (checkConcepts) {
+      if (x.conceptId && String(x.conceptId).trim() !== '' && !activeConceptIdSet.has(String(x.conceptId))) {
+        brokenConceptRefs += 1;
+        lexBroken += 1;
+      }
+      for (const s of asArray(x.senses)) {
+        const scid = s && s.conceptId ? String(s.conceptId).trim() : '';
+        if (scid && !activeConceptIdSet.has(scid)) {
+          brokenConceptRefs += 1;
+          lexBroken += 1;
+        }
+      }
+    }
+
+    if (x.derivation && typeof x.derivation === 'object') {
+      const drids = asArray(x.derivation.rootIds);
+      for (const dr of drids) {
+        if (dr && !rootIdSet.has(String(dr))) {
+          invalidDerivationLinks += 1;
+        }
+      }
+      const dmids = asArray(x.derivation.morphemeIds).filter((v) => v !== null && v !== undefined && String(v).trim() !== '');
+      if (dmids.length > 0) {
+        canonicalMorphemeLinkedLexemes += 1;
+        if (checkMorphemes) {
+          for (const dm of dmids) {
+            const mRec = confirmedMorphemeMap.get(String(dm));
+            if (!mRec) {
+              brokenMorphemeRefs += 1;
+              invalidDerivationLinks += 1;
+              lexBroken += 1;
+            } else if (!isDialectCompatForMorpheme(mRec.dialectScope, x.dialect)) {
+              invalidDerivationLinks += 1;
+            }
+          }
+        }
+      }
+    }
+
+    if (hasLexemeSourceAttestation(x)) attestedCount += 1;
+
+    const targets = dKey ? [buckets.ALL, buckets[dKey]] : [buckets.ALL];
+    for (const acc of targets) {
+      acc.lexemes += 1;
+      acc.brokenRefs += lexBroken;
+      countScalarField(acc.fill.root, x, 'rootId');
+      countScalarField(acc.fill.wordFamily, x, 'wordFamilyId');
+      countScalarField(acc.fill.concept, x, 'conceptId');
+      countTranslationField(acc.fill.tr, x, 'tr');
+      countTranslationField(acc.fill.en, x, 'en');
+      countTranslationField(acc.fill.ru, x, 'ru');
+      countTranslationField(acc.fill.ar, x, 'ar');
+      countExamplesField(acc.fill.examples, x);
+      countScalarField(acc.fill.ipa, x, 'ipa');
+    }
+  }
+
+  const totalStructuralErrors =
+    duplicateLexemeIds +
+    brokenRootRefs +
+    brokenWordFamilyRefs +
+    brokenConceptRefs +
+    brokenMorphemeRefs +
+    duplicateMorphemeIds +
+    invalidDerivationLinks;
+
+  const total = asArray(lexemes).length;
+  const adyEvidence031 = options.adyEvidence031 || emptyAdy031();
+
+  return {
+    schemaVersion: 'data-health-v2',
+    gitCommit: typeof options.gitCommit === 'string' && options.gitCommit.trim() ? options.gitCommit.trim() : null,
+    lexemes: total,
+    roots: asArray(roots).length,
+    wordFamilies: asArray(wordFamilies).length,
+    activeConcepts: activeConceptIdSet.size,
+    otherOrInvalidDialectCount,
+    structuralIntegrity: {
+      duplicateLexemeIds,
+      brokenRootRefs,
+      brokenWordFamilyRefs,
+      brokenConceptRefs,
+      brokenMorphemeRefs,
+      duplicateMorphemeIds,
+      invalidDerivationLinks,
+      totalStructuralErrors,
+      emptyRootLinksNotAnError,
+      emptyWordFamilyLinksNotAnError,
+    },
+    byDialect: {
+      ALL: finalizeDialectAcc(buckets.ALL),
+      ADY: finalizeDialectAcc(buckets.ADY),
+      KBD: finalizeDialectAcc(buckets.KBD),
+      COMMON: finalizeDialectAcc(buckets.COMMON),
+    },
+    evidence: {
+      lexemeSourceAttestation: {
+        attested: attestedCount,
+        unattested: total - attestedCount,
+        attestationPct: pct(attestedCount, total),
+        disclaimer: 'Sözlük/kaynak tanıklığı morfolojik doğrulama anlamına gelmez.',
+      },
+      canonicalMorphemeLinkedLexemes,
+      m3Inventory: {
+        v1FrozenCount: typeof options.v1MorphemeCount === 'number' ? options.v1MorphemeCount : null,
+        v2Total: m3List.length,
+        v2Confirmed,
+        v2Proposed,
+        v2Hold,
+        v2AdygheScope,
+        v2BothScope,
+        v2KabardianScope,
+        v2UnspecifiedScope,
+        v2AdygheEquivalents,
+        liveIntegrationStatus: 'NO-GO',
+      },
+      adyEvidence031,
+      globalSourceConflictLedger: null,
+      lastVerificationDate: options.lastVerificationDate ?? adyEvidence031.lastVerifiedDate ?? null,
+    },
+  };
+}
+
+function parseSimpleCsv(filePath) {
+  const raw = fs.readFileSync(filePath, 'utf-8').replace(/^\uFEFF/, '');
+  const rows = [];
+  let row = [];
+  let cur = '';
+  let inQuotes = false;
+  for (let i = 0; i < raw.length; i += 1) {
+    const ch = raw[i];
+    if (inQuotes) {
+      if (ch === '"' && raw[i + 1] === '"') {
+        cur += '"';
+        i += 1;
+      } else if (ch === '"') {
+        inQuotes = false;
+      } else {
+        cur += ch;
+      }
+    } else if (ch === '"') {
+      inQuotes = true;
+    } else if (ch === ',') {
+      row.push(cur);
+      cur = '';
+    } else if (ch === '\n') {
+      row.push(cur.replace(/\r$/, ''));
+      rows.push(row);
+      row = [];
+      cur = '';
+    } else {
+      cur += ch;
+    }
+  }
+  if (cur.length > 0 || row.length > 0) {
+    row.push(cur.replace(/\r$/, ''));
+    rows.push(row);
+  }
+  if (rows.length === 0) return [];
+  const header = rows[0];
+  return rows
+    .slice(1)
+    .filter((r) => r.length >= header.length && r.some((v) => v !== ''))
+    .map((r) => Object.fromEntries(header.map((h, idx) => [h, r[idx] ?? ''])));
+}
+
+function loadAdyEvidence031Summary() {
+  try {
+    const p453 = path.join(EVIDENCE_031_DIR, 'ady_morph_candidates_classified.csv');
+    const p104 = path.join(EVIDENCE_031_DIR, 'ady_explicit_104_affix_headwords.csv');
+    if (!fs.existsSync(p453) || !fs.existsSync(p104)) return emptyAdy031();
+    const r453 = parseSimpleCsv(p453);
+    const r104 = parseSimpleCsv(p104);
+    const countCls = (arr, cls) => arr.filter((r) => r.classification === cls).length;
+    const newIds = new Set(
+      r104.filter((r) => r.classification === 'CONFIRMED' && r.existing_m3_id).map((r) => r.existing_m3_id),
+    );
+    const homonymConflicts = r104.filter((r) => r.overlap_type === 'HOMONYM_OR_PARTICLE').length;
+    const mtimeIso = new Date(Math.max(fs.statSync(p453).mtimeMs, fs.statSync(p104).mtimeMs)).toISOString().slice(0, 10);
+    return {
+      available: true,
+      taskId: 'AG-DICT-ADY-MORPH-EVIDENCE-031',
+      lastVerifiedDate: mtimeIso,
+      candidates453Total: r453.length,
+      explicit104Total: r104.length,
+      confirmedNewAdygheMorphemes: newIds.size,
+      duplicateMatches453: countCls(r453, 'DUPLICATE'),
+      duplicateMatches104: countCls(r104, 'DUPLICATE'),
+      proposedCount: countCls(r453, 'PROPOSED') + countCls(r104, 'PROPOSED'),
+      reviewCount: countCls(r453, 'REVIEW') + countCls(r104, 'REVIEW'),
+      holdCount: countCls(r453, 'HOLD') + countCls(r104, 'HOLD'),
+      homonymConflictsCount: homonymConflicts,
+      falsePositives453: countCls(r453, 'NOT_MORPHEME'),
+    };
+  } catch {
+    return emptyAdy031();
+  }
+}
+
+function readGitCommitShort() {
+  try {
+    return execSync('git rev-parse --short HEAD', { cwd: ROOT_DIR, stdio: ['ignore', 'pipe', 'ignore'] })
+      .toString('utf-8')
+      .trim() || null;
+  } catch {
+    return null;
+  }
+}
+
+// ---------------------------------------------------------------------------
 // CLI
 // ---------------------------------------------------------------------------
 function readJson(filePath) {
@@ -584,6 +1037,16 @@ function main() {
   const posData = computePosAudit(lexemes);
   const dialectData = computeDialectAudit(lexemes);
 
+  const concepts = fs.existsSync(CONCEPTS_PATH) ? readJson(CONCEPTS_PATH) : [];
+  const morphemesV1 = fs.existsSync(MORPHEMES_V1_PATH) ? readJson(MORPHEMES_V1_PATH) : null;
+  const morphemesV2 = fs.existsSync(MORPHEMES_V2_PATH) ? readJson(MORPHEMES_V2_PATH) : [];
+  const adyEvidence031 = loadAdyEvidence031Summary();
+  const dataHealthV2 = computeDataHealthV2(lexemes, roots, wordFamilies, concepts, morphemesV2, {
+    gitCommit: readGitCommitShort(),
+    v1MorphemeCount: Array.isArray(morphemesV1) ? morphemesV1.length : null,
+    adyEvidence031,
+  });
+  const dataHealth = writeReport('data-health.json', dataHealthV2);
   const health = writeReport('health.json', healthData);
   const rootsAudit = writeReport('roots-audit.json', rootsData);
   const conceptsAudit = writeReport('concepts-audit.json', conceptsData);
@@ -592,7 +1055,7 @@ function main() {
   const dialectAudit = writeReport('dialect-audit.json', dialectData);
 
   console.log('ADR-GOV-016 raporlari yazildi:');
-  for (const p of [health, rootsAudit, conceptsAudit, translationsAudit, posAudit, dialectAudit]) {
+  for (const p of [health, dataHealth, rootsAudit, conceptsAudit, translationsAudit, posAudit, dialectAudit]) {
     console.log('  -', path.relative(ROOT_DIR, p));
   }
 
