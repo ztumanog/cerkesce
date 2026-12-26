@@ -93,7 +93,7 @@ export default function VeriSagligiClient({
           <div className="flex flex-wrap items-start justify-between gap-3">
             <div>
               <p className="font-mono text-[11px] font-bold uppercase tracking-widest text-emerald-600 dark:text-emerald-400">
-                ADR-GOV-016 · AG-DICT-DATA-HEALTH-032
+                ADR-GOV-016 · AG-DICT-DATA-HEALTH-032 / V3 (WP 057)
               </p>
               <h1 className="text-2xl font-bold text-slate-900 dark:text-slate-100">Veri Sağlığı</h1>
               <p className="mt-1 text-sm text-slate-600 dark:text-slate-400">
@@ -118,9 +118,16 @@ export default function VeriSagligiClient({
                 Git commit: {dataHealth?.gitCommit ?? UNAVAILABLE}
               </span>
               {dataHealthStatus === 'ok' ? (
-                <span className="rounded-full border border-emerald-200 dark:border-emerald-800 bg-emerald-50 dark:bg-emerald-950/50 px-3 py-1 text-xs font-semibold text-emerald-700 dark:text-emerald-300">
-                  JSON: data-health-v2
-                </span>
+                <>
+                  <span className="rounded-full border border-emerald-200 dark:border-emerald-800 bg-emerald-50 dark:bg-emerald-950/50 px-3 py-1 text-xs font-semibold text-emerald-700 dark:text-emerald-300">
+                    JSON: data-health-v2
+                  </span>
+                  {dataHealth?.v3Governance?.version === 'v3' && (
+                    <span className="rounded-full border border-indigo-200 dark:border-indigo-800 bg-indigo-50 dark:bg-indigo-950/50 px-3 py-1 text-xs font-semibold text-indigo-700 dark:text-indigo-300">
+                      V3 Yönetişim
+                    </span>
+                  )}
+                </>
               ) : (
                 <span className="rounded-full border border-amber-300 dark:border-amber-700 bg-amber-50 dark:bg-amber-950/50 px-3 py-1 text-xs font-semibold text-amber-800 dark:text-amber-300">
                   {dataHealthStatus === 'invalid' ? 'data-health.json geçersiz — legacy yedek' : 'Yalnızca legacy health.json'}
@@ -633,6 +640,155 @@ export default function VeriSagligiClient({
                   </div>
                 </div>
               ) : (
+                <p className="mt-4 text-sm text-slate-500 dark:text-slate-400">{UNAVAILABLE}</p>
+              )}
+            </section>
+
+            {/* Bölüm E: WP 057 Data Health V3 Yönetişim Özeti */}
+            <section className="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-6 shadow-sm">
+              <div className="flex flex-wrap items-center justify-between gap-2">
+                <div>
+                  <h2 className="text-lg font-bold text-slate-900 dark:text-slate-100">
+                    5. Yönetişim, Kaynak İzlenebilirliği ve M3 Güvenlik Özeti (V3)
+                  </h2>
+                  <p className="mt-1 text-sm text-slate-500 dark:text-slate-400">
+                    WP 057 salt-okunur V3 katmanı: kaynak izlenebilirliği, üç bağımsız kanıt düzeyi, REVIEW/HOLD kuyrukları ve M3 V1/V2 tüketici güvenliği.
+                  </p>
+                </div>
+                <span className="rounded-full border border-indigo-200 dark:border-indigo-800 bg-indigo-50 dark:bg-indigo-950/50 px-3 py-1 text-xs font-semibold text-indigo-700 dark:text-indigo-300">
+                  {dataHealth?.v3Governance ? 'V3 Aktif' : UNAVAILABLE}
+                </span>
+              </div>
+
+              {dataHealth?.v3Governance ? (() => {
+                const v3 = dataHealth.v3Governance;
+                return (
+                  <div className="mt-5 grid grid-cols-1 gap-4 md:grid-cols-2">
+                    <div className="rounded-xl border border-slate-200 dark:border-slate-800 p-4">
+                      <h3 className="text-sm font-bold text-slate-800 dark:text-slate-100">Kaynak İzlenebilirliği &amp; Grafik</h3>
+                      <dl className="mt-3 space-y-2 text-xs">
+                        <div className="flex justify-between">
+                          <dt className="text-slate-600 dark:text-slate-400">Kaynaklı lexeme (sources/source)</dt>
+                          <dd className="font-mono font-semibold text-slate-900 dark:text-slate-100">
+                            {fmtNum(v3.sourceTraceability.lexemesWithSources)} ({fmtPct(v3.sourceTraceability.lexemesWithSourcesPct)})
+                          </dd>
+                        </div>
+                        <div className="flex justify-between">
+                          <dt className="text-slate-600 dark:text-slate-400">Türetim kaynaklı (derivation.source)</dt>
+                          <dd className="font-mono font-semibold text-slate-900 dark:text-slate-100">
+                            {fmtNum(v3.sourceTraceability.lexemesWithDerivationSource)} ({fmtPct(v3.sourceTraceability.lexemesWithDerivationSourcePct)})
+                          </dd>
+                        </div>
+                        <div className="flex justify-between">
+                          <dt className="text-slate-600 dark:text-slate-400">Örnek kaynak alanı (examplesSource / nesne)</dt>
+                          <dd className="font-mono font-semibold text-slate-900 dark:text-slate-100">
+                            {fmtNum(v3.sourceTraceability.lexemesWithExamplesSource)} · {fmtNum(v3.sourceTraceability.examplesWithSource)} / {fmtNum(v3.sourceTraceability.totalExamples)}
+                          </dd>
+                        </div>
+                        <div className="flex justify-between border-t border-slate-100 dark:border-slate-800 pt-2">
+                          <dt className="text-slate-600 dark:text-slate-400">Canlı Graph / Taksonomi V2 kenarı</dt>
+                          <dd className="font-mono font-semibold text-slate-900 dark:text-slate-100">
+                            {fmtNum(v3.sourceTraceability.relatedConceptsLiveEdges)} / {fmtNum(v3.sourceTraceability.taxonomyV2Edges)}
+                          </dd>
+                        </div>
+                      </dl>
+                    </div>
+
+                    <div className="rounded-xl border border-slate-200 dark:border-slate-800 p-4">
+                      <h3 className="text-sm font-bold text-slate-800 dark:text-slate-100">Üç Bağımsız Kanıt Düzeyi</h3>
+                      <p className="mt-1 text-[11px] text-slate-500 dark:text-slate-400">
+                        {v3.evidenceLevels.multilingualFill.disclaimer}
+                      </p>
+                      <dl className="mt-3 space-y-2 text-xs">
+                        <div className="flex justify-between">
+                          <dt className="text-slate-600 dark:text-slate-400">1) Kaynak tanıklığı</dt>
+                          <dd className="font-mono font-semibold text-slate-900 dark:text-slate-100">
+                            {fmtNum(v3.evidenceLevels.sourceAttestation.count)} ({fmtPct(v3.evidenceLevels.sourceAttestation.pct)})
+                          </dd>
+                        </div>
+                        <div className="flex justify-between">
+                          <dt className="text-slate-600 dark:text-slate-400">2) Morfem / türetim kökü bağlı</dt>
+                          <dd className="font-mono font-semibold text-slate-900 dark:text-slate-100">
+                            {fmtNum(v3.evidenceLevels.morphologicalEvidence.morphemeLinkedLexemes)} / {fmtNum(v3.evidenceLevels.morphologicalEvidence.derivationRootLinkedLexemes)}
+                          </dd>
+                        </div>
+                        <div className="flex justify-between border-t border-slate-100 dark:border-slate-800 pt-2">
+                          <dt className="text-slate-600 dark:text-slate-400">3) Çok dilli doluluk (EN / RU / AR / Örnek)</dt>
+                          <dd className="font-mono font-semibold text-slate-900 dark:text-slate-100">
+                            {fmtPct(v3.evidenceLevels.multilingualFill.enPct)} · {fmtPct(v3.evidenceLevels.multilingualFill.ruPct)} · {fmtPct(v3.evidenceLevels.multilingualFill.arPct)} · {fmtPct(v3.evidenceLevels.multilingualFill.examplesPct)}
+                          </dd>
+                        </div>
+                      </dl>
+                    </div>
+
+                    <div className="rounded-xl border border-slate-200 dark:border-slate-800 p-4">
+                      <h3 className="text-sm font-bold text-slate-800 dark:text-slate-100">REVIEW / HOLD ve Eksik Kuyruk Özeti</h3>
+                      <dl className="mt-3 space-y-2 text-xs">
+                        <div className="flex justify-between">
+                          <dt className="text-slate-600 dark:text-slate-400">M3 V2 PROPOSED / HOLD</dt>
+                          <dd className="font-mono font-semibold text-amber-700 dark:text-amber-400">
+                            {fmtNum(v3.reviewHoldSummary.m3V2Proposed)} / {fmtNum(v3.reviewHoldSummary.m3V2Hold)}
+                          </dd>
+                        </div>
+                        <div className="flex justify-between">
+                          <dt className="text-slate-600 dark:text-slate-400">031 ADY açık karar anahtarı</dt>
+                          <dd className="font-mono font-semibold text-slate-900 dark:text-slate-100">
+                            {fmtNum(v3.reviewHoldSummary.ady031UniqueOpenKeys)}
+                          </dd>
+                        </div>
+                        <div className="flex justify-between">
+                          <dt className="text-slate-600 dark:text-slate-400">Boş Root / WF / Örnek</dt>
+                          <dd className="font-mono font-semibold text-slate-900 dark:text-slate-100">
+                            {fmtNum(v3.reviewHoldSummary.emptyRootLinks)} / {fmtNum(v3.reviewHoldSummary.emptyWordFamilyLinks)} / {fmtNum(v3.reviewHoldSummary.emptyExamples)}
+                          </dd>
+                        </div>
+                        <div className="flex justify-between">
+                          <dt className="text-slate-600 dark:text-slate-400">Boş çeviri (EN / RU / AR)</dt>
+                          <dd className="font-mono font-semibold text-slate-900 dark:text-slate-100">
+                            {fmtNum(v3.reviewHoldSummary.emptyTranslations.en)} / {fmtNum(v3.reviewHoldSummary.emptyTranslations.ru)} / {fmtNum(v3.reviewHoldSummary.emptyTranslations.ar)}
+                          </dd>
+                        </div>
+                        <div className="flex justify-between border-t border-slate-100 dark:border-slate-800 pt-2">
+                          <dt className="text-slate-600 dark:text-slate-400">Boş rootId + dolu derivation.rootIds</dt>
+                          <dd className="font-mono font-semibold text-amber-700 dark:text-amber-400">
+                            {fmtNum(v3.reviewHoldSummary.placeholderDerivationRootsWithEmptyRootId)}
+                          </dd>
+                        </div>
+                      </dl>
+                    </div>
+
+                    <div className="rounded-xl border border-amber-200 dark:border-amber-800 bg-amber-50/40 dark:bg-amber-950/20 p-4">
+                      <h3 className="text-sm font-bold text-slate-800 dark:text-slate-100">M3 V1/V2 Tüketici Güvenlik Durumu</h3>
+                      <dl className="mt-3 space-y-2 text-xs">
+                        <div className="flex justify-between">
+                          <dt className="text-slate-600 dark:text-slate-400">Canlı entegrasyon kapısı</dt>
+                          <dd className="font-mono font-bold text-amber-800 dark:text-amber-300">
+                            {v3.m3SafetyStatus.liveIntegrationStatus}
+                          </dd>
+                        </div>
+                        <div className="flex justify-between">
+                          <dt className="text-slate-600 dark:text-slate-400">V1 / V2 toplam / delta</dt>
+                          <dd className="font-mono font-semibold text-slate-900 dark:text-slate-100">
+                            {fmtNum(v3.m3SafetyStatus.v1FrozenCount)} / {fmtNum(v3.m3SafetyStatus.v2Total)} / {fmtNum(v3.m3SafetyStatus.v1V2DeltaCount)}
+                          </dd>
+                        </div>
+                        <div className="flex justify-between">
+                          <dt className="text-slate-600 dark:text-slate-400">Kırık morfem / geçersiz derivation</dt>
+                          <dd className="font-mono font-semibold text-emerald-700 dark:text-emerald-400">
+                            {fmtNum(v3.m3SafetyStatus.brokenDerivationMorphemeRefs)} / {fmtNum(v3.m3SafetyStatus.invalidDerivationLinks)}
+                          </dd>
+                        </div>
+                        <div className="flex justify-between border-t border-amber-200/70 dark:border-amber-800/60 pt-2">
+                          <dt className="text-slate-600 dark:text-slate-400">InflectionHandler / Builder yazım kalkanı</dt>
+                          <dd className="font-mono font-semibold text-emerald-700 dark:text-emerald-400">
+                            {v3.m3SafetyStatus.inflectionHandlerAuditGuarded ? 'AKTİF' : 'PASİF'} / {v3.m3SafetyStatus.v2BuilderWriteProtected ? 'KORUMALI' : 'AÇIK'}
+                          </dd>
+                        </div>
+                      </dl>
+                    </div>
+                  </div>
+                );
+              })() : (
                 <p className="mt-4 text-sm text-slate-500 dark:text-slate-400">{UNAVAILABLE}</p>
               )}
             </section>

@@ -37,6 +37,7 @@ const LEXEMES_PATH = path.join(ROOT_DIR, 'public', 'data', 'linguistic', 'lexeme
 const ROOTS_PATH = path.join(ROOT_DIR, 'public', 'data', 'linguistic', 'roots.json');
 const WORD_FAMILIES_PATH = path.join(ROOT_DIR, 'public', 'data', 'linguistic', 'word_families.json');
 const CONCEPTS_PATH = path.join(ROOT_DIR, 'public', 'data', 'linguistic', 'concepts.json');
+const TAXONOMY_V2_PATH = path.join(ROOT_DIR, 'public', 'data', 'linguistic', 'taxonomy_v2.json');
 const MORPHEMES_V1_PATH = path.join(ROOT_DIR, 'public', 'data', 'linguistic', 'morphemes.json');
 const MORPHEMES_V2_PATH = path.join(ROOT_DIR, 'public', 'data', 'linguistic', 'morphemes_v2.json');
 const EVIDENCE_031_DIR = path.join(ROOT_DIR, 'storage', 'ag_dict_ady_morph_evidence_031');
@@ -764,6 +765,14 @@ export function computeDataHealthV2(
   let attestedCount = 0;
   let canonicalMorphemeLinkedLexemes = 0;
   let adgMorphemeLinkedLexemes = 0;
+  let lexemesWithDerivationSource = 0;
+  let derivationRootLinkedLexemes = 0;
+  let lexemesWithExamples = 0;
+  let lexemesWithExamplesSource = 0;
+  let totalExamples = 0;
+  let examplesWithSource = 0;
+  let relatedConceptsLiveEdges = 0;
+  let placeholderDerivationRootsWithEmptyRootId = 0;
 
   const seenLex = new Set();
   const buckets = {
@@ -844,6 +853,31 @@ export function computeDataHealthV2(
         }
       }
     }
+
+    if (x.derivation && typeof x.derivation === 'object') {
+      if (typeof x.derivation.source === 'string' && x.derivation.source.trim()) {
+        lexemesWithDerivationSource += 1;
+      }
+      const dridsAll = asArray(x.derivation.rootIds).filter((v) => v !== null && v !== undefined && String(v).trim() !== '');
+      if (dridsAll.length > 0) {
+        derivationRootLinkedLexemes += 1;
+        if (!x.rootId || String(x.rootId).trim() === '') {
+          placeholderDerivationRootsWithEmptyRootId += 1;
+        }
+      }
+    }
+    const exArr = asArray(x.examples);
+    if (exArr.length > 0) lexemesWithExamples += 1;
+    if (typeof x.examplesSource === 'string' && x.examplesSource.trim()) {
+      lexemesWithExamplesSource += 1;
+    }
+    for (const ex of exArr) {
+      totalExamples += 1;
+      if (ex && typeof ex === 'object' && typeof ex.source === 'string' && ex.source.trim()) {
+        examplesWithSource += 1;
+      }
+    }
+    relatedConceptsLiveEdges += asArray(x.relatedConcepts).length;
 
     if (hasLexemeSourceAttestation(x)) attestedCount += 1;
 
@@ -943,6 +977,67 @@ export function computeDataHealthV2(
       },
       globalSourceConflictLedger: null,
       lastVerificationDate: options.lastVerificationDate ?? adyEvidence031.lastVerifiedDate ?? null,
+    },
+    v3Governance: {
+      version: 'v3',
+      sourceTraceability: {
+        lexemesWithSources: attestedCount,
+        lexemesWithSourcesPct: pct(attestedCount, total),
+        lexemesWithDerivationSource,
+        lexemesWithDerivationSourcePct: pct(lexemesWithDerivationSource, total),
+        lexemesWithExamples,
+        lexemesWithExamplesSource,
+        totalExamples,
+        examplesWithSource,
+        relatedConceptsLiveEdges,
+        taxonomyV2Edges: typeof options.taxonomyV2EdgeCount === 'number' ? options.taxonomyV2EdgeCount : null,
+      },
+      evidenceLevels: {
+        sourceAttestation: {
+          count: attestedCount,
+          pct: pct(attestedCount, total),
+          label: 'Kaynak / Sözlük Tanıklığı (morfolojik doğrulama değildir)',
+        },
+        morphologicalEvidence: {
+          morphemeLinkedLexemes: canonicalMorphemeLinkedLexemes,
+          derivationRootLinkedLexemes,
+          m3V2Confirmed: v2Confirmed,
+        },
+        multilingualFill: {
+          enPct: finalizeDialectAcc(buckets.ALL).fill.en.fillPct,
+          ruPct: finalizeDialectAcc(buckets.ALL).fill.ru.fillPct,
+          arPct: finalizeDialectAcc(buckets.ALL).fill.ar.fillPct,
+          examplesPct: finalizeDialectAcc(buckets.ALL).fill.examples.fillPct,
+          disclaimer: 'Alan doluluğu veri doğruluğu değildir.',
+        },
+      },
+      reviewHoldSummary: {
+        m3V2Proposed: v2Proposed,
+        m3V2Hold: v2Hold,
+        ady031UniqueOpenKeys: typeof adyEvidence031.uniqueOpenDecisionKeys === 'number' ? adyEvidence031.uniqueOpenDecisionKeys : null,
+        emptyRootLinks: emptyRootLinksNotAnError,
+        emptyWordFamilyLinks: emptyWordFamilyLinksNotAnError,
+        emptyExamples: finalizeDialectAcc(buckets.ALL).fill.examples.totalMissing,
+        emptyTranslations: {
+          en: finalizeDialectAcc(buckets.ALL).fill.en.totalMissing,
+          ru: finalizeDialectAcc(buckets.ALL).fill.ru.totalMissing,
+          ar: finalizeDialectAcc(buckets.ALL).fill.ar.totalMissing,
+        },
+        placeholderDerivationRootsWithEmptyRootId,
+      },
+      m3SafetyStatus: {
+        v1FrozenCount: typeof options.v1MorphemeCount === 'number' ? options.v1MorphemeCount : null,
+        v2Total: m3List.length,
+        v2Confirmed,
+        v2Proposed,
+        v2Hold,
+        v1V2DeltaCount: typeof options.v1MorphemeCount === 'number' ? m3List.length - options.v1MorphemeCount : null,
+        liveIntegrationStatus: 'NO-GO',
+        brokenDerivationMorphemeRefs: brokenMorphemeRefs,
+        invalidDerivationLinks,
+        inflectionHandlerAuditGuarded: true,
+        v2BuilderWriteProtected: true,
+      },
     },
   };
 }
@@ -1074,10 +1169,17 @@ function main() {
   const morphemesV1 = fs.existsSync(MORPHEMES_V1_PATH) ? readJson(MORPHEMES_V1_PATH) : null;
   const morphemesV2 = fs.existsSync(MORPHEMES_V2_PATH) ? readJson(MORPHEMES_V2_PATH) : [];
   const adyEvidence031 = loadAdyEvidence031Summary();
+  let taxonomyV2EdgeCount = null;
+  if (fs.existsSync(TAXONOMY_V2_PATH)) {
+    const taxObj = readJson(TAXONOMY_V2_PATH);
+    if (Array.isArray(taxObj)) taxonomyV2EdgeCount = taxObj.length;
+    else if (taxObj && Array.isArray(taxObj.edges)) taxonomyV2EdgeCount = taxObj.edges.length;
+  }
   const dataHealthV2 = computeDataHealthV2(lexemes, roots, wordFamilies, concepts, morphemesV2, {
     gitCommit: readGitCommitShort(),
     v1MorphemeCount: Array.isArray(morphemesV1) ? morphemesV1.length : null,
     adyEvidence031,
+    taxonomyV2EdgeCount,
   });
   const dataHealth = writeReport('data-health.json', dataHealthV2);
   const health = writeReport('health.json', healthData);

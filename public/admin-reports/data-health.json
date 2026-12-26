@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-26T15:08:23.141Z",
+  "generatedAt": "2026-12-26T15:22:39.515Z",
   "schemaVersion": "data-health-v2",
-  "gitCommit": "5f1a2376",
+  "gitCommit": "a93b6dae",
   "lexemes": 48729,
   "roots": 4673,
   "wordFamilies": 7950,
@@ -427,5 +427,66 @@
     },
     "globalSourceConflictLedger": null,
     "lastVerificationDate": "2026-12-26"
+  },
+  "v3Governance": {
+    "version": "v3",
+    "sourceTraceability": {
+      "lexemesWithSources": 31959,
+      "lexemesWithSourcesPct": 65.59,
+      "lexemesWithDerivationSource": 15,
+      "lexemesWithDerivationSourcePct": 0.03,
+      "lexemesWithExamples": 38065,
+      "lexemesWithExamplesSource": 5395,
+      "totalExamples": 66917,
+      "examplesWithSource": 492,
+      "relatedConceptsLiveEdges": 1532,
+      "taxonomyV2Edges": 1534
+    },
+    "evidenceLevels": {
+      "sourceAttestation": {
+        "count": 31959,
+        "pct": 65.59,
+        "label": "Kaynak / Sözlük Tanıklığı (morfolojik doğrulama değildir)"
+      },
+      "morphologicalEvidence": {
+        "morphemeLinkedLexemes": 16,
+        "derivationRootLinkedLexemes": 6795,
+        "m3V2Confirmed": 372
+      },
+      "multilingualFill": {
+        "enPct": 99.79,
+        "ruPct": 98.71,
+        "arPct": 96.14,
+        "examplesPct": 78.12,
+        "disclaimer": "Alan doluluğu veri doğruluğu değildir."
+      }
+    },
+    "reviewHoldSummary": {
+      "m3V2Proposed": 14,
+      "m3V2Hold": 1,
+      "ady031UniqueOpenKeys": 25,
+      "emptyRootLinks": 6830,
+      "emptyWordFamilyLinks": 6832,
+      "emptyExamples": 10664,
+      "emptyTranslations": {
+        "en": 102,
+        "ru": 630,
+        "ar": 1880
+      },
+      "placeholderDerivationRootsWithEmptyRootId": 24
+    },
+    "m3SafetyStatus": {
+      "v1FrozenCount": 373,
+      "v2Total": 387,
+      "v2Confirmed": 372,
+      "v2Proposed": 14,
+      "v2Hold": 1,
+      "v1V2DeltaCount": 14,
+      "liveIntegrationStatus": "NO-GO",
+      "brokenDerivationMorphemeRefs": 0,
+      "invalidDerivationLinks": 0,
+      "inflectionHandlerAuditGuarded": true,
+      "v2BuilderWriteProtected": true
+    }
   }
 }

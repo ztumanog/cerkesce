@@ -325,6 +325,76 @@ export interface DataHealthEvidenceStatus {
   lastVerificationDate: string | null;
 }
 
+export interface DataHealthV3SourceTraceability {
+  lexemesWithSources: number;
+  lexemesWithSourcesPct: number;
+  lexemesWithDerivationSource: number;
+  lexemesWithDerivationSourcePct: number;
+  lexemesWithExamples: number;
+  lexemesWithExamplesSource: number;
+  totalExamples: number;
+  examplesWithSource: number;
+  relatedConceptsLiveEdges: number;
+  taxonomyV2Edges: number | null;
+}
+
+export interface DataHealthV3EvidenceLevels {
+  sourceAttestation: {
+    count: number;
+    pct: number;
+    label: string;
+  };
+  morphologicalEvidence: {
+    morphemeLinkedLexemes: number;
+    derivationRootLinkedLexemes: number;
+    m3V2Confirmed: number;
+  };
+  multilingualFill: {
+    enPct: number;
+    ruPct: number;
+    arPct: number;
+    examplesPct: number;
+    disclaimer: string;
+  };
+}
+
+export interface DataHealthV3ReviewHoldSummary {
+  m3V2Proposed: number;
+  m3V2Hold: number;
+  ady031UniqueOpenKeys: number | null;
+  emptyRootLinks: number;
+  emptyWordFamilyLinks: number;
+  emptyExamples: number;
+  emptyTranslations: {
+    en: number;
+    ru: number;
+    ar: number;
+  };
+  placeholderDerivationRootsWithEmptyRootId: number;
+}
+
+export interface DataHealthV3M3SafetyStatus {
+  v1FrozenCount: number | null;
+  v2Total: number;
+  v2Confirmed: number;
+  v2Proposed: number;
+  v2Hold: number;
+  v1V2DeltaCount: number | null;
+  liveIntegrationStatus: 'NO-GO';
+  brokenDerivationMorphemeRefs: number;
+  invalidDerivationLinks: number;
+  inflectionHandlerAuditGuarded: boolean;
+  v2BuilderWriteProtected: boolean;
+}
+
+export interface DataHealthV3Governance {
+  version: 'v3';
+  sourceTraceability: DataHealthV3SourceTraceability;
+  evidenceLevels: DataHealthV3EvidenceLevels;
+  reviewHoldSummary: DataHealthV3ReviewHoldSummary;
+  m3SafetyStatus: DataHealthV3M3SafetyStatus;
+}
+
 export interface DataHealthV2Report {
   schemaVersion: 'data-health-v2';
   generatedAt: string;
@@ -340,6 +410,7 @@ export interface DataHealthV2Report {
   structuralIntegrity: DataHealthStructuralIntegrity;
   byDialect: Record<DialectFilterKey, DialectHealthSlice>;
   evidence: DataHealthEvidenceStatus;
+  v3Governance?: DataHealthV3Governance;
 }
 
 function isFiniteNum(v: unknown): v is number {
@@ -412,6 +483,84 @@ export function isValidDataHealthV2Report(data: unknown): data is DataHealthV2Re
   if (!m3 || !isFiniteNum(m3.v2Total) || m3.liveIntegrationStatus !== 'NO-GO') return false;
   const e031 = ev.adyEvidence031 as Record<string, unknown> | undefined;
   if (!e031 || typeof e031.available !== 'boolean') return false;
+  return true;
+}
+
+function isNullableFiniteNum(v: unknown): boolean {
+  return v === null || isFiniteNum(v);
+}
+
+/** WP 057: Geriye dönük uyumlu Data Health V3 yönetişim katmanı doğrulaması. */
+export function isValidDataHealthV3Report(
+  data: unknown,
+): data is DataHealthV2Report & { v3Governance: DataHealthV3Governance } {
+  if (!isValidDataHealthV2Report(data)) return false;
+  const v3 = (data as unknown as Record<string, unknown>).v3Governance as Record<string, unknown> | undefined;
+  if (!v3 || typeof v3 !== 'object' || v3.version !== 'v3') return false;
+
+  const st = v3.sourceTraceability as Record<string, unknown> | undefined;
+  if (
+    !st ||
+    !isFiniteNum(st.lexemesWithSources) ||
+    !isValidPct(st.lexemesWithSourcesPct) ||
+    !isFiniteNum(st.lexemesWithDerivationSource) ||
+    !isValidPct(st.lexemesWithDerivationSourcePct) ||
+    !isFiniteNum(st.lexemesWithExamples) ||
+    !isFiniteNum(st.lexemesWithExamplesSource) ||
+    !isFiniteNum(st.totalExamples) ||
+    !isFiniteNum(st.examplesWithSource) ||
+    !isFiniteNum(st.relatedConceptsLiveEdges) ||
+    !isNullableFiniteNum(st.taxonomyV2Edges)
+  ) {
+    return false;
+  }
+
+  const el = v3.evidenceLevels as Record<string, unknown> | undefined;
+  const sa = el?.sourceAttestation as Record<string, unknown> | undefined;
+  const me = el?.morphologicalEvidence as Record<string, unknown> | undefined;
+  const mf = el?.multilingualFill as Record<string, unknown> | undefined;
+  if (
+    !sa || !isFiniteNum(sa.count) || !isValidPct(sa.pct) || typeof sa.label !== 'string' ||
+    !me || !isFiniteNum(me.morphemeLinkedLexemes) || !isFiniteNum(me.derivationRootLinkedLexemes) || !isFiniteNum(me.m3V2Confirmed) ||
+    !mf || !isValidPct(mf.enPct) || !isValidPct(mf.ruPct) || !isValidPct(mf.arPct) || !isValidPct(mf.examplesPct) || typeof mf.disclaimer !== 'string'
+  ) {
+    return false;
+  }
+
+  const rh = v3.reviewHoldSummary as Record<string, unknown> | undefined;
+  const et = rh?.emptyTranslations as Record<string, unknown> | undefined;
+  if (
+    !rh ||
+    !isFiniteNum(rh.m3V2Proposed) ||
+    !isFiniteNum(rh.m3V2Hold) ||
+    !isNullableFiniteNum(rh.ady031UniqueOpenKeys) ||
+    !isFiniteNum(rh.emptyRootLinks) ||
+    !isFiniteNum(rh.emptyWordFamilyLinks) ||
+    !isFiniteNum(rh.emptyExamples) ||
+    !isFiniteNum(rh.placeholderDerivationRootsWithEmptyRootId) ||
+    !et || !isFiniteNum(et.en) || !isFiniteNum(et.ru) || !isFiniteNum(et.ar)
+  ) {
+    return false;
+  }
+
+  const m3s = v3.m3SafetyStatus as Record<string, unknown> | undefined;
+  if (
+    !m3s ||
+    !isNullableFiniteNum(m3s.v1FrozenCount) ||
+    !isFiniteNum(m3s.v2Total) ||
+    !isFiniteNum(m3s.v2Confirmed) ||
+    !isFiniteNum(m3s.v2Proposed) ||
+    !isFiniteNum(m3s.v2Hold) ||
+    !isNullableFiniteNum(m3s.v1V2DeltaCount) ||
+    m3s.liveIntegrationStatus !== 'NO-GO' ||
+    !isFiniteNum(m3s.brokenDerivationMorphemeRefs) ||
+    !isFiniteNum(m3s.invalidDerivationLinks) ||
+    typeof m3s.inflectionHandlerAuditGuarded !== 'boolean' ||
+    typeof m3s.v2BuilderWriteProtected !== 'boolean'
+  ) {
+    return false;
+  }
+
   return true;
 }
 
