@@ -411,6 +411,24 @@ export default function SozlukEkrani({ initialData }: SozlukEkraniProps = {}) {
       eyebrow="ÇERKESÇE SÖZLÜK VE DİL KORPUSU"
       title="Çerkesçe Sözlük"
       description="Batı Adığece (ADY) ve Doğu Çerkesçesi / Kabardeyce (KBD) söz varlığını Türkçe, İngilizce, Rusça ve Arapça karşılıklarıyla araştırın; ortak akıllı klavye ve Latin–Kiril dönüştürücüyü kullanın."
+      helpTitle="Sözlük Kullanım Rehberi"
+      helpDescription="Arama, lehçe ayrımı ve klavye kısayolları"
+      helpContent={
+        <>
+          <p>
+            <strong>Dört dilli arama:</strong> Türkçe (TR), İngilizce (EN), Rusça (RU), Arapça (AR) veya Çerkesçe (Kiril/Latin) yazarak arama yapabilirsiniz.
+          </p>
+          <p>
+            <strong>Lehçe ayrımı:</strong> <strong>ADY</strong> (Batı Adığece), <strong>KBD</strong> (Doğu Çerkesçesi / Kabardeyce) ve <strong>Ortak (COMMON)</strong> kayıtlar birbirinden bağımsız sınıflandırılır.
+          </p>
+          <p>
+            <strong>Akıllı klavye:</strong> Klavye düğmesiyle açılır, arama kutusundaki imleç konumunu koruyarak karakter ekler ve <code>Esc</code> tuşuyla kapanır.
+          </p>
+          <p>
+            <strong>Sözcük türü filtreleri:</strong> <em>İsim, Fiil, Sıfat, Zarf, Diğer</em> çipleri hem öne çıkan kayıtları hem canlı sonuçları filtreler.
+          </p>
+        </>
+      }
     >
       <Flex direction="column" gap="5">
         <CircassianMotifDivider />

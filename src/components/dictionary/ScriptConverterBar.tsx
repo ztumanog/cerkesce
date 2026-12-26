@@ -2,6 +2,7 @@
 
 import React from 'react';
 import { ArrowRightLeft, Sparkles } from 'lucide-react';
+import { RadixTooltip } from '@/components/ui/radix';
 import {
   autoConvertScript,
   cyrillicToLatin,
@@ -76,61 +77,71 @@ export function ScriptConverterBar({
       >
         {(['ADY', 'KBD'] as const).map((d) => {
           const active = dialect === d;
+          const tip =
+            d === 'ADY'
+              ? 'Batı Adığece yazım kuralları (örn. шъ / жъ / чъ)'
+              : 'Doğu Çerkesçesi / Kabardeyce yazım kuralları (örn. щ / ж / ч)';
           return (
-            <button
-              key={d}
-              type="button"
-              role="radio"
-              aria-checked={active}
-              onClick={() => onDialectChange(d)}
-              title={d === 'ADY' ? 'Adıgece (Batı) yazım sistemi' : 'Kabardeyce (Doğu) yazım sistemi'}
-              className={`rounded-md px-2 py-0.5 text-[11px] font-semibold transition focus:outline-none focus:ring-2 focus:ring-emerald-500 ${
-                active
-                  ? 'bg-white dark:bg-slate-800 text-emerald-700 dark:text-emerald-300 shadow-sm'
-                  : 'text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-slate-100'
-              }`}
-            >
-              {d}
-            </button>
+            <RadixTooltip key={d} content={tip}>
+              <button
+                type="button"
+                role="radio"
+                aria-checked={active}
+                onClick={() => onDialectChange(d)}
+                className={`rounded-md px-2 py-0.5 text-[11px] font-semibold transition focus:outline-none focus:ring-2 focus:ring-emerald-500 ${
+                  active
+                    ? 'bg-white dark:bg-slate-800 text-emerald-700 dark:text-emerald-300 shadow-sm'
+                    : 'text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-slate-100'
+                }`}
+              >
+                {d}
+              </button>
+            </RadixTooltip>
           );
         })}
       </div>
 
-      <button
-        type="button"
-        disabled={disabled}
-        onClick={() => onConvert(latinToCyrillic(value, dialect))}
-        aria-label={`Latin metni ${dialect} Kiril yazımına dönüştür`}
-        className={btnBase}
-      >
-        <ArrowRightLeft className="h-3 w-3" aria-hidden="true" />
-        Latin → Kiril
-      </button>
+      <RadixTooltip content={`Latin girişi ${dialect} Kiril yazımına dönüştürür`}>
+        <button
+          type="button"
+          disabled={disabled}
+          onClick={() => onConvert(latinToCyrillic(value, dialect))}
+          aria-label={`Latin metni ${dialect} Kiril yazımına dönüştür`}
+          className={btnBase}
+        >
+          <ArrowRightLeft className="h-3 w-3" aria-hidden="true" />
+          Latin → Kiril
+        </button>
+      </RadixTooltip>
 
-      <button
-        type="button"
-        disabled={disabled}
-        onClick={() => onConvert(cyrillicToLatin(value, dialect))}
-        aria-label={`${dialect} Kiril metni Latin yazımına dönüştür`}
-        className={btnBase}
-      >
-        <ArrowRightLeft className="h-3 w-3" aria-hidden="true" />
-        Kiril → Latin
-      </button>
+      <RadixTooltip content={`${dialect} Kiril girişi Latin yazımına dönüştürür`}>
+        <button
+          type="button"
+          disabled={disabled}
+          onClick={() => onConvert(cyrillicToLatin(value, dialect))}
+          aria-label={`${dialect} Kiril metni Latin yazımına dönüştür`}
+          className={btnBase}
+        >
+          <ArrowRightLeft className="h-3 w-3" aria-hidden="true" />
+          Kiril → Latin
+        </button>
+      </RadixTooltip>
 
-      <button
-        type="button"
-        disabled={disabled}
-        onClick={() => {
-          const res = autoConvertScript(value, dialect);
-          if (res.direction !== 'NONE') onConvert(res.output);
-        }}
-        aria-label="Alfabeyi otomatik algıla ve dönüştür"
-        className={btnBase}
-      >
-        <Sparkles className="h-3 w-3 text-amber-500" aria-hidden="true" />
-        Otomatik
-      </button>
+      <RadixTooltip content="Metindeki alfabeyi algılayıp ters yöne dönüştürür">
+        <button
+          type="button"
+          disabled={disabled}
+          onClick={() => {
+            const res = autoConvertScript(value, dialect);
+            if (res.direction !== 'NONE') onConvert(res.output);
+          }}
+          aria-label="Alfabeyi otomatik algıla ve dönüştür"
+          className={btnBase}
+        >
+          <Sparkles className="h-3 w-3 text-amber-500" aria-hidden="true" />
+          Otomatik
+        </button>
+      </RadixTooltip>
     </div>
   );
 }

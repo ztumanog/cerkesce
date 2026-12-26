@@ -14,6 +14,7 @@ import {
 } from '@radix-ui/themes';
 import { SmartKeyboard } from '@/components/dictionary/SmartKeyboard';
 import { ScriptConverterBar } from '@/components/dictionary/ScriptConverterBar';
+import { RadixTooltip } from '@/components/ui/radix';
 import type { OrthographyDialect } from '@/lib/scriptConverter';
 import type { SearchSuggestionItem } from '@/types/dictionary';
 
@@ -189,19 +190,26 @@ export function SearchBox({
               </TextField.Slot>
             )}
             <TextField.Slot side="right">
-              <IconButton
-                type="button"
-                size="1"
-                variant={klavyeAcik ? 'solid' : 'soft'}
-                color={klavyeAcik ? 'jade' : 'gray'}
-                onClick={() => setKlavyeAcik(!klavyeAcik)}
-                aria-expanded={klavyeAcik}
-                aria-controls="sozluk-smart-keyboard"
-                aria-label={klavyeAcik ? 'Klavyeyi kapat' : 'Akıllı klavyeyi aç'}
-                title={klavyeAcik ? 'Klavyeyi kapat' : 'Akıllı klavye'}
-              >
-                <Keyboard className="w-4 h-4" aria-hidden="true" />
-              </IconButton>
+              <RadixTooltip content={klavyeAcik ? 'Akıllı klavyeyi kapat (Esc)' : 'Akıllı klavyeyi aç'}>
+                <IconButton
+                  type="button"
+                  size="1"
+                  variant={klavyeAcik ? 'solid' : 'soft'}
+                  color={klavyeAcik ? 'jade' : 'gray'}
+                  onClick={() => setKlavyeAcik(!klavyeAcik)}
+                  onKeyDown={(e) => {
+                    if (e.key === 'Escape' && klavyeAcik) {
+                      e.preventDefault();
+                      setKlavyeAcik(false);
+                    }
+                  }}
+                  aria-expanded={klavyeAcik}
+                  aria-controls="sozluk-smart-keyboard"
+                  aria-label={klavyeAcik ? 'Klavyeyi kapat' : 'Akıllı klavyeyi aç'}
+                >
+                  <Keyboard className="w-4 h-4" aria-hidden="true" />
+                </IconButton>
+              </RadixTooltip>
             </TextField.Slot>
           </TextField.Root>
         </Box>
@@ -277,6 +285,12 @@ export function SearchBox({
             aria-expanded={klavyeAcik}
             aria-controls="sozluk-smart-keyboard"
             onClick={() => setKlavyeAcik(!klavyeAcik)}
+            onKeyDown={(e) => {
+              if (e.key === 'Escape' && klavyeAcik) {
+                e.preventDefault();
+                setKlavyeAcik(false);
+              }
+            }}
           >
             <Keyboard className="w-4 h-4" aria-hidden="true" />
             {klavyeAcik ? 'Klavyeyi Kapat' : 'Çerkesce Klavye'}

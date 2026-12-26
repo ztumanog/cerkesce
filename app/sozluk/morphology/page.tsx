@@ -7,6 +7,7 @@ import { SozlukWorkspaceShell } from '@/components/dictionary/SozlukWorkspaceShe
 import { UnifiedSearchField } from '@/components/dictionary/UnifiedSearchField';
 import { SmartKeyboard } from '@/components/dictionary/SmartKeyboard';
 import { ScriptConverterBar } from '@/components/dictionary/ScriptConverterBar';
+import { RadixSelect, RadixSwitch, RadixTooltip } from '@/components/ui/radix';
 import type { OrthographyDialect } from '@/lib/scriptConverter';
 
 export default function MorphologyPage() {
@@ -117,6 +118,21 @@ export default function MorphologyPage() {
       eyebrow="MORFOLOJİ & SENTAKS"
       title="Morfoloji ve Sentaks Analizi"
       description="Tekil sözcük morfolojisi, tamlama öbekleri ve cümle sentaks dizilimini (Özne-Nesne-Yüklem) ortak akıllı klavye ve Latin–Kiril dönüştürme ile otomatik çözümleyin."
+      helpTitle="Morfoloji ve Sentaks Hakkında"
+      helpDescription="Çözümleme kapsamı ve fiil çekim aracı"
+      helpContent={
+        <>
+          <p>
+            Tekil Çerkesçe sözcükleri, öbekleri ve cümleleri yazıp <strong>Çözümle</strong> düğmesine basarak kök/ek ve öbek yapısını inceleyebilirsiniz.
+          </p>
+          <p>
+            <strong>Fiil Çekimi Üret</strong> aracı zaman/kip, lehçe, olumsuz ve ettirgen seçenekleriyle çekimli biçim üretir.
+          </p>
+          <p className="text-xs text-[var(--ds-text-muted)]">
+            Not: M3 V2 morfem envanteri araştırma aşamasındadır; canlı entegrasyon bu sürümde kapalıdır (NO-GO).
+          </p>
+        </>
+      }
     >
       {/* Unified Search Field (inline keyboard + ADY/KBD script bar) */}
       <UnifiedSearchField
@@ -168,59 +184,68 @@ export default function MorphologyPage() {
                 placeholder="örn: кӀуэн (gitmek)"
                 className="w-full bg-slate-50 dark:bg-slate-950/70 border border-slate-300 dark:border-slate-700 rounded-xl px-3 py-2 pr-10 text-slate-900 dark:text-white placeholder-slate-400 dark:placeholder-slate-500 focus:outline-none focus:border-amber-500"
               />
-              <button
-                type="button"
-                onClick={() => setVerbKeyboardOpen((v) => !v)}
-                aria-expanded={verbKeyboardOpen}
-                aria-controls="morphology-verb-smart-keyboard"
-                aria-label={verbKeyboardOpen ? 'Fiil klavyesini kapat' : 'Fiil klavyesini aç'}
-                title={verbKeyboardOpen ? 'Klavyeyi kapat' : 'Akıllı klavye'}
-                className={`absolute right-1.5 top-1/2 -translate-y-1/2 inline-flex h-7 w-7 items-center justify-center rounded-lg border transition focus:outline-none focus:ring-2 focus:ring-amber-500 ${
-                  verbKeyboardOpen
-                    ? 'border-amber-500 bg-amber-500 text-slate-950'
-                    : 'border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-600 dark:text-slate-300 hover:border-amber-500'
-                }`}
-              >
-                <Keyboard className="h-3.5 w-3.5" aria-hidden="true" />
-              </button>
+              <RadixTooltip content={verbKeyboardOpen ? 'Fiil klavyesini kapat (Esc)' : 'Fiil klavyesini aç'}>
+                <button
+                  type="button"
+                  onClick={() => setVerbKeyboardOpen((v) => !v)}
+                  onKeyDown={(e) => {
+                    if (e.key === 'Escape' && verbKeyboardOpen) {
+                      e.preventDefault();
+                      setVerbKeyboardOpen(false);
+                    }
+                  }}
+                  aria-expanded={verbKeyboardOpen}
+                  aria-controls="morphology-verb-smart-keyboard"
+                  aria-label={verbKeyboardOpen ? 'Fiil klavyesini kapat' : 'Fiil klavyesini aç'}
+                  className={`absolute right-1.5 top-1/2 -translate-y-1/2 inline-flex h-7 w-7 items-center justify-center rounded-lg border transition focus:outline-none focus:ring-2 focus:ring-amber-500 ${
+                    verbKeyboardOpen
+                      ? 'border-amber-500 bg-amber-500 text-slate-950'
+                      : 'border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-600 dark:text-slate-300 hover:border-amber-500'
+                  }`}
+                >
+                  <Keyboard className="h-3.5 w-3.5" aria-hidden="true" />
+                </button>
+              </RadixTooltip>
             </div>
           </div>
           <div>
             <label htmlFor="inflect-tense" className="block text-[11px] font-semibold text-slate-600 dark:text-slate-400 mb-1">Zaman / Kip</label>
-            <select
+            <RadixSelect
               id="inflect-tense"
               value={tense}
-              onChange={(e) => setTense(e.target.value)}
-              className="bg-slate-50 dark:bg-slate-950/70 border border-slate-300 dark:border-slate-700 rounded-xl px-3 py-2 text-slate-900 dark:text-white focus:outline-none focus:border-amber-500"
-            >
-              {Object.entries(TENSE_LABELS).map(([val, label]) => (
-                <option key={val} value={val}>{label}</option>
-              ))}
-            </select>
+              onValueChange={setTense}
+              ariaLabel="Zaman veya kip seçimi"
+              options={Object.entries(TENSE_LABELS).map(([val, label]) => ({ value: val, label }))}
+            />
           </div>
           <div>
             <label htmlFor="inflect-dialect" className="block text-[11px] font-semibold text-slate-600 dark:text-slate-400 mb-1">Lehçe</label>
-            <select
+            <RadixSelect
               id="inflect-dialect"
               value={dialect}
-              onChange={(e) => {
-                setDialect(e.target.value);
-                setScriptDialect(e.target.value === 'adyghe' ? 'ADY' : 'KBD');
+              onValueChange={(next) => {
+                setDialect(next);
+                setScriptDialect(next === 'adyghe' ? 'ADY' : 'KBD');
               }}
-              className="bg-slate-50 dark:bg-slate-950/70 border border-slate-300 dark:border-slate-700 rounded-xl px-3 py-2 text-slate-900 dark:text-white focus:outline-none focus:border-amber-500"
-            >
-              <option value="kabardian">Kabardeyce (Doğu)</option>
-              <option value="adyghe">Adıgece (Batı)</option>
-            </select>
+              ariaLabel="Fiil çekimi lehçe seçimi"
+              options={[
+                { value: 'kabardian', label: 'Kabardeyce (Doğu)' },
+                { value: 'adyghe', label: 'Adıgece (Batı)' },
+              ]}
+            />
           </div>
-          <label className="flex items-center gap-1.5 text-xs text-slate-700 dark:text-slate-300 cursor-pointer select-none pb-2.5">
-            <input type="checkbox" checked={negative} onChange={(e) => setNegative(e.target.checked)} className="accent-amber-500" />
-            Olumsuz
-          </label>
-          <label className="flex items-center gap-1.5 text-xs text-slate-700 dark:text-slate-300 cursor-pointer select-none pb-2.5">
-            <input type="checkbox" checked={causative} onChange={(e) => setCausative(e.target.checked)} className="accent-amber-500" />
-            Ettirgen (yaptırmak)
-          </label>
+          <RadixSwitch
+            id="inflect-negative"
+            checked={negative}
+            onCheckedChange={setNegative}
+            label="Olumsuz"
+          />
+          <RadixSwitch
+            id="inflect-causative"
+            checked={causative}
+            onCheckedChange={setCausative}
+            label="Ettirgen (yaptırmak)"
+          />
           <button
             onClick={handleInflect}
             suppressHydrationWarning

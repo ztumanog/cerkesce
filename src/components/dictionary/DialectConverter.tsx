@@ -15,6 +15,7 @@ import { MorphologyAnalyzer } from '@/domain/morphology/MorphologyAnalyzer';
 import { SmartKeyboard } from '@/components/dictionary/SmartKeyboard';
 import { ScriptConverterBar } from '@/components/dictionary/ScriptConverterBar';
 import { SozlukWorkspaceShell } from '@/components/dictionary/SozlukWorkspaceShell';
+import { RadixScrollArea, RadixTooltip } from '@/components/ui/radix';
 import type { OrthographyDialect } from '@/lib/scriptConverter';
 
 interface LexemeMatchInfo {
@@ -215,6 +216,21 @@ export function DialectConverterComponent() {
       eyebrow="LEHÇE DÖNÜŞTÜRÜCÜ · ADR-GOV-014"
       title="Lehçe Dönüştürücü"
       description={`Adıgece ↔ Kabardeyce • Yetki sırası: Doğrulanmış Harita (${converterStats.exactCount} EXACT / ${converterStats.revCount} REV) → Huvaj Sözlüğü (${converterStats.huvajAdyToKbdCount} / ${converterStats.huvajKbdToAdyCount}) → Kural Motoru (Fallback)`}
+      helpTitle="Lehçe Dönüştürücü Nasıl Çalışır?"
+      helpDescription="Güvenilirlik katmanları ve eşsesli uyarısı"
+      helpContent={
+        <>
+          <p>
+            Dönüştürücü sırasıyla <strong>Doğrulanmış Harita (EXACT/REV)</strong>, <strong>Huvaj Paralel Sözlük</strong> ve son çare olarak <strong>Fonetik Kural Motoru</strong> katmanlarını uygular.
+          </p>
+          <p>
+            <strong>Kural Motoru (Tahmin)</strong> etiketli çıktılar sözcüksel doğrulama yerine sesbilgisel yaklaşım üretir.
+          </p>
+          <p>
+            Akıllı klavye düğmesiyle açılır ve hem metin alanından hem düğmeden <code>Esc</code> tuşuyla kapanır.
+          </p>
+        </>
+      }
       actions={
         <>
           <Link
@@ -223,13 +239,15 @@ export function DialectConverterComponent() {
           >
             Alfabe &amp; Sesletim
           </Link>
-          <button
-            type="button"
-            onClick={toggleDirection}
-            className="px-3.5 py-2 rounded-xl bg-emerald-600 text-white text-xs sm:text-sm font-semibold hover:bg-emerald-700 transition-colors"
-          >
-            ⇄ Yön: {sourceLabel} → {targetLabel}
-          </button>
+          <RadixTooltip content="Kaynak ve hedef lehçeyi yer değiştirir">
+            <button
+              type="button"
+              onClick={toggleDirection}
+              className="px-3.5 py-2 rounded-xl bg-emerald-700 text-white text-xs sm:text-sm font-semibold hover:bg-emerald-800 transition-colors"
+            >
+              ⇄ Yön: {sourceLabel} → {targetLabel}
+            </button>
+          </RadixTooltip>
         </>
       }
     >
@@ -259,22 +277,29 @@ export function DialectConverterComponent() {
             >
               {sourceLabel}
             </label>
-            <button
-              type="button"
-              onClick={() => setKlavyeAcik((v) => !v)}
-              aria-expanded={klavyeAcik}
-              aria-controls="converter-smart-keyboard"
-              aria-label={klavyeAcik ? 'Akıllı klavyeyi kapat' : 'Akıllı klavyeyi aç'}
-              title={klavyeAcik ? 'Klavyeyi kapat' : 'Akıllı klavye'}
-              className={`inline-flex items-center gap-1 rounded-lg border px-2 py-1 text-xs font-medium transition focus:outline-none focus:ring-2 focus:ring-emerald-500 ${
-                klavyeAcik
-                  ? 'border-emerald-500 bg-emerald-600 text-white dark:bg-emerald-500 dark:text-slate-950'
-                  : 'border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 text-slate-700 dark:text-slate-300 hover:border-emerald-500'
-              }`}
-            >
-              <Keyboard className="h-3.5 w-3.5" aria-hidden="true" />
-              <span className="hidden sm:inline">{klavyeAcik ? 'Kapat' : 'Klavye'}</span>
-            </button>
+            <RadixTooltip content={klavyeAcik ? 'Akıllı klavyeyi kapat (Esc)' : 'Akıllı klavyeyi aç'}>
+              <button
+                type="button"
+                onClick={() => setKlavyeAcik((v) => !v)}
+                onKeyDown={(e) => {
+                  if (e.key === 'Escape' && klavyeAcik) {
+                    e.preventDefault();
+                    setKlavyeAcik(false);
+                  }
+                }}
+                aria-expanded={klavyeAcik}
+                aria-controls="converter-smart-keyboard"
+                aria-label={klavyeAcik ? 'Akıllı klavyeyi kapat' : 'Akıllı klavyeyi aç'}
+                className={`inline-flex items-center gap-1 rounded-lg border px-2 py-1 text-xs font-medium transition focus:outline-none focus:ring-2 focus:ring-emerald-500 ${
+                  klavyeAcik
+                    ? 'border-emerald-600 bg-emerald-700 text-white dark:bg-emerald-500 dark:text-slate-950'
+                    : 'border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 text-slate-700 dark:text-slate-300 hover:border-emerald-500'
+                }`}
+              >
+                <Keyboard className="h-3.5 w-3.5" aria-hidden="true" />
+                <span className="hidden sm:inline">{klavyeAcik ? 'Kapat' : 'Klavye'}</span>
+              </button>
+            </RadixTooltip>
           </div>
           <textarea
             id="converter-source-textarea"
@@ -326,7 +351,7 @@ export function DialectConverterComponent() {
               <button
                 type="button"
                 onClick={() => setInput('')}
-                className="px-3 py-1.5 rounded-lg text-sm text-slate-500 hover:text-slate-700 dark:hover:text-slate-300"
+                className="px-3 py-1.5 rounded-lg border border-stone-200 dark:border-slate-700 bg-[var(--ds-surface)] text-sm font-medium text-[var(--ds-text-muted)] hover:border-stone-400 hover:text-[var(--ds-text)] transition-colors"
               >
                 Temizle
               </button>
@@ -516,7 +541,7 @@ export function DialectConverterComponent() {
               className="px-3 py-1.5 text-xs rounded-lg border border-slate-300 dark:border-slate-600 bg-slate-50 dark:bg-slate-900 focus:outline-none focus:ring-2 focus:ring-emerald-500"
             />
           </div>
-          <div className="max-h-96 overflow-auto">
+          <RadixScrollArea className="max-h-96" viewportClassName="max-h-96">
             <table className="w-full text-sm">
               <thead className="bg-slate-50 dark:bg-slate-900 sticky top-0">
                 <tr>
@@ -564,7 +589,7 @@ export function DialectConverterComponent() {
                 ))}
               </tbody>
             </table>
-          </div>
+          </RadixScrollArea>
         </div>
     </SozlukWorkspaceShell>
   );
