@@ -76,12 +76,20 @@ export default function UnifiedHeader() {
 
   const isSozlukGroup =
     pathname === '/sozluk' ||
-    pathname?.startsWith('/sozluk/alfabe') ||
-    pathname?.startsWith('/kavram') ||
-    pathname?.startsWith('/explorer') ||
-    pathname?.startsWith('/sozluk/favoriler') ||
-    pathname?.startsWith('/favoriler') ||
-    pathname?.startsWith('/dialect-search');
+    [
+      '/sozluk/alfabe',
+      '/sozluk/favoriler',
+      '/sozluk/family',
+      '/sozluk/oneri',
+      '/sozluk/root',
+      '/kavramlar',
+      '/kavram',
+      '/concepts',
+      '/explorer',
+      '/dialect-search',
+      '/lexeme',
+      '/favoriler',
+    ].some((route) => pathname === route || pathname?.startsWith(`${route}/`));
 
   const topLink =
     'px-2.5 py-1.5 rounded-lg outline-none select-none transition-colors text-slate-700 dark:text-slate-200 hover:text-emerald-600 dark:hover:text-emerald-400';
@@ -165,44 +173,55 @@ export default function UnifiedHeader() {
                   onMouseEnter={handleEnter}
                   onMouseLeave={handleLeave}
                   onCloseAutoFocus={(e) => e.preventDefault()}
-                  className="z-50 min-w-52 rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-1.5 text-sm text-slate-700 dark:text-slate-100 shadow-xl shadow-black/10 dark:shadow-black/40"
+                  className="z-50 min-w-56 rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-1.5 text-sm text-slate-700 dark:text-slate-100 shadow-xl shadow-black/10 dark:shadow-black/40"
                 >
-                  <DropdownMenu.Item asChild onSelect={() => setOpen(false)}>
-                    <Link href="/sozluk" className={itemCls}>
-                      Sözlük Arama
-                    </Link>
-                  </DropdownMenu.Item>
+                  <DropdownMenu.Group>
+                    <DropdownMenu.Label className="px-3 pt-2 pb-1 text-[10px] font-bold uppercase tracking-wider text-slate-400 dark:text-slate-500">
+                      Ara
+                    </DropdownMenu.Label>
+                    <DropdownMenu.Item asChild onSelect={() => setOpen(false)}>
+                      <Link href="/sozluk" className={itemCls}>Sözlük Arama</Link>
+                    </DropdownMenu.Item>
+                    <DropdownMenu.Item asChild onSelect={() => setOpen(false)}>
+                      <Link href="/dialect-search" className={itemCls}>Lehçeler Arası Arama</Link>
+                    </DropdownMenu.Item>
+                  </DropdownMenu.Group>
                   <DropdownMenu.Separator className="my-1 h-px bg-slate-200 dark:bg-slate-800" />
-                  <DropdownMenu.Item asChild onSelect={() => setOpen(false)}>
-                    <Link href="/kavramlar" className={itemCls}>
-                      Kavramlar
-                    </Link>
-                  </DropdownMenu.Item>
-                  <DropdownMenu.Item asChild onSelect={() => setOpen(false)}>
-                    <Link href="/explorer" className={itemCls}>
-                      Keşfet (Kavram Ağı)
-                    </Link>
-                  </DropdownMenu.Item>
-                  <DropdownMenu.Item asChild onSelect={() => setOpen(false)}>
-                    <Link href="/sozluk/favoriler" className={itemCls}>
-                      Favoriler
-                    </Link>
-                  </DropdownMenu.Item>
-                  <DropdownMenu.Item asChild onSelect={() => setOpen(false)}>
-                    <Link href="/sozluk/alfabe" className={itemCls}>
-                      Alfabe &amp; Sesletim
-                    </Link>
-                  </DropdownMenu.Item>
-                  <DropdownMenu.Item asChild onSelect={() => setOpen(false)}>
-                    <Link href="/sozluk/oneri" className={itemCls}>
-                      Kelime Öner
-                    </Link>
-                  </DropdownMenu.Item>
-                  <DropdownMenu.Item asChild onSelect={() => setOpen(false)}>
-                    <Link href="/dialect-search" className={itemCls}>
-                      Lehçeler Arası Arama
-                    </Link>
-                  </DropdownMenu.Item>
+                  <DropdownMenu.Group>
+                    <DropdownMenu.Label className="px-3 pt-2 pb-1 text-[10px] font-bold uppercase tracking-wider text-slate-400 dark:text-slate-500">
+                      Keşfet
+                    </DropdownMenu.Label>
+                    <DropdownMenu.Item asChild onSelect={() => setOpen(false)}>
+                      <Link href="/kavramlar" className={itemCls}>Kavramlar</Link>
+                    </DropdownMenu.Item>
+                    <DropdownMenu.Item asChild onSelect={() => setOpen(false)}>
+                      <Link href="/sozluk/family" className={itemCls}>Kelime Aileleri</Link>
+                    </DropdownMenu.Item>
+                    <DropdownMenu.Item asChild onSelect={() => setOpen(false)}>
+                      <Link href="/explorer" className={itemCls}>Kavram Ağı</Link>
+                    </DropdownMenu.Item>
+                  </DropdownMenu.Group>
+                  <DropdownMenu.Separator className="my-1 h-px bg-slate-200 dark:bg-slate-800" />
+                  <DropdownMenu.Group>
+                    <DropdownMenu.Label className="px-3 pt-2 pb-1 text-[10px] font-bold uppercase tracking-wider text-slate-400 dark:text-slate-500">
+                      Öğrenme
+                    </DropdownMenu.Label>
+                    <DropdownMenu.Item asChild onSelect={() => setOpen(false)}>
+                      <Link href="/sozluk/alfabe" className={itemCls}>Alfabe &amp; Sesletim</Link>
+                    </DropdownMenu.Item>
+                  </DropdownMenu.Group>
+                  <DropdownMenu.Separator className="my-1 h-px bg-slate-200 dark:bg-slate-800" />
+                  <DropdownMenu.Group>
+                    <DropdownMenu.Label className="px-3 pt-2 pb-1 text-[10px] font-bold uppercase tracking-wider text-slate-400 dark:text-slate-500">
+                      Kişisel ve Katkı
+                    </DropdownMenu.Label>
+                    <DropdownMenu.Item asChild onSelect={() => setOpen(false)}>
+                      <Link href="/sozluk/favoriler" className={itemCls}>Favoriler</Link>
+                    </DropdownMenu.Item>
+                    <DropdownMenu.Item asChild onSelect={() => setOpen(false)}>
+                      <Link href="/sozluk/oneri" className={itemCls}>Kelime Öner</Link>
+                    </DropdownMenu.Item>
+                  </DropdownMenu.Group>
                 </DropdownMenu.Content>
               </DropdownMenu.Portal>
             </DropdownMenu.Root>
