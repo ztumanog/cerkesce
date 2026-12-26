@@ -159,13 +159,13 @@ export default function MorphologyPage() {
       )}
 
       {/* Fiil Çekimi Üret — linguistic/InflectionHandler (üretici) */}
-      <div className="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-4 sm:p-6 shadow-sm space-y-4">
+      <div className="bg-[var(--ds-surface)] border border-[var(--ds-border)] rounded-2xl p-4 sm:p-6 shadow-sm space-y-4">
         <div className="flex items-center gap-2">
-          <Sparkles className="w-4 h-4 text-amber-600 dark:text-amber-400" />
-          <h3 className="text-sm font-bold text-slate-900 dark:text-slate-100">Fiil Çekimi Üret</h3>
+          <Sparkles className="w-4 h-4 text-amber-600" />
+          <h3 className="text-sm font-bold text-[var(--ds-text)]">Fiil Çekimi Üret</h3>
         </div>
-        <p className="text-xs text-slate-600 dark:text-slate-400">
-          Bir fiil yazın (mastar ya da gövde, örn: <span className="font-mono text-slate-800 dark:text-slate-200">кӀуэн</span>), zaman/kip ve lehçeyi seçin — çekimli biçimi üretilir.
+        <p className="text-xs text-[var(--ds-text-muted)]">
+          Bir fiil yazın (mastar ya da gövde, örn: <span className="font-mono text-[var(--ds-text)]">кӀуэн</span>), zaman/kip ve lehçeyi seçin — çekimli biçimi üretilir.
         </p>
         <div className="flex flex-wrap items-end gap-3">
           <div className="flex-1 min-w-[200px]">

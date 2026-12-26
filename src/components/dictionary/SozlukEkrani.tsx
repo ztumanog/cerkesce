@@ -436,7 +436,7 @@ export default function SozlukEkrani({ initialData }: SozlukEkraniProps = {}) {
         {/* Merkezi Arama Kartı + Sözcük Türü Filtreleri */}
         <section
           aria-label="Sözlük arama alanı"
-          className="mx-auto w-full max-w-4xl rounded-2xl border border-stone-200/90 dark:border-slate-800 bg-white/95 dark:bg-slate-900 p-4 sm:p-6 shadow-sm space-y-4"
+          className="mx-auto w-full max-w-4xl rounded-2xl border border-[var(--ds-border)] bg-[var(--ds-surface)] p-4 sm:p-6 shadow-sm space-y-4"
         >
           <SearchBox
             onSearch={handleSearch}
@@ -465,9 +465,9 @@ export default function SozlukEkrani({ initialData }: SozlukEkraniProps = {}) {
           <div
             role="group"
             aria-label="Sözcük türü filtreleri"
-            className="flex flex-wrap items-center gap-1.5 border-t border-stone-100 dark:border-slate-800 pt-3"
+            className="flex flex-wrap items-center gap-1.5 border-t border-[var(--ds-border)]/70 pt-3"
           >
-            <span className="mr-1 text-xs font-medium text-slate-500 dark:text-slate-400">
+            <span className="mr-1 text-xs font-medium text-[var(--ds-text-muted)]">
               Sözcük türü:
             </span>
             {POS_FILTER_OPTIONS.map(({ value, label }) => {
@@ -481,10 +481,10 @@ export default function SozlukEkrani({ initialData }: SozlukEkraniProps = {}) {
                     setPosFilter(value);
                     setTumunuGoster(false);
                   }}
-                  className={`rounded-full px-3 py-1 text-xs font-semibold transition focus:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500 ${
+                  className={`rounded-full px-3 py-1 text-xs font-semibold transition focus:outline-none focus-visible:ring-2 focus-visible:ring-emerald-600 ${
                     active
-                      ? 'bg-emerald-700 text-white shadow-sm dark:bg-emerald-500 dark:text-slate-950'
-                      : 'border border-stone-200 dark:border-slate-700 bg-[#faf8f4] dark:bg-slate-800/70 text-slate-700 dark:text-slate-300 hover:border-emerald-600 hover:text-emerald-800 dark:hover:text-emerald-300'
+                      ? 'bg-[var(--ds-accent)] text-white shadow-sm hover:bg-[var(--ds-accent-hover)]'
+                      : 'border border-[var(--ds-border)] bg-[var(--ds-bg)] text-[var(--ds-text)] hover:border-[var(--ds-accent)] hover:text-[var(--ds-accent)]'
                   }`}
                 >
                   {label}

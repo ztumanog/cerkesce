@@ -76,7 +76,7 @@ export default function KelimeOnerPage() {
   const inputCls = "w-full rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm text-slate-900 placeholder:text-slate-400 outline-none transition focus:border-violet-500 focus:ring-2 focus:ring-violet-200";
 
   return (
-    <div className="min-h-[calc(100vh-64px)] bg-slate-100 dark:bg-slate-950 px-4 pt-24 pb-10 sm:px-6">
+    <div className="min-h-[calc(100vh-64px)] bg-[var(--ds-bg)] text-[var(--ds-text)] px-4 pt-24 pb-10 sm:px-6">
       <div className="mx-auto max-w-4xl space-y-6">
 
         {/* Başlık */}

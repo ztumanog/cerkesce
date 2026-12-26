@@ -269,7 +269,7 @@ export function DialectConverterComponent() {
       </div>
 
       <div className="grid grid-cols-1 lg:grid-cols-2 gap-4">
-        <div className="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-4 shadow-sm space-y-2.5">
+        <div className="bg-[var(--ds-surface)] rounded-2xl border border-[var(--ds-border)] p-4 shadow-sm space-y-2.5">
           <div className="flex items-center justify-between gap-2">
             <label
               htmlFor="converter-source-textarea"
@@ -332,7 +332,7 @@ export function DialectConverterComponent() {
           />
         </div>
 
-        <div className="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-4 shadow-sm">
+        <div className="bg-[var(--ds-surface)] rounded-2xl border border-[var(--ds-border)] p-4 shadow-sm">
           <label className="text-xs font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400">
             {targetLabel}
           </label>
@@ -525,7 +525,7 @@ export function DialectConverterComponent() {
           </div>
         )}
 
-        <div className="bg-white dark:bg-slate-800 rounded-xl border border-slate-200 dark:border-slate-700 overflow-hidden">
+        <div className="bg-[var(--ds-surface)] rounded-2xl border border-[var(--ds-border)] overflow-hidden shadow-sm">
           <div className="px-4 py-3 border-b border-slate-200 dark:border-slate-700 flex flex-wrap items-center justify-between gap-2">
             <div>
               <h3 className="text-sm font-semibold">Temel Referans Çiftleri ({filteredPairs.length} / {VERIFIED_PAIRS.length})</h3>

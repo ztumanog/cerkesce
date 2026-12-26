@@ -59,19 +59,19 @@ export function CorpusStatsBar({ stats }: CorpusStatsBarProps) {
   return (
     <section
       aria-label="Doğrulanmış veri kapsamı"
-      className="rounded-2xl border border-stone-200/90 dark:border-slate-800 bg-white/95 dark:bg-slate-900 p-4 sm:p-6 shadow-sm space-y-4"
+      className="rounded-2xl border border-[var(--ds-border)] bg-[var(--ds-surface)] p-4 sm:p-6 shadow-sm space-y-4"
     >
       <div className="flex flex-wrap items-baseline justify-between gap-2">
         <div className="space-y-0.5">
-          <p className="font-mono text-[11px] font-bold uppercase tracking-widest text-emerald-700 dark:text-emerald-400">
+          <p className="font-mono text-[11px] font-bold uppercase tracking-widest text-[var(--ds-accent)]">
             Doğrulanmış Korpus Özeti
           </p>
-          <h2 className="text-lg sm:text-xl font-bold text-slate-900 dark:text-slate-50">
+          <h2 className="text-lg sm:text-xl font-bold text-[var(--ds-text)]">
             Güncel Sözlük ve Veri Kapsamı
           </h2>
         </div>
         {reportDate && (
-          <p className="text-xs text-slate-500 dark:text-slate-400">
+          <p className="text-xs text-[var(--ds-text-muted)]">
             Son doğrulama raporu: {reportDate}
           </p>
         )}
@@ -81,13 +81,13 @@ export function CorpusStatsBar({ stats }: CorpusStatsBarProps) {
         {items.map(({ key, label, value, Icon }) => (
           <div
             key={key}
-            className="rounded-xl border border-stone-200/80 dark:border-slate-800 bg-[#faf8f4] dark:bg-slate-950/60 p-3.5 sm:p-4 space-y-1.5"
+            className="rounded-xl border border-[var(--ds-border)] bg-[var(--ds-bg)] p-3.5 sm:p-4 space-y-1.5"
           >
-            <dt className="flex items-center gap-1.5 text-xs font-medium text-slate-600 dark:text-slate-400">
-              <Icon className="h-3.5 w-3.5 text-emerald-700 dark:text-emerald-400 shrink-0" aria-hidden="true" />
+            <dt className="flex items-center gap-1.5 text-xs font-medium text-[var(--ds-text-muted)]">
+              <Icon className="h-3.5 w-3.5 text-[var(--ds-accent)] shrink-0" aria-hidden="true" />
               <span>{label}</span>
             </dt>
-            <dd className="text-xl sm:text-2xl font-extrabold tracking-tight tabular-nums text-slate-900 dark:text-slate-50">
+            <dd className="text-xl sm:text-2xl font-extrabold tracking-tight tabular-nums text-[var(--ds-text)]">
               {value}
             </dd>
           </div>

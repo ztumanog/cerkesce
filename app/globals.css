@@ -63,6 +63,20 @@
     --line-height: 1.5;
     --letter-spacing: 0em;
     --contrast-boost: 0;
+
+    /* AG-DICT-RADIX-DESIGN-SYSTEM-081R: Merkezi açık tema + koyu footer tokenları */
+    --ds-bg: #FAF9F6;
+    --ds-surface: #FFFFFF;
+    --ds-surface-muted: #F3F1EC;
+    --ds-border: #E5E1D8;
+    --ds-text: #292929;
+    --ds-text-muted: #5C5B57;
+    --ds-accent: #0F766E;
+    --ds-accent-hover: #115E59;
+    --ds-footer-bg: #18191F;
+    --ds-footer-border: #2A2C36;
+    --ds-footer-text: #F3F4F6;
+    --ds-footer-muted: #AEB4BF;
   }
 
   /* Yazı Boyutu */
@@ -84,6 +98,8 @@
   html[data-contrast="high"] { --contrast-boost: 1; }
 
   body {
+    background-color: var(--ds-bg);
+    color: var(--ds-text);
     line-height: var(--line-height);
     letter-spacing: var(--letter-spacing);
     font-size: calc(1rem * var(--font-scale));

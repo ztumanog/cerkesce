@@ -105,7 +105,7 @@ export function FeaturedLexemeGrid({
                   }
                 }}
                 aria-label={`${item.form} — ${item.tr} detaylarını aç`}
-                className="group flex flex-col justify-between gap-3 rounded-2xl border border-stone-200/90 dark:border-slate-800 bg-white/95 dark:bg-slate-900 p-4 text-left shadow-sm transition hover:border-emerald-500/60 hover:shadow-md focus:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500 cursor-pointer"
+                className="group flex flex-col justify-between gap-3 rounded-2xl border border-[var(--ds-border)] bg-[var(--ds-surface)] p-4 text-left shadow-sm transition hover:border-[var(--ds-accent)] hover:shadow-md focus:outline-none focus-visible:ring-2 focus-visible:ring-emerald-600 cursor-pointer"
               >
                 <div className="space-y-2.5">
                   <div className="flex items-start justify-between gap-2">
@@ -137,7 +137,7 @@ export function FeaturedLexemeGrid({
                       {DIALECT_LABEL[item.dialect]}
                     </span>
                     {posLabel && (
-                      <span className="inline-flex items-center rounded-md border border-stone-200 dark:border-slate-700 bg-[#faf8f4] dark:bg-slate-800 px-2 py-0.5 text-[11px] font-medium text-slate-700 dark:text-slate-300">
+                      <span className="inline-flex items-center rounded-md border border-[var(--ds-border)] bg-[var(--ds-bg)] px-2 py-0.5 text-[11px] font-medium text-[var(--ds-text)]">
                         {posLabel}
                       </span>
                     )}
@@ -171,8 +171,8 @@ export function FeaturedLexemeGrid({
                   )}
 
                   {item.example?.text && (
-                    <blockquote className="rounded-lg border-l-2 border-emerald-600/40 bg-[#faf8f4] dark:bg-slate-950/60 px-2.5 py-1.5 text-xs text-slate-600 dark:text-slate-400 space-y-0.5">
-                      <p className="line-clamp-2 text-slate-700 dark:text-slate-300">
+                    <blockquote className="rounded-lg border-l-2 border-[var(--ds-accent)]/45 bg-[var(--ds-bg)] px-2.5 py-1.5 text-xs text-[var(--ds-text-muted)] space-y-0.5">
+                      <p className="line-clamp-2 text-[var(--ds-text)]">
                         “{item.example.text}”
                       </p>
                       {item.example.translation && (
