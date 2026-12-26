@@ -148,6 +148,63 @@ interface CachedSearchIndex {
   /** SEARCH-PREFIX-INDEX-001: sorted formNorm entries (code-unit order) for `baslayan` prefix ranges */
   formPrefixKeys: string[];
   formPrefixRecIdx: number[];
+  /** AG-DICT-FINAL-DELIVERY-088: lossless 256-bit (8 x Int32) bigram bloom filter over trJoined+otherJoined */
+  translationBloom: Int32Array;
+}
+
+const BLOOM_WORDS = 8;
+
+function addBigramsToBloom(bloom: Int32Array, base: number, s: string): void {
+  const len = s.length;
+  if (len < 2) return;
+  let c0 = s.charCodeAt(0);
+  for (let j = 1; j < len; j++) {
+    const c1 = s.charCodeAt(j);
+    if (c0 !== 10 && c1 !== 10) {
+      const h = ((c0 * 31 + c1) ^ (c0 >>> 3)) & 255;
+      bloom[base + (h >>> 5)] |= 1 << (h & 31);
+    }
+    c0 = c1;
+  }
+}
+
+export interface BigramBloomFilter {
+  wIdx: number[];
+  wBit: number[];
+}
+
+export function buildBigramQueryFilter(q: string): BigramBloomFilter | null {
+  if (q.length < 2) return null;
+  const words = new Int32Array(BLOOM_WORDS);
+  for (let j = 0; j < q.length - 1; j++) {
+    const c0 = q.charCodeAt(j);
+    const c1 = q.charCodeAt(j + 1);
+    if (c0 === 10 || c1 === 10) continue;
+    const h = ((c0 * 31 + c1) ^ (c0 >>> 3)) & 255;
+    words[h >>> 5] |= 1 << (h & 31);
+  }
+  const wIdx: number[] = [];
+  const wBit: number[] = [];
+  for (let w = 0; w < BLOOM_WORDS; w++) {
+    if (words[w] !== 0) {
+      wIdx.push(w);
+      wBit.push(words[w]);
+    }
+  }
+  return wIdx.length > 0 ? { wIdx, wBit } : null;
+}
+
+export function matchesBigramFilter(
+  bloom: Int32Array,
+  base: number,
+  filter: BigramBloomFilter | null,
+): boolean {
+  if (!filter) return true;
+  const { wIdx, wBit } = filter;
+  for (let j = 0; j < wIdx.length; j++) {
+    if ((bloom[base + wIdx[j]] & wBit[j]) !== wBit[j]) return false;
+  }
+  return true;
 }
 
 const NUMBERED_SENSE_SPLIT_RE = /(?:^|\s)\d+[.)]\s*/g;
@@ -419,6 +476,10 @@ function ensureSearchIndex(): CachedSearchIndex {
     }
   };
 
+  const translationBloom = new Int32Array(list.length * BLOOM_WORDS);
+  const trTokensSet = new Set<string>();
+  const otherTokensSet = new Set<string>();
+
   for (let i = 0; i < list.length; i++) {
     const lex = list[i];
     exactById.set(lex.id, lex);
@@ -438,8 +499,8 @@ function ensureSearchIndex(): CachedSearchIndex {
       }
     }
 
-    const trTokensSet = new Set<string>();
-    const otherTokensSet = new Set<string>();
+    trTokensSet.clear();
+    otherTokensSet.clear();
 
     const trVal = lex.translations?.tr;
     const enVal = lex.translations?.en;
@@ -472,6 +533,11 @@ function ensureSearchIndex(): CachedSearchIndex {
 
     const trTokens = Array.from(trTokensSet);
     const otherTokens = Array.from(otherTokensSet);
+    const trJoined = trTokens.join('\n');
+    const otherJoined = otherTokens.join('\n');
+    const bloomBase = records.length << 3;
+    addBigramsToBloom(translationBloom, bloomBase, trJoined);
+    addBigramsToBloom(translationBloom, bloomBase, otherJoined);
     const dialect = resolveCanonicalDialect(lex);
     const conceptId = typeof lex.conceptId === 'string' ? lex.conceptId.trim() : '';
 
@@ -482,8 +548,8 @@ function ensureSearchIndex(): CachedSearchIndex {
       formKey,
       trTokens,
       otherTokens,
-      trJoined: trTokens.join('\n'),
-      otherJoined: otherTokens.join('\n'),
+      trJoined,
+      otherJoined,
       isLemma: lex.isLemma === true,
       formLen: String(lex.form || '').length,
       dialect,
@@ -518,10 +584,12 @@ function ensureSearchIndex(): CachedSearchIndex {
     }
   };
 
+  const cTrSet = new Set<string>();
+  const cOtherSet = new Set<string>();
   for (const [cid, c] of conceptsMap.entries()) {
     if (c.status && c.status !== 'active') continue;
-    const cTrSet = new Set<string>();
-    const cOtherSet = new Set<string>();
+    cTrSet.clear();
+    cOtherSet.clear();
     collectGlossTokensInto(c.tr, 'tr', cTrSet);
     collectGlossTokensInto(c.en, 'en', cOtherSet);
     collectGlossTokensInto(c.ru, 'en', cOtherSet);
@@ -546,6 +614,7 @@ function ensureSearchIndex(): CachedSearchIndex {
     formPrefixKeys[e] = formEntries[e].k;
     formPrefixRecIdx[e] = formEntries[e].i;
   }
+
   lastAuxBuildMs = Math.round(((typeof performance !== 'undefined' ? performance.now() : Date.now()) - tAux0) * 10) / 10;
 
   cachedIndex = {
@@ -560,6 +629,7 @@ function ensureSearchIndex(): CachedSearchIndex {
     conceptsMap,
     formPrefixKeys,
     formPrefixRecIdx,
+    translationBloom,
   };
   const t1 = typeof performance !== 'undefined' ? performance.now() : Date.now();
   lastBuildMs = Math.round((t1 - t0) * 10) / 10;
@@ -1075,8 +1145,11 @@ export function searchMultilingualCrossDialect(
     const allowContains = mode === 'iceren' || rawLower.length >= 3;
     const allowCircContains = mode === 'iceren' && q.length >= 2;
     const maxBucket = limit * 4;
+    const trBloom = buildBigramQueryFilter(rawLower);
+    const enBloom = rawEnLower !== rawLower ? buildBigramQueryFilter(rawEnLower) : trBloom;
 
-    for (const rec of idx.records) {
+    for (let i = 0; i < idx.records.length; i++) {
+      const rec = idx.records[i];
       const form = rec.formNorm;
       if (form) {
         if (
@@ -1091,6 +1164,13 @@ export function searchMultilingualCrossDialect(
       }
 
       if (translationExactSet.has(rec)) continue;
+      const base = i << 3;
+      if (
+        !matchesBigramFilter(idx.translationBloom, base, trBloom) &&
+        (enBloom === trBloom || !matchesBigramFilter(idx.translationBloom, base, enBloom))
+      ) {
+        continue;
+      }
 
       if (rec.trJoined.includes(rawLower) || rec.otherJoined.includes(rawEnLower)) {
         let isStart = false;
@@ -1146,7 +1226,17 @@ export function searchMultilingualCrossDialect(
   // contents and ordering are identical to the previous eager behavior.
   if (mode === 'baslayan' && lexemeMatches.length < limit) {
     const allowContains = rawLower.length >= 3;
-    for (const rec of idx.records) {
+    const trBloom = buildBigramQueryFilter(rawLower);
+    const enBloom = rawEnLower !== rawLower ? buildBigramQueryFilter(rawEnLower) : trBloom;
+    for (let i = 0; i < idx.records.length; i++) {
+      const base = i << 3;
+      if (
+        !matchesBigramFilter(idx.translationBloom, base, trBloom) &&
+        (enBloom === trBloom || !matchesBigramFilter(idx.translationBloom, base, enBloom))
+      ) {
+        continue;
+      }
+      const rec = idx.records[i];
       if (translationExactSet.has(rec)) continue;
 
       if (rec.trJoined.includes(rawLower) || rec.otherJoined.includes(rawEnLower)) {
