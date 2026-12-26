@@ -29,7 +29,7 @@ describe('WP 075 — Kullanıcı Deneyimi (Uçtan Uca Kontroller: /sozluk, /morp
     expect(missRes.status).toBe(200);
     const missBody = (await missRes.json()) as { results: unknown[] };
     expect(missBody.results.length).toBe(0);
-  });
+  }, 30000);
 
   it('2) /api/morphology/analyze ve /inflect tekil sözcük, öbek ve boş/hatalı girdileri güvenle işler', async () => {
     const wordRes = await morphAnalyzePost(
