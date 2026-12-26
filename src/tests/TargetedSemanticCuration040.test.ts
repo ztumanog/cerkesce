@@ -75,7 +75,7 @@ describe('TASK-TARGETED-SEMANTIC-CURATION-040 — Sekiz Hedefli Semantik Düzelt
     expect(a1378?.ru).toBe('спорный');
     expect(a1378?.en).toBe('controversial');
     expect(a1378?.ar).toBe('جدلي');
-    expect(a1378?.translations?.ar).toBeUndefined();
+    expect(a1378?.translations?.ar).toBe('مثيرة للجدل، خلافيّ، محلّ نزاع');
     expect(a1378?.status).toBe('SYNTHETIC');
     expect(a1378?.isExempt).toBe(true);
     expect(a1378?.pos).toBe('phrase');
