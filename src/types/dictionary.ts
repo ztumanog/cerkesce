@@ -127,6 +127,8 @@ export interface GununKelimesi {
   kelime?: any;
   anlam?: any;
   lehce?: string;
+  lehceKodu?: 'ADY' | 'KBD' | 'COMMON' | null;
+  kaynak?: string;
   tarih?: string;
   date?: string;
   ornekler?: string[];   // ⭐ YENİ
