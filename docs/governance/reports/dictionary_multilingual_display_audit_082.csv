@@ -1,0 +1,29 @@
+﻿lexemeId,form,dialect,top_tr,top_en,top_ru,top_ar,translations_en,category,canonical_modified,before_ui,after_ui
+L-PSYNE,псынэ,COMMON,"pınar, kaynak","well, spring, source","колодец, родник, источник",عين الماء، الينبوع/ البئر,"well, spring, source",P0_DISPLAY_LEAK_FIXED,NO,"TR=pınar, kaynak; EN=pınar, kaynak; RU=pınar, kaynak; AR=pınar, kaynak (14 anlam / 6 dil / 14 sözlük)","TR=pınar, kaynak; EN=well, spring, source; RU=колодец, родник, источник; AR=عين الماء، الينبوع/ البئر (1 benzersiz anlam / 4 çeviri dili / 14 kaynak sözlük / 16 kaynak kaydı / Ortak (COMMON))"
+L-LENTKHUIY,лъэнтхуий,KBD,kamçı,whip,,,whip,MISSING_RU_VERIFIED_STATE,NO,TR=kamçı; EN=whip; RU=gizli/kaynak sızıntı riski; AR=سوط,RU=Karşılık henüz doğrulanmadı (isVerified=false); TR fallback yok
+L-ADY-TSUAK1E,цуакъэ,ADY,ayakkabı,"shoes, footwear",обувь,,"shoes, footwear",MISSING_AR_VERIFIED_STATE,NO,"TR=ayakkabı; EN=shoes, footwear; RU=обувь; AR=gizli/kaynak sızıntı riski",AR=Karşılık henüz doğrulanmadı (isVerified=false); TR fallback yok
+L-ADY-KHOZHYN,хъожьын,ADY,"değiştirmek, takas etmek",to exchange,обменять что-л. на что-л.,,to exchange,MISSING_AR_VERIFIED_STATE,NO,"TR=değiştirmek, takas etmek; EN=to exchange; RU=обменять что-л. на что-л.; AR=gizli/eksik",AR=Karşılık henüz doğrulanmadı (isVerified=false); TR fallback yok
+L-ADY-LYPTSE,лыпцэ,ADY,"kas, adale",muscle,"мышца, мускул",,muscle,MISSING_AR_VERIFIED_STATE,NO,"TR=kas, adale; EN=muscle; RU=мышца, мускул; AR=gizli/eksik",AR=Karşılık henüz doğrulanmadı (isVerified=false); TR fallback yok
+L-ADY-1ONT1EN,ӀонтӀэн,ADY,"bükmek, çevirmek, burmak","to twist, to turn","согнуть, скривить что-л.",,"to twist, to turn",MISSING_AR_VERIFIED_STATE,NO,"TR=bükmek, çevirmek, burmak; EN=to twist, to turn; RU=согнуть, скривить что-л.; AR=gizli/eksik",AR=Karşılık henüz doğrulanmadı (isVerified=false); TR fallback yok
+L-DIPLOM,диплом,COMMON,diploma,diploma,диплом,دبلوم، شهادة علمية,diploma,VALID_LOANWORD_OR_PROPER,NO,top-level tr==en (diploma),Kept as attested cognate/proper noun (diploma)
+L-GISHEV-162,джыб,ADY,cep,cep,,,pocket,CANONICAL_EN_TR_LEAK_REVIEW,NO,top-level tr==en (cep),API/UI uses translations.en=pocket
+L-GISHEV-183,жьалым,ADY,despot,despot,,,"despotic, cruel, merciless",VALID_LOANWORD_OR_PROPER,NO,top-level tr==en (despot),Kept as attested cognate/proper noun (despot)
+L-GISHEV-246,кӀэджып,ADY,cep,cep,,,pocket,CANONICAL_EN_TR_LEAK_REVIEW,NO,top-level tr==en (cep),API/UI uses translations.en=pocket
+L-ADY-M75-181,гухьарэ,ADY,motif,motif,узор,زخرفة، نقش، نمط فنّيّ,motif,VALID_LOANWORD_OR_PROPER,NO,top-level tr==en (motif),Kept as attested cognate/proper noun (motif)
+L-ADY-M75-195,реформ,ADY,reform,reform,реформа,إصلاح,reform,VALID_LOANWORD_OR_PROPER,NO,top-level tr==en (reform),Kept as attested cognate/proper noun (reform)
+L-ADY-B76-018,кӀэрахъу,ADY,revolver,revolver,револьвер,,revolver,VALID_LOANWORD_OR_PROPER,NO,top-level tr==en (revolver),Kept as attested cognate/proper noun (revolver)
+L-ADY-M80-0527,абадз,ADY,Abaza,abaza,абазинец,أباظة، أباظي (شعب شركسي),abaza,VALID_LOANWORD_OR_PROPER,NO,top-level tr==en (Abaza),Kept as attested cognate/proper noun (abaza)
+L-ADY-M80-0645,норм,ADY,norm,norm,норма,معيار، قاعدة، معدّل مقرر,norm,VALID_LOANWORD_OR_PROPER,NO,top-level tr==en (norm),Kept as attested cognate/proper noun (norm)
+L-ADY-M80-1691,тундр,ADY,tundra,tundra,тундра,,tundra,VALID_LOANWORD_OR_PROPER,NO,top-level tr==en (tundra),Kept as attested cognate/proper noun (tundra)
+L-ADY-M80-1819,педаль,ADY,pedal,pedal,педаль,دواسة,pedal,VALID_LOANWORD_OR_PROPER,NO,top-level tr==en (pedal),Kept as attested cognate/proper noun (pedal)
+L-ADY-M80-2129,ермэлыхьабл,ADY,Armavir,armavir,армавир,,armavir,VALID_LOANWORD_OR_PROPER,NO,top-level tr==en (Armavir),Kept as attested cognate/proper noun (armavir)
+L-ADY-M80-2281,трамм,ADY,gram,gram,грамм,غرام (وزن),gram,VALID_LOANWORD_OR_PROPER,NO,top-level tr==en (gram),Kept as attested cognate/proper noun (gram)
+L-ADY-T87-025,пропаганд,ADY,propaganda,propaganda,пропаганда,,propaganda,VALID_LOANWORD_OR_PROPER,NO,top-level tr==en (propaganda),Kept as attested cognate/proper noun (propaganda)
+ADY-110-0075,хьаплъышӀункӀ,ADY,bordo,bordo,багровый,,,CANONICAL_EN_TR_LEAK_REVIEW,NO,top-level tr==en (bordo),API/UI honors explicit empty translations.en -> Karşılık henüz doğrulanmadı
+ADY-110-0189,зыкӀэлъымыплъыжь,ADY,derbeder,derbeder,,,,CANONICAL_EN_TR_LEAK_REVIEW,NO,top-level tr==en (derbeder),API/UI honors explicit empty translations.en -> Karşılık henüz doğrulanmadı
+ADY-110-0276,шӀэнзэхэӀуат,ADY,forum,forum,форум,مُنتدى,,VALID_LOANWORD_OR_PROPER,NO,top-level tr==en (forum),Kept as attested cognate/proper noun (forum)
+ADY-110-0400,пшъэхъужъый,ADY,kolye,kolye,цепочка,,chainlet,CANONICAL_EN_TR_LEAK_REVIEW,NO,top-level tr==en (kolye),API/UI uses translations.en=chainlet
+ADY-110-0403,пкӀэмпӀэдэлъ,ADY,kravat,kravat,пщэпх; пшъэпх,ربطة عنق,,CANONICAL_EN_TR_LEAK_REVIEW,NO,top-level tr==en (kravat),API/UI honors explicit empty translations.en -> Karşılık henüz doğrulanmadı
+ADY-110-0476,чӀэгърыкӀу,ADY,metro,metro,,مترو / مترو الأنفاق,,VALID_LOANWORD_OR_PROPER,NO,top-level tr==en (metro),Kept as attested cognate/proper noun (metro)
+ADY-110-0733,къухьэшӀэщ,ADY,tersane,tersane,,,,CANONICAL_EN_TR_LEAK_REVIEW,NO,top-level tr==en (tersane),API/UI honors explicit empty translations.en -> Karşılık henüz doğrulanmadı
+L-ADY-ABADZE,абадзэ,ADY,Abaza,abaza,абазинец,أباظة، أباظي (شعب شركسي),abaza,VALID_LOANWORD_OR_PROPER,NO,top-level tr==en (Abaza),Kept as attested cognate/proper noun (abaza)

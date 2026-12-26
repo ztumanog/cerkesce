@@ -1,0 +1,13 @@
+﻿file,line,original_text,classification,resolution_or_new_text
+app/arama/AramaClient.tsx,45,"const POPULAR_TERMS = [""гу"", ""псы"", ""унэ"", ""шы"", ""псалъэ""];",FIXED_UNPROVEN_CLAIM,"const SAMPLE_TERMS = [""гу"", ""псы"", ""унэ"", ""шы"", ""псалъэ""];"
+app/arama/AramaClient.tsx,241,aria-label={`Popüler arama: ${term}`},FIXED_UNPROVEN_CLAIM,aria-label={`Örnek arama: ${term}`}
+app/arama/AramaClient.tsx,358,Bir kelime ara veya popüler aramalardan başla.,FIXED_UNPROVEN_CLAIM,Bir kelime ara veya hızlı başlangıç örneklerinden birini seç.
+app/arama/AramaClient.tsx,386,Başka bir kelime dene veya popüler aramalardan birini seç.,FIXED_UNPROVEN_CLAIM,Başka bir kelime dene veya hızlı başlangıç örneklerinden birini seç.
+src/components/features/AkilliKlavye.tsx,206,"aria-label=""Sık kullanılan Çerkesce özel karakterler""",FIXED_UNPROVEN_CLAIM,"aria-label=""Çerkesce özel karakterler"""
+src/components/dictionary/KelimeDetayDrawer.tsx,239,<Badge ...>Öncelikli kaynak</Badge>,FIXED_UNPROVEN_CLAIM,<Badge ...>Kaynak özeti</Badge>
+app/admin/curation/family/page.tsx,747,{current.rootCounts.length} farklı kök • en sık: ...,KEEP_COMPUTED_ADMIN,Computed live count over current family members (admin-only)
+src/data/alphabetGuide.ts,2031,"Batı'da çok sık kullanılır (ör. гъогу, жъуагъо).",KEEP_LINGUISTIC_GUIDE,"Linguistic orthography description in alphabet guide, not word popularity"
+app/sozluk/family/client.tsx,208,{members.length} türev madde görüntüleniyor,KEEP_UI_COUNT,UI status message for rendered member count
+src/components/homepage/FeaturedLexemeGrid.tsx,67,Öne Çıkan Sözcükler (Kanonik sözlükten seçilmiş doğrulanmış kayıtlar),KEEP_UI_COUNT,"Curated verified showcase, makes no popularity/frequency claim"
+src/infrastructure/api/controllers/AnalyticsController.ts,"48,64",Comment: En cok kullanilan kokler/iliskiler,INTERNAL_NON_UI,"Code comment only, not rendered in user UI"
+src/infra/operations/TrendAnalyzer.ts,1-65,Operational telemetry TrendAnalyzer,INTERNAL_NON_UI,"Operational monitoring service, not dictionary popularity"
