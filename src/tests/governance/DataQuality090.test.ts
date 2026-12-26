@@ -84,4 +84,41 @@ describe('AG-DICT-DATA-QUALITY-090 — Veri Kalitesi Regresyon Testleri', () => 
     expect(trAudit.ruEmpty).toBe(615);
     expect(trAudit.ruLatinWords).toBe(0);
   });
+
+  it('Batch 4) 38 kaynak doğrulamalı ADY-AR çeviri saf Arapça olarak doldurulmuştur ve mükerrer gruplar korunur', () => {
+    const expectedIds = [
+      'L-ADY-COV-278', 'L-ADY-COV-279', 'L-ADY-COV-288', 'L-ADY-COV-290', 'L-ADY-COV-297',
+      'L-ADY-COV-304', 'L-ADY-COV-309', 'L-ADY-COV-327', 'L-ADY-COV-360', 'L-ADY-M75-005',
+      'L-ADY-M75-028', 'L-ADY-M75-070', 'L-ADY-M75-085', 'L-ADY-M75-161', 'L-ADY-M75-176',
+      'L-ADY-M75-214', 'L-ADY-M75-262', 'L-ADY-M75-270', 'L-ADY-M75-286', 'L-ADY-M75-327',
+      'L-ADY-B76-027', 'L-ADY-B76-051', 'L-ADY-B76-072', 'L-ADY-M77-002', 'L-ADY-M77-026',
+      'L-ADY-M77-027', 'L-ADY-M77-091', 'L-ADY-M77-128', 'L-ADY-M79-021', 'L-ADY-M79-022',
+      'L-ADY-M79-033', 'L-ADY-M79-148', 'L-ADY-M80-0040', 'L-ADY-M80-0047', 'L-ADY-M80-0053',
+      'L-ADY-M80-0067', 'L-ADY-M80-0073', 'L-ADY-M80-0112',
+    ];
+    expect(expectedIds).toHaveLength(38);
+
+    for (const id of expectedIds) {
+      const lx = byId.get(id);
+      expect(lx, id).toBeDefined();
+      const ar = String(lx!.translations?.ar || '').trim();
+      expect(ar.length, `${id}.translations.ar`).toBeGreaterThan(0);
+      expect(/[\u0600-\u06FF]/.test(ar), `${id} Arabic script`).toBe(true);
+      expect(/[A-Za-z\u0400-\u04FF]/.test(ar), `${id} no Latin/Cyrillic leakage`).toBe(false);
+    }
+    expect(byId.get('L-ADY-M75-005')?.translations?.ar).toBe('مائة');
+
+    const trAudit = readJson<Record<string, any>>(path.join(REPORTS_DIR, 'translations-audit.json'));
+    expect(trAudit.arEmpty).toBe(1842);
+    expect(trAudit.trEqualsEn).toBe(0);
+    expect(trAudit.trCyrillic).toBe(0);
+    expect(trAudit.trArabic).toBe(0);
+
+    // 65 eşyazımlı/mükerrer grup ve 48.729 lexeme sayısı korunur (otomatik birleştirme/silme yok)
+    expect(lexemes).toHaveLength(48729);
+    expect(byId.has('L-BITKI-00223')).toBe(true);
+    expect(byId.has('L-BITKI-00234')).toBe(true);
+    const posAudit = readJson<Record<string, any>>(path.join(REPORTS_DIR, 'pos-audit.json'));
+    expect(posAudit.formDuplicateGroups).toBe(65);
+  });
 });

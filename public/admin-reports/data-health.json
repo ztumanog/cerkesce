@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-26T23:04:57.056Z",
+  "generatedAt": "2026-12-26T23:08:31.011Z",
   "schemaVersion": "data-health-v2",
-  "gitCommit": "db69d8c2",
+  "gitCommit": "7717719d",
   "lexemes": 48729,
   "roots": 4671,
   "wordFamilies": 7949,
@@ -68,11 +68,11 @@
           "fillPct": 98.74
         },
         "ar": {
-          "filled": 46849,
-          "absent": 1879,
+          "filled": 46887,
+          "absent": 1841,
           "empty": 1,
-          "totalMissing": 1880,
-          "fillPct": 96.14
+          "totalMissing": 1842,
+          "fillPct": 96.22
         },
         "examples": {
           "filled": 38065,
@@ -138,11 +138,11 @@
           "fillPct": 94.61
         },
         "ar": {
-          "filled": 7415,
-          "absent": 1876,
+          "filled": 7453,
+          "absent": 1838,
           "empty": 1,
-          "totalMissing": 1877,
-          "fillPct": 79.8
+          "totalMissing": 1839,
+          "fillPct": 80.21
         },
         "examples": {
           "filled": 6528,
@@ -369,7 +369,7 @@
       "multilingualFill": {
         "enPct": 99.79,
         "ruPct": 98.74,
-        "arPct": 96.14,
+        "arPct": 96.22,
         "examplesPct": 78.12,
         "disclaimer": "Alan doluluğu veri doğruluğu değildir."
       }
@@ -384,7 +384,7 @@
       "emptyTranslations": {
         "en": 102,
         "ru": 615,
-        "ar": 1880
+        "ar": 1842
       },
       "placeholderDerivationRootsWithEmptyRootId": 0
     },
