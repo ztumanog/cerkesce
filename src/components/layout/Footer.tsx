@@ -64,35 +64,46 @@ const DownloadIcon = () => (
 
 export const Footer: React.FC<FooterProps> = ({ onKaynaklarAc }) => {
   return (
-    <footer className="bg-slate-900 text-slate-100 border-t border-slate-700">
-      <div className="max-w-7xl mx-auto px-4 py-12 sm:px-6 lg:px-8">
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
+    <footer className="bg-[#f4f1ea] text-slate-800 border-t border-stone-200 dark:bg-slate-950 dark:text-slate-100 dark:border-slate-800">
+      <div className="max-w-6xl mx-auto px-4 py-10 sm:px-6 lg:px-8 space-y-6">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
           {/* Sutun 1: Marka */}
-          <div>
-            <div className="flex items-center gap-2 mb-4">
-              <span className="text-blue-400">
+          <div className="space-y-2.5">
+            <div className="flex items-center gap-2">
+              <span className="text-emerald-700 dark:text-emerald-400" aria-hidden="true">
                 <BookOpenIcon />
               </span>
-              <h3 className="text-lg font-bold text-white">Çerkesce Sözlük</h3>
+              <h3 className="text-base font-bold text-slate-900 dark:text-white">
+                Çerkesçe Sözlük ve Dil Korpusu
+              </h3>
             </div>
-            <p className="text-sm text-slate-400 mb-4">
-              Açık kaynak, çok dilli bilgi motoru.
+            <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
+              Açık kaynak, çok dilli Çerkesçe sözlük ve dilbilimsel araştırma platformu.
             </p>
-            <a
-              href="https://acikkitap.com.tr"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-block text-sm text-slate-400 hover:text-blue-400 transition-colors"
-            >
-              Açık Mektep
-            </a>
-            <p className="text-sm text-slate-400 mt-1">Yusuf Tuman</p>
-            <p className="text-sm text-slate-400">2026</p>
+            <div className="pt-1 flex flex-wrap items-center gap-x-3 gap-y-1 text-xs text-slate-600 dark:text-slate-400">
+              <a
+                href="https://acikkitap.com.tr"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="font-medium text-emerald-800 dark:text-emerald-400 hover:underline transition-colors"
+              >
+                Açık Mektep
+              </a>
+              <span aria-hidden="true" className="text-stone-400 dark:text-slate-600">•</span>
+              <a
+                href="https://creativecommons.org/licenses/by-sa/4.0/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="hover:text-emerald-800 dark:hover:text-emerald-400 hover:underline transition-colors"
+              >
+                CC BY-SA 4.0
+              </a>
+            </div>
           </div>
 
           {/* Sutun 2: Hakkinda */}
           <div>
-            <h4 className="text-sm font-semibold text-white mb-4 uppercase tracking-wide">
+            <h4 className="text-xs font-bold text-slate-900 dark:text-white mb-3 uppercase tracking-wider">
               Hakkında
             </h4>
             <ul className="space-y-2">
@@ -100,7 +111,7 @@ export const Footer: React.FC<FooterProps> = ({ onKaynaklarAc }) => {
                 <button
                   type="button"
                   onClick={onKaynaklarAc}
-                  className="text-sm text-slate-400 hover:text-blue-400 transition-colors"
+                  className="text-sm text-slate-600 dark:text-slate-400 hover:text-emerald-800 dark:hover:text-emerald-400 transition-colors focus:outline-none focus-visible:underline"
                 >
                   Kaynaklar
                 </button>
@@ -108,47 +119,46 @@ export const Footer: React.FC<FooterProps> = ({ onKaynaklarAc }) => {
               <li>
                 <a
                   href="/privacy-policy.html"
-                  className="text-sm text-slate-400 hover:text-blue-400 transition-colors inline-flex items-center gap-1"
+                  className="text-sm text-slate-600 dark:text-slate-400 hover:text-emerald-800 dark:hover:text-emerald-400 transition-colors inline-flex items-center gap-1.5"
                 >
                   <ShieldIcon />
-                  Gizlilik Politikası
+                  <span>Gizlilik Politikası</span>
                 </a>
               </li>
               <li>
                 <a
                   href="/cerkesce-sozluk-v1.0.apk"
                   download
-                  className="text-sm text-slate-400 hover:text-blue-400 transition-colors inline-flex items-center gap-1"
+                  className="text-sm text-slate-600 dark:text-slate-400 hover:text-emerald-800 dark:hover:text-emerald-400 transition-colors inline-flex items-center gap-1.5"
                 >
                   <DownloadIcon />
-                  APK İndir (Android)
+                  <span>APK İndir (Android)</span>
                 </a>
               </li>
-              
             </ul>
           </div>
 
           {/* Sutun 3: Iletisim */}
           <div>
-            <h4 className="text-sm font-semibold text-white mb-4 uppercase tracking-wide">
+            <h4 className="text-xs font-bold text-slate-900 dark:text-white mb-3 uppercase tracking-wider">
               İletişim
             </h4>
             <ul className="space-y-3">
               <li>
                 <a
                   href="mailto:acikmektep@gmail.com"
-                  className="text-sm text-slate-400 hover:text-blue-400 transition-colors"
+                  className="text-sm text-slate-600 dark:text-slate-400 hover:text-emerald-800 dark:hover:text-emerald-400 transition-colors"
                 >
                   acikmektep@gmail.com
                 </a>
               </li>
-              <li className="flex gap-3 pt-2">
+              <li className="flex gap-3 pt-1">
                 <a
                   href="https://www.facebook.com/acikmektep"
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label="Facebook"
-                  className="text-slate-400 hover:text-blue-400 transition-colors"
+                  className="text-slate-600 dark:text-slate-400 hover:text-emerald-800 dark:hover:text-emerald-400 transition-colors"
                 >
                   <FacebookIcon />
                 </a>
@@ -157,7 +167,7 @@ export const Footer: React.FC<FooterProps> = ({ onKaynaklarAc }) => {
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label="Instagram"
-                  className="text-slate-400 hover:text-blue-400 transition-colors"
+                  className="text-slate-600 dark:text-slate-400 hover:text-emerald-800 dark:hover:text-emerald-400 transition-colors"
                 >
                   <InstagramIcon />
                 </a>
@@ -166,7 +176,7 @@ export const Footer: React.FC<FooterProps> = ({ onKaynaklarAc }) => {
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label="GitHub"
-                  className="text-slate-400 hover:text-blue-400 transition-colors"
+                  className="text-slate-600 dark:text-slate-400 hover:text-emerald-800 dark:hover:text-emerald-400 transition-colors"
                 >
                   <GithubIcon />
                 </a>
@@ -176,31 +186,25 @@ export const Footer: React.FC<FooterProps> = ({ onKaynaklarAc }) => {
         </div>
 
         {/* Ayirici Cizgi */}
-        <div className="border-t border-slate-700 my-4" />
-
-        {/* Alt Kisim */}
-        <div className="flex flex-col md:flex-row justify-between items-center gap-2 text-xs">
-          <div className="text-slate-400">
+        <div className="border-t border-stone-200 dark:border-slate-800 pt-4">
+          <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-2 text-xs text-slate-600 dark:text-slate-400">
+            <p className="font-semibold text-slate-800 dark:text-slate-200">
+              © 2026 Çerkesçe Sözlük ve Dil Korpusu
+            </p>
             <p>
-              © 2026 Çerkesce Sözlük.{' '}
-              <a
-                href="https://creativecommons.org/licenses/by-sa/4.0/"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-blue-400 hover:text-blue-300 transition-colors"
-              >
-                CC BY-SA 4.0
-              </a>
+              Proje Sahibi ve Tasarım: <span className="font-medium text-slate-800 dark:text-slate-200">Zeki Tuman</span>
+            </p>
+            <p>
+              Geliştirme ve Katkı: <span className="font-medium text-slate-800 dark:text-slate-200">Yusuf Tuman</span>
             </p>
           </div>
-
-          <div className="flex items-center gap-2 text-slate-400">
-            <span className="flex items-center gap-1">
+          <div className="mt-2.5 flex flex-wrap items-center justify-center md:justify-end gap-2 text-[11px] text-slate-500 dark:text-slate-500">
+            <span className="inline-flex items-center gap-1">
               Made with
               <HeartIcon />
               by Açık Mektep
             </span>
-            <span>•</span>
+            <span aria-hidden="true">•</span>
             <span>v1.0.0</span>
           </div>
         </div>
