@@ -78,11 +78,11 @@ export function FeaturedLexemeGrid({
       </div>
 
       {items.length === 0 ? (
-        <div className="rounded-2xl border border-stone-200/90 dark:border-slate-800 bg-white/90 dark:bg-slate-900 p-6 text-center text-sm text-slate-600 dark:text-slate-400">
+        <div className="rounded-[var(--ds-radius-card)] border border-[var(--ds-border)] bg-[var(--ds-surface)] p-4 sm:p-[var(--ds-pad-card)] text-center text-sm text-[var(--ds-text-muted)]">
           Bu sözcük türünde öne çıkan örnek bulunamadı. Diğer türleri seçebilir veya yukarıdan doğrudan arama yapabilirsiniz.
         </div>
       ) : (
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3.5">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-[var(--ds-gap)]">
           {items.map((item) => {
             const posLabel = formatPosLabel(item.partOfSpeech);
             const dialectCls =
@@ -105,7 +105,7 @@ export function FeaturedLexemeGrid({
                   }
                 }}
                 aria-label={`${item.form} — ${item.tr} detaylarını aç`}
-                className="group flex flex-col justify-between gap-3 rounded-2xl border border-[var(--ds-border)] bg-[var(--ds-surface)] p-4 text-left shadow-sm transition hover:border-[var(--ds-accent)] hover:shadow-md focus:outline-none focus-visible:ring-2 focus-visible:ring-emerald-600 cursor-pointer"
+                className="group flex flex-col justify-between gap-3 min-w-0 overflow-hidden rounded-[var(--ds-radius-card)] border border-[var(--ds-border)] bg-[var(--ds-surface)] p-4 sm:p-[var(--ds-pad-card)] text-left shadow-sm transition hover:border-[var(--ds-accent)] hover:shadow-md focus:outline-none focus-visible:ring-2 focus-visible:ring-emerald-600 cursor-pointer"
               >
                 <div className="space-y-2.5">
                   <div className="flex items-start justify-between gap-2">
@@ -132,39 +132,42 @@ export function FeaturedLexemeGrid({
 
                   <div className="flex flex-wrap items-center gap-1.5">
                     <span
-                      className={`inline-flex items-center rounded-md border px-2 py-0.5 text-[11px] font-semibold ${dialectCls}`}
+                      className={`inline-flex h-[var(--ds-h-badge)] items-center rounded-md border px-2 text-[11px] font-semibold shrink-0 ${dialectCls}`}
                     >
                       {DIALECT_LABEL[item.dialect]}
                     </span>
                     {posLabel && (
-                      <span className="inline-flex items-center rounded-md border border-[var(--ds-border)] bg-[var(--ds-bg)] px-2 py-0.5 text-[11px] font-medium text-[var(--ds-text)]">
+                      <span className="inline-flex h-[var(--ds-h-badge)] items-center rounded-md border border-[var(--ds-border)] bg-[var(--ds-bg)] px-2 text-[11px] font-medium text-[var(--ds-text)] shrink-0">
                         {posLabel}
                       </span>
                     )}
                   </div>
 
-                  <p className="text-sm font-medium leading-relaxed text-slate-800 dark:text-slate-200 line-clamp-2">
+                  <p className="text-sm font-medium leading-relaxed text-[var(--ds-text)] line-clamp-2 break-words">
                     {item.tr}
                   </p>
 
                   {(item.en || item.ru || item.ar) && (
-                    <div className="flex flex-wrap gap-1.5 pt-0.5 text-[11px] text-slate-600 dark:text-slate-400">
+                    <div className="flex flex-wrap gap-1.5 pt-0.5 text-[11px] text-[var(--ds-text-muted)] min-w-0">
                       {item.en && (
-                        <span className="rounded bg-stone-100 dark:bg-slate-800/80 px-1.5 py-0.5 max-w-full truncate">
-                          <strong className="text-slate-700 dark:text-slate-300">EN:</strong> {item.en}
+                        <span className="inline-flex h-[var(--ds-h-badge)] items-center rounded bg-[var(--ds-surface-muted)] px-1.5 max-w-full min-w-0 truncate">
+                          <strong className="text-[var(--ds-text)] mr-1">EN:</strong>
+                          <span className="truncate">{item.en}</span>
                         </span>
                       )}
                       {item.ru && (
-                        <span className="rounded bg-stone-100 dark:bg-slate-800/80 px-1.5 py-0.5 max-w-full truncate">
-                          <strong className="text-slate-700 dark:text-slate-300">RU:</strong> {item.ru}
+                        <span className="inline-flex h-[var(--ds-h-badge)] items-center rounded bg-[var(--ds-surface-muted)] px-1.5 max-w-full min-w-0 truncate">
+                          <strong className="text-[var(--ds-text)] mr-1">RU:</strong>
+                          <span className="truncate">{item.ru}</span>
                         </span>
                       )}
                       {item.ar && (
                         <span
                           dir="auto"
-                          className="rounded bg-stone-100 dark:bg-slate-800/80 px-1.5 py-0.5 max-w-full truncate"
+                          className="inline-flex h-[var(--ds-h-badge)] items-center rounded bg-[var(--ds-surface-muted)] px-1.5 max-w-full min-w-0 truncate"
                         >
-                          <strong className="text-slate-700 dark:text-slate-300">AR:</strong> {item.ar}
+                          <strong className="text-[var(--ds-text)] mr-1">AR:</strong>
+                          <span className="truncate">{item.ar}</span>
                         </span>
                       )}
                     </div>
@@ -184,8 +187,8 @@ export function FeaturedLexemeGrid({
                   )}
                 </div>
 
-                <div className="flex items-center justify-between gap-2 border-t border-stone-100 dark:border-slate-800 pt-2.5 text-xs">
-                  <span className="font-medium text-emerald-700 dark:text-emerald-400 group-hover:underline">
+                <div className="flex items-center justify-between gap-2 border-t border-[var(--ds-border)]/70 pt-2.5 text-xs">
+                  <span className="font-medium text-[var(--ds-accent)] group-hover:underline">
                     Detayı incele
                   </span>
                   {onSearchWord && (
@@ -195,7 +198,7 @@ export function FeaturedLexemeGrid({
                         e.stopPropagation();
                         onSearchWord(item.form);
                       }}
-                      className="inline-flex items-center gap-0.5 rounded-md px-1.5 py-0.5 font-medium text-slate-600 dark:text-slate-400 hover:bg-stone-100 dark:hover:bg-slate-800 hover:text-emerald-700 dark:hover:text-emerald-300 transition focus:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500"
+                      className="inline-flex h-[var(--ds-h-filter)] items-center gap-0.5 rounded-lg px-2 font-medium text-[var(--ds-text-muted)] hover:bg-[var(--ds-surface-muted)] hover:text-[var(--ds-accent)] transition focus:outline-none focus-visible:ring-2 focus-visible:ring-emerald-600"
                     >
                       <span>Sözlükte ara</span>
                       <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
