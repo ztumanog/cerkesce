@@ -3,7 +3,7 @@
 
 **Plan durumu:** TASLAK  
 **Sorumlu:** Dağıtımı gerçekleştiren yetkili  
-**Proje sahibi:** Zeki Tuman  
+**Proje sahibi:** Zeki Tuman, Yusuf Tuman  
 **Sürüm adayı:** `6aa3ea3ba73cb0e0e79d5ccf1d89d949081787bb`
 
 ### 1. Amaç

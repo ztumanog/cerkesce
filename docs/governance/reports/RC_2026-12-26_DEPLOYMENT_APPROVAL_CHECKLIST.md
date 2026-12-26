@@ -1,7 +1,7 @@
 # ÇERKESÇE SÖZLÜK
 ## Üretim Dağıtımı Onay Kontrol Listesi
 
-**Proje sahibi:** Zeki Tuman  
+**Proje sahibi:** Zeki Tuman, Yusuf Tuman  
 **Proje:** Çerkesçe Sözlük / Çerkesçe Dil Korpusu  
 **Depo:** `ztumanog/cerkesce`  
 **Dal:** `main`  
@@ -73,5 +73,5 @@
 
 Bu karar, uygulamanın başarısız olduğu anlamına gelmez. Üretim dağıtımı için gerekli operasyonel onayların henüz tamamlanmadığını gösterir.
 
-**Onaylayan:** Zeki Tuman  
+**Onaylayan:** Zeki Tuman, Yusuf Tuman  
 **Onay durumu:** Bekleniyor

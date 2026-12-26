@@ -141,4 +141,4 @@ Yerel ön-uçuş kontrolleri tamamlanmıştır; üretim dağıtımı için aşa�
 3. Geri dönüş planının gerçek üretim altyapısında test edilip kesinleştirilmesi.
 4. Üretim ortam değişkenleri (`AUTH_SECRET`, `ADMIN_EMAIL`, `ADMIN_PASSWORD_HASH`), HTTPS, erişim yetkileri ve log/izleme doğrulaması.
 5. `npm audit` bulgularının (`--omit=dev`: `exceljs`→`unzipper`/`uuid`, yalnızca export yolunda) dağıtım öncesi risk kabulü veya ayrı bakım planı kararı.
-6. Dağıtım sonrası canlı smoke testi ve proje sahibi (**Zeki Tuman**) açık **`GO`** onayı.
+6. Dağıtım sonrası canlı smoke testi ve proje sahipleri (**Zeki Tuman, Yusuf Tuman**) açık **`GO`** onayı.

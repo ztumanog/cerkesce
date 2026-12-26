@@ -82,10 +82,12 @@ export const Footer: React.FC<FooterProps> = ({ onKaynaklarAc }) => {
               href="https://acikkitap.com.tr"
               target="_blank"
               rel="noopener noreferrer"
-              className="text-sm text-slate-400 hover:text-blue-400 transition-colors"
+              className="inline-block text-sm text-slate-400 hover:text-blue-400 transition-colors"
             >
               Açık Mektep
             </a>
+            <p className="text-sm text-slate-400 mt-1">Yusuf Tuman</p>
+            <p className="text-sm text-slate-400">2026</p>
           </div>
 
           {/* Sutun 2: Hakkinda */}
