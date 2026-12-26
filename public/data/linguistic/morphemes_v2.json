@@ -14955,5 +14955,127 @@
       "origin": "AG-DICT-M3-UNBLOCK-028",
       "type": "grammatical"
     }
+  },
+  {
+    "idStatus": "CONFIRMED",
+    "id": "M-SHWO-2PL-ADY",
+    "form": "шъо-",
+    "gloss": "2. çoğul şahıs fiil öneki (Adığece)",
+    "role": "inflectional",
+    "autonomy": "bound",
+    "attachment": "prefix",
+    "dialectScope": "adyghe",
+    "dialectEquivalents": {
+      "adyghe": "шъо-",
+      "kabardian": "фэ-"
+    },
+    "allomorphs": [
+      {
+        "surfaceForm": "шъу-",
+        "dialect": "adyghe",
+        "condition": "ünsüz öncesi / geçmiş zaman varyantı",
+        "conditionType": "phonological",
+        "certainty": "attested"
+      }
+    ],
+    "sources": [
+      {
+        "sourceId": "AIG_2006",
+        "locator": "0.Ady-Ady_AIG.json#шъо-, #шъу; 33.Ady-Rus-1960.json#шъо-",
+        "evidenceType": "bibliographic",
+        "verification": "claimed",
+        "reviewNote": "AIG_FAM (tek aile olarak sayıldı): глагольная приставка, означает 2 л. множ. числа (ШъошӀэ, Шъолъэгъу, ШъукӀуагъ)."
+      },
+      {
+        "sourceId": "THREEVOL_ADY",
+        "locator": "30.Ady-Rus_ThreeVolumes.json#шъо (ШЪО1)",
+        "evidenceType": "bibliographic",
+        "verification": "claimed",
+        "reviewNote": "THREEVOL_FAM (bağımsız 2. aile): Глагольная приставка 2-го лица множ. числа в значении вы (Шъо-кӀо, шъо-шӀэ, шъо-хьы)."
+      }
+    ],
+    "notes": "AG-DICT-ADY-MORPH-EVIDENCE-031 Batch 1 ile eklendi (2 bağımsız ADY sözlük ailesi doğrulamalı).",
+    "legacy": {
+      "origin": "AG-DICT-ADY-MORPH-EVIDENCE-031",
+      "type": "prefix"
+    }
+  },
+  {
+    "idStatus": "CONFIRMED",
+    "id": "M-MA-3SG-ADY",
+    "form": "ма-",
+    "gloss": "3. tekil şahıs dinamik şimdiki zaman fiil öneki (Adığece)",
+    "role": "inflectional",
+    "autonomy": "bound",
+    "attachment": "prefix",
+    "dialectScope": "adyghe",
+    "dialectEquivalents": {
+      "adyghe": "ма-"
+    },
+    "sources": [
+      {
+        "sourceId": "AIG_2006",
+        "locator": "0.Ady-Ady_AIG.json#ма-",
+        "evidenceType": "bibliographic",
+        "verification": "claimed",
+        "reviewNote": "AIG_FAM: личный аффикс 3-го лица одноличных глаголов в настоящем времени."
+      },
+      {
+        "sourceId": "THREEVOL_ADY",
+        "locator": "30.Ady-Rus_ThreeVolumes.json#ма (МА2)",
+        "evidenceType": "bibliographic",
+        "verification": "claimed",
+        "reviewNote": "THREEVOL_FAM (bağımsız 2. aile): Показатель динамичности глаголов 3-го лица. M-ME (мэ- olumsuzluk öneki) ile ayrı tutulur."
+      }
+    ],
+    "notes": "AG-DICT-ADY-MORPH-EVIDENCE-031 Batch 1 ile eklendi (2 bağımsız ADY sözlük ailesi doğrulamalı; M-ME ile ayrı morfem).",
+    "legacy": {
+      "origin": "AG-DICT-ADY-MORPH-EVIDENCE-031",
+      "type": "prefix"
+    }
+  },
+  {
+    "idStatus": "CONFIRMED",
+    "id": "M-FE-BEN-ADY",
+    "form": "фэ-",
+    "gloss": "yarar/versiyon (benefactive) fiil öneki (Adığece)",
+    "role": "inflectional",
+    "autonomy": "bound",
+    "attachment": "prefix",
+    "dialectScope": "adyghe",
+    "dialectEquivalents": {
+      "adyghe": "фэ-",
+      "kabardian": "хуэ-"
+    },
+    "allomorphs": [
+      {
+        "surfaceForm": "ф-",
+        "dialect": "adyghe",
+        "condition": "ünlü/kök öncesi indirgenmiş biçim",
+        "conditionType": "phonological",
+        "certainty": "attested"
+      }
+    ],
+    "sources": [
+      {
+        "sourceId": "AIG_2006",
+        "locator": "0.Ady-Ady_AIG.json#ф; 33.Ady-Rus-1960.json#ф-",
+        "evidenceType": "bibliographic",
+        "verification": "claimed",
+        "reviewNote": "AIG_FAM (tek aile olarak sayıldı): глагол приставк зыфашӀэрэр къегъэлъагъо; аффикс, выражающий версию."
+      },
+      {
+        "sourceId": "THREEVOL_ADY",
+        "locator": "30.Ady-Rus_ThreeVolumes.json#фэ (ФЭ1)",
+        "evidenceType": "bibliographic",
+        "verification": "claimed",
+        "reviewNote": "THREEVOL_FAM (bağımsız 2. aile): Глагольный префикс. Показывает, что действие совершается для (ради, в пользу) кого-л. M-FE (-фэ soneki) ile ayrı tutulur."
+      }
+    ],
+    "notes": "AG-DICT-ADY-MORPH-EVIDENCE-031 Batch 1 ile eklendi (2 bağımsız ADY sözlük ailesi doğrulamalı; M-FE sonekiyle homonim ayrımı korunur).",
+    "legacy": {
+      "origin": "AG-DICT-ADY-MORPH-EVIDENCE-031",
+      "type": "prefix"
+    }
   }
 ]
