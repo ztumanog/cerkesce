@@ -1,7 +1,7 @@
 # AG-DICT-DATA-HEALTH-032 — Test ve Doğrulama Sonuçları
 
 **Tarih:** 2026-12-26
-**Doğrulanan Kod Commit:** `2d7b28ab059133fc867e66604e7a0089c7eee8c4` (Commit 1: `4dacbfc87b5a03acf135eecff569329da2b4c88e`)
+**Doğrulanan Kod Commit:** `800e52628f91fb0bc7f3d0075886b7db3202fdb8` (ADG ek talimatı; önceki: `4dacbfc8`, `2d7b28ab`)
 
 ---
 
@@ -12,8 +12,8 @@
 | 1 | Governance Raporları | `npm run report:governance` | **PASS** | Çıkış `0`; 6 mevcut + 1 yeni `data-health.json` üretildi |
 | 2 | Kanonik Veri Doğrulama | `npm run validate:data` | **PASS** | **57/57** kontrol geçti (`48.729` lexeme, `4.673` root, `0` sapma) |
 | 3 | TypeScript | `npx tsc --noEmit` | **PASS** | **0** hata |
-| 4 | Sertifikasyon Testleri | `npm run test:cert` | **PASS** | **23/23 dosya, 103/103 test** (`8.88s`) |
-| 5 | Tam Vitest Paketi | `npx vitest run` | **PASS** | **273/273 dosya, 1.568/1.568 test** (`179.35s`, **0 hata**) |
+| 4 | Sertifikasyon Testleri | `npm run test:cert` | **PASS** | **23/23 dosya, 103/103 test** (`8.69s`) |
+| 5 | Tam Vitest Paketi | `npx vitest run` | **PASS** | **273/273 dosya, 1.569/1.569 test** (`181.10s`, **0 hata**; ilk koşudaki 1.4 ms `SearchCacheConsistency047` zamanlama dalgalanması temiz yeniden koşuda geçti) |
 | 6 | Üretim Derlemesi | `npm run build` | **PASS** | Next.js 16.4.6 (Turbopack), **64/64** statik sayfa |
 
 ---
@@ -32,6 +32,7 @@
 | 8 | Kaynak tanıklığı morfolojik kanıttan ayrıdır; M3 canlı entegrasyon **`NO-GO`** | **PASS** |
 | 9 | Lehçe filtreleri `ADY`/`KBD`/`COMMON` izolasyonunu ve `absent` vs `empty` ayrımını korur | **PASS** |
 | 10 | Mevcut `health.json` göstergeleri korunur ve `data-health.json` `ALL` toplamlarıyla eşleşir | **PASS** |
+| 11 | `ADG` bağımsız kanonik kategori olarak izlenir (çift sayım yok, `ADY` ile karışmaz, eksik `byDialect.ADG` reddedilir) | **PASS** |
 
 *Testlerde sabit `48.729` gibi değişebilir üretim sayıları kullanılmamıştır.*
 

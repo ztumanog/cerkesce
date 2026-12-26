@@ -9,6 +9,7 @@
 **Commit'ler:**
 - Commit 1 (`data-health-v2` üretici + TS sözleşmesi + rapor): `4dacbfc87b5a03acf135eecff569329da2b4c88e`
 - Commit 2 (`VeriSagligiClient` + `/admin/yonetim/veri-sagligi` + 10 regresyon testi): `2d7b28ab059133fc867e66604e7a0089c7eee8c4`
+- Ek Talimat — `ADG` lehçe desteği (`800e52628f91fb0bc7f3d0075886b7db3202fdb8`): Merkezi `LexemeDialect` (`'KBD' | 'ADY' | 'COMMON'`) içinde `ADG` tanımlı olmadığından ve `lexemes.json`'da `dialect === 'ADG'` kaydı `0` bulunduğundan, `ADG` **bağımsız bir kategori** (`isAliasOfAdy: false`, çift sayım yok) olarak eklendi; rapor kaynağı yüklenemezse **`Veri mevcut değil`** gösterilir.
 
 ---
 
@@ -20,7 +21,7 @@
 | Üst meta bilgiler | Son rapor tarihi | Son rapor tarihi, **Git commit**, **JSON şema durumu** (`data-health-v2` / legacy / eksik), salt okunur rozeti, `StaleReportBanner` |
 | Bölüm A — Yapısal Bütünlük | 3 kontrol (`duplicateIds`, `brokenRootRefs`, `brokenWordFamilyRefs`) | **7 sıfır-hedefli kontrol** (`duplicateLexemeIds`, `brokenRootRefs`, `brokenWordFamilyRefs`, `brokenConceptRefs`, `brokenMorphemeRefs`, `duplicateMorphemeIds`, `invalidDerivationLinks`) + **boş Root/WF ≠ hata** ayrımı |
 | Bölüm B — Alan Doluluğu | 5 alan (WF, Root, AR, Concept, Examples) | **8 alan** (+ TR, EN, RU) + IPA özeti; her alanda **`filled` / `absent` (alan yok) / `empty` (boş değer)** ayrımı ve açık payda |
-| Bölüm C — Lehçe Bazlı Veri Sağlığı | Yok | Klavye erişilebilir **`ALL` / `ADY` / `KBD` / `COMMON`** sekmeleri (`role="tablist"`, Arrow/Home/End) — **KBD kayıtları ADY kapsamına girmez** |
+| Bölüm C — Lehçe Bazlı Veri Sağlığı | Yok | Klavye erişilebilir **`ALL` / `ADY` / `ADG` / `KBD` / `COMMON`** sekmeleri (`role="tablist"`, Arrow/Home/End) — **KBD/ADY kayıtları ADG kapsamına kopyalanmaz (çift sayım yok)** |
 | Bölüm D — Kanıt ve Doğrulama | Yok | Kaynak/sözlük tanıklığı vs kanonik morfem bağı ayrımı, M3 V2/V1 envanteri (`NO-GO`), 031 ADY morfolojik kanıt özeti (`PROPOSED`/`REVIEW`/`HOLD`), `globalSourceConflictLedger: null → "Veri mevcut değil"` |
 | Erişilebilirlik & tema | Temel açık/koyu tema | Mobil uyumlu ızgara, ARIA `tablist`/`tabpanel`/`progressbar`, klavye navigasyonu, açık/koyu tema uyumu |
 | Tarayıcı yükü | Sunucuda JSON okur | Sunucuda pre-computed JSON okur; **48.729 lexeme istemcide yeniden hesaplanmaz** |
@@ -33,10 +34,11 @@
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | **ALL** | **48.729** | **0** | %85,98 (6.830 yok / 1 boş) | %85,98 (6.832 yok / 1 boş) | %100 | %100 | %98,62 (671 boş) | %98,68 (121 yok / 521 boş) | %92,26 (3.773 yok / 1 boş) | %68,35 (15.320 yok / 105 boş) |
 | **ADY** | **9.292** | **0** | **%27,04** (6.779 yok) | **%27,03** (6.780 yok) | %100 | %100 | %92,78 (671 boş) | %94,32 (7 yok / 521 boş) | **%59,45** (3.767 yok / 1 boş) | **%19,31** (7.496 yok / 2 boş) |
+| **ADG** | **0** | **0** | %0 | %0 | %0 | %0 | %0 | %0 | %0 | %0 |
 | **KBD** | **33.242** | **0** | %99,87 (42 yok) | %99,87 (42 yok) | %100 | %100 | %100 | %99,68 (108 yok) | %99,99 (4 yok) | %77,42 (7.418 yok / 88 boş) |
 | **COMMON** | **6.195** | **0** | %99,84 (9 yok / 1 boş) | %99,82 (10 yok / 1 boş) | %100 | %100 | %100 | %99,90 (6 yok) | %99,97 (2 yok) | %93,20 (406 yok / 15 boş) |
 
-> `ALL (48.729) = ADY (9.292) + KBD (33.242) + COMMON (6.195)` · `otherOrInvalidDialectCount = 0`.
+> `ALL (48.729) = ADY (9.292) + ADG (0) + KBD (33.242) + COMMON (6.195)` · `otherOrInvalidDialectCount = 0`. `ADG` ayrı kanonik kategori olarak izlenir (`isAliasOfAdy: false`).
 > **Başlangıç ekranı değerlerinin korunumu:** `48.729` lexeme, `4.673` root, `7.950` WF, `0` mükerrer ID, `0` kırık root/WF ref, `6.831` boş root, `6.833` boş WF, `3.774` eksik AR, `15.425` eksik örnek — tamamı dinamik olarak korunmuş ve sabit kodlanmamıştır.
 
 ---

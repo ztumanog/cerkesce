@@ -41,8 +41,10 @@ Tüm 7 kontrolde hedef **`0`**. Boş `rootId` / `wordFamilyId` **yapısal hata s
 
 ## 3. Bölüm B & C — Alan Doluluğu ve Lehçe Dilimleri (`byDialect`)
 
-**Lehçe anahtarları:** `ALL`, `ADY`, `KBD`, `COMMON`.
-- Ayrım strictly `x.dialect` kanonik etiketine dayanır; KBD kayıtları ADY dilimine **hiçbir zaman** dahil edilmez.
+**Lehçe anahtarları:** `ALL`, `ADY`, `ADG`, `KBD`, `COMMON`.
+- Ayrım strictly `x.dialect` kanonik etiketine dayanır; KBD kayıtları ADY dilimine, ADY kayıtları `ADG` dilimine **hiçbir zaman** dahil edilmez (`dialectModelMetadata.adg.isAliasOfAdy = false`).
+- `ALL.lexemes = ADY.lexemes + ADG.lexemes + KBD.lexemes + COMMON.lexemes + otherOrInvalidDialectCount`.
+- Merkezi `LexemeDialect` (`'KBD' | 'ADY' | 'COMMON'`) içinde `ADG` tanımlı olmadığından güncel kanonik veride `byDialect.ADG.lexemes = 0` döner; rapor kaynağı eksik/geçersizse **`Veri mevcut değil`** gösterilir.
 - **Payda:** Seçili dilimdeki toplam `lexemes` sayısı (`total === 0` ise `fillPct = 0`).
 - **Yüzde kuralı:** `Math.round((filled / total) * 10000) / 100`, her zaman `[0, 100]` aralığında.
 
@@ -64,6 +66,7 @@ Tüm 7 kontrolde hedef **`0`**. Boş `rootId` / `wordFamilyId` **yapısal hata s
 | `canonicalMorphemeLinkedLexemes` | Kanonik morfem bağı | `derivation.morphemeIds` dizisi boş olmayan lexeme sayısı |
 | `m3Inventory` | Morfolojik envanter | `morphemes_v2.json` üzerinden dinamik hesaplanır (`v2Confirmed`, `v2Proposed`, `v2Hold`, kapsamlar); `liveIntegrationStatus: 'NO-GO'` sabittir |
 | `adyEvidence031` | 031 araştırma/kürasyon CSV özeti | `ady_morph_candidates_classified.csv` ve `ady_explicit_104_affix_headwords.csv` mevcutsa dinamik okunur; yoksa `available: false` ve tüm sayaçlar **`null`** |
+| `adgEvidence` | Bağımsız ADG kanıt durumu | `canonicalMorphemeLinkedLexemes`, `m3V2ScopeCount` (`dialectScope === 'adg'`), `reviewHoldCount`; 031 ADY sayaçlarından tamamen ayrıdır |
 | `globalSourceConflictLedger` | Küresel çelişki defteri | Mevcut olmadığı için açıkça **`null`** üretilir |
 | `lastVerificationDate` | Tarih | 031 CSV son doğrulama tarihi (`YYYY-MM-DD`) veya `null` |
 

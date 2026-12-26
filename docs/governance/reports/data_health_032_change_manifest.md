@@ -36,6 +36,17 @@
 | `docs/governance/reports/data_health_032_change_manifest.md` | Oluşturuldu |
 | `public/admin-reports/data-health.json` | Güncellendi *(Gate 1 sonrası güncel zaman damgası / `gitCommit: 2d7b28ab`)* |
 
+### Commit 4 (Ek Talimat — ADG Desteği) — `800e52628f91fb0bc7f3d0075886b7db3202fdb8`
+`feat(governance): add independent ADG dialect filter support to Data Health (032)`
+
+| Dosya | İşlem | Açıklama |
+|---|---|---|
+| `scripts/report-governance.mjs` | Güncellendi | `computeDataHealthV2` içine bağımsız `ADG` dilimi, `dialectModelMetadata.adg`, `v2AdgScope`, `adgEvidence` ve `isDialectCompatForMorpheme` ADG izolasyonu eklendi |
+| `src/infra/governance/govReports.ts` | Güncellendi | `DialectFilterKey` → `'ALL' \| 'ADY' \| 'ADG' \| 'KBD' \| 'COMMON'`; `AdgDialectModelMeta`, `AdgEvidenceHealth` ve `isValidDataHealthV2Report` ADG kontrolü eklendi |
+| `src/components/governance/VeriSagligiClient.tsx` | Güncellendi | 5'li sekme sırası (`ALL`, `ADY`, `ADG`, `KBD`, `COMMON`), 0-kayıt ADG bilgi bandı ve Section 4 ADG ayrımı eklendi |
+| `src/tests/governance/DataHealth032.test.ts` | Güncellendi | Senaryo 1–2 ADG dahil edildi ve Senaryo 11 (ADG izolasyon + çift sayım yok) eklendi |
+| `public/admin-reports/data-health.json` | Güncellendi | `byDialect.ADG` (`0` kayıt) ve `dialectModelMetadata.adg` ile yeniden üretildi |
+
 ---
 
 ## 2. Geriye Dönük Uyumluluk ve Dokunulmayan Dosyalar
