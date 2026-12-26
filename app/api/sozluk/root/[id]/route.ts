@@ -1,11 +1,9 @@
 import { NextRequest, NextResponse } from 'next/server';
-import fs from 'fs';
-import path from 'path';
-
-function readJsonSafe(filePath: string) {
-  if (!fs.existsSync(filePath)) return null;
-  return JSON.parse(fs.readFileSync(filePath, 'utf-8'));
-}
+import {
+  getCanonicalConceptTrMap,
+  getCanonicalLexemes,
+  getCanonicalRootsMap,
+} from '@/lib/linguistic/canonicalLexemesCache';
 
 const ROOT_ALIASES: Record<string, string> = {
   'R-SHX': 'R-SHKH',
@@ -26,20 +24,14 @@ export async function GET(
       return NextResponse.json({ error: 'Geçersiz kök kimliği' }, { status: 400 });
     }
 
-    const dataDir = path.join(process.cwd(), 'public', 'data', 'linguistic');
-
-    const lexRaw = readJsonSafe(path.join(dataDir, 'lexemes.json'));
-    const lexemes: any[] = (Array.isArray(lexRaw) ? lexRaw : lexRaw?.lexemes ?? []).filter((l: any) => l?.status !== 'uncertain');
-
-    const rootsRaw = readJsonSafe(path.join(dataDir, 'roots.json'));
-    const rootsList: any[] = Array.isArray(rootsRaw) ? rootsRaw : rootsRaw?.roots ?? [];
-    const rootMeta = rootsList.find((r: any) => r.id === id || r.rootId === id) || null;
+    const lexemes: any[] = getCanonicalLexemes().filter((l: any) => l?.status !== 'uncertain');
+    const rootMeta = getCanonicalRootsMap().get(id) || null;
 
     const members = lexemes
       .filter((l: any) => Array.isArray(l.rootIds) && l.rootIds.includes(id))
       .map((l: any) => ({
         id: l.id,
-        form: l.form || l.text || '',
+        form: l.form || (l as any).text || '',
         literalMeaning: l.literalMeaning || '',
         translations: l.translations || {},
         partOfSpeech: l.partOfSpeech || null,
@@ -57,7 +49,7 @@ export async function GET(
       );
     }
 
-    const conceptTrRaw = readJsonSafe(path.join(dataDir, 'concept-tr.json')) || {};
+    const conceptTrRaw = getCanonicalConceptTrMap() as Record<string, any>;
 
     const familyMap = new Map<string, { id: string; count: number; sampleForms: string[] }>();
     for (const m of members) {

@@ -1,17 +1,8 @@
 import { NextRequest, NextResponse } from 'next/server';
-import fs from 'fs';
-import path from 'path';
-
-let cachedLexemes: any[] = [];
+import { getCanonicalLexemes } from '@/lib/linguistic/canonicalLexemesCache';
 
 function loadLexemes() {
-  if (cachedLexemes.length > 0) return cachedLexemes;
-  const lexemesPath = path.resolve('./public/data/linguistic/lexemes.json');
-  if (fs.existsSync(lexemesPath)) {
-    const raw = JSON.parse(fs.readFileSync(lexemesPath, 'utf-8'));
-    cachedLexemes = (Array.isArray(raw) ? raw : raw?.lexemes ?? []).filter((l: any) => l?.status !== 'uncertain');
-  }
-  return cachedLexemes;
+  return getCanonicalLexemes().filter((l: any) => l?.status !== 'uncertain');
 }
 
 export async function POST(req: NextRequest) {
