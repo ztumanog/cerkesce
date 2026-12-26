@@ -1950,6 +1950,13 @@
         "evidenceType": "bibliographic",
         "verification": "verified_page",
         "reviewNote": "Büyütme soneki ve Adığece/Kabardeyce örnekler. Kaynak, kayıttaki tüm semantik kaymaları veya yüksek üretkenlik iddiasını doğrulamaz."
+      },
+      {
+        "sourceId": "HUVAJ_2007",
+        "locator": "8.Ady-Tur_Huvaj.json#-шхо, #-шхуэ",
+        "evidenceType": "bibliographic",
+        "verification": "claimed",
+        "reviewNote": "AG-DICT-ADY-MORPH-EVIDENCE-031: HUVAJ_FAM augmentative -шхо/-шхуэ (KUMAKHOV_1989 s. 73 preserved)."
       }
     ],
     "legacy": {
@@ -1977,6 +1984,10 @@
         "onem"
       ],
       "antonymMorphemeId": "M-C1YQ1U"
+    },
+    "dialectEquivalents": {
+      "adyghe": "-шхо",
+      "kabardian": "-шхуэ"
     }
   },
   {
@@ -2944,8 +2955,8 @@
     "gloss": "birlikte",
     "role": "unclassified",
     "autonomy": "unknown",
-    "attachment": "unspecified",
-    "dialectScope": "kabardian",
+    "attachment": "prefix",
+    "dialectScope": "both",
     "exampleLexemeIds": [
       "L-DE"
     ],
@@ -2961,7 +2972,27 @@
         "L-DE"
       ],
       "ipa": "/da/"
-    }
+    },
+    "dialectEquivalents": {
+      "adyghe": "дэ-",
+      "kabardian": "дэ-"
+    },
+    "sources": [
+      {
+        "sourceId": "AIG_2006",
+        "locator": "0.Ady-Ady_AIG.json#дэ; 33.Ady-Rus-1960.json#дэ",
+        "evidenceType": "bibliographic",
+        "verification": "claimed",
+        "reviewNote": "AG-DICT-ADY-MORPH-EVIDENCE-031: AIG_FAM comitative preverb дэ-."
+      },
+      {
+        "sourceId": "THREEVOL_ADY",
+        "locator": "30.Ady-Rus_ThreeVolumes.json#дэ- (ДЭ-1)",
+        "evidenceType": "bibliographic",
+        "verification": "claimed",
+        "reviewNote": "AG-DICT-ADY-MORPH-EVIDENCE-031: THREEVOL_FAM comitative preverb дэ-."
+      }
+    ]
   },
   {
     "idStatus": "CONFIRMED",
@@ -3548,7 +3579,7 @@
     "role": "unclassified",
     "autonomy": "unknown",
     "attachment": "prefix",
-    "dialectScope": "unspecified",
+    "dialectScope": "both",
     "functionCategory": "person",
     "exampleLexemeIds": [
       "L-IHEN",
@@ -3572,7 +3603,27 @@
         "L-ITXEN"
       ],
       "type": "grammatical"
-    }
+    },
+    "dialectEquivalents": {
+      "adyghe": "и-",
+      "kabardian": "и-"
+    },
+    "sources": [
+      {
+        "sourceId": "AIG_2006",
+        "locator": "0.Ady-Ady_AIG.json#и; 33.Ady-Rus-1960.json#и",
+        "evidenceType": "bibliographic",
+        "verification": "claimed",
+        "reviewNote": "AG-DICT-ADY-MORPH-EVIDENCE-031: AIG_FAM 3sg possessive/ergative prefix и-."
+      },
+      {
+        "sourceId": "THREEVOL_ADY",
+        "locator": "30.Ady-Rus_ThreeVolumes.json#и (И1)",
+        "evidenceType": "bibliographic",
+        "verification": "claimed",
+        "reviewNote": "AG-DICT-ADY-MORPH-EVIDENCE-031: THREEVOL_FAM 3sg possessive/ergative prefix и-."
+      }
+    ]
   },
   {
     "idStatus": "CONFIRMED",
@@ -7561,7 +7612,7 @@
     "role": "unclassified",
     "autonomy": "unknown",
     "attachment": "prefix",
-    "dialectScope": "unspecified",
+    "dialectScope": "both",
     "translations": {
       "tr": "yanından, ayrılma, bölme preverbü",
       "en": "beside / separation / division preverb"
@@ -7599,7 +7650,23 @@
         "L-KBD-00628"
       ],
       "notes": "Urusov (1980) Bölüm 4: yerel/yönelme preverbü (örn. гуэшын, гуэхын)."
-    }
+    },
+    "sources": [
+      {
+        "sourceId": "AIG_2006",
+        "locator": "0.Ady-Ady_AIG.json#го-; 33.Ady-Rus-1960.json#го",
+        "evidenceType": "bibliographic",
+        "verification": "claimed",
+        "reviewNote": "AG-DICT-ADY-MORPH-EVIDENCE-031: AIG_FAM lateral preverb го-."
+      },
+      {
+        "sourceId": "THREEVOL_ADY",
+        "locator": "30.Ady-Rus_ThreeVolumes.json#го-",
+        "evidenceType": "bibliographic",
+        "verification": "claimed",
+        "reviewNote": "AG-DICT-ADY-MORPH-EVIDENCE-031: THREEVOL_FAM lateral preverb го-."
+      }
+    ]
   },
   {
     "idStatus": "CONFIRMED",
@@ -7710,7 +7777,7 @@
     "role": "unclassified",
     "autonomy": "unknown",
     "attachment": "suffix",
-    "dialectScope": "unspecified",
+    "dialectScope": "both",
     "translations": {
       "tr": "küçültme soneki (-cik, küçük)",
       "en": "diminutive suffix"
@@ -7734,6 +7801,13 @@
         "evidenceType": "bibliographic",
         "verification": "verified_page",
         "reviewNote": "Küçültme işlevi, ADY -жъый / KBD -жьей biçimleri ve örnekleri."
+      },
+      {
+        "sourceId": "HUVAJ_2007",
+        "locator": "8.Ady-Tur_Huvaj.json#-жъые / -жьей",
+        "evidenceType": "bibliographic",
+        "verification": "claimed",
+        "reviewNote": "AG-DICT-ADY-MORPH-EVIDENCE-031: HUVAJ_FAM diminutive -жъые/-жьей (KUMAKHOV_1989 s. 73 preserved)."
       }
     ],
     "legacy": {
@@ -14780,12 +14854,37 @@
         "evidenceType": "corpus",
         "verification": "claimed",
         "reviewNote": "AG-DICT-MORPH-CORPUS-026: 14.113 fiil / 2.241.404 temiz çekim satırı. M-MY (yaban elması) homonimiyle ayrı tutulur."
+      },
+      {
+        "sourceId": "AIG_2006",
+        "locator": "0.Ady-Ady_AIG.json#мы-; 33.Ady-Rus-1960.json#мы",
+        "evidenceType": "bibliographic",
+        "verification": "claimed",
+        "reviewNote": "AG-DICT-ADY-MORPH-EVIDENCE-031: AIG_FAM negation prefix мы-."
+      },
+      {
+        "sourceId": "THREEVOL_ADY",
+        "locator": "30.Ady-Rus_ThreeVolumes.json#мы (МЫ1)",
+        "evidenceType": "bibliographic",
+        "verification": "claimed",
+        "reviewNote": "AG-DICT-ADY-MORPH-EVIDENCE-031: THREEVOL_FAM negation prefix мы-."
+      },
+      {
+        "sourceId": "HUVAJ_2007",
+        "locator": "8.Ady-Tur_Huvaj.json#мы-",
+        "evidenceType": "bibliographic",
+        "verification": "claimed",
+        "reviewNote": "AG-DICT-ADY-MORPH-EVIDENCE-031: HUVAJ_FAM olumsuzluk öneki мы-."
       }
     ],
     "notes": "AG-DICT-M3-UNBLOCK-028 ile eklendi (korpus + VerbPrefixDecompiler destekli; M-MY isim kaydından ayrıdır).",
     "legacy": {
       "origin": "AG-DICT-M3-UNBLOCK-028",
       "type": "prefix"
+    },
+    "dialectEquivalents": {
+      "adyghe": "мы-",
+      "kabardian": "мы-"
     }
   },
   {
