@@ -44,6 +44,7 @@ import type {
 import CircassianMotifDivider from '@/components/homepage/CircassianMotifDivider';
 import CorpusStatsBar from '@/components/homepage/CorpusStatsBar';
 import FeaturedLexemeGrid from '@/components/homepage/FeaturedLexemeGrid';
+import MultilingualShowcase from '@/components/homepage/MultilingualShowcase';
 import { normalizePosCategory } from '@/lib/homepage/posUtils';
 
 const POS_FILTER_OPTIONS: ReadonlyArray<{ value: PosFilterValue; label: string }> = [
@@ -483,6 +484,13 @@ export default function SozlukEkrani({ initialData }: SozlukEkraniProps = {}) {
             }}
             onSil={gecmistenSil}
             onTemizle={gecmisiTemizle}
+          />
+        )}
+
+        {bosArama && initialData?.stats && (
+          <MultilingualShowcase
+            stats={initialData.stats}
+            onSampleSearch={(q) => handleSearch(q, 'tam')}
           />
         )}
 
