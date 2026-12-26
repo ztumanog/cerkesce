@@ -96,11 +96,10 @@ function readJson<T>(name: string): T {
 }
 
 describe('AG-DICT-DATA-HEALTH-032 — Regresyon testleri', () => {
-  it('1) ALL toplamı = ADY + ADG + KBD + COMMON (sentetik + canlı data-health.json)', () => {
+  it('1) ALL toplamı = ADY + KBD + COMMON (sentetik + canlı data-health.json)', () => {
     const syn = computeDataHealthV2(syntheticLexemes, syntheticRoots, syntheticWfs, syntheticConcepts, syntheticMorphemesV2);
     expect(syn.byDialect.ALL.lexemes).toBe(
       syn.byDialect.ADY.lexemes +
-        syn.byDialect.ADG.lexemes +
         syn.byDialect.KBD.lexemes +
         syn.byDialect.COMMON.lexemes,
     );
@@ -110,7 +109,6 @@ describe('AG-DICT-DATA-HEALTH-032 — Regresyon testleri', () => {
     expect(isValidDataHealthV2Report(live)).toBe(true);
     expect(live.byDialect.ALL.lexemes).toBe(
       live.byDialect.ADY.lexemes +
-        live.byDialect.ADG.lexemes +
         live.byDialect.KBD.lexemes +
         live.byDialect.COMMON.lexemes +
         live.otherOrInvalidDialectCount,
@@ -119,7 +117,7 @@ describe('AG-DICT-DATA-HEALTH-032 — Regresyon testleri', () => {
 
   it('2) Tüm doluluk yüzdeleri [0, 100] aralığındadır', () => {
     const live = readJson<DataHealthV2Report>('data-health.json');
-    for (const dk of ['ALL', 'ADY', 'ADG', 'KBD', 'COMMON'] as const) {
+    for (const dk of ['ALL', 'ADY', 'KBD', 'COMMON'] as const) {
       for (const metric of Object.values(live.byDialect[dk].fill)) {
         expect(metric.fillPct).toBeGreaterThanOrEqual(0);
         expect(metric.fillPct).toBeLessThanOrEqual(100);
@@ -263,24 +261,31 @@ describe('AG-DICT-DATA-HEALTH-032 — Regresyon testleri', () => {
     expect(legacy.fill.withExamples).toBe(live.byDialect.ALL.fill.examples.filled);
   });
 
-  it('11) ADG bağımsız kanonik kategori olarak izlenir (çift sayım yok, ADY ile karışmaz)', () => {
-    // ADG kayıtları yoksa: 0 kayıt, ADY kopyalanmaz, yüzdeler [0, 100]
+  it('11) ADG bağımsız lehçe kategorisi olarak raporlanmaz ve şemada reddedilir', () => {
     const live = readJson<DataHealthV2Report>('data-health.json');
-    expect(live.byDialect.ADG.lexemes).toBe(0);
-    expect(live.dialectModelMetadata?.adg.isAliasOfAdy).toBe(false);
-    expect(live.evidence.adgEvidence?.reviewHoldCount).toBe(0);
-    expect(live.evidence.m3Inventory.v2AdgScope).toBe(0);
+    expect('ADG' in live.byDialect).toBe(false);
+    expect('dialectModelMetadata' in live).toBe(false);
+    expect('adgEvidence' in live.evidence).toBe(false);
+    expect('v2AdgScope' in live.evidence.m3Inventory).toBe(false);
+    expect(live.otherOrInvalidDialectCount).toBe(0);
+    expect(live.byDialect.ALL.lexemes).toBe(
+      live.byDialect.ADY.lexemes + live.byDialect.KBD.lexemes + live.byDialect.COMMON.lexemes,
+    );
 
-    // byDialect.ADG eksikse şema doğrulayıcı reddetmelidir (sahte 0 üretmez)
-    const { ADG: _removed, ...withoutAdg } = live.byDialect;
-    expect(isValidDataHealthV2Report({ ...live, byDialect: withoutAdg })).toBe(false);
+    // byDialect.ADG enjekte edilirse şema doğrulayıcı reddetmelidir
+    expect(
+      isValidDataHealthV2Report({
+        ...live,
+        byDialect: { ...live.byDialect, ADG: live.byDialect.ADY },
+      }),
+    ).toBe(false);
 
-    // Sentetik ADG kaydı ile bağımsız doluluk ve ALL toplamı (çift sayım yok)
-    const withAdg = computeDataHealthV2(
+    // Bilinmeyen/geçersiz lehçe kodu (örn. 'ADG') bağımsız kategori açmaz; otherOrInvalidDialectCount içinde sayılır
+    const withUnknown = computeDataHealthV2(
       [
         ...syntheticLexemes,
         {
-          id: 'L-ADG-1',
+          id: 'L-UNKNOWN-1',
           form: 'тест',
           dialect: 'ADG',
           rootId: 'R-1',
@@ -297,18 +302,10 @@ describe('AG-DICT-DATA-HEALTH-032 — Regresyon testleri', () => {
       syntheticConcepts,
       syntheticMorphemesV2,
     );
-    expect(withAdg.byDialect.ADG.lexemes).toBe(1);
-    expect(withAdg.byDialect.ADY.lexemes).toBe(2); // ADY etkilenmez
-    expect(withAdg.byDialect.ALL.lexemes).toBe(
-      withAdg.byDialect.ADY.lexemes +
-        withAdg.byDialect.ADG.lexemes +
-        withAdg.byDialect.KBD.lexemes +
-        withAdg.byDialect.COMMON.lexemes,
-    );
-    expect(withAdg.byDialect.ADG.fill.root.fillPct).toBe(100);
-    expect(withAdg.byDialect.ADG.fill.en.empty).toBe(1);
-    expect(withAdg.byDialect.ADG.fill.examples.empty).toBe(1);
-    expect(withAdg.evidence.adgEvidence?.canonicalMorphemeLinkedLexemes).toBe(1);
+    expect('ADG' in withUnknown.byDialect).toBe(false);
+    expect(withUnknown.otherOrInvalidDialectCount).toBe(1);
+    expect(withUnknown.byDialect.ADY.lexemes).toBe(2);
+    expect(withUnknown.byDialect.ALL.lexemes).toBe(5);
   });
 
   it('12) M3 V1/V2 ayrımı ve tekil açık ADY morfem karar anahtarları dinamik doğrulanır', () => {
