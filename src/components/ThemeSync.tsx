@@ -10,6 +10,7 @@
 
 import { useEffect, useState } from 'react';
 import { Theme } from '@radix-ui/themes';
+import * as TooltipPrimitive from '@radix-ui/react-tooltip';
 
 export function ThemeSync({ children }: { children: React.ReactNode }) {
   const [isDark, setIsDark] = useState(false);
@@ -24,7 +25,9 @@ export function ThemeSync({ children }: { children: React.ReactNode }) {
 
   return (
     <Theme appearance={isDark ? 'dark' : 'light'} accentColor="indigo" grayColor="slate" radius="large">
-      {children}
+      <TooltipPrimitive.Provider delayDuration={250} skipDelayDuration={100}>
+        {children}
+      </TooltipPrimitive.Provider>
     </Theme>
   );
 }
