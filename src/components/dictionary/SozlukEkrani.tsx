@@ -4,7 +4,6 @@ import { useState, useCallback, useMemo, useRef } from 'react';
 import {
   Box,
   Flex,
-  Card,
   Button,
   Text,
   Heading,
@@ -36,15 +35,38 @@ import { useAramaGecmisi } from '@/hooks/useAramaGecmisi';
 import type { KelimeItem } from '@/components/dictionary/KelimeKarti';
 import { useKaydedilenler } from '@/hooks/useKaydedilenler';
 import { useKlavyeKisayollari } from '@/hooks/useKlavyeKisayollari';
-import type { DictionaryEntry } from '@/types/dictionary';
+import type {
+  DictionaryEntry,
+  HomepageFeaturedLexeme,
+  HomepageInitialData,
+  PosFilterValue,
+} from '@/types/dictionary';
+import CircassianMotifDivider from '@/components/homepage/CircassianMotifDivider';
+import CorpusStatsBar from '@/components/homepage/CorpusStatsBar';
+import FeaturedLexemeGrid from '@/components/homepage/FeaturedLexemeGrid';
+import { normalizePosCategory } from '@/lib/homepage/posUtils';
 
-export default function SozlukEkrani() {
+const POS_FILTER_OPTIONS: ReadonlyArray<{ value: PosFilterValue; label: string }> = [
+  { value: 'ALL', label: 'Tümü' },
+  { value: 'noun', label: 'İsim' },
+  { value: 'verb', label: 'Fiil' },
+  { value: 'adjective', label: 'Sıfat' },
+  { value: 'adverb', label: 'Zarf' },
+  { value: 'other', label: 'Diğer' },
+];
+
+export interface SozlukEkraniProps {
+  initialData?: HomepageInitialData;
+}
+
+export default function SozlukEkrani({ initialData }: SozlukEkraniProps = {}) {
   const [sonuclar, setSonuclar] = useState<KelimeItem[]>([]);
   const [yukleniyor, setYukleniyor] = useState<boolean>(false);
   const [aramaHatasi, setAramaHatasi] = useState<string>('');
   const [seciliKelime, setSeciliKelime] = useState<DictionaryEntry | null>(null);
   const [drawerAcik, setDrawerAcik] = useState<boolean>(false);
   const [aramaMetni, setAramaMetni] = useState<string>('');
+  const [externalQuery, setExternalQuery] = useState<string>('');
   const [tumunuGoster, setTumunuGoster] = useState<boolean>(false);
   const [klavyeAcik, setKlavyeAcik] = useState<boolean>(false);
   const aramaInputRef = useRef<HTMLInputElement>(null);
@@ -52,6 +74,7 @@ export default function SozlukEkrani() {
   const [dialectFilter, setDialectFilter] = useState<DialectFilterValue>('ALL');
   const [languageFilter, setLanguageFilter] = useState<LanguageFilterValue>('ALL');
   const [etymologyFilter, setEtymologyFilter] = useState<EtymologyFilterValue>('ALL');
+  const [posFilter, setPosFilter] = useState<PosFilterValue>('ALL');
 
   const { kayitliMi, kayitToggle } = useKaydedilenler();
 
@@ -80,10 +103,12 @@ export default function SozlukEkrani() {
       setYukleniyor(true);
       setAramaHatasi('');
       setAramaMetni(query);
+      setExternalQuery(query);
       setTumunuGoster(false);
       setDialectFilter('ALL');
       setLanguageFilter('ALL');
       setEtymologyFilter('ALL');
+      setPosFilter('ALL');
 
       gecmiseEkle(query);
 
@@ -244,11 +269,42 @@ export default function SozlukEkrani() {
     setDrawerAcik(true);
   };
 
+  const handleFeaturedSelect = (item: HomepageFeaturedLexeme) => {
+    const allMeanings = [item.tr, item.en, item.ru, item.ar].filter(
+      (v): v is string => typeof v === 'string' && v.trim().length > 0
+    );
+    const dictionaryEntry: DictionaryEntry = {
+      id: item.id,
+      word: item.form,
+      meaning: item.tr,
+      anlam: item.tr,
+      definition: item.tr,
+      tanim: item.tr,
+      definitions: allMeanings.map((meaning) => ({ meaning, tanim: meaning })),
+      kaynaklar: [],
+      lehce: item.dialect,
+      dialect: item.dialect,
+      rootIds: item.rootIds || [],
+      wordFamilyId: item.wordFamilyId || null,
+      etymologyType: item.etymologyType || null,
+      conceptId: item.conceptId || null,
+      ipa: item.ipa || null,
+      partOfSpeech: item.partOfSpeech || null,
+      dialectVariants: item.dialectVariants || null,
+    };
+    setSeciliKelime(dictionaryEntry);
+    setDrawerAcik(true);
+  };
+
   const filtrelenmisSonuclar = useMemo(() => {
     return sonuclar.filter((kelime) => {
       if (dialectFilter !== 'ALL') {
         const canonical = normalizeDialect(kelime.lehce);
         if (canonical !== dialectFilter) return false;
+      }
+
+      if (posFilter !== 'ALL') {
+        if (normalizePosCategory(kelime.partOfSpeech) !== posFilter) return false;
       }
 
       if (etymologyFilter !== 'ALL') {
@@ -267,7 +323,18 @@ export default function SozlukEkrani() {
 
       return true;
     });
-  }, [sonuclar, dialectFilter, languageFilter, etymologyFilter]);
+  }, [sonuclar, dialectFilter, posFilter, languageFilter, etymologyFilter]);
+
+  const filtrelenmisOneCikanlar = useMemo(() => {
+    const list = initialData?.featured ?? [];
+    if (posFilter === 'ALL') return list;
+    return list.filter((item) => item.posCategory === posFilter);
+  }, [initialData?.featured, posFilter]);
+
+  const activePosLabel =
+    posFilter === 'ALL'
+      ? null
+      : (POS_FILTER_OPTIONS.find((opt) => opt.value === posFilter)?.label ?? null);
 
   const etymologyCounts = useMemo(() => {
     const counts: Record<EtymologyFilterValue, number> = {
@@ -340,37 +407,73 @@ export default function SozlukEkrani() {
   return (
     <SozlukWorkspaceShell
       activeTab="sozluk"
-      eyebrow="ÇERKESÇE SÖZLÜK EKOSİSTEMİ"
-      title="Çok Dilli Çerkesce Sözlük"
-      description="Adıgece, Kabardeyce, Türkçe, İngilizce, Rusça ve Arapça arama; ortak akıllı klavye ve Latin–Kiril dönüştürme araçları."
+      eyebrow="ÇERKESÇE SÖZLÜK VE DİL KORPUSU"
+      title="Çerkesçe Sözlük"
+      description="Batı Adığece (ADY) ve Doğu Çerkesçesi / Kabardeyce (KBD) söz varlığını Türkçe, İngilizce, Rusça ve Arapça karşılıklarıyla araştırın; ortak akıllı klavye ve Latin–Kiril dönüştürücüyü kullanın."
     >
-      <Flex direction="column" gap="3">
-        <Card size="3" variant="surface" asChild>
-          <section aria-label="Sözlük arama alanı">
-            <SearchBox
-              onSearch={handleSearch}
-              inputRef={aramaInputRef}
-              klavyeAcik={klavyeAcik}
-              setKlavyeAcik={setKlavyeAcik}
-              filterSlot={
-                sonuclar.length > 1 ? (
-                  <FilterDropdown
-                    activeCount={
-                      (dialectFilter !== 'ALL' ? 1 : 0) +
-                      (languageFilter !== 'ALL' ? 1 : 0)
-                    }
-                    dialectFilter={dialectFilter}
-                    onDialectChange={setDialectFilter}
-                    dialectCounts={dialectCounts}
-                    languageFilter={languageFilter}
-                    onLanguageChange={setLanguageFilter}
-                    languageCounts={languageCounts}
-                  />
-                ) : null
-              }
-            />
-          </section>
-        </Card>
+      <Flex direction="column" gap="5">
+        <CircassianMotifDivider />
+
+        {/* Merkezi Arama Kartı + Sözcük Türü Filtreleri */}
+        <section
+          aria-label="Sözlük arama alanı"
+          className="mx-auto w-full max-w-4xl rounded-2xl border border-stone-200/90 dark:border-slate-800 bg-white/95 dark:bg-slate-900 p-4 sm:p-6 shadow-sm space-y-4"
+        >
+          <SearchBox
+            onSearch={handleSearch}
+            externalQuery={externalQuery}
+            inputRef={aramaInputRef}
+            klavyeAcik={klavyeAcik}
+            setKlavyeAcik={setKlavyeAcik}
+            filterSlot={
+              sonuclar.length > 1 ? (
+                <FilterDropdown
+                  activeCount={
+                    (dialectFilter !== 'ALL' ? 1 : 0) +
+                    (languageFilter !== 'ALL' ? 1 : 0)
+                  }
+                  dialectFilter={dialectFilter}
+                  onDialectChange={setDialectFilter}
+                  dialectCounts={dialectCounts}
+                  languageFilter={languageFilter}
+                  onLanguageChange={setLanguageFilter}
+                  languageCounts={languageCounts}
+                />
+              ) : null
+            }
+          />
+
+          <div
+            role="group"
+            aria-label="Sözcük türü filtreleri"
+            className="flex flex-wrap items-center gap-1.5 border-t border-stone-100 dark:border-slate-800 pt-3"
+          >
+            <span className="mr-1 text-xs font-medium text-slate-500 dark:text-slate-400">
+              Sözcük türü:
+            </span>
+            {POS_FILTER_OPTIONS.map(({ value, label }) => {
+              const active = posFilter === value;
+              return (
+                <button
+                  key={value}
+                  type="button"
+                  aria-pressed={active}
+                  onClick={() => {
+                    setPosFilter(value);
+                    setTumunuGoster(false);
+                  }}
+                  className={`rounded-full px-3 py-1 text-xs font-semibold transition focus:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500 ${
+                    active
+                      ? 'bg-emerald-700 text-white shadow-sm dark:bg-emerald-500 dark:text-slate-950'
+                      : 'border border-stone-200 dark:border-slate-700 bg-[#faf8f4] dark:bg-slate-800/70 text-slate-700 dark:text-slate-300 hover:border-emerald-600 hover:text-emerald-800 dark:hover:text-emerald-300'
+                  }`}
+                >
+                  {label}
+                </button>
+              );
+            })}
+          </div>
+        </section>
 
         {gecmis.length > 0 && !aramaMetni && (
           <AramaGecmisi
@@ -383,10 +486,23 @@ export default function SozlukEkrani() {
           />
         )}
 
+        {bosArama && initialData?.featured && initialData.featured.length > 0 && (
+          <FeaturedLexemeGrid
+            items={filtrelenmisOneCikanlar}
+            activePosLabel={activePosLabel}
+            onSelect={handleFeaturedSelect}
+            onSearchWord={(word) => handleSearch(word, 'tam')}
+          />
+        )}
+
         {bosArama && (
           <Box>
             <GununKelimesiKart />
           </Box>
+        )}
+
+        {bosArama && initialData?.stats && (
+          <CorpusStatsBar stats={initialData.stats} />
         )}
 
         {yukleniyor && (

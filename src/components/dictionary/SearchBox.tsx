@@ -36,6 +36,7 @@ export interface SearchBoxProps {
   inputRef?: React.RefObject<HTMLInputElement | null>;
   klavyeAcik?: boolean;
   setKlavyeAcik?: (v: boolean) => void;
+  externalQuery?: string;
 }
 
 export function SearchBox({
@@ -45,6 +46,7 @@ export function SearchBox({
   inputRef: externalRef,
   klavyeAcik: externalKlavyeAcik,
   setKlavyeAcik: externalSetKlavyeAcik,
+  externalQuery,
 }: SearchBoxProps) {
   const [query, setQuery] = useState('');
   const [mode, setMode] = useState('baslayan');
@@ -57,6 +59,14 @@ export function SearchBox({
   const inputRef = externalRef ?? internalRef;
   const klavyeAcik = externalKlavyeAcik ?? internalKlavyeAcik;
   const setKlavyeAcik = externalSetKlavyeAcik ?? setInternalKlavyeAcik;
+
+  useEffect(() => {
+    if (typeof externalQuery === 'string' && externalQuery.trim()) {
+      setQuery(externalQuery);
+      setSuggestions([]);
+      setSuggestionError(null);
+    }
+  }, [externalQuery]);
 
   useEffect(() => {
     const trimmed = query.trim();
@@ -224,6 +234,7 @@ export function SearchBox({
                   highContrast
                   onClick={() => handleSuggestionClick(s.word)}
                   title={s.meaningTr || s.meaningEn || s.meaningRu || ''}
+                  style={{ maxWidth: '100%', height: 'auto', minHeight: '24px', textAlign: 'left', whiteSpace: 'normal' }}
                 >
                   <strong>{s.word}</strong>
                   {s.dialect && <Text size="1" color="amber">({s.dialect})</Text>}
