@@ -5,7 +5,7 @@ import ciftler from "../../storage/snapshots/mvp2_latin_20261108/huvaj_ciftler_t
 // Palochka varyantlari (U+04C0 Ӏ, U+04CF ӏ, U+0406 І) tek bicime getirilir.
 // Yoksa dogru cevrilmis 180+ cift sırf Unicode farkindan FAIL sayilir.
 function norm(s: string): string {
-  return s.normalize('NFC').replace(/[\u0406\u04CF]/g, '\u04C0');
+  return s.normalize('NFC').replace(/[\u0406\u0456\u04CF]/g, '\u04C0');
 }
 
 describe("Huvaj Toplu Test - Gercek Motor", () => {

@@ -28,4 +28,25 @@ describe("Lexicon Tutarliligi - REV gölgelemesi yok", () => {
     if (yanlis.length > 0) console.log("KBD->ADY gölgeleme:\n  " + yanlis.slice(0, 20).join("\n  "));
     expect(yanlis).toEqual([]);
   });
+
+  it("Regresyon (AG-DICT-DIALECT-FIX-001): Huvaj lexicon anahtar ve degerlerinde U+0456/U+0406 bulunmaz", () => {
+    const badChars = /[\u0406\u0456]/;
+    const leaks: string[] = [];
+
+    for (const [ady, kbd] of Object.entries(HUVAJ_ADY_TO_KBD)) {
+      if (badChars.test(ady) || badChars.test(kbd)) {
+        leaks.push(`ADY->KBD: ${ady} => ${kbd}`);
+      }
+    }
+    for (const [kbd, ady] of Object.entries(HUVAJ_KBD_TO_ADY)) {
+      if (badChars.test(kbd) || badChars.test(ady)) {
+        leaks.push(`KBD->ADY: ${kbd} => ${ady}`);
+      }
+    }
+
+    expect(leaks).toEqual([]);
+    expect(convertAdyToKbd("пщэрыхь")).toBe("пщаф\u04CFэ");
+    expect(badChars.test(convertAdyToKbd("пщэрыхь"))).toBe(false);
+    expect(badChars.test(convertAdyToKbd("ш\u0456огъэш\u0456эгъон"))).toBe(false);
+  });
 });

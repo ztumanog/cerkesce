@@ -10,6 +10,10 @@ import { convertAdyToKbd, convertKbdToAdy } from "../lib/dialectConverter";
 
 type Cift = { bati: string; dogu: string; tr: string };
 
+function normPal(s: string): string {
+  return s.normalize("NFC").replace(/[\u0406\u0456\u04CF]/g, "\u04C0");
+}
+
 const KNOWN_CORRUPTED_GEN_BATI = new Set([
   "тятэпӏашъэхэр",
   "шіогурыхьыщ",
@@ -47,10 +51,12 @@ describe("Huvaj Genelleme - Lexicon'da olmayan dilim (kural gucu)", () => {
     const batiVaryant = new Map<string, Set<string>>();
     const doguVaryant = new Map<string, Set<string>>();
     for (const c of ciftler) {
-      if (!batiVaryant.has(c.bati)) batiVaryant.set(c.bati, new Set());
-      batiVaryant.get(c.bati)!.add(c.dogu);
-      if (!doguVaryant.has(c.dogu)) doguVaryant.set(c.dogu, new Set());
-      doguVaryant.get(c.dogu)!.add(c.bati);
+      const nb = normPal(c.bati);
+      const nd = normPal(c.dogu);
+      if (!batiVaryant.has(nb)) batiVaryant.set(nb, new Set());
+      batiVaryant.get(nb)!.add(nd);
+      if (!doguVaryant.has(nd)) doguVaryant.set(nd, new Set());
+      doguVaryant.get(nd)!.add(nb);
     }
 
     const dilim = ciftler.slice(1500).filter((c) => !isCorruptedSnapshotRow(c));
@@ -59,13 +65,15 @@ describe("Huvaj Genelleme - Lexicon'da olmayan dilim (kural gucu)", () => {
     const unexpectedErrors: string[] = [];
 
     for (const c of dilim) {
-      const out1 = convertAdyToKbd(c.bati);
-      if (batiVaryant.get(c.bati)?.has(out1)) cleanAdyCorrect++;
-      else unexpectedErrors.push(`ADY->KBD: ${c.bati} -> ${out1} (kabul: ${[...batiVaryant.get(c.bati)!].join(", ")}) [${c.tr}]`);
+      const nb = normPal(c.bati);
+      const nd = normPal(c.dogu);
+      const out1 = normPal(convertAdyToKbd(c.bati));
+      if (batiVaryant.get(nb)?.has(out1)) cleanAdyCorrect++;
+      else unexpectedErrors.push(`ADY->KBD: ${c.bati} -> ${out1} (kabul: ${[...batiVaryant.get(nb)!].join(", ")}) [${c.tr}]`);
 
-      const out2 = convertKbdToAdy(c.dogu);
-      if (doguVaryant.get(c.dogu)?.has(out2)) cleanKbdCorrect++;
-      else unexpectedErrors.push(`KBD->ADY: ${c.dogu} -> ${out2} (kabul: ${[...doguVaryant.get(c.dogu)!].join(", ")}) [${c.tr}]`);
+      const out2 = normPal(convertKbdToAdy(c.dogu));
+      if (doguVaryant.get(nd)?.has(out2)) cleanKbdCorrect++;
+      else unexpectedErrors.push(`KBD->ADY: ${c.dogu} -> ${out2} (kabul: ${[...doguVaryant.get(nd)!].join(", ")}) [${c.tr}]`);
     }
 
     console.log(`\nGENELLEME TEMIZ 1'e N (1500-${ciftler.length}, temiz=${dilim.length}): ADY->KBD ${cleanAdyCorrect}/${dilim.length}, KBD->ADY ${cleanKbdCorrect}/${dilim.length}`);
