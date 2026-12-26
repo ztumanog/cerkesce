@@ -63,7 +63,27 @@ const manifestData: ManifestKaydi[] = Array.isArray(hamManifest)
     hamManifest.data ||
     [];
 
-const morphemeSources = morphemeSourceRegistry.sources;
+interface MorphemePageEvidence {
+  recordId: string;
+  proposedId?: string;
+  form: string;
+  locator: string;
+  relation: string;
+  summary: string;
+}
+
+interface MorphemeSourceKaydi {
+  sourceId: string;
+  author: string;
+  title: string;
+  year: number;
+  publisher: string;
+  citation: string;
+  bibliographicVerification: string;
+  pageEvidence: MorphemePageEvidence[];
+}
+
+const morphemeSources: MorphemeSourceKaydi[] = morphemeSourceRegistry.sources;
 
 function metin(
   ...degerler: Array<string | number | null | undefined>

@@ -6846,28 +6846,23 @@
     }
   },
   {
-    "idStatus": "PROPOSED",
-    "id": null,
-    "legacyId": "R-DZHY",
+    "idStatus": "CONFIRMED",
+    "id": "M-DZHY",
     "legacyIds": [
       "R-DZHY"
     ],
-    "proposedId": "M-DZHY",
-    "collisionTypes": [],
-    "expertApproval": "PENDING",
     "form": "джы",
     "ipa": "/d͡ʒə/",
     "gloss": "şimdi",
-    "role": "unclassified",
-    "autonomy": "unknown",
-    "attachment": "unspecified",
+    "role": "lexical_word",
+    "autonomy": "free",
+    "attachment": "free",
     "wordClass": "adverb",
-    "dialectScope": "unspecified",
-    "translations": {
-      "tr": "şimdi",
-      "en": "now"
+    "dialectScope": "both",
+    "dialectEquivalents": {
+      "adyghe": "джы",
+      "kabardian": "иджы"
     },
-    "morphFunction": "temporal",
     "exampleLexemeIds": [
       "L-DZHY"
     ],
@@ -6878,8 +6873,30 @@
         "evidenceType": "bibliographic",
         "verification": "verified_page",
         "reviewNote": "джы (ADY) ve мыджы (KBD) 'şimdi' karşılaştırılır; KBD biçimi sayfada мыджы olarak verilir."
+      },
+      {
+        "sourceId": "ROGAVA_KERASHEVA_1966",
+        "locator": "s. 181",
+        "evidenceType": "bibliographic",
+        "verification": "verified_page",
+        "reviewNote": "AG-DICT-M3-EVIDENCE-DECISION-092: § 220 zaman zarfı ADY джы 'şimdi'."
+      },
+      {
+        "sourceId": "GKLJA_1970",
+        "locator": "s. 195",
+        "evidenceType": "bibliographic",
+        "verification": "verified_page",
+        "reviewNote": "AG-DICT-M3-EVIDENCE-DECISION-092: KBD zaman zarfı иджы 'şimdi'."
+      },
+      {
+        "sourceId": "KCHYA_2VOL",
+        "locator": "s. 274",
+        "evidenceType": "bibliographic",
+        "verification": "verified_page",
+        "reviewNote": "AG-DICT-M3-EVIDENCE-DECISION-092: KBD иджы zaman zarfı teyidi."
       }
     ],
+    "notes": "[092 CONFIRMED] ADY джы / KBD иджы zaman zarfı.",
     "legacy": {
       "id": "R-DZHY",
       "form": "джы",
@@ -6895,33 +6912,43 @@
     }
   },
   {
-    "idStatus": "PROPOSED",
-    "id": null,
-    "legacyId": "R-KHET",
+    "idStatus": "CONFIRMED",
+    "id": "M-KHET",
     "legacyIds": [
       "R-KHET"
     ],
-    "proposedId": "M-KHET",
-    "collisionTypes": [
-      "ROOT_ID_COLLISION"
-    ],
-    "expertApproval": "PENDING",
     "form": "хэт",
     "ipa": "/xat/",
     "gloss": "kim?",
-    "role": "unclassified",
-    "autonomy": "unknown",
-    "attachment": "unspecified",
+    "role": "lexical_word",
+    "autonomy": "free",
+    "attachment": "free",
     "wordClass": "pronoun",
-    "dialectScope": "unspecified",
-    "translations": {
-      "tr": "kim?",
-      "en": "who?"
+    "dialectScope": "both",
+    "dialectEquivalents": {
+      "adyghe": "хэт",
+      "kabardian": "хэт"
     },
-    "morphFunction": "interrogative",
     "exampleLexemeIds": [
       "L-KHET"
     ],
+    "sources": [
+      {
+        "sourceId": "ROGAVA_KERASHEVA_1966",
+        "locator": "s. 51",
+        "evidenceType": "bibliographic",
+        "verification": "verified_page",
+        "reviewNote": "AG-DICT-M3-EVIDENCE-DECISION-092: ADY insan sınıfı soru zamiri хэт 'kim?'."
+      },
+      {
+        "sourceId": "GKLJA_1957",
+        "locator": "s. 86",
+        "evidenceType": "bibliographic",
+        "verification": "verified_page",
+        "reviewNote": "AG-DICT-M3-EVIDENCE-DECISION-092: KBD insan sınıfı soru zamiri хэт?."
+      }
+    ],
+    "notes": "[092 CONFIRMED] İnsan sınıfı soru zamiri. roots.json R-KHET (хъэтӀ) ayrı ad uzayında dokunulmadan korunur.",
     "legacy": {
       "id": "R-KHET",
       "form": "хэт",
@@ -6937,31 +6964,43 @@
     }
   },
   {
-    "idStatus": "PROPOSED",
-    "id": null,
-    "legacyId": "R-ARY",
+    "idStatus": "CONFIRMED",
+    "id": "M-ARY",
     "legacyIds": [
       "R-ARY"
     ],
-    "proposedId": "M-ARY",
-    "collisionTypes": [],
-    "expertApproval": "PENDING",
     "form": "ары",
     "ipa": "/aːrə/",
     "gloss": "evet / odur",
-    "role": "unclassified",
-    "autonomy": "unknown",
-    "attachment": "unspecified",
+    "role": "lexical_word",
+    "autonomy": "free",
+    "attachment": "free",
     "wordClass": "particle",
-    "dialectScope": "unspecified",
-    "translations": {
-      "tr": "evet / odur",
-      "en": "yes / that is"
+    "dialectScope": "adyghe",
+    "dialectEquivalents": {
+      "adyghe": "ары",
+      "kabardian": "аращ"
     },
-    "morphFunction": "affirmative",
     "exampleLexemeIds": [
       "L-ARY"
     ],
+    "sources": [
+      {
+        "sourceId": "GUNCHOKOVA_TERCHUKOVA_2010",
+        "locator": "s. 31",
+        "evidenceType": "bibliographic",
+        "verification": "verified_page",
+        "reviewNote": "AG-DICT-M3-EVIDENCE-DECISION-092: ADY bağımsız onay parçacığı ары 'evet'."
+      },
+      {
+        "sourceId": "ROGAVA_KERASHEVA_1966",
+        "locator": "s. 43",
+        "evidenceType": "bibliographic",
+        "verification": "verified_page",
+        "reviewNote": "AG-DICT-M3-EVIDENCE-DECISION-092: ADY kopula/onay parçacığı tanıklığı."
+      }
+    ],
+    "notes": "[092 CONFIRMED] ADY onay/kopula parçacığı ары. KBD аращ (R-ARA) ayrı olarak bekletiliyor.",
     "legacy": {
       "id": "R-ARY",
       "form": "ары",
@@ -7057,31 +7096,39 @@
     }
   },
   {
-    "idStatus": "PROPOSED",
-    "id": null,
-    "legacyId": "R-EZY",
+    "idStatus": "CONFIRMED",
+    "id": "M-EZY",
     "legacyIds": [
       "R-EZY"
     ],
-    "proposedId": "M-EZY",
-    "collisionTypes": [],
-    "expertApproval": "PENDING",
     "form": "езы",
     "ipa": "/jazə/",
     "gloss": "kendi",
-    "role": "unclassified",
-    "autonomy": "unknown",
-    "attachment": "unspecified",
+    "role": "lexical_word",
+    "autonomy": "free",
+    "attachment": "free",
     "wordClass": "pronoun",
-    "dialectScope": "unspecified",
-    "translations": {
-      "tr": "kendi",
-      "en": "self"
-    },
-    "morphFunction": "reflexive",
+    "dialectScope": "kabardian",
     "exampleLexemeIds": [
       "L-EZY"
     ],
+    "sources": [
+      {
+        "sourceId": "GKLJA_1970",
+        "locator": "s. 113",
+        "evidenceType": "bibliographic",
+        "verification": "verified_page",
+        "reviewNote": "AG-DICT-M3-EVIDENCE-DECISION-092: KBD belirleyici/dönüşlü zamir езы 'kendi'."
+      },
+      {
+        "sourceId": "KCHYA_2VOL",
+        "locator": "s. 104",
+        "evidenceType": "bibliographic",
+        "verification": "verified_page",
+        "reviewNote": "AG-DICT-M3-EVIDENCE-DECISION-092: е- 3. şahıs kökü + зы açıklaması teyidi."
+      }
+    ],
+    "notes": "[092 CONFIRMED] KBD belirleyici/dönüşlü zamir езы 'kendi'.",
     "legacy": {
       "id": "R-EZY",
       "form": "езы",
@@ -7097,33 +7144,43 @@
     }
   },
   {
-    "idStatus": "PROPOSED",
-    "id": null,
-    "legacyId": "R-SER",
+    "idStatus": "CONFIRMED",
+    "id": "M-SER",
     "legacyIds": [
       "R-SER"
     ],
-    "proposedId": "M-SER",
-    "collisionTypes": [
-      "ROOT_ID_COLLISION"
-    ],
-    "expertApproval": "PENDING",
     "form": "сэры",
     "ipa": "/sarə/",
     "gloss": "ben kendim",
-    "role": "unclassified",
-    "autonomy": "unknown",
-    "attachment": "unspecified",
+    "role": "lexical_word",
+    "autonomy": "free",
+    "attachment": "free",
     "wordClass": "pronoun",
-    "dialectScope": "unspecified",
-    "translations": {
-      "tr": "ben kendim",
-      "en": "I myself"
+    "dialectScope": "both",
+    "dialectEquivalents": {
+      "adyghe": "сэры",
+      "kabardian": "сэры"
     },
-    "morphFunction": "emphatic",
     "exampleLexemeIds": [
       "L-SE"
     ],
+    "sources": [
+      {
+        "sourceId": "KUMAKHOV_1971",
+        "locator": "s. 23, 48",
+        "evidenceType": "bibliographic",
+        "verification": "verified_page",
+        "reviewNote": "AG-DICT-M3-EVIDENCE-DECISION-092: 1. tekil yüklemli/vurgulu zamir сэры ve -ры formativi."
+      },
+      {
+        "sourceId": "ROGAVA_KERASHEVA_1966",
+        "locator": "s. 49",
+        "evidenceType": "bibliographic",
+        "verification": "verified_page",
+        "reviewNote": "AG-DICT-M3-EVIDENCE-DECISION-092: ADY bağlaç öncesi vurgulu biçim сэры-рэ."
+      }
+    ],
+    "notes": "[092 CONFIRMED] 1. tekil yüklemli/vurgulu zamir. roots.json R-SER (ser) ayrı ad uzayında dokunulmadan korunur.",
     "legacy": {
       "id": "R-SER",
       "form": "сэры",
@@ -7139,31 +7196,32 @@
     }
   },
   {
-    "idStatus": "PROPOSED",
-    "id": null,
-    "legacyId": "R-ZYR",
+    "idStatus": "CONFIRMED",
+    "id": "M-ZYR",
     "legacyIds": [
       "R-ZYR"
     ],
-    "proposedId": "M-ZYR",
-    "collisionTypes": [],
-    "expertApproval": "PENDING",
     "form": "зыри",
     "ipa": "/zəri/",
     "gloss": "hiçbiri",
-    "role": "unclassified",
-    "autonomy": "unknown",
-    "attachment": "unspecified",
+    "role": "lexical_word",
+    "autonomy": "free",
+    "attachment": "free",
     "wordClass": "pronoun",
-    "dialectScope": "unspecified",
-    "translations": {
-      "tr": "hiçbiri",
-      "en": "none"
-    },
-    "morphFunction": "negative",
+    "dialectScope": "kabardian",
     "exampleLexemeIds": [
       "L-ZYRI"
     ],
+    "sources": [
+      {
+        "sourceId": "KCHYA_2VOL",
+        "locator": "s. 192, 199",
+        "evidenceType": "bibliographic",
+        "verification": "verified_page",
+        "reviewNote": "AG-DICT-M3-EVIDENCE-DECISION-092: KBD olumsuz zamir зыри 'hiç kimse, hiçbir şey'."
+      }
+    ],
+    "notes": "[092 CONFIRMED] KBD olumsuz zamir зыри 'hiç kimse, hiçbir şey'.",
     "legacy": {
       "id": "R-ZYR",
       "form": "зыри",
@@ -7179,33 +7237,50 @@
     }
   },
   {
-    "idStatus": "PROPOSED",
-    "id": null,
-    "legacyId": "R-AUE",
+    "idStatus": "CONFIRMED",
+    "id": "M-AUE",
     "legacyIds": [
       "R-AUE"
     ],
-    "proposedId": "M-AUE",
-    "collisionTypes": [
-      "ROOT_ID_COLLISION"
-    ],
-    "expertApproval": "PENDING",
     "form": "ауэ",
     "ipa": "/aːwa/",
     "gloss": "ama / fakat",
-    "role": "unclassified",
-    "autonomy": "unknown",
-    "attachment": "unspecified",
+    "role": "lexical_word",
+    "autonomy": "free",
+    "attachment": "free",
     "wordClass": "conjunction",
-    "dialectScope": "unspecified",
-    "translations": {
-      "tr": "ama / fakat",
-      "en": "but"
+    "dialectScope": "both",
+    "dialectEquivalents": {
+      "adyghe": "ау",
+      "kabardian": "ауэ"
     },
-    "morphFunction": "contrast",
     "exampleLexemeIds": [
       "L-AUE"
     ],
+    "sources": [
+      {
+        "sourceId": "YAKOVLEV_1948",
+        "locator": "s. 120",
+        "evidenceType": "bibliographic",
+        "verification": "verified_page",
+        "reviewNote": "AG-DICT-M3-EVIDENCE-DECISION-092: KBD karşıtlık bağlacı ауэ 'ama'."
+      },
+      {
+        "sourceId": "KUMAKHOV_1989",
+        "locator": "gl. 7, s. 4",
+        "evidenceType": "bibliographic",
+        "verification": "verified_page",
+        "reviewNote": "AG-DICT-M3-EVIDENCE-DECISION-092: Ortak Çerkesçe (общеадыг.) karşıtlık bağlacı ауэ."
+      },
+      {
+        "sourceId": "KCHYA_2VOL",
+        "locator": "s. 280",
+        "evidenceType": "bibliographic",
+        "verification": "verified_page",
+        "reviewNote": "AG-DICT-M3-EVIDENCE-DECISION-092: İşlevsel bağlaç ауэ teyidi."
+      }
+    ],
+    "notes": "[092 CONFIRMED] Ortak Çerkesçe karşıtlık bağlacı ауэ / ау. roots.json R-AUE ayrı ad uzayında dokunulmadan korunur.",
     "legacy": {
       "id": "R-AUE",
       "form": "ауэ",
@@ -7221,31 +7296,43 @@
     }
   },
   {
-    "idStatus": "PROPOSED",
-    "id": null,
-    "legacyId": "R-SI",
+    "idStatus": "CONFIRMED",
+    "id": "M-SI",
     "legacyIds": [
       "R-SI"
     ],
-    "proposedId": "M-SI",
-    "collisionTypes": [],
-    "expertApproval": "PENDING",
     "form": "си-",
     "ipa": "/si/",
     "gloss": "benim (1. tekil iyelik)",
-    "role": "unclassified",
-    "autonomy": "unknown",
+    "role": "inflectional",
+    "autonomy": "bound",
     "attachment": "prefix",
-    "dialectScope": "unspecified",
-    "translations": {
-      "tr": "benim (1. tekil iyelik)",
-      "en": "my (1sg possessive)"
+    "dialectScope": "both",
+    "dialectEquivalents": {
+      "adyghe": "си-",
+      "kabardian": "си-"
     },
-    "morphFunction": "possessive",
     "exampleLexemeIds": [
       "L-SIRIE",
       "L-SIYAUZH"
     ],
+    "sources": [
+      {
+        "sourceId": "GKLJA_1970",
+        "locator": "s. 110",
+        "evidenceType": "bibliographic",
+        "verification": "verified_page",
+        "reviewNote": "AG-DICT-M3-EVIDENCE-DECISION-092: 1. tekil iyelik (posesif) öneki си-."
+      },
+      {
+        "sourceId": "KUMAKHOV_1971",
+        "locator": "s. 28",
+        "evidenceType": "bibliographic",
+        "verification": "verified_page",
+        "reviewNote": "AG-DICT-M3-EVIDENCE-DECISION-092: си- iyelik önekinin artzamanlı kökeni."
+      }
+    ],
+    "notes": "[092 CONFIRMED] 1. tekil iyelik öneki си-.",
     "legacy": {
       "id": "R-SI",
       "form": "си-",
@@ -7262,30 +7349,42 @@
     }
   },
   {
-    "idStatus": "PROPOSED",
-    "id": null,
-    "legacyId": "R-UI",
+    "idStatus": "CONFIRMED",
+    "id": "M-UI",
     "legacyIds": [
       "R-UI"
     ],
-    "proposedId": "M-UI",
-    "collisionTypes": [],
-    "expertApproval": "PENDING",
     "form": "уи-",
     "ipa": "/wi/",
     "gloss": "senin (2. tekil iyelik)",
-    "role": "unclassified",
-    "autonomy": "unknown",
+    "role": "inflectional",
+    "autonomy": "bound",
     "attachment": "prefix",
-    "dialectScope": "unspecified",
-    "translations": {
-      "tr": "senin (2. tekil iyelik)",
-      "en": "your (2sg possessive)"
+    "dialectScope": "both",
+    "dialectEquivalents": {
+      "adyghe": "уи-",
+      "kabardian": "уи-"
     },
-    "morphFunction": "possessive",
     "exampleLexemeIds": [
       "L-UI-EN"
     ],
+    "sources": [
+      {
+        "sourceId": "GKLJA_1970",
+        "locator": "s. 110",
+        "evidenceType": "bibliographic",
+        "verification": "verified_page",
+        "reviewNote": "AG-DICT-M3-EVIDENCE-DECISION-092: 2. tekil iyelik (posesif) öneki уи-."
+      },
+      {
+        "sourceId": "ROGAVA_KERASHEVA_1966",
+        "locator": "s. 205",
+        "evidenceType": "bibliographic",
+        "verification": "verified_page",
+        "reviewNote": "AG-DICT-M3-EVIDENCE-DECISION-092: ADY 2. tekil iyelik öneki уи-унэ."
+      }
+    ],
+    "notes": "[092 CONFIRMED] 2. tekil iyelik öneki уи-.",
     "legacy": {
       "id": "R-UI",
       "form": "уи-",
@@ -7301,27 +7400,22 @@
     }
   },
   {
-    "idStatus": "PROPOSED",
-    "id": null,
-    "legacyId": "R-ZI",
+    "idStatus": "CONFIRMED",
+    "id": "M-ZI",
     "legacyIds": [
       "R-ZI"
     ],
-    "proposedId": "M-ZI",
-    "collisionTypes": [],
-    "expertApproval": "PENDING",
     "form": "зи-",
     "ipa": "/zi/",
     "gloss": "kendinin (dönüşlü iyelik)",
-    "role": "unclassified",
-    "autonomy": "unknown",
+    "role": "inflectional",
+    "autonomy": "bound",
     "attachment": "prefix",
-    "dialectScope": "unspecified",
-    "translations": {
-      "tr": "kendinin (dönüşlü iyelik)",
-      "en": "own (reflexive possessive)"
+    "dialectScope": "both",
+    "dialectEquivalents": {
+      "adyghe": "зи-",
+      "kabardian": "зи-"
     },
-    "morphFunction": "possessive",
     "exampleLexemeIds": [
       "L-ZIUSHEN",
       "L-WIKT-KBD-35106",
@@ -7336,8 +7430,23 @@
         "evidenceType": "bibliographic",
         "verification": "verified_page",
         "reviewNote": "зи- iyelik öneki ADY/KBD ayrımıyla açıklanır; bu, önerilen R-ZI → M-ZI iyelik kimliğini destekler."
+      },
+      {
+        "sourceId": "KCHYA_2VOL",
+        "locator": "s. 92",
+        "evidenceType": "bibliographic",
+        "verification": "verified_page",
+        "reviewNote": "AG-DICT-M3-EVIDENCE-DECISION-092: Göreli iyelik öneki зи-."
+      },
+      {
+        "sourceId": "KUMAKHOV_1971",
+        "locator": "s. 27",
+        "evidenceType": "bibliographic",
+        "verification": "verified_page",
+        "reviewNote": "AG-DICT-M3-EVIDENCE-DECISION-092: зи- (ayrılabilir) vs зы- (ayrılamaz) iyelik ayrımı."
       }
     ],
+    "notes": "[092 CONFIRMED] Göreli/ayrılabilir iyelik öneki зи- (зы- ayrılamaz/dönüşlü kayıttan ayrı).",
     "legacy": {
       "id": "R-ZI",
       "form": "зи-",
@@ -7357,33 +7466,45 @@
     }
   },
   {
-    "idStatus": "PROPOSED",
-    "id": null,
-    "legacyId": "R-DI",
+    "idStatus": "CONFIRMED",
+    "id": "M-DI",
     "legacyIds": [
       "R-DI"
     ],
-    "proposedId": "M-DI",
-    "collisionTypes": [],
-    "expertApproval": "PENDING",
     "form": "ди-",
     "ipa": "/di/",
     "gloss": "bizim (1. cogul iyelik)",
-    "role": "unclassified",
-    "autonomy": "unknown",
+    "role": "inflectional",
+    "autonomy": "bound",
     "attachment": "prefix",
-    "dialectScope": "unspecified",
-    "translations": {
-      "tr": "bizim (1. cogul iyelik)",
-      "en": "our (1pl possessive)"
+    "dialectScope": "kabardian",
+    "dialectEquivalents": {
+      "kabardian": "ди-",
+      "adyghe": "ти-"
     },
-    "morphFunction": "possessive",
     "exampleLexemeIds": [
       "L-DIDZHEY",
       "L-VERIFIED-02073",
       "L-VERIFIED-01174",
       "L-KBD-00960"
     ],
+    "sources": [
+      {
+        "sourceId": "KCHYA_2VOL",
+        "locator": "s. 92",
+        "evidenceType": "bibliographic",
+        "verification": "verified_page",
+        "reviewNote": "AG-DICT-M3-EVIDENCE-DECISION-092: KBD 1. çoğul iyelik öneki ди-."
+      },
+      {
+        "sourceId": "URUSOV_1980",
+        "locator": "s. 145",
+        "evidenceType": "bibliographic",
+        "verification": "verified_page",
+        "reviewNote": "AG-DICT-M3-EVIDENCE-DECISION-092: KBD ди- / ADY ти- 1. çoğul iyelik denkliği (ди-тхылъ / ти-тхылъ)."
+      }
+    ],
+    "notes": "[092 CONFIRMED] KBD 1. çoğul iyelik öneki ди- (ADY karşılığı ти-).",
     "legacy": {
       "id": "R-DI",
       "form": "ди-",

@@ -28,16 +28,14 @@
           "summary": "Küçültme işlevi, iki lehçedeki biçimler ve doğrudan örnekler."
         },
         {
-          "recordId": "R-DZHY",
-          "proposedId": "M-DZHY",
+          "recordId": "M-DZHY",
           "form": "джы / мыджы",
           "locator": "s. 67",
           "relation": "supports",
           "summary": "Adığece джы ve Kabardeyce мыджы biçimleri 'şimdi' anlamında karşılaştırılır."
         },
         {
-          "recordId": "R-ZI",
-          "proposedId": "M-ZI",
+          "recordId": "M-ZI",
           "form": "зи-",
           "locator": "s. 40",
           "relation": "supports",
@@ -63,6 +61,287 @@
           "locator": "s. 73",
           "relation": "contrast",
           "summary": "Sayfadaki biçim ettirgen önektir; M-GHE kaydının 'tut-/iste-' anlamını desteklemez."
+        },
+        {
+          "recordId": "M-AUE",
+          "form": "ауэ / ау",
+          "locator": "gl. 7, s. 4",
+          "relation": "supports",
+          "summary": "Ortak Çerkesçe (общеадыг.) karşıtlık bağlacı ауэ tanıklığı."
+        }
+      ]
+    },
+    {
+      "sourceId": "ROGAVA_KERASHEVA_1966",
+      "author": "G. V. Rogava, Z. I. Kerasheva (Г. В. Рогава, З. И. Керашева)",
+      "title": "Грамматика адыгейского языка",
+      "transliteratedTitle": "Grammatika adygejskogo jazyka",
+      "year": 1966,
+      "publisher": "Krasnodar–Maykop: Краснодарское книжное издательство",
+      "citation": "Rogava, G. V., & Kerasheva, Z. I. 1966. Grammatika adygejskogo jazyka. Krasnodar–Maykop: Krasnodarskoe knizhnoe izdatel'stvo.",
+      "work": "Rogava, G. V., & Kerasheva, Z. I. 1966. Grammatika adygejskogo jazyka. Krasnodar–Maykop: Krasnodarskoe knizhnoe izdatel'stvo.",
+      "bibliographicVerification": "verified_entry",
+      "evidenceType": "bibliographic",
+      "notes": "AG-DICT-M3-EVIDENCE-DECISION-092 kapsamında doğrulanan Adığece akademik gramer kaynağı.",
+      "pageEvidence": [
+        {
+          "recordId": "M-DZHY",
+          "form": "джы",
+          "locator": "s. 181",
+          "relation": "supports",
+          "summary": "§ 220 zaman zarfı: джы 'şimdi'."
+        },
+        {
+          "recordId": "M-KHET",
+          "form": "хэт",
+          "locator": "s. 51",
+          "relation": "supports",
+          "summary": "İnsan sınıfı soru zamiri хэт 'kim?'."
+        },
+        {
+          "recordId": "M-ARY",
+          "form": "ары",
+          "locator": "s. 43",
+          "relation": "supports",
+          "summary": "Adığece kopula/onay parçacığı ары kullanım tanıklığı."
+        },
+        {
+          "recordId": "M-SER",
+          "form": "сэры",
+          "locator": "s. 49",
+          "relation": "supports",
+          "summary": "Bağlaç öncesi vurgulu 1. tekil zamir biçimi сэры-рэ."
+        },
+        {
+          "recordId": "M-UI",
+          "form": "уи-",
+          "locator": "s. 205",
+          "relation": "supports",
+          "summary": "Adığece 2. tekil iyelik öneki уи-унэ."
+        }
+      ]
+    },
+    {
+      "sourceId": "GKLJA_1957",
+      "author": "AN SSSR (Академия наук СССР)",
+      "title": "Грамматика кабардино-черкесского литературного языка",
+      "transliteratedTitle": "Grammatika kabardino-čerkesskogo literaturnogo jazyka",
+      "year": 1957,
+      "publisher": "Moscow: Издательство Академии наук СССР",
+      "citation": "AN SSSR. 1957. Grammatika kabardino-čerkesskogo literaturnogo jazyka. Moscow: Izdatel'stvo Akademii nauk SSSR.",
+      "work": "AN SSSR. 1957. Grammatika kabardino-čerkesskogo literaturnogo jazyka. Moscow: Izdatel'stvo Akademii nauk SSSR.",
+      "bibliographicVerification": "verified_entry",
+      "evidenceType": "bibliographic",
+      "notes": "AG-DICT-M3-EVIDENCE-DECISION-092 kapsamında doğrulanan Kabardey-Çerkesçe akademik gramer kaynağı (1957).",
+      "pageEvidence": [
+        {
+          "recordId": "M-KHET",
+          "form": "хэт",
+          "locator": "s. 86",
+          "relation": "supports",
+          "summary": "İnsan sınıfına ait soru zamiri хэт?."
+        }
+      ]
+    },
+    {
+      "sourceId": "GKLJA_1970",
+      "author": "Collective / Nauka (Коллектив авторов)",
+      "title": "Грамматика кабардино-черкесского литературного языка. Часть I: Фонетика и морфология",
+      "transliteratedTitle": "Grammatika kabardino-čerkesskogo literaturnogo jazyka. Čast' I: Fonetika i morfologija",
+      "year": 1970,
+      "publisher": "Moscow: Наука",
+      "citation": "Grammatika kabardino-čerkesskogo literaturnogo jazyka. Čast' I: Fonetika i morfologija. 1970. Moscow: Nauka.",
+      "work": "Grammatika kabardino-čerkesskogo literaturnogo jazyka. Čast' I: Fonetika i morfologija. 1970. Moscow: Nauka.",
+      "bibliographicVerification": "verified_entry",
+      "evidenceType": "bibliographic",
+      "notes": "AG-DICT-M3-EVIDENCE-DECISION-092 kapsamında doğrulanan Kabardey-Çerkesçe akademik gramer kaynağı (1970).",
+      "pageEvidence": [
+        {
+          "recordId": "M-DZHY",
+          "form": "иджы",
+          "locator": "s. 195",
+          "relation": "supports",
+          "summary": "Kabardeyce zaman zarfı иджы 'şimdi'."
+        },
+        {
+          "recordId": "M-EZY",
+          "form": "езы",
+          "locator": "s. 113",
+          "relation": "supports",
+          "summary": "Belirleyici/dönüşlü zamir езы 'kendi' (е- 3. şahıs kökü)."
+        },
+        {
+          "recordId": "M-SI",
+          "form": "си-",
+          "locator": "s. 110",
+          "relation": "supports",
+          "summary": "1. tekil iyelik (posesif) öneki си-."
+        },
+        {
+          "recordId": "M-UI",
+          "form": "уи-",
+          "locator": "s. 110",
+          "relation": "supports",
+          "summary": "2. tekil iyelik (posesif) öneki уи-."
+        }
+      ]
+    },
+    {
+      "sourceId": "KCHYA_2VOL",
+      "author": "M. A. Kumakhov (ed.) (М. А. Кумахов, гл. ред.)",
+      "title": "Кабардино-черкесский язык. В двух томах",
+      "transliteratedTitle": "Kabardino-čerkesskij jazyk. V dvukh tomakh",
+      "year": 2013,
+      "publisher": "Nalchik: ИГИ Правительства КБР и КБНЦ РАН",
+      "citation": "Kumakhov, M. A. (ed.). 2013. Kabardino-čerkesskij jazyk. V dvukh tomakh. Nalchik: IGI Pravitel'stva KBR i KBNTs RAN.",
+      "work": "Kumakhov, M. A. (ed.). 2013. Kabardino-čerkesskij jazyk. V dvukh tomakh. Nalchik: IGI Pravitel'stva KBR i KBNTs RAN.",
+      "bibliographicVerification": "verified_entry",
+      "evidenceType": "bibliographic",
+      "notes": "AG-DICT-M3-EVIDENCE-DECISION-092 kapsamında doğrulanan iki ciltlik Kabardey-Çerkesçe referans eseri.",
+      "pageEvidence": [
+        {
+          "recordId": "M-DZHY",
+          "form": "иджы",
+          "locator": "s. 274",
+          "relation": "supports",
+          "summary": "Kabardeyce zaman zarfı иджы 'şimdi'."
+        },
+        {
+          "recordId": "M-EZY",
+          "form": "езы",
+          "locator": "s. 104",
+          "relation": "supports",
+          "summary": "Belirleyici zamir езы 'kendi' (е- 3. şahıs kökü + зы)."
+        },
+        {
+          "recordId": "M-ZYR",
+          "form": "зыри",
+          "locator": "s. 192, 199",
+          "relation": "supports",
+          "summary": "Olumsuz zamir зыри 'hiç kimse, hiçbir şey'."
+        },
+        {
+          "recordId": "M-AUE",
+          "form": "ауэ",
+          "locator": "s. 280",
+          "relation": "supports",
+          "summary": "İşlevsel karşıtlık bağlacı ауэ 'ama'."
+        },
+        {
+          "recordId": "M-ZI",
+          "form": "зи-",
+          "locator": "s. 92",
+          "relation": "supports",
+          "summary": "Göreli iyelik öneki зи-."
+        },
+        {
+          "recordId": "M-DI",
+          "form": "ди-",
+          "locator": "s. 92",
+          "relation": "supports",
+          "summary": "Kabardeyce 1. çoğul iyelik öneki ди-."
+        }
+      ]
+    },
+    {
+      "sourceId": "KUMAKHOV_1971",
+      "author": "Mukhadin A. Kumakhov (М. А. Кумахов)",
+      "title": "Словоизменение адыгских языков",
+      "transliteratedTitle": "Slovoizmenenie adygskikh jazykov",
+      "year": 1971,
+      "publisher": "Moscow: Наука",
+      "citation": "Kumakhov, Mukhadin A. 1971. Slovoizmenenie adygskikh jazykov. Moscow: Nauka.",
+      "work": "Kumakhov, Mukhadin A. 1971. Slovoizmenenie adygskikh jazykov. Moscow: Nauka.",
+      "bibliographicVerification": "verified_entry",
+      "evidenceType": "bibliographic",
+      "notes": "AG-DICT-M3-EVIDENCE-DECISION-092 kapsamında doğrulanan Adığe dilleri çekim morfolojisi kaynağı.",
+      "pageEvidence": [
+        {
+          "recordId": "M-SER",
+          "form": "сэры",
+          "locator": "s. 23, 48",
+          "relation": "supports",
+          "summary": "1. tekil yüklemli/vurgulu zamir сэры ve -ры formativi."
+        },
+        {
+          "recordId": "M-SI",
+          "form": "си-",
+          "locator": "s. 28",
+          "relation": "supports",
+          "summary": "1. tekil iyelik öneki си- artzamanlı köken açıklaması."
+        },
+        {
+          "recordId": "M-ZI",
+          "form": "зи-",
+          "locator": "s. 27",
+          "relation": "supports",
+          "summary": "зи- (ayrılabilir iyelik) vs зы- (ayrılamaz iyelik) ayrımı."
+        }
+      ]
+    },
+    {
+      "sourceId": "YAKOVLEV_1948",
+      "author": "N. F. Yakovlev (Н. Ф. Яковлев)",
+      "title": "Грамматика литературного кабардино-черкесского языка",
+      "transliteratedTitle": "Grammatika literaturnogo kabardino-čerkesskogo jazyka",
+      "year": 1948,
+      "publisher": "Moscow–Leningrad: Издательство Академии наук СССР",
+      "citation": "Yakovlev, N. F. 1948. Grammatika literaturnogo kabardino-čerkesskogo jazyka. Moscow–Leningrad: Izdatel'stvo Akademii nauk SSSR.",
+      "work": "Yakovlev, N. F. 1948. Grammatika literaturnogo kabardino-čerkesskogo jazyka. Moscow–Leningrad: Izdatel'stvo Akademii nauk SSSR.",
+      "bibliographicVerification": "verified_entry",
+      "evidenceType": "bibliographic",
+      "notes": "AG-DICT-M3-EVIDENCE-DECISION-092 kapsamında doğrulanan Kabardey-Çerkesçe gramer kaynağı (1948).",
+      "pageEvidence": [
+        {
+          "recordId": "M-AUE",
+          "form": "ауэ",
+          "locator": "s. 120",
+          "relation": "supports",
+          "summary": "Karşıtlık bağlacı ауэ 'ama'."
+        }
+      ]
+    },
+    {
+      "sourceId": "URUSOV_1980",
+      "author": "Kh. Sh. Urusov (Х. Ш. Урусов)",
+      "title": "Морфемика адыгских языков",
+      "transliteratedTitle": "Morfemika adygskikh jazykov",
+      "year": 1980,
+      "publisher": "Nalchik: КБНИИ ИФЭ",
+      "citation": "Urusov, Kh. Sh. 1980. Morfemika adygskikh jazykov. Nalchik: KBNII IFE.",
+      "work": "Urusov, Kh. Sh. 1980. Morfemika adygskikh jazykov. Nalchik: KBNII IFE.",
+      "bibliographicVerification": "verified_entry",
+      "evidenceType": "bibliographic",
+      "notes": "AG-DICT-M3-EVIDENCE-DECISION-092 kapsamında doğrulanan Adığe dilleri morfemika kaynağı (1980).",
+      "pageEvidence": [
+        {
+          "recordId": "M-DI",
+          "form": "ди- / ти-",
+          "locator": "s. 145",
+          "relation": "supports",
+          "summary": "1. çoğul iyelik öneki denkliği: KBD ди-тхылъ / ADY ти-тхылъ."
+        }
+      ]
+    },
+    {
+      "sourceId": "GUNCHOKOVA_TERCHUKOVA_2010",
+      "author": "M. A. Gunchokova, L. P. Terchukova (М. А. Гунчокова, Л. П. Терчукова)",
+      "title": "Изучаем адыгейский язык",
+      "transliteratedTitle": "Izučaem adygejskij jazyk",
+      "year": 2010,
+      "publisher": "Maykop",
+      "citation": "Gunchokova, M. A., & Terchukova, L. P. 2010. Izučaem adygejskij jazyk. Maykop.",
+      "work": "Gunchokova, M. A., & Terchukova, L. P. 2010. Izučaem adygejskij jazyk. Maykop.",
+      "bibliographicVerification": "verified_entry",
+      "evidenceType": "bibliographic",
+      "notes": "AG-DICT-M3-EVIDENCE-DECISION-092 kapsamında doğrulanan Adığece öğretim kaynağı (2010).",
+      "pageEvidence": [
+        {
+          "recordId": "M-ARY",
+          "form": "ары",
+          "locator": "s. 31",
+          "relation": "supports",
+          "summary": "Adığece bağımsız onay parçacığı ары 'evet'."
         }
       ]
     }

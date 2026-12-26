@@ -117,7 +117,7 @@ describe('AG-DICT-ADY-MORPH-EVIDENCE-031 — M3 V2 ADY morpheme regressions', ()
     expect(new Set(confirmedIds).size).toBe(confirmedIds.length);
     const holdIds = v2.filter((r) => r.idStatus === 'HOLD').map((r) => r.legacyId);
     expect(holdIds).toContain('R-GE');
-    expect(v2.filter((r) => r.idStatus === 'PROPOSED')).toHaveLength(14);
+    expect(v2.filter((r) => r.idStatus === 'PROPOSED')).toHaveLength(3);
 
     for (const rel of [
       'src/domain/morphology/VerbPrefixDecompiler.ts',

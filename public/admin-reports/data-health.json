@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-26T23:08:31.011Z",
+  "generatedAt": "2026-12-26T23:45:49.164Z",
   "schemaVersion": "data-health-v2",
-  "gitCommit": "7717719d",
+  "gitCommit": "d405a5c1",
   "lexemes": 48729,
   "roots": 4671,
   "wordFamilies": 7949,
@@ -312,14 +312,14 @@
     "m3Inventory": {
       "v1FrozenCount": 373,
       "v2Total": 387,
-      "v2Confirmed": 372,
-      "v2Proposed": 14,
+      "v2Confirmed": 383,
+      "v2Proposed": 3,
       "v2Hold": 1,
-      "v2AdygheScope": 10,
-      "v2BothScope": 99,
-      "v2KabardianScope": 190,
+      "v2AdygheScope": 11,
+      "v2BothScope": 106,
+      "v2KabardianScope": 193,
       "v2UnspecifiedScope": 73,
-      "v2AdygheEquivalents": 58,
+      "v2AdygheEquivalents": 67,
       "liveIntegrationStatus": "NO-GO"
     },
     "adyEvidence031": {
@@ -364,7 +364,7 @@
       "morphologicalEvidence": {
         "morphemeLinkedLexemes": 16,
         "derivationRootLinkedLexemes": 6771,
-        "m3V2Confirmed": 372
+        "m3V2Confirmed": 383
       },
       "multilingualFill": {
         "enPct": 99.79,
@@ -375,7 +375,7 @@
       }
     },
     "reviewHoldSummary": {
-      "m3V2Proposed": 14,
+      "m3V2Proposed": 3,
       "m3V2Hold": 1,
       "ady031UniqueOpenKeys": 25,
       "emptyRootLinks": 6830,
@@ -391,8 +391,8 @@
     "m3SafetyStatus": {
       "v1FrozenCount": 373,
       "v2Total": 387,
-      "v2Confirmed": 372,
-      "v2Proposed": 14,
+      "v2Confirmed": 383,
+      "v2Proposed": 3,
       "v2Hold": 1,
       "v1V2DeltaCount": 14,
       "liveIntegrationStatus": "NO-GO",
