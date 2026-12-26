@@ -65,7 +65,7 @@ Tüm 7 kontrolde hedef **`0`**. Boş `rootId` / `wordFamilyId` **yapısal hata s
 | `lexemeSourceAttestation` | Sözcüksel / kaynak tanıklığı | `source`, `_source`, `sources[]`, `corroboratingSources[]`, `sourceFamilies[]`, `dictionaryEvidence` alanlarından en az biri doluysa `attested`. **Morfolojik doğrulama sayılmaz.** |
 | `canonicalMorphemeLinkedLexemes` | Kanonik morfem bağı | `derivation.morphemeIds` dizisi boş olmayan lexeme sayısı |
 | `m3Inventory` | Morfolojik envanter | `morphemes_v2.json` üzerinden dinamik hesaplanır (`v2Confirmed`, `v2Proposed`, `v2Hold`, kapsamlar); `liveIntegrationStatus: 'NO-GO'` sabittir |
-| `adyEvidence031` | 031 araştırma/kürasyon CSV özeti | `ady_morph_candidates_classified.csv` ve `ady_explicit_104_affix_headwords.csv` mevcutsa dinamik okunur; yoksa `available: false` ve tüm sayaçlar **`null`** |
+| `adyEvidence031` | 031 araştırma/kürasyon CSV özeti | `ady_morph_candidates_classified.csv` ve `ady_explicit_104_affix_headwords.csv` mevcutsa dinamik okunur (`uniqueOpenDecisionKeys` = `(classification, norm(ady_form), existing_m3_id)` tekil kümesi); yoksa `available: false` ve tüm sayaçlar **`null`** |
 | `adgEvidence` | Bağımsız ADG kanıt durumu | `canonicalMorphemeLinkedLexemes`, `m3V2ScopeCount` (`dialectScope === 'adg'`), `reviewHoldCount`; 031 ADY sayaçlarından tamamen ayrıdır |
 | `globalSourceConflictLedger` | Küresel çelişki defteri | Mevcut olmadığı için açıkça **`null`** üretilir |
 | `lastVerificationDate` | Tarih | 031 CSV son doğrulama tarihi (`YYYY-MM-DD`) veya `null` |

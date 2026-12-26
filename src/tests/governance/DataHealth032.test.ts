@@ -207,6 +207,7 @@ describe('AG-DICT-DATA-HEALTH-032 — Regresyon testleri', () => {
     expect(no031.evidence.adyEvidence031.available).toBe(false);
     expect(no031.evidence.adyEvidence031.reviewCount).toBeNull();
     expect(no031.evidence.adyEvidence031.proposedCount).toBeNull();
+    expect(no031.evidence.adyEvidence031.uniqueOpenDecisionKeys).toBeNull();
   });
 
   it('8) Kaynak tanıklığı morfolojik kanıttan ayrı tutulur ve M3 canlı entegrasyonu NO-GO kalır', () => {
@@ -308,5 +309,22 @@ describe('AG-DICT-DATA-HEALTH-032 — Regresyon testleri', () => {
     expect(withAdg.byDialect.ADG.fill.en.empty).toBe(1);
     expect(withAdg.byDialect.ADG.fill.examples.empty).toBe(1);
     expect(withAdg.evidence.adgEvidence?.canonicalMorphemeLinkedLexemes).toBe(1);
+  });
+
+  it('12) M3 V1/V2 ayrımı ve tekil açık ADY morfem karar anahtarları dinamik doğrulanır', () => {
+    const live = readJson<DataHealthV2Report>('data-health.json');
+    const m3 = live.evidence.m3Inventory;
+    expect(m3.v1FrozenCount).not.toBeNull();
+    expect(m3.v2Total).toBeGreaterThanOrEqual(m3.v1FrozenCount ?? 0);
+    expect(m3.v2Confirmed + m3.v2Proposed + m3.v2Hold).toBe(m3.v2Total);
+    expect(m3.liveIntegrationStatus).toBe('NO-GO');
+
+    const e031 = live.evidence.adyEvidence031;
+    expect(e031.available).toBe(true);
+    expect(typeof e031.uniqueOpenDecisionKeys).toBe('number');
+    expect(e031.uniqueOpenDecisionKeys).toBeGreaterThan(0);
+    expect(e031.uniqueOpenDecisionKeys).toBeLessThanOrEqual(
+      (e031.proposedCount ?? 0) + (e031.reviewCount ?? 0) + (e031.holdCount ?? 0),
+    );
   });
 });

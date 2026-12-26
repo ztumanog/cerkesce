@@ -47,6 +47,18 @@
 | `src/tests/governance/DataHealth032.test.ts` | Güncellendi | Senaryo 1–2 ADG dahil edildi ve Senaryo 11 (ADG izolasyon + çift sayım yok) eklendi |
 | `public/admin-reports/data-health.json` | Güncellendi | `byDialect.ADG` (`0` kayıt) ve `dialectModelMetadata.adg` ile yeniden üretildi |
 
+### Commit 5 (Final Cilalama — `uniqueOpenDecisionKeys` & M3 V1/V2 Testi)
+`feat(governance): expose dynamic uniqueOpenDecisionKeys and M3 V1/V2 test in Data Health (032)`
+
+| Dosya | İşlem | Açıklama |
+|---|---|---|
+| `scripts/report-governance.mjs` | Güncellendi | `loadAdyEvidence031Summary` içine dinamik `uniqueOpenDecisionKeys` (`25`) eklendi |
+| `src/infra/governance/govReports.ts` | Güncellendi | `AdyEvidence031Health.uniqueOpenDecisionKeys?: number \| null` eklendi |
+| `src/components/governance/VeriSagligiClient.tsx` | Güncellendi | Bölüm 4 içinde `Açık ADY morfem karar anahtarı (tekil)` satırı eklendi |
+| `src/tests/governance/DataHealth032.test.ts` | Güncellendi | Senaryo 12 (`M3 V1/V2` ayrımı ve dinamik `uniqueOpenDecisionKeys`) eklendi |
+| `public/admin-reports/data-health.json` | Güncellendi | `uniqueOpenDecisionKeys: 25` ile yeniden üretildi |
+| 4 × `docs/governance/reports/*032*.md` | Güncellendi | `@/types/dictionary`, `uniqueOpenDecisionKeys`, Senaryo 12 ve `1.570/1.570` test sonuçları eklendi |
+
 ---
 
 ## 2. Geriye Dönük Uyumluluk ve Dokunulmayan Dosyalar

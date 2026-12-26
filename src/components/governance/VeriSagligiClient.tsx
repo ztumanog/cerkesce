@@ -587,6 +587,12 @@ export default function VeriSagligiClient({
                         </dd>
                       </div>
                       <div className="flex justify-between">
+                        <dt className="text-slate-600 dark:text-slate-400">Açık ADY morfem karar anahtarı (tekil)</dt>
+                        <dd className="font-mono font-semibold text-amber-700 dark:text-amber-400">
+                          {fmtNum(ev.adyEvidence031.uniqueOpenDecisionKeys ?? null)}
+                        </dd>
+                      </div>
+                      <div className="flex justify-between">
                         <dt className="text-slate-600 dark:text-slate-400">Homonim / parçacık ayrımı (453↔104)</dt>
                         <dd className="font-mono font-semibold text-slate-900 dark:text-slate-100">
                           {fmtNum(ev.adyEvidence031.homonymConflictsCount)}

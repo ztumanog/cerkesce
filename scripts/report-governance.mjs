@@ -683,6 +683,7 @@ function emptyAdy031() {
     proposedCount: null,
     reviewCount: null,
     holdCount: null,
+    uniqueOpenDecisionKeys: null,
     homonymConflictsCount: null,
     falsePositives453: null,
   };
@@ -1000,6 +1001,13 @@ function loadAdyEvidence031Summary() {
     const newIds = new Set(
       r104.filter((r) => r.classification === 'CONFIRMED' && r.existing_m3_id).map((r) => r.existing_m3_id),
     );
+    const openKeys = new Set();
+    for (const r of [...r453, ...r104]) {
+      if (r.classification === 'PROPOSED' || r.classification === 'REVIEW' || r.classification === 'HOLD') {
+        const nf = String(r.ady_form || '').trim().toLowerCase().replace(/\u04cf/g, '\u04c0').replace(/^-+|-+$/g, '');
+        openKeys.add(`${r.classification}|${nf}|${r.existing_m3_id || ''}`);
+      }
+    }
     const homonymConflicts = r104.filter((r) => r.overlap_type === 'HOMONYM_OR_PARTICLE').length;
     const mtimeIso = new Date(Math.max(fs.statSync(p453).mtimeMs, fs.statSync(p104).mtimeMs)).toISOString().slice(0, 10);
     return {
@@ -1014,6 +1022,7 @@ function loadAdyEvidence031Summary() {
       proposedCount: countCls(r453, 'PROPOSED') + countCls(r104, 'PROPOSED'),
       reviewCount: countCls(r453, 'REVIEW') + countCls(r104, 'REVIEW'),
       holdCount: countCls(r453, 'HOLD') + countCls(r104, 'HOLD'),
+      uniqueOpenDecisionKeys: openKeys.size,
       homonymConflictsCount: homonymConflicts,
       falsePositives453: countCls(r453, 'NOT_MORPHEME'),
     };

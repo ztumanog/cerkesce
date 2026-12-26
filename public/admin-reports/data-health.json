@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-26T12:49:37.518Z",
+  "generatedAt": "2026-12-26T12:59:12.311Z",
   "schemaVersion": "data-health-v2",
-  "gitCommit": "4357a69a",
+  "gitCommit": "f903eae2",
   "lexemes": 48729,
   "roots": 4673,
   "wordFamilies": 7950,
@@ -414,6 +414,7 @@
       "proposedCount": 21,
       "reviewCount": 14,
       "holdCount": 0,
+      "uniqueOpenDecisionKeys": 25,
       "homonymConflictsCount": 4,
       "falsePositives453": 413
     },

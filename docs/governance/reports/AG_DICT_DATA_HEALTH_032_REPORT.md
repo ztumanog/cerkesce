@@ -9,7 +9,8 @@
 **Commit'ler:**
 - Commit 1 (`data-health-v2` üretici + TS sözleşmesi + rapor): `4dacbfc87b5a03acf135eecff569329da2b4c88e`
 - Commit 2 (`VeriSagligiClient` + `/admin/yonetim/veri-sagligi` + 10 regresyon testi): `2d7b28ab059133fc867e66604e7a0089c7eee8c4`
-- Ek Talimat — `ADG` lehçe desteği (`800e52628f91fb0bc7f3d0075886b7db3202fdb8`): Merkezi `LexemeDialect` (`'KBD' | 'ADY' | 'COMMON'`) içinde `ADG` tanımlı olmadığından ve `lexemes.json`'da `dialect === 'ADG'` kaydı `0` bulunduğundan, `ADG` **bağımsız bir kategori** (`isAliasOfAdy: false`, çift sayım yok) olarak eklendi; rapor kaynağı yüklenemezse **`Veri mevcut değil`** gösterilir.
+- Ek Talimat — `ADG` lehçe desteği (`800e52628f91fb0bc7f3d0075886b7db3202fdb8`): Merkezi `LexemeDialect` (`'KBD' | 'ADY' | 'COMMON'`) ve `@/types/dictionary` (`DialectCode = 'west' | 'east' | 'kabardian' | 'adyghe' | string`) içinde `ADG` tanımlı olmadığından ve `lexemes.json`'da `dialect === 'ADG'` kaydı `0` bulunduğundan, `ADG` **bağımsız bir kategori** (`isAliasOfAdy: false`, çift sayım yok) olarak eklendi; rapor kaynağı yüklenemezse **`Veri mevcut değil`** gösterilir.
+- Son cilalama — `uniqueOpenDecisionKeys` + M3 V1/V2 ayrım testi: 031 CSV'lerinden dinamik **`25`** tekil açık karar anahtarı üretimi eklendi; `output: 'export'` kullanılmadığı, importların `@/...` üzerinden yapıldığı ve sayfa düzeyinde `metadata` export'u bulunmadığı doğrulandı.
 
 ---
 
@@ -48,7 +49,7 @@
 - **Kaynak / sözlük tanıklığı (lexeme düzeyi):** `31.959 / 48.729` (**%65,59**); kaynak alanı boş: `16.770`. *Not: sözlük tanıklığı morfolojik doğrulama anlamına gelmez.*
 - **Kanonik morfem bağlı lexeme (`derivation.morphemeIds`):** **`1`** (M3 canlı entegrasyonu **`NO-GO`**).
 - **M3 envanteri:** V1 dondurulmuş **`373`** · V2 **`387`** (`372 CONFIRMED`, `14 PROPOSED`, `1 HOLD` `R-GE`; `adyghe: 10`, `both: 99`, `kabardian: 190`, `unspecified: 73`; ADY eşdeğer dolu: `58`).
-- **031 ADY morfolojik kanıt:** `453` aday / `104` açık ek · `3` yeni doğrulanmış ADY morfemi · `21 PROPOSED` / `14 REVIEW` / `0 HOLD` (ham satır) · `4` homonim/parçacık ayrımı · `413` yanlış pozitif (`NOT_MORPHEME`). Son doğrulama: `2026-12-26`.
+- **031 ADY morfolojik kanıt:** `453` aday / `104` açık ek · `3` yeni doğrulanmış ADY morfemi · `21 PROPOSED` / `14 REVIEW` / `0 HOLD` (ham satır) · **`25` tekil açık karar anahtarı (`uniqueOpenDecisionKeys`, dinamik)** · `4` homonim/parçacık ayrımı · `413` yanlış pozitif (`NOT_MORPHEME`). Son doğrulama: `2026-12-26`.
 - **Küresel kaynak çelişki defteri:** **`Veri mevcut değil`** (`null` — yanlış güven oluşturmamak için `0` olarak gösterilmez).
 
 ---

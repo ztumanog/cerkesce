@@ -12,8 +12,8 @@
 | 1 | Governance Raporları | `npm run report:governance` | **PASS** | Çıkış `0`; 6 mevcut + 1 yeni `data-health.json` üretildi |
 | 2 | Kanonik Veri Doğrulama | `npm run validate:data` | **PASS** | **57/57** kontrol geçti (`48.729` lexeme, `4.673` root, `0` sapma) |
 | 3 | TypeScript | `npx tsc --noEmit` | **PASS** | **0** hata |
-| 4 | Sertifikasyon Testleri | `npm run test:cert` | **PASS** | **23/23 dosya, 103/103 test** (`8.69s`) |
-| 5 | Tam Vitest Paketi | `npx vitest run` | **PASS** | **273/273 dosya, 1.569/1.569 test** (`181.10s`, **0 hata**; ilk koşudaki 1.4 ms `SearchCacheConsistency047` zamanlama dalgalanması temiz yeniden koşuda geçti) |
+| 4 | Sertifikasyon Testleri | `npm run test:cert` | **PASS** | **23/23 dosya, 103/103 test** (`8.29s`) |
+| 5 | Tam Vitest Paketi | `npx vitest run` | **PASS** | **273/273 dosya, 1.570/1.570 test** (`186.45s`, **0 hata**) |
 | 6 | Üretim Derlemesi | `npm run build` | **PASS** | Next.js 16.4.6 (Turbopack), **64/64** statik sayfa |
 
 ---
@@ -33,6 +33,7 @@
 | 9 | Lehçe filtreleri `ADY`/`KBD`/`COMMON` izolasyonunu ve `absent` vs `empty` ayrımını korur | **PASS** |
 | 10 | Mevcut `health.json` göstergeleri korunur ve `data-health.json` `ALL` toplamlarıyla eşleşir | **PASS** |
 | 11 | `ADG` bağımsız kanonik kategori olarak izlenir (çift sayım yok, `ADY` ile karışmaz, eksik `byDialect.ADG` reddedilir) | **PASS** |
+| 12 | M3 V1/V2 ayrımı (`v1FrozenCount` vs `v2Total`, `NO-GO`) ve `uniqueOpenDecisionKeys` (`25`, dinamik; eksikse `null`) doğrulanır | **PASS** |
 
 *Testlerde sabit `48.729` gibi değişebilir üretim sayıları kullanılmamıştır.*
 

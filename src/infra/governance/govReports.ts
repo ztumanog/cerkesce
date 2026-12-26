@@ -304,6 +304,7 @@ export interface AdyEvidence031Health {
   proposedCount: number | null;
   reviewCount: number | null;
   holdCount: number | null;
+  uniqueOpenDecisionKeys?: number | null;
   homonymConflictsCount: number | null;
   falsePositives453: number | null;
 }
