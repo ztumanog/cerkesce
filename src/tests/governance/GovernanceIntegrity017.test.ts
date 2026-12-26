@@ -199,4 +199,55 @@ describe('AG-DICT-GOV-017 — Dynamic Governance Integrity', () => {
       expect(withoutGeneratedAt(actual)).toEqual(exp);
     }
   });
+
+  it('13) Zorunlu çekirdek alan bütünlüğü ve isteğe bağlı alan ayrımı', () => {
+    const missingRequired = lexemes.filter((lx) => {
+      const posVal = String(lx.pos || lx.partOfSpeech || '').trim();
+      const trVal = String(lx.translations?.tr || '').trim();
+      return !lx.id || !lx.form || !lx.dialect || !posVal || !lx.conceptId || !trVal;
+    });
+    expect(missingRequired).toHaveLength(0);
+
+    // ady, literalMeaning ve notes şemada isteğe bağlı / legacy alanlardır; boş olmaları hata değildir
+    const optionalSample = {
+      id: 'L-OPT',
+      form: 'а',
+      dialect: 'ADY',
+      pos: 'noun',
+      partOfSpeech: 'noun',
+      conceptId: [...activeConceptIds][0],
+      translations: { tr: 'test', en: '', ru: '', ar: '' },
+    };
+    const optionalHealth = computeHealth([optionalSample], [], []);
+    expect(optionalHealth.duplicateIds).toBe(0);
+    expect(optionalHealth.posEmpty).toBe(0);
+    expect(optionalHealth.fill.conceptEmpty).toBe(0);
+  });
+
+  it('14) 15 kayıtlık paket — TR/RU anlamsal tutarlılık ve mevcut Root/WF koruması', () => {
+    const byId = new Map(lexemes.map((lx) => [String(lx.id), lx]));
+
+    for (const id of ['ADY-109-0105', 'ADY-109-0111']) {
+      const lx = byId.get(id);
+      expect(lx).toBeDefined();
+      expect(lx?.conceptId).toBe('SYCOPHANT');
+      expect(lx?.translations?.tr).not.toBe('Kim?');
+      expect(String(lx?.translations?.tr || '')).toContain('dalkavuk');
+      expect(lx?.translations?.ru).toBe('подпевала');
+      expect(String(lx?.translations?.ru || '')).not.toContain('кн.');
+      expect(String(lx?.translations?.en || '').trim().length).toBeGreaterThan(0);
+    }
+
+    const linked13 = [
+      'L-DAPSHCHE', 'L-SYT', 'L-SYD', 'L-XETA', 'L-TYDE',
+      'L-DAPSHCHESHCH', 'L-DAPSHCHERE', 'L-TARA', 'L-DAPXUEDIZ',
+      'L-VERIFIED-00587', 'L-KBD-04163', 'L-KBD-04478', 'L-AUTO-00569',
+    ];
+    for (const id of linked13) {
+      const lx = byId.get(id);
+      expect(lx).toBeDefined();
+      expect(Boolean(String(lx?.wordFamilyId || '').trim())).toBe(true);
+      expect(Array.isArray(lx?.rootIds) && lx.rootIds.length > 0).toBe(true);
+    }
+  });
 });
