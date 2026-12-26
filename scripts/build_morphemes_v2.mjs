@@ -27,7 +27,18 @@ import crypto from 'node:crypto';
 const ROOT = path.resolve(import.meta.dirname, '..');
 const V1_PATH = path.join(ROOT, 'public', 'data', 'linguistic', 'morphemes.json');
 const ALIAS_PATH = path.join(ROOT, 'docs', 'governance', 'reports', 'MORPHEME_MSD_4_ALIAS_REGISTRY_001.csv');
-const OUT_PATH = path.join(ROOT, 'public', 'data', 'linguistic', 'morphemes_v2.json');
+const DEFAULT_OUT_PATH = path.join(ROOT, 'public', 'data', 'linguistic', 'morphemes_v2.json');
+
+// ---------- CLI güvenli çalışma kipi (varsayılan: salt-okunur DRY-RUN) ----------
+const args = process.argv.slice(2);
+const WRITE_MODE = args.includes('--write');
+const ALLOW_OVERWRITE = args.includes('--allow-overwrite-curated');
+const outArg = args.find((a) => a.startsWith('--out='));
+const expectedShaArg = args.find((a) => a.startsWith('--expected-existing-sha256='));
+const OUT_PATH = outArg ? path.resolve(outArg.slice('--out='.length)) : DEFAULT_OUT_PATH;
+const EXPECTED_EXISTING_SHA = expectedShaArg
+  ? expectedShaArg.slice('--expected-existing-sha256='.length).trim().toUpperCase()
+  : null;
 
 const WORD_CLASS_TYPES = new Set(['noun', 'adverb', 'pronoun', 'particle', 'conjunction']);
 
@@ -226,23 +237,70 @@ if (exampleRefs !== 1435) fail(`exampleLexemeIds 1435 olmalı: ${exampleRefs}`);
 const hold = records.find((r) => r.idStatus === 'HOLD');
 if (!hold || hold.legacyId !== 'R-GE' || hold.id !== null || hold.proposedId !== null) fail('R-GE HOLD durumunda olmalı');
 
-// ---------- Tek yazıcı: yalnızca OUT_PATH ----------
+// ---------- Güvenli çıkış: varsayılan DRY-RUN; mevcut dosya için çift kilitli --write ----------
 const body = Buffer.from(`${JSON.stringify(records, null, 2)}\n`, 'utf8');
-const tmp = `${OUT_PATH}.tmp`;
-fs.writeFileSync(tmp, body);
-fs.renameSync(tmp, OUT_PATH);
+const generatedSha = sha256(body);
+const existingExists = fs.existsSync(OUT_PATH);
+let existingSha = null;
+let existingRecords = null;
+if (existingExists) {
+  const existingRaw = fs.readFileSync(OUT_PATH);
+  existingSha = sha256(existingRaw);
+  try {
+    const parsed = JSON.parse(existingRaw.toString('utf8').replace(/^\uFEFF/, ''));
+    existingRecords = Array.isArray(parsed) ? parsed.length : (Array.isArray(parsed?.morphemes) ? parsed.morphemes.length : null);
+  } catch {
+    existingRecords = null;
+  }
+}
 
-console.log(JSON.stringify({
+const report = {
+  mode: WRITE_MODE ? 'WRITE' : 'DRY_RUN',
   output: path.relative(ROOT, OUT_PATH).replace(/\\/g, '/'),
-  records: records.length,
+  generatedRecords: records.length,
   distribution: count,
   uniqueKeys: keys.size,
   proposedIds: new Set(proposedIds).size,
   exampleLexemeIds: exampleRefs,
   bytes: body.length,
-  sha256: sha256(body),
+  generatedSha256: generatedSha,
+  existingExists,
+  existingRecords,
+  existingSha256: existingSha,
+  wouldOverwriteExisting: existingExists && existingSha !== generatedSha,
+  overwriteBlocked: false,
   inputs: {
     'morphemes.json': sha256(v1Raw),
     'MSD_4_ALIAS_REGISTRY_001.csv': sha256(aliasRaw),
   },
-}, null, 2));
+};
+
+if (!WRITE_MODE) {
+  console.log(JSON.stringify(report, null, 2));
+  process.exit(0);
+}
+
+if (existingExists) {
+  if (!ALLOW_OVERWRITE) {
+    fail(
+      `Mevcut '${report.output}' dosyasının (${existingRecords ?? '?'} kayıt, SHA-256 ${existingSha}) üzerine yazma engellendi. ` +
+      `Açık yetki için --allow-overwrite-curated ve --expected-existing-sha256=<64-hex> gereklidir.`
+    );
+  }
+  if (!EXPECTED_EXISTING_SHA || !/^[0-9A-F]{64}$/.test(EXPECTED_EXISTING_SHA)) {
+    fail(
+      `Mevcut dosyanın üzerine yazmak için geçerli --expected-existing-sha256=<64-hex> kilidi zorunludur (mevcut: ${existingSha}).`
+    );
+  }
+  if (EXPECTED_EXISTING_SHA !== existingSha) {
+    fail(
+      `SHA-256 kilidi uyuşmuyor! Beklenen=${EXPECTED_EXISTING_SHA}, Mevcut=${existingSha}. Yazma iptal edildi.`
+    );
+  }
+}
+
+const tmp = `${OUT_PATH}.tmp`;
+fs.writeFileSync(tmp, body);
+fs.renameSync(tmp, OUT_PATH);
+
+console.log(JSON.stringify({ ...report, written: true }, null, 2));
