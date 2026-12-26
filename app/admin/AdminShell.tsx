@@ -4,9 +4,9 @@ import { useEffect, useState } from 'react';
 import { usePathname } from 'next/navigation';
 import { Menu, X } from 'lucide-react';
 import { Badge, Button, Flex, Heading, Text } from '@radix-ui/themes';
-import CurationSidebar from './CurationSidebar';
+import CurationSidebar from './curation/CurationSidebar';
 
-export default function CurationShell({ children }: { children: React.ReactNode }) {
+export default function AdminShell({ children }: { children: React.ReactNode }) {
   const pathname = usePathname();
   const [drawerOpen, setDrawerOpen] = useState(false);
 
@@ -30,6 +30,8 @@ export default function CurationShell({ children }: { children: React.ReactNode 
     return () => { document.body.style.overflow = previousOverflow; };
   }, [drawerOpen]);
 
+  if (pathname === '/admin/giris') return <>{children}</>;
+
   return (
     <div className="min-h-screen flex flex-col bg-slate-100">
       {/* Slim sticky top bar with the admin menu trigger */}
@@ -52,7 +54,7 @@ export default function CurationShell({ children }: { children: React.ReactNode 
 
       {/* Slide-over navigation drawer */}
       {drawerOpen && (
-        <div className="fixed inset-0 z-50 flex" role="dialog" aria-modal="true" aria-labelledby="curation-menu-title">
+        <div className="fixed inset-0 z-50 flex" role="dialog" aria-modal="true" aria-labelledby="admin-menu-title">
           <button
             type="button"
             aria-label="Yönetim menüsünü kapat"
@@ -80,7 +82,7 @@ export default function CurationShell({ children }: { children: React.ReactNode 
                   Ç
                 </Badge>
                 <div className="min-w-0">
-                  <Heading id="curation-menu-title" size="3">Yönetim</Heading>
+                  <Heading id="admin-menu-title" size="3">Yönetim</Heading>
                   <Text as="p" size="1" color="gray" mt="1">Çerkesce Sözlük</Text>
                 </div>
               </Flex>
