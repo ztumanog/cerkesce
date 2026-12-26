@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T02:35:50.630Z",
+  "generatedAt": "2026-12-26T17:24:54.649Z",
   "trCyrillic": 0,
   "trArabic": 0,
   "enCyrillic": 0,
@@ -7,11 +7,11 @@
   "ruLatinWords": 0,
   "trEnglishFull": 0,
   "trEnglishMixed": 0,
-  "trEqualsEn": 2,
+  "trEqualsEn": 0,
   "trEmpty": 0,
-  "enEmpty": 678,
-  "arEmpty": 3781,
-  "ruEmpty": 642,
+  "enEmpty": 102,
+  "arEmpty": 1880,
+  "ruEmpty": 630,
   "samples": {
     "trCyrillic": [],
     "trArabic": [],
@@ -20,15 +20,6 @@
     "ruLatinWords": [],
     "trEnglishFull": [],
     "trEnglishMixed": [],
-    "trEqualsEn": [
-      {
-        "id": "L-VERIFIED-00068",
-        "value": "nikel"
-      },
-      {
-        "id": "L-ADY-M80-1553",
-        "value": "rap"
-      }
-    ]
+    "trEqualsEn": []
   }
 }
