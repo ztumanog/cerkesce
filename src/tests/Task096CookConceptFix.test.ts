@@ -36,8 +36,8 @@ describe('TASK-096 — L-ADY-M75-342 (пщэрыхьакӀо) SQUIRE -> COOK rec
     expect(lexemes.filter((m) => m.dialect === 'KBD').length).toBe(33242);
     expect(lexemes.filter((m) => m.dialect === 'COMMON').length).toBe(6195);
     expect(activeConcepts.size).toBe(17855);
-    expect(roots.length).toBe(4673);
-    expect(wordFamilies.length).toBe(7950);
+    expect(roots.length).toBe(4671);
+    expect(wordFamilies.length).toBe(7949);
     expect(morphemes.length).toBe(373);
   });
 

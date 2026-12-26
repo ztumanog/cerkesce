@@ -1,30 +1,14 @@
 {
-  "generatedAt": "2026-12-26T22:55:43.561Z",
+  "generatedAt": "2026-12-26T22:59:09.556Z",
   "rootIdMissing": 6830,
   "rootIdsMissing": 6830,
   "rootIdMissingWhenRootIdsPresent": 0,
   "rootIdMismatch": 0,
   "brokenRootRefs": 0,
-  "unusedRoots": 2,
-  "orphanRoots": [
-    {
-      "id": "R-PSHCHTE",
-      "form": "пщтэ",
-      "primaryMeaning": "?"
-    },
-    {
-      "id": "R-KOMANDIROVK",
-      "form": "командировк",
-      "primaryMeaning": "business trip"
-    }
-  ],
-  "unusedWordFamilies": 1,
-  "orphanWordFamilies": [
-    {
-      "id": "WF-PSHCHTE",
-      "rootForm": "пщтэ"
-    }
-  ],
+  "unusedRoots": 0,
+  "orphanRoots": [],
+  "unusedWordFamilies": 0,
+  "orphanWordFamilies": [],
   "rootIdMissingSamples": [
     "L-URYS",
     "L-NAHI",

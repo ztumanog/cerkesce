@@ -43,8 +43,8 @@ describe('TASK-084 (+58 Verified Multi-Source ADY Lexemes)', () => {
     expect(lexemes.filter((m) => m.dialect === 'KBD').length).toBe(33242);
     expect(lexemes.filter((m) => m.dialect === 'COMMON').length).toBe(6195);
     expect(activeConcepts.size).toBe(17855);
-    expect(roots.length).toBe(4673);
-    expect(wordFamilies.length).toBe(7950);
+    expect(roots.length).toBe(4671);
+    expect(wordFamilies.length).toBe(7949);
   });
 
   it('2) all 58 L-ADY-T84-* records satisfy independent tradition, IPA, POS, Concept, TR/RU, and morph guards', () => {
