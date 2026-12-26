@@ -198,7 +198,7 @@ storage/
 scripts/*.code.mjs
 .aider*
 
-# TASK-TAXO-V2: canli taksonomi V2 verisi versiyonlanir (data/ kuralinin istisnasi)
+# TASK-TAXO-V2 / MORPHEME-SOURCES: kanonik dilbilim verisi
 !public/data/
 public/data/**
 !public/data/linguistic/
@@ -206,3 +206,4 @@ public/data/linguistic/**
 !public/data/linguistic/taxonomy_v2.json
 !public/data/linguistic/taxonomy_v2_uimap.json
 !public/data/linguistic/cefr_uimap.json
+!public/data/linguistic/morpheme_sources.json
