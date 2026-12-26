@@ -12,6 +12,7 @@ import type { OrthographyDialect } from '@/lib/scriptConverter';
 export default function MorphologyPage() {
   const [word, setWord] = useState('');
   const [loading, setLoading] = useState(false);
+  const [analyzeError, setAnalyzeError] = useState('');
   const [result, setResult] = useState<any>(null);
   const [scriptDialect, setScriptDialect] = useState<OrthographyDialect>('KBD');
   const [verbKeyboardOpen, setVerbKeyboardOpen] = useState(false);
@@ -63,6 +64,7 @@ export default function MorphologyPage() {
     if (!query.trim()) return;
 
     setLoading(true);
+    setAnalyzeError('');
     try {
       const res = await fetch('/api/morphology/analyze', {
         method: 'POST',
@@ -70,9 +72,11 @@ export default function MorphologyPage() {
         body: JSON.stringify({ word: query }),
       });
       const data = await res.json();
+      if (!res.ok) throw new Error(data?.error || 'Analiz şu anda yapılamadı.');
       setResult(data);
-    } catch (err) {
-      console.error(err);
+    } catch (err: any) {
+      setAnalyzeError(err?.message || 'Analiz sırasında bir hata oluştu. Lütfen tekrar deneyin.');
+      setResult(null);
     } finally {
       setLoading(false);
     }
@@ -129,6 +133,15 @@ export default function MorphologyPage() {
         onDialectChange={setScriptDialect}
       />
 
+      {analyzeError && (
+        <div
+          role="alert"
+          className="rounded-xl border border-rose-200 dark:border-rose-800/60 bg-rose-50 dark:bg-rose-950/40 px-4 py-3 text-sm text-rose-800 dark:text-rose-200"
+        >
+          {analyzeError}
+        </div>
+      )}
+
       {/* Fiil Çekimi Üret — linguistic/InflectionHandler (üretici) */}
       <div className="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-4 sm:p-6 shadow-sm space-y-4">
         <div className="flex items-center gap-2">
@@ -148,7 +161,10 @@ export default function MorphologyPage() {
                 type="text"
                 value={verb}
                 onChange={(e) => setVerb(e.target.value)}
-                onKeyDown={(e) => e.key === 'Enter' && handleInflect()}
+                onKeyDown={(e) => {
+                  if (e.key === 'Enter') handleInflect();
+                  if (e.key === 'Escape') setVerbKeyboardOpen(false);
+                }}
                 placeholder="örn: кӀуэн (gitmek)"
                 className="w-full bg-slate-50 dark:bg-slate-950/70 border border-slate-300 dark:border-slate-700 rounded-xl px-3 py-2 pr-10 text-slate-900 dark:text-white placeholder-slate-400 dark:placeholder-slate-500 focus:outline-none focus:border-amber-500"
               />
@@ -306,6 +322,13 @@ export default function MorphologyPage() {
                   ))}
                 </div>
               </div>
+            </div>
+          ) : morphemes.length === 0 && displayRoot === '-' ? (
+            <div
+              role="status"
+              className="rounded-2xl border border-amber-200 dark:border-amber-800/60 bg-amber-50/70 dark:bg-amber-950/30 p-5 text-sm text-amber-900 dark:text-amber-200"
+            >
+              <strong>&ldquo;{result.word}&rdquo;</strong> için doğrulanmış bir morfem veya kök ayrışımı bulunamadı. Yazımı, palochka karakterini (<code>Ӏ</code>) veya Kiril dönüşümünü kontrol edip tekrar deneyin.
             </div>
           ) : (
             /* B. TEK KELİME MORFOLOJİ ANALİZİ */

@@ -281,6 +281,9 @@ export function DialectConverterComponent() {
             ref={textareaRef}
             value={input}
             onChange={(e) => setInput(e.target.value)}
+            onKeyDown={(e) => {
+              if (e.key === 'Escape' && klavyeAcik) setKlavyeAcik(false);
+            }}
             placeholder={direction === 'W2E' ? 'Адыгэ псалъэ е гущыӏэухыгъэ...' : 'Къэбэрдей псалъэ е псалъэуха...'}
             className="w-full h-40 bg-slate-50 dark:bg-slate-950 border border-slate-300 dark:border-slate-700 rounded-xl p-3 text-lg sm:text-xl font-mono focus:outline-none focus:ring-2 focus:ring-emerald-500"
             spellCheck={false}

@@ -143,6 +143,7 @@ export function SearchBox({
     if (e.key === 'Escape') {
       setSuggestions([]);
       setSuggestionError(null);
+      if (klavyeAcik) setKlavyeAcik(false);
     }
   };
 

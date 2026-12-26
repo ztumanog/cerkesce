@@ -83,6 +83,9 @@ export function UnifiedSearchField({
               rows={rows}
               spellCheck={false}
               onChange={(e) => onChange(e.target.value)}
+              onKeyDown={(e) => {
+                if (e.key === 'Escape' && isOpen) setOpen(false);
+              }}
               placeholder={placeholder}
               aria-label={ariaLabel}
               className="w-full rounded-xl border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-950 px-3 py-2.5 pr-20 text-base sm:text-lg font-mono text-slate-900 dark:text-slate-100 placeholder-slate-400 dark:placeholder-slate-500 focus:border-emerald-500 focus:outline-none focus:ring-2 focus:ring-emerald-500/40"
@@ -96,6 +99,7 @@ export function UnifiedSearchField({
               onChange={(e) => onChange(e.target.value)}
               onKeyDown={(e) => {
                 if (e.key === 'Enter' && onSubmit) onSubmit();
+                if (e.key === 'Escape' && isOpen) setOpen(false);
               }}
               placeholder={placeholder}
               aria-label={ariaLabel}

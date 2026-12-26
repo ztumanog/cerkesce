@@ -2,7 +2,6 @@
 
 import { useState, useCallback, useMemo, useRef } from 'react';
 import {
-  Container,
   Box,
   Flex,
   Card,
@@ -42,6 +41,7 @@ import type { DictionaryEntry } from '@/types/dictionary';
 export default function SozlukEkrani() {
   const [sonuclar, setSonuclar] = useState<KelimeItem[]>([]);
   const [yukleniyor, setYukleniyor] = useState<boolean>(false);
+  const [aramaHatasi, setAramaHatasi] = useState<string>('');
   const [seciliKelime, setSeciliKelime] = useState<DictionaryEntry | null>(null);
   const [drawerAcik, setDrawerAcik] = useState<boolean>(false);
   const [aramaMetni, setAramaMetni] = useState<string>('');
@@ -73,10 +73,12 @@ export default function SozlukEkrani() {
       if (!query.trim()) {
         setSonuclar([]);
         setAramaMetni('');
+        setAramaHatasi('');
         return;
       }
 
       setYukleniyor(true);
+      setAramaHatasi('');
       setAramaMetni(query);
       setTumunuGoster(false);
       setDialectFilter('ALL');
@@ -90,6 +92,9 @@ export default function SozlukEkrani() {
         const response = await fetch(
           `/api/search?q=${encodeURIComponent(cleanQuery)}&mode=${mode}`
         );
+        if (!response.ok) {
+          throw new Error(`HTTP ${response.status}`);
+        }
         const data = await response.json();
 
         if (data.success && data.results && Array.isArray(data.results)) {
@@ -202,6 +207,7 @@ export default function SozlukEkrani() {
         }
       } catch (error) {
         console.error('Arama hatası:', error);
+        setAramaHatasi('Arama şu anda tamamlanamadı. Bağlantınızı kontrol edip tekrar deneyin.');
         setSonuclar([]);
       } finally {
         setYukleniyor(false);
@@ -460,7 +466,16 @@ export default function SozlukEkrani() {
           </Flex>
         )}
 
-        {!yukleniyor && aramaMetni && sonuclar.length === 0 && (
+        {aramaHatasi && (
+          <Callout.Root color="red" variant="soft" role="alert">
+            <Callout.Icon>
+              <InfoCircledIcon aria-hidden="true" />
+            </Callout.Icon>
+            <Callout.Text>{aramaHatasi}</Callout.Text>
+          </Callout.Root>
+        )}
+
+        {!yukleniyor && !aramaHatasi && aramaMetni && sonuclar.length === 0 && (
           <Callout.Root color="gray" variant="surface" role="status">
             <Callout.Icon>
               <MagnifyingGlassIcon aria-hidden="true" />
