@@ -34,8 +34,8 @@ describe('TASK-055 — Controlled ADY Expansion (+18 Attested ADY Lexemes)', () 
   const byId = new Map(lexemes.map((l) => [String(l.id), l]));
 
   it('1) canonical totals reflect exactly +18 independent ADY lexemes (47675 / 8257)', () => {
-    expect(lexemes).toHaveLength(48730);
-    expect(lexemes.filter((l) => l.dialect === 'ADY')).toHaveLength(9293);
+    expect(lexemes).toHaveLength(48729);
+    expect(lexemes.filter((l) => l.dialect === 'ADY')).toHaveLength(9292);
     expect(lexemes.filter((l) => l.dialect === 'KBD')).toHaveLength(33242);
     expect(lexemes.filter((l) => l.dialect === 'COMMON')).toHaveLength(6195);
     expect(activeConcepts.size).toBe(17855);

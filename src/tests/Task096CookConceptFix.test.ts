@@ -31,8 +31,8 @@ describe('TASK-096 — L-ADY-M75-342 (пщэрыхьакӀо) SQUIRE -> COOK rec
   ) as Array<Record<string, any>>;
 
   it('1) canonical totals and ADR-GOV-018 caches remain unchanged', () => {
-    expect(lexemes.length).toBe(48730);
-    expect(lexemes.filter((m) => m.dialect === 'ADY').length).toBe(9293);
+    expect(lexemes.length).toBe(48729);
+    expect(lexemes.filter((m) => m.dialect === 'ADY').length).toBe(9292);
     expect(lexemes.filter((m) => m.dialect === 'KBD').length).toBe(33242);
     expect(lexemes.filter((m) => m.dialect === 'COMMON').length).toBe(6195);
     expect(activeConcepts.size).toBe(17855);

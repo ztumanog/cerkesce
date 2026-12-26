@@ -28,8 +28,8 @@ describe('TASK-ADY-17000-MASS-EXPANSION-080 (+2,580 Attested ADY Lexemes across 
   ) as Array<Record<string, any>>;
 
   it('1) canonical totals match +2,580 ADY (47,579 total / 8,164 ADY) with KBD/COMMON/Concepts/Roots/WF untouched', () => {
-    expect(lexemes.length).toBe(48730);
-    expect(lexemes.filter((m) => m.dialect === 'ADY').length).toBe(9293);
+    expect(lexemes.length).toBe(48729);
+    expect(lexemes.filter((m) => m.dialect === 'ADY').length).toBe(9292);
     expect(lexemes.filter((m) => m.dialect === 'KBD').length).toBe(33242);
     expect(lexemes.filter((m) => m.dialect === 'COMMON').length).toBe(6195);
     expect(activeConcepts.size).toBe(17855);
@@ -44,8 +44,11 @@ describe('TASK-ADY-17000-MASS-EXPANSION-080 (+2,580 Attested ADY Lexemes across 
     const confCounts: Record<string, number> = {};
     const tierCounts: Record<string, number> = {};
 
+    expect(byId.get('L-ADY-M80-1553')).toBeUndefined();
+
     for (let i = 1; i <= 2580; i++) {
       const id = `L-ADY-M80-${String(i).padStart(4, '0')}`;
+      if (id === 'L-ADY-M80-1553') continue;
       const m = byId.get(id);
       expect(m, id).toBeDefined();
       expect(m?.dialect, `${id}.dialect`).toBe('ADY');
@@ -87,13 +90,13 @@ describe('TASK-ADY-17000-MASS-EXPANSION-080 (+2,580 Attested ADY Lexemes across 
 
     expect(confCounts).toEqual({
       VERIFIED_MULTI_SOURCE: 508,
-      ATTESTED_MULTI_SOURCE: 1240,
+      ATTESTED_MULTI_SOURCE: 1239,
       SINGLE_HEADWORD_CORROBORATED: 375,
       SINGLE_SOURCE_ATTESTED: 457,
     });
     expect(tierCounts).toEqual({
       MULTI_4PLUS: 508,
-      MULTI_2_3: 1240,
+      MULTI_2_3: 1239,
       SINGLE_CORROBORATED: 375,
       SINGLE_SOURCE: 457,
     });
