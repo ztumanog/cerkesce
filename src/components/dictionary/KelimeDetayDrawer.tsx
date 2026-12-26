@@ -1055,12 +1055,42 @@ return (
           isOpen={paylasimAcik}
           onClose={() => setPaylasimAcik(false)}
           kelime={{
-            kelime: content.cerkesce || content.word,
-            anlam: content.cerkesce ? content.word : sourceContents[0]?.meanings?.[0] || '',
-            cerkesce: content.cerkesce || '',
-            kaynaklar: sourceContents.map((s) => displayNameOf(s)),
-            tarih: new Date().toLocaleDateString('tr-TR'),
-            ornekler: sourceContents.flatMap((s) => (s.meanings || []).filter((m) => m.includes('◊') || m.includes('-') || m.includes(':'))).slice(0, 5),
+            id: seciliKelime.id,
+            baslik: 'ÇERKESÇE SÖZLÜK',
+            kelime: targetWord,
+            anlam:
+              lexemeLangCards.find((c) => c.key === 'tr' && c.isVerified)?.value ||
+              lexemeLangCards.find((c) => c.isVerified)?.value ||
+              '',
+            lehce: displayMetrics.dialect.label,
+            kaynak: resolvedSources[0]
+              ? `${resolvedSources[0].title}${resolvedSources[0].year && /^\d{4}$/.test(String(resolvedSources[0].year)) && !/^0+$/.test(String(resolvedSources[0].year)) ? ` (${resolvedSources[0].year})` : ''}`
+              : null,
+            kaynaklar: resolvedSources.map((s) => s.title),
+            tarih: new Date().toLocaleDateString('tr-TR', {
+              day: '2-digit',
+              month: 'long',
+              year: 'numeric',
+            }),
+            ornekCiftleri: Array.isArray((seciliKelime as Record<string, unknown>).examples)
+              ? ((seciliKelime as Record<string, unknown>).examples as Array<unknown>)
+                  .map((ex) => {
+                    if (typeof ex === 'string') return { metin: ex, ceviri: null, kaynak: null };
+                    if (ex && typeof ex === 'object') {
+                      const e = ex as Record<string, unknown>;
+                      const metin = String(e.text ?? e.sentence ?? e.ady ?? e.kbd ?? '').trim();
+                      const ceviri = e.tr ? String(e.tr).trim() : e.translation ? String(e.translation).trim() : null;
+                      const kaynak = e.source ? String(e.source).trim() : null;
+                      return metin ? { metin, ceviri, kaynak } : null;
+                    }
+                    return null;
+                  })
+                  .filter((x): x is { metin: string; ceviri: string | null; kaynak: string | null } => Boolean(x))
+                  .slice(0, 3)
+              : undefined,
+            ornekler: sourceContents
+              .flatMap((s) => (s.meanings || []).filter((m) => m.includes('◊') || m.includes('—')))
+              .slice(0, 3),
           }}
         />
 

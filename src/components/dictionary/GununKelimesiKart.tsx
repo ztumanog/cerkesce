@@ -619,10 +619,15 @@ export default function GununKelimesiKart({
         isOpen={gorselModalAcik}
         onClose={() => setGorselModalAcik(false)}
         kelime={{
+          id: bugunKelimesi.id,
+          baslik: 'GÜNÜN KELİMESİ',
           kelime: bugunKelimesi.kelime || '',
           anlam: bugunKelimesi.anlam || '',
           ornekler: bugunKelimesi.ornekler,
+          ornekCiftleri: bugunKelimesi.ornekCiftleri,
           lehce: bugunKelimesi.lehce,
+          kaynak: formatDailyWordSource(bugunKelimesi.kaynak),
+          tarih: gosterimTarihi || undefined,
         }}
       />
     </>
