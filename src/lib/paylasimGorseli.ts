@@ -1,9 +1,8 @@
 /**
  * @file src/lib/paylasimGorseli.ts
  * @description Canvas API ile kelime kartı görseli oluşturur.
- *              ADR-P4-007: Logo + Tarih + QR kod eklendi.
- *              AG-DICT-SHARE-COPY-084: Mavi-lavanta gradyan, Çerkes motifleri,
- *              taşmasız dinamik Kare/Story düzeni ve doğrulanmış QR bağlantısı.
+ *              Pastel mavi zemin, belirgin Çerkes köşe süslemesi,
+ *              yüksek kontrastlı metin, doğrulanmış QR bağlantısı.
  */
 
 import { Capacitor } from '@capacitor/core';
@@ -61,21 +60,24 @@ const INVALID_YEAR_PAREN_RE = /\s*\((?:0+|unknown|—|-)\)\s*/gi;
 
 export const SHARE_PALETTE = {
   gradient: [
-    { offset: 0, color: '#3B5BDB' },
-    { offset: 0.35, color: '#5C6CE5' },
-    { offset: 0.72, color: '#867CF0' },
-    { offset: 1, color: '#B1A5FA' },
+    { offset: 0, color: '#BFE3F7' },
+    { offset: 0.35, color: '#8FC7EE' },
+    { offset: 0.72, color: '#5FA8DD' },
+    { offset: 1, color: '#3E84C4' },
   ],
-  cardFill: 'rgba(255, 255, 255, 0.94)',
-  cardBorder: 'rgba(255, 255, 255, 0.65)',
-  motifStroke: 'rgba(255, 255, 255, 0.16)',
-  inkPrimary: '#1E1B4B',
-  inkSecondary: '#312E81',
-  inkMuted: '#4F4B7A',
-  accentBadgeBg: '#EEF2FF',
-  accentBadgeBorder: '#C7D2FE',
-  accentBadgeText: '#3730A3',
-  qrDark: '#312E81',
+  cardFill: 'rgba(255, 255, 255, 0.16)',
+  cardBorder: 'rgba(255, 255, 255, 0.75)',
+  motifStroke: 'rgba(255, 255, 255, 0.60)',
+  inkPrimary: '#FFFFFF',
+  inkSecondary: '#FFFFFF',
+  inkMuted: 'rgba(255, 255, 255, 0.94)',
+  accentBadgeBg: '#173A5E',
+  accentBadgeBorder: '#173A5E',
+  accentBadgeText: '#FFFFFF',
+  exampleBoxFill: 'rgba(232, 244, 252, 0.85)',
+  exampleBoxBorder: 'rgba(255, 255, 255, 0.72)',
+  exampleAccentBar: '#2F7FC1',
+  qrDark: '#173A5E',
   qrLight: '#FFFFFF',
 } as const;
 
@@ -84,11 +86,8 @@ const BOYUTLAR = {
   story: { width: 1080, height: 1920 },
 } as const;
 
-/* ═══════════════════ YARDIMCILAR ═══════════════════ */
-
 export function cleanHtml(html: string): string {
   if (!html) return '';
-
   let text = String(html);
   for (let i = 0; i < 2; i++) {
     text = text.replace(/&lt;.*?&gt;/gi, ' ');
@@ -146,10 +145,6 @@ function getBaseOrigin(originOverride?: string): string {
   return DEFAULT_SITE_ORIGIN;
 }
 
-/**
- * Yalnızca doğrulanmış bir sözcük detay URL'si döndürür.
- * ID yoksa veya gezilebilir kanonik Lexeme ID değilse `null` döner (QR çizilmez).
- */
 export function resolveVerifiedShareUrl(
   options: { id?: string; url?: string },
   origin?: string,
@@ -164,17 +159,12 @@ export function resolveVerifiedShareUrl(
       return null;
     }
   }
-
   const rawId = typeof options.id === 'string' ? options.id.trim() : '';
   if (!rawId || rawId.toUpperCase().startsWith('DICT-')) return null;
   if (!CANONICAL_LEXEME_ID_RE.test(rawId)) return null;
-
   return `${getBaseOrigin(origin)}/lexeme/${encodeURIComponent(rawId)}`;
 }
 
-/**
- * Kare (1080×1080) ve Story (1080×1920) için taşmasız deterministik düzen üretir.
- */
 export function computeShareCardLayout(options: PaylasimGorseliOptions): ShareCardLayout {
   const boyut = options.boyut === 'story' ? 'story' : 'kare';
   const { width, height } = BOYUTLAR[boyut];
@@ -214,7 +204,7 @@ export function computeShareCardLayout(options: PaylasimGorseliOptions): ShareCa
       innerPaddingX,
       maxWidth: width - sideMargin * 2 - innerPaddingX * 2,
       meaningMaxLines: isStory ? 4 : 3,
-      exampleMaxCount: isStory ? 3 : 2,
+      exampleMaxCount: 3,
       bottomSafeY: cardY + cardHeight - (isStory ? 56 : 42),
     },
     footer: {
@@ -227,20 +217,77 @@ export function computeShareCardLayout(options: PaylasimGorseliOptions): ShareCa
   };
 }
 
-function wrapText(
-  ctx: CanvasRenderingContext2D,
+export interface MeasuredExampleItem {
+  metinLines: string[];
+  trLines: string[];
+  kaynak: string | null;
+  height: number;
+}
+
+export interface MeasuredExampleBox {
+  radius: number;
+  padTop: number;
+  padBottom: number;
+  headerFontSize: number;
+  headerFont: string;
+  headerBottomGap: number;
+  accentBarOffsetX: number;
+  accentBarWidth: number;
+  textOffsetX: number;
+  textMaxWidth: number;
+  exFontSize: number;
+  exFont: string;
+  exLineHeight: number;
+  trFontSize: number;
+  trFont: string;
+  trLineHeight: number;
+  trTopGap: number;
+  srcFontSize: number;
+  srcFont: string;
+  srcLineHeight: number;
+  srcTopGap: number;
+  itemGap: number;
+  items: MeasuredExampleItem[];
+  boxHeight: number;
+}
+
+function wrapLongToken(
+  token: string,
+  maxWidth: number,
+  measure: (text: string) => number,
+): string[] {
+  if (!token || measure(token) <= maxWidth) return [token];
+  const chunks: string[] = [];
+  let chunk = '';
+  for (const ch of Array.from(token)) {
+    const next = chunk + ch;
+    if (chunk && measure(next) > maxWidth) {
+      chunks.push(chunk);
+      chunk = ch;
+    } else {
+      chunk = next;
+    }
+  }
+  if (chunk) chunks.push(chunk);
+  return chunks;
+}
+
+function wrapTextWithMeasurer(
   text: string,
   maxWidth: number,
+  measure: (text: string) => number,
   maxLines?: number,
 ): string[] {
-  const words = text.split(/\s+/).filter(Boolean);
-  if (words.length === 0) return [];
+  const rawWords = text.split(/\s+/).filter(Boolean);
+  if (rawWords.length === 0) return [];
+  const words = rawWords.flatMap((w) => wrapLongToken(w, maxWidth, measure));
   const lines: string[] = [];
   let currentLine = '';
 
-  for (const word of words) {
+  for (let i = 0; i < words.length; i++) {
+    const word = words[i];
     const testLine = currentLine ? `${currentLine} ${word}` : word;
-    if (ctx.measureText(testLine).width > maxWidth && currentLine) {
+    if (measure(testLine) > maxWidth && currentLine) {
       lines.push(currentLine);
       currentLine = word;
       if (maxLines && lines.length >= maxLines) {
@@ -256,13 +303,167 @@ function wrapText(
   } else if (maxLines && lines.length === maxLines && currentLine) {
     const lastIdx = lines.length - 1;
     let last = lines[lastIdx];
-    while (last.length > 3 && ctx.measureText(`${last}…`).width > maxWidth) {
+    while (last.length > 3 && measure(`${last}…`) > maxWidth) {
       last = last.slice(0, -1).trimEnd();
     }
     if (!last.endsWith('…')) lines[lastIdx] = `${last}…`;
   }
 
   return lines;
+}
+
+function wrapText(
+  ctx: CanvasRenderingContext2D,
+  text: string,
+  maxWidth: number,
+  maxLines?: number,
+): string[] {
+  return wrapTextWithMeasurer(text, maxWidth, (s) => ctx.measureText(s).width, maxLines);
+}
+
+/**
+ * AG-DICT-SHARE-VISUAL-086 — Örnek kullanım kutusu için içerik tabanlı iki geçişli ölçüm.
+ * Kutu yüksekliğini yalnızca gerçekten sığan ve çizilen örneklerin toplam yüksekliğine göre üretir.
+ */
+export function measureExampleBoxLayout(params: {
+  examples: ReadonlyArray<PaylasimOrnekCifti>;
+  isStory: boolean;
+  boxWidth: number;
+  maxCount: number;
+  maxBoxHeight: number;
+  measureTextWidth: (text: string, font: string) => number;
+}): MeasuredExampleBox | null {
+  const { examples, isStory, boxWidth, maxCount, maxBoxHeight, measureTextWidth } = params;
+  if (!examples.length || maxCount <= 0) return null;
+
+  const radius = 24;
+  const padTop = isStory ? 24 : 18;
+  const padBottom = isStory ? 22 : 16;
+  const accentBarOffsetX = 16;
+  const accentBarWidth = 5;
+  const textOffsetX = 34;
+  const padRight = 24;
+  const textMaxWidth = Math.max(120, boxWidth - textOffsetX - padRight);
+
+  const headerFontSize = isStory ? 21 : 18;
+  const headerFont = `800 ${headerFontSize}px system-ui, -apple-system, "Segoe UI", sans-serif`;
+  const headerBottomGap = isStory ? 18 : 14;
+
+  const exFontSize = isStory ? 29 : 23;
+  const exFont = `600 ${exFontSize}px Georgia, "Times New Roman", serif`;
+  const exLineHeight = Math.round(exFontSize * 1.3);
+
+  const trFontSize = isStory ? 24 : 20;
+  const trFont = `italic 600 ${trFontSize}px system-ui, -apple-system, "Segoe UI", sans-serif`;
+  const trLineHeight = Math.round(trFontSize * 1.26);
+  const trTopGap = 4;
+
+  const srcFontSize = isStory ? 19 : 17;
+  const srcFont = `600 ${srcFontSize}px system-ui, -apple-system, "Segoe UI", sans-serif`;
+  const srcLineHeight = isStory ? 24 : 22;
+  const srcTopGap = 4;
+
+  const itemGap = isStory ? 18 : 12;
+
+  const minRequired = padTop + headerFontSize + headerBottomGap + exLineHeight + padBottom;
+  if (maxBoxHeight < minRequired) return null;
+
+  const isSingleExample = examples.length === 1;
+  const metinMaxLines = isSingleExample ? (isStory ? 6 : 4) : isStory ? 3 : 2;
+  const trMaxLines = isSingleExample ? (isStory ? 4 : 3) : 2;
+
+  const measureEx = (s: string) => measureTextWidth(s, exFont);
+  const measureTr = (s: string) => measureTextWidth(s, trFont);
+
+  const items: MeasuredExampleItem[] = [];
+  let usedHeight = padTop + headerFontSize + headerBottomGap;
+
+  for (let i = 0; i < Math.min(examples.length, maxCount); i++) {
+    const ex = examples[i];
+    const metinLines = wrapTextWithMeasurer(ex.metin, textMaxWidth, measureEx, metinMaxLines);
+    if (metinLines.length === 0) continue;
+
+    const trLines = ex.ceviri
+      ? wrapTextWithMeasurer(ex.ceviri, textMaxWidth, measureTr, trMaxLines)
+      : [];
+    const kaynak = ex.kaynak ? ex.kaynak.trim() || null : null;
+
+    const itemHeight =
+      metinLines.length * exLineHeight +
+      (trLines.length > 0 ? trTopGap + trLines.length * trLineHeight : 0) +
+      (kaynak ? srcTopGap + srcLineHeight : 0);
+
+    const gapBefore = items.length > 0 ? itemGap : 0;
+
+    if (usedHeight + gapBefore + itemHeight + padBottom <= maxBoxHeight) {
+      items.push({ metinLines, trLines, kaynak, height: itemHeight });
+      usedHeight += gapBefore + itemHeight;
+      continue;
+    }
+
+    if (items.length === 0) {
+      const available = maxBoxHeight - usedHeight - padBottom;
+      const fitMetinCount = Math.max(1, Math.min(metinMaxLines, Math.floor(available / exLineHeight)));
+      const clampedMetin = wrapTextWithMeasurer(ex.metin, textMaxWidth, measureEx, fitMetinCount);
+      let clampedHeight = clampedMetin.length * exLineHeight;
+      const clampedTr: string[] = [];
+
+      if (trLines.length > 0 && available - clampedHeight >= trTopGap + trLineHeight) {
+        const fitTrCount = Math.min(
+          trMaxLines,
+          Math.floor((available - clampedHeight - trTopGap) / trLineHeight),
+        );
+        if (fitTrCount > 0) {
+          clampedTr.push(...wrapTextWithMeasurer(ex.ceviri!, textMaxWidth, measureTr, fitTrCount));
+          clampedHeight += trTopGap + clampedTr.length * trLineHeight;
+        }
+      }
+
+      let clampedKaynak: string | null = null;
+      if (kaynak && available - clampedHeight >= srcTopGap + srcLineHeight) {
+        clampedKaynak = kaynak;
+        clampedHeight += srcTopGap + srcLineHeight;
+      }
+
+      items.push({
+        metinLines: clampedMetin,
+        trLines: clampedTr,
+        kaynak: clampedKaynak,
+        height: clampedHeight,
+      });
+      usedHeight += clampedHeight;
+    }
+    break;
+  }
+
+  if (items.length === 0) return null;
+
+  return {
+    radius,
+    padTop,
+    padBottom,
+    headerFontSize,
+    headerFont,
+    headerBottomGap,
+    accentBarOffsetX,
+    accentBarWidth,
+    textOffsetX,
+    textMaxWidth,
+    exFontSize,
+    exFont,
+    exLineHeight,
+    trFontSize,
+    trFont,
+    trLineHeight,
+    trTopGap,
+    srcFontSize,
+    srcFont,
+    srcLineHeight,
+    srcTopGap,
+    itemGap,
+    items,
+    boxHeight: Math.min(maxBoxHeight, Math.ceil(usedHeight + padBottom)),
+  };
 }
 
 function drawCircassianMotifBand(
@@ -274,7 +475,7 @@ function drawCircassianMotifBand(
 ) {
   ctx.save();
   ctx.strokeStyle = SHARE_PALETTE.motifStroke;
-  ctx.lineWidth = 2;
+  ctx.lineWidth = 3;
   for (let x = step / 2; x < width; x += step) {
     ctx.beginPath();
     ctx.moveTo(x, y - radius);
@@ -290,7 +491,7 @@ function drawCircassianMotifBand(
     ctx.lineTo(x, y + radius * 0.45);
     ctx.lineTo(x - radius * 0.45, y);
     ctx.closePath();
-    ctx.fillStyle = 'rgba(255, 255, 255, 0.08)';
+    ctx.fillStyle = 'rgba(255, 255, 255, 0.25)';
     ctx.fill();
   }
   ctx.restore();
@@ -303,8 +504,8 @@ function drawCornerMedallion(
   r: number,
 ) {
   ctx.save();
-  ctx.strokeStyle = 'rgba(255, 255, 255, 0.14)';
-  ctx.lineWidth = 2;
+  ctx.strokeStyle = 'rgba(255, 255, 255, 0.65)';
+  ctx.lineWidth = 4;
   for (const scale of [1, 0.68, 0.38]) {
     const s = r * scale;
     ctx.beginPath();
@@ -315,6 +516,13 @@ function drawCornerMedallion(
     ctx.closePath();
     ctx.stroke();
   }
+  // Koçboynuzu spirali
+  ctx.beginPath();
+  ctx.arc(cx, cy, r * 0.18, 0, Math.PI * 1.6);
+  ctx.stroke();
+  ctx.beginPath();
+  ctx.arc(cx, cy, r * 0.09, 0, Math.PI * 1.6);
+  ctx.stroke();
   ctx.restore();
 }
 
@@ -377,9 +585,6 @@ function resolvePrimarySourceLabel(options: PaylasimGorseliOptions): string | nu
   return null;
 }
 
-/**
- * Canvas ile mavi-lavanta Çerkes motifli paylaşım görseli oluşturur.
- */
 export async function olusturPaylasimGorseli(
   options: PaylasimGorseliOptions,
 ): Promise<Blob> {
@@ -394,7 +599,7 @@ export async function olusturPaylasimGorseli(
   const ctx = canvas.getContext('2d');
   if (!ctx) throw new Error('Canvas 2D context oluşturulamadı');
 
-  // ═══ 1. MAVİ-LAVANTA GRADYAN ARKA PLAN ═══
+  // 1. PASTEL MAVİ GRADYAN
   const gradient = ctx.createLinearGradient(0, 0, width * 0.45, height);
   for (const stop of layout.gradientStops) {
     gradient.addColorStop(stop.offset, stop.color);
@@ -402,27 +607,25 @@ export async function olusturPaylasimGorseli(
   ctx.fillStyle = gradient;
   ctx.fillRect(0, 0, width, height);
 
-  // Yumuşak radyal ışık parıltısı
   const glow = ctx.createRadialGradient(
-    width * 0.8,
-    height * 0.14,
-    30,
-    width * 0.8,
-    height * 0.14,
-    width * 0.62,
+    width * 0.8, height * 0.14, 30,
+    width * 0.8, height * 0.14, width * 0.62,
   );
-  glow.addColorStop(0, 'rgba(255, 255, 255, 0.22)');
+  glow.addColorStop(0, 'rgba(255, 255, 255, 0.35)');
   glow.addColorStop(1, 'rgba(255, 255, 255, 0)');
   ctx.fillStyle = glow;
   ctx.fillRect(0, 0, width, height);
 
-  // ═══ 2. ÇERKES GEOMETRİK MOTİFLERİ (Kart dışındaki kenarlarda, metni örtmez) ═══
-  drawCornerMedallion(ctx, width - 85, 110, isStory ? 160 : 120);
-  drawCornerMedallion(ctx, 90, height - 110, isStory ? 185 : 130);
+  // 2. BELİRGİN ÇERKES KÖŞE SÜSLEMELERİ
+  drawCornerMedallion(ctx, 90, 110, isStory ? 130 : 105);
+  drawCornerMedallion(ctx, width - 85, 110, isStory ? 130 : 105);
+  drawCornerMedallion(ctx, 90, height - 110, isStory ? 145 : 115);
+  drawCornerMedallion(ctx, width - 85, height - 110, isStory ? 145 : 115);
+  drawCornerMedallion(ctx, width - 85, height - 110, isStory ? 235 : 175);
   drawCircassianMotifBand(ctx, isStory ? 204 : 136, width, 64, 12);
   drawCircassianMotifBand(ctx, layout.card.y + layout.card.height + (isStory ? 22 : 14), width, 64, 12);
 
-  // ═══ 3. ÜST ÇUBUK: GERÇEK LOGO + MARKA + TARİH ═══
+  // 3. ÜST ÇUBUK: LOGO + MARKA + TARİH (koyu yazı, pastel üstünde okunur)
   const logo = await loadBrandLogo();
   const logoMidY = layout.header.logoY + layout.header.logoSize / 2;
   if (logo) {
@@ -432,8 +635,7 @@ export async function olusturPaylasimGorseli(
       layout.header.logoX + layout.header.logoSize / 2,
       logoMidY,
       layout.header.logoSize / 2,
-      0,
-      Math.PI * 2,
+      0, Math.PI * 2,
     );
     ctx.closePath();
     ctx.clip();
@@ -450,10 +652,9 @@ export async function olusturPaylasimGorseli(
       layout.header.logoX + layout.header.logoSize / 2,
       logoMidY,
       layout.header.logoSize / 2 + 2,
-      0,
-      Math.PI * 2,
+      0, Math.PI * 2,
     );
-    ctx.strokeStyle = 'rgba(255, 255, 255, 0.55)';
+    ctx.strokeStyle = 'rgba(255, 255, 255, 0.9)';
     ctx.lineWidth = 3;
     ctx.stroke();
   }
@@ -461,11 +662,11 @@ export async function olusturPaylasimGorseli(
   const brandTextX = logo ? layout.header.titleX : layout.card.x;
   ctx.textAlign = 'left';
   ctx.textBaseline = 'middle';
-  ctx.fillStyle = '#FFFFFF';
-  ctx.font = `700 ${isStory ? 30 : 27}px system-ui, -apple-system, "Segoe UI", sans-serif`;
+  ctx.fillStyle = '#0F2B4D';
+  ctx.font = `800 ${isStory ? 30 : 27}px system-ui, -apple-system, "Segoe UI", sans-serif`;
   ctx.fillText('Çerkesçe Sözlük', brandTextX, logoMidY - 12);
-  ctx.fillStyle = 'rgba(255, 255, 255, 0.8)';
-  ctx.font = `500 ${isStory ? 20 : 18}px system-ui, -apple-system, "Segoe UI", sans-serif`;
+  ctx.fillStyle = 'rgba(15, 43, 77, 0.85)';
+  ctx.font = `600 ${isStory ? 20 : 18}px system-ui, -apple-system, "Segoe UI", sans-serif`;
   ctx.fillText('ve Dil Korpusu', brandTextX, logoMidY + 16);
 
   const tarihStr =
@@ -476,14 +677,14 @@ export async function olusturPaylasimGorseli(
       year: 'numeric',
     });
   ctx.textAlign = 'right';
-  ctx.fillStyle = 'rgba(255, 255, 255, 0.88)';
-  ctx.font = `600 ${isStory ? 24 : 21}px system-ui, -apple-system, "Segoe UI", sans-serif`;
+  ctx.fillStyle = '#0F2B4D';
+  ctx.font = `700 ${isStory ? 24 : 21}px system-ui, -apple-system, "Segoe UI", sans-serif`;
   ctx.fillText(cleanHtml(tarihStr), layout.header.dateX, logoMidY);
 
-  // ═══ 4. MERKEZİ BUZLU BEYAZ KART (Dinamik akış — çakışma/taşma yok) ═══
+  // 4. CAM KART
   const { card, content } = layout;
   ctx.save();
-  ctx.shadowColor = 'rgba(30, 27, 75, 0.24)';
+  ctx.shadowColor = 'rgba(15, 43, 77, 0.28)';
   ctx.shadowBlur = 42;
   ctx.shadowOffsetY = 18;
   ctx.fillStyle = SHARE_PALETTE.cardFill;
@@ -502,12 +703,11 @@ export async function olusturPaylasimGorseli(
   const centerX = width / 2;
   const leftX = card.x + content.innerPaddingX;
 
-  // Başlık + lehçe rozeti
   const kickerText = cleanHtml(options.baslik || 'GÜNÜN KELİMESİ').toUpperCase();
   ctx.textAlign = 'left';
   ctx.textBaseline = 'middle';
-  ctx.fillStyle = SHARE_PALETTE.accentBadgeText;
-  ctx.font = `700 ${isStory ? 23 : 20}px system-ui, -apple-system, "Segoe UI", sans-serif`;
+  ctx.fillStyle = '#0F2B4D';
+  ctx.font = `800 ${isStory ? 23 : 20}px system-ui, -apple-system, "Segoe UI", sans-serif`;
   ctx.fillText(kickerText, leftX, cursorY);
 
   if (options.lehce && cleanHtml(options.lehce)) {
@@ -533,8 +733,7 @@ export async function olusturPaylasimGorseli(
 
   cursorY += isStory ? 60 : 44;
 
-  // İnce mor ayraç
-  ctx.strokeStyle = 'rgba(79, 70, 229, 0.16)';
+  ctx.strokeStyle = 'rgba(255, 255, 255, 0.65)';
   ctx.lineWidth = 2;
   ctx.beginPath();
   ctx.moveTo(leftX, cursorY);
@@ -543,7 +742,6 @@ export async function olusturPaylasimGorseli(
 
   cursorY += isStory ? 84 : 64;
 
-  // Büyük ve okunaklı Kiril sözcük (otomatik boyutlandırma)
   const wordText = cleanHtml(options.kelime) || '—';
   let wordFontSize = isStory ? 104 : 88;
   while (wordFontSize > 50) {
@@ -554,19 +752,26 @@ export async function olusturPaylasimGorseli(
   const wordLines = wrapText(ctx, wordText, content.maxWidth, 2);
   ctx.textAlign = 'center';
   ctx.textBaseline = 'middle';
+  ctx.shadowColor = 'rgba(15, 43, 77, 0.45)';
+  ctx.shadowBlur = 10;
+  ctx.shadowOffsetY = 3;
   ctx.fillStyle = SHARE_PALETTE.inkPrimary;
   for (let i = 0; i < wordLines.length; i++) {
     ctx.fillText(wordLines[i], centerX, cursorY);
     cursorY += wordFontSize * 1.12;
   }
+  ctx.shadowBlur = 0;
+  ctx.shadowOffsetY = 0;
 
   cursorY += isStory ? 28 : 16;
 
-  // Türkçe anlam
   const meaningText = cleanHtml(options.anlam);
   if (meaningText) {
     const meaningFontSize = isStory ? 44 : 36;
-    ctx.font = `600 ${meaningFontSize}px system-ui, -apple-system, "Segoe UI", sans-serif`;
+    ctx.font = `700 ${meaningFontSize}px system-ui, -apple-system, "Segoe UI", sans-serif`;
+    ctx.shadowColor = 'rgba(15, 43, 77, 0.45)';
+    ctx.shadowBlur = 8;
+    ctx.shadowOffsetY = 2;
     ctx.fillStyle = SHARE_PALETTE.inkSecondary;
     const meaningLines = wrapText(ctx, meaningText, content.maxWidth, content.meaningMaxLines);
     for (const line of meaningLines) {
@@ -574,99 +779,114 @@ export async function olusturPaylasimGorseli(
       ctx.fillText(line, centerX, cursorY);
       cursorY += meaningFontSize * 1.28;
     }
+    ctx.shadowBlur = 0;
+    ctx.shadowOffsetY = 0;
   }
 
-  // Kaynaklı örnek cümle(ler) ve Türkçe çeviri
+  // ÖRNEKLER: buz mavisi yarı saydam cam kutu, içeriğe göre tam boyut
   const examples = resolveExamplePairs(options);
   const primarySource = resolvePrimarySourceLabel(options);
-  const minExampleRoom = isStory ? 150 : 120;
 
-  if (examples.length > 0 && cursorY + minExampleRoom < content.bottomSafeY) {
-    cursorY += isStory ? 34 : 20;
+  if (examples.length > 0) {
+    const boxX = leftX;
+    const boxY = cursorY + (isStory ? 28 : 18);
+    const boxW = content.maxWidth;
+    const maxBoxBottom = primarySource
+      ? card.y + card.height - (isStory ? 74 : 58)
+      : content.bottomSafeY;
+    const measured = measureExampleBoxLayout({
+      examples,
+      isStory,
+      boxWidth: boxW,
+      maxCount: content.exampleMaxCount,
+      maxBoxHeight: maxBoxBottom - boxY,
+      measureTextWidth: (text, font) => {
+        ctx.font = font;
+        return ctx.measureText(text).width;
+      },
+    });
 
-    // İnce dekoratif ayraç
-    ctx.strokeStyle = 'rgba(79, 70, 229, 0.2)';
-    ctx.lineWidth = 2;
-    ctx.beginPath();
-    ctx.moveTo(centerX - 110, cursorY);
-    ctx.lineTo(centerX + 110, cursorY);
-    ctx.stroke();
+    if (measured) {
+      ctx.save();
+      ctx.fillStyle = SHARE_PALETTE.exampleBoxFill;
+      ctx.beginPath();
+      ctx.roundRect(boxX, boxY, boxW, measured.boxHeight, measured.radius);
+      ctx.fill();
+      ctx.strokeStyle = SHARE_PALETTE.exampleBoxBorder;
+      ctx.lineWidth = 1.5;
+      ctx.stroke();
+      ctx.restore();
 
-    cursorY += isStory ? 44 : 32;
+      let innerY = boxY + measured.padTop;
+      const textX = boxX + measured.textOffsetX;
 
-    const exBoxPadX = 28;
-    const exMaxW = content.maxWidth - exBoxPadX * 2;
-    ctx.textAlign = 'left';
-    ctx.textBaseline = 'top';
+      ctx.textAlign = 'left';
+      ctx.textBaseline = 'top';
+      ctx.font = measured.headerFont;
+      ctx.fillStyle = '#173A5E';
+      ctx.fillText('ÖRNEK KULLANIM', textX, innerY);
+      innerY += measured.headerFontSize + measured.headerBottomGap;
 
-    const labelFont = `700 ${isStory ? 21 : 18}px system-ui, -apple-system, "Segoe UI", sans-serif`;
-    ctx.font = labelFont;
-    ctx.fillStyle = SHARE_PALETTE.accentBadgeText;
-    ctx.fillText('ÖRNEK KULLANIM', leftX + exBoxPadX, cursorY);
-    cursorY += isStory ? 40 : 32;
+      for (let i = 0; i < measured.items.length; i++) {
+        const item = measured.items[i];
+        const barStartY = innerY;
 
-    const limit = content.exampleMaxCount;
-    for (let i = 0; i < Math.min(examples.length, limit); i++) {
-      const ex = examples[i];
-      const exFont = isStory ? 30 : 24;
-      const trFont = isStory ? 25 : 21;
-      const maxExLines = isStory ? 3 : 2;
-      const barStartY = cursorY;
+        ctx.font = measured.exFont;
+        ctx.fillStyle = '#0F2B4D';
+        for (const ln of item.metinLines) {
+          ctx.fillText(ln, textX, innerY);
+          innerY += measured.exLineHeight;
+        }
 
-      ctx.font = `600 ${exFont}px Georgia, "Times New Roman", serif`;
-      const metinLines = wrapText(ctx, ex.metin, exMaxW, maxExLines);
-      const estHeight =
-        metinLines.length * exFont * 1.3 +
-        (ex.ceviri ? Math.min(2, 2) * trFont * 1.25 + 6 : 0) +
-        (ex.kaynak ? 26 : 0);
+        if (item.trLines.length > 0) {
+          innerY += measured.trTopGap;
+          ctx.font = measured.trFont;
+          ctx.fillStyle = '#33506E';
+          for (const ln of item.trLines) {
+            ctx.fillText(ln, textX, innerY);
+            innerY += measured.trLineHeight;
+          }
+        }
 
-      if (cursorY + estHeight > content.bottomSafeY - (primarySource ? 38 : 0)) {
-        break;
-      }
+        if (item.kaynak) {
+          innerY += measured.srcTopGap;
+          ctx.font = measured.srcFont;
+          ctx.fillStyle = '#173A5E';
+          ctx.fillText(`— ${item.kaynak}`, textX, innerY, measured.textMaxWidth);
+          innerY += measured.srcLineHeight;
+        }
 
-      ctx.fillStyle = SHARE_PALETTE.inkPrimary;
-      for (const ln of metinLines) {
-        ctx.fillText(ln, leftX + exBoxPadX, cursorY);
-        cursorY += exFont * 1.3;
-      }
+        ctx.fillStyle = SHARE_PALETTE.exampleAccentBar;
+        ctx.fillRect(
+          boxX + measured.accentBarOffsetX,
+          barStartY + 3,
+          measured.accentBarWidth,
+          Math.max(20, item.height - 6),
+        );
 
-      if (ex.ceviri) {
-        ctx.font = `italic 500 ${trFont}px system-ui, -apple-system, "Segoe UI", sans-serif`;
-        ctx.fillStyle = SHARE_PALETTE.inkMuted;
-        const trLines = wrapText(ctx, ex.ceviri, exMaxW, 2);
-        for (const ln of trLines) {
-          if (cursorY + trFont > content.bottomSafeY - (primarySource ? 34 : 0)) break;
-          ctx.fillText(ln, leftX + exBoxPadX, cursorY);
-          cursorY += trFont * 1.28;
+        if (i < measured.items.length - 1) {
+          innerY += measured.itemGap;
         }
       }
 
-      if (ex.kaynak) {
-        ctx.font = `500 ${isStory ? 19 : 17}px system-ui, -apple-system, "Segoe UI", sans-serif`;
-        ctx.fillStyle = SHARE_PALETTE.accentBadgeText;
-        ctx.fillText(`— ${ex.kaynak}`, leftX + exBoxPadX, cursorY + 2, exMaxW);
-        cursorY += 28;
-      }
-
-      // Sol aksan çubuğu
-      ctx.fillStyle = '#6366F1';
-      ctx.fillRect(leftX + 4, barStartY + 4, 6, Math.max(24, cursorY - barStartY - 10));
-
-      cursorY += isStory ? 28 : 18;
+      cursorY = boxY + measured.boxHeight;
     }
   }
 
-  // Kart alt satırında kaynak adı (varsa ve yer kalmışsa)
   if (primarySource && cursorY <= content.bottomSafeY) {
     ctx.textAlign = 'center';
     ctx.textBaseline = 'bottom';
-    ctx.fillStyle = SHARE_PALETTE.inkMuted;
-    ctx.font = `500 ${isStory ? 22 : 19}px system-ui, -apple-system, "Segoe UI", sans-serif`;
-    const srcText = `Kaynak: ${primarySource}`;
-    ctx.fillText(srcText, centerX, card.y + card.height - (isStory ? 34 : 26), content.maxWidth);
+    ctx.fillStyle = '#FFFFFF';
+    ctx.font = `600 ${isStory ? 22 : 19}px system-ui, -apple-system, "Segoe UI", sans-serif`;
+    ctx.fillText(
+      `Kaynak: ${primarySource}`,
+      centerX,
+      card.y + card.height - (isStory ? 34 : 26),
+      content.maxWidth,
+    );
   }
 
-  // ═══ 5. ALT BÖLÜM: DOĞRULANMIŞ QR KOD (yalnızca gerçek URL varsa) & ALAN ADI ═══
+  // 5. QR + ALAN ADI
   if (layout.footer.showQr && layout.footer.verifiedUrl) {
     try {
       const qrDataUrl = await QRCode.toDataURL(layout.footer.verifiedUrl, {
@@ -687,14 +907,13 @@ export async function olusturPaylasimGorseli(
       ctx.fill();
       ctx.drawImage(qrImg, qrX, qrY, layout.footer.qrSize, layout.footer.qrSize);
 
-      // QR yanında gerçek yönlendirme metni
       ctx.textAlign = 'left';
       ctx.textBaseline = 'middle';
       ctx.fillStyle = '#FFFFFF';
-      ctx.font = `700 ${isStory ? 28 : 24}px system-ui, -apple-system, "Segoe UI", sans-serif`;
+      ctx.font = `800 ${isStory ? 28 : 24}px system-ui, -apple-system, "Segoe UI", sans-serif`;
       ctx.fillText('acikmektep.com', layout.card.x + 8, qrY + layout.footer.qrSize * 0.36);
-      ctx.fillStyle = 'rgba(255, 255, 255, 0.86)';
-      ctx.font = `500 ${isStory ? 21 : 18}px system-ui, -apple-system, "Segoe UI", sans-serif`;
+      ctx.fillStyle = 'rgba(255, 255, 255, 0.95)';
+      ctx.font = `600 ${isStory ? 21 : 18}px system-ui, -apple-system, "Segoe UI", sans-serif`;
       ctx.fillText(
         'Madde sayfasını açmak için QR kodu okutun',
         layout.card.x + 8,
@@ -708,8 +927,12 @@ export async function olusturPaylasimGorseli(
     ctx.textAlign = 'center';
     ctx.textBaseline = 'middle';
     ctx.fillStyle = '#FFFFFF';
-    ctx.font = `700 ${isStory ? 28 : 24}px system-ui, -apple-system, "Segoe UI", sans-serif`;
-    ctx.fillText('acikmektep.com · Çerkesçe Sözlük ve Dil Korpusu', centerX, layout.footer.urlY - (isStory ? 70 : 54));
+    ctx.font = `800 ${isStory ? 28 : 24}px system-ui, -apple-system, "Segoe UI", sans-serif`;
+    ctx.fillText(
+      'acikmektep.com · Çerkesçe Sözlük ve Dil Korpusu',
+      centerX,
+      layout.footer.urlY - (isStory ? 70 : 54),
+    );
   }
 
   return new Promise((resolve, reject) => {
@@ -720,22 +943,17 @@ export async function olusturPaylasimGorseli(
   });
 }
 
-/**
- * Blob'u indir — Android/iOS'ta Filesystem API, web'de <a download> kullanır.
- */
 export async function indirBlob(blob: Blob, dosyaAdi: string): Promise<void> {
   if (Capacitor.isNativePlatform()) {
     try {
       const base64 = await blobToBase64(blob);
       const base64Data = base64.split(',')[1];
-
       await Filesystem.writeFile({
         path: dosyaAdi,
         data: base64Data,
         directory: Directory.Documents,
         recursive: true,
       });
-
       return;
     } catch (err) {
       console.error('Filesystem yazma hatası:', err);
