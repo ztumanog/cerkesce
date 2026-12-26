@@ -7,13 +7,14 @@ import path from 'node:path';
 import { describe, it, expect } from 'vitest';
 import morphemesV1 from '../../../../public/data/linguistic/morphemes.json';
 import morphemesV2 from '../../../../public/data/linguistic/morphemes_v2.json';
-import lexemesData from '../../../../public/data/linguistic/lexemes.json';
 import wordFamiliesData from '../../../../public/data/linguistic/word_families.json';
 
 type AnyRec = Record<string, unknown>;
 const v1 = morphemesV1 as unknown as AnyRec[];
 const v2 = morphemesV2 as unknown as AnyRec[];
-const lexemes = lexemesData as unknown as AnyRec[];
+const lexemes = JSON.parse(
+  fs.readFileSync(path.join(process.cwd(), 'public', 'data', 'linguistic', 'lexemes.json'), 'utf-8'),
+) as AnyRec[];
 const wordFamilies = (
   Array.isArray(wordFamiliesData)
     ? wordFamiliesData
