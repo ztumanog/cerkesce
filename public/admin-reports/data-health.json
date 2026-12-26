@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-26T13:17:22.349Z",
+  "generatedAt": "2026-12-26T13:48:31.895Z",
   "schemaVersion": "data-health-v2",
-  "gitCommit": "209b666f",
+  "gitCommit": "51eb692e",
   "lexemes": 48729,
   "roots": 4673,
   "wordFamilies": 7950,
@@ -63,32 +63,32 @@
           "fillPct": 100
         },
         "en": {
-          "filled": 48058,
+          "filled": 48627,
           "absent": 0,
-          "empty": 671,
-          "totalMissing": 671,
-          "fillPct": 98.62
+          "empty": 102,
+          "totalMissing": 102,
+          "fillPct": 99.79
         },
         "ru": {
-          "filled": 48087,
+          "filled": 48099,
           "absent": 121,
-          "empty": 521,
-          "totalMissing": 642,
-          "fillPct": 98.68
+          "empty": 509,
+          "totalMissing": 630,
+          "fillPct": 98.71
         },
         "ar": {
-          "filled": 45148,
-          "absent": 3580,
+          "filled": 46849,
+          "absent": 1879,
           "empty": 1,
-          "totalMissing": 3581,
-          "fillPct": 92.65
+          "totalMissing": 1880,
+          "fillPct": 96.14
         },
         "examples": {
-          "filled": 35246,
-          "absent": 13378,
-          "empty": 105,
-          "totalMissing": 13483,
-          "fillPct": 72.33
+          "filled": 38065,
+          "absent": 10561,
+          "empty": 103,
+          "totalMissing": 10664,
+          "fillPct": 78.12
         },
         "ipa": {
           "filled": 48729,
@@ -133,32 +133,32 @@
           "fillPct": 100
         },
         "en": {
-          "filled": 8621,
+          "filled": 9190,
           "absent": 0,
-          "empty": 671,
-          "totalMissing": 671,
-          "fillPct": 92.78
+          "empty": 102,
+          "totalMissing": 102,
+          "fillPct": 98.9
         },
         "ru": {
-          "filled": 8764,
+          "filled": 8776,
           "absent": 7,
-          "empty": 521,
-          "totalMissing": 528,
-          "fillPct": 94.32
+          "empty": 509,
+          "totalMissing": 516,
+          "fillPct": 94.45
         },
         "ar": {
-          "filled": 5717,
-          "absent": 3574,
+          "filled": 7415,
+          "absent": 1876,
           "empty": 1,
-          "totalMissing": 3575,
-          "fillPct": 61.53
+          "totalMissing": 1877,
+          "fillPct": 79.8
         },
         "examples": {
-          "filled": 3736,
-          "absent": 5554,
+          "filled": 6528,
+          "absent": 2762,
           "empty": 2,
-          "totalMissing": 5556,
-          "fillPct": 40.21
+          "totalMissing": 2764,
+          "fillPct": 70.25
         },
         "ipa": {
           "filled": 9292,
@@ -287,18 +287,18 @@
           "fillPct": 99.68
         },
         "ar": {
-          "filled": 33238,
-          "absent": 4,
+          "filled": 33240,
+          "absent": 2,
           "empty": 0,
-          "totalMissing": 4,
+          "totalMissing": 2,
           "fillPct": 99.99
         },
         "examples": {
-          "filled": 25736,
-          "absent": 7418,
+          "filled": 25759,
+          "absent": 7395,
           "empty": 88,
-          "totalMissing": 7506,
-          "fillPct": 77.42
+          "totalMissing": 7483,
+          "fillPct": 77.49
         },
         "ipa": {
           "filled": 33242,
@@ -357,18 +357,18 @@
           "fillPct": 99.9
         },
         "ar": {
-          "filled": 6193,
-          "absent": 2,
+          "filled": 6194,
+          "absent": 1,
           "empty": 0,
-          "totalMissing": 2,
-          "fillPct": 99.97
+          "totalMissing": 1,
+          "fillPct": 99.98
         },
         "examples": {
-          "filled": 5774,
-          "absent": 406,
-          "empty": 15,
-          "totalMissing": 421,
-          "fillPct": 93.2
+          "filled": 5778,
+          "absent": 404,
+          "empty": 13,
+          "totalMissing": 417,
+          "fillPct": 93.27
         },
         "ipa": {
           "filled": 6195,
@@ -387,7 +387,7 @@
       "attestationPct": 65.59,
       "disclaimer": "Sözlük/kaynak tanıklığı morfolojik doğrulama anlamına gelmez."
     },
-    "canonicalMorphemeLinkedLexemes": 1,
+    "canonicalMorphemeLinkedLexemes": 16,
     "m3Inventory": {
       "v1FrozenCount": 373,
       "v2Total": 387,
