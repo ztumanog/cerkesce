@@ -32,6 +32,7 @@ import {
   copyTextWithFallback,
   formatLexemeFullText,
 } from '@/lib/dictionary/fullTextCopy';
+import { SourceEntryViewer } from '@/components/dictionary/SourceEntryViewer';
 import { resolveSourceMetadata } from '@/lib/normalizers/sourceMetadataResolver';
 import { CorpusExplorerService } from '@/domain/discovery/services/CorpusExplorerService';
 import { CorpusExplorerResult } from '@/domain/discovery/dto/CorpusExplorerDTO';
@@ -743,30 +744,12 @@ const variantDisplay = resolveDialectVariantDisplay({
           )}
 
           {resolvedSources.length > 0 && (
-              <section className="space-y-2" aria-label="Sözlük tanıklıkları">
-                <SectionHead
-                  icon={<BookOpen size={16} className="text-[var(--indigo-9)]" aria-hidden="true" />}
-                  extra={<Badge size="1" color="indigo" variant="soft" highContrast>{resolvedSources.length} kaynak sözlük</Badge>}
-                >
-                  Sözlük Tanıklıkları
-                </SectionHead>
-                <Card size="1" variant="surface">
-                  <Flex direction="column" gap="2">
-                    {resolvedSources.map((src) => (
-                      <Flex key={src.key} wrap="wrap" align="center" gap="2" className="text-xs">
-                        <Text weight="bold">{src.title}</Text>
-                        {src.author && (
-                          <Text color="gray">
-                            {src.author}{src.year ? ` (${src.year})` : ''}
-                          </Text>
-                        )}
-                        {!src.author && src.year && <Text color="gray">({src.year})</Text>}
-                        {src.dialectLabel && <Badge size="1" color="indigo" variant="soft">{src.dialectLabel}</Badge>}
-                      </Flex>
-                    ))}
-                  </Flex>
-                </Card>
-              </section>
+            <SourceEntryViewer
+              word={targetWord}
+              resolvedSources={resolvedSources}
+              attestationCount={displayMetrics.sourceRecordCount}
+              sectionTitle="Sözlük Tanıklıkları"
+            />
           )}
 
           {declension && (

@@ -16,6 +16,7 @@ import {
   copyTextWithFallback,
   formatLexemeFullText,
 } from "@/lib/dictionary/fullTextCopy";
+import { SourceEntryViewer } from "@/components/dictionary/SourceEntryViewer";
 import type { DictionaryEntry } from "@/types/dictionary";
 import {
   Container,
@@ -626,42 +627,13 @@ export default function LexemeDetailClient({
           </Card>
         )}
 
-        {/* Kaynaklar (Sözlük Tanıklıkları) */}
+        {/* Kaynaklar (Sözlük Tanıklıkları — Tıklanabilir Salt Okunur Görüntüleyici) */}
         {resolvedSources.length > 0 && (
-          <Card size="3" variant="surface" asChild>
-            <section aria-labelledby="sources-provenance-heading">
-              <Flex direction="column" gap="2">
-                <Heading id="sources-provenance-heading" as="h2" size="4" weight="bold">
-                  <Flex align="center" gap="2">
-                    <BookOpen className="w-4 h-4 text-[var(--indigo-9)]" aria-hidden="true" />
-                    Kaynaklar ({resolvedSources.length})
-                  </Flex>
-                </Heading>
-                <Flex asChild direction="column" gap="2" pl="1">
-                  <ul>
-                    {resolvedSources.map((src) => (
-                      <li key={src.key} className="flex flex-wrap items-center gap-2 text-sm">
-                        <Text weight="bold">{src.title}</Text>
-                        {src.author && (
-                          <Text size="2" color="gray">
-                            {src.author}{src.year ? ` (${src.year})` : ""}
-                          </Text>
-                        )}
-                        {!src.author && src.year && (
-                          <Text size="2" color="gray">({src.year})</Text>
-                        )}
-                        {src.dialectLabel && (
-                          <Badge size="1" variant="soft" color="indigo">
-                            {src.dialectLabel}
-                          </Badge>
-                        )}
-                      </li>
-                    ))}
-                  </ul>
-                </Flex>
-              </Flex>
-            </section>
-          </Card>
+          <SourceEntryViewer
+            word={lex.form}
+            resolvedSources={resolvedSources}
+            sectionTitle="Kaynaklar"
+          />
         )}
 
         {/* İlişkili Kelimeler */}
