@@ -125,9 +125,14 @@ function isSyntheticSource(src: SourceContent): boolean {
   return SYNTHETIC_SOURCE_ID_RE.test(String(src.sourceId || '').trim());
 }
 
+function stripSourceIndexSuffix(raw: string): string {
+  return raw.replace(/-\d+$/, '').trim();
+}
+
 function getExplicitTargetLanguage(src: SourceContent): string {
   const fromSrc = String(src.targetLanguage || '').trim().toLowerCase();
-  const meta = resolveSourceMetadata(src.sourceId || src.sourceName || '');
+  const baseId = stripSourceIndexSuffix(String(src.sourceId || ''));
+  const meta = resolveSourceMetadata(baseId || src.sourceName || '');
   const fromMeta = String(meta?.targetLanguage || '').trim().toLowerCase();
   return fromMeta || fromSrc;
 }
@@ -351,10 +356,10 @@ export function buildVerifiedSourceGroups(
 }
 
 function getCanonicalSourceIdentity(src: SourceContent): string {
-  const meta = resolveSourceMetadata(src.sourceId || src.sourceName || '');
-  if (meta?.file) return meta.file.trim().toLowerCase();
-  const baseId = String(src.sourceId || '').replace(/-\d+$/, '').trim().toLowerCase();
-  if (baseId && baseId !== 'src') return baseId;
+  const baseId = stripSourceIndexSuffix(String(src.sourceId || ''));
+  const meta = resolveSourceMetadata(baseId || src.sourceName || '');
+  if (meta?.file) return stripSourceIndexSuffix(meta.file).toLowerCase();
+  if (baseId && baseId.toLowerCase() !== 'src') return baseId.toLowerCase();
   return String(src.sourceName || src.title || '').trim().toLowerCase();
 }
 
