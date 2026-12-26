@@ -251,7 +251,7 @@ const LATIN_WORD_RE = /[a-zA-Z]{3,}/;
 const TURKISH_CHAR_RE = /[çÇğĞıİöÖşŞüÜ]/;
 
 // TR-İngilizce dedektörü — PAYLAŞILAN SÖZLÜK (2026-11-28 düzeltmesi).
-// _inceleme/tr_ing_kategorize.py ile AYNI listeyi kullanır; ikisi farklı sayı vermemelidir.
+// _inceleme/tr_ing_kategorize.py artık repo/diskte mevcut değildir; tek kanonik dedektör bu dosyadır (ADR-GOV-016 RULE-04).
 //
 // CIKAR (Türkçe-İngilizce homograflar — bunlar İngilizce değil, Türkçe kelimedir):
 //   at, on, can, or, no, so, as, is, it, be, do, if, he, we, me,
@@ -285,21 +285,24 @@ const U_NOT_WORD = '(?![\\p{L}\\p{N}_])';
 
 const TR_HOMOGRAPH_EXCEPTIONS = {
   an: /(?:kur['’]?an|an\s*,\s*lahza|bir\s+an)/iu,
-  not: /(?:not\s+defteri|notluk|not\s+al|not\s+koy)/iu,
+  not: /(?:not\s+defteri|notluk|not\s+al|not\s+koy|\b(?:nota|puan|derkenar|dipnot)\s*[,;/]\s*not\b|\bnot\s*[,;/]\s*(?:nota|puan|kay[ıi]t|k[ıi]sa\s+yaz[ıi])\b)/iu,
   and: /(?:and\s+i[çc]mek|yemin\s+etmek\s*,\s*and)/iu,
-  in: /(?:i[çc]in\b)/iu,
+  in: /(?:i[çc]in\b|\bin\s*[,;/]\s*(?:yuva|ma[ğg]ara|kovuk)\b|\b(?:yuva|ma[ğg]ara|kovuk)\s*[,;/]\s*in\b)/iu,
 };
+
+// Doğrulanmış Türkçe-İngilizce ortak ödünçleme ve özel adlar (trEqualsEn yanlış pozitifi).
+export const TR_EN_VALID_COGNATES = new Set([
+  'diploma', 'gram', 'motif', 'norm', 'pedal', 'propaganda',
+  'reform', 'revolver', 'tundra', 'abaza', 'anapa', 'armavir',
+]);
 
 export function detectTrEnglish(tr) {
   const hits = [];
   for (const token of TR_ENGLISH_TOKENS) {
     if (!new RegExp(`${U_WORD}${token}${U_NOT_WORD}`, 'iu').test(tr)) continue;
     const exc = TR_HOMOGRAPH_EXCEPTIONS[token];
-    if (exc && exc.test(tr) && !TURKISH_CHAR_RE.test(tr) === false) {
-      // Türkçe metin içinde geçen homograf kullanımı (ör. Kur'an, an/lahza, not defteri, and içmek)
-      continue;
-    }
     if (exc && exc.test(tr)) {
+      // Türkçe metin içinde geçen homograf kullanımı (ör. Kur'an, an/lahza, not defteri, nota/not, in/yuva, and içmek)
       continue;
     }
     hits.push(token);
@@ -375,7 +378,7 @@ export function computeTranslationsAudit(lexemes) {
         }
       }
     }
-    if (tr && en && tr.toLowerCase() === en.toLowerCase()) {
+    if (tr && en && tr.toLowerCase() === en.toLowerCase() && !TR_EN_VALID_COGNATES.has(tr.toLowerCase())) {
       trEqualsEn += 1;
       push('trEqualsEn', x, tr);
     }

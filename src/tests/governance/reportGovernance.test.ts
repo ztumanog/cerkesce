@@ -187,6 +187,31 @@ describe('computeTranslationsAudit', () => {
     expect(t.trEnglishFull).toBe(1);
     expect(t.samples.trEnglishFull[0].id).toBe('L-ENG-A');
   });
+
+  it("A dalında Türkçe homograf çiftlerini ('nota, not', 'puan, not', 'in, yuva') eler", () => {
+    const t = computeTranslationsAudit([
+      { id: 'L-HOM-NOTA', translations: { tr: 'nota, not', en: 'note', ru: 'нота', ar: '' } },
+      { id: 'L-HOM-PUAN', translations: { tr: 'puan, not', en: 'mark', ru: 'балл', ar: '' } },
+      { id: 'L-HOM-IN', translations: { tr: 'in, yuva', en: 'lair', ru: 'нора', ar: '' } },
+      { id: 'L-ENG-REAL', translations: { tr: 'not strong, gem in a ring', en: 'different', ru: 'разный', ar: '' } },
+    ]);
+    expect(t.trEnglishFull).toBe(1);
+    expect(t.samples.trEnglishFull[0].id).toBe('L-ENG-REAL');
+  });
+
+  it('geçerli TR-EN ortak ödünçleme ve özel adları trEqualsEn dışında tutar, gerçek sızıntıyı yakalar', () => {
+    const t = computeTranslationsAudit([
+      { id: 'L-COG-1', translations: { tr: 'norm', en: 'norm', ru: 'норма', ar: '' } },
+      { id: 'L-COG-2', translations: { tr: 'motif', en: 'motif', ru: 'узор', ar: '' } },
+      { id: 'L-COG-3', translations: { tr: 'reform', en: 'reform', ru: 'реформа', ar: '' } },
+      { id: 'L-COG-4', translations: { tr: 'diploma', en: 'diploma', ru: 'диплом', ar: '' } },
+      { id: 'L-COG-5', translations: { tr: 'Abaza', en: 'abaza', ru: 'абазинец', ar: '' } },
+      { id: 'L-LEAK-1', translations: { tr: 'rap', en: 'rap', ru: 'рэп', ar: '' } },
+      { id: 'L-LEAK-2', translations: { tr: 'accurately', en: 'accurately', ru: 'точно', ar: '' } },
+    ]);
+    expect(t.trEqualsEn).toBe(2);
+    expect(t.samples.trEqualsEn.map((s) => s.id)).toEqual(['L-LEAK-1', 'L-LEAK-2']);
+  });
 });
 
 describe('computePosAudit', () => {
