@@ -89,6 +89,15 @@
       "L-GUGHE"
     ],
     "notes": "Bagli morfem. гугъэ = kalpte tutulan -> umut",
+    "sources": [
+      {
+        "sourceId": "KUMAKHOV_1989",
+        "locator": "s. 73",
+        "evidenceType": "bibliographic",
+        "verification": "verified_page",
+        "reviewNote": "Kaynakta гъэ- ettirgen önek olarak geçer; M-GHE kaydındaki 'tut-/iste-' glossunu desteklemez."
+      }
+    ],
     "legacy": {
       "id": "M-GHE",
       "form": "гъэ",
@@ -1934,6 +1943,15 @@
     ],
     "productivity": "high",
     "notes": "Cok uretken buyutme eki. Hemen her isme eklenebilir. Metaforik zincir: buyuk -> yasli -> eski -> ulu.",
+    "sources": [
+      {
+        "sourceId": "KUMAKHOV_1989",
+        "locator": "s. 73",
+        "evidenceType": "bibliographic",
+        "verification": "verified_page",
+        "reviewNote": "Büyütme soneki ve Adığece/Kabardeyce örnekler. Kaynak, kayıttaki tüm semantik kaymaları veya yüksek üretkenlik iddiasını doğrulamaz."
+      }
+    ],
     "legacy": {
       "id": "M-SHXUE",
       "form": "-шхуэ",
@@ -6752,6 +6770,15 @@
       "L-GHE"
     ],
     "notes": "Fiil köküne eklenir, 'yaptırmak' anlamı verir.",
+    "sources": [
+      {
+        "sourceId": "KUMAKHOV_1989",
+        "locator": "s. 73",
+        "evidenceType": "bibliographic",
+        "verification": "verified_page",
+        "reviewNote": "гъэ- ettirgen biçimi sayfada belgelenir; bu kanıt M-GA ile özdeşlik/eşdeğerlik kararını tek başına çözmez."
+      }
+    ],
     "legacy": {
       "id": "R-GE",
       "form": "гъэ",
@@ -6792,6 +6819,15 @@
     "morphFunction": "temporal",
     "exampleLexemeIds": [
       "L-DZHY"
+    ],
+    "sources": [
+      {
+        "sourceId": "KUMAKHOV_1989",
+        "locator": "s. 67",
+        "evidenceType": "bibliographic",
+        "verification": "verified_page",
+        "reviewNote": "джы (ADY) ve мыджы (KBD) 'şimdi' karşılaştırılır; KBD biçimi sayfada мыджы olarak verilir."
+      }
     ],
     "legacy": {
       "id": "R-DZHY",
@@ -7242,6 +7278,15 @@
       "L-ZIK-ASER",
       "L-ZISEN"
     ],
+    "sources": [
+      {
+        "sourceId": "KUMAKHOV_1989",
+        "locator": "s. 40",
+        "evidenceType": "bibliographic",
+        "verification": "verified_page",
+        "reviewNote": "зи- iyelik öneki ADY/KBD ayrımıyla açıklanır; bu, önerilen R-ZI → M-ZI iyelik kimliğini destekler."
+      }
+    ],
     "legacy": {
       "id": "R-ZI",
       "form": "зи-",
@@ -7477,6 +7522,15 @@
       "L-ZYGHEBYLHYN"
     ],
     "notes": "Urusov (1980) Bölüm 4: dönüşlü fiil öneki (örn. зытхьэщӀын, зыгъэбылъын).",
+    "sources": [
+      {
+        "sourceId": "KUMAKHOV_1989",
+        "locator": "s. 40",
+        "evidenceType": "bibliographic",
+        "verification": "verified_page",
+        "reviewNote": "Bu sayfadaki зы- iyelik işlevindedir; M-ZY dönüşlülük kaydına kanıt olarak kullanılmamalı ve R-ZI ile birleştirilmemelidir."
+      }
+    ],
     "legacy": {
       "id": "M-ZY",
       "form": "зы-",
@@ -7673,6 +7727,15 @@
       "L-KBD-04963"
     ],
     "notes": "Urusov (1980) Bölüm 4: standart küçültme soneki (örn. бгъэжьей, цӀыкӀужьей).",
+    "sources": [
+      {
+        "sourceId": "KUMAKHOV_1989",
+        "locator": "s. 73",
+        "evidenceType": "bibliographic",
+        "verification": "verified_page",
+        "reviewNote": "Küçültme işlevi, ADY -жъый / KBD -жьей biçimleri ve örnekleri."
+      }
+    ],
     "legacy": {
       "id": "M-ZHYEY",
       "form": "-жьей",

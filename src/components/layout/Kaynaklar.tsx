@@ -8,6 +8,7 @@
 import { useMemo, useState } from "react";
 // @ts-ignore: TypeScript JSON modülünü tanımadığında hata vermemesi için
 import rawManifest from "@/data/dictionaries.json";
+import morphemeSourceRegistry from "../../../public/data/linguistic/morpheme_sources.json";
 
 export interface TemaRenkleri {
   arkaPlan: string;
@@ -61,6 +62,8 @@ const manifestData: ManifestKaydi[] = Array.isArray(hamManifest)
     hamManifest.sources ||
     hamManifest.data ||
     [];
+
+const morphemeSources = morphemeSourceRegistry.sources;
 
 function metin(
   ...degerler: Array<string | number | null | undefined>
@@ -503,6 +506,108 @@ export default function Kaynaklar({
               );
             })
           )}
+        </section>
+
+        <section className="mt-10">
+          <div className="mb-4">
+            <h2
+              style={{ color: aktifTema.yaziAna }}
+              className="text-xl font-bold"
+            >
+              Akademik morfoloji kaynakları
+            </h2>
+            <p
+              style={{ color: aktifTema.yaziAlt }}
+              className="mt-1 text-sm leading-6"
+            >
+              Morfem kayıtlarında kullanılan eser künyeleri ve basılı sayfa
+              kanıtları.
+            </p>
+          </div>
+
+          <div className="flex flex-col gap-4">
+            {morphemeSources.map((source) => (
+              <article
+                key={source.sourceId}
+                data-source-id={source.sourceId}
+                style={{
+                  backgroundColor: aktifTema.kartArkaPlan,
+                  borderColor: aktifTema.kenarlik,
+                }}
+                className="rounded border p-5"
+              >
+                <div className="mb-3 flex flex-wrap items-start justify-between gap-3">
+                  <div>
+                    <h3
+                      style={{ color: aktifTema.yaziAna }}
+                      className="text-base font-bold"
+                    >
+                      {source.title}
+                    </h3>
+                    <p
+                      style={{ color: aktifTema.yaziAlt }}
+                      className="mt-1 text-xs"
+                    >
+                      {source.author} · {source.year} · {source.publisher}
+                    </p>
+                  </div>
+                  <span
+                    style={{
+                      borderColor: aktifTema.kenarlik,
+                      color: aktifTema.yaziAlt,
+                    }}
+                    className="rounded border px-2 py-1 text-[10px]"
+                  >
+                    {source.bibliographicVerification === "verified_entry"
+                      ? "Künye doğrulandı"
+                      : "Künye doğrulanmadı"}
+                  </span>
+                </div>
+
+                <p
+                  style={{ color: aktifTema.yaziAlt }}
+                  className="text-xs leading-6"
+                >
+                  {source.citation}
+                </p>
+
+                <h4
+                  style={{ color: aktifTema.yaziAna }}
+                  className="mt-4 text-xs font-bold uppercase"
+                >
+                  Morfem sayfa kanıtları
+                </h4>
+                <ol className="mt-2 flex flex-col gap-2">
+                  {source.pageEvidence.map((evidence) => (
+                    <li
+                      key={`${evidence.recordId}-${evidence.locator}`}
+                      style={{
+                        borderColor: aktifTema.kenarlik,
+                        color: aktifTema.yaziAlt,
+                      }}
+                      className="rounded border p-3 text-xs leading-5"
+                    >
+                      <div className="flex flex-wrap items-center gap-2">
+                        <strong style={{ color: aktifTema.yaziAna }}>
+                          {evidence.recordId}
+                          {evidence.proposedId
+                            ? ` → ${evidence.proposedId}`
+                            : ""}
+                        </strong>
+                        <span>{evidence.locator}</span>
+                        <span>
+                          {evidence.relation === "contrast"
+                            ? "Ayırt edici kanıt"
+                            : "Destekleyen kanıt"}
+                        </span>
+                      </div>
+                      <p className="mt-1">{evidence.summary}</p>
+                    </li>
+                  ))}
+                </ol>
+              </article>
+            ))}
+          </div>
         </section>
       </div>
     </main>

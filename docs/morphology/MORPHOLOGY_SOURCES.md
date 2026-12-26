@@ -2,7 +2,7 @@
 
 | Kaynak | Kapsam | Parser Karsiligi |
 |--------|--------|------------------|
-| gl1.pdf | Isim morfolojisi | NounCaseParser |
+| Kumakhov (1989), gl1.pdf kesiti | İsim morfolojisi; morfem kanıtı ss. 40, 67, 73 | NounCaseParser; MorphemeV2 provenansı |
 | gl4.pdf | Fiil sablonu (7 onek / 4 sonek) | MorphemeParser, RootExtractor |
 | gl5.pdf | Partisipler, masdarlar | LemmaBuilder |
 | gl6.pdf | Zarflar, turev | AdverbFieldMapper |
@@ -34,7 +34,21 @@ telif hakkına saygılı bir şekilde listelendiği yerdir.
 
 ## Akademik Kaynaklar
 
-### 1. Arkadiev & Maisak (2018)
+### 1. Kumakhov (1989)
+**Başlık:** *Сравнительно-историческая грамматика адыгских (черкесских) языков*
+**Yazar:** Mukhadin A. Kumakhov (М. А. Кумахов)
+**Yayın:** Moscow: Nauka, 1989.
+**Bibliyografik durum:** VERIFIED
+
+**Morfem sayfa kanıtları:**
+- s. 40: R-ZI iyelik öneki; M-ZY kaydından ayırıcı not
+- s. 67: R-DZHY / önerilen M-DZHY, `джы` ve `мыджы`
+- s. 73: M-SHXUE, M-ZHYEY; ayrıca R-GE ile M-GHE için ayırt edici ettirgen biçim
+
+Kaynak, Kaynaklar sayfasında tek bibliyografik eser olarak tutulur. Sayfa
+kanıtları aynı kaynak kimliği `KUMAKHOV_1989` altında ilişkilendirilir.
+
+### 2. Arkadiev & Maisak (2018)
 **Başlık:** Grammaticalization in the North Caucasian languages
 **Yazarlar:** Peter Arkadiev, Timur Maisak
 **Yayın:** In *Grammaticalization from a Typological Perspective*,
