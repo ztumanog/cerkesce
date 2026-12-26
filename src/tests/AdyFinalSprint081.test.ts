@@ -92,7 +92,7 @@ describe('TASK-ADY-FINAL-SPRINT-081 (+796 Multi-Source ADY Lexemes)', () => {
 
   it('3) representative Wave 1 and Wave 2 ADY lexemes resolve directly via /api/search', async () => {
     const probes: Array<[string, string]> = [
-      ['къупшъхьэ', 'CARTILAGE'],
+      ['къупшъхьэ', 'BONE'],
       ['шъитӀу', 'NUM_200'],
       ['псышъо', 'LIQUID'],
       ['псэушъхьэ', 'ANIMAL'],
