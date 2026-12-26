@@ -430,13 +430,13 @@ export default function SozlukEkrani({ initialData }: SozlukEkraniProps = {}) {
         </>
       }
     >
-      <Flex direction="column" gap="5">
+      <Flex direction="column" gap="4" width="100%">
         <CircassianMotifDivider />
 
-        {/* Merkezi Arama Kartı + Sözcük Türü Filtreleri */}
+        {/* Merkezi Arama Kartı + Sözcük Türü Filtreleri (1120px ana içerik genişliğiyle hizalı) */}
         <section
           aria-label="Sözlük arama alanı"
-          className="mx-auto w-full max-w-4xl rounded-2xl border border-[var(--ds-border)] bg-[var(--ds-surface)] p-4 sm:p-6 shadow-sm space-y-4"
+          className="w-full min-w-0 overflow-hidden rounded-[var(--ds-radius-card)] border border-[var(--ds-border)] bg-[var(--ds-surface)] p-4 sm:p-[var(--ds-pad-card)] shadow-sm space-y-[var(--ds-gap)]"
         >
           <SearchBox
             onSearch={handleSearch}
@@ -465,7 +465,7 @@ export default function SozlukEkrani({ initialData }: SozlukEkraniProps = {}) {
           <div
             role="group"
             aria-label="Sözcük türü filtreleri"
-            className="flex flex-wrap items-center gap-1.5 border-t border-[var(--ds-border)]/70 pt-3"
+            className="flex flex-wrap items-center gap-2 border-t border-[var(--ds-border)]/70 pt-3"
           >
             <span className="mr-1 text-xs font-medium text-[var(--ds-text-muted)]">
               Sözcük türü:
@@ -481,7 +481,7 @@ export default function SozlukEkrani({ initialData }: SozlukEkraniProps = {}) {
                     setPosFilter(value);
                     setTumunuGoster(false);
                   }}
-                  className={`rounded-full px-3 py-1 text-xs font-semibold transition focus:outline-none focus-visible:ring-2 focus-visible:ring-emerald-600 ${
+                  className={`inline-flex h-[var(--ds-h-filter)] items-center rounded-full px-3.5 text-xs font-semibold transition focus:outline-none focus-visible:ring-2 focus-visible:ring-emerald-600 ${
                     active
                       ? 'bg-[var(--ds-accent)] text-white shadow-sm hover:bg-[var(--ds-accent-hover)]'
                       : 'border border-[var(--ds-border)] bg-[var(--ds-bg)] text-[var(--ds-text)] hover:border-[var(--ds-accent)] hover:text-[var(--ds-accent)]'

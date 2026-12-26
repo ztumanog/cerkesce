@@ -171,6 +171,7 @@ export function SearchBox({
             onKeyDown={handleKeyDown}
             placeholder={placeholder}
             aria-label="Sözlük arama kutusu"
+            style={{ height: 'var(--ds-h-search)', minHeight: 'var(--ds-h-search)' }}
           >
             <TextField.Slot side="left">
               <Search className="w-4 h-4" aria-hidden="true" />
@@ -214,7 +215,14 @@ export function SearchBox({
           </TextField.Root>
         </Box>
 
-        <Button type="button" size="3" color="jade" highContrast onClick={handleSearch}>
+        <Button
+          type="button"
+          size="3"
+          color="jade"
+          highContrast
+          onClick={handleSearch}
+          style={{ height: 'var(--ds-h-btn)', minHeight: 'var(--ds-h-btn)' }}
+        >
           Ara
         </Button>
       </Flex>
@@ -264,7 +272,10 @@ export function SearchBox({
         <Flex align="center" gap="2">
           <Text as="label" size="1" weight="medium" color="gray">Arama Modu:</Text>
           <Select.Root value={mode} onValueChange={setMode} size="2">
-            <Select.Trigger aria-label="Arama eşleşme modu" />
+            <Select.Trigger
+              aria-label="Arama eşleşme modu"
+              style={{ height: 'var(--ds-h-filter)', minHeight: 'var(--ds-h-filter)' }}
+            />
             <Select.Content>
               <Select.Item value="baslayan">Başlayan</Select.Item>
               <Select.Item value="iceren">İçeren</Select.Item>
@@ -291,6 +302,7 @@ export function SearchBox({
                 setKlavyeAcik(false);
               }
             }}
+            style={{ height: 'var(--ds-h-filter)', minHeight: 'var(--ds-h-filter)' }}
           >
             <Keyboard className="w-4 h-4" aria-hidden="true" />
             {klavyeAcik ? 'Klavyeyi Kapat' : 'Çerkesce Klavye'}

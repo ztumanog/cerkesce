@@ -65,7 +65,7 @@ export function UnifiedSearchField({
   const keyboardPanelId = `${id}-smart-keyboard`;
 
   return (
-    <div className="w-full space-y-2.5 rounded-2xl border border-[var(--ds-border)] bg-[var(--ds-surface)] p-3 sm:p-4 shadow-sm">
+    <div className="w-full min-w-0 overflow-hidden space-y-3 rounded-[var(--ds-radius-card)] border border-[var(--ds-border)] bg-[var(--ds-surface)] p-4 sm:p-[var(--ds-pad-card)] shadow-sm">
       <div className={`flex gap-2 ${multiline ? 'items-start' : 'items-center'}`}>
         <div className="relative flex-1 min-w-0">
           {!multiline && (
@@ -103,7 +103,7 @@ export function UnifiedSearchField({
               }}
               placeholder={placeholder}
               aria-label={ariaLabel}
-              className="w-full rounded-xl border border-[var(--ds-border)] bg-[var(--ds-bg)] py-2.5 pl-9 pr-20 text-sm sm:text-base text-[var(--ds-text)] placeholder-slate-400 focus:border-[var(--ds-accent)] focus:outline-none focus:ring-2 focus:ring-emerald-600/30"
+              className="w-full h-[var(--ds-h-search)] rounded-lg border border-[var(--ds-border)] bg-[var(--ds-bg)] pl-9 pr-20 text-sm sm:text-base text-[var(--ds-text)] placeholder-slate-400 focus:border-[var(--ds-accent)] focus:outline-none focus:ring-2 focus:ring-emerald-600/30"
             />
           )}
 
@@ -146,7 +146,7 @@ export function UnifiedSearchField({
             onClick={onSubmit}
             suppressHydrationWarning
             disabled={Boolean(submitLoading)}
-            className="shrink-0 rounded-xl bg-emerald-600 px-4 sm:px-6 py-2.5 text-sm font-bold text-white shadow-sm transition hover:bg-emerald-700 focus:outline-none focus:ring-2 focus:ring-emerald-500 disabled:opacity-50"
+            className="shrink-0 inline-flex h-[var(--ds-h-btn)] items-center justify-center rounded-lg bg-[var(--ds-accent)] px-4 sm:px-6 text-sm font-bold text-white shadow-sm transition hover:bg-[var(--ds-accent-hover)] focus:outline-none focus:ring-2 focus:ring-emerald-600 disabled:opacity-50"
           >
             {submitLoading ? (submitLoadingLabel ?? submitLabel) : submitLabel}
           </button>

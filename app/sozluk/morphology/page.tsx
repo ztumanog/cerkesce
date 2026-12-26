@@ -159,7 +159,7 @@ export default function MorphologyPage() {
       )}
 
       {/* Fiil Çekimi Üret — linguistic/InflectionHandler (üretici) */}
-      <div className="bg-[var(--ds-surface)] border border-[var(--ds-border)] rounded-2xl p-4 sm:p-6 shadow-sm space-y-4">
+      <div className="w-full min-w-0 overflow-hidden bg-[var(--ds-surface)] border border-[var(--ds-border)] rounded-[var(--ds-radius-card)] p-4 sm:p-[var(--ds-pad-card)] shadow-sm space-y-[var(--ds-gap)]">
         <div className="flex items-center gap-2">
           <Sparkles className="w-4 h-4 text-amber-600" />
           <h3 className="text-sm font-bold text-[var(--ds-text)]">Fiil Çekimi Üret</h3>
@@ -182,7 +182,7 @@ export default function MorphologyPage() {
                   if (e.key === 'Escape') setVerbKeyboardOpen(false);
                 }}
                 placeholder="örn: кӀуэн (gitmek)"
-                className="w-full bg-slate-50 dark:bg-slate-950/70 border border-slate-300 dark:border-slate-700 rounded-xl px-3 py-2 pr-10 text-slate-900 dark:text-white placeholder-slate-400 dark:placeholder-slate-500 focus:outline-none focus:border-amber-500"
+                className="w-full h-[var(--ds-h-search)] bg-[var(--ds-bg)] border border-[var(--ds-border)] rounded-lg px-3 pr-10 text-[var(--ds-text)] placeholder-slate-400 focus:outline-none focus:border-amber-500"
               />
               <RadixTooltip content={verbKeyboardOpen ? 'Fiil klavyesini kapat (Esc)' : 'Fiil klavyesini aç'}>
                 <button
@@ -250,7 +250,7 @@ export default function MorphologyPage() {
             onClick={handleInflect}
             suppressHydrationWarning
             disabled={Boolean(inflectLoading || !verb.trim())}
-            className="bg-amber-500 hover:bg-amber-600 text-slate-950 font-bold px-5 py-2.5 rounded-xl transition-all shadow-sm disabled:opacity-50"
+            className="inline-flex h-[var(--ds-h-btn)] items-center justify-center bg-amber-500 hover:bg-amber-600 text-slate-950 font-bold px-5 rounded-lg transition-all shadow-sm disabled:opacity-50"
           >
             {inflectLoading ? 'Üretiliyor...' : 'Çek'}
           </button>

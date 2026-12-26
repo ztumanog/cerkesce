@@ -55,7 +55,7 @@ export function ScriptConverterBar({
   const disabled = !value.trim();
 
   const btnBase =
-    'inline-flex items-center gap-1 rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 px-2.5 py-1 text-xs font-medium text-slate-700 dark:text-slate-200 transition hover:border-emerald-500 hover:bg-emerald-50 dark:hover:border-emerald-500 dark:hover:bg-emerald-950/40 focus:outline-none focus:ring-2 focus:ring-emerald-500 disabled:opacity-45 disabled:pointer-events-none';
+    'inline-flex h-[var(--ds-h-filter)] items-center gap-1 rounded-lg border border-[var(--ds-border)] bg-[var(--ds-surface)] px-2.5 text-xs font-medium text-[var(--ds-text)] transition hover:border-[var(--ds-accent)] hover:bg-[var(--ds-surface-muted)] focus:outline-none focus:ring-2 focus:ring-emerald-600 disabled:opacity-45 disabled:pointer-events-none';
 
   return (
     <div
@@ -64,7 +64,7 @@ export function ScriptConverterBar({
       className={`flex flex-wrap items-center gap-2 ${compact ? 'text-[11px]' : 'text-xs'}`}
     >
       <span
-        className={`inline-flex items-center rounded-full border px-2 py-0.5 text-[11px] font-semibold ${badge.cls}`}
+        className={`inline-flex h-[var(--ds-h-badge)] items-center rounded-full border px-2 text-[11px] font-semibold ${badge.cls}`}
         title="Algılanan alfabe"
       >
         Alfabe: {badge.label}
@@ -88,7 +88,7 @@ export function ScriptConverterBar({
                 role="radio"
                 aria-checked={active}
                 onClick={() => onDialectChange(d)}
-                className={`rounded-md px-2 py-0.5 text-[11px] font-semibold transition focus:outline-none focus:ring-2 focus:ring-emerald-500 ${
+                className={`inline-flex h-[var(--ds-h-badge)] items-center rounded-md px-2 text-[11px] font-semibold transition focus:outline-none focus:ring-2 focus:ring-emerald-600 ${
                   active
                     ? 'bg-white dark:bg-slate-800 text-emerald-700 dark:text-emerald-300 shadow-sm'
                     : 'text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-slate-100'

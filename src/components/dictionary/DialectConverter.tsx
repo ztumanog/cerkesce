@@ -235,7 +235,7 @@ export function DialectConverterComponent() {
         <>
           <Link
             href="/sozluk/alfabe"
-            className="px-3 py-2 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 hover:border-emerald-500 text-xs sm:text-sm font-medium transition-colors"
+            className="inline-flex h-[var(--ds-h-filter)] items-center px-3 rounded-lg border border-[var(--ds-border)] bg-[var(--ds-surface)] hover:border-[var(--ds-accent)] text-xs font-medium transition-colors"
           >
             Alfabe &amp; Sesletim
           </Link>
@@ -243,7 +243,7 @@ export function DialectConverterComponent() {
             <button
               type="button"
               onClick={toggleDirection}
-              className="px-3.5 py-2 rounded-xl bg-emerald-700 text-white text-xs sm:text-sm font-semibold hover:bg-emerald-800 transition-colors"
+              className="inline-flex h-[var(--ds-h-btn)] items-center px-4 rounded-lg bg-[var(--ds-accent)] text-white text-xs sm:text-sm font-semibold hover:bg-[var(--ds-accent-hover)] transition-colors"
             >
               ⇄ Yön: {sourceLabel} → {targetLabel}
             </button>
@@ -261,15 +261,15 @@ export function DialectConverterComponent() {
               setDirection('W2E');
               setInput(sample.ady);
             }}
-            className="px-2.5 py-1 rounded-md text-xs bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 hover:border-emerald-500 transition-colors"
+            className="inline-flex h-[var(--ds-h-filter)] items-center gap-1 px-2.5 rounded-lg text-xs bg-[var(--ds-surface)] border border-[var(--ds-border)] hover:border-[var(--ds-accent)] transition-colors"
           >
             {sample.label}: <span className="font-mono text-emerald-700 dark:text-emerald-400">{sample.ady}</span>
           </button>
         ))}
       </div>
 
-      <div className="grid grid-cols-1 lg:grid-cols-2 gap-4">
-        <div className="bg-[var(--ds-surface)] rounded-2xl border border-[var(--ds-border)] p-4 shadow-sm space-y-2.5">
+      <div className="grid grid-cols-1 lg:grid-cols-2 gap-[var(--ds-gap)]">
+        <div className="min-w-0 overflow-hidden bg-[var(--ds-surface)] rounded-[var(--ds-radius-card)] border border-[var(--ds-border)] p-4 sm:p-[var(--ds-pad-card)] shadow-sm space-y-3">
           <div className="flex items-center justify-between gap-2">
             <label
               htmlFor="converter-source-textarea"
@@ -290,7 +290,7 @@ export function DialectConverterComponent() {
                 aria-expanded={klavyeAcik}
                 aria-controls="converter-smart-keyboard"
                 aria-label={klavyeAcik ? 'Akıllı klavyeyi kapat' : 'Akıllı klavyeyi aç'}
-                className={`inline-flex items-center gap-1 rounded-lg border px-2 py-1 text-xs font-medium transition focus:outline-none focus:ring-2 focus:ring-emerald-500 ${
+                className={`inline-flex h-[var(--ds-h-filter)] items-center gap-1 rounded-lg border px-2.5 text-xs font-medium transition focus:outline-none focus:ring-2 focus:ring-emerald-600 ${
                   klavyeAcik
                     ? 'border-emerald-600 bg-emerald-700 text-white dark:bg-emerald-500 dark:text-slate-950'
                     : 'border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 text-slate-700 dark:text-slate-300 hover:border-emerald-500'
@@ -332,7 +332,7 @@ export function DialectConverterComponent() {
           />
         </div>
 
-        <div className="bg-[var(--ds-surface)] rounded-2xl border border-[var(--ds-border)] p-4 shadow-sm">
+        <div className="min-w-0 overflow-hidden bg-[var(--ds-surface)] rounded-[var(--ds-radius-card)] border border-[var(--ds-border)] p-4 sm:p-[var(--ds-pad-card)] shadow-sm">
           <label className="text-xs font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400">
             {targetLabel}
           </label>
@@ -344,14 +344,14 @@ export function DialectConverterComponent() {
               <button
                 type="button"
                 onClick={handleCopy}
-                className="px-3 py-1.5 rounded-lg bg-slate-100 dark:bg-slate-800 text-sm hover:bg-slate-200 dark:hover:bg-slate-700"
+                className="inline-flex h-[var(--ds-h-filter)] items-center px-3 rounded-lg bg-[var(--ds-surface-muted)] text-xs font-medium text-[var(--ds-text)] hover:opacity-85 transition-opacity"
               >
                 {copied ? '✓ Kopyalandı' : 'Kopyala'}
               </button>
               <button
                 type="button"
                 onClick={() => setInput('')}
-                className="px-3 py-1.5 rounded-lg border border-stone-200 dark:border-slate-700 bg-[var(--ds-surface)] text-sm font-medium text-[var(--ds-text-muted)] hover:border-stone-400 hover:text-[var(--ds-text)] transition-colors"
+                className="inline-flex h-[var(--ds-h-filter)] items-center px-3 rounded-lg border border-[var(--ds-border)] bg-[var(--ds-surface)] text-xs font-medium text-[var(--ds-text-muted)] hover:border-stone-400 hover:text-[var(--ds-text)] transition-colors"
               >
                 Temizle
               </button>
@@ -363,7 +363,7 @@ export function DialectConverterComponent() {
                   .map((key) => (
                     <span
                       key={key}
-                      className={`px-2 py-0.5 rounded-full font-medium ${RELIABILITY_BADGES[key].badgeClass}`}
+                      className={`inline-flex h-[var(--ds-h-badge)] items-center px-2 rounded-full font-medium ${RELIABILITY_BADGES[key].badgeClass}`}
                     >
                       {RELIABILITY_BADGES[key].label}: {reliabilityCounts[key]}
                     </span>
@@ -525,8 +525,8 @@ export function DialectConverterComponent() {
           </div>
         )}
 
-        <div className="bg-[var(--ds-surface)] rounded-2xl border border-[var(--ds-border)] overflow-hidden shadow-sm">
-          <div className="px-4 py-3 border-b border-slate-200 dark:border-slate-700 flex flex-wrap items-center justify-between gap-2">
+        <div className="min-w-0 bg-[var(--ds-surface)] rounded-[var(--ds-radius-card)] border border-[var(--ds-border)] overflow-hidden shadow-sm">
+          <div className="px-4 sm:px-[var(--ds-pad-card)] py-3.5 border-b border-[var(--ds-border)] flex flex-wrap items-center justify-between gap-2">
             <div>
               <h3 className="text-sm font-semibold">Temel Referans Çiftleri ({filteredPairs.length} / {VERIFIED_PAIRS.length})</h3>
               <p className="text-xs text-slate-500 dark:text-slate-400 mt-0.5">
