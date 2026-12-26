@@ -55,7 +55,7 @@ export function SozlukWorkspaceShell({
   helpDescription,
   helpContent,
   children,
-  maxWidthClass = 'max-w-5xl',
+  maxWidthClass = 'max-w-[var(--ds-max-w)]',
 }: SozlukWorkspaceShellProps) {
   const mobileItems = MOBILE_MORE_NAV.map((item) => ({
     ...item,
@@ -67,14 +67,14 @@ export function SozlukWorkspaceShell({
 
   return (
     <div className="min-h-[calc(100vh-64px)] w-full overflow-x-hidden bg-[var(--ds-bg)] text-[var(--ds-text)]">
-      <div className={`mx-auto w-full ${maxWidthClass} px-3 sm:px-4 md:px-6 pt-5 pb-12 space-y-5`}>
+      <div className={`mx-auto w-full ${maxWidthClass} px-4 sm:px-6 pt-5 pb-12 space-y-[var(--ds-gap)]`}>
         {/* Ortak Ekosistem Navigasyonu & Başlık */}
-        <header className="rounded-2xl border border-[var(--ds-border)] bg-[var(--ds-surface)] p-4 sm:p-5 shadow-sm space-y-4">
+        <header className="w-full min-w-0 overflow-hidden rounded-[var(--ds-radius-card)] border border-[var(--ds-border)] bg-[var(--ds-surface)] p-4 sm:p-[var(--ds-pad-card)] shadow-sm space-y-[var(--ds-gap)]">
           <nav
             aria-label="Sözlük araçları"
             className="flex flex-wrap items-center justify-between gap-2 border-b border-[var(--ds-border)]/70 pb-3"
           >
-            <div className="flex flex-wrap items-center gap-1.5">
+            <div className="flex flex-wrap items-center gap-2">
               {NAV_ITEMS.map(({ key, href, label, shortLabel, Icon }) => {
                 const active = key === activeTab;
                 return (
@@ -82,7 +82,7 @@ export function SozlukWorkspaceShell({
                     key={key}
                     href={href}
                     aria-current={active ? 'page' : undefined}
-                    className={`inline-flex items-center gap-1.5 rounded-xl px-3 py-1.5 text-xs sm:text-sm font-semibold transition focus:outline-none focus-visible:ring-2 focus-visible:ring-emerald-600 ${
+                    className={`inline-flex h-[var(--ds-h-filter)] items-center gap-1.5 rounded-lg px-3 text-xs sm:text-sm font-semibold transition focus:outline-none focus-visible:ring-2 focus-visible:ring-emerald-600 ${
                       active
                         ? 'bg-[var(--ds-accent)] text-white shadow-sm hover:bg-[var(--ds-accent-hover)]'
                         : 'border border-[var(--ds-border)] bg-[var(--ds-bg)] text-[var(--ds-text)] hover:border-[var(--ds-accent)] hover:text-[var(--ds-accent)]'
@@ -96,7 +96,7 @@ export function SozlukWorkspaceShell({
               })}
             </div>
 
-            <div className="flex items-center gap-1.5">
+            <div className="flex items-center gap-2">
               <div className="sm:hidden">
                 <RadixDropdownNav label="Araçlar" items={mobileItems} />
               </div>
@@ -108,7 +108,7 @@ export function SozlukWorkspaceShell({
                     <button
                       type="button"
                       aria-label={`${helpTitle} yardım penceresini aç`}
-                      className="inline-flex items-center gap-1 rounded-xl border border-[var(--ds-border)] bg-[var(--ds-bg)] px-2.5 py-1.5 text-xs font-semibold text-[var(--ds-text)] transition hover:border-[var(--ds-accent)] hover:text-[var(--ds-accent)] focus:outline-none focus-visible:ring-2 focus-visible:ring-emerald-600"
+                      className="inline-flex h-[var(--ds-h-filter)] items-center gap-1.5 rounded-lg border border-[var(--ds-border)] bg-[var(--ds-bg)] px-2.5 text-xs font-semibold text-[var(--ds-text)] transition hover:border-[var(--ds-accent)] hover:text-[var(--ds-accent)] focus:outline-none focus-visible:ring-2 focus-visible:ring-emerald-600"
                     >
                       <HelpCircle className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
                       <span className="hidden sm:inline">Yardım</span>
@@ -121,7 +121,7 @@ export function SozlukWorkspaceShell({
             </div>
           </nav>
 
-          <div className="flex flex-wrap items-start justify-between gap-3">
+          <div className="flex flex-wrap items-start justify-between gap-[var(--ds-gap)]">
             <div className="min-w-0 flex-1 space-y-1">
               <p className="font-mono text-[11px] font-bold uppercase tracking-widest text-[var(--ds-accent)]">
                 {eyebrow}
@@ -137,7 +137,7 @@ export function SozlukWorkspaceShell({
           </div>
         </header>
 
-        <div className="space-y-6">{children}</div>
+        <div className="w-full min-w-0 space-y-[var(--ds-gap)]">{children}</div>
       </div>
     </div>
   );

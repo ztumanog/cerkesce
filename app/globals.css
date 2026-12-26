@@ -77,6 +77,16 @@
     --ds-footer-border: #2A2C36;
     --ds-footer-text: #F3F4F6;
     --ds-footer-muted: #AEB4BF;
+
+    /* AG-DICT-UI-SPACING-CONSISTENCY-081S: Merkezi ölçü ve hizalama tokenları */
+    --ds-max-w: 1120px;
+    --ds-radius-card: 12px;
+    --ds-pad-card: 24px;
+    --ds-gap: 16px;
+    --ds-h-search: 48px;
+    --ds-h-btn: 40px;
+    --ds-h-filter: 32px;
+    --ds-h-badge: 24px;
   }
 
   /* Yazı Boyutu */

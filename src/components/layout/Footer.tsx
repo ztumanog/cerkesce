@@ -44,7 +44,7 @@ const DownloadIcon = () => (
 export const Footer: React.FC<FooterProps> = ({ onKaynaklarAc }) => {
   return (
     <footer className="bg-[var(--ds-footer-bg)] text-[var(--ds-footer-text)] border-t border-[var(--ds-footer-border)]">
-      <div className="max-w-6xl mx-auto px-4 py-10 sm:px-6 lg:px-8 space-y-6">
+      <div className="max-w-[var(--ds-max-w)] mx-auto px-4 sm:px-6 py-10 space-y-6">
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
           {/* Sütun 1: Proje */}
           <div className="space-y-2.5">
