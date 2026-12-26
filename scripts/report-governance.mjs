@@ -664,8 +664,9 @@ function finalizeDialectAcc(acc) {
 function isDialectCompatForMorpheme(scope, lexDialect) {
   if (!lexDialect || lexDialect === 'COMMON') return true;
   if (!scope || scope === 'both' || scope === 'unspecified') return true;
-  if (lexDialect === 'KBD' && scope === 'adyghe') return false;
-  if (lexDialect === 'ADY' && scope === 'kabardian') return false;
+  if (lexDialect === 'KBD' && (scope === 'adyghe' || scope === 'adg')) return false;
+  if (lexDialect === 'ADY' && (scope === 'kabardian' || scope === 'adg')) return false;
+  if (lexDialect === 'ADG' && (scope === 'kabardian' || scope === 'adyghe')) return false;
   return true;
 }
 
@@ -718,6 +719,7 @@ export function computeDataHealthV2(
   let v2Proposed = 0;
   let v2Hold = 0;
   let v2AdygheScope = 0;
+  let v2AdgScope = 0;
   let v2BothScope = 0;
   let v2KabardianScope = 0;
   let v2UnspecifiedScope = 0;
@@ -734,6 +736,7 @@ export function computeDataHealthV2(
         confirmedMorphemeMap.set(mid, m);
       }
       if (m.dialectScope === 'adyghe') v2AdygheScope += 1;
+      else if (m.dialectScope === 'adg') v2AdgScope += 1;
       else if (m.dialectScope === 'both') v2BothScope += 1;
       else if (m.dialectScope === 'kabardian') v2KabardianScope += 1;
       else v2UnspecifiedScope += 1;
@@ -759,11 +762,13 @@ export function computeDataHealthV2(
   let otherOrInvalidDialectCount = 0;
   let attestedCount = 0;
   let canonicalMorphemeLinkedLexemes = 0;
+  let adgMorphemeLinkedLexemes = 0;
 
   const seenLex = new Set();
   const buckets = {
     ALL: emptyDialectAcc('ALL'),
     ADY: emptyDialectAcc('ADY'),
+    ADG: emptyDialectAcc('ADG'),
     KBD: emptyDialectAcc('KBD'),
     COMMON: emptyDialectAcc('COMMON'),
   };
@@ -773,7 +778,7 @@ export function computeDataHealthV2(
     if (seenLex.has(id)) duplicateLexemeIds += 1;
     seenLex.add(id);
 
-    const dKey = x.dialect === 'ADY' || x.dialect === 'KBD' || x.dialect === 'COMMON' ? x.dialect : null;
+    const dKey = x.dialect === 'ADY' || x.dialect === 'ADG' || x.dialect === 'KBD' || x.dialect === 'COMMON' ? x.dialect : null;
     if (!dKey) otherOrInvalidDialectCount += 1;
 
     let lexBroken = 0;
@@ -823,6 +828,7 @@ export function computeDataHealthV2(
       const dmids = asArray(x.derivation.morphemeIds).filter((v) => v !== null && v !== undefined && String(v).trim() !== '');
       if (dmids.length > 0) {
         canonicalMorphemeLinkedLexemes += 1;
+        if (dKey === 'ADG') adgMorphemeLinkedLexemes += 1;
         if (checkMorphemes) {
           for (const dm of dmids) {
             const mRec = confirmedMorphemeMap.get(String(dm));
@@ -876,6 +882,15 @@ export function computeDataHealthV2(
     wordFamilies: asArray(wordFamilies).length,
     activeConcepts: activeConceptIdSet.size,
     otherOrInvalidDialectCount,
+    dialectModelMetadata: {
+      adg: {
+        canonicalCategoryStatus: 'UNREGISTERED_SEPARATE_BUCKET',
+        isAliasOfAdy: false,
+        canonicalRecordCount: buckets.ADG.lexemes,
+        includedInAllTotal: true,
+        note: "Merkezi LexemeDialect ('KBD' | 'ADY' | 'COMMON') içinde ADG tanımlı değil; ADY kayıtları ADG'ye kopyalanmaz (çift sayım yok).",
+      },
+    },
     structuralIntegrity: {
       duplicateLexemeIds,
       brokenRootRefs,
@@ -891,6 +906,7 @@ export function computeDataHealthV2(
     byDialect: {
       ALL: finalizeDialectAcc(buckets.ALL),
       ADY: finalizeDialectAcc(buckets.ADY),
+      ADG: finalizeDialectAcc(buckets.ADG),
       KBD: finalizeDialectAcc(buckets.KBD),
       COMMON: finalizeDialectAcc(buckets.COMMON),
     },
@@ -909,6 +925,7 @@ export function computeDataHealthV2(
         v2Proposed,
         v2Hold,
         v2AdygheScope,
+        v2AdgScope,
         v2BothScope,
         v2KabardianScope,
         v2UnspecifiedScope,
@@ -916,6 +933,13 @@ export function computeDataHealthV2(
         liveIntegrationStatus: 'NO-GO',
       },
       adyEvidence031,
+      adgEvidence: {
+        available: true,
+        canonicalMorphemeLinkedLexemes: adgMorphemeLinkedLexemes,
+        m3V2ScopeCount: v2AdgScope,
+        reviewHoldCount: 0,
+        note: '031 ADY morfolojik kanıtı yalnız ADY lehçesine aittir; ADG ayrı tutulur.',
+      },
       globalSourceConflictLedger: null,
       lastVerificationDate: options.lastVerificationDate ?? adyEvidence031.lastVerifiedDate ?? null,
     },

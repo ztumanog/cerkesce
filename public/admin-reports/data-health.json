@@ -1,12 +1,21 @@
 {
-  "generatedAt": "2026-12-26T12:41:59.078Z",
+  "generatedAt": "2026-12-26T12:49:37.518Z",
   "schemaVersion": "data-health-v2",
-  "gitCommit": "2d7b28ab",
+  "gitCommit": "4357a69a",
   "lexemes": 48729,
   "roots": 4673,
   "wordFamilies": 7950,
   "activeConcepts": 17855,
   "otherOrInvalidDialectCount": 0,
+  "dialectModelMetadata": {
+    "adg": {
+      "canonicalCategoryStatus": "UNREGISTERED_SEPARATE_BUCKET",
+      "isAliasOfAdy": false,
+      "canonicalRecordCount": 0,
+      "includedInAllTotal": true,
+      "note": "Merkezi LexemeDialect ('KBD' | 'ADY' | 'COMMON') içinde ADG tanımlı değil; ADY kayıtları ADG'ye kopyalanmaz (çift sayım yok)."
+    }
+  },
   "structuralIntegrity": {
     "duplicateLexemeIds": 0,
     "brokenRootRefs": 0,
@@ -157,6 +166,76 @@
           "empty": 0,
           "totalMissing": 0,
           "fillPct": 100
+        }
+      }
+    },
+    "ADG": {
+      "dialect": "ADG",
+      "lexemes": 0,
+      "brokenRefs": 0,
+      "fill": {
+        "root": {
+          "filled": 0,
+          "absent": 0,
+          "empty": 0,
+          "totalMissing": 0,
+          "fillPct": 0
+        },
+        "wordFamily": {
+          "filled": 0,
+          "absent": 0,
+          "empty": 0,
+          "totalMissing": 0,
+          "fillPct": 0
+        },
+        "concept": {
+          "filled": 0,
+          "absent": 0,
+          "empty": 0,
+          "totalMissing": 0,
+          "fillPct": 0
+        },
+        "tr": {
+          "filled": 0,
+          "absent": 0,
+          "empty": 0,
+          "totalMissing": 0,
+          "fillPct": 0
+        },
+        "en": {
+          "filled": 0,
+          "absent": 0,
+          "empty": 0,
+          "totalMissing": 0,
+          "fillPct": 0
+        },
+        "ru": {
+          "filled": 0,
+          "absent": 0,
+          "empty": 0,
+          "totalMissing": 0,
+          "fillPct": 0
+        },
+        "ar": {
+          "filled": 0,
+          "absent": 0,
+          "empty": 0,
+          "totalMissing": 0,
+          "fillPct": 0
+        },
+        "examples": {
+          "filled": 0,
+          "absent": 0,
+          "empty": 0,
+          "totalMissing": 0,
+          "fillPct": 0
+        },
+        "ipa": {
+          "filled": 0,
+          "absent": 0,
+          "empty": 0,
+          "totalMissing": 0,
+          "fillPct": 0
         }
       }
     },
@@ -316,6 +395,7 @@
       "v2Proposed": 14,
       "v2Hold": 1,
       "v2AdygheScope": 10,
+      "v2AdgScope": 0,
       "v2BothScope": 99,
       "v2KabardianScope": 190,
       "v2UnspecifiedScope": 73,
@@ -336,6 +416,13 @@
       "holdCount": 0,
       "homonymConflictsCount": 4,
       "falsePositives453": 413
+    },
+    "adgEvidence": {
+      "available": true,
+      "canonicalMorphemeLinkedLexemes": 0,
+      "m3V2ScopeCount": 0,
+      "reviewHoldCount": 0,
+      "note": "031 ADY morfolojik kanıtı yalnız ADY lehçesine aittir; ADG ayrı tutulur."
     },
     "globalSourceConflictLedger": null,
     "lastVerificationDate": "2026-12-26"

@@ -96,10 +96,13 @@ function readJson<T>(name: string): T {
 }
 
 describe('AG-DICT-DATA-HEALTH-032 — Regresyon testleri', () => {
-  it('1) ALL toplamı = ADY + KBD + COMMON (sentetik + canlı data-health.json)', () => {
+  it('1) ALL toplamı = ADY + ADG + KBD + COMMON (sentetik + canlı data-health.json)', () => {
     const syn = computeDataHealthV2(syntheticLexemes, syntheticRoots, syntheticWfs, syntheticConcepts, syntheticMorphemesV2);
     expect(syn.byDialect.ALL.lexemes).toBe(
-      syn.byDialect.ADY.lexemes + syn.byDialect.KBD.lexemes + syn.byDialect.COMMON.lexemes,
+      syn.byDialect.ADY.lexemes +
+        syn.byDialect.ADG.lexemes +
+        syn.byDialect.KBD.lexemes +
+        syn.byDialect.COMMON.lexemes,
     );
     expect(syn.otherOrInvalidDialectCount).toBe(0);
 
@@ -107,6 +110,7 @@ describe('AG-DICT-DATA-HEALTH-032 — Regresyon testleri', () => {
     expect(isValidDataHealthV2Report(live)).toBe(true);
     expect(live.byDialect.ALL.lexemes).toBe(
       live.byDialect.ADY.lexemes +
+        live.byDialect.ADG.lexemes +
         live.byDialect.KBD.lexemes +
         live.byDialect.COMMON.lexemes +
         live.otherOrInvalidDialectCount,
@@ -115,7 +119,7 @@ describe('AG-DICT-DATA-HEALTH-032 — Regresyon testleri', () => {
 
   it('2) Tüm doluluk yüzdeleri [0, 100] aralığındadır', () => {
     const live = readJson<DataHealthV2Report>('data-health.json');
-    for (const dk of ['ALL', 'ADY', 'KBD', 'COMMON'] as const) {
+    for (const dk of ['ALL', 'ADY', 'ADG', 'KBD', 'COMMON'] as const) {
       for (const metric of Object.values(live.byDialect[dk].fill)) {
         expect(metric.fillPct).toBeGreaterThanOrEqual(0);
         expect(metric.fillPct).toBeLessThanOrEqual(100);
@@ -256,5 +260,53 @@ describe('AG-DICT-DATA-HEALTH-032 — Regresyon testleri', () => {
     expect(legacy.fill.wordFamilyEmpty).toBe(live.byDialect.ALL.fill.wordFamily.totalMissing);
     expect(legacy.fill.arabicEmpty).toBe(live.byDialect.ALL.fill.ar.totalMissing);
     expect(legacy.fill.withExamples).toBe(live.byDialect.ALL.fill.examples.filled);
+  });
+
+  it('11) ADG bağımsız kanonik kategori olarak izlenir (çift sayım yok, ADY ile karışmaz)', () => {
+    // ADG kayıtları yoksa: 0 kayıt, ADY kopyalanmaz, yüzdeler [0, 100]
+    const live = readJson<DataHealthV2Report>('data-health.json');
+    expect(live.byDialect.ADG.lexemes).toBe(0);
+    expect(live.dialectModelMetadata?.adg.isAliasOfAdy).toBe(false);
+    expect(live.evidence.adgEvidence?.reviewHoldCount).toBe(0);
+    expect(live.evidence.m3Inventory.v2AdgScope).toBe(0);
+
+    // byDialect.ADG eksikse şema doğrulayıcı reddetmelidir (sahte 0 üretmez)
+    const { ADG: _removed, ...withoutAdg } = live.byDialect;
+    expect(isValidDataHealthV2Report({ ...live, byDialect: withoutAdg })).toBe(false);
+
+    // Sentetik ADG kaydı ile bağımsız doluluk ve ALL toplamı (çift sayım yok)
+    const withAdg = computeDataHealthV2(
+      [
+        ...syntheticLexemes,
+        {
+          id: 'L-ADG-1',
+          form: 'тест',
+          dialect: 'ADG',
+          rootId: 'R-1',
+          wordFamilyId: 'WF-1',
+          conceptId: 'WATER',
+          ipa: 'test',
+          translations: { tr: 'deneme', en: '', ru: 'тест', ar: 'تجربة' },
+          examples: [],
+          derivation: { rootIds: ['R-1'], morphemeIds: ['M-BOTH-1'] },
+        },
+      ],
+      syntheticRoots,
+      syntheticWfs,
+      syntheticConcepts,
+      syntheticMorphemesV2,
+    );
+    expect(withAdg.byDialect.ADG.lexemes).toBe(1);
+    expect(withAdg.byDialect.ADY.lexemes).toBe(2); // ADY etkilenmez
+    expect(withAdg.byDialect.ALL.lexemes).toBe(
+      withAdg.byDialect.ADY.lexemes +
+        withAdg.byDialect.ADG.lexemes +
+        withAdg.byDialect.KBD.lexemes +
+        withAdg.byDialect.COMMON.lexemes,
+    );
+    expect(withAdg.byDialect.ADG.fill.root.fillPct).toBe(100);
+    expect(withAdg.byDialect.ADG.fill.en.empty).toBe(1);
+    expect(withAdg.byDialect.ADG.fill.examples.empty).toBe(1);
+    expect(withAdg.evidence.adgEvidence?.canonicalMorphemeLinkedLexemes).toBe(1);
   });
 });

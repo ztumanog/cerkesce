@@ -221,7 +221,23 @@ export function isGovReportStale(report: { generatedAt: string }): boolean {
 // AG-DICT-DATA-HEALTH-032 — DataHealthV2 Sözleşmesi (schemaVersion: data-health-v2)
 // ===========================================================================
 
-export type DialectFilterKey = 'ALL' | 'ADY' | 'KBD' | 'COMMON';
+export type DialectFilterKey = 'ALL' | 'ADY' | 'ADG' | 'KBD' | 'COMMON';
+
+export interface AdgDialectModelMeta {
+  canonicalCategoryStatus: 'UNREGISTERED_SEPARATE_BUCKET';
+  isAliasOfAdy: false;
+  canonicalRecordCount: number;
+  includedInAllTotal: boolean;
+  note: string;
+}
+
+export interface AdgEvidenceHealth {
+  available: boolean;
+  canonicalMorphemeLinkedLexemes: number | null;
+  m3V2ScopeCount: number | null;
+  reviewHoldCount: number | null;
+  note: string;
+}
 
 export interface FieldFillMetric {
   filled: number;
@@ -268,6 +284,7 @@ export interface M3InventoryHealth {
   v2Proposed: number;
   v2Hold: number;
   v2AdygheScope: number;
+  v2AdgScope?: number;
   v2BothScope: number;
   v2KabardianScope: number;
   v2UnspecifiedScope: number;
@@ -301,6 +318,7 @@ export interface DataHealthEvidenceStatus {
   canonicalMorphemeLinkedLexemes: number;
   m3Inventory: M3InventoryHealth;
   adyEvidence031: AdyEvidence031Health;
+  adgEvidence?: AdgEvidenceHealth;
   /** Küresel 48k+ kaynak çelişki defteri yoksa null (asla 0 olarak gösterilmez). */
   globalSourceConflictLedger: number | null;
   lastVerificationDate: string | null;
@@ -315,6 +333,9 @@ export interface DataHealthV2Report {
   wordFamilies: number;
   activeConcepts: number;
   otherOrInvalidDialectCount: number;
+  dialectModelMetadata?: {
+    adg: AdgDialectModelMeta;
+  };
   structuralIntegrity: DataHealthStructuralIntegrity;
   byDialect: Record<DialectFilterKey, DialectHealthSlice>;
   evidence: DataHealthEvidenceStatus;
@@ -368,7 +389,7 @@ export function isValidDataHealthV2Report(data: unknown): data is DataHealthV2Re
 
   const byDialect = d.byDialect as Record<string, unknown> | undefined;
   if (!byDialect || typeof byDialect !== 'object') return false;
-  for (const dk of ['ALL', 'ADY', 'KBD', 'COMMON'] as const) {
+  for (const dk of ['ALL', 'ADY', 'ADG', 'KBD', 'COMMON'] as const) {
     const slice = byDialect[dk] as Record<string, unknown> | undefined;
     if (!slice || typeof slice !== 'object' || !isFiniteNum(slice.lexemes) || !isFiniteNum(slice.brokenRefs)) {
       return false;

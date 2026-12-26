@@ -21,6 +21,7 @@ interface Props {
 const DIALECT_TABS: { key: DialectFilterKey; label: string; hint: string }[] = [
   { key: 'ALL', label: 'ALL', hint: 'Tüm lehçeler' },
   { key: 'ADY', label: 'ADY', hint: 'Batı Adığece' },
+  { key: 'ADG', label: 'ADG', hint: 'Ayrı ADG kategorisi' },
   { key: 'KBD', label: 'KBD', hint: 'Doğu / Kabardeyce' },
   { key: 'COMMON', label: 'COMMON', hint: 'Ortak söz varlığı' },
 ];
@@ -348,7 +349,7 @@ export default function VeriSagligiClient({
                   className="mt-5"
                 >
                   {/* Lehçe karşılaştırma özeti */}
-                  <div className="mb-5 grid grid-cols-2 gap-2 sm:grid-cols-4">
+                  <div className="mb-5 grid grid-cols-2 gap-2 sm:grid-cols-5">
                     {DIALECT_TABS.map((t) => {
                       const sl = dataHealth.byDialect[t.key];
                       const active = selectedDialect === t.key;
@@ -376,13 +377,23 @@ export default function VeriSagligiClient({
                   <p className="mb-5 text-xs text-slate-500 dark:text-slate-400">
                     Kanonik etiket ayrımı: <strong>ALL</strong> ({fmtNum(dataHealth.byDialect.ALL.lexemes)}) ={' '}
                     <strong>ADY</strong> ({fmtNum(dataHealth.byDialect.ADY.lexemes)}) +{' '}
+                    <strong>ADG</strong> ({fmtNum(dataHealth.byDialect.ADG.lexemes)}) +{' '}
                     <strong>KBD</strong> ({fmtNum(dataHealth.byDialect.KBD.lexemes)}) +{' '}
                     <strong>COMMON</strong> ({fmtNum(dataHealth.byDialect.COMMON.lexemes)})
                     {dataHealth.otherOrInvalidDialectCount > 0
                       ? ` + diğer (${fmtNum(dataHealth.otherOrInvalidDialectCount)})`
                       : ''}
-                    . KBD kayıtları ADY kapsamına dahil edilmez.
+                    . KBD ve ADY kayıtları ADG kapsamına kopyalanmaz (çift sayım yok).
                   </p>
+
+                  {selectedDialect === 'ADG' && activeSlice.lexemes === 0 && (
+                    <div className="mb-5 rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800/60 p-3 text-xs leading-relaxed text-slate-600 dark:text-slate-300">
+                      <strong>ADG durumu (0 kayıt):</strong> Merkezi <code>LexemeDialect</code> tipi{' '}
+                      (<code>&apos;KBD&apos; | &apos;ADY&apos; | &apos;COMMON&apos;</code>) içinde <code>ADG</code> tanımlı
+                      değildir ve kanonik <code>lexemes.json</code> dosyasında <code>dialect === &apos;ADG&apos;</code> kaydı
+                      bulunmamaktadır. Çift sayımı önlemek için ADY kayıtları ADG altında tekrarlanmaz.
+                    </div>
+                  )}
 
                   {/* Doluluk çubukları */}
                   <div className="space-y-5">
@@ -579,6 +590,19 @@ export default function VeriSagligiClient({
                         <dt className="text-slate-600 dark:text-slate-400">Homonim / parçacık ayrımı (453↔104)</dt>
                         <dd className="font-mono font-semibold text-slate-900 dark:text-slate-100">
                           {fmtNum(ev.adyEvidence031.homonymConflictsCount)}
+                        </dd>
+                      </div>
+                      <div className="flex justify-between">
+                        <dt className="text-slate-600 dark:text-slate-400">M3 V2 ADG kapsamı · morfem bağlı</dt>
+                        <dd className="font-mono font-semibold text-slate-900 dark:text-slate-100">
+                          {fmtNum(ev.adgEvidence?.m3V2ScopeCount ?? ev.m3Inventory.v2AdgScope ?? null)} ·{' '}
+                          {fmtNum(ev.adgEvidence?.canonicalMorphemeLinkedLexemes ?? null)}
+                        </dd>
+                      </div>
+                      <div className="flex justify-between border-t border-slate-100 dark:border-slate-800 pt-2">
+                        <dt className="text-slate-600 dark:text-slate-400">ADG REVIEW/HOLD (031 ADY&apos;den ayrı)</dt>
+                        <dd className="font-mono font-semibold text-slate-700 dark:text-slate-300">
+                          {fmtNum(ev.adgEvidence?.reviewHoldCount ?? null)}
                         </dd>
                       </div>
                       <div className="flex justify-between border-t border-slate-100 dark:border-slate-800 pt-2">
