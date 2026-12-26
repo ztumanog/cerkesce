@@ -42,7 +42,7 @@ import {
 } from "@/lib/search/aramaViewModel";
 
 type RawResult = Record<string, unknown>;
-const POPULAR_TERMS = ["гу", "псы", "унэ", "шы", "псалъэ"];
+const SAMPLE_TERMS = ["гу", "псы", "унэ", "шы", "псалъэ"];
 const GECMIS_KEY = "cerkesce-arama-gecmisi";
 const FAVORI_KEY = "cerkesce-favoriler";
 
@@ -237,8 +237,8 @@ export default function AramaClient() {
               <Separator my="4" />
               <Flex align="center" gap="2" wrap="wrap" className="popular-row">
                 <Text size="1" color="gray">Hızlı başlangıç</Text>
-                {POPULAR_TERMS.map((term: string) => (
-                  <Button key={term} variant="soft" size="1" onClick={() => { setQuery(term); doSearch(term); }} aria-label={`Popüler arama: ${term}`}><span lang="ady-Cyrl">{term}</span></Button>
+                {SAMPLE_TERMS.map((term: string) => (
+                  <Button key={term} variant="soft" size="1" onClick={() => { setQuery(term); doSearch(term); }} aria-label={`Örnek arama: ${term}`}><span lang="ady-Cyrl">{term}</span></Button>
                 ))}
               </Flex>
 
@@ -355,7 +355,7 @@ export default function AramaClient() {
                   <Text size="1" color="gray" className="section-kicker">SÖZLÜK</Text>
                   <Heading as="h2" size="6" weight="bold" id="sonuclar-baslik">Arama sonuçları</Heading>
                   <Text size="2" color="gray" role="status" aria-live="polite">
-                    {loading ? "Kelimeler aranıyor…" : searched ? `${visibleResults.length} sonuç gösteriliyor • ${ms} ms` : "Bir kelime ara veya popüler aramalardan başla."}
+                    {loading ? "Kelimeler aranıyor…" : searched ? `${visibleResults.length} sonuç gösteriliyor • ${ms} ms` : "Bir kelime ara veya hızlı başlangıç örneklerinden birini seç."}
                   </Text>
                 </div>
                 <SegmentedControl.Root value={showFavorites ? "favorites" : "all"} onValueChange={(v: string) => setShowFavorites(v === "favorites")} aria-label="Sonuç filtresi">
@@ -383,7 +383,7 @@ export default function AramaClient() {
                   <Card variant="surface" className="empty-card">
                     <Box className="empty-icon" aria-hidden="true"><Cross2Icon /></Box>
                     <Text weight="bold">{showFavorites ? "Henüz favorin yok" : "Sonuç bulunamadı"}</Text>
-                    <Text size="2" color="gray">{showFavorites ? "Bir kelimenin yanındaki kalp simgesini seçerek buraya ekleyebilirsin." : "Başka bir kelime dene veya popüler aramalardan birini seç."}</Text>
+                    <Text size="2" color="gray">{showFavorites ? "Bir kelimenin yanındaki kalp simgesini seçerek buraya ekleyebilirsin." : "Başka bir kelime dene veya hızlı başlangıç örneklerinden birini seç."}</Text>
                   </Card>
                 )}
                 {!loading && visibleResults.map((result: AramaLexemeResult, index: number) => {
