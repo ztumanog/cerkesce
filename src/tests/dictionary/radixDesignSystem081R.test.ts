@@ -112,4 +112,12 @@ describe('AG-DICT-RADIX-DESIGN-SYSTEM-081R — Radix UI, ortak tasarım değişk
       expect(readSrc(rel)).not.toContain('morphemes_v2');
     }
   });
+
+  it('5) ScriptConverterBar RadixTooltip butonları native disabled yerine aria-disabled ve onClick guard kullanır', () => {
+    const scriptBar = readSrc('src/components/dictionary/ScriptConverterBar.tsx');
+    expect(scriptBar).not.toMatch(/(?<!aria-)disabled=\{disabled\}/);
+    expect(scriptBar.match(/aria-disabled=\{disabled\}/g)?.length).toBe(3);
+    expect(scriptBar.match(/if \(disabled\) return;/g)?.length).toBe(3);
+    expect(scriptBar).toContain('aria-disabled:opacity-45');
+  });
 });

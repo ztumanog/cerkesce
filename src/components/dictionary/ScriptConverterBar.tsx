@@ -55,7 +55,7 @@ export function ScriptConverterBar({
   const disabled = !value.trim();
 
   const btnBase =
-    'inline-flex h-[var(--ds-h-filter)] items-center gap-1 rounded-lg border border-[var(--ds-border)] bg-[var(--ds-surface)] px-2.5 text-xs font-medium text-[var(--ds-text)] transition hover:border-[var(--ds-accent)] hover:bg-[var(--ds-surface-muted)] focus:outline-none focus:ring-2 focus:ring-emerald-600 disabled:opacity-45 disabled:pointer-events-none';
+    'inline-flex h-[var(--ds-h-filter)] items-center gap-1 rounded-lg border border-[var(--ds-border)] bg-[var(--ds-surface)] px-2.5 text-xs font-medium text-[var(--ds-text)] transition hover:border-[var(--ds-accent)] hover:bg-[var(--ds-surface-muted)] focus:outline-none focus:ring-2 focus:ring-emerald-600 aria-disabled:opacity-45 aria-disabled:cursor-not-allowed';
 
   return (
     <div
@@ -104,8 +104,11 @@ export function ScriptConverterBar({
       <RadixTooltip content={`Latin girişi ${dialect} Kiril yazımına dönüştürür`}>
         <button
           type="button"
-          disabled={disabled}
-          onClick={() => onConvert(latinToCyrillic(value, dialect))}
+          aria-disabled={disabled}
+          onClick={() => {
+            if (disabled) return;
+            onConvert(latinToCyrillic(value, dialect));
+          }}
           aria-label={`Latin metni ${dialect} Kiril yazımına dönüştür`}
           className={btnBase}
         >
@@ -117,8 +120,11 @@ export function ScriptConverterBar({
       <RadixTooltip content={`${dialect} Kiril girişi Latin yazımına dönüştürür`}>
         <button
           type="button"
-          disabled={disabled}
-          onClick={() => onConvert(cyrillicToLatin(value, dialect))}
+          aria-disabled={disabled}
+          onClick={() => {
+            if (disabled) return;
+            onConvert(cyrillicToLatin(value, dialect));
+          }}
           aria-label={`${dialect} Kiril metni Latin yazımına dönüştür`}
           className={btnBase}
         >
@@ -130,8 +136,9 @@ export function ScriptConverterBar({
       <RadixTooltip content="Metindeki alfabeyi algılayıp ters yöne dönüştürür">
         <button
           type="button"
-          disabled={disabled}
+          aria-disabled={disabled}
           onClick={() => {
+            if (disabled) return;
             const res = autoConvertScript(value, dialect);
             if (res.direction !== 'NONE') onConvert(res.output);
           }}
