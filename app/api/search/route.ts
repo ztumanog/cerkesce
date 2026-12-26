@@ -174,19 +174,35 @@ function collectSourcesForLex(lex: CanonicalLexemeRecord, sourcesMap: Map<string
   return collected;
 }
 
+function pickOptionalGloss(transVal: unknown, topVal: unknown): string {
+  if (typeof transVal === 'string' || Array.isArray(transVal)) {
+    return formatField(transVal);
+  }
+  return formatField(topVal);
+}
+
 function mapResolvedSourceToKaynak(
   src: ResolvedLexemeSource,
   form: string,
-  meaningFallback: string,
+  glosses: { tr: string; en: string; ru: string; ar: string },
 ): KaynakInfo {
+  const targetLang = (src.targetLanguage || '').toLowerCase();
+  let anlam = '';
+  if (targetLang === 'tr') anlam = glosses.tr;
+  else if (targetLang === 'en') anlam = glosses.en;
+  else if (targetLang === 'ru') anlam = glosses.ru;
+  else if (targetLang === 'ar') anlam = glosses.ar;
+
   return {
     kelime: form,
     sözlük: src.title || src.rawLabel,
-    anlam: meaningFallback,
+    anlam,
     author: src.author,
     year: src.year,
     dialect: src.dialectLabel,
     sourceFile: src.file,
+    ...(src.sourceLanguage ? { sourceLanguage: src.sourceLanguage } : {}),
+    ...(src.targetLanguage ? { targetLanguage: src.targetLanguage } : {}),
   };
 }
 
@@ -265,12 +281,17 @@ export async function GET(request: NextRequest) {
       const resolvedSources = resolveCanonicalLexemeSources(lex);
       const translations = { ...(lex.translations || {}) };
       let trText = formatField(translations.tr ?? lex.tr ?? lex.meaning);
-      const enText = formatField(translations.en ?? lex.en);
-      const ruText = formatField(translations.ru ?? lex.ru);
-      const arText = formatField(translations.ar ?? lex.ar);
+      const enText = pickOptionalGloss(translations.en, lex.en);
+      const ruText = pickOptionalGloss(translations.ru, lex.ru);
+      const arText = pickOptionalGloss(translations.ar, lex.ar);
 
       let kaynaklar: KaynakInfo[] = resolvedSources.map((s) =>
-        mapResolvedSourceToKaynak(s, lex.form, trText || enText || ruText || ''),
+        mapResolvedSourceToKaynak(s, lex.form, {
+          tr: trText,
+          en: enText,
+          ru: ruText,
+          ar: arText,
+        }),
       );
 
       // Load legacy dictionary index lazily ONLY if canonical record lacks glosses and resolved sources

@@ -197,11 +197,21 @@ export default function SozlukEkrani({ initialData }: SozlukEkraniProps = {}) {
               });
 
               const anlamlar = Array.from(anlamlarSet);
-              const ilkAnlam = anlamlar[0] || '';
+              const verifiedTr = [
+                typeof entry.translations?.tr === 'string'
+                  ? entry.translations.tr
+                  : Array.isArray(entry.translations?.tr)
+                    ? entry.translations.tr.join(', ')
+                    : '',
+                typeof entry.tr === 'string' ? entry.tr : '',
+                typeof entry.literalMeaning === 'string' ? entry.literalMeaning : '',
+              ].find((v) => v.trim().length > 0)?.trim() || '';
+              const ilkAnlam = verifiedTr || anlamlar[0] || '';
 
               const kaynakDialect = entry.kaynaklar?.[0]?.sourceFile
                 ? resolveSourceMetadata(entry.kaynaklar[0].sourceFile).dialect
                 : null;
+              const resolvedDialect = entry.dialect || entry.lehce || kaynakDialect || 'ADY';
 
               return {
                 id: entry.id || `${query}-${idx}`,
@@ -213,16 +223,26 @@ export default function SozlukEkrani({ initialData }: SozlukEkraniProps = {}) {
                 literalMeaning: entry.literalMeaning || undefined,
                 anlamlar,
                 kaynaklar: entry.kaynaklar || [],
-                lehce: kaynakDialect || entry.dialect || entry.lehce || 'ADY',
-                dialect: kaynakDialect || entry.dialect || entry.lehce || 'ADY',
+                lehce: resolvedDialect,
+                dialect: resolvedDialect,
                 rootIds: entry.rootIds || [],
                 rootForm: entry.rootForm || null,
                 wordFamilyId: entry.wordFamilyId || null,
                 etymologyType: entry.etymologyType || null,
                 conceptId: entry.conceptId || null,
                 ipa: entry.ipa || null,
+                ipaSource: entry.ipaSource || null,
                 partOfSpeech: entry.partOfSpeech || null,
                 dialectVariants: entry.dialectVariants || null,
+                tr: typeof entry.tr === 'string' ? entry.tr : undefined,
+                en: typeof entry.en === 'string' ? entry.en : undefined,
+                ru: typeof entry.ru === 'string' ? entry.ru : undefined,
+                ar: typeof entry.ar === 'string' ? entry.ar : undefined,
+                translations: entry.translations || undefined,
+                senses: Array.isArray(entry.senses) ? entry.senses : undefined,
+                sources: Array.isArray(entry.sources) ? entry.sources : undefined,
+                resolvedSources: Array.isArray(entry.resolvedSources) ? entry.resolvedSources : undefined,
+                dictionaryEvidence: entry.dictionaryEvidence || undefined,
               };
             }
           );
@@ -262,8 +282,19 @@ export default function SozlukEkrani({ initialData }: SozlukEkraniProps = {}) {
       etymologyType: kelime.etymologyType || null,
       conceptId: kelime.conceptId || null,
       ipa: kelime.ipa || null,
+      ipaSource: kelime.ipaSource || undefined,
       partOfSpeech: kelime.partOfSpeech || null,
       dialectVariants: kelime.dialectVariants || null,
+      literalMeaning: kelime.literalMeaning || undefined,
+      tr: kelime.tr,
+      en: kelime.en,
+      ru: kelime.ru,
+      ar: kelime.ar,
+      translations: kelime.translations,
+      senses: kelime.senses,
+      sources: kelime.sources,
+      resolvedSources: kelime.resolvedSources,
+      dictionaryEvidence: kelime.dictionaryEvidence,
     };
 
     setSeciliKelime(dictionaryEntry);
@@ -292,6 +323,16 @@ export default function SozlukEkrani({ initialData }: SozlukEkraniProps = {}) {
       ipa: item.ipa || null,
       partOfSpeech: item.partOfSpeech || null,
       dialectVariants: item.dialectVariants || null,
+      tr: item.tr,
+      en: item.en,
+      ru: item.ru,
+      ar: item.ar,
+      translations: {
+        tr: item.tr,
+        en: item.en,
+        ru: item.ru,
+        ar: item.ar,
+      },
     };
     setSeciliKelime(dictionaryEntry);
     setDrawerAcik(true);
