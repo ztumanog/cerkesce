@@ -6,6 +6,7 @@ import {
   formatIpaProvenance,
   resolveLexemeSources,
 } from "@/lib/normalizers/lexemeProvenanceResolver";
+import { MISSING_TRANSLATION_TEXT } from "@/lib/dictionary/displayIntegrity";
 import {
   Container,
   Box,
@@ -280,38 +281,46 @@ export default function LexemeDetailClient({
                   </Flex>
                 )}
 
-                {translations.tr && (
-                  <Box>
-                    <Text size="1" weight="bold" color="gray" className="uppercase tracking-wider mr-2">
-                      TÜRKÇE (МЫХЬЭНЭ):
-                    </Text>
+                <Box data-lang="tr" data-verified={translations.tr ? "true" : "false"}>
+                  <Text size="1" weight="bold" color="gray" className="uppercase tracking-wider mr-2">
+                    TÜRKÇE (МЫХЬЭНЭ):
+                  </Text>
+                  {translations.tr ? (
                     <Text size="3" weight="medium">{translations.tr}</Text>
-                  </Box>
-                )}
-                {translations.en && (
-                  <Box>
-                    <Text size="1" weight="bold" color="gray" className="uppercase tracking-wider mr-2">
-                      İNGİLİZCE (ИНДЖЫЛЫБЗЭ):
-                    </Text>
+                  ) : (
+                    <Text size="2" color="gray" className="italic">{MISSING_TRANSLATION_TEXT}</Text>
+                  )}
+                </Box>
+                <Box data-lang="en" data-verified={translations.en ? "true" : "false"}>
+                  <Text size="1" weight="bold" color="gray" className="uppercase tracking-wider mr-2">
+                    İNGİLİZCE (ИНДЖЫЛЫБЗЭ):
+                  </Text>
+                  {translations.en ? (
                     <Text size="3">{translations.en}</Text>
-                  </Box>
-                )}
-                {translations.ru && (
-                  <Box>
-                    <Text size="1" weight="bold" color="gray" className="uppercase tracking-wider mr-2">
-                      RUSÇA (УРЫСЫБЗЭ):
-                    </Text>
+                  ) : (
+                    <Text size="2" color="gray" className="italic">{MISSING_TRANSLATION_TEXT}</Text>
+                  )}
+                </Box>
+                <Box data-lang="ru" data-verified={translations.ru ? "true" : "false"}>
+                  <Text size="1" weight="bold" color="gray" className="uppercase tracking-wider mr-2">
+                    RUSÇA (УРЫСЫБЗЭ):
+                  </Text>
+                  {translations.ru ? (
                     <Text size="3">{translations.ru}</Text>
-                  </Box>
-                )}
-                {translations.ar && (
-                  <Box>
-                    <Text size="1" weight="bold" color="gray" className="uppercase tracking-wider mr-2">
-                      ARAPÇA (ХЬЭРЫПЫБЗЭ):
-                    </Text>
+                  ) : (
+                    <Text size="2" color="gray" className="italic">{MISSING_TRANSLATION_TEXT}</Text>
+                  )}
+                </Box>
+                <Box data-lang="ar" data-verified={translations.ar ? "true" : "false"}>
+                  <Text size="1" weight="bold" color="gray" className="uppercase tracking-wider mr-2">
+                    ARAPÇA (ХЬЭРЫПЫБЗЭ):
+                  </Text>
+                  {translations.ar ? (
                     <Text size="3" dir="rtl">{translations.ar}</Text>
-                  </Box>
-                )}
+                  ) : (
+                    <Text size="2" color="gray" className="italic">{MISSING_TRANSLATION_TEXT}</Text>
+                  )}
+                </Box>
                 {lex.literalMeaning && (
                   <Box>
                     <Text size="1" weight="bold" color="gray" className="uppercase tracking-wider mr-2">

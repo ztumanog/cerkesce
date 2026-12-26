@@ -22,6 +22,11 @@ import { normalizeDrawerContent } from '@/lib/normalizers/drawerContent';
 import PaylasimGorseliModal from '@/components/dictionary/PaylasimGorseliModal';
 import { isPlaceholderMeaning, normalizeToSourceContents } from '@/lib/normalizers/sourceContentNormalizer';
 import { formatIpaProvenance, resolveLexemeSources } from '@/lib/normalizers/lexemeProvenanceResolver';
+import {
+  buildVerifiedSourceGroups,
+  buildVerifiedTranslationCards,
+  computeDrawerDisplayMetrics,
+} from '@/lib/dictionary/displayIntegrity';
 import { resolveSourceMetadata } from '@/lib/normalizers/sourceMetadataResolver';
 import { CorpusExplorerService } from '@/domain/discovery/services/CorpusExplorerService';
 import { CorpusExplorerResult } from '@/domain/discovery/dto/CorpusExplorerDTO';
@@ -236,7 +241,7 @@ function OneCikanAciklama({ source }: { source: SourceContent }) {
     <section className="space-y-2" aria-label="Öne çıkan açıklama">
       <SectionHead
         icon={<Sparkles size={16} className="text-[var(--jade-9)]" aria-hidden="true" />}
-        extra={<Badge size="1" color="jade" variant="soft" highContrast>Öncelikli kaynak</Badge>}
+        extra={<Badge size="1" color="jade" variant="soft" highContrast>Kaynak özeti</Badge>}
       >
         Öne Çıkan Açıklama
       </SectionHead>
@@ -438,148 +443,53 @@ export default function KelimeDetayDrawer({
     return first;
   }
 
-  const cokDilliKarsiliklar = useMemo(() => {
-    const map: Record<string, { meanings: string[]; sources: SourceContent[] }> = {};
-    for (const src of sourceContents) {
-      const tl = trgLangOf(src) || srcLangOf(src) || 'other';
-      const ms = extractMeanings(src, 6);
-      if (!ms.length) continue;
-      if (!map[tl]) map[tl] = { meanings: [], sources: [] };
-      for (const m of ms) {
-        if (!map[tl].meanings.includes(m)) map[tl].meanings.push(m);
-      }
-      map[tl].sources.push(src);
-    }
-
-    // Lexeme uzerindeki dogrudan Turkce / Ingilizce / Rusca / Arapca karsiliklari da dahil et
-    const injectDirect = (langKey: string, rawVal: unknown, label: string) => {
-      if (!rawVal) return;
-      const parts = (Array.isArray(rawVal) ? rawVal : String(rawVal).split(/[;]+/))
-        .map((s) => cleanHtml(String(s || '')))
-        .filter(Boolean);
-      if (!parts.length) return;
-      if (!map[langKey]) map[langKey] = { meanings: [], sources: [] };
-      for (const p of parts) {
-        if (!map[langKey].meanings.some((ex) => ex.toLowerCase() === p.toLowerCase())) {
-          map[langKey].meanings.unshift(p);
-        }
-      }
-      if (!map[langKey].sources.length) {
-        map[langKey].sources.push({
-          sourceId: `lexeme-${langKey}`,
-          sourceName: label,
-          title: label,
-          sourceLanguage: 'kbd',
-          targetLanguage: langKey,
-          meanings: parts,
-        });
-      }
+  const resolvedSources = useMemo(() => {
+    if (!seciliKelime) return [];
+    const entryAny = seciliKelime as {
+      sources?: string[];
+      dictionaryEvidence?: { sources?: string[] };
+      resolvedSources?: ReturnType<typeof resolveLexemeSources>;
     };
+    const preResolved = Array.isArray(entryAny.resolvedSources) ? entryAny.resolvedSources : [];
+    if (preResolved.length > 0) return preResolved;
+    const combinedRaw = [
+      ...(Array.isArray(entryAny.sources) ? entryAny.sources : []),
+      ...(Array.isArray(entryAny.dictionaryEvidence?.sources) ? entryAny.dictionaryEvidence.sources : []),
+    ].filter((s): s is string => typeof s === 'string' && s.trim().length > 0);
+    return resolveLexemeSources(combinedRaw);
+  }, [seciliKelime]);
 
-    const trDirect =
-      (seciliKelime as any)?.tr ||
-      (seciliKelime as any)?.translations?.tr ||
-      (seciliKelime as any)?.literalMeaning;
-    injectDirect('tr', trDirect, 'Çerkesce–Türkçe Temel Sözlük');
+  const lexemeLangCards = useMemo(
+    () => (seciliKelime ? buildVerifiedTranslationCards(seciliKelime, sourceContents) : []),
+    [seciliKelime, sourceContents],
+  );
 
-    const enDirect = (seciliKelime as any)?.en || (seciliKelime as any)?.translations?.en;
-    if (!map['en']) injectDirect('en', enDirect, 'Çerkesce–İngilizce Temel Sözlük');
+  const trReference = lexemeLangCards.find((c) => c.key === 'tr')?.value || '';
 
-    const ruDirect = (seciliKelime as any)?.ru || (seciliKelime as any)?.translations?.ru;
-    if (!map['ru']) injectDirect('ru', ruDirect, 'Çerkesce–Rusça Temel Sözlük');
+  const verifiedSourceGroups = useMemo(
+    () => buildVerifiedSourceGroups(sourceContents, trReference),
+    [sourceContents, trReference],
+  );
 
-    const arDirect = (seciliKelime as any)?.ar || (seciliKelime as any)?.translations?.ar;
-    if (!map['ar']) injectDirect('ar', arDirect, 'Çerkesce–Arapça Temel Sözlük');
+  const displayMetrics = useMemo(
+    () =>
+      seciliKelime
+        ? computeDrawerDisplayMetrics(seciliKelime, sourceContents, resolvedSources, lexemeLangCards)
+        : null,
+    [seciliKelime, sourceContents, resolvedSources, lexemeLangCards],
+  );
 
-    const ORDER = ['tr', 'en', 'ru', 'ar', 'ady', 'kbd'];
-    const ordered: Record<string, { meanings: string[]; sources: SourceContent[] }> = {};
-    for (const k of ORDER) {
-      if (map[k]) ordered[k] = map[k];
-    }
-    for (const k of Object.keys(map)) {
-      if (!ordered[k]) ordered[k] = map[k];
-    }
-    return ordered;
-  }, [sourceContents, seciliKelime]);
-
-  const lexemeLangCards = useMemo(() => {
-    const cleanFirst = (raw: unknown): string => {
-      if (!raw) return '';
-      const arr = Array.isArray(raw) ? raw : [raw];
-      for (const item of arr) {
-        const s = cleanHtml(String(item || '')).trim();
-        if (s) return s;
-      }
-      return '';
-    };
-
-    const trVal =
-      cleanFirst((seciliKelime as any)?.tr) ||
-      cleanFirst((seciliKelime as any)?.translations?.tr) ||
-      cleanFirst((seciliKelime as any)?.literalMeaning) ||
-      cleanFirst(cokDilliKarsiliklar['tr']?.meanings);
-
-    const enVal =
-      cleanFirst((seciliKelime as any)?.en) ||
-      cleanFirst((seciliKelime as any)?.translations?.en) ||
-      cleanFirst(cokDilliKarsiliklar['en']?.meanings);
-
-    const ruVal =
-      cleanFirst((seciliKelime as any)?.ru) ||
-      cleanFirst((seciliKelime as any)?.translations?.ru) ||
-      cleanFirst(cokDilliKarsiliklar['ru']?.meanings);
-
-    const arVal =
-      cleanFirst((seciliKelime as any)?.ar) ||
-      cleanFirst((seciliKelime as any)?.translations?.ar) ||
-      cleanFirst(cokDilliKarsiliklar['ar']?.meanings);
-
-    return [
-      {
-        key: 'tr',
-        tag: 'TR · TÜRKÇE',
-        value: trVal,
-        boxClass: 'border-sky-200 bg-sky-50/70 dark:border-sky-800/60 dark:bg-sky-950/30',
-        tagClass: 'text-sky-700 dark:text-sky-300',
-        dir: 'ltr' as const,
-      },
-      {
-        key: 'en',
-        tag: 'EN · ENGLISH',
-        value: enVal,
-        boxClass: 'border-indigo-200 bg-indigo-50/70 dark:border-indigo-800/60 dark:bg-indigo-950/30',
-        tagClass: 'text-indigo-700 dark:text-indigo-300',
-        dir: 'ltr' as const,
-      },
-      {
-        key: 'ru',
-        tag: 'RU · РУССКИЙ',
-        value: ruVal,
-        boxClass: 'border-rose-200 bg-rose-50/70 dark:border-rose-800/60 dark:bg-rose-950/30',
-        tagClass: 'text-rose-700 dark:text-rose-300',
-        dir: 'ltr' as const,
-      },
-      {
-        key: 'ar',
-        tag: 'AR · العربية',
-        value: arVal,
-        boxClass: 'border-amber-200 bg-amber-50/70 dark:border-amber-800/60 dark:bg-amber-950/30',
-        tagClass: 'text-amber-700 dark:text-amber-300',
-        dir: 'rtl' as const,
-      },
-    ].filter((c) => Boolean(c.value));
-  }, [seciliKelime, cokDilliKarsiliklar]);
   const renderedDictCount = useMemo(() => {
     const ids = new Set<string>();
-    for (const item of Object.values(cokDilliKarsiliklar)) {
-      for (const s of item.sources) {
+    for (const grp of verifiedSourceGroups) {
+      for (const s of grp.sources) {
         const key = s.sourceId || s.sourceName;
         if (key) ids.add(key);
       }
     }
     return ids.size;
-  }, [cokDilliKarsiliklar]);
-  if (!isDrawerOpen || !seciliKelime || !content) return null;
+  }, [verifiedSourceGroups]);
+  if (!isDrawerOpen || !seciliKelime || !content || !displayMetrics) return null;
 
   const targetWord = content.cerkesce || content.word;
   const dinle = () => {
@@ -596,8 +506,8 @@ export default function KelimeDetayDrawer({
   };
 
   const panoyaKopyala = () => {
-    const firstLang = Object.values(cokDilliKarsiliklar)[0];
-    const anlam = firstLang?.meanings?.[0] || (seciliKelime as any)?.tr || '';
+    const trCard = lexemeLangCards.find((c) => c.key === 'tr' && c.isVerified);
+    const anlam = trCard?.value || lexemeLangCards.find((c) => c.isVerified)?.value || '';
     const metin = anlam ? `${targetWord} — ${anlam}` : targetWord;
     navigator.clipboard.writeText(metin);
     setKopyalandi(true);
@@ -627,29 +537,30 @@ const variantDisplay = resolveDialectVariantDisplay({
           </IconButton>
         </Flex>
 
-        {(corpusData && corpusData.totalDictionaries > 0 || Object.keys(cokDilliKarsiliklar).length > 0) && (() => {
-          const renderedLangCount = Object.keys(cokDilliKarsiliklar).length;
-          const displayLangCount = renderedLangCount > 0 ? renderedLangCount : (corpusData?.languages.length ?? 0);
-          const renderedMeaningCount = Object.values(cokDilliKarsiliklar).reduce(
-            (sum, item) => sum + (item.meanings?.length ?? 0),
-            0,
-          );
-          const displayMeaningCount = Math.max(corpusData?.meaningCount ?? 0, renderedMeaningCount);
-          const displayDictCount = renderedDictCount > 0 ? renderedDictCount : (corpusData?.totalDictionaries ?? 0);
-          return (
-            <Flex align="center" gap="4" px="4" py="2" className="border-b border-[var(--amber-6)] shrink-0" style={{ backgroundColor: 'var(--amber-2)' }}>
-              <Text size="1" weight="medium">{displayMeaningCount} anlam</Text>
-              <Text size="1" weight="medium">{displayLangCount} dil</Text>
-              <Text size="1" weight="medium">{displayDictCount} sözlük</Text>
-            </Flex>
-          );
-        })()}
+        {(displayMetrics.uniqueMeaningCount > 0 || displayMetrics.translationLanguageCount > 0 || displayMetrics.sourceDictionaryCount > 0) && (
+          <Flex
+            data-testid="drawer-metrics-bar"
+            wrap="wrap"
+            align="center"
+            gap="3"
+            px="4"
+            py="2"
+            className="border-b border-[var(--amber-6)] shrink-0"
+            style={{ backgroundColor: 'var(--amber-2)' }}
+          >
+            <Text size="1" weight="medium">{displayMetrics.uniqueMeaningCount} benzersiz anlam</Text>
+            <Text size="1" weight="medium">{displayMetrics.translationLanguageCount} çeviri dili</Text>
+            <Text size="1" weight="medium">{displayMetrics.sourceDictionaryCount} kaynak sözlük</Text>
+            {displayMetrics.sourceRecordCount > displayMetrics.sourceDictionaryCount && (
+              <Text size="1" color="gray">{displayMetrics.sourceRecordCount} kaynak kaydı</Text>
+            )}
+            <Text size="1" color="gray">Lehçe: {displayMetrics.dialect.label}</Text>
+          </Flex>
+        )}
 
         <Box className="flex-1 overflow-y-auto p-4 sm:p-5 pb-28 space-y-5">
           <Flex wrap="wrap" gap="2">
-            {seciliKelime.dialect && seciliKelime.dialect !== 'western' && seciliKelime.dialect !== 'eastern' && (
-              <Badge size="1" color="indigo" variant="soft" highContrast>{seciliKelime.dialect}</Badge>
-            )}
+            <Badge size="1" color="indigo" variant="soft" highContrast>{displayMetrics.dialect.label}</Badge>
             {seciliKelime.partOfSpeech && (
               <Badge size="1" color="gray" variant="surface" highContrast>{seciliKelime.partOfSpeech.toUpperCase()}</Badge>
             )}
@@ -702,35 +613,44 @@ const variantDisplay = resolveDialectVariantDisplay({
               {lexemeLangCards.map((card) => (
                 <div
                   key={card.key}
-                  dir={card.dir}
+                  data-lang={card.key}
+                  data-verified={card.isVerified ? 'true' : 'false'}
+                  dir={card.isVerified ? card.dir : 'ltr'}
                   className={`rounded-xl border px-3.5 py-2.5 transition-colors ${card.boxClass}`}
                 >
                   <div className={`text-[11px] font-bold tracking-wider uppercase ${card.tagClass}`}>
                     {card.tag}
                   </div>
-                  <div className="mt-1 text-sm font-bold leading-snug text-[var(--gray-12)] break-words">
-                    {card.value}
+                  <div
+                    className={
+                      card.isVerified
+                        ? 'mt-1 text-sm font-bold leading-snug text-[var(--gray-12)] break-words'
+                        : 'mt-1 text-xs font-normal italic leading-snug text-[var(--gray-10)] break-words'
+                    }
+                  >
+                    {card.displayText}
                   </div>
                 </div>
               ))}
             </section>
           )}
 
-          {Object.keys(cokDilliKarsiliklar).length > 0 && (
+          {verifiedSourceGroups.length > 0 && (
             <section className="space-y-2" aria-label="Çok dilli karşılıklar ve sözlük kaynakları">
               <SectionHead
                 icon={<Globe size={16} className="text-[var(--orange-9)]" aria-hidden="true" />}
-                extra={<Badge size="1" color="orange" variant="soft" highContrast><BookOpen size={10} aria-hidden="true" />{renderedDictCount} sözlük</Badge>}
+                extra={<Badge size="1" color="orange" variant="soft" highContrast><BookOpen size={10} aria-hidden="true" />{renderedDictCount} kaynak sözlük</Badge>}
               >
                 Sözlük Kaynakları
               </SectionHead>
 
               <Card size="1" variant="surface">
                 <Flex direction="column">
-                  {Object.entries(cokDilliKarsiliklar).map(([langKey, data], idx) => {
-                    const isNative = langKey === 'ady' || langKey === 'kbd';
+                  {verifiedSourceGroups.map((grp, idx) => {
+                    const langKey = grp.key;
+                    const isNative = !grp.isTranslationLang;
                     const isLangOpen = openLang === langKey;
-                    const langLabel = isNative ? 'ÇRK' : langKey.toUpperCase();
+                    const langLabel = grp.label;
                     return (
                       <Box key={langKey}>
                         {idx > 0 && <Separator size="4" />}
@@ -743,28 +663,28 @@ const variantDisplay = resolveDialectVariantDisplay({
                           </Badge>
                           <Box className="min-w-0 flex-1">
                             <Text size="2" weight={isNative ? 'bold' : 'medium'} className="block break-words">
-                              {data.meanings.slice(0, 3).map(cleanHtml).join(' · ')}
-                              {data.meanings.length > 3 && ` +${data.meanings.length - 3}`}
+                              {grp.meanings.slice(0, 3).map(cleanHtml).join(' · ')}
+                              {grp.meanings.length > 3 && ` +${grp.meanings.length - 3}`}
                             </Text>
                           </Box>
-                          <IconButton type="button" size="1" variant="ghost" color="gray" onClick={() => navigator.clipboard.writeText(data.meanings.join(', '))} aria-label={`${langLabel} karşılıklarını kopyala`}>
+                          <IconButton type="button" size="1" variant="ghost" color="gray" onClick={() => navigator.clipboard.writeText(grp.meanings.join(', '))} aria-label={`${langLabel} karşılıklarını kopyala`}>
                             <Copy size={12} aria-hidden="true" />
                           </IconButton>
                           <Button type="button" size="1" variant={isLangOpen ? 'solid' : 'soft'} color={isLangOpen ? 'orange' : isNative ? 'amber' : 'gray'} highContrast aria-expanded={isLangOpen} onClick={() => { setOpenLang(isLangOpen ? null : langKey); setOpenSrc(null); }}>
                             <BookOpen size={10} aria-hidden="true" />
-                            {data.sources.length}
+                            {grp.sources.length}
                             <ChevronRight size={11} className={`transition-transform ${isLangOpen ? 'rotate-90' : ''}`} aria-hidden="true" />
                           </Button>
                         </Flex>
 
                         {isLangOpen && (
                           <Box pl="5" pr="2" pb="2" className="space-y-1">
-                            {data.sources.map((s) => {
+                            {grp.sources.map((s) => {
                               const meta = metaOf(s);
                               const srcKey = s.sourceId || s.sourceName;
                               const sOpen = openSrc === srcKey;
-                              const src = meta?.sourceLanguage?.toUpperCase() || '??';
-                              const trg = meta?.targetLanguage?.toUpperCase() || '??';
+                              const src = meta?.sourceLanguage?.toUpperCase() || s.sourceLanguage?.toUpperCase() || '??';
+                              const trg = meta?.targetLanguage?.toUpperCase() || s.targetLanguage?.toUpperCase() || '??';
                               const isMono = src === trg;
                               const author = meta?.author || s.sourceName || s.title || 'Bilinmeyen';
                               const year = meta?.year || '';
@@ -798,30 +718,17 @@ const variantDisplay = resolveDialectVariantDisplay({
             </section>
           )}
 
-          {(() => {
-            const entryAny = seciliKelime as {
-              sources?: string[];
-              dictionaryEvidence?: { sources?: string[] };
-              resolvedSources?: ReturnType<typeof resolveLexemeSources>;
-            };
-            const preResolved = Array.isArray(entryAny.resolvedSources) ? entryAny.resolvedSources : [];
-            const combinedRaw = [
-              ...(Array.isArray(entryAny.sources) ? entryAny.sources : []),
-              ...(Array.isArray(entryAny.dictionaryEvidence?.sources) ? entryAny.dictionaryEvidence.sources : []),
-            ].filter((s): s is string => typeof s === 'string' && s.trim().length > 0);
-            const resolved = preResolved.length > 0 ? preResolved : resolveLexemeSources(combinedRaw);
-            if (!resolved.length) return null;
-            return (
+          {resolvedSources.length > 0 && (
               <section className="space-y-2" aria-label="Sözlük tanıklıkları">
                 <SectionHead
                   icon={<BookOpen size={16} className="text-[var(--indigo-9)]" aria-hidden="true" />}
-                  extra={<Badge size="1" color="indigo" variant="soft" highContrast>{resolved.length} kaynak</Badge>}
+                  extra={<Badge size="1" color="indigo" variant="soft" highContrast>{resolvedSources.length} kaynak sözlük</Badge>}
                 >
                   Sözlük Tanıklıkları
                 </SectionHead>
                 <Card size="1" variant="surface">
                   <Flex direction="column" gap="2">
-                    {resolved.map((src) => (
+                    {resolvedSources.map((src) => (
                       <Flex key={src.key} wrap="wrap" align="center" gap="2" className="text-xs">
                         <Text weight="bold">{src.title}</Text>
                         {src.author && (
@@ -836,8 +743,7 @@ const variantDisplay = resolveDialectVariantDisplay({
                   </Flex>
                 </Card>
               </section>
-            );
-          })()}
+          )}
 
           {declension && (
             <Card size="1" variant="surface">
