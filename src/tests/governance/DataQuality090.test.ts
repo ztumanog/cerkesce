@@ -54,4 +54,34 @@ describe('AG-DICT-DATA-QUALITY-090 — Veri Kalitesi Regresyon Testleri', () => 
     expect(rootsAudit.unusedWordFamilies).toBe(0);
     expect(rootsAudit.brokenRootRefs).toBe(0);
   });
+
+  it('Batch 3) 15 kaynak doğrulamalı ADY-RU çeviri saf Kiril olarak doldurulmuştur (ruEmpty=615)', () => {
+    const expected: Record<string, string> = {
+      'ADY-110-0055': 'насекомое',
+      'ADY-110-0092': 'кричал, крикнул',
+      'ADY-110-0191': 'перепрыгивает',
+      'ADY-110-0211': 'рыболовный крючок',
+      'ADY-110-0221': 'разгружает, опорожняет',
+      'ADY-110-0294': 'серебряник',
+      'ADY-110-0457': 'март',
+      'ADY-110-0503': 'ночной кошмар',
+      'ADY-110-0532': 'свисает, провисает',
+      'ADY-110-0711': 'трудно осилить, трудно одолеть',
+      'ADY-110-0725': 'беда, несчастье',
+      'ADY-110-0731': 'сковородка с ручкой',
+      'ADY-110-0772': 'справедливость',
+      'ADY-110-0810': 'вырывает (от тошноты)',
+      'ADY-110-0839': 'передвинуть, отодвинуть',
+    };
+    for (const [id, val] of Object.entries(expected)) {
+      const lx = byId.get(id);
+      expect(lx, id).toBeDefined();
+      expect(lx!.translations?.ru, `${id}.translations.ru`).toBe(val);
+      expect(/[A-Za-z]/.test(val)).toBe(false);
+    }
+
+    const trAudit = readJson<Record<string, any>>(path.join(REPORTS_DIR, 'translations-audit.json'));
+    expect(trAudit.ruEmpty).toBe(615);
+    expect(trAudit.ruLatinWords).toBe(0);
+  });
 });
