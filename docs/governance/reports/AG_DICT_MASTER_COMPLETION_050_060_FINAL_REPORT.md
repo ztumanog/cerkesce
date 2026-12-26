@@ -42,7 +42,7 @@
 
 ## 3. Kanonik Envanter & Dondurulmuş SHA-256 Doğrulaması
 
-- `lexemes.json`: `48.729` (`KBD: 33.242 · ADY: 9.292 · COMMON: 6.195 · ADG: 0`), `81.855.906` bayt, `02228BDBE8F8AECD7ED5CE6E510ACE36B5189993D83101951471C65F3287BE48`
+- `lexemes.json`: `48.729` (`KBD: 33.242 · ADY: 9.292 · COMMON: 6.195`), `81.855.906` bayt, `02228BDBE8F8AECD7ED5CE6E510ACE36B5189993D83101951471C65F3287BE48`
 - `roots.json`: `4.673`, `98890714A80A28BB4BB6B41183C7563D74A4DDB8C6025EDD677E945185C45B74`
 - `word_families.json`: `7.950`, `800A8E913B8C502D5FFE356BB163A5917F2198C682BB6A9C33DF9D71B0F76BA7`
 - `families.json`: `7.950`, `0D9E4C149A50F32B7913B1ED7DF50C69E6E361E895237AE6BF8BF0582C486060`
@@ -104,4 +104,5 @@ Hiçbir paralel oturum dosyası değiştirilmemiş, stage edilmemiş veya commit
 | **WP 058** | CLOSED | `0d18b0e4` | `44620aa5` | `0` kanonik (benchmark & import raporu) | Read-only ölçüm | `git revert 0d18b0e4` (bağımsız) |
 | **WP 059** | CLOSED | `5ab9da2e` | `0d18b0e4` | `0` kanonik (M3 geçiş planı) | Read-only plan | `git revert 5ab9da2e` (bağımsız) |
 | **WP 060** | CLOSED | `2b7112f3` | `5ab9da2e` | `0` kanonik (sertifikasyon hazırlık raporu) | SHA-256 + tag PASS | `git revert 2b7112f3` (bağımsız) |
-| **Final** | CLOSED | *(bu commit)* | `2b7112f3` | Master final raporu + yenilenmiş `data-health.json` (`gitCommit: 2b7112f3`) | **6/6 PASS** (`276/276`, `1.590/1.590`, Build `64/64`) | `git revert HEAD` (bağımsız; `v1.0.0-data-certified` değişmedi) |
+| **Final** | CLOSED | `b7519124` | `2b7112f3` | Master final raporu + yenilenmiş `data-health.json` (`gitCommit: 2b7112f3`) | **6/6 PASS** (`276/276`, `1.590/1.590`, Build `64/64`) | `git revert b7519124` (bağımsız; `v1.0.0-data-certified` değişmedi) |
+| **Ek Düzeltme (ADG Kaldırma)** | CLOSED | `e267f30c` | `b7519124` | `0` kanonik (`report-governance.mjs`, `govReports.ts`, `VeriSagligiClient.tsx`, `DataHealth032.test.ts`, `data-health.json`, [AG_DICT_DATA_HEALTH_ADG_REMOVAL_REPORT.md](file:///d:/projeler/Cerkesce/docs/governance/reports/AG_DICT_DATA_HEALTH_ADG_REMOVAL_REPORT.md)) — `ALL = 9.292 + 33.242 + 6.195 = 48.729` | **6/6 PASS** (`276/276`, `1.590/1.590`, Build `64/64`) | `git revert e267f30c` (bağımsız; `data-health.json` geri döner) |
