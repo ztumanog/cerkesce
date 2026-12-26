@@ -93,6 +93,9 @@ export interface KelimeItem {
   sources?: string[];
   resolvedSources?: unknown[];
   dictionaryEvidence?: { sourceCount?: number; sources?: string[] } | null;
+  examples?: unknown[];
+  derivation?: Record<string, unknown> | null;
+  conceptLabelTr?: string | null;
 }
 
 export interface KelimeKartiProps {

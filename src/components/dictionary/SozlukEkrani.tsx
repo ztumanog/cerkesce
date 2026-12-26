@@ -243,6 +243,9 @@ export default function SozlukEkrani({ initialData }: SozlukEkraniProps = {}) {
                 sources: Array.isArray(entry.sources) ? entry.sources : undefined,
                 resolvedSources: Array.isArray(entry.resolvedSources) ? entry.resolvedSources : undefined,
                 dictionaryEvidence: entry.dictionaryEvidence || undefined,
+                examples: Array.isArray(entry.examples) ? entry.examples : undefined,
+                derivation: entry.derivation && typeof entry.derivation === 'object' ? entry.derivation : undefined,
+                conceptLabelTr: typeof entry.conceptLabelTr === 'string' ? entry.conceptLabelTr : null,
               };
             }
           );
@@ -295,6 +298,9 @@ export default function SozlukEkrani({ initialData }: SozlukEkraniProps = {}) {
       sources: kelime.sources,
       resolvedSources: kelime.resolvedSources,
       dictionaryEvidence: kelime.dictionaryEvidence,
+      examples: kelime.examples,
+      derivation: kelime.derivation,
+      conceptLabelTr: kelime.conceptLabelTr,
     };
 
     setSeciliKelime(dictionaryEntry);

@@ -4,7 +4,11 @@ import { normalizeLatinToKiril } from '@/lib/latinNormalize';
 import { normalizePalochka } from '@/domain/utils/normalizePalochka';
 import { normKey } from '@/lib/lexemeIndex';
 import { loadDictionaryData } from '@/lib/dictionaryLoader';
-import { getCanonicalRootFormMap, type CanonicalLexemeRecord } from '@/lib/linguistic/canonicalLexemesCache';
+import {
+  getCanonicalConceptsMap,
+  getCanonicalRootFormMap,
+  type CanonicalLexemeRecord,
+} from '@/lib/linguistic/canonicalLexemesCache';
 import {
   collectCanonicalSourceLabels,
   extractStructuredSenses,
@@ -266,6 +270,7 @@ export async function GET(request: NextRequest) {
     }
 
     const rootFormMap = getCanonicalRootFormMap();
+    const conceptsMap = getCanonicalConceptsMap();
 
     const seen = new Set<string>();
     const seenForms = new Set<string>();
@@ -343,7 +348,17 @@ export async function GET(request: NextRequest) {
       }
       if (lex.wordFamilyId) item.wordFamilyId = lex.wordFamilyId;
       if (lex.etymologyType) item.etymologyType = lex.etymologyType;
-      if (lex.conceptId) item.conceptId = lex.conceptId;
+      if (lex.conceptId) {
+        item.conceptId = lex.conceptId;
+        const cRec = conceptsMap.get(String(lex.conceptId).trim().toUpperCase()) || conceptsMap.get(String(lex.conceptId));
+        if (cRec?.tr) item.conceptLabelTr = String(cRec.tr);
+      }
+      if (Array.isArray(lex.examples) && lex.examples.length > 0) {
+        item.examples = lex.examples;
+      }
+      if (lex.derivation && typeof lex.derivation === 'object') {
+        item.derivation = lex.derivation;
+      }
       if (lex.dialectVariants) item.dialectVariants = lex.dialectVariants;
 
       results.push(item);

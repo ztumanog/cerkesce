@@ -6,7 +6,17 @@ import {
   formatIpaProvenance,
   resolveLexemeSources,
 } from "@/lib/normalizers/lexemeProvenanceResolver";
-import { MISSING_TRANSLATION_TEXT } from "@/lib/dictionary/displayIntegrity";
+import { toast } from "sonner";
+import {
+  MISSING_TRANSLATION_TEXT,
+  buildVerifiedTranslationCards,
+  computeDrawerDisplayMetrics,
+} from "@/lib/dictionary/displayIntegrity";
+import {
+  copyTextWithFallback,
+  formatLexemeFullText,
+} from "@/lib/dictionary/fullTextCopy";
+import type { DictionaryEntry } from "@/types/dictionary";
 import {
   Container,
   Box,
@@ -33,6 +43,7 @@ import {
   CheckCircle2,
   Share2,
   Check,
+  Copy,
 } from "lucide-react";
 
 interface VariantAlt { form: string; sourceLabel: string; }
@@ -103,6 +114,8 @@ export default function LexemeDetailClient({
 }: LexemeDetailProps) {
   const [isFav, setIsFav] = useState(false);
   const [copied, setCopied] = useState(false);
+  const [fullCopied, setFullCopied] = useState(false);
+  const [manualCopyText, setManualCopyText] = useState<string | null>(null);
 
   useEffect(() => {
     try {
@@ -132,6 +145,53 @@ export default function LexemeDetailClient({
     }
   };
 
+  const handleFullCopy = async () => {
+    const entry: DictionaryEntry = {
+      id: lex.id,
+      word: lex.form,
+      dialect: lex.dialect,
+      ipa: lex.ipa,
+      ipaSource: lex.ipaSource,
+      partOfSpeech: lex.partOfSpeech,
+      rootIds: lex.rootIds,
+      wordFamilyId: lex.wordFamilyId,
+      conceptId: lex.conceptId,
+      literalMeaning: lex.literalMeaning,
+      derivation: lex.derivation,
+      translations: lex.translations,
+      examples: lex.examples,
+      sources: lex.sources,
+      dialectVariants: variants
+        ? {
+            adyghe: variants.adyghePrimary,
+            kabardian: variants.kabardianPrimary,
+          }
+        : undefined,
+    };
+    const cards = buildVerifiedTranslationCards(entry, []);
+    const metrics = computeDrawerDisplayMetrics(entry, [], resolvedSources, cards);
+    const fullText = formatLexemeFullText({
+      entry,
+      translationCards: cards,
+      metrics,
+      resolvedSources,
+      sourceContents: [],
+      declension,
+      verbConjugation,
+      origin: typeof window !== "undefined" ? window.location.origin : undefined,
+    });
+    const res = await copyTextWithFallback(fullText);
+    if (res.ok) {
+      setManualCopyText(null);
+      setFullCopied(true);
+      toast.success("Tüm sözlük bilgileri kopyalandı");
+      setTimeout(() => setFullCopied(false), 2000);
+    } else {
+      setManualCopyText(fullText);
+      toast.error(res.error || "Kopyalama başarısız oldu. Metni manuel olarak kopyalayabilirsiniz.");
+    }
+  };
+
   const dialectBadge = getDialectHeaderLabel(lex.dialect, lex.id);
   const translations = lex.translations || {};
   const resolvedSources = resolveLexemeSources(lex.sources);
@@ -158,6 +218,22 @@ export default function LexemeDetailClient({
                 type="button"
                 size="2"
                 variant="soft"
+                color={fullCopied ? "jade" : "indigo"}
+                highContrast
+                onClick={handleFullCopy}
+                aria-label="Tüm sözlük bilgilerini kopyala"
+              >
+                {fullCopied ? (
+                  <Check className="w-3.5 h-3.5" aria-hidden="true" />
+                ) : (
+                  <Copy className="w-3.5 h-3.5" aria-hidden="true" />
+                )}
+                <Text size="1">{fullCopied ? "Kopyalandı" : "Tümünü Kopyala"}</Text>
+              </Button>
+              <Button
+                type="button"
+                size="2"
+                variant="soft"
                 color={copied ? "jade" : "gray"}
                 highContrast
                 onClick={handleShare}
@@ -175,6 +251,27 @@ export default function LexemeDetailClient({
             </Flex>
           </Flex>
         </nav>
+
+        {manualCopyText !== null && (
+          <Card size="2" variant="surface">
+            <Flex direction="column" gap="2">
+              <Flex align="center" justify="between">
+                <Text size="2" weight="bold">Manuel Kopyalama</Text>
+                <Button type="button" size="1" variant="ghost" color="gray" onClick={() => setManualCopyText(null)}>
+                  Kapat
+                </Button>
+              </Flex>
+              <textarea
+                readOnly
+                value={manualCopyText}
+                aria-label="Manuel kopyalama metni"
+                rows={6}
+                onFocus={(e) => e.currentTarget.select()}
+                className="w-full rounded-lg border border-[var(--gray-6)] bg-[var(--color-background)] p-2 text-xs font-mono"
+              />
+            </Flex>
+          </Card>
+        )}
 
         {/* Ana Madde Başlığı ve Çok Dilli Anlam Kartı */}
         <Card size="3" variant="surface" asChild>

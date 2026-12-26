@@ -22,11 +22,16 @@ import { normalizeDrawerContent } from '@/lib/normalizers/drawerContent';
 import PaylasimGorseliModal from '@/components/dictionary/PaylasimGorseliModal';
 import { isPlaceholderMeaning, normalizeToSourceContents } from '@/lib/normalizers/sourceContentNormalizer';
 import { formatIpaProvenance, resolveLexemeSources } from '@/lib/normalizers/lexemeProvenanceResolver';
+import { toast } from 'sonner';
 import {
   buildVerifiedSourceGroups,
   buildVerifiedTranslationCards,
   computeDrawerDisplayMetrics,
 } from '@/lib/dictionary/displayIntegrity';
+import {
+  copyTextWithFallback,
+  formatLexemeFullText,
+} from '@/lib/dictionary/fullTextCopy';
 import { resolveSourceMetadata } from '@/lib/normalizers/sourceMetadataResolver';
 import { CorpusExplorerService } from '@/domain/discovery/services/CorpusExplorerService';
 import { CorpusExplorerResult } from '@/domain/discovery/dto/CorpusExplorerDTO';
@@ -305,6 +310,7 @@ export default function KelimeDetayDrawer({
   const [familyOpen, setFamilyOpen] = useState(false);
   const [familyFilter, setFamilyFilter] = useState('');
   const [kopyalandi, setKopyalandi] = useState(false);
+  const [manualCopyText, setManualCopyText] = useState<string | null>(null);
   const [paylasimAcik, setPaylasimAcik] = useState(false);
   const [hasSpeechSupport, setHasSpeechSupport] = useState(false);
   const [openLang, setOpenLang] = useState<string | null>(null);
@@ -505,13 +511,31 @@ export default function KelimeDetayDrawer({
     setPaylasimAcik(true);
   };
 
-  const panoyaKopyala = () => {
-    const trCard = lexemeLangCards.find((c) => c.key === 'tr' && c.isVerified);
-    const anlam = trCard?.value || lexemeLangCards.find((c) => c.isVerified)?.value || '';
-    const metin = anlam ? `${targetWord} — ${anlam}` : targetWord;
-    navigator.clipboard.writeText(metin);
-    setKopyalandi(true);
-    setTimeout(() => setKopyalandi(false), 2000);
+  const panoyaKopyala = async () => {
+    const fullText = formatLexemeFullText({
+      entry: seciliKelime,
+      translationCards: lexemeLangCards,
+      metrics: displayMetrics,
+      resolvedSources,
+      sourceContents,
+      conceptLabelTr: (seciliKelime as Record<string, unknown>).conceptLabelTr as string | undefined,
+      hierarchy,
+      cefrBadges,
+      familyInfo,
+      declension,
+      origin: typeof window !== 'undefined' ? window.location.origin : undefined,
+    });
+
+    const result = await copyTextWithFallback(fullText);
+    if (result.ok) {
+      setManualCopyText(null);
+      setKopyalandi(true);
+      toast.success('Tüm sözlük bilgileri kopyalandı');
+      setTimeout(() => setKopyalandi(false), 2000);
+    } else {
+      setManualCopyText(fullText);
+      toast.error(result.error || 'Kopyalama başarısız oldu. Metni manuel olarak kopyalayabilirsiniz.');
+    }
   };
 const variantDisplay = resolveDialectVariantDisplay({
     form: targetWord,
@@ -1108,6 +1132,29 @@ return (
             Paylaş
           </Button>
         </Flex>
+
+        {manualCopyText !== null && (
+          <Box
+            p="3"
+            className="absolute inset-x-3 bottom-16 z-30 rounded-xl border border-[var(--gray-7)] shadow-xl space-y-2"
+            style={{ backgroundColor: 'var(--color-panel-solid)' }}
+          >
+            <Flex align="center" justify="between" gap="2">
+              <Text size="1" weight="bold">Manuel Kopyalama</Text>
+              <Button type="button" size="1" variant="ghost" color="gray" onClick={() => setManualCopyText(null)}>
+                Kapat
+              </Button>
+            </Flex>
+            <textarea
+              readOnly
+              value={manualCopyText}
+              aria-label="Manuel kopyalama metni"
+              rows={5}
+              onFocus={(e) => e.currentTarget.select()}
+              className="w-full rounded-lg border border-[var(--gray-6)] bg-[var(--color-background)] p-2 text-xs font-mono"
+            />
+          </Box>
+        )}
       </Box>
     </div>
   );
