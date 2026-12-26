@@ -2,6 +2,7 @@
 
 import { useState, useMemo, useRef, useEffect } from 'react';
 import Link from 'next/link';
+import { Keyboard } from 'lucide-react';
 import {
   convertDialectTextDetailed,
   getDialectConverterStats,
@@ -11,7 +12,10 @@ import {
 } from '@/lib/dialectConverter';
 import { resolveDialectVariantDisplay } from '@/lib/linguistic/dialectVariantsHelper';
 import { MorphologyAnalyzer } from '@/domain/morphology/MorphologyAnalyzer';
-import { AkilliKlavye } from '@/components/features/AkilliKlavye';
+import { SmartKeyboard } from '@/components/dictionary/SmartKeyboard';
+import { ScriptConverterBar } from '@/components/dictionary/ScriptConverterBar';
+import { SozlukWorkspaceShell } from '@/components/dictionary/SozlukWorkspaceShell';
+import type { OrthographyDialect } from '@/lib/scriptConverter';
 
 interface LexemeMatchInfo {
   id: string;
@@ -81,10 +85,11 @@ export function DialectConverterComponent() {
   const [input, setInput] = useState('Тэ тыкӏуэщт мафэм');
   const [direction, setDirection] = useState<'W2E' | 'E2W'>('W2E');
   const [copied, setCopied] = useState(false);
-  const [klavyeAcik, setKlavyeAcik] = useState(true);
+  const [klavyeAcik, setKlavyeAcik] = useState(false);
   const [pairSearch, setPairSearch] = useState('');
   const [lexemeMatches, setLexemeMatches] = useState<Record<string, LexemeMatchInfo | null>>({});
   const textareaRef = useRef<HTMLTextAreaElement>(null);
+  const scriptDialect: OrthographyDialect = direction === 'W2E' ? 'ADY' : 'KBD';
 
   const normalizedInput = useMemo(() => normalizePalochka(input), [input]);
 
@@ -205,146 +210,157 @@ export function DialectConverterComponent() {
   const targetLabel = direction === 'W2E' ? 'Kabardeyce (Doğu)' : 'Adıgece (Batı)';
 
   return (
-    <div className="min-h-screen bg-slate-50 dark:bg-slate-900 text-slate-900 dark:text-slate-100">
-      <header className="border-b border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800">
-        <div className="mx-auto max-w-5xl px-4 py-4 flex flex-wrap items-center justify-between gap-3">
-          <div>
-            <h1 className="text-lg font-bold">Lehçe Dönüştürücü</h1>
-            <p className="text-xs text-slate-500 dark:text-slate-400">
-              Adıgece ↔ Kabardeyce • ADR-GOV-014 Yetki Sırası: Doğrulanmış Harita ({converterStats.exactCount} EXACT / {converterStats.revCount} REV) → Huvaj Sözlüğü ({converterStats.huvajAdyToKbdCount} / {converterStats.huvajKbdToAdyCount}) → Kural Motoru (Fallback)
-            </p>
-          </div>
-          <div className="flex flex-wrap items-center gap-2">
-            <Link
-              href="/sozluk/alfabe"
-              className="px-3 py-2 rounded-lg border border-slate-300 dark:border-slate-600 bg-white dark:bg-slate-800 hover:border-emerald-500 text-sm font-medium transition-colors"
+    <SozlukWorkspaceShell
+      activeTab="converter"
+      eyebrow="LEHÇE DÖNÜŞTÜRÜCÜ · ADR-GOV-014"
+      title="Lehçe Dönüştürücü"
+      description={`Adıgece ↔ Kabardeyce • Yetki sırası: Doğrulanmış Harita (${converterStats.exactCount} EXACT / ${converterStats.revCount} REV) → Huvaj Sözlüğü (${converterStats.huvajAdyToKbdCount} / ${converterStats.huvajKbdToAdyCount}) → Kural Motoru (Fallback)`}
+      actions={
+        <>
+          <Link
+            href="/sozluk/alfabe"
+            className="px-3 py-2 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 hover:border-emerald-500 text-xs sm:text-sm font-medium transition-colors"
+          >
+            Alfabe &amp; Sesletim
+          </Link>
+          <button
+            type="button"
+            onClick={toggleDirection}
+            className="px-3.5 py-2 rounded-xl bg-emerald-600 text-white text-xs sm:text-sm font-semibold hover:bg-emerald-700 transition-colors"
+          >
+            ⇄ Yön: {sourceLabel} → {targetLabel}
+          </button>
+        </>
+      }
+    >
+      <div className="flex flex-wrap items-center gap-2">
+        <span className="text-xs font-semibold text-slate-500 dark:text-slate-400">Hızlı Örnekler:</span>
+        {SAMPLE_PHRASES.map((sample) => (
+          <button
+            key={sample.label}
+            type="button"
+            onClick={() => {
+              setDirection('W2E');
+              setInput(sample.ady);
+            }}
+            className="px-2.5 py-1 rounded-md text-xs bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 hover:border-emerald-500 transition-colors"
+          >
+            {sample.label}: <span className="font-mono text-emerald-700 dark:text-emerald-400">{sample.ady}</span>
+          </button>
+        ))}
+      </div>
+
+      <div className="grid grid-cols-1 lg:grid-cols-2 gap-4">
+        <div className="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-4 shadow-sm space-y-2.5">
+          <div className="flex items-center justify-between gap-2">
+            <label
+              htmlFor="converter-source-textarea"
+              className="text-xs font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400"
             >
-              Alfabe &amp; Sesletim
-            </Link>
+              {sourceLabel}
+            </label>
             <button
               type="button"
               onClick={() => setKlavyeAcik((v) => !v)}
-              className={`px-3 py-2 rounded-lg border text-sm font-medium transition-colors ${
+              aria-expanded={klavyeAcik}
+              aria-controls="converter-smart-keyboard"
+              aria-label={klavyeAcik ? 'Akıllı klavyeyi kapat' : 'Akıllı klavyeyi aç'}
+              title={klavyeAcik ? 'Klavyeyi kapat' : 'Akıllı klavye'}
+              className={`inline-flex items-center gap-1 rounded-lg border px-2 py-1 text-xs font-medium transition focus:outline-none focus:ring-2 focus:ring-emerald-500 ${
                 klavyeAcik
-                  ? 'border-emerald-500 bg-emerald-50 text-emerald-700 dark:bg-emerald-950/40 dark:text-emerald-300'
-                  : 'border-slate-300 dark:border-slate-600 bg-white dark:bg-slate-800 hover:border-emerald-500'
+                  ? 'border-emerald-500 bg-emerald-600 text-white dark:bg-emerald-500 dark:text-slate-950'
+                  : 'border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 text-slate-700 dark:text-slate-300 hover:border-emerald-500'
               }`}
             >
-              ⌨️ Akıllı Klavye
-            </button>
-            <button
-              type="button"
-              onClick={toggleDirection}
-              className="px-4 py-2 rounded-lg bg-emerald-600 text-white text-sm font-medium hover:bg-emerald-700 transition-colors"
-            >
-              ⇄ Yön: {sourceLabel} → {targetLabel}
+              <Keyboard className="h-3.5 w-3.5" aria-hidden="true" />
+              <span className="hidden sm:inline">{klavyeAcik ? 'Kapat' : 'Klavye'}</span>
             </button>
           </div>
+          <textarea
+            id="converter-source-textarea"
+            ref={textareaRef}
+            value={input}
+            onChange={(e) => setInput(e.target.value)}
+            placeholder={direction === 'W2E' ? 'Адыгэ псалъэ е гущыӏэухыгъэ...' : 'Къэбэрдей псалъэ е псалъэуха...'}
+            className="w-full h-40 bg-slate-50 dark:bg-slate-950 border border-slate-300 dark:border-slate-700 rounded-xl p-3 text-lg sm:text-xl font-mono focus:outline-none focus:ring-2 focus:ring-emerald-500"
+            spellCheck={false}
+          />
+          <ScriptConverterBar
+            value={input}
+            onConvert={setInput}
+            dialect={scriptDialect}
+            onDialectChange={(d) => setDirection(d === 'ADY' ? 'W2E' : 'E2W')}
+            compact
+          />
+          <SmartKeyboard
+            open={klavyeAcik}
+            panelId="converter-smart-keyboard"
+            inputRef={textareaRef}
+            sorgu={input}
+            setSorgu={setInput}
+            selectedLang="circassian"
+            onClear={() => setInput('')}
+            showSubmit={false}
+          />
         </div>
-      </header>
 
-      <main className="mx-auto max-w-5xl px-4 py-6 space-y-6">
-        <div className="flex flex-wrap items-center gap-2">
-          <span className="text-xs font-semibold text-slate-500 dark:text-slate-400">Hızlı Örnekler:</span>
-          {SAMPLE_PHRASES.map((sample) => (
-            <button
-              key={sample.label}
-              type="button"
-              onClick={() => {
-                setDirection('W2E');
-                setInput(sample.ady);
-              }}
-              className="px-2.5 py-1 rounded-md text-xs bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 hover:border-emerald-500 transition-colors"
-            >
-              {sample.label}: <span className="font-mono text-emerald-700 dark:text-emerald-400">{sample.ady}</span>
-            </button>
-          ))}
-        </div>
-
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-4">
-          <div className="bg-white dark:bg-slate-800 rounded-xl border border-slate-200 dark:border-slate-700 p-4">
-            <label className="text-xs font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400">
-              {sourceLabel}
-            </label>
-            <textarea
-              ref={textareaRef}
-              value={input}
-              onChange={(e) => setInput(e.target.value)}
-              placeholder={direction === 'W2E' ? 'Адыгэ псалъэ е гущыӏэухыгъэ...' : 'Къэбэрдей псалъэ е псалъэуха...'}
-              className="mt-2 w-full h-40 bg-slate-50 dark:bg-slate-900 border border-slate-300 dark:border-slate-600 rounded-lg p-3 text-xl font-mono focus:outline-none focus:ring-2 focus:ring-emerald-500"
-              spellCheck={false}
-            />
+        <div className="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-4 shadow-sm">
+          <label className="text-xs font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400">
+            {targetLabel}
+          </label>
+          <div className="mt-2.5 w-full h-40 bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-800 rounded-xl p-3 text-lg sm:text-xl font-mono text-emerald-700 dark:text-emerald-300 overflow-auto whitespace-pre-wrap">
+            {output || <span className="text-slate-400 text-base">Çeviri burada belirecek...</span>}
           </div>
-
-          <div className="bg-white dark:bg-slate-800 rounded-xl border border-slate-200 dark:border-slate-700 p-4">
-            <label className="text-xs font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400">
-              {targetLabel}
-            </label>
-            <div className="mt-2 w-full h-40 bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-800 rounded-lg p-3 text-xl font-mono text-emerald-700 dark:text-emerald-300 overflow-auto whitespace-pre-wrap">
-              {output || <span className="text-slate-400 text-base">Çeviri burada belirecek...</span>}
+          <div className="mt-2.5 flex flex-wrap items-center justify-between gap-2">
+            <div className="flex gap-2">
+              <button
+                type="button"
+                onClick={handleCopy}
+                className="px-3 py-1.5 rounded-lg bg-slate-100 dark:bg-slate-800 text-sm hover:bg-slate-200 dark:hover:bg-slate-700"
+              >
+                {copied ? '✓ Kopyalandı' : 'Kopyala'}
+              </button>
+              <button
+                type="button"
+                onClick={() => setInput('')}
+                className="px-3 py-1.5 rounded-lg text-sm text-slate-500 hover:text-slate-700 dark:hover:text-slate-300"
+              >
+                Temizle
+              </button>
             </div>
-            <div className="mt-2 flex flex-wrap items-center justify-between gap-2">
-              <div className="flex gap-2">
-                <button
-                  type="button"
-                  onClick={handleCopy}
-                  className="px-3 py-1.5 rounded-lg bg-slate-100 dark:bg-slate-700 text-sm hover:bg-slate-200 dark:hover:bg-slate-600"
-                >
-                  {copied ? '✓ Kopyalandı' : 'Kopyala'}
-                </button>
-                <button
-                  type="button"
-                  onClick={() => setInput('')}
-                  className="px-3 py-1.5 rounded-lg text-sm text-slate-500 hover:text-slate-700 dark:hover:text-slate-300"
-                >
-                  Temizle
-                </button>
-              </div>
-              {tokenBreakdown.length > 0 && (
-                <div className="flex flex-wrap items-center gap-1.5 text-[11px]">
-                  {(['verified', 'lexicon', 'rule', 'passthrough'] as const)
-                    .filter((key) => reliabilityCounts[key] > 0)
-                    .map((key) => (
-                      <span
-                        key={key}
-                        className={`px-2 py-0.5 rounded-full font-medium ${RELIABILITY_BADGES[key].badgeClass}`}
-                      >
-                        {RELIABILITY_BADGES[key].label}: {reliabilityCounts[key]}
-                      </span>
-                    ))}
-                </div>
-              )}
-            </div>
-          </div>
-        </div>
-
-        {textResult.isSentence && (
-          <div className="rounded-xl border border-amber-200 dark:border-amber-800/70 bg-amber-50/80 dark:bg-amber-950/30 px-4 py-2.5 text-xs text-amber-900 dark:text-amber-200 space-y-1">
-            <div>
-              <span className="font-semibold">Cümle Dönüşüm Notu:</span> Dönüşüm kelime bazlı uygulanır (
-              <code>EXACT → REV → Huvaj → Kural Motoru</code>). Ergatif/fiil uyumunda ve eşsesli sözcüklerde otomatik bağlam çözümü yapılmaz;{' '}
-              <span className="font-semibold">Kural Motoru (Tahmin)</span> etiketli birimler fonetik tahmindir.
-            </div>
-            {textResult.detectedHomonyms.length > 0 && (
-              <div>
-                <span className="font-semibold">Algılanan eşsesli birim:</span>{' '}
-                {textResult.detectedHomonyms.map((h) => `${h.form} (${h.note})`).join(' · ')}
+            {tokenBreakdown.length > 0 && (
+              <div className="flex flex-wrap items-center gap-1.5 text-[11px]">
+                {(['verified', 'lexicon', 'rule', 'passthrough'] as const)
+                  .filter((key) => reliabilityCounts[key] > 0)
+                  .map((key) => (
+                    <span
+                      key={key}
+                      className={`px-2 py-0.5 rounded-full font-medium ${RELIABILITY_BADGES[key].badgeClass}`}
+                    >
+                      {RELIABILITY_BADGES[key].label}: {reliabilityCounts[key]}
+                    </span>
+                  ))}
               </div>
             )}
           </div>
-        )}
+        </div>
+      </div>
 
-        {klavyeAcik && (
-          <div className="bg-white dark:bg-slate-800 rounded-xl border border-slate-200 dark:border-slate-700 p-3">
-            <AkilliKlavye
-              inputRef={textareaRef}
-              sorgu={input}
-              setSorgu={setInput}
-              selectedLang="circassian"
-              onClear={() => setInput('')}
-            />
+      {textResult.isSentence && (
+        <div className="rounded-xl border border-amber-200 dark:border-amber-800/70 bg-amber-50/80 dark:bg-amber-950/30 px-4 py-2.5 text-xs text-amber-900 dark:text-amber-200 space-y-1">
+          <div>
+            <span className="font-semibold">Cümle Dönüşüm Notu:</span> Dönüşüm kelime bazlı uygulanır (
+            <code>EXACT → REV → Huvaj → Kural Motoru</code>). Ergatif/fiil uyumunda ve eşsesli sözcüklerde otomatik bağlam çözümü yapılmaz;{' '}
+            <span className="font-semibold">Kural Motoru (Tahmin)</span> etiketli birimler fonetik tahmindir.
           </div>
-        )}
+          {textResult.detectedHomonyms.length > 0 && (
+            <div>
+              <span className="font-semibold">Algılanan eşsesli birim:</span>{' '}
+              {textResult.detectedHomonyms.map((h) => `${h.form} (${h.note})`).join(' · ')}
+            </div>
+          )}
+        </div>
+      )}
 
         {tokenBreakdown.length > 0 && (
           <div className="bg-white dark:bg-slate-800 rounded-xl border border-slate-200 dark:border-slate-700 p-4 space-y-3">
@@ -547,8 +563,7 @@ export function DialectConverterComponent() {
             </table>
           </div>
         </div>
-      </main>
-    </div>
+    </SozlukWorkspaceShell>
   );
 }
 

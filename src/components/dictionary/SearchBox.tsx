@@ -12,7 +12,9 @@ import {
   Select,
   Callout,
 } from '@radix-ui/themes';
-import { AkilliKlavye } from '@/components/features/AkilliKlavye';
+import { SmartKeyboard } from '@/components/dictionary/SmartKeyboard';
+import { ScriptConverterBar } from '@/components/dictionary/ScriptConverterBar';
+import type { OrthographyDialect } from '@/lib/scriptConverter';
 import type { SearchSuggestionItem } from '@/types/dictionary';
 
 const SUGGESTION_DEBOUNCE_MS = 200;
@@ -46,6 +48,7 @@ export function SearchBox({
 }: SearchBoxProps) {
   const [query, setQuery] = useState('');
   const [mode, setMode] = useState('baslayan');
+  const [scriptDialect, setScriptDialect] = useState<OrthographyDialect>('KBD');
   const [internalKlavyeAcik, setInternalKlavyeAcik] = useState(false);
   const [suggestions, setSuggestions] = useState<SearchSuggestionItem[]>([]);
   const [suggestionError, setSuggestionError] = useState<string | null>(null);
@@ -174,13 +177,36 @@ export function SearchBox({
                 </IconButton>
               </TextField.Slot>
             )}
+            <TextField.Slot side="right">
+              <IconButton
+                type="button"
+                size="1"
+                variant={klavyeAcik ? 'solid' : 'soft'}
+                color={klavyeAcik ? 'jade' : 'gray'}
+                onClick={() => setKlavyeAcik(!klavyeAcik)}
+                aria-expanded={klavyeAcik}
+                aria-controls="sozluk-smart-keyboard"
+                aria-label={klavyeAcik ? 'Klavyeyi kapat' : 'Akıllı klavyeyi aç'}
+                title={klavyeAcik ? 'Klavyeyi kapat' : 'Akıllı klavye'}
+              >
+                <Keyboard className="w-4 h-4" aria-hidden="true" />
+              </IconButton>
+            </TextField.Slot>
           </TextField.Root>
         </Box>
 
-        <Button type="button" size="3" color="indigo" highContrast onClick={handleSearch}>
+        <Button type="button" size="3" color="jade" highContrast onClick={handleSearch}>
           Ara
         </Button>
       </Flex>
+
+      <ScriptConverterBar
+        value={query}
+        onConvert={setQuery}
+        dialect={scriptDialect}
+        onDialectChange={setScriptDialect}
+        compact
+      />
 
       {suggestions.length > 0 && (
         <Callout.Root size="1" color="amber" variant="surface" role="region" aria-label="Arama önerileri">
@@ -233,9 +259,11 @@ export function SearchBox({
             type="button"
             size="2"
             variant={klavyeAcik ? 'solid' : 'soft'}
-            color={klavyeAcik ? 'indigo' : 'gray'}
+            color={klavyeAcik ? 'jade' : 'gray'}
             highContrast
             aria-pressed={klavyeAcik}
+            aria-expanded={klavyeAcik}
+            aria-controls="sozluk-smart-keyboard"
             onClick={() => setKlavyeAcik(!klavyeAcik)}
           >
             <Keyboard className="w-4 h-4" aria-hidden="true" />
@@ -244,13 +272,17 @@ export function SearchBox({
         </Flex>
       </Flex>
 
-      {klavyeAcik && (
-        <AkilliKlavye
-          onKeyPress={(char) => setQuery((q) => q + char)}
-          onBackspace={() => setQuery((q) => q.slice(0, -1))}
-          onClear={() => setQuery('')}
-        />
-      )}
+      <SmartKeyboard
+        open={klavyeAcik}
+        panelId="sozluk-smart-keyboard"
+        inputRef={inputRef}
+        sorgu={query}
+        setSorgu={setQuery}
+        onClear={handleClear}
+        onSubmit={handleSearch}
+        submitLabel="Ara"
+        showSubmit
+      />
     </Flex>
   );
 }

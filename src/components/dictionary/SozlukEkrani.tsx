@@ -14,6 +14,7 @@ import {
 } from '@radix-ui/themes';
 import { MagnifyingGlassIcon, InfoCircledIcon } from '@radix-ui/react-icons';
 import SearchBox from '@/components/dictionary/SearchBox';
+import SozlukWorkspaceShell from '@/components/dictionary/SozlukWorkspaceShell';
 import KelimeKarti from '@/components/dictionary/KelimeKarti';
 import KelimeDetayDrawer from '@/components/dictionary/KelimeDetayDrawer';
 import GununKelimesiKart from '@/components/dictionary/GununKelimesiKart';
@@ -331,7 +332,12 @@ export default function SozlukEkrani() {
     filtrelenmisSonuclar.length > 3 && !tumunuGoster;
 
   return (
-    <Container size="3" px={{ initial: '3', sm: '4' }} py="4">
+    <SozlukWorkspaceShell
+      activeTab="sozluk"
+      eyebrow="ÇERKESÇE SÖZLÜK EKOSİSTEMİ"
+      title="Çok Dilli Çerkesce Sözlük"
+      description="Adıgece, Kabardeyce, Türkçe, İngilizce, Rusça ve Arapça arama; ortak akıllı klavye ve Latin–Kiril dönüştürme araçları."
+    >
       <Flex direction="column" gap="3">
         <Card size="3" variant="surface" asChild>
           <section aria-label="Sözlük arama alanı">
@@ -475,7 +481,7 @@ export default function SozlukEkrani() {
           }}
         />
       </Flex>
-    </Container>
+    </SozlukWorkspaceShell>
   );
 }
 
