@@ -160,6 +160,7 @@ function formatDialectLabel(dialect?: string): string | undefined {
   if (!d) return undefined;
   if (d === 'western' || d === 'ady' || d === 'bati' || d === 'batı') return 'Batı (ADY)';
   if (d === 'dogu' || d === 'doğu' || d === 'kbd' || d === 'eastern') return 'Doğu (KBD)';
+  if (d === 'common' || d === 'ortak' || d === 'both') return 'Ortak (COMMON)';
   return undefined;
 }
 

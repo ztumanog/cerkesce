@@ -200,7 +200,13 @@ def classify_pure_ady_dicts(data_dir: Path, dictionaries_json: Path) -> tuple[li
         if fn.lower() in EXCLUDED_KBD_FILES or src_lang == "kbd" or dialect in ("dogu", "kbd", "eastern"):
             excluded.append({"file": fn, "reason": f"KBD/Eastern source (src={src_lang}, dialect={dialect})"})
             continue
-        if src_lang == "ady" and dialect == "western":
+        is_huvaj_ady_tr = (
+            src_lang in ("ady", "ady/kbd")
+            and trg_lang == "tr"
+            and dialect in ("western", "common")
+            and _is_huvaj_bilingual_dict({"file": fn, "label": label})
+        )
+        if (src_lang == "ady" and dialect == "western") or is_huvaj_ady_tr:
             work_key = _canonical_work_key(fn, label)
             if work_key in seen_work_keys:
                 excluded.append({"file": fn, "reason": f"Duplicate work direction already indexed ({work_key})"})

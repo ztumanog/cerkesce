@@ -56,7 +56,7 @@ describe('AG-DICT-SOURCE-STORAGE-HYGIENE-085 — WP A kaynak erişimi ve katalog
       ['5.Ady-Rus_Qarden.json', 'Doğu (KBD)', 'kbd', 'ru'],
       ['6.Ady-Rus_Sherdjes.json', 'Doğu (KBD)', 'kbd', 'ru'],
       ['36.Kbd-Rus-Aciklamali-LSD.json', 'Doğu (KBD)', 'kbd', 'ru'],
-      ['8.Ady-Tur_Huvaj.json', 'Batı (ADY)', 'ady', 'tr'],
+      ['8.Ady-Tur_Huvaj.json', 'Ortak (COMMON)', 'ady/kbd', 'tr'],
     ];
     for (const [file, dialectLabel, srcLang, trgLang] of expected) {
       const res = lookupSourceEntry({ file, word: 'псынэ' });

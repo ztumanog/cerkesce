@@ -32,10 +32,10 @@ export const DICTIONARY_SOURCES: DictionarySource[] = [
   { file: "22.Ru-Kbd-Jonty.json", title: "Rusça-Kabardeyce Sözlük", dialect: "KBD", sourceLanguage: "ru", targetLanguage: "kbd" },
   { file: "23.Rus-Ady_Blaghoj.json", title: "Rusça-Adıgece Sözlük", dialect: "western", sourceLanguage: "ru", targetLanguage: "ady" },
   { file: "24.Rus-Ady_UAG.json", title: "Rusça-Adıgece Sözlük (Vodozhdokova)", dialect: "western", sourceLanguage: "ru", targetLanguage: "ady" },
-  { file: "25.Rus-Ady_UASP.json", title: "Rusça-Adıgece Okul Sözlüğü", dialect: "western", sourceLanguage: "ru", targetLanguage: "ady" },
+  { file: "25.Rus-Ady_UASP.json", title: "Rusça-Kabardeyce Okul Sözlüğü", dialect: "KBD", sourceLanguage: "ru", targetLanguage: "kbd" },
   { file: "26.Tu-Kbd-Jonty.json", title: "Türkçe-Kabardeyce Sözlük", dialect: "KBD", sourceLanguage: "tr", targetLanguage: "kbd" },
-  { file: "27.Tur-Ady_Abaze.json", title: "Türkçe-Adıgece (Kabardeyce) Sözlük", dialect: "KBD", sourceLanguage: "tr", targetLanguage: "ady" },
-  { file: "28.Tur-Ady_Huvaj.json", title: "Türkçe-Çerkesce Sözlük", dialect: "KBD", sourceLanguage: "tr", targetLanguage: "ady" },
+  { file: "27.Tur-Ady_Abaze.json", title: "Türkçe-Adıgece (Kabardeyce) Sözlük", dialect: "KBD", sourceLanguage: "tr", targetLanguage: "kbd" },
+  { file: "28.Tur-Ady_Huvaj.json", title: "Türkçe-Çerkesce Sözlük", dialect: "COMMON", sourceLanguage: "tr", targetLanguage: "ady/kbd" },
   { file: "29.Tur-Ady_Teshu.json", title: "Türkçe-Adıgece Sözlük", dialect: "western", sourceLanguage: "tr", targetLanguage: "ady" },
   { file: "3.Ady-En.json", title: "Adıgece-İngilizce Sözlük", dialect: "western", sourceLanguage: "ady", targetLanguage: "en" },
   { file: "30.Ady-Rus_ThreeVolumes.json", title: "3 Ciltlik Adıgece Açıklamalı Sözlük", dialect: "western", sourceLanguage: "ady", targetLanguage: "ru" },
@@ -46,7 +46,7 @@ export const DICTIONARY_SOURCES: DictionarySource[] = [
   { file: "5.Ady-Rus_Qarden.json", title: "Kabardeyce-Rusça Sözlük (Kardanov)", dialect: "KBD", sourceLanguage: "kbd", targetLanguage: "ru" },
   { file: "6.Ady-Rus_Sherdjes.json", title: "Kabardeyce/Adıgece-Rusça Sözlük", dialect: "KBD", sourceLanguage: "kbd", targetLanguage: "ru" },
   { file: "7.Ady-Rus_Tharkaho.json", title: "Adıgece-Rusça Sözlük (Tharkaho)", dialect: "western", sourceLanguage: "ady", targetLanguage: "ru" },
-  { file: "8.Ady-Tur_Huvaj.json", title: "Adıgece-Türkçe Sözlük", dialect: "western", sourceLanguage: "ady", targetLanguage: "tr" },
+  { file: "8.Ady-Tur_Huvaj.json", title: "Adıgece-Türkçe Sözlük", dialect: "COMMON", sourceLanguage: "ady/kbd", targetLanguage: "tr" },
   { file: "9.En-Ady.json", title: "English-Adyghe Dictionary", dialect: "western", sourceLanguage: "en", targetLanguage: "ady" }
 ];
 
