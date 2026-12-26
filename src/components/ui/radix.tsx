@@ -16,7 +16,11 @@ import { ChevronDown, Menu, X } from 'lucide-react';
  * Açık tema + koyu footer tasarım değişkenleri (`--ds-*`) ile uyumludur.
  */
 
-export { AccordionPrimitive as RadixAccordion, Tabs as RadixTabs };
+export {
+  AccordionPrimitive as RadixAccordion,
+  DialogPrimitive as RadixDialog,
+  Tabs as RadixTabs,
+};
 
 export interface RadixAccordionSectionProps {
   value?: string;
