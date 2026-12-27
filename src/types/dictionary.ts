@@ -366,3 +366,20 @@ export interface HomepageInitialData {
   stats: HomepageCorpusStats;
   featured: HomepageFeaturedLexeme[];
 }
+
+// ============================================================
+// ÇEVİRİ ALANI SÖZLEŞMESİ (AG-DICT-TRANSLATION-CONTRACT-108A)
+// ============================================================
+
+export type TranslationLangCode = 'tr' | 'en' | 'ru' | 'ar';
+
+export interface TranslationFieldCarrier {
+  translations?: unknown;
+  tr?: unknown;
+  en?: unknown;
+  ru?: unknown;
+  ar?: unknown;
+  meaning?: unknown;
+  gloss?: unknown;
+  lang?: unknown;
+}
