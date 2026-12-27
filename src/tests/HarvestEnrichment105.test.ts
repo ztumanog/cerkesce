@@ -83,8 +83,8 @@ describe('AG-DICT-HARVEST-ENRICHMENT-105 regression checks', () => {
   const byId = new Map(lexemes.map((l) => [l.id, l]));
   const decisions = parseDecisionsCsv();
 
-  it('preserves exact canonical lexeme count (48,729) and 388 decision rows across 384 unique IDs', () => {
-    expect(lexemes).toHaveLength(48729);
+  it('preserves exact canonical lexeme count (48,856) and 388 decision rows across 384 unique IDs', () => {
+    expect(lexemes).toHaveLength(48856);
     expect(decisions).toHaveLength(388);
     expect(new Set(decisions.map((d) => d.lexeme_id)).size).toBe(384);
   });

@@ -34,10 +34,10 @@ describe('AG-DICT-DATA-INTEGRITY-111 — targeted POS, Concept-translation and o
   );
 
   it('1) preserves lexeme count, dialect distribution, and all target IDs', () => {
-    expect(lexemes).toHaveLength(48729);
+    expect(lexemes).toHaveLength(48856);
     const dist = { ADY: 0, KBD: 0, COMMON: 0 } as Record<string, number>;
     for (const l of lexemes) dist[l.dialect] = (dist[l.dialect] ?? 0) + 1;
-    expect(dist).toEqual({ ADY: 9292, KBD: 33242, COMMON: 6195 });
+    expect(dist).toEqual({ ADY: 9419, KBD: 33242, COMMON: 6195 });
     for (const id of [
       'L-KHY',
       'L-NUM-6',
