@@ -1,0 +1,165 @@
+section,metric_key,dialect_scope,top_n,numerator,denominator,pct,notes
+INVENTORY,rooted_lexemes,ALL,,41899,48729,85.98,rootIds non-empty
+INVENTORY,unrooted_lexemes,ALL,,6830,48729,14.02,rootIds empty
+INVENTORY,single_root_lexemes,ALL,,28880,48729,59.27,len(rootIds)==1
+INVENTORY,multi_root_lexemes,ALL,,13019,48729,26.72,len(rootIds)>=2
+INVENTORY,multi_root_2,ALL,,8900,13019,68.36,len(rootIds)==2
+INVENTORY,multi_root_3,ALL,,3301,13019,25.36,len(rootIds)==3
+INVENTORY,multi_root_4plus,ALL,,818,13019,6.28,len(rootIds)>=4
+INVENTORY,wf_linked_lexemes,ALL,,41897,48729,85.98,wordFamilyId non-empty
+VERIFIED_DERIVATION,derivation_field_nonempty,ALL,,10234,48729,21.0,any non-empty derivation field
+VERIFIED_DERIVATION,derivation_components_present,ALL,,2633,48729,5.4,derivation.components non-empty
+VERIFIED_DERIVATION,derivation_morphemeIds_present,ALL,,16,48729,0.03,derivation.morphemeIds non-empty
+INVENTORY,rooted_lexemes,KBD,,33200,33242,99.87,rootIds non-empty
+INVENTORY,unrooted_lexemes,KBD,,42,33242,0.13,rootIds empty
+INVENTORY,single_root_lexemes,KBD,,22864,33242,68.78,len(rootIds)==1
+INVENTORY,multi_root_lexemes,KBD,,10336,33242,31.09,len(rootIds)>=2
+INVENTORY,multi_root_2,KBD,,6944,10336,67.18,len(rootIds)==2
+INVENTORY,multi_root_3,KBD,,2715,10336,26.27,len(rootIds)==3
+INVENTORY,multi_root_4plus,KBD,,677,10336,6.55,len(rootIds)>=4
+INVENTORY,wf_linked_lexemes,KBD,,33200,33242,99.87,wordFamilyId non-empty
+VERIFIED_DERIVATION,derivation_field_nonempty,KBD,,5071,33242,15.25,any non-empty derivation field
+VERIFIED_DERIVATION,derivation_components_present,KBD,,785,33242,2.36,derivation.components non-empty
+VERIFIED_DERIVATION,derivation_morphemeIds_present,KBD,,1,33242,0.0,derivation.morphemeIds non-empty
+INVENTORY,rooted_lexemes,ADY,,2514,9292,27.06,rootIds non-empty
+INVENTORY,unrooted_lexemes,ADY,,6778,9292,72.94,rootIds empty
+INVENTORY,single_root_lexemes,ADY,,2388,9292,25.7,len(rootIds)==1
+INVENTORY,multi_root_lexemes,ADY,,126,9292,1.36,len(rootIds)>=2
+INVENTORY,multi_root_2,ADY,,98,126,77.78,len(rootIds)==2
+INVENTORY,multi_root_3,ADY,,8,126,6.35,len(rootIds)==3
+INVENTORY,multi_root_4plus,ADY,,20,126,15.87,len(rootIds)>=4
+INVENTORY,wf_linked_lexemes,ADY,,2513,9292,27.04,wordFamilyId non-empty
+VERIFIED_DERIVATION,derivation_field_nonempty,ADY,,1380,9292,14.85,any non-empty derivation field
+VERIFIED_DERIVATION,derivation_components_present,ADY,,422,9292,4.54,derivation.components non-empty
+VERIFIED_DERIVATION,derivation_morphemeIds_present,ADY,,15,9292,0.16,derivation.morphemeIds non-empty
+INVENTORY,rooted_lexemes,COMMON,,6185,6195,99.84,rootIds non-empty
+INVENTORY,unrooted_lexemes,COMMON,,10,6195,0.16,rootIds empty
+INVENTORY,single_root_lexemes,COMMON,,3628,6195,58.56,len(rootIds)==1
+INVENTORY,multi_root_lexemes,COMMON,,2557,6195,41.28,len(rootIds)>=2
+INVENTORY,multi_root_2,COMMON,,1858,2557,72.66,len(rootIds)==2
+INVENTORY,multi_root_3,COMMON,,578,2557,22.6,len(rootIds)==3
+INVENTORY,multi_root_4plus,COMMON,,121,2557,4.73,len(rootIds)>=4
+INVENTORY,wf_linked_lexemes,COMMON,,6184,6195,99.82,wordFamilyId non-empty
+VERIFIED_DERIVATION,derivation_field_nonempty,COMMON,,3783,6195,61.07,any non-empty derivation field
+VERIFIED_DERIVATION,derivation_components_present,COMMON,,1426,6195,23.02,derivation.components non-empty
+VERIFIED_DERIVATION,derivation_morphemeIds_present,COMMON,,0,6195,0.0,derivation.morphemeIds non-empty
+INVENTORY,unrooted_ady_total_vs_adr007_ref,ADY,,6778,9292,72.94,"ADR-ROOTS-007 ref=6257; breakdown={'native': 6335, 'inherited': 142, 'explicit_adr_note': 258, 'borrowed': 20, 'loanword': 23}"
+TOP_N_ANY_ROOT_TOTAL,top_100_vs_all_lexemes,ALL,100,25041,48729,51.39,unique lexeme union via rootIds
+TOP_N_ANY_ROOT_ROOTED,top_100_vs_rooted_lexemes,ALL,100,25041,41899,59.77,unique lexeme union vs rooted
+TOP_N_PRIMARY_ROOT_TOTAL,top_100_primary_vs_all,ALL,100,22527,48729,46.23,unique lexeme union via rootId
+TOP_N_PRIMARY_ROOT_ROOTED,top_100_primary_vs_rooted,ALL,100,22527,41899,53.77,unique lexeme union via rootId vs rooted
+TOP_N_ANY_ROOT_TOTAL,top_250_vs_all_lexemes,ALL,250,29859,48729,61.28,unique lexeme union via rootIds
+TOP_N_ANY_ROOT_ROOTED,top_250_vs_rooted_lexemes,ALL,250,29859,41899,71.26,unique lexeme union vs rooted
+TOP_N_PRIMARY_ROOT_TOTAL,top_250_primary_vs_all,ALL,250,28579,48729,58.65,unique lexeme union via rootId
+TOP_N_PRIMARY_ROOT_ROOTED,top_250_primary_vs_rooted,ALL,250,28579,41899,68.21,unique lexeme union via rootId vs rooted
+TOP_N_ANY_ROOT_TOTAL,top_500_vs_all_lexemes,ALL,500,33432,48729,68.61,unique lexeme union via rootIds
+TOP_N_ANY_ROOT_ROOTED,top_500_vs_rooted_lexemes,ALL,500,33432,41899,79.79,unique lexeme union vs rooted
+TOP_N_PRIMARY_ROOT_TOTAL,top_500_primary_vs_all,ALL,500,32800,48729,67.31,unique lexeme union via rootId
+TOP_N_PRIMARY_ROOT_ROOTED,top_500_primary_vs_rooted,ALL,500,32800,41899,78.28,unique lexeme union via rootId vs rooted
+VERIFIED_DERIVATION_IN_TOP_N,top_500_with_deriv_components,ALL,500,2470,33432,7.39,share of top-N covered with derivation.components
+VERIFIED_DERIVATION_IN_TOP_N,top_500_with_deriv_morphemeIds,ALL,500,10,33432,0.03,share of top-N covered with derivation.morphemeIds
+TOP_N_ANY_ROOT_TOTAL,top_1000_vs_all_lexemes,ALL,1000,36763,48729,75.44,unique lexeme union via rootIds
+TOP_N_ANY_ROOT_ROOTED,top_1000_vs_rooted_lexemes,ALL,1000,36763,41899,87.74,unique lexeme union vs rooted
+TOP_N_PRIMARY_ROOT_TOTAL,top_1000_primary_vs_all,ALL,1000,36591,48729,75.09,unique lexeme union via rootId
+TOP_N_PRIMARY_ROOT_ROOTED,top_1000_primary_vs_rooted,ALL,1000,36591,41899,87.33,unique lexeme union via rootId vs rooted
+VERIFIED_DERIVATION_IN_TOP_N,top_1000_with_deriv_components,ALL,1000,2566,36763,6.98,share of top-N covered with derivation.components
+VERIFIED_DERIVATION_IN_TOP_N,top_1000_with_deriv_morphemeIds,ALL,1000,12,36763,0.03,share of top-N covered with derivation.morphemeIds
+TOP_N_ANY_ROOT_TOTAL,top_1500_vs_all_lexemes,ALL,1500,38274,48729,78.54,unique lexeme union via rootIds
+TOP_N_ANY_ROOT_ROOTED,top_1500_vs_rooted_lexemes,ALL,1500,38274,41899,91.35,unique lexeme union vs rooted
+TOP_N_PRIMARY_ROOT_TOTAL,top_1500_primary_vs_all,ALL,1500,38335,48729,78.67,unique lexeme union via rootId
+TOP_N_PRIMARY_ROOT_ROOTED,top_1500_primary_vs_rooted,ALL,1500,38335,41899,91.49,unique lexeme union via rootId vs rooted
+VERIFIED_DERIVATION_IN_TOP_N,top_1500_with_deriv_components,ALL,1500,2593,38274,6.77,share of top-N covered with derivation.components
+VERIFIED_DERIVATION_IN_TOP_N,top_1500_with_deriv_morphemeIds,ALL,1500,13,38274,0.03,share of top-N covered with derivation.morphemeIds
+TOP_N_ANY_ROOT_TOTAL,top_2000_vs_all_lexemes,ALL,2000,39193,48729,80.43,unique lexeme union via rootIds
+TOP_N_ANY_ROOT_ROOTED,top_2000_vs_rooted_lexemes,ALL,2000,39193,41899,93.54,unique lexeme union vs rooted
+TOP_N_PRIMARY_ROOT_TOTAL,top_2000_primary_vs_all,ALL,2000,39336,48729,80.72,unique lexeme union via rootId
+TOP_N_PRIMARY_ROOT_ROOTED,top_2000_primary_vs_rooted,ALL,2000,39336,41899,93.88,unique lexeme union via rootId vs rooted
+TOP_N_ANY_ROOT_TOTAL,top_3000_vs_all_lexemes,ALL,3000,40330,48729,82.76,unique lexeme union via rootIds
+TOP_N_ANY_ROOT_ROOTED,top_3000_vs_rooted_lexemes,ALL,3000,40330,41899,96.26,unique lexeme union vs rooted
+TOP_N_PRIMARY_ROOT_TOTAL,top_3000_primary_vs_all,ALL,3000,40404,48729,82.92,unique lexeme union via rootId
+TOP_N_PRIMARY_ROOT_ROOTED,top_3000_primary_vs_rooted,ALL,3000,40404,41899,96.43,unique lexeme union via rootId vs rooted
+TOP_N_ANY_ROOT_TOTAL,top_4671_vs_all_lexemes,ALL,4671,41899,48729,85.98,unique lexeme union via rootIds
+TOP_N_ANY_ROOT_ROOTED,top_4671_vs_rooted_lexemes,ALL,4671,41899,41899,100.0,unique lexeme union vs rooted
+TOP_N_PRIMARY_ROOT_TOTAL,top_4671_primary_vs_all,ALL,4671,41899,48729,85.98,unique lexeme union via rootId
+TOP_N_PRIMARY_ROOT_ROOTED,top_4671_primary_vs_rooted,ALL,4671,41899,41899,100.0,unique lexeme union via rootId vs rooted
+GREEDY_SET_COVER,greedy_top_500_vs_all,ALL,500,34165,48729,70.11,greedy upper bound vs all lexemes
+GREEDY_SET_COVER,greedy_top_500_vs_rooted,ALL,500,34165,41899,81.54,greedy upper bound vs rooted
+GREEDY_SET_COVER,greedy_top_1000_vs_all,ALL,1000,37263,48729,76.47,greedy upper bound vs all lexemes
+GREEDY_SET_COVER,greedy_top_1000_vs_rooted,ALL,1000,37263,41899,88.94,greedy upper bound vs rooted
+GREEDY_SET_COVER,greedy_top_1500_vs_all,ALL,1500,38660,48729,79.34,greedy upper bound vs all lexemes
+GREEDY_SET_COVER,greedy_top_1500_vs_rooted,ALL,1500,38660,41899,92.27,greedy upper bound vs rooted
+DIALECT_ROOT_COUNT,active_roots_in_dialect,KBD,,4012,4671,85.89,distinct roots linked to >=1 lexeme in dialect
+DIALECT_GLOBAL_TOP_N,global_top_500_vs_kbd_total,KBD,500,26529,33242,79.81,using global top-N roots
+DIALECT_GLOBAL_TOP_N,global_top_500_vs_kbd_rooted,KBD,500,26529,33200,79.91,using global top-N roots vs rooted
+DIALECT_LOCAL_TOP_N,local_top_500_vs_kbd_total,KBD,500,26625,33242,80.09,using dialect-local top-500 roots
+DIALECT_LOCAL_TOP_N,local_top_500_vs_kbd_rooted,KBD,500,26625,33200,80.2,using dialect-local top-500 roots vs rooted
+DIALECT_GLOBAL_TOP_N,global_top_1000_vs_kbd_total,KBD,1000,29231,33242,87.93,using global top-N roots
+DIALECT_GLOBAL_TOP_N,global_top_1000_vs_kbd_rooted,KBD,1000,29231,33200,88.05,using global top-N roots vs rooted
+DIALECT_LOCAL_TOP_N,local_top_1000_vs_kbd_total,KBD,1000,29379,33242,88.38,using dialect-local top-1000 roots
+DIALECT_LOCAL_TOP_N,local_top_1000_vs_kbd_rooted,KBD,1000,29379,33200,88.49,using dialect-local top-1000 roots vs rooted
+DIALECT_GLOBAL_TOP_N,global_top_1500_vs_kbd_total,KBD,1500,30444,33242,91.58,using global top-N roots
+DIALECT_GLOBAL_TOP_N,global_top_1500_vs_kbd_rooted,KBD,1500,30444,33200,91.7,using global top-N roots vs rooted
+DIALECT_LOCAL_TOP_N,local_top_1500_vs_kbd_total,KBD,1500,30591,33242,92.03,using dialect-local top-1500 roots
+DIALECT_LOCAL_TOP_N,local_top_1500_vs_kbd_rooted,KBD,1500,30591,33200,92.14,using dialect-local top-1500 roots vs rooted
+DIALECT_ROOT_COUNT,active_roots_in_dialect,ADY,,818,4671,17.51,distinct roots linked to >=1 lexeme in dialect
+DIALECT_GLOBAL_TOP_N,global_top_500_vs_ady_total,ADY,500,1924,9292,20.71,using global top-N roots
+DIALECT_GLOBAL_TOP_N,global_top_500_vs_ady_rooted,ADY,500,1924,2514,76.53,using global top-N roots vs rooted
+DIALECT_LOCAL_TOP_N,local_top_500_vs_ady_total,ADY,500,2234,9292,24.04,using dialect-local top-500 roots
+DIALECT_LOCAL_TOP_N,local_top_500_vs_ady_rooted,ADY,500,2234,2514,88.86,using dialect-local top-500 roots vs rooted
+DIALECT_GLOBAL_TOP_N,global_top_1000_vs_ady_total,ADY,1000,2111,9292,22.72,using global top-N roots
+DIALECT_GLOBAL_TOP_N,global_top_1000_vs_ady_rooted,ADY,1000,2111,2514,83.97,using global top-N roots vs rooted
+DIALECT_LOCAL_TOP_N,local_top_1000_vs_ady_total,ADY,1000,2514,9292,27.06,using dialect-local top-818 roots
+DIALECT_LOCAL_TOP_N,local_top_1000_vs_ady_rooted,ADY,1000,2514,2514,100.0,using dialect-local top-818 roots vs rooted
+DIALECT_GLOBAL_TOP_N,global_top_1500_vs_ady_total,ADY,1500,2207,9292,23.75,using global top-N roots
+DIALECT_GLOBAL_TOP_N,global_top_1500_vs_ady_rooted,ADY,1500,2207,2514,87.79,using global top-N roots vs rooted
+DIALECT_LOCAL_TOP_N,local_top_1500_vs_ady_total,ADY,1500,2514,9292,27.06,using dialect-local top-818 roots
+DIALECT_LOCAL_TOP_N,local_top_1500_vs_ady_rooted,ADY,1500,2514,2514,100.0,using dialect-local top-818 roots vs rooted
+DIALECT_ROOT_COUNT,active_roots_in_dialect,COMMON,,1787,4671,38.26,distinct roots linked to >=1 lexeme in dialect
+DIALECT_GLOBAL_TOP_N,global_top_500_vs_common_total,COMMON,500,4979,6195,80.37,using global top-N roots
+DIALECT_GLOBAL_TOP_N,global_top_500_vs_common_rooted,COMMON,500,4979,6185,80.5,using global top-N roots vs rooted
+DIALECT_LOCAL_TOP_N,local_top_500_vs_common_total,COMMON,500,5209,6195,84.08,using dialect-local top-500 roots
+DIALECT_LOCAL_TOP_N,local_top_500_vs_common_rooted,COMMON,500,5209,6185,84.22,using dialect-local top-500 roots vs rooted
+DIALECT_GLOBAL_TOP_N,global_top_1000_vs_common_total,COMMON,1000,5421,6195,87.51,using global top-N roots
+DIALECT_GLOBAL_TOP_N,global_top_1000_vs_common_rooted,COMMON,1000,5421,6185,87.65,using global top-N roots vs rooted
+DIALECT_LOCAL_TOP_N,local_top_1000_vs_common_total,COMMON,1000,5641,6195,91.06,using dialect-local top-1000 roots
+DIALECT_LOCAL_TOP_N,local_top_1000_vs_common_rooted,COMMON,1000,5641,6185,91.2,using dialect-local top-1000 roots vs rooted
+DIALECT_GLOBAL_TOP_N,global_top_1500_vs_common_total,COMMON,1500,5623,6195,90.77,using global top-N roots
+DIALECT_GLOBAL_TOP_N,global_top_1500_vs_common_rooted,COMMON,1500,5623,6185,90.91,using global top-N roots vs rooted
+DIALECT_LOCAL_TOP_N,local_top_1500_vs_common_total,COMMON,1500,5978,6195,96.5,using dialect-local top-1500 roots
+DIALECT_LOCAL_TOP_N,local_top_1500_vs_common_rooted,COMMON,1500,5978,6185,96.65,using dialect-local top-1500 roots vs rooted
+MULTI_ROOT_COMPOUNDS,multi_root_at_least_1_in_top1500,ALL,1500,13000,13019,99.85,"at least one constituent root in top 1,500"
+MULTI_ROOT_COMPOUNDS,multi_root_ALL_in_top1500,ALL,1500,12406,13019,95.29,"all constituent roots in top 1,500"
+MULTI_ROOT_COMPOUNDS,multi_root_NONE_in_top1500,ALL,1500,19,13019,0.15,"zero constituent roots in top 1,500"
+ROOT_CLUSTERS,unique_normalized_root_forms,ALL,,4530,4671,96.98,distinct canonical normalized Cyrillic forms
+ROOT_CLUSTERS,multi_id_norm_form_clusters,ALL,,37,4530,0.82,normalized forms with >=2 Root IDs
+ROOT_CLUSTERS,roots_in_multi_id_clusters,ALL,,86,4671,1.84,extra IDs beyond 1 per form = 49
+ROOT_CLUSTERS,clusters_with_meaning_overlap_hint,ALL,,4,37,10.81,candidate split/duplicate root review
+ROOT_CLUSTERS,clusters_with_distinct_meaning_hint,ALL,,33,37,89.19,candidate true homonym roots
+PRODUCTIVITY_BUCKETS,roots_lexeme_count_0,ALL,,0,4671,0.0,
+PRODUCTIVITY_BUCKETS,roots_lexeme_count_1_singleton,ALL,,2358,4671,50.48,
+PRODUCTIVITY_BUCKETS,roots_lexeme_count_2_to_5,ALL,,1146,4671,24.53,
+PRODUCTIVITY_BUCKETS,roots_lexeme_count_6_to_20,ALL,,709,4671,15.18,
+PRODUCTIVITY_BUCKETS,roots_lexeme_count_21_to_100,ALL,,349,4671,7.47,
+PRODUCTIVITY_BUCKETS,roots_lexeme_count_101_plus,ALL,,109,4671,2.33,
+WF_BUCKETS,roots_wf_count_0_wf,ALL,,343,4671,7.34,
+WF_BUCKETS,roots_wf_count_1_wf,ALL,,3854,4671,82.51,
+WF_BUCKETS,roots_wf_count_2plus_wf,ALL,,474,4671,10.15,
+ETYMOLOGY_TYPE,etym_native_total,ALL,,43389,48729,89.04,"rooted=36773, unrooted=6616"
+ETYMOLOGY_TYPE,etym_loanword_total,ALL,,3582,48729,7.35,"rooted=3543, unrooted=39"
+ETYMOLOGY_TYPE,etym_borrowed_total,ALL,,783,48729,1.61,"rooted=753, unrooted=30"
+ETYMOLOGY_TYPE,etym_loan_compound_total,ALL,,469,48729,0.96,"rooted=468, unrooted=1"
+ETYMOLOGY_TYPE,etym_compound_total,ALL,,260,48729,0.53,"rooted=258, unrooted=2"
+ETYMOLOGY_TYPE,etym_inherited_total,ALL,,142,48729,0.29,"rooted=0, unrooted=142"
+ETYMOLOGY_TYPE,etym_derived_total,ALL,,97,48729,0.2,"rooted=97, unrooted=0"
+ETYMOLOGY_TYPE,etym_affix_total,ALL,,7,48729,0.01,"rooted=7, unrooted=0"
+PROPN_IMPACT,propn_total,ALL,,194,48729,0.4,"rooted=193, unrooted=1"
+ETYMOLOGY_TYPE,roots_exclusively_loan_borrowed,ALL,,1137,4671,24.34,"all linked lexemes in {loanword,borrowed,loan_compound}"
+PROPN_IMPACT,roots_exclusively_propn,ALL,,24,4671,0.51,all linked lexemes have pos==propn
+NATIVE_ONLY_FILTERED,native_non_propn_lexemes,ALL,,43733,48729,89.75,rooted=36973
+NATIVE_ONLY_FILTERED,active_roots_on_native_non_propn,ALL,,3513,4671,75.21,
+NATIVE_ONLY_FILTERED,native_top_500_vs_native_total,ALL,500,30452,43733,69.63,excluding loanword/borrowed/loan_compound/propn
+NATIVE_ONLY_FILTERED,native_top_500_vs_native_rooted,ALL,500,30452,36973,82.36,excluding loanword/borrowed/loan_compound/propn (rooted only)
+NATIVE_ONLY_FILTERED,native_top_1000_vs_native_total,ALL,1000,33499,43733,76.6,excluding loanword/borrowed/loan_compound/propn
+NATIVE_ONLY_FILTERED,native_top_1000_vs_native_rooted,ALL,1000,33499,36973,90.6,excluding loanword/borrowed/loan_compound/propn (rooted only)
+NATIVE_ONLY_FILTERED,native_top_1500_vs_native_total,ALL,1500,34797,43733,79.57,excluding loanword/borrowed/loan_compound/propn
+NATIVE_ONLY_FILTERED,native_top_1500_vs_native_rooted,ALL,1500,34797,36973,94.11,excluding loanword/borrowed/loan_compound/propn (rooted only)
