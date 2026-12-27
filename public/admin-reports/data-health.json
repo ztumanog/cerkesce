@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-27T01:50:19.872Z",
+  "generatedAt": "2026-12-27T03:00:53.558Z",
   "schemaVersion": "data-health-v2",
-  "gitCommit": "dc5ae440",
+  "gitCommit": "9f05f5d8",
   "lexemes": 48729,
   "roots": 4671,
   "wordFamilies": 7949,
@@ -61,18 +61,18 @@
           "fillPct": 99.79
         },
         "ru": {
-          "filled": 48114,
+          "filled": 48120,
           "absent": 121,
-          "empty": 494,
-          "totalMissing": 615,
-          "fillPct": 98.74
+          "empty": 488,
+          "totalMissing": 609,
+          "fillPct": 98.75
         },
         "ar": {
-          "filled": 46887,
-          "absent": 1841,
+          "filled": 46966,
+          "absent": 1762,
           "empty": 1,
-          "totalMissing": 1842,
-          "fillPct": 96.22
+          "totalMissing": 1763,
+          "fillPct": 96.38
         },
         "examples": {
           "filled": 38065,
@@ -131,18 +131,18 @@
           "fillPct": 98.9
         },
         "ru": {
-          "filled": 8791,
+          "filled": 8797,
           "absent": 7,
-          "empty": 494,
-          "totalMissing": 501,
-          "fillPct": 94.61
+          "empty": 488,
+          "totalMissing": 495,
+          "fillPct": 94.67
         },
         "ar": {
-          "filled": 7453,
-          "absent": 1838,
+          "filled": 7532,
+          "absent": 1759,
           "empty": 1,
-          "totalMissing": 1839,
-          "fillPct": 80.21
+          "totalMissing": 1760,
+          "fillPct": 81.06
         },
         "examples": {
           "filled": 6528,
@@ -303,8 +303,8 @@
   },
   "evidence": {
     "lexemeSourceAttestation": {
-      "attested": 31959,
-      "unattested": 16770,
+      "attested": 31961,
+      "unattested": 16768,
       "attestationPct": 65.59,
       "disclaimer": "Sözlük/kaynak tanıklığı morfolojik doğrulama anlamına gelmez."
     },
@@ -344,7 +344,7 @@
   "v3Governance": {
     "version": "v3",
     "sourceTraceability": {
-      "lexemesWithSources": 31959,
+      "lexemesWithSources": 31961,
       "lexemesWithSourcesPct": 65.59,
       "lexemesWithDerivationSource": 15,
       "lexemesWithDerivationSourcePct": 0.03,
@@ -357,7 +357,7 @@
     },
     "evidenceLevels": {
       "sourceAttestation": {
-        "count": 31959,
+        "count": 31961,
         "pct": 65.59,
         "label": "Kaynak / Sözlük Tanıklığı (morfolojik doğrulama değildir)"
       },
@@ -368,8 +368,8 @@
       },
       "multilingualFill": {
         "enPct": 99.79,
-        "ruPct": 98.74,
-        "arPct": 96.22,
+        "ruPct": 98.75,
+        "arPct": 96.38,
         "examplesPct": 78.12,
         "disclaimer": "Alan doluluğu veri doğruluğu değildir."
       }
@@ -383,8 +383,8 @@
       "emptyExamples": 10664,
       "emptyTranslations": {
         "en": 102,
-        "ru": 615,
-        "ar": 1842
+        "ru": 609,
+        "ar": 1763
       },
       "placeholderDerivationRootsWithEmptyRootId": 0
     },
