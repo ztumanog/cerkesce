@@ -42,15 +42,20 @@ const BATCH1_IDS = [
   'M-NED', 'M-PKE', 'M-PKHY-SFX', 'M-RINE', 'M-SHCHXU-SFX',
 ];
 
-describe('AG-DICT-AMALTUS-M3-IMPORT-099 regression checks (Batch 1)', () => {
+const BATCH2_IDS = [
+  'M-NEKH', 'M-SYME', 'M-KUDEY', 'M-MYGHUE', 'M-GUSHCHE', 'M-A1E',
+  'M-APSHCHIY', 'M-GUER', 'M-1EDZHE', 'M-1AGH', 'M-1AGHU', 'M-1EU',
+];
+
+describe('AG-DICT-AMALTUS-M3-IMPORT-099 regression checks (Batch 1 + Batch 2)', () => {
   const v1 = JSON.parse(fs.readFileSync(V1_PATH, 'utf8')) as unknown[];
   const v2 = JSON.parse(fs.readFileSync(V2_PATH, 'utf8')) as MorphemeV2Record[];
   const sourceRegistry = JSON.parse(fs.readFileSync(SOURCES_PATH, 'utf8')) as SourceRegistry;
 
-  it('maintains exact V2 counts (412 total: 410 CONFIRMED, 1 PROPOSED, 1 HOLD) and zero duplicate CONFIRMED IDs', () => {
+  it('maintains exact V2 counts (424 total: 422 CONFIRMED, 1 PROPOSED, 1 HOLD) and zero duplicate CONFIRMED IDs', () => {
     const confirmed = v2.filter((r) => r.idStatus === 'CONFIRMED');
-    expect(v2).toHaveLength(412);
-    expect(confirmed).toHaveLength(410);
+    expect(v2).toHaveLength(424);
+    expect(confirmed).toHaveLength(422);
     expect(v2.filter((r) => r.idStatus === 'PROPOSED').map((r) => r.legacyId)).toEqual(['R-SHU']);
     expect(v2.filter((r) => r.idStatus === 'HOLD').map((r) => r.legacyId)).toEqual(['R-GE']);
     expect(new Set(confirmed.map((r) => r.id)).size).toBe(confirmed.length);
@@ -68,6 +73,33 @@ describe('AG-DICT-AMALTUS-M3-IMPORT-099 regression checks (Batch 1)', () => {
       expect(rec?.dialectScope).toBe('kabardian');
       expect(rec?.sources?.some((s) => s.sourceId === 'AMALTUS_MORF')).toBe(true);
       expect(rec?.sources?.some((s) => s.sourceId !== 'AMALTUS_MORF' && s.verification === 'verified_page')).toBe(true);
+
+      for (const ref of rec?.sources ?? []) {
+        const entry = sourceMap.get(ref.sourceId);
+        expect(entry, `Missing source ${ref.sourceId}`).toBeDefined();
+        expect(
+          entry?.pageEvidence.some((pe) => pe.recordId === id && pe.locator === ref.locator),
+          `Missing pageEvidence (${id}, ${ref.locator}) in ${ref.sourceId}`,
+        ).toBe(true);
+      }
+    }
+  });
+
+  it('validates all 12 Batch 2 free KBD functional words and bi-directional source links', () => {
+    const byId = new Map(v2.filter((r) => r.id).map((r) => [r.id as string, r]));
+    const sourceMap = new Map(sourceRegistry.sources.map((s) => [s.sourceId, s]));
+
+    for (const id of BATCH2_IDS) {
+      const rec = byId.get(id);
+      expect(rec, `Missing ${id}`).toBeDefined();
+      expect(rec?.idStatus).toBe('CONFIRMED');
+      expect(rec?.role).toBe('lexical_word');
+      expect(rec?.autonomy).toBe('free');
+      expect(rec?.attachment).toBe('free');
+      expect(rec?.dialectScope).toBe('kabardian');
+      expect(rec?.wordClass).toBeDefined();
+      expect(rec?.sources?.some((s) => s.sourceId === 'AMALTUS_MORF')).toBe(true);
+      expect(rec?.sources?.some((s) => s.sourceId === 'KCHYA_2VOL' && s.verification === 'verified_page')).toBe(true);
 
       for (const ref of rec?.sources ?? []) {
         const entry = sourceMap.get(ref.sourceId);

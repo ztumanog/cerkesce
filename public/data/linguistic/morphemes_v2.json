@@ -16224,5 +16224,425 @@
       "amaltusKey": "щхъу",
       "type": "suffix"
     }
+  },
+  {
+    "idStatus": "CONFIRMED",
+    "id": "M-NEKH",
+    "form": "нэхъ",
+    "ipa": "/naχ/",
+    "gloss": "daha (karşılaştırma parçacığı)",
+    "role": "lexical_word",
+    "autonomy": "free",
+    "attachment": "free",
+    "wordClass": "particle",
+    "dialectScope": "kabardian",
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "нэхъ",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "AG-DICT-AMALTUS-M3-IMPORT-099 (BATCH_2): Частицы: нэхъ 'более' (1287)."
+      },
+      {
+        "sourceId": "KCHYA_2VOL",
+        "locator": "s. 67",
+        "evidenceType": "bibliographic",
+        "verification": "verified_page",
+        "reviewNote": "AG-DICT-AMALTUS-M3-IMPORT-099 (BATCH_2): Karşılaştırma parçacığı нэхъ ('daha')."
+      }
+    ],
+    "notes": "[099 BATCH_2 CONFIRMED] KBD kaynaklı Amaltus (нэхъ) + KCHYA_2VOL (s. 67) ile doğrulandı. M3 canlı entegrasyon NO-GO.",
+    "legacy": {
+      "origin": "AG-DICT-AMALTUS-M3-IMPORT-099",
+      "batch": "BATCH_2",
+      "amaltusKey": "нэхъ",
+      "type": "particle"
+    }
+  },
+  {
+    "idStatus": "CONFIRMED",
+    "id": "M-SYME",
+    "form": "сымэ",
+    "ipa": "/səma/",
+    "gloss": "ve beraberindekiler / ile birlikte (çoğul temsil parçacığı)",
+    "role": "lexical_word",
+    "autonomy": "free",
+    "attachment": "free",
+    "wordClass": "particle",
+    "dialectScope": "kabardian",
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "сымэ",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "AG-DICT-AMALTUS-M3-IMPORT-099 (BATCH_2): Местоименные корневые морфемы / частица сымэ 'вместе'."
+      },
+      {
+        "sourceId": "KCHYA_2VOL",
+        "locator": "s. 274",
+        "evidenceType": "bibliographic",
+        "verification": "verified_page",
+        "reviewNote": "AG-DICT-AMALTUS-M3-IMPORT-099 (BATCH_2): Temsili çoğul parçacığı сымэ ('ile birlikte / ve diğerleri')."
+      }
+    ],
+    "notes": "[099 BATCH_2 CONFIRMED] KBD kaynaklı Amaltus (сымэ) + KCHYA_2VOL (s. 274) ile doğrulandı. M3 canlı entegrasyon NO-GO.",
+    "legacy": {
+      "origin": "AG-DICT-AMALTUS-M3-IMPORT-099",
+      "batch": "BATCH_2",
+      "amaltusKey": "сымэ",
+      "type": "particle"
+    }
+  },
+  {
+    "idStatus": "CONFIRMED",
+    "id": "M-KUDEY",
+    "form": "къудей",
+    "ipa": "/qwday/",
+    "gloss": "yalnızca, sadece (sınırlandırıcı parçacık)",
+    "role": "lexical_word",
+    "autonomy": "free",
+    "attachment": "free",
+    "wordClass": "particle",
+    "dialectScope": "kabardian",
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "къудей",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "AG-DICT-AMALTUS-M3-IMPORT-099 (BATCH_2): къудей 'без ничего, только' (694)."
+      },
+      {
+        "sourceId": "KCHYA_2VOL",
+        "locator": "s. 263",
+        "evidenceType": "bibliographic",
+        "verification": "verified_page",
+        "reviewNote": "AG-DICT-AMALTUS-M3-IMPORT-099 (BATCH_2): Sınırlandırıcı parçacık къудей ('лишь / sadece')."
+      }
+    ],
+    "notes": "[099 BATCH_2 CONFIRMED] KBD kaynaklı Amaltus (къудей) + KCHYA_2VOL (s. 263) ile doğrulandı. M3 canlı entegrasyon NO-GO.",
+    "legacy": {
+      "origin": "AG-DICT-AMALTUS-M3-IMPORT-099",
+      "batch": "BATCH_2",
+      "amaltusKey": "къудей",
+      "type": "particle"
+    }
+  },
+  {
+    "idStatus": "CONFIRMED",
+    "id": "M-MYGHUE",
+    "form": "мыгъуэ",
+    "ipa": "/məʁwa/",
+    "gloss": "zavallı, yazık (duygu/acıma parçacığı)",
+    "role": "lexical_word",
+    "autonomy": "free",
+    "attachment": "free",
+    "wordClass": "particle",
+    "dialectScope": "kabardian",
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "мыгъуэ",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "AG-DICT-AMALTUS-M3-IMPORT-099 (BATCH_2): мыгъуэ 'несчастливый; частица сожаления' (699)."
+      },
+      {
+        "sourceId": "KCHYA_2VOL",
+        "locator": "s. 274",
+        "evidenceType": "bibliographic",
+        "verification": "verified_page",
+        "reviewNote": "AG-DICT-AMALTUS-M3-IMPORT-099 (BATCH_2): Modal-ekspresif parçacık мыгъуэ (üzüntü/acıma)."
+      }
+    ],
+    "notes": "[099 BATCH_2 CONFIRMED] KBD kaynaklı Amaltus (мыгъуэ) + KCHYA_2VOL (s. 274) ile doğrulandı. M3 canlı entegrasyon NO-GO.",
+    "legacy": {
+      "origin": "AG-DICT-AMALTUS-M3-IMPORT-099",
+      "batch": "BATCH_2",
+      "amaltusKey": "мыгъуэ",
+      "type": "particle"
+    }
+  },
+  {
+    "idStatus": "CONFIRMED",
+    "id": "M-GUSHCHE",
+    "form": "гущэ",
+    "ipa": "/gwɕa/",
+    "gloss": "beşik / hayıflanma-ifade parçacığı (ünlem-parçacık)",
+    "role": "lexical_word",
+    "autonomy": "free",
+    "attachment": "free",
+    "wordClass": "particle",
+    "dialectScope": "kabardian",
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "гущэ",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "AG-DICT-AMALTUS-M3-IMPORT-099 (BATCH_2): Междометия: гущэ 'сожаление' (1292); ayrı isim anlamı 'beşik' (144)."
+      },
+      {
+        "sourceId": "KCHYA_2VOL",
+        "locator": "s. 53",
+        "evidenceType": "bibliographic",
+        "verification": "verified_page",
+        "reviewNote": "AG-DICT-AMALTUS-M3-IMPORT-099 (BATCH_2): Duygusal/cinsiyet-işaretli ifade ögesi (анэ-гущэ)."
+      }
+    ],
+    "notes": "[099 BATCH_2 CONFIRMED] KBD kaynaklı Amaltus (гущэ) + KCHYA_2VOL (s. 53) ile doğrulandı. M3 canlı entegrasyon NO-GO.",
+    "legacy": {
+      "origin": "AG-DICT-AMALTUS-M3-IMPORT-099",
+      "batch": "BATCH_2",
+      "amaltusKey": "гущэ",
+      "type": "particle"
+    }
+  },
+  {
+    "idStatus": "CONFIRMED",
+    "id": "M-A1E",
+    "form": "аӀэ",
+    "ipa": "/aːʔa/",
+    "gloss": "hayır (konuşma dili olumsuzlama parçacığı)",
+    "role": "lexical_word",
+    "autonomy": "free",
+    "attachment": "free",
+    "wordClass": "particle",
+    "dialectScope": "kabardian",
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "аIэ",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "AG-DICT-AMALTUS-M3-IMPORT-099 (BATCH_2): Частицы: аIэ 'нет' (1281)."
+      },
+      {
+        "sourceId": "KCHYA_2VOL",
+        "locator": "s. 182",
+        "evidenceType": "bibliographic",
+        "verification": "verified_page",
+        "reviewNote": "AG-DICT-AMALTUS-M3-IMPORT-099 (BATCH_2): хьэуэ eşanlamlısı olumsuzlama parçacığı аӀэ."
+      }
+    ],
+    "notes": "[099 BATCH_2 CONFIRMED] KBD kaynaklı Amaltus (аIэ) + KCHYA_2VOL (s. 182) ile doğrulandı. M3 canlı entegrasyon NO-GO.",
+    "legacy": {
+      "origin": "AG-DICT-AMALTUS-M3-IMPORT-099",
+      "batch": "BATCH_2",
+      "amaltusKey": "аIэ",
+      "type": "particle"
+    }
+  },
+  {
+    "idStatus": "CONFIRMED",
+    "id": "M-APSHCHIY",
+    "form": "апщий",
+    "ipa": "/aːpɕəj/",
+    "gloss": "pekiştirme / selamlama parçacığı",
+    "role": "lexical_word",
+    "autonomy": "free",
+    "attachment": "free",
+    "wordClass": "particle",
+    "dialectScope": "kabardian",
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "апщий",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "AG-DICT-AMALTUS-M3-IMPORT-099 (BATCH_2): Частицы: апщий 'усилительная частица' (1282)."
+      },
+      {
+        "sourceId": "KCHYA_2VOL",
+        "locator": "s. 534",
+        "evidenceType": "bibliographic",
+        "verification": "verified_page",
+        "reviewNote": "AG-DICT-AMALTUS-M3-IMPORT-099 (BATCH_2): Ünlem/selamlama deyimlerinde pekiştirici апщий."
+      }
+    ],
+    "notes": "[099 BATCH_2 CONFIRMED] KBD kaynaklı Amaltus (апщий) + KCHYA_2VOL (s. 534) ile doğrulandı. M3 canlı entegrasyon NO-GO.",
+    "legacy": {
+      "origin": "AG-DICT-AMALTUS-M3-IMPORT-099",
+      "batch": "BATCH_2",
+      "amaltusKey": "апщий",
+      "type": "particle"
+    }
+  },
+  {
+    "idStatus": "CONFIRMED",
+    "id": "M-GUER",
+    "form": "гуэр",
+    "ipa": "/gwar/",
+    "gloss": "herhangi bir, birisi, bir tür (belirsiz zamir)",
+    "role": "lexical_word",
+    "autonomy": "free",
+    "attachment": "free",
+    "wordClass": "pronoun",
+    "dialectScope": "kabardian",
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "гуэр",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "AG-DICT-AMALTUS-M3-IMPORT-099 (BATCH_2): Местоименные корневые морфемы: -гуэр 'какой-то' (790)."
+      },
+      {
+        "sourceId": "KCHYA_2VOL",
+        "locator": "s. 65",
+        "evidenceType": "bibliographic",
+        "verification": "verified_page",
+        "reviewNote": "AG-DICT-AMALTUS-M3-IMPORT-099 (BATCH_2): Belirsiz zamir гуэр ('какой-то')."
+      }
+    ],
+    "notes": "[099 BATCH_2 CONFIRMED] KBD kaynaklı Amaltus (гуэр) + KCHYA_2VOL (s. 65) ile doğrulandı. M3 canlı entegrasyon NO-GO.",
+    "legacy": {
+      "origin": "AG-DICT-AMALTUS-M3-IMPORT-099",
+      "batch": "BATCH_2",
+      "amaltusKey": "гуэр",
+      "type": "pronoun"
+    }
+  },
+  {
+    "idStatus": "CONFIRMED",
+    "id": "M-1EDZHE",
+    "form": "Ӏэджэ",
+    "ipa": "/ʔadʑa/",
+    "gloss": "pek çok, çok sayıda (belirsiz zamir/miktar sözcüğü)",
+    "role": "lexical_word",
+    "autonomy": "free",
+    "attachment": "free",
+    "wordClass": "pronoun",
+    "dialectScope": "kabardian",
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "Iэджэ",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "AG-DICT-AMALTUS-M3-IMPORT-099 (BATCH_2): Корневые морфемы имен числительных: Iэджэ 'многократно' (787)."
+      },
+      {
+        "sourceId": "KCHYA_2VOL",
+        "locator": "s. 253",
+        "evidenceType": "bibliographic",
+        "verification": "verified_page",
+        "reviewNote": "AG-DICT-AMALTUS-M3-IMPORT-099 (BATCH_2): Belirsiz zamir Ӏэджэ ('много')."
+      }
+    ],
+    "notes": "[099 BATCH_2 CONFIRMED] KBD kaynaklı Amaltus (Iэджэ) + KCHYA_2VOL (s. 253) ile doğrulandı. M3 canlı entegrasyon NO-GO.",
+    "legacy": {
+      "origin": "AG-DICT-AMALTUS-M3-IMPORT-099",
+      "batch": "BATCH_2",
+      "amaltusKey": "Iэджэ",
+      "type": "pronoun"
+    }
+  },
+  {
+    "idStatus": "CONFIRMED",
+    "id": "M-1AGH",
+    "form": "Ӏагъ",
+    "ipa": "/ʔaːʁ/",
+    "gloss": "hayret, şaşkınlık ünlemi",
+    "role": "lexical_word",
+    "autonomy": "free",
+    "attachment": "free",
+    "wordClass": "interjection",
+    "dialectScope": "kabardian",
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "Iагъ",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "AG-DICT-AMALTUS-M3-IMPORT-099 (BATCH_2): Междометия: Iагъ (1297)."
+      },
+      {
+        "sourceId": "KCHYA_2VOL",
+        "locator": "s. 281",
+        "evidenceType": "bibliographic",
+        "verification": "verified_page",
+        "reviewNote": "AG-DICT-AMALTUS-M3-IMPORT-099 (BATCH_2): Erkek konuşmasında hayret/şaşkınlık ünlemi Ӏагъ."
+      }
+    ],
+    "notes": "[099 BATCH_2 CONFIRMED] KBD kaynaklı Amaltus (Iагъ) + KCHYA_2VOL (s. 281) ile doğrulandı. M3 canlı entegrasyon NO-GO.",
+    "legacy": {
+      "origin": "AG-DICT-AMALTUS-M3-IMPORT-099",
+      "batch": "BATCH_2",
+      "amaltusKey": "Iагъ",
+      "type": "interjection"
+    }
+  },
+  {
+    "idStatus": "CONFIRMED",
+    "id": "M-1AGHU",
+    "form": "Ӏагъу",
+    "ipa": "/ʔaːʁw/",
+    "gloss": "hayret, şaşkınlık ünlemi (yuvarlak varyant)",
+    "role": "lexical_word",
+    "autonomy": "free",
+    "attachment": "free",
+    "wordClass": "interjection",
+    "dialectScope": "kabardian",
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "Iагъу",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "AG-DICT-AMALTUS-M3-IMPORT-099 (BATCH_2): Междометия: Iагъу (1297)."
+      },
+      {
+        "sourceId": "KCHYA_2VOL",
+        "locator": "s. 281",
+        "evidenceType": "bibliographic",
+        "verification": "verified_page",
+        "reviewNote": "AG-DICT-AMALTUS-M3-IMPORT-099 (BATCH_2): Erkek konuşmasında hayret/şaşkınlık ünlemi Ӏагъу."
+      }
+    ],
+    "notes": "[099 BATCH_2 CONFIRMED] KBD kaynaklı Amaltus (Iагъу) + KCHYA_2VOL (s. 281) ile doğrulandı. M3 canlı entegrasyon NO-GO.",
+    "legacy": {
+      "origin": "AG-DICT-AMALTUS-M3-IMPORT-099",
+      "batch": "BATCH_2",
+      "amaltusKey": "Iагъу",
+      "type": "interjection"
+    }
+  },
+  {
+    "idStatus": "CONFIRMED",
+    "id": "M-1EU",
+    "form": "Ӏэу",
+    "ipa": "/ʔaw/",
+    "gloss": "şaşkınlık, hayret ünlemi / soru parçacığı",
+    "role": "lexical_word",
+    "autonomy": "free",
+    "attachment": "free",
+    "wordClass": "interjection",
+    "dialectScope": "kabardian",
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "Iэу",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "AG-DICT-AMALTUS-M3-IMPORT-099 (BATCH_2): Междометия: Iэу (1297)."
+      },
+      {
+        "sourceId": "KCHYA_2VOL",
+        "locator": "s. 300",
+        "evidenceType": "bibliographic",
+        "verification": "verified_page",
+        "reviewNote": "AG-DICT-AMALTUS-M3-IMPORT-099 (BATCH_2): Soru/hayret tümcelerinde Ӏэу ünlem/parçacığı."
+      }
+    ],
+    "notes": "[099 BATCH_2 CONFIRMED] KBD kaynaklı Amaltus (Iэу) + KCHYA_2VOL (s. 300) ile doğrulandı. M3 canlı entegrasyon NO-GO.",
+    "legacy": {
+      "origin": "AG-DICT-AMALTUS-M3-IMPORT-099",
+      "batch": "BATCH_2",
+      "amaltusKey": "Iэу",
+      "type": "interjection"
+    }
   }
 ]

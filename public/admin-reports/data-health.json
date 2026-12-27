@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-27T01:05:47.484Z",
+  "generatedAt": "2026-12-27T01:07:00.185Z",
   "schemaVersion": "data-health-v2",
-  "gitCommit": "8c8cb990",
+  "gitCommit": "648e8716",
   "lexemes": 48729,
   "roots": 4671,
   "wordFamilies": 7949,
@@ -311,13 +311,13 @@
     "canonicalMorphemeLinkedLexemes": 16,
     "m3Inventory": {
       "v1FrozenCount": 373,
-      "v2Total": 412,
-      "v2Confirmed": 410,
+      "v2Total": 424,
+      "v2Confirmed": 422,
       "v2Proposed": 1,
       "v2Hold": 1,
       "v2AdygheScope": 11,
       "v2BothScope": 107,
-      "v2KabardianScope": 219,
+      "v2KabardianScope": 231,
       "v2UnspecifiedScope": 73,
       "v2AdygheEquivalents": 69,
       "liveIntegrationStatus": "NO-GO"
@@ -364,7 +364,7 @@
       "morphologicalEvidence": {
         "morphemeLinkedLexemes": 16,
         "derivationRootLinkedLexemes": 6771,
-        "m3V2Confirmed": 410
+        "m3V2Confirmed": 422
       },
       "multilingualFill": {
         "enPct": 99.79,
@@ -390,11 +390,11 @@
     },
     "m3SafetyStatus": {
       "v1FrozenCount": 373,
-      "v2Total": 412,
-      "v2Confirmed": 410,
+      "v2Total": 424,
+      "v2Confirmed": 422,
       "v2Proposed": 1,
       "v2Hold": 1,
-      "v1V2DeltaCount": 39,
+      "v1V2DeltaCount": 51,
       "liveIntegrationStatus": "NO-GO",
       "brokenDerivationMorphemeRefs": 0,
       "invalidDerivationLinks": 0,
