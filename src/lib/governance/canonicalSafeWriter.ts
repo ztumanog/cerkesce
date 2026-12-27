@@ -541,7 +541,14 @@ export function validateCanonicalJsonSchema(
           errors.push(`Lexeme ${id || i} contains forbidden frequency field: ${fk}`);
         }
       }
-    } else if (entityType === 'root' || entityType === 'morpheme') {
+    } else if (entityType === 'root') {
+      // Loanword placeholder roots (R-LOAN-* / etymologyType: 'borrowed') legitimately carry empty form
+      const isLoanPlaceholder =
+        id.startsWith('R-LOAN-') || item.etymologyType === 'borrowed' || item.etymologyType === 'loanword';
+      if (!isLoanPlaceholder && (typeof item.form !== 'string' || !item.form.trim())) {
+        errors.push(`${entityType} ${id || i} is missing non-empty form.`);
+      }
+    } else if (entityType === 'morpheme') {
       if (typeof item.form !== 'string' || !item.form.trim()) {
         errors.push(`${entityType} ${id || i} is missing non-empty form.`);
       }
