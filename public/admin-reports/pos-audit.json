@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-27T17:04:24.339Z",
+  "generatedAt": "2026-12-27T18:16:08.924Z",
   "posDistribution": {
-    "noun": 22714,
-    "verb": 18301,
+    "noun": 22710,
+    "verb": 18299,
     "adj": 4157,
     "part": 85,
     "propn": 194,
@@ -18,8 +18,8 @@
   "posEmpty": 0,
   "invalidPos": 0,
   "posMismatch": 0,
-  "formDuplicateGroups": 65,
-  "formDuplicateRecords": 139,
+  "formDuplicateGroups": 59,
+  "formDuplicateRecords": 127,
   "duplicateGroups": [
     {
       "form": "фэ",
@@ -259,13 +259,6 @@
       ]
     },
     {
-      "form": "шей",
-      "ids": [
-        "L-SHEY",
-        "L-BITKI-00223"
-      ]
-    },
-    {
       "form": "тэрэз",
       "ids": [
         "L-TEREZ",
@@ -307,13 +300,6 @@
       "ids": [
         "L-UFEN",
         "L-ADY-UFEN"
-      ]
-    },
-    {
-      "form": "щай",
-      "ids": [
-        "L-SHCHAY",
-        "L-BITKI-00234"
       ]
     },
     {
@@ -377,6 +363,20 @@
       "ids": [
         "L-VERIFIED-01651",
         "L-ZHAGHYN-ADJ"
+      ]
+    },
+    {
+      "form": "щтэ",
+      "ids": [
+        "L-VERIFIED-02412",
+        "L-ADY-SHCHTE-2"
+      ]
+    },
+    {
+      "form": "щхыу",
+      "ids": [
+        "L-VERIFIED-02670",
+        "L-GISHEV-451"
       ]
     }
   ]

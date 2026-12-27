@@ -49,13 +49,13 @@ describe('AG-DICT-ROOT-INTEGRITY-112 — verified root defects and 4-file sync',
   const famById = new Map(fams.map((f) => [f.id, f]));
 
   it('1) preserves canonical counts and dialect distribution', () => {
-    expect(lexemes).toHaveLength(48905);
+    expect(lexemes).toHaveLength(48899);
     expect(roots).toHaveLength(4671);
     expect(wfs).toHaveLength(7949);
     expect(fams).toHaveLength(7949);
     const dist = { ADY: 0, KBD: 0, COMMON: 0 } as Record<string, number>;
     for (const l of lexemes) dist[l.dialect] = (dist[l.dialect] ?? 0) + 1;
-    expect(dist).toEqual({ ADY: 9468, KBD: 33242, COMMON: 6195 });
+    expect(dist).toEqual({ ADY: 9467, KBD: 33243, COMMON: 6189 });
   });
 
   it('2) fixes R-EB primaryMeaning while keeping ебэн unlinked from R-EB', () => {

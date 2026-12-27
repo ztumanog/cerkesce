@@ -240,7 +240,6 @@ describe('TASK-DIALECT-UI-LEAK-001 & TASK-DIALECT-VARIANT-UI-SAFETY-001 — /kav
     const preserved: Array<[string, string]> = [
       ['L-KUEXU', 'къуф'],
       ['L-HAKUNOV-PLANT-139', 'къэмзакъ'],
-      ['L-BRATOV-025', 'кӀупхъ'],
       ['L-KBD-00079', 'Ӏурычъын'],
       ['L-VERIFIED-00122', 'шъхьа'],
     ];
