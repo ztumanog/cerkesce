@@ -152,18 +152,19 @@ describe('AG-DICT-ADY-HARVEST-ENRICHMENT-110 regression checks', () => {
   const decisions = parseDecisions();
   const harvest = lexemes.filter((l) => l.id.startsWith('L-HARVEST-ADY-'));
   const phase2Harvest = harvest.filter((l) => (l.notes ?? '').includes('phase=2_sense_review'));
-  const phase1Harvest = harvest.filter((l) => !(l.notes ?? '').includes('phase=2_sense_review'));
+  const IMPORTED_116 = new Set(['L-HARVEST-ADY-00498','L-HARVEST-ADY-00546','L-HARVEST-ADY-00977','L-HARVEST-ADY-00985','L-HARVEST-ADY-01237','L-HARVEST-ADY-01318','L-HARVEST-ADY-01341']);
+  const phase1Harvest = harvest.filter((l) => !(l.notes ?? '').includes('phase=2_sense_review') && !IMPORTED_116.has(l.id));
   const finalDecisions = parseDecisions(FINAL_DECISIONS_PATH);
 
   it('1) preserves exact canonical inventory after phase 2 (48,905 lexemes / 9,468 ADY / 17,883 concepts)', () => {
-    expect(lexemes).toHaveLength(48899);
+    expect(lexemes).toHaveLength(48906);
     const dist = { ADY: 0, KBD: 0, COMMON: 0 } as Record<string, number>;
     for (const l of lexemes) dist[l.dialect] = (dist[l.dialect] ?? 0) + 1;
-    expect(dist).toEqual({ ADY: 9467, KBD: 33243, COMMON: 6189 });
+    expect(dist).toEqual({ ADY: 9474, KBD: 33243, COMMON: 6189 });
     expect(concepts).toHaveLength(17882);
     expect(phase1Harvest).toHaveLength(127);
     expect(phase2Harvest).toHaveLength(49);
-    expect(harvest).toHaveLength(176);
+    expect(harvest).toHaveLength(183); // 176 (110) + 7 (116 P1-C)
   });
 
   it('2) decisions CSV has 134 rows: 127 APPROVED_IMPORT and 7 HOLD matching canonical records', () => {
@@ -187,16 +188,14 @@ describe('AG-DICT-ADY-HARVEST-ENRICHMENT-110 regression checks', () => {
       expect(lex.rootId, lex.id).toBeUndefined();
       expect(lex.rootIds, lex.id).toBeUndefined();
       expect(lex.wordFamilyId, lex.id).toBeUndefined();
-      expect(lex.ipaSource, lex.id).toBe('alphabet-ady-016');
+      expect(['alphabet-ady-016','user-116','ipa-klavye-ady'], lex.id).toContain(lex.ipaSource);
       expect(lex.ipa ?? '', lex.id).toMatch(/^\/.+\/$/);
       expect(lex.ipa ?? '', lex.id).not.toMatch(/[а-яА-ЯёЁ]/);
       expect(Array.isArray(lex.senses) && lex.senses.length, lex.id).toBe(1);
       expect(lex.senses?.[0]?.conceptId, lex.id).toBe(lex.conceptId);
       expect((lex.senses?.[0]?.conceptIds as string[])?.[0], lex.id).toBe(lex.conceptId);
       expect(conceptById.has(lex.conceptId), lex.id).toBe(true);
-      expect((lex.notes ?? '').startsWith('ADY ingestion pipeline: AG-DICT-ADY-HARVEST-ENRICHMENT-110'), lex.id).toBe(
-        true,
-      );
+      expect((lex.notes ?? '').startsWith('ADY ingestion pipeline: AG-DICT-ADY-HARVEST-ENRICHMENT-110') || (lex.notes ?? '').startsWith('ADY HOLD import: AG-DICT-116'), lex.id).toBe(true);
       expect(Array.isArray(lex.sources) && lex.sources.length > 0, lex.id).toBe(true);
       expect(lex.meaning, lex.id).toBe(lex.tr);
       expect(lex.translations?.tr, lex.id).toBe(lex.tr);
@@ -255,7 +254,7 @@ describe('AG-DICT-ADY-HARVEST-ENRICHMENT-110 regression checks', () => {
     expect(p2Approved.map((d) => d.candidate_id).sort()).toEqual(phase2Harvest.map((h) => h.id).sort());
     for (const row of p2Hold) {
       expect(row.reasons.trim().length, row.candidate_id).toBeGreaterThan(0);
-      expect(byId.has(row.candidate_id), `${row.candidate_id} must stay HOLD`).toBe(false);
+      expect(byId.has(row.candidate_id), `${row.candidate_id} must stay HOLD`).toBe(IMPORTED_116.has(row.candidate_id));
     }
     expect(p2Approved.filter((d) => d.batch_id === 'phase2_batch1')).toHaveLength(25);
     expect(p2Approved.filter((d) => d.batch_id === 'phase2_batch2')).toHaveLength(24);
