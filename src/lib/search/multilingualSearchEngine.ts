@@ -32,8 +32,9 @@ import {
   type CanonicalSenseRecord,
 } from '@/lib/linguistic/canonicalLexemesCache';
 import {
+  isStaleSingleSenseLegacyClone,
+  resolveCanonicalTranslation,
   resolveSenseTranslationField,
-  resolveTranslationField,
 } from '@/lib/search/translationFieldResolver';
 
 export type SearchMatchType =
@@ -337,14 +338,15 @@ function resolveCanonicalDialect(lex: CanonicalLexemeRecord): 'KBD' | 'ADY' | 'C
 export function extractStructuredSenses(lex: CanonicalLexemeRecord): StructuredSenseDTO[] {
   if (!Array.isArray(lex.senses) || lex.senses.length === 0) return [];
   const out: StructuredSenseDTO[] = [];
+  const senseCount = lex.senses.length;
   for (const raw of lex.senses) {
     if (!raw || typeof raw !== 'object') continue;
     const s = raw as CanonicalSenseRecord;
     const dto: StructuredSenseDTO = {};
-    const tr = resolveSenseTranslationField(s, 'tr');
-    const en = resolveSenseTranslationField(s, 'en');
-    const ru = resolveSenseTranslationField(s, 'ru');
-    const ar = resolveSenseTranslationField(s, 'ar');
+    const tr = isStaleSingleSenseLegacyClone(lex, s, 'tr', senseCount) ? '' : resolveSenseTranslationField(s, 'tr');
+    const en = isStaleSingleSenseLegacyClone(lex, s, 'en', senseCount) ? '' : resolveSenseTranslationField(s, 'en');
+    const ru = isStaleSingleSenseLegacyClone(lex, s, 'ru', senseCount) ? '' : resolveSenseTranslationField(s, 'ru');
+    const ar = isStaleSingleSenseLegacyClone(lex, s, 'ar', senseCount) ? '' : resolveSenseTranslationField(s, 'ar');
     const conceptId = typeof s.conceptId === 'string' && s.conceptId.trim() ? s.conceptId.trim() : undefined;
     if (tr) dto.tr = tr;
     if (en) dto.en = en;
@@ -506,10 +508,10 @@ function ensureSearchIndex(): CachedSearchIndex {
     trTokensSet.clear();
     otherTokensSet.clear();
 
-    const trVal = resolveTranslationField(lex, 'tr');
-    const enVal = resolveTranslationField(lex, 'en');
-    const ruVal = resolveTranslationField(lex, 'ru');
-    const arVal = resolveTranslationField(lex, 'ar');
+    const trVal = resolveCanonicalTranslation(lex, 'tr');
+    const enVal = resolveCanonicalTranslation(lex, 'en');
+    const ruVal = resolveCanonicalTranslation(lex, 'ru');
+    const arVal = resolveCanonicalTranslation(lex, 'ar');
 
     collectGlossTokensInto(trVal, 'tr', trTokensSet);
     collectGlossTokensInto(enVal, 'en', otherTokensSet);
@@ -518,13 +520,14 @@ function ensureSearchIndex(): CachedSearchIndex {
     if (lex.literalMeaning) collectGlossTokensInto(lex.literalMeaning, 'en', otherTokensSet);
 
     if (Array.isArray(lex.senses)) {
-      for (let si = 0; si < lex.senses.length; si++) {
+      const senseCount = lex.senses.length;
+      for (let si = 0; si < senseCount; si++) {
         const s = lex.senses[si];
         if (!s || typeof s !== 'object') continue;
-        const sTr = resolveSenseTranslationField(s, 'tr');
-        const sEn = resolveSenseTranslationField(s, 'en');
-        const sRu = resolveSenseTranslationField(s, 'ru');
-        const sAr = resolveSenseTranslationField(s, 'ar');
+        const sTr = isStaleSingleSenseLegacyClone(lex, s, 'tr', senseCount) ? '' : resolveSenseTranslationField(s, 'tr');
+        const sEn = isStaleSingleSenseLegacyClone(lex, s, 'en', senseCount) ? '' : resolveSenseTranslationField(s, 'en');
+        const sRu = isStaleSingleSenseLegacyClone(lex, s, 'ru', senseCount) ? '' : resolveSenseTranslationField(s, 'ru');
+        const sAr = isStaleSingleSenseLegacyClone(lex, s, 'ar', senseCount) ? '' : resolveSenseTranslationField(s, 'ar');
         if (sTr && sTr !== trVal) collectGlossTokensInto(sTr, 'tr', trTokensSet);
         if (sEn && sEn !== enVal) collectGlossTokensInto(sEn, 'en', otherTokensSet);
         if (sRu && sRu !== ruVal) collectGlossTokensInto(sRu, 'en', otherTokensSet);
@@ -728,8 +731,8 @@ export function computeSearchConfidence(
 }
 
 function isReciprocalOnlyOtherLeak(rec: SearchRecord): boolean {
-  const en = resolveTranslationField(rec.lex, 'en');
-  const tr = resolveTranslationField(rec.lex, 'tr');
+  const en = resolveCanonicalTranslation(rec.lex, 'en');
+  const tr = resolveCanonicalTranslation(rec.lex, 'tr');
   if (!RECIPROCAL_EN_RE.test(en)) return false;
   const cleanedEn = en.replace(/\beach other\b/gi, ' ');
   return !STANDALONE_OTHER_RE.test(cleanedEn) && !STANDALONE_OTHER_RE.test(tr);
@@ -738,8 +741,8 @@ function isReciprocalOnlyOtherLeak(rec: SearchRecord): boolean {
 function rankConceptMemberForConcept(conceptId: string) {
   if (conceptId === 'PUT') {
     return (a: SearchRecord, b: SearchRecord): number => {
-      const aCaus = /^causative/i.test(resolveTranslationField(a.lex, 'en')) ? 1 : 0;
-      const bCaus = /^causative/i.test(resolveTranslationField(b.lex, 'en')) ? 1 : 0;
+      const aCaus = /^causative/i.test(resolveCanonicalTranslation(a.lex, 'en')) ? 1 : 0;
+      const bCaus = /^causative/i.test(resolveCanonicalTranslation(b.lex, 'en')) ? 1 : 0;
       if (aCaus !== bCaus) return aCaus - bCaus;
       const aLen = a.formLen;
       const bLen = b.formLen;
@@ -763,7 +766,7 @@ function toMemberDTO(
 ): CrossDialectMemberDTO {
   const lex = rec.lex;
   const provenance = options.provenance ?? 'direct';
-  const arText = resolveTranslationField(lex, 'ar');
+  const arText = resolveCanonicalTranslation(lex, 'ar');
   const resolvedSources = resolveCanonicalLexemeSources(lex);
   const effectiveSourceCount = Math.max(rec.sourceCount, resolvedSources.length);
   return {
@@ -772,9 +775,9 @@ function toMemberDTO(
     dialect: options.overrideDialect ?? rec.dialect,
     ipa: typeof lex.ipa === 'string' && lex.ipa ? lex.ipa : null,
     pos: typeof (lex.pos || lex.partOfSpeech) === 'string' ? String(lex.pos || lex.partOfSpeech) : null,
-    tr: resolveTranslationField(lex, 'tr'),
-    en: resolveTranslationField(lex, 'en'),
-    ru: resolveTranslationField(lex, 'ru'),
+    tr: resolveCanonicalTranslation(lex, 'tr'),
+    en: resolveCanonicalTranslation(lex, 'en'),
+    ru: resolveCanonicalTranslation(lex, 'ru'),
     ...(arText ? { ar: arText } : {}),
     senses: extractStructuredSenses(lex),
     resolvedSources,
@@ -965,11 +968,11 @@ function buildConceptCrossDialectMatch(
 
   const labelEn =
     (typeof concept?.en === 'string' && concept.en.trim()) ||
-    members.map((m) => resolveTranslationField(m.lex, 'en')).find(Boolean) ||
+    members.map((m) => resolveCanonicalTranslation(m.lex, 'en')).find(Boolean) ||
     '';
   const labelRu =
     (typeof concept?.ru === 'string' && concept.ru.trim()) ||
-    members.map((m) => resolveTranslationField(m.lex, 'ru')).find(Boolean) ||
+    members.map((m) => resolveCanonicalTranslation(m.lex, 'ru')).find(Boolean) ||
     '';
 
   const senseBuckets = buildSenseBuckets(kbd, ady, common);

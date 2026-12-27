@@ -65,7 +65,7 @@ export default function ImportExport({ lexemes, filtered, onDone }: Props) {
           if (item.patch) updates.push({ id: s(item.id), patch: item.patch });
           else {
             const patch: Record<string, any> = {};
-            if (item.tr !== undefined || item.translations?.tr !== undefined) patch.translations = { tr: item.tr ?? item.translations?.tr };
+            if (item.tr !== undefined || item.translations?.tr !== undefined) patch.translations = { tr: item.translations?.tr ?? item.tr };
             for (const k of ["form","ipa","literalMeaning","conceptId","wordFamilyId","rootIds","dialect","notes"]) if (item[k] !== undefined) patch[k] = item[k];
             if (item.translations) patch.translations = { ...(patch.translations || {}), ...item.translations };
             updates.push({ id: s(item.id), patch });

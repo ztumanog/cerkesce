@@ -5,6 +5,10 @@ import {
   getCanonicalRootsMap,
   getCanonicalWordFamiliesMap,
 } from '@/lib/linguistic/canonicalLexemesCache';
+import {
+  formatTranslationField,
+  resolveCanonicalTranslation,
+} from '@/lib/search/translationFieldResolver';
 
 export async function GET(
   req: NextRequest,
@@ -105,7 +109,7 @@ export async function GET(
       return {
         id: rId,
         form: found?.form || found?.root || found?.headword || rId,
-        meaning: found?.meaning || found?.gloss || found?.translations?.tr || '',
+        meaning: resolveCanonicalTranslation(found, 'tr') || found?.gloss || '',
       };
     });
 
@@ -136,12 +140,10 @@ export async function GET(
       id;
 
     const glossTr =
-      familyMeta?.glossTr ||
-      familyMeta?.meaning ||
-      familyMeta?.translations?.tr ||
-      (Array.isArray(members[0]?.translations?.tr)
-        ? members[0].translations.tr.join(', ')
-        : members[0]?.translations?.tr) ||
+      formatTranslationField(familyMeta?.translations?.tr) ||
+      formatTranslationField(familyMeta?.glossTr) ||
+      formatTranslationField(familyMeta?.meaning) ||
+      resolveCanonicalTranslation(members[0], 'tr') ||
       '';
 
     return NextResponse.json({

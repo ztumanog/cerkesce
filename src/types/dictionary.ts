@@ -383,3 +383,13 @@ export interface TranslationFieldCarrier {
   gloss?: unknown;
   lang?: unknown;
 }
+
+export interface ResolveCanonicalTranslationOptions {
+  /**
+   * When `record.translations` is a valid plain object and `translations[lang]` is empty/absent:
+   * - `false` (default): for non-TR languages (`en`, `ru`, `ar`), return `''` to prevent
+   *   unverified `LEGACY_ONLY_TRANS_EMPTY` homonyms (e.g. `L-ZEKHUM.ru`) from entering search.
+   * - `true`: allow falling back to legacy top-level `record[lang]`.
+   */
+  allowLegacyFallback?: boolean;
+}

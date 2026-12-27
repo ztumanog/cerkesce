@@ -165,7 +165,7 @@ describe('AG-DICT-TRANSLATION-CONTRACT-108 — Non-destructive contract & charac
     expect(zekhum?.ru).toBe('охранять; сохранить; сберечь');
   });
 
-  it('6) characterizes current aramaViewModel.normalizeAramaResult legacy-first behavior (Phase B target)', () => {
+  it('6) confirms aramaViewModel.normalizeAramaResult now prioritizes canonical translations.* (Phase B complete)', () => {
     const normalized = normalizeAramaResult({
       id: 'L-CHAR-108',
       form: 'ащ',
@@ -178,11 +178,9 @@ describe('AG-DICT-TRANSLATION-CONTRACT-108 — Non-destructive contract & charac
         ru: 'canonical-ru',
       },
     });
-    // Characterization: currently top-level raw.{tr,en,ru} win over translations.*
-    // Phase B of AG-DICT-TRANSLATION-CONTRACT-108 will intentionally flip this to canonical-*.
-    expect(normalized.tr).toBe('legacy-tr');
-    expect(normalized.en).toBe('legacy-en');
-    expect(normalized.ru).toBe('legacy-ru');
+    expect(normalized.tr).toBe('canonical-tr');
+    expect(normalized.en).toBe('canonical-en');
+    expect(normalized.ru).toBe('canonical-ru');
   });
 
   it('7) resolveLexemeTurkishMeaning reads translations.tr canonically and ignores legacy top-level tr/meaning', () => {
