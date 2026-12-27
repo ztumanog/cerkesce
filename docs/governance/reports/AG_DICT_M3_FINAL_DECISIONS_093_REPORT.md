@@ -118,6 +118,9 @@ PDF salt okunur incelendi (**944** sayfa; sayfa eşlemesi: `basılı_sayfa = pdf
 | `аращ` | **s. 241** (PDF 259) | İsim/sıfat-fiil `-р` | «предикативными членами типа сэрщ//сэращ, арщ//аращ, мырщ//мыращ» | **Sınıflandırma farkı:** Kumahov (2013) zamir kökenli yüklem (*местоименный предикатив*); Topçu `ed.`; Wiktionary `zarf`; M3 `particle`. |
 | `аращ` | **s. 268** (PDF 286), **s. 317** (PDF 335), **s. 463** (PDF 481) | Bağlam ve deyimler | `аращи` — «итак, таким образом» (s. 463) | `аращи` türev/birleşik bağlaç kullanımı; ayrı morfem yapılmadı. |
 | `шу` | **s. 197, 267, 275, 291, 351, 358, 766** (PDF 215..784) | Örnekler & toponimi | «всадник» (`Шу закъуэм`, `Шу-уэ къакӀуэ`, `Шу лъагъуэ`) | **Uyum:** `шу I` (atlı) yaygın tanıklı. **Eksik:** `шу II` (kış topu) PDF içinde bulunamadı; **s. 99** `мы-шу` («несоленый») ayrı köktür (`шу` "tuzlu"). |
+| `гъэ-` | **s. 51** (PDF 69) | Morfem çözümleme örneği | «гъэ- – каузативный префикс» | **Sayfa eşleme notu:** `PDF 69` indeksi **basılı `s. 51`** sayfasına karşılık gelir (`basılı s. 69 / PDF 87` ise isimlerde sayı kategorisi `сабийр щысщ` bölümüdür). |
+| `гъэ-` | **s. 114** (PDF 132) | Geçişli fiil türetimi | «Каузативный префикс гъэ- транспонирует непереходный ... глагол в переходный» (`псэлъэн → гъэпсэлъэн`) | Geçişsizden geçişli fiil türetme işlevi doğrulandı. |
+| `гъэ-` | **s. 188** (PDF 206) | Önek–kök kısıtı | «каузативный префикс + свободная корневая морфема» | Bağlı gövdelerle doğrudan birleşmeme kısıtı. |
 | `гъэ-` | **s. 189** (PDF 207) | Таблица 1 (preverb/önek sırası) | «фактитивные у-, гъэ-» ve «каузативный гъэ-» **iki ayrı yuva** | **Kritik çelişki (Amaltus):** Amaltus `[гьэ]` ve `[гьа]` ikisini tek maddede birleştirir. |
 | `гъэ-` | **s. 190–191** (PDF 208–209) | § 8.12 Фактитивные глаголы | «в синхронном плане фактитивный префикс нельзя смешивать с... каузативным гъэ-»; `гъэ-хуэбэн` vs `е-гъэ-гъэ-хуэбэн`. | **HOLD gerekçesi:** eşzamanlı iki farklı morfem (`factitive` vs `causative`); `R-GE`/`M-GA` otomatik birleştirilmez. |
 | `гъэ-` | **s. 191–192** (PDF 209–210) | § 8.13 Категория каузатива | «Каузатив выражается в глаголе посредством префикса гъэ-//гъа-.» | `M-GA` ile tarihsel bağ vardır; ancak işlev/yuva ayrımı uzman kararı gerektirir. |
@@ -137,7 +140,14 @@ PDF salt okunur incelendi (**944** sayfa; sayfa eşlemesi: `basılı_sayfa = pdf
   - `сыт`: bağımsız anahtar yok; `[сы]` madde 4 altında «сы- сыт “что” (799)».
   - `аращ`: **0** eşleşme (`[а]` içinde yalnızca `ар`, `ауэ`, `абы`).
   - `шу`: bağımsız anahtar yok (`[шы]` içinde `шы` "at" ve `шэсын` "ata binmek").
-  - `гъэ-` / `гъа-`: OCR hatalı anahtarlarda (`[гьэ]`, `[гьа]`, ayrıca `[уы]`) «Префиксы фактитива уы-, фактитива и каузатива гъэ-» başlığı altında faktitif ve ettirgeni tek açıklamada birleştirir (Kumahov 2013 s. 189–191 ile senkronik ayrım bakımından uyuşmaz).
+  - `гъэ-` / `гъа-`: **Önceki "Amaltus'ta ettirgen `гъэ-` bulunamadı" değerlendirmesi geçersizdir.** OCR hatalı anahtarlarda da yer almaktadır ve Kumahov 2013 s. 189–191 ile senkronik ayrım bakımından uyuşmaz:
+
+| Amaltus Anahtarı | İçerik Özeti | Not |
+|---|---|---|
+| `гъэ` | İsim kökleri ve `-гъэ` soneki | Doğru anahtar; ettirgen önek burada değil |
+| `гьэ` | Ettirgen `гъэ-` öneki (`гъэ-быдэн`, `гъэ-къэбзэн` vb.) | Hatalı yazılmış OCR anahtarı (`гьэ` ← `гъэ`) |
+| `гьа` | İlişkili `гъа-` biçimi (`гъа-кӀуэ` vb.) | Hatalı yazılmış OCR anahtarı (`гьа` ← `гъа`) |
+| `уы` | Faktitif `уы-` ve ettirgen `гъэ-` başlık açıklaması | «Префиксы фактитива уы-, фактитива и каузатива гъэ-» |
 
 ---
 
