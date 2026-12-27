@@ -1,0 +1,10 @@
+seq,file,phase,old_behavior,new_behavior,status
+1,src/types/dictionary.ts,Phase A,No shared ResolveCanonicalTranslationOptions type,Added ResolveCanonicalTranslationOptions next to TranslationLangCode and TranslationFieldCarrier,UPDATED
+2,src/lib/search/translationFieldResolver.ts,Phase A,resolveTranslationField allowed legacy fallback unconditionally,Added resolveCanonicalTranslation (strict default for non-TR) and isStaleSingleSenseLegacyClone guard,UPDATED
+3,src/lib/search/multilingualSearchEngine.ts,Phase C,Union indexing + legacy-first s.ar + single-sense stale clones leaked into tokens,Strict resolveCanonicalTranslation + single-sense stale-clone guard across indexer/DTO/senses,UPDATED
+4,src/lib/search/aramaViewModel.ts,Phase B,"raw.tr ?? raw.turkish ?? raw.meaning_tr ?? raw.meaning ?? trObj.tr; raw.en/ru ?? trObj.en/ru","resolveCanonicalTranslation(raw, 'tr'|'en'|'ru') with legacy fallback only when canonical absent",FIXED
+5,src/components/dictionary/DialectConverter.tsx,Phase B,"first.meaningTr || first.meaning || first.translations?.tr?.[0]","resolveCanonicalTranslation(first, 'tr') || first.meaningTr || undefined",FIXED
+6,app/admin/curation/single/ImportExport.tsx,Phase B,"item.tr ?? item.translations?.tr","item.translations?.tr ?? item.tr",FIXED
+7,app/api/sozluk/family/[id]/route.ts,Phase B,"found?.meaning || found?.gloss || found?.translations?.tr; familyMeta glossTr legacy-first","resolveCanonicalTranslation(found, 'tr') and translations.tr-first familyMeta.glossTr",FIXED
+8,app/sozluk/family/page.tsx,Phase B,"f.glossTr || f.meaning || f.translations?.tr; l.translations?.tr || l.translations?.en","translations.tr-first glossTr and resolveCanonicalTranslation(l, 'tr'|'en')",FIXED
+9,src/components/dictionary/SozlukEkrani.tsx,Phase B,"Mixed top-level entry.{tr,meaning,en,ru,ar} before entry.translations.* in anlamlar","Resolved tr/en/ru/ar via resolveCanonicalTranslation before secondary legacy/literal fields",FIXED

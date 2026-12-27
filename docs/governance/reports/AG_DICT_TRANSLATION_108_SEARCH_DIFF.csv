@@ -1,0 +1,23 @@
+query,lang,category,probe_id,before_count,after_count,removed_count,added_count,probe_before,probe_after,removed_sample
+охранять,ru,polluted_legacy_only,L-ZEKHUM,15,10,5,0,YES,NO,L-KYDESHCH1; L-ZEDEGEGUBZHYN; L-ZEDELETEN; L-ZEGEZAKHUE; L-ZEKHUM
+сохранить,ru,polluted_legacy_only,L-ZEKHUM,7,2,5,0,YES,NO,L-KYDESHCH1; L-ZEDEGEGUBZHYN; L-ZEDELETEN; L-ZEGEZAKHUE; L-ZEKHUM
+сберечь,ru,polluted_legacy_only,L-ZEKHUM,7,2,5,0,YES,NO,L-KYDESHCH1; L-ZEDEGEGUBZHYN; L-ZEDELETEN; L-ZEGEZAKHUE; L-ZEKHUM
+клейстер,ru,polluted_conflict,L-ASHCH-2,2,1,1,0,YES,NO,L-ASHCH-2
+wheatpaste,en,polluted_conflict,L-ASHCH-2,1,0,1,0,YES,NO,L-ASHCH-2
+flourpaste,en,polluted_conflict,L-ASHCH-2,0,0,0,0,NO,NO,
+того,ru,canonical_preserved,L-ASHCH-2,1,1,0,0,YES,YES,
+when,en,canonical_preserved,L-ZEKHUM,5,5,0,0,YES,YES,
+go!,en,canonical_preserved,L-K1UE-IMP,2,2,0,0,YES,YES,
+иди!,ru,multisense_preserved,L-K1UE-IMP,2,2,0,0,YES,YES,
+gelmek,tr,multisense_preserved,L-K1UE-IMP,9,9,0,0,YES,YES,
+toprak,tr,core_canonical,L-SHCH1Y,11,11,0,0,NO,NO,
+su,tr,core_canonical,L-PSY,8,8,0,0,YES,YES,
+water,en,core_canonical,L-PSY,2,2,0,0,YES,YES,
+вода,ru,core_canonical,L-PSY,11,11,0,0,YES,YES,
+pınar,tr,core_canonical,,4,4,0,0,NA,NA,
+el,tr,core_canonical,,11,9,2,0,NA,NA,L-EBEN-KBD; L-GISHEV-476
+срочно,ru,harvest_105,ADY-110-0314,5,5,0,0,YES,YES,
+мятый,ru,harvest_105,ADY-110-0080,1,1,0,0,YES,YES,
+рвение,ru,core_canonical,,1,1,0,0,NA,NA,
+كثير الكلام,ar,harvest_105,ADY-110-0033,2,2,0,0,NO,NO,
+رابية,ar,harvest_105,L-ADY-M82-0175,0,0,0,0,NO,NO,
