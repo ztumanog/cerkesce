@@ -1,0 +1,171 @@
+rank,normalized_form,amaltus_keys_original,amaltus_unit_count,amaltus_types,v2_ids,v2_forms,v2_roles,v2_attachments,v2_dialect_scopes,v2_glosses,classification_bucket,palochka_risk,recommended_curation_action
+1,анэ,анэ,1,suffix,M-ANE,анэ,unclassified,unspecified,both,anne,V2_UNCLASSIFIED_vs_AM_SINGLE_AFFIX,NO,BATCH_B_CANDIDATE_AFFIX_ROLE_REVIEW
+2,ба,ба,2,root_noun;suffix,M-BA,ба,unclassified,free,kabardian,öpücük,V2_UNCLASSIFIED_vs_AM_POLYSEMOUS_AFFIX_AND_ROOT,NO,BATCH_D_DISAMBIGUATE_AFFIX_VS_ROOT_HOMONYMS
+3,бажэ,бажэ,1,root_noun,M-BAZHA,бажэ,unclassified,unspecified,kabardian,Tilki,V2_UNCLASSIFIED_vs_AM_SINGLE_ROOT,NO,BATCH_A_CANDIDATE_LEXICAL_ROOT_ROLE_REVIEW
+4,бгъу,бгъу,2,root_noun;root_numeral,M-BGHW,бгъу,unclassified,unspecified,unspecified,dokuz,V2_UNCLASSIFIED_vs_AM_MULTI_ROOT,NO,BATCH_C_DISAMBIGUATE_ROOT_SENSES
+5,бгъэ,бгъэ,6,root_adj;root_noun;root_verb,M-BGHA,бгъэ,unclassified,unspecified,unspecified,göğüs,V2_UNCLASSIFIED_vs_AM_MULTI_ROOT,NO,BATCH_C_DISAMBIGUATE_ROOT_SENSES
+6,бгы,бгы,3,prefix;root_noun,M-BGY,бгы,unclassified,unspecified,unspecified,bel,V2_UNCLASSIFIED_vs_AM_POLYSEMOUS_AFFIX_AND_ROOT,NO,BATCH_D_DISAMBIGUATE_AFFIX_VS_ROOT_HOMONYMS
+7,бжалэ,бжалэ,1,root_noun,M-BZHALE,бжалэ,unclassified,free,kabardian,"sarmaşık, liana",V2_UNCLASSIFIED_vs_AM_SINGLE_ROOT,NO,BATCH_A_CANDIDATE_LEXICAL_ROOT_ROLE_REVIEW
+8,бжьы,бжьы,7,root_noun;root_verb,M-BZHY,бжьы,unclassified,unspecified,both,"kenar, cevre, bel",V2_UNCLASSIFIED_vs_AM_MULTI_ROOT,NO,BATCH_C_DISAMBIGUATE_ROOT_SENSES
+9,бжьэ,бжьэ,4,root_noun;root_verb,M-BZHYE,бжьэ,unclassified,unspecified,unspecified,ari,V2_UNCLASSIFIED_vs_AM_MULTI_ROOT,NO,BATCH_C_DISAMBIGUATE_ROOT_SENSES
+10,бжэ,бжэ,6,root_noun;root_verb;suffix,M-BZHE,бжэ,unclassified,unspecified,unspecified,kapı,V2_UNCLASSIFIED_vs_AM_POLYSEMOUS_AFFIX_AND_ROOT,NO,BATCH_D_DISAMBIGUATE_AFFIX_VS_ROOT_HOMONYMS
+11,бзу,бзу,1,root_noun,M-BZU,бзу,unclassified,unspecified,both,kus,V2_UNCLASSIFIED_vs_AM_SINGLE_ROOT,NO,BATCH_A_CANDIDATE_LEXICAL_ROOT_ROLE_REVIEW
+12,бзы,бзы,2,root_adj;root_noun,M-BZY,бзы,unclassified,unspecified,kabardian,"Arı beyi, ana arı",V2_UNCLASSIFIED_vs_AM_MULTI_ROOT,NO,BATCH_C_DISAMBIGUATE_ROOT_SENSES
+13,бзэ,бзэ,5,root_adj;root_noun;root_verb;suffix,M-BZE,бзэ,unclassified,unspecified,both,"dil, lisan",V2_UNCLASSIFIED_vs_AM_POLYSEMOUS_AFFIX_AND_ROOT,NO,BATCH_D_DISAMBIGUATE_AFFIX_VS_ROOT_HOMONYMS
+14,бий,бий,1,root_adj,M-BIY,бий,unclassified,free,kabardian,"düşman, hasım",V2_UNCLASSIFIED_vs_AM_SINGLE_ROOT,NO,BATCH_A_CANDIDATE_LEXICAL_ROOT_ROLE_REVIEW
+15,бланэ,бланэ,1,root_adj,M-BLANE,бланэ,unclassified,free,kabardian,"güçlü, enerjik",V2_UNCLASSIFIED_vs_AM_SINGLE_ROOT,NO,BATCH_A_CANDIDATE_LEXICAL_ROOT_ROLE_REVIEW
+16,блэ,блэ,9,prefix;root_noun;root_verb;suffix,M-BLE,блэ,unclassified,unspecified,kabardian,yanindan,V2_UNCLASSIFIED_vs_AM_POLYSEMOUS_AFFIX_AND_ROOT,NO,BATCH_D_DISAMBIGUATE_AFFIX_VS_ROOT_HOMONYMS
+17,бы,бы,7,root_adj;root_noun;root_verb;unknown,M-BY,бы,unclassified,free,kabardian,"oyuk, çukur (bağlı kök)",V2_UNCLASSIFIED_vs_AM_MULTI_ROOT,NO,BATCH_C_DISAMBIGUATE_ROOT_SENSES
+18,быдэ,быдэ,1,root_adj,M-BYDE,-быдэ,unclassified,suffix,both,saglamlik/kuvvet eki,V2_UNCLASSIFIED_vs_AM_SINGLE_ROOT,NO,BATCH_A_CANDIDATE_LEXICAL_ROOT_ROLE_REVIEW
+19,бэ,бэ,6,root_noun;root_numeral;root_verb;suffix,M-BE,-бэ,unclassified,suffix,both,cokluk eki,V2_UNCLASSIFIED_vs_AM_POLYSEMOUS_AFFIX_AND_ROOT,NO,BATCH_D_DISAMBIGUATE_AFFIX_VS_ROOT_HOMONYMS
+20,вагъуэ,вагъуэ,1,root_noun,M-VAG,вагъуэ,unclassified,unspecified,kabardian,yildiz,V2_UNCLASSIFIED_vs_AM_SINGLE_ROOT,NO,BATCH_A_CANDIDATE_LEXICAL_ROOT_ROLE_REVIEW
+21,вакъэ,вакъэ,1,root_noun,M-VAK,вакъэ,unclassified,unspecified,kabardian,Ayakkabılar,V2_UNCLASSIFIED_vs_AM_SINGLE_ROOT,NO,BATCH_A_CANDIDATE_LEXICAL_ROOT_ROLE_REVIEW
+22,вей,вей,1,root_noun,M-VEY,вей,unclassified,free,kabardian,"gübre, dışkı",V2_UNCLASSIFIED_vs_AM_SINGLE_ROOT,NO,BATCH_A_CANDIDATE_LEXICAL_ROOT_ROLE_REVIEW
+23,вы,вы,6,prefix;root_adj;root_noun;root_verb,M-VY,вы,unclassified,unspecified,both,öküz,V2_UNCLASSIFIED_vs_AM_POLYSEMOUS_AFFIX_AND_ROOT,NO,BATCH_D_DISAMBIGUATE_AFFIX_VS_ROOT_HOMONYMS
+24,вэ,вэ,6,root_noun;root_verb;suffix,M-VE,вэ,unclassified,suffix,kabardian,"yığın, tınaz (-вэ soneki)",V2_UNCLASSIFIED_vs_AM_POLYSEMOUS_AFFIX_AND_ROOT,NO,BATCH_D_DISAMBIGUATE_AFFIX_VS_ROOT_HOMONYMS
+25,гей,гей,1,root_adj,M-GEY,гей,unclassified,free,kabardian,"alacalı, benekli",V2_UNCLASSIFIED_vs_AM_SINGLE_ROOT,NO,BATCH_A_CANDIDATE_LEXICAL_ROOT_ROLE_REVIEW
+26,гу,гу,7,prefix;root_noun;root_verb,M-GU;M-GU4,гу;гу,unclassified;unclassified,unspecified;unspecified,both;kabardian,"kalp, ic;yaninda",V2_UNCLASSIFIED_vs_AM_POLYSEMOUS_AFFIX_AND_ROOT,NO,BATCH_D_DISAMBIGUATE_AFFIX_VS_ROOT_HOMONYMS
+27,гуажьэ,гуажьэ,1,root_noun,M-GUAZHE,гуажьэ,unclassified,suffix,kabardian,"eklem, diz öğesi (лъэгуажьэ 'diz')",V2_UNCLASSIFIED_vs_AM_SINGLE_ROOT,NO,BATCH_A_CANDIDATE_LEXICAL_ROOT_ROLE_REVIEW
+28,гуу,гуу,1,root_noun,M-GUU,гуу,unclassified,free,kabardian,damızlık boğa,V2_UNCLASSIFIED_vs_AM_SINGLE_ROOT,NO,BATCH_A_CANDIDATE_LEXICAL_ROOT_ROLE_REVIEW
+29,гъу,гъу,12,root_noun;root_verb;suffix,M-GHU,-гъу,unclassified,suffix,both,ortaklik/eslik eki,V2_UNCLASSIFIED_vs_AM_POLYSEMOUS_AFFIX_AND_ROOT,NO,BATCH_D_DISAMBIGUATE_AFFIX_VS_ROOT_HOMONYMS
+30,гъуей,гъуей,1,suffix,M-GUEY,гъуей,unclassified,suffix,kabardian,"yapılması güç, zorluk bildiren sıfat soneki",V2_UNCLASSIFIED_vs_AM_SINGLE_AFFIX,NO,BATCH_B_CANDIDATE_AFFIX_ROLE_REVIEW
+31,гъуэ,гъуэ;гьуэ,15,prefix;root_adj;root_noun;root_verb;suffix,M-GHUE;M-GHUE2,гъуэ;-гъуэ,unclassified;unclassified,unspecified;suffix,both;both,"birliktelik, eslik;grup uyesi / katilimci eki",V2_UNCLASSIFIED_vs_AM_POLYSEMOUS_AFFIX_AND_ROOT,NO,BATCH_D_DISAMBIGUATE_AFFIX_VS_ROOT_HOMONYMS
+32,гъэ,гъэ;гьэ,6,prefix;root_noun;root_verb;suffix,M-GA;M-GHE;M-GHE2;M-GHE3,гъэ-;гъэ;-гъэ;-гъэ,unclassified;unclassified;unclassified;unclassified,prefix;suffix;suffix;suffix,both;both;both;both,"ettirgen (causative) oneki;tut-, iste-, arzu et-;soyut isim turetme eki;gecmis zaman eki",V2_UNCLASSIFIED_vs_AM_POLYSEMOUS_AFFIX_AND_ROOT,NO,BATCH_D_DISAMBIGUATE_AFFIX_VS_ROOT_HOMONYMS
+33,гы,гы,1,suffix,M-GY,гы,unclassified,suffix,kabardian,"ses, durum fiil soneki",V2_UNCLASSIFIED_vs_AM_SINGLE_AFFIX,NO,BATCH_B_CANDIDATE_AFFIX_ROLE_REVIEW
+34,гэ,гэ,1,suffix,M-GE,гэ,unclassified,suffix,kabardian,"yükseklik, nitelik sıfat soneki",V2_UNCLASSIFIED_vs_AM_SINGLE_AFFIX,NO,BATCH_B_CANDIDATE_AFFIX_ROLE_REVIEW
+35,да,да,2,suffix,M-DA,да,unclassified,suffix,kabardian,"eksiklik, bozulma bildiren fiil soneki",V2_UNCLASSIFIED_vs_AM_SINGLE_AFFIX,NO,BATCH_B_CANDIDATE_AFFIX_ROLE_REVIEW
+36,джажэ,джажэ,1,root_noun,M-DZHAZHE,джажэ,unclassified,suffix,kabardian,mahmuz (kuş ayağında),V2_UNCLASSIFIED_vs_AM_SINGLE_ROOT,NO,BATCH_A_CANDIDATE_LEXICAL_ROOT_ROLE_REVIEW
+37,джий,джий,1,root_noun,M-DZHIY,джий,unclassified,free,kabardian,"boğaz, gırtlak",V2_UNCLASSIFIED_vs_AM_SINGLE_ROOT,NO,BATCH_A_CANDIDATE_LEXICAL_ROOT_ROLE_REVIEW
+38,джэ,джэ,11,root_adj;root_noun;root_verb;suffix,M-DZHE,-джэ,unclassified,suffix,both,pekitme eki,V2_UNCLASSIFIED_vs_AM_POLYSEMOUS_AFFIX_AND_ROOT,NO,BATCH_D_DISAMBIGUATE_AFFIX_VS_ROOT_HOMONYMS
+39,дзажэ,дзажэ,1,root_noun,M-DZAZHE,дзажэ,unclassified,free,kabardian,kaburga kemiği,V2_UNCLASSIFIED_vs_AM_SINGLE_ROOT,NO,BATCH_A_CANDIDATE_LEXICAL_ROOT_ROLE_REVIEW
+40,дзей,дзей,1,root_noun,M-DZEY,дзей,unclassified,free,kabardian,"imece, ortak tarım işi",V2_UNCLASSIFIED_vs_AM_SINGLE_ROOT,NO,BATCH_A_CANDIDATE_LEXICAL_ROOT_ROLE_REVIEW
+41,дзуэ,дзуэ,1,root_verb,M-DZUE,дзуэ,unclassified,prefix,kabardian,"bent çek-, suyun önünü kes- (Adıgece)",V2_UNCLASSIFIED_vs_AM_SINGLE_ROOT,NO,BATCH_A_CANDIDATE_LEXICAL_ROOT_ROLE_REVIEW
+42,дзы,дзы,3,root_noun;root_verb,M-DZY,дзы,unclassified,suffix,kabardian,"göğüs, meme (bağlı/ikilemeli kök)",V2_UNCLASSIFIED_vs_AM_MULTI_ROOT,NO,BATCH_C_DISAMBIGUATE_ROOT_SENSES
+43,дзэ,дзэ,4,root_noun,M-DZE,дзэ,unclassified,unspecified,both,ordu,V2_UNCLASSIFIED_vs_AM_SINGLE_ROOT,NO,BATCH_A_CANDIDATE_LEXICAL_ROOT_ROLE_REVIEW
+44,дий,дий,2,root_noun;root_verb,M-DIY,дий,unclassified,suffix,kabardian,"uzuv bölümü, uzanma öğesi",V2_UNCLASSIFIED_vs_AM_MULTI_ROOT,NO,BATCH_C_DISAMBIGUATE_ROOT_SENSES
+45,ду,ду,1,root_noun,M-DU,ду,unclassified,free,kabardian,mısır ambarı (büyük örme sepet),V2_UNCLASSIFIED_vs_AM_SINGLE_ROOT,NO,BATCH_A_CANDIDATE_LEXICAL_ROOT_ROLE_REVIEW
+46,дыгъэ,дыгъэ,1,root_noun,M-DYG_1,дыгъэ,unclassified,unspecified,unspecified,gunes,V2_UNCLASSIFIED_vs_AM_SINGLE_ROOT,NO,BATCH_A_CANDIDATE_LEXICAL_ROOT_ROLE_REVIEW
+47,дыщэ,дыщэ,1,root_noun,M-DYSHA,дыщэ,unclassified,unspecified,unspecified,altin,V2_UNCLASSIFIED_vs_AM_SINGLE_ROOT,NO,BATCH_A_CANDIDATE_LEXICAL_ROOT_ROLE_REVIEW
+48,ж,ж,6,root_noun;suffix,M-ZH,-ж,unclassified,suffix,unspecified,REPET/REV,V2_UNCLASSIFIED_vs_AM_POLYSEMOUS_AFFIX_AND_ROOT,NO,BATCH_D_DISAMBIGUATE_AFFIX_VS_ROOT_HOMONYMS
+49,жагъыщэ,жагъыщэ,1,root_noun,M-ZHAGYSHCHE,жагъыщэ,unclassified,free,kabardian,"cazibe, albeni",V2_UNCLASSIFIED_vs_AM_SINGLE_ROOT,NO,BATCH_A_CANDIDATE_LEXICAL_ROOT_ROLE_REVIEW
+50,жан,жан,1,root_adj,M-ZHAN,-жан,unclassified,suffix,both,keskin,V2_UNCLASSIFIED_vs_AM_SINGLE_ROOT,NO,BATCH_A_CANDIDATE_LEXICAL_ROOT_ROLE_REVIEW
+51,жей,жей,1,root_noun,M-ZHEY,жей,unclassified,suffix,kabardian,"kalın iplik, saraç ipi öğesi",V2_UNCLASSIFIED_vs_AM_SINGLE_ROOT,NO,BATCH_A_CANDIDATE_LEXICAL_ROOT_ROLE_REVIEW
+52,жь,жь,5,suffix,M-ZHE;M-ZHY,-жь;-жь,unclassified;unclassified,suffix;suffix,both;both,buyutme/eski eki;buyutme/eski eki,V2_UNCLASSIFIED_vs_AM_SINGLE_AFFIX,NO,BATCH_B_CANDIDATE_AFFIX_ROLE_REVIEW
+53,жьагъуэ,жьагъуэ,1,root_noun,M-ZHAGUE,жьагъуэ,unclassified,free,kabardian,tırpan aparatı (dar biçim için),V2_UNCLASSIFIED_vs_AM_SINGLE_ROOT,NO,BATCH_A_CANDIDATE_LEXICAL_ROOT_ROLE_REVIEW
+54,жьей,жьей,1,suffix,M-ZHYEY,-жьей,unclassified,suffix,both,küçültme (diminutive) soneki,V2_UNCLASSIFIED_vs_AM_SINGLE_AFFIX,NO,BATCH_B_CANDIDATE_AFFIX_ROLE_REVIEW
+55,жьу,жьу,2,root_adj;root_verb,M-ZHU,жьу,unclassified,suffix,kabardian,"mahmurluk, uyku sersemliği öğesi (Adıgece)",V2_UNCLASSIFIED_vs_AM_MULTI_ROOT,NO,BATCH_C_DISAMBIGUATE_ROOT_SENSES
+56,жьы,жьы,7,root_adj;root_noun;root_verb;suffix,M-ZHYY,жьы,unclassified,unspecified,both,"eski, yaşlı",V2_UNCLASSIFIED_vs_AM_POLYSEMOUS_AFFIX_AND_ROOT,NO,BATCH_D_DISAMBIGUATE_AFFIX_VS_ROOT_HOMONYMS
+57,жьэ,жьэ,9,root_adj;root_noun;root_verb,M-ZHYE,жьэ,unclassified,unspecified,unspecified,agiz,V2_UNCLASSIFIED_vs_AM_MULTI_ROOT,NO,BATCH_C_DISAMBIGUATE_ROOT_SENSES
+58,жэм,жэм,1,root_noun,M-ZHAM,жэм,unclassified,unspecified,unspecified,inek,V2_UNCLASSIFIED_vs_AM_SINGLE_ROOT,NO,BATCH_A_CANDIDATE_LEXICAL_ROOT_ROLE_REVIEW
+59,забзэ,забзэ,1,root_noun,M-ZABZE,забзэ,unclassified,free,kabardian,"saban demiri, pulluk parçası",V2_UNCLASSIFIED_vs_AM_SINGLE_ROOT,NO,BATCH_A_CANDIDATE_LEXICAL_ROOT_ROLE_REVIEW
+60,зы,зы,8,prefix;root_adj;root_numeral;root_verb,M-ZY,зы-,unclassified,prefix,unspecified,dönüşlülük (reflexive) öneki,V2_UNCLASSIFIED_vs_AM_POLYSEMOUS_AFFIX_AND_ROOT,NO,BATCH_D_DISAMBIGUATE_AFFIX_VS_ROOT_HOMONYMS
+61,зэ,зэ,10,prefix;root_adj;root_noun;root_verb;suffix,M-ZA;M-ZE;M-ZE2,зэ-;зэ;зэ,unclassified;unclassified;unclassified,prefix;unspecified;unspecified,both;kabardian;kabardian,donuslu (reflexive) oneki;karsilikli;donusluluk,V2_UNCLASSIFIED_vs_AM_POLYSEMOUS_AFFIX_AND_ROOT,NO,BATCH_D_DISAMBIGUATE_AFFIX_VS_ROOT_HOMONYMS
+62,зэрыджэ,зэрыджэ,1,root_noun,M-ZERYDZHE,зэрыджэ,unclassified,free,kabardian,kartopu (bitki),V2_UNCLASSIFIED_vs_AM_SINGLE_ROOT,NO,BATCH_A_CANDIDATE_LEXICAL_ROOT_ROLE_REVIEW
+63,зэрэ,зэрэ,1,prefix,M-ZERE,зэрэ-,unclassified,prefix,unspecified,tarz / nasıl / karşılıklılık öneki,V2_UNCLASSIFIED_vs_AM_SINGLE_AFFIX,NO,BATCH_B_CANDIDATE_AFFIX_ROLE_REVIEW
+64,ин,ин,1,root_adj,M-IN,ин,unclassified,unspecified,unspecified,büyük; buyuk,V2_UNCLASSIFIED_vs_AM_SINGLE_ROOT,NO,BATCH_A_CANDIDATE_LEXICAL_ROOT_ROLE_REVIEW
+65,ку,ку,3,root_noun;root_verb,M-KU,ку,unclassified,free,kabardian,"orta, merkez, öz",V2_UNCLASSIFIED_vs_AM_MULTI_ROOT,NO,BATCH_C_DISAMBIGUATE_ROOT_SENSES
+66,куандэ,куандэ,1,root_noun,M-KUANDE,куандэ,unclassified,free,kabardian,"çalı, çalılık (Adıgece)",V2_UNCLASSIFIED_vs_AM_SINGLE_ROOT,NO,BATCH_A_CANDIDATE_LEXICAL_ROOT_ROLE_REVIEW
+67,куий,куий,1,root_adj,M-KUIY,куий,unclassified,free,kabardian,"kârlı, verimli, gelir getiren",V2_UNCLASSIFIED_vs_AM_SINGLE_ROOT,NO,BATCH_A_CANDIDATE_LEXICAL_ROOT_ROLE_REVIEW
+68,куэ,куэ,2,root_noun,M-K1UE;M-KUE,-кӀуэ;куэ,unclassified;unclassified,suffix;free,both;kabardian,"meslek adi turetme eki;darı (ху 'darı' varyantı, bağlı kök)",V2_UNCLASSIFIED_vs_AM_SINGLE_ROOT,YES,BATCH_A_CANDIDATE_LEXICAL_ROOT_ROLE_REVIEW_CHECK_PALOCHKA
+69,куэд,куэд,1,root_numeral,M-K1UED,-кӀуэд,unclassified,suffix,both,kaybolma eki,V2_UNCLASSIFIED_vs_AM_SINGLE_ROOT,YES,BATCH_A_CANDIDATE_LEXICAL_ROOT_ROLE_REVIEW_CHECK_PALOCHKA
+70,кхъуэ,кхъуэ,5,root_noun;root_verb,M-KKHUE,кхъуэ,unclassified,free,kabardian,domuz,V2_UNCLASSIFIED_vs_AM_MULTI_ROOT,NO,BATCH_C_DISAMBIGUATE_ROOT_SENSES
+71,къа,къа,2,prefix,M-QA,къа,unclassified,unspecified,unspecified,yönelme/yaklaşma öneki,V2_UNCLASSIFIED_vs_AM_SINGLE_AFFIX,NO,BATCH_B_CANDIDATE_AFFIX_ROLE_REVIEW
+72,къуа,къуа,1,prefix,M-KUA,къуа,unclassified,prefix,kabardian,"esmer, koyu ten öğesi (къуапцӀэ)",V2_UNCLASSIFIED_vs_AM_SINGLE_AFFIX,NO,BATCH_B_CANDIDATE_AFFIX_ROLE_REVIEW
+73,къуентхъ,къуентхъ,1,root_noun,M-KUENTKH,къуентхъ,unclassified,free,kabardian,ganimet (eski),V2_UNCLASSIFIED_vs_AM_SINGLE_ROOT,NO,BATCH_A_CANDIDATE_LEXICAL_ROOT_ROLE_REVIEW
+74,къуэ,къуэ,17,prefix;root_adj;root_noun;root_verb;suffix,M-KUE4,къуэ,unclassified,unspecified,kabardian,yaninda,V2_UNCLASSIFIED_vs_AM_POLYSEMOUS_AFFIX_AND_ROOT,NO,BATCH_D_DISAMBIGUATE_AFFIX_VS_ROOT_HOMONYMS
+75,къы,къы,8,prefix;root_noun;root_verb,M-QE,къы-,unclassified,prefix,unspecified,DIR/ABL,V2_UNCLASSIFIED_vs_AM_POLYSEMOUS_AFFIX_AND_ROOT,NO,BATCH_D_DISAMBIGUATE_AFFIX_VS_ROOT_HOMONYMS
+76,къым,къым,1,suffix,M-K1YM,-къым,unclassified,suffix,unspecified,NEG,V2_UNCLASSIFIED_vs_AM_SINGLE_AFFIX,NO,BATCH_B_CANDIDATE_AFFIX_ROLE_REVIEW
+77,л,л,6,root_adj;suffix,M-L1,-лӀ,unclassified,suffix,both,adam/kisi eki,V2_UNCLASSIFIED_vs_AM_POLYSEMOUS_AFFIX_AND_ROOT,YES,BATCH_D_DISAMBIGUATE_AFFIX_VS_ROOT_HOMONYMS_CHECK_PALOCHKA
+78,лагъэ,лагъэ,1,root_noun,M-LAGE,лагъэ,unclassified,free,kabardian,tabak (Adıgece),V2_UNCLASSIFIED_vs_AM_SINGLE_ROOT,NO,BATCH_A_CANDIDATE_LEXICAL_ROOT_ROLE_REVIEW
+79,лу,лу,1,root_noun,M-LU,лу,unclassified,prefix,kabardian,"hamur, ekmek öğesi (хьэлу, хьалыгъу)",V2_UNCLASSIFIED_vs_AM_SINGLE_ROOT,NO,BATCH_A_CANDIDATE_LEXICAL_ROOT_ROLE_REVIEW
+80,лъантхъуэ,лъантхъуэ,1,root_noun,M-LANTKHUE,лъантхъуэ,unclassified,suffix,kabardian,dallı askı direği öğesi,V2_UNCLASSIFIED_vs_AM_SINGLE_ROOT,NO,BATCH_A_CANDIDATE_LEXICAL_ROOT_ROLE_REVIEW
+81,лы,лы,3,root_adj;root_noun;root_verb,M-LIY;M-LY,лӀы;лы,unclassified;unclassified,unspecified;unspecified,unspecified;unspecified,"erkek, adam, koca;et",V2_UNCLASSIFIED_vs_AM_MULTI_ROOT,YES,BATCH_C_DISAMBIGUATE_ROOT_SENSES_CHECK_PALOCHKA
+82,м,м,2,suffix;unknown,M-M,-м,unclassified,suffix,both,ergatif (oblik) eki,V2_UNCLASSIFIED_vs_AM_OTHER,NO,BATCH_E_MANUAL_HEADING_AND_OCR_REVIEW
+83,мазэ,мазэ,1,root_noun,M-MAZ,мазэ,unclassified,unspecified,both,ay,V2_UNCLASSIFIED_vs_AM_SINGLE_ROOT,NO,BATCH_A_CANDIDATE_LEXICAL_ROOT_ROLE_REVIEW
+84,мастэ,мастэ,1,root_noun,M-MASTE,мастэ,unclassified,free,kabardian,iğne,V2_UNCLASSIFIED_vs_AM_SINGLE_ROOT,NO,BATCH_A_CANDIDATE_LEXICAL_ROOT_ROLE_REVIEW
+85,мей,мей,1,suffix,M-MEY,мей,unclassified,suffix,kabardian,"yetersizlik, eksiklik sıfat soneki",V2_UNCLASSIFIED_vs_AM_SINGLE_AFFIX,NO,BATCH_B_CANDIDATE_AFFIX_ROLE_REVIEW
+86,ми,ми,1,unknown,M-MI,ми,unclassified,suffix,kabardian,"-sa bile, -se de (ödünleme birleşik soneki)",V2_UNCLASSIFIED_vs_AM_OTHER,NO,BATCH_E_MANUAL_HEADING_AND_OCR_REVIEW
+87,мывэ,мывэ,1,root_noun,M-MYV,мывэ,unclassified,unspecified,unspecified,tas,V2_UNCLASSIFIED_vs_AM_SINGLE_ROOT,NO,BATCH_A_CANDIDATE_LEXICAL_ROOT_ROLE_REVIEW
+88,мыл,мыл,1,root_noun,M-MYL,мыл,unclassified,unspecified,kabardian,BUZCU,V2_UNCLASSIFIED_vs_AM_SINGLE_ROOT,NO,BATCH_A_CANDIDATE_LEXICAL_ROOT_ROLE_REVIEW
+89,мыщэ,мыщэ,1,root_noun,M-MYSHA,мыщэ,unclassified,unspecified,unspecified,ayi,V2_UNCLASSIFIED_vs_AM_SINGLE_ROOT,NO,BATCH_A_CANDIDATE_LEXICAL_ROOT_ROLE_REVIEW
+90,мэз,мэз,1,root_noun,M-MEZ,мэз,unclassified,unspecified,both,orman,V2_UNCLASSIFIED_vs_AM_SINGLE_ROOT,NO,BATCH_A_CANDIDATE_LEXICAL_ROOT_ROLE_REVIEW
+91,ней,ней,1,suffix,M-NEY,ней,unclassified,suffix,kabardian,"kez, defa (katlama sayı zarfı soneki)",V2_UNCLASSIFIED_vs_AM_SINGLE_AFFIX,NO,BATCH_B_CANDIDATE_AFFIX_ROLE_REVIEW
+92,ну,ну,2,suffix,M-NU,ну,unclassified,suffix,kabardian,"kalkık, ucu yukarı nitelik soneki",V2_UNCLASSIFIED_vs_AM_SINGLE_AFFIX,NO,BATCH_B_CANDIDATE_AFFIX_ROLE_REVIEW
+93,ншэ,ншэ,1,suffix,M-NSHE;M-NSHE2,ншэ;-ншэ,unclassified;unclassified,unspecified;suffix,both;both,"-siz, yokluk;yokluk eki (-siz)",V2_UNCLASSIFIED_vs_AM_SINGLE_AFFIX,NO,BATCH_B_CANDIDATE_AFFIX_ROLE_REVIEW
+94,ныбжь,ныбжь,1,root_noun,M-NYBZHY,ныбжь,unclassified,free,both,"yas, omur (kok)",V2_UNCLASSIFIED_vs_AM_SINGLE_ROOT,NO,BATCH_A_CANDIDATE_LEXICAL_ROOT_ROLE_REVIEW
+95,ныбэ,ныбэ,1,root_noun,M-NYBA,ныбэ,unclassified,unspecified,unspecified,karin,V2_UNCLASSIFIED_vs_AM_SINGLE_ROOT,NO,BATCH_A_CANDIDATE_LEXICAL_ROOT_ROLE_REVIEW
+96,нэ,нэ,9,prefix;root_noun;root_verb;suffix,M-NE;M-NE2,нэ;нэ,unclassified;unclassified,unspecified;unspecified,both;kabardian,goz;konusandan uzaga,V2_UNCLASSIFIED_vs_AM_POLYSEMOUS_AFFIX_AND_ROOT,NO,BATCH_D_DISAMBIGUATE_AFFIX_VS_ROOT_HOMONYMS
+97,пабжьэ,пабжьэ,1,root_noun,M-PABZHE,пабжьэ,unclassified,free,kabardian,"sık ve yüksek otluk, çalılık",V2_UNCLASSIFIED_vs_AM_SINGLE_ROOT,NO,BATCH_A_CANDIDATE_LEXICAL_ROOT_ROLE_REVIEW
+98,плъы,плъы,2,root_adj;root_verb,M-PLY,плъы,unclassified,infix,kabardian,"kırmızı, kızıl (kök)",V2_UNCLASSIFIED_vs_AM_MULTI_ROOT,NO,BATCH_C_DISAMBIGUATE_ROOT_SENSES
+99,пс,пс,1,suffix,M-PS,-пс,unclassified,suffix,both,serit/bag/sivi eki,V2_UNCLASSIFIED_vs_AM_SINGLE_AFFIX,NO,BATCH_B_CANDIDATE_AFFIX_ROLE_REVIEW
+100,псы,псы,10,root_adj;root_noun;root_verb,M-PSY,псы,unclassified,unspecified,both,su,V2_UNCLASSIFIED_vs_AM_MULTI_ROOT,NO,BATCH_C_DISAMBIGUATE_ROOT_SENSES
+101,псэ,псэ,3,root_noun;root_verb,M-PSE,псэ,unclassified,unspecified,both,"can, hayat",V2_UNCLASSIFIED_vs_AM_MULTI_ROOT,NO,BATCH_C_DISAMBIGUATE_ROOT_SENSES
+102,пуд,пуд,1,root_verb,M-PUD,пуд,unclassified,free,kabardian,"ucuz, değersiz",V2_UNCLASSIFIED_vs_AM_SINGLE_ROOT,NO,BATCH_A_CANDIDATE_LEXICAL_ROOT_ROLE_REVIEW
+103,пх,пх,1,prefix,M-PKH,пх,unclassified,prefix,kabardian,"içinden, arasından geçerek (yön öneki)",V2_UNCLASSIFIED_vs_AM_SINGLE_AFFIX,NO,BATCH_B_CANDIDATE_AFFIX_ROLE_REVIEW
+104,пхъу,пхъу,3,root_noun;root_verb,M-PXU,пхъу,unclassified,unspecified,unspecified,kiz ; kiz,V2_UNCLASSIFIED_vs_AM_MULTI_ROOT,NO,BATCH_C_DISAMBIGUATE_ROOT_SENSES
+105,пхъэ,пхъэ,4,root_noun;root_verb;suffix,M-PKHA;M-PKHE,пхъэ;-пхъэ,unclassified;unclassified,unspecified;suffix,unspecified;unspecified,"odun, tahta;malzeme / nesne yapım soneki",V2_UNCLASSIFIED_vs_AM_POLYSEMOUS_AFFIX_AND_ROOT,NO,BATCH_D_DISAMBIGUATE_AFFIX_VS_ROOT_HOMONYMS
+106,пхы,пхы,2,prefix;root_verb,M-PKHY,пхы,unclassified,unspecified,kabardian,icinden,V2_UNCLASSIFIED_vs_AM_POLYSEMOUS_AFFIX_AND_ROOT,NO,BATCH_D_DISAMBIGUATE_AFFIX_VS_ROOT_HOMONYMS
+107,пшэ,пшэ,4,root_noun;root_verb,M-PSHE,пшэ,unclassified,unspecified,kabardian,BULUT,V2_UNCLASSIFIED_vs_AM_MULTI_ROOT,NO,BATCH_C_DISAMBIGUATE_ROOT_SENSES
+108,пщэ,пщэ,4,root_adverb;root_noun;root_verb,M-PSHCH1E;M-PSHCHE,пщӀэ;пщэ,unclassified;unclassified,suffix;unspecified,kabardian;unspecified,"öz, çekirdek, iç kısım öğesi;boyun",V2_UNCLASSIFIED_vs_AM_MULTI_ROOT,YES,BATCH_C_DISAMBIGUATE_ROOT_SENSES_CHECK_PALOCHKA
+109,пэ,пэ,5,prefix;root_adj;root_noun;suffix,M-P1E;M-PE;M-PE3,пӀэ;пэ;пэ,unclassified;unclassified;unclassified,unspecified;unspecified;unspecified,both;both;kabardian,"yer, mekan;burun, on;on, karsi",V2_UNCLASSIFIED_vs_AM_POLYSEMOUS_AFFIX_AND_ROOT,YES,BATCH_D_DISAMBIGUATE_AFFIX_VS_ROOT_HOMONYMS_CHECK_PALOCHKA
+110,р,р,5,suffix;unknown,M-R,-р,unclassified,suffix,both,nominatif (absolutif) eki,V2_UNCLASSIFIED_vs_AM_OTHER,NO,BATCH_E_MANUAL_HEADING_AND_OCR_REVIEW
+111,рей,рей,2,suffix,M-REY,рей,unclassified,suffix,kabardian,"yatkınlık, alışkanlık bildiren sıfat soneki",V2_UNCLASSIFIED_vs_AM_SINGLE_AFFIX,NO,BATCH_B_CANDIDATE_AFFIX_ROLE_REVIEW
+112,ри,ри,1,suffix,M-RI,ри,unclassified,suffix,kabardian,"ve, -ip (sıralama bağlaç soneki)",V2_UNCLASSIFIED_vs_AM_SINGLE_AFFIX,NO,BATCH_B_CANDIDATE_AFFIX_ROLE_REVIEW
+113,рэ,рэ,5,suffix;unknown,M-RE,-рэ,unclassified,suffix,unspecified,COORD,V2_UNCLASSIFIED_vs_AM_OTHER,NO,BATCH_E_MANUAL_HEADING_AND_OCR_REVIEW
+114,сабэ,сабэ,1,root_noun,M-SABE,сабэ,unclassified,free,kabardian,toz,V2_UNCLASSIFIED_vs_AM_SINGLE_ROOT,NO,BATCH_A_CANDIDATE_LEXICAL_ROOT_ROLE_REVIEW
+115,сей,сей,1,root_verb,M-SEY,сей,unclassified,prefix,kabardian,"dol-, düzgünce doldurul-",V2_UNCLASSIFIED_vs_AM_SINGLE_ROOT,NO,BATCH_A_CANDIDATE_LEXICAL_ROOT_ROLE_REVIEW
+116,сы,сы,14,particle;prefix;root_adj;root_noun;root_pronoun;root_verb,M-SY,сы-,unclassified,prefix,unspecified,1SG,V2_UNCLASSIFIED_vs_AM_POLYSEMOUS_AFFIX_AND_ROOT,NO,BATCH_D_DISAMBIGUATE_AFFIX_VS_ROOT_HOMONYMS
+117,та,та,1,suffix,M-T1A,тӀа,unclassified,suffix,kabardian,-тӀэ sonekinin ünlüsü genişlemiş biçimi,V2_UNCLASSIFIED_vs_AM_SINGLE_AFFIX,YES,BATCH_B_CANDIDATE_AFFIX_ROLE_REVIEW_CHECK_PALOCHKA
+118,тадэ,тадэ,1,root_verb,M-TADE,тадэ,unclassified,prefix,kabardian,"nemden çürü-, kızışıp bozul-",V2_UNCLASSIFIED_vs_AM_SINGLE_ROOT,NO,BATCH_A_CANDIDATE_LEXICAL_ROOT_ROLE_REVIEW
+119,те,те,1,prefix,M-TE,те-,unclassified,prefix,unspecified,SUPER/SUPERESS,V2_UNCLASSIFIED_vs_AM_SINGLE_AFFIX,NO,BATCH_B_CANDIDATE_AFFIX_ROLE_REVIEW
+120,тху,тху,1,root_numeral,M-TKHU,тху,unclassified,free,kabardian,beş (sayı kökü),V2_UNCLASSIFIED_vs_AM_SINGLE_ROOT,NO,BATCH_A_CANDIDATE_LEXICAL_ROOT_ROLE_REVIEW
+121,тхъэ,тхъэ;тхьэ,7,root_noun;root_verb,M-TKH,тхьэ,unclassified,unspecified,unspecified,"tanri; Tanri, yaratici",V2_UNCLASSIFIED_vs_AM_MULTI_ROOT,NO,BATCH_C_DISAMBIGUATE_ROOT_SENSES
+122,тхы,тхы,2,root_noun;root_verb,M-TKHY,тхы,unclassified,unspecified,unspecified,omurga,V2_UNCLASSIFIED_vs_AM_MULTI_ROOT,NO,BATCH_C_DISAMBIGUATE_ROOT_SENSES
+123,тхэ,тхэ,3,root_noun;root_verb,M-TKHE,тхэ,unclassified,unspecified,kabardian,yazı,V2_UNCLASSIFIED_vs_AM_MULTI_ROOT,NO,BATCH_C_DISAMBIGUATE_ROOT_SENSES
+124,тэ,тэ,5,root_adj;root_verb;suffix,M-T1E,тӀэ,unclassified,suffix,kabardian,"çamur, balçık, yapışkanlık öğesi",V2_UNCLASSIFIED_vs_AM_POLYSEMOUS_AFFIX_AND_ROOT,YES,BATCH_D_DISAMBIGUATE_AFFIX_VS_ROOT_HOMONYMS_CHECK_PALOCHKA
+125,тэмэ,тэмэ,1,unknown,M-TEME,-тэмэ,unclassified,suffix,kabardian,gerçek dışı şart eki (-seydi/-saydı),V2_UNCLASSIFIED_vs_AM_OTHER,NO,BATCH_E_MANUAL_HEADING_AND_OCR_REVIEW
+126,уай,уай,1,interjection,M-UAY,уай,unclassified,free,kabardian,"eyvah, oy (ünlem)",V2_UNCLASSIFIED_vs_AM_SINGLE_FUNC,NO,BATCH_B_CANDIDATE_FUNC_WORD_REVIEW
+127,унэ,унэ,1,root_noun,M-UNE,унэ,unclassified,unspecified,both,ev,V2_UNCLASSIFIED_vs_AM_SINGLE_ROOT,NO,BATCH_A_CANDIDATE_LEXICAL_ROOT_ROLE_REVIEW
+128,уы,уы,2,prefix,M-UY,уы,unclassified,unspecified,kabardian,faktitif (yapmak),V2_UNCLASSIFIED_vs_AM_SINGLE_AFFIX,NO,BATCH_B_CANDIDATE_AFFIX_ROLE_REVIEW
+129,уэ,уэ,7,root_noun;root_pronoun;root_verb;suffix;unknown,M-1UE;M-1UE-2;M-WE,Ӏуэ;Ӏуэ;-уэ,unclassified;unclassified;unclassified,unspecified;unspecified;suffix,kabardian;unspecified;both,"soylemek;agiz, on;zarf (durum) eki",V2_UNCLASSIFIED_vs_AM_POLYSEMOUS_AFFIX_AND_ROOT,YES,BATCH_D_DISAMBIGUATE_AFFIX_VS_ROOT_HOMONYMS_CHECK_PALOCHKA
+130,фо,фо,1,root_noun,M-FO,фо,unclassified,unspecified,both,bal,V2_UNCLASSIFIED_vs_AM_SINGLE_ROOT,NO,BATCH_A_CANDIDATE_LEXICAL_ROOT_ROLE_REVIEW
+131,фы,фы,8,prefix;root_adj;root_noun;root_verb,M-FIY;M-FY,фӀы;фы-,unclassified;unclassified,unspecified;prefix,unspecified;unspecified,iyi;2PL,V2_UNCLASSIFIED_vs_AM_POLYSEMOUS_AFFIX_AND_ROOT,YES,BATCH_D_DISAMBIGUATE_AFFIX_VS_ROOT_HOMONYMS_CHECK_PALOCHKA
+132,фыз,фыз,1,root_noun,M-FYZ,фыз,unclassified,free,kabardian,"kadın, eş",V2_UNCLASSIFIED_vs_AM_SINGLE_ROOT,NO,BATCH_A_CANDIDATE_LEXICAL_ROOT_ROLE_REVIEW
+133,хабзэ,хабзэ,1,root_noun,M-KHABZE,хабзэ,unclassified,unspecified,unspecified,"gelenek, orf, kural",V2_UNCLASSIFIED_vs_AM_SINGLE_ROOT,NO,BATCH_A_CANDIDATE_LEXICAL_ROOT_ROLE_REVIEW
+134,хей,хей,1,root_adj,M-KHEY,хей,unclassified,free,kabardian,"masum, suçsuz",V2_UNCLASSIFIED_vs_AM_SINGLE_ROOT,NO,BATCH_A_CANDIDATE_LEXICAL_ROOT_ROLE_REVIEW
+135,хуабэ,хуабэ,1,root_adj,M-KHUABE,хуабэ,unclassified,free,kabardian,"sıcak, ılık; sıcaklık",V2_UNCLASSIFIED_vs_AM_SINGLE_ROOT,NO,BATCH_A_CANDIDATE_LEXICAL_ROOT_ROLE_REVIEW
+136,хуей,хуей,1,root_adj,M-KHUEY,хуей,unclassified,free,kabardian,"açıklık, çayır, düzlük",V2_UNCLASSIFIED_vs_AM_SINGLE_ROOT,NO,BATCH_A_CANDIDATE_LEXICAL_ROOT_ROLE_REVIEW
+137,хуы,хуы,2,prefix,M-KHUY,хуы,unclassified,prefix,kabardian,"için, yararına (хуэ- versiyon öneki varyantı)",V2_UNCLASSIFIED_vs_AM_SINGLE_AFFIX,NO,BATCH_B_CANDIDATE_AFFIX_ROLE_REVIEW
+138,хуэ,хуэ,18,prefix;root_adj;root_noun;root_verb;suffix,M-KHUE3;M-XWA;M-XWE,хуэ;хуэ-;-хуэ,unclassified;unclassified;unclassified,unspecified;prefix;suffix,kabardian;both;both,icin (versiyon/potansiyel);faydalanma (benefactive) oneki;es zamanlilik eki,V2_UNCLASSIFIED_vs_AM_POLYSEMOUS_AFFIX_AND_ROOT,NO,BATCH_D_DISAMBIGUATE_AFFIX_VS_ROOT_HOMONYMS
+139,хъ,хь,1,suffix,M-KH,хь,unclassified,suffix,kabardian,"uzunluk, boyut soneki (кӀыхь 'uzun')",V2_UNCLASSIFIED_vs_AM_SINGLE_AFFIX,NO,BATCH_B_CANDIDATE_AFFIX_ROLE_REVIEW
+140,хъабыкъуэ,хьабыкъуэ,1,root_noun,M-KHABYKUE,хьабыкъуэ,unclassified,free,kabardian,ebegümeci (bitki),V2_UNCLASSIFIED_vs_AM_SINGLE_ROOT,NO,BATCH_A_CANDIDATE_LEXICAL_ROOT_ROLE_REVIEW
+141,хъатэ,хъатэ,1,root_adj,M-KHATE,хъатэ,unclassified,free,kabardian,"azıcık, bir parça (eski)",V2_UNCLASSIFIED_vs_AM_SINGLE_ROOT,NO,BATCH_A_CANDIDATE_LEXICAL_ROOT_ROLE_REVIEW
+142,хъий,хъий,3,root_noun,M-KHIY,хъий,unclassified,free,kabardian,harman öbeği öğesi (лъэхъий),V2_UNCLASSIFIED_vs_AM_SINGLE_ROOT,NO,BATCH_A_CANDIDATE_LEXICAL_ROOT_ROLE_REVIEW
+143,хъу,хъу,14,root_adj;root_noun;root_verb;suffix,M-KHUE,-хъу,unclassified,suffix,both,olma/donusme eki,V2_UNCLASSIFIED_vs_AM_POLYSEMOUS_AFFIX_AND_ROOT,NO,BATCH_D_DISAMBIGUATE_AFFIX_VS_ROOT_HOMONYMS
+144,хъуат,хъуат,1,root_noun,M-KHUAT,хъуат,unclassified,free,kabardian,"dere yatağı, yar, vadi (Adıgece)",V2_UNCLASSIFIED_vs_AM_SINGLE_ROOT,NO,BATCH_A_CANDIDATE_LEXICAL_ROOT_ROLE_REVIEW
+145,хъуу,хъуу,1,root_noun,M-KHUU,хъуу,unclassified,free,kabardian,"derin yar, uçurumlu vadi",V2_UNCLASSIFIED_vs_AM_SINGLE_ROOT,NO,BATCH_A_CANDIDATE_LEXICAL_ROOT_ROLE_REVIEW
+146,хъуэ,хъуэ,10,root_noun;root_verb;suffix,M-XHUE,-хъуэ,unclassified,suffix,both,yer/mekan eki,V2_UNCLASSIFIED_vs_AM_POLYSEMOUS_AFFIX_AND_ROOT,NO,BATCH_D_DISAMBIGUATE_AFFIX_VS_ROOT_HOMONYMS
+147,хъэ,хъэ;хь(э);хьэ,10,root_adj;root_adverb;root_noun;root_verb;suffix,M-HAE,хьэ,unclassified,unspecified,unspecified,kopek,V2_UNCLASSIFIED_vs_AM_POLYSEMOUS_AFFIX_AND_ROOT,NO,BATCH_D_DISAMBIGUATE_AFFIX_VS_ROOT_HOMONYMS
+148,хы,хы,4,prefix;root_noun;root_numeral;suffix,M-KHY,хы,unclassified,unspecified,both,"deniz, okyanus",V2_UNCLASSIFIED_vs_AM_POLYSEMOUS_AFFIX_AND_ROOT,NO,BATCH_D_DISAMBIGUATE_AFFIX_VS_ROOT_HOMONYMS
+149,хэ,хэ,10,prefix;root_noun;root_pronoun;root_verb;suffix,M-KHE;M-XA,хэ-;-хэ,unclassified;unclassified,prefix;suffix,unspecified;both,IN/INESS;cogul eki,V2_UNCLASSIFIED_vs_AM_POLYSEMOUS_AFFIX_AND_ROOT,NO,BATCH_D_DISAMBIGUATE_AFFIX_VS_ROOT_HOMONYMS
+150,ца,ца,1,suffix,M-TS1A;M-TSA,цӀа;ца,unclassified;unclassified,suffix;suffix,kabardian;kabardian,"sırt, yüzey, üst kısım öğesi;-цэ bolluk/sahiplik sonekinin ünlüsü genişlemiş biçimi",V2_UNCLASSIFIED_vs_AM_SINGLE_AFFIX,YES,BATCH_B_CANDIDATE_AFFIX_ROLE_REVIEW_CHECK_PALOCHKA
+151,цы,цы,1,root_noun,M-TS1Y;M-TSY,цӀы;цы,unclassified;unclassified,free;unspecified,kabardian;both,"iç öz, ilik (bağlı kök);kil, tuy",V2_UNCLASSIFIED_vs_AM_SINGLE_ROOT,YES,BATCH_A_CANDIDATE_LEXICAL_ROOT_ROLE_REVIEW_CHECK_PALOCHKA
+152,цэ,цэ,2,suffix,M-TS1E;M-TSE,цӀэ;цэ,unclassified;unclassified,free;suffix,kabardian;kabardian,"ad, isim;bolluk/sahiplik sıfat eki (< цы 'yün')",V2_UNCLASSIFIED_vs_AM_SINGLE_AFFIX,YES,BATCH_B_CANDIDATE_AFFIX_ROLE_REVIEW_CHECK_PALOCHKA
+153,чей,чей,1,root_noun,M-CHEY,чей,unclassified,free,kabardian,"fıçı, büyük ahşap tekne",V2_UNCLASSIFIED_vs_AM_SINGLE_ROOT,NO,BATCH_A_CANDIDATE_LEXICAL_ROOT_ROLE_REVIEW
+154,чы,чы,4,root_noun;root_verb,M-CHY,чы,unclassified,free,kabardian,"çalı çırpı, ince dal, çubuk",V2_UNCLASSIFIED_vs_AM_MULTI_ROOT,NO,BATCH_C_DISAMBIGUATE_ROOT_SENSES
+155,чэ,чэ,4,prefix;root_adj;root_noun;root_verb,M-CH1E;M-CHA;M-CHE,чӀэ;-чӀэ;чэ,unclassified;unclassified;unclassified,unspecified;suffix;unspecified,kabardian;both;adyghe,altinda;enstrümantal (vasita) eki;Dalak,V2_UNCLASSIFIED_vs_AM_POLYSEMOUS_AFFIX_AND_ROOT,YES,BATCH_D_DISAMBIGUATE_AFFIX_VS_ROOT_HOMONYMS_CHECK_PALOCHKA
+156,шакъыр,шакъыр,1,root_adj,M-SHAKYR,шакъыр,unclassified,free,kabardian,"topak, yumru, küme",V2_UNCLASSIFIED_vs_AM_SINGLE_ROOT,NO,BATCH_A_CANDIDATE_LEXICAL_ROOT_ROLE_REVIEW
+157,шху,шху,3,root_noun;suffix,M-SHKHU,шху,unclassified,free,kabardian,"leğen kemiği, kalça (anatomik kök)",V2_UNCLASSIFIED_vs_AM_POLYSEMOUS_AFFIX_AND_ROOT,NO,BATCH_D_DISAMBIGUATE_AFFIX_VS_ROOT_HOMONYMS
+158,шхуэ,шхуэ,4,root_adj;root_noun;suffix,M-SHXUE,-шхуэ,unclassified,suffix,both,"buyuk, yasli, ulu",V2_UNCLASSIFIED_vs_AM_POLYSEMOUS_AFFIX_AND_ROOT,NO,BATCH_D_DISAMBIGUATE_AFFIX_VS_ROOT_HOMONYMS
+159,шхэ,шхэ,2,root_verb,M-SHKHE,шхэ,unclassified,unspecified,adyghe,BOĞAZLI,V2_UNCLASSIFIED_vs_AM_SINGLE_ROOT,NO,BATCH_A_CANDIDATE_LEXICAL_ROOT_ROLE_REVIEW
+160,шы,шы,12,root_noun;root_verb,M-SHY,шы,unclassified,unspecified,unspecified,at,V2_UNCLASSIFIED_vs_AM_MULTI_ROOT,NO,BATCH_C_DISAMBIGUATE_ROOT_SENSES
+161,шэ,шэ,11,root_noun;root_verb;suffix,M-SHE2,шэ,unclassified,unspecified,adyghe,süt,V2_UNCLASSIFIED_vs_AM_POLYSEMOUS_AFFIX_AND_ROOT,NO,BATCH_D_DISAMBIGUATE_AFFIX_VS_ROOT_HOMONYMS
+162,шэнт,шэнт,1,root_noun,M-SHENT,шэнт,unclassified,unspecified,unspecified,sandalye,V2_UNCLASSIFIED_vs_AM_SINGLE_ROOT,NO,BATCH_A_CANDIDATE_LEXICAL_ROOT_ROLE_REVIEW
+163,щ,щ,10,prefix;suffix;unknown,M-SHCH;M-SHCH1;M-SHCH2,-щ;щӀ;-щ,unclassified;unclassified;unclassified,suffix;prefix;suffix,both;kabardian;both,"yer/mekan turetme eki;altında, altından; dolaylı nesne öneki;meslek/mesguliyet eki",V2_UNCLASSIFIED_vs_AM_OTHER,YES,BATCH_E_MANUAL_HEADING_AND_OCR_REVIEW_CHECK_PALOCHKA
+164,щауэ,щауэ,1,root_noun,M-SHCHAUE,щауэ,unclassified,free,kabardian,"delikanlı, genç erkek; damat",V2_UNCLASSIFIED_vs_AM_SINGLE_ROOT,NO,BATCH_A_CANDIDATE_LEXICAL_ROOT_ROLE_REVIEW
+165,щу,щу,1,root_noun,M-SHCHU,щу,unclassified,free,kabardian,arı kuşu,V2_UNCLASSIFIED_vs_AM_SINGLE_ROOT,NO,BATCH_A_CANDIDATE_LEXICAL_ROOT_ROLE_REVIEW
+166,щхъуэ,щхъуэ,2,root_adj,M-SHCHXUE,щхъуэ,unclassified,unspecified,both,mavi,V2_UNCLASSIFIED_vs_AM_SINGLE_ROOT,NO,BATCH_A_CANDIDATE_LEXICAL_ROOT_ROLE_REVIEW
+167,щхъы,щхъы;щхьы,2,root_verb,M-SHCHKHY,щхьы,unclassified,suffix,kabardian,"benzerlik, eşlik öğesi (ещхь 'benzer')",V2_UNCLASSIFIED_vs_AM_SINGLE_ROOT,NO,BATCH_A_CANDIDATE_LEXICAL_ROOT_ROLE_REVIEW
+168,щхъэ,щхъэ;щхьэ,3,root_adj;root_noun;root_verb,M-SHHYE,щхьэ,unclassified,unspecified,both,bas,V2_UNCLASSIFIED_vs_AM_MULTI_ROOT,NO,BATCH_C_DISAMBIGUATE_ROOT_SENSES
+169,щы,щы,18,prefix;root_adj;root_noun;root_numeral;root_verb,M-SH1Y;M-SHCHY,щӀы;щы-,unclassified;unclassified,unspecified;prefix,both;unspecified,"toprak, yer, dünya;yer / konum (locative) preverbü",V2_UNCLASSIFIED_vs_AM_POLYSEMOUS_AFFIX_AND_ROOT,YES,BATCH_D_DISAMBIGUATE_AFFIX_VS_ROOT_HOMONYMS_CHECK_PALOCHKA
+170,э,э,3,prefix;suffix,M-1E;M-AH,Ӏэ;-э-,unclassified;unclassified,unspecified;infix,both;both,el;baglayici (connective) infix,V2_UNCLASSIFIED_vs_AM_OTHER,YES,BATCH_E_MANUAL_HEADING_AND_OCR_REVIEW_CHECK_PALOCHKA
