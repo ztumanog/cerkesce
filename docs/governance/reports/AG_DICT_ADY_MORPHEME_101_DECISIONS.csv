@@ -1,0 +1,18 @@
+rank,form,source_100,pages,decision_100,decision_101,v2_id,batch,dialect_scope,role,attachment,rationale
+1,-ы,Taov (1967),s. 21,NEW_CANDIDATE,CONFIRMED_ADDED,M-Y-ERG-ADY,BATCH_A,adyghe,inflectional,suffix,ADY ünsüz sonlu isimlerde belirliliksiz ergatif (Биболэты)
+2,-щ,Taov (1967); GT (2010),"Taov s. 22, 23, 24, 25, 48; GT s. 14, 15",NEW_CANDIDATE,CONFIRMED_ADDED,M-SHCH-ERG-ADY,BATCH_A,adyghe,inflectional,suffix,ADY işaret zamirlerinde ergatif; KBD -бы ve M-SHCH/M-SHCH2 ile ayrı
+3,-бы,Taov (1967),"s. 22, 23, 24, 31, 32, 48",NEW_CANDIDATE,CONFIRMED_ADDED,M-BY-ERG-KBD,BATCH_A,kabardian,inflectional,suffix,KBD işaret zamirlerinde ergatif; ADY -щ ve M-BY kök ile ayrı
+4,-мэ,Taov (1967); GT (2010),"Taov s. 18–21, 25, 48; GT s. 21",REVIEW,HELD_REVIEW,M-M (ilişkili),—,adyghe,inflectional,suffix,Otomatik çoğul ergatif sayılmadı; tekilde бын-мэ ve koşul -мэ homografisi için uzman incelemesi
+5,-рэ,Taov (1967); GT (2010),"Taov s. 14, 26; GT s. 19, 30",REVIEW,METADATA_UPDATED,M-RE,BATCH_B,both,inflectional,suffix,COORD işlevi both olarak doğrulandı; 20+ katlama sayı ve zarf işlevleri karıştırılmadı
+6,ы-,GT (2010),s. 14,NEW_CANDIDATE,CONFIRMED_ADDED,M-Y-POSS3-ADY,BATCH_A,adyghe,inflectional,prefix,ADY 3SG organik/ayrılamaz iyelik öneki; mülkiyet M-I (и-) ile ayrı
+7,кӀу,GT (2010),s. 18,REVIEW,HELD_REVIEW,—,—,adyghe,unclassified,unspecified,11–19 sayı bağlayıcı işlevi kapalı dizi ve M-K1UE/fiil kökü homografisi nedeniyle bekletildi
+8,-гъот,GT (2010),s. 21,NEW_CANDIDATE,CONFIRMED_ADDED,M-GHOT-OPT-ADY,BATCH_A,adyghe,inflectional,suffix,ADY istek/dilek kipi soneki; KBD M-RET-OPT (-рэт) ile ayrı
+9,-эп / -п,GT (2010),"s. 21, 22, 53, 72",NEW_CANDIDATE,CONFIRMED_ADDED,M-EP-NEG-ADY,BATCH_A,adyghe,inflectional,suffix,ADY bildirme/statik fiil olumsuzluk soneki (-п allomorf); KBD -къым/-къэм ile ayrı
+10,-гъуай,GT (2010),"s. 22, 183",NEW_CANDIDATE,CONFIRMED_ADDED,M-GHUAY-ADY,BATCH_A,adyghe,derivational,suffix,"ADY zorluk parçacığı-soneki (тӀы-гъуай, щэчыгъуай); KBD M-GUEY ile ayrı"
+11,-гъошӀу,GT (2010),s. 22,NEW_CANDIDATE,CONFIRMED_ADDED,M-GHOSH1U-ADY,BATCH_A,adyghe,derivational,suffix,ADY kolaylık parçacığı-soneki (еджэ-гъошӀу-х); KBD M-GHUAF1E ile ayrı
+12,-шъу,GT (2010),s. 22,NEW_CANDIDATE,CONFIRMED_ADDED,M-SHWU-POT-ADY,BATCH_A,adyghe,inflectional,suffix,"ADY imkân/yeterlilik parçacığı-soneki (одэ-шъу, дэкӀое-шъу); шъо- 2PL önekiyle ayrı"
+13,-Ӏо,GT (2010),"s. 22, 23",NEW_CANDIDATE,CONFIRMED_ADDED,M-1O-DEG-ADY,BATCH_A,adyghe,derivational,suffix,ADY ölçü/derece parçacığı 'biraz fazla' (ины-Ӏо); M-1UE/M-1UE-2 kökleriyle ayrı
+14,чӀэ-,GT (2010),"s. 9, 23, 24",REVIEW,METADATA_UPDATED,M-CH1E,BATCH_B,adyghe,inflectional,prefix,kabardian->adyghe ve role/autonomy/attachment düzeltildi; KBD M-SH1E-PREV ile ayrı
+15,-эу,GT (2010); Taov (1967),"GT s. 11–13, 15, 27–29; Taov s. 42, 48",REVIEW,HELD_REVIEW,M-WE (ilişkili),—,adyghe,unclassified,suffix,"Dönüşüm/zarf hâli (s. 12–13, 27) ve zarf-fiil/ulaç (s. 28–29) ayrımı korunarak bekletildi"
+16,ыкӀи,GT (2010),"s. 30, 34, 54, 58, 108, 109",NEW_CANDIDATE,CONFIRMED_ADDED,M-YK1I-CONJ-ADY,BATCH_A,adyghe,lexical_word,free,ADY bağımsız sıralama bağlacı 've' (wordClass=conjunction); M-RI sonek ile ayrı
+17,зэдэ-,GT (2010),"s. 25, 40, 54, 55",REVIEW,METADATA_UPDATED,M-ZEDE,BATCH_B,both,compound_prefix,prefix,KBD (099) + ADY (GT 2010) kanıtlarıyla dialectScope kabardian->both yapıldı
