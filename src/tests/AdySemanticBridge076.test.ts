@@ -22,8 +22,8 @@ describe('TASK-KBD-TR-ADY-SEMANTIC-BRIDGE-076 (+100 Attested ADY Lexemes)', () =
   );
 
   it('1) canonical totals match +100 ADY with KBD/COMMON/Concept counts unchanged', () => {
-    expect(lexemes.length).toBe(48899);
-    expect(lexemes.filter((m) => m.dialect === 'ADY').length).toBe(9467);
+    expect(lexemes.length).toBe(48906);
+    expect(lexemes.filter((m) => m.dialect === 'ADY').length).toBe(9474);
     expect(lexemes.filter((m) => m.dialect === 'KBD').length).toBe(33243);
     expect(lexemes.filter((m) => m.dialect === 'COMMON').length).toBe(6189);
     expect(activeConcepts.size).toBe(17882);

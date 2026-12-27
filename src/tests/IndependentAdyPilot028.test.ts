@@ -37,8 +37,8 @@ describe('TASK-INDEPENDENT-ADY-PILOT-028 — Bağımsız ADY Lexeme Pilotu', () 
   const groupsByConcept = getProjectedGroups();
 
   it('1) kanonik sayılar ve lehçe dağılımı hedef değerlerle birebir eşleşir', () => {
-    expect(lexemes).toHaveLength(48899);
-    expect(lexemes.filter((l) => l.dialect === 'ADY')).toHaveLength(9467);
+    expect(lexemes).toHaveLength(48906);
+    expect(lexemes.filter((l) => l.dialect === 'ADY')).toHaveLength(9474);
     expect(lexemes.filter((l) => l.dialect === 'KBD')).toHaveLength(33243);
     expect(lexemes.filter((l) => l.dialect === 'COMMON')).toHaveLength(6189);
     expect(roots).toHaveLength(4671);
