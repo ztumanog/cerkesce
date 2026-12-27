@@ -65,13 +65,13 @@ describe('AG-DICT-M3-EVIDENCE-DECISION-092 regression checks', () => {
   const sourceRegistry = JSON.parse(fs.readFileSync(SOURCES_PATH, 'utf8')) as SourceRegistry;
   const roots = JSON.parse(fs.readFileSync(ROOTS_PATH, 'utf8')) as Array<{ id: string }>;
 
-  it('maintains exact V2 status counts (387 total: 385 CONFIRMED, 1 PROPOSED, 1 HOLD after 093) and zero duplicate CONFIRMED IDs', () => {
+  it('maintains exact V2 status counts (412 total: 410 CONFIRMED, 1 PROPOSED, 1 HOLD after 099 Batch 1) and zero duplicate CONFIRMED IDs', () => {
     const confirmed = v2.filter((r) => r.idStatus === 'CONFIRMED');
     const proposed = v2.filter((r) => r.idStatus === 'PROPOSED');
     const hold = v2.filter((r) => r.idStatus === 'HOLD');
 
-    expect(v2).toHaveLength(387);
-    expect(confirmed).toHaveLength(385);
+    expect(v2).toHaveLength(412);
+    expect(confirmed).toHaveLength(410);
     expect(proposed).toHaveLength(1);
     expect(hold).toHaveLength(1);
 

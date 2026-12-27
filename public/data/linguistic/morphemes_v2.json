@@ -15356,5 +15356,873 @@
       "origin": "AG-DICT-ADY-MORPH-EVIDENCE-031",
       "type": "prefix"
     }
+  },
+  {
+    "idStatus": "CONFIRMED",
+    "id": "M-1EPY",
+    "form": "Ӏэпы-",
+    "ipa": "/ʔapə/",
+    "gloss": "elden, el altından (birleşik yön/konum öneki)",
+    "role": "compound_prefix",
+    "autonomy": "bound",
+    "attachment": "prefix",
+    "dialectScope": "kabardian",
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "Iэпы",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "AG-DICT-AMALTUS-M3-IMPORT-099 (BATCH_1): Непродуктивные префиксальные морфы: Iэпы- (Iэпы-лъэтын)."
+      },
+      {
+        "sourceId": "KCHYA_2VOL",
+        "locator": "s. 200",
+        "evidenceType": "bibliographic",
+        "verification": "verified_page",
+        "reviewNote": "AG-DICT-AMALTUS-M3-IMPORT-099 (BATCH_1): Bileşik preverb: Ӏэпы- (< Ӏэпэ 'parmak' < Ӏэ + пэ)."
+      }
+    ],
+    "notes": "[099 BATCH_1 CONFIRMED] KBD kaynaklı Amaltus (Iэпы) + KCHYA_2VOL (s. 200) ile doğrulandı. M3 canlı entegrasyon NO-GO.",
+    "legacy": {
+      "origin": "AG-DICT-AMALTUS-M3-IMPORT-099",
+      "batch": "BATCH_1",
+      "amaltusKey": "Iэпы",
+      "type": "prefix"
+    }
+  },
+  {
+    "idStatus": "CONFIRMED",
+    "id": "M-1ESHCH1E",
+    "form": "ӀэщӀэ-",
+    "ipa": "/ʔaɕʼa/",
+    "gloss": "el altında / istemeden, kazaen (birleşik preverb)",
+    "role": "compound_prefix",
+    "autonomy": "bound",
+    "attachment": "prefix",
+    "dialectScope": "kabardian",
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "IэщIэ",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "AG-DICT-AMALTUS-M3-IMPORT-099 (BATCH_1): Малопродуктивные префиксальные морфы: IэщIэ- (IэщIэ-кIуэдэн)."
+      },
+      {
+        "sourceId": "KCHYA_2VOL",
+        "locator": "s. 114",
+        "evidenceType": "bibliographic",
+        "verification": "verified_page",
+        "reviewNote": "AG-DICT-AMALTUS-M3-IMPORT-099 (BATCH_1): İstemdışılık / el ile ilgili bileşik preverb ӀэщӀэ-."
+      }
+    ],
+    "notes": "[099 BATCH_1 CONFIRMED] KBD kaynaklı Amaltus (IэщIэ) + KCHYA_2VOL (s. 114) ile doğrulandı. M3 canlı entegrasyon NO-GO.",
+    "legacy": {
+      "origin": "AG-DICT-AMALTUS-M3-IMPORT-099",
+      "batch": "BATCH_1",
+      "amaltusKey": "IэщIэ",
+      "type": "prefix"
+    }
+  },
+  {
+    "idStatus": "CONFIRMED",
+    "id": "M-ZHHEKHE",
+    "form": "жьэхэ-",
+    "ipa": "/ʑaxa/",
+    "gloss": "yakınında, yüzüne/önüne doğru (birleşik preverb)",
+    "role": "compound_prefix",
+    "autonomy": "bound",
+    "attachment": "prefix",
+    "dialectScope": "kabardian",
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "жьэхэ",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "AG-DICT-AMALTUS-M3-IMPORT-099 (BATCH_1): Малопродуктивные префиксальные морфы: жьэхэ- (жьэхэ-плъэн)."
+      },
+      {
+        "sourceId": "KCHYA_2VOL",
+        "locator": "s. 206",
+        "evidenceType": "bibliographic",
+        "verification": "verified_page",
+        "reviewNote": "AG-DICT-AMALTUS-M3-IMPORT-099 (BATCH_1): Preverb жьэхэ- (< жьэ 'ağız' + хэ-)."
+      }
+    ],
+    "notes": "[099 BATCH_1 CONFIRMED] KBD kaynaklı Amaltus (жьэхэ) + KCHYA_2VOL (s. 206) ile doğrulandı. M3 canlı entegrasyon NO-GO.",
+    "legacy": {
+      "origin": "AG-DICT-AMALTUS-M3-IMPORT-099",
+      "batch": "BATCH_1",
+      "amaltusKey": "жьэхэ",
+      "type": "prefix"
+    }
+  },
+  {
+    "idStatus": "CONFIRMED",
+    "id": "M-ZE1Y",
+    "form": "зэӀы-",
+    "ipa": "/zaʔə/",
+    "gloss": "parçalanma, bozulma, düzen kaybı (birleşik önek)",
+    "role": "compound_prefix",
+    "autonomy": "bound",
+    "attachment": "prefix",
+    "dialectScope": "kabardian",
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "зэIы",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "AG-DICT-AMALTUS-M3-IMPORT-099 (BATCH_1): Непродуктивные префиксальные морфы: зэIы-."
+      },
+      {
+        "sourceId": "KCHYA_2VOL",
+        "locator": "s. 207",
+        "evidenceType": "bibliographic",
+        "verification": "verified_page",
+        "reviewNote": "AG-DICT-AMALTUS-M3-IMPORT-099 (BATCH_1): Bileşik önek зэӀы- (< зэ- + Ӏы/Ӏу-)."
+      }
+    ],
+    "notes": "[099 BATCH_1 CONFIRMED] KBD kaynaklı Amaltus (зэIы) + KCHYA_2VOL (s. 207) ile doğrulandı. M3 canlı entegrasyon NO-GO.",
+    "legacy": {
+      "origin": "AG-DICT-AMALTUS-M3-IMPORT-099",
+      "batch": "BATCH_1",
+      "amaltusKey": "зэIы",
+      "type": "prefix"
+    }
+  },
+  {
+    "idStatus": "CONFIRMED",
+    "id": "M-ZEDE",
+    "form": "зэдэ-",
+    "ipa": "/zada/",
+    "gloss": "birlikte, eşzamanlı eylem (birliktelik öneki)",
+    "role": "compound_prefix",
+    "autonomy": "bound",
+    "attachment": "prefix",
+    "dialectScope": "kabardian",
+    "allomorphs": [
+      {
+        "surfaceForm": "зэды-",
+        "dialect": "kabardian",
+        "condition": "ünsüz öncesi / şimdiki zaman varyantı",
+        "conditionType": "phonological",
+        "certainty": "attested"
+      }
+    ],
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "зэдэ",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "AG-DICT-AMALTUS-M3-IMPORT-099 (BATCH_1): Префиксы совместности: зэдэ- (зэдэ-кIуэн). Allomorph: зэды-."
+      },
+      {
+        "sourceId": "KCHYA_2VOL",
+        "locator": "s. 193",
+        "evidenceType": "bibliographic",
+        "verification": "verified_page",
+        "reviewNote": "AG-DICT-AMALTUS-M3-IMPORT-099 (BATCH_1): Birliktelik kategorisi öneki зэдэ-//зэды- (зэдэ-кӀуэн)."
+      }
+    ],
+    "notes": "[099 BATCH_1 CONFIRMED] KBD kaynaklı Amaltus (зэдэ) + KCHYA_2VOL (s. 193) ile doğrulandı. M3 canlı entegrasyon NO-GO.",
+    "legacy": {
+      "origin": "AG-DICT-AMALTUS-M3-IMPORT-099",
+      "batch": "BATCH_1",
+      "amaltusKey": "зэдэ",
+      "type": "prefix"
+    }
+  },
+  {
+    "idStatus": "CONFIRMED",
+    "id": "M-ZELHY",
+    "form": "зэлъы-",
+    "ipa": "/zaɬə/",
+    "gloss": "merkezden dışa doğru / dağılma (birleşik önek)",
+    "role": "compound_prefix",
+    "autonomy": "bound",
+    "attachment": "prefix",
+    "dialectScope": "kabardian",
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "зэлъы",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "AG-DICT-AMALTUS-M3-IMPORT-099 (BATCH_1): Малопродуктивные префиксальные морфы: зэлъы- (зэлъы-Iухын)."
+      },
+      {
+        "sourceId": "KCHYA_2VOL",
+        "locator": "s. 189",
+        "evidenceType": "bibliographic",
+        "verification": "verified_page",
+        "reviewNote": "AG-DICT-AMALTUS-M3-IMPORT-099 (BATCH_1): зэ- (4. sıra) + лъы- (3. sıra) birleşik önek зэлъы-."
+      }
+    ],
+    "notes": "[099 BATCH_1 CONFIRMED] KBD kaynaklı Amaltus (зэлъы) + KCHYA_2VOL (s. 189) ile doğrulandı. M3 canlı entegrasyon NO-GO.",
+    "legacy": {
+      "origin": "AG-DICT-AMALTUS-M3-IMPORT-099",
+      "batch": "BATCH_1",
+      "amaltusKey": "зэлъы",
+      "type": "prefix"
+    }
+  },
+  {
+    "idStatus": "CONFIRMED",
+    "id": "M-ZEPKYRY",
+    "form": "зэпкъыры-",
+    "ipa": "/zapqərə/",
+    "gloss": "parçalarına ayırma / parçalardan birleştirme (birleşik önek)",
+    "role": "compound_prefix",
+    "autonomy": "bound",
+    "attachment": "prefix",
+    "dialectScope": "kabardian",
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "зэпкъыры",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "AG-DICT-AMALTUS-M3-IMPORT-099 (BATCH_1): Малопродуктивные префиксальные морфы: зэпкъыры-."
+      },
+      {
+        "sourceId": "KCHYA_2VOL",
+        "locator": "s. 207",
+        "evidenceType": "bibliographic",
+        "verification": "verified_page",
+        "reviewNote": "AG-DICT-AMALTUS-M3-IMPORT-099 (BATCH_1): Bileşik önek зэпкъыры- (< зэ- + пкъыры-)."
+      }
+    ],
+    "notes": "[099 BATCH_1 CONFIRMED] KBD kaynaklı Amaltus (зэпкъыры) + KCHYA_2VOL (s. 207) ile doğrulandı. M3 canlı entegrasyon NO-GO.",
+    "legacy": {
+      "origin": "AG-DICT-AMALTUS-M3-IMPORT-099",
+      "batch": "BATCH_1",
+      "amaltusKey": "зэпкъыры",
+      "type": "prefix"
+    }
+  },
+  {
+    "idStatus": "CONFIRMED",
+    "id": "M-ZEPE",
+    "form": "зэпэ-",
+    "ipa": "/zapa/",
+    "gloss": "karşılıklı, çift, uç uca (birleşik türetim öneki)",
+    "role": "compound_prefix",
+    "autonomy": "bound",
+    "attachment": "prefix",
+    "dialectScope": "kabardian",
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "зэпэ",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "AG-DICT-AMALTUS-M3-IMPORT-099 (BATCH_1): Префиксальные морфы: зэпэ- (зэпэ-зэв, зэпэ-бж)."
+      },
+      {
+        "sourceId": "GKLJA_1957",
+        "locator": "s. 74",
+        "evidenceType": "bibliographic",
+        "verification": "verified_page",
+        "reviewNote": "AG-DICT-AMALTUS-M3-IMPORT-099 (BATCH_1): зэ- + пэ- bileşik sıfat/isim öneki (зэпэзэв)."
+      }
+    ],
+    "notes": "[099 BATCH_1 CONFIRMED] KBD kaynaklı Amaltus (зэпэ) + GKLJA_1957 (s. 74) ile doğrulandı. M3 canlı entegrasyon NO-GO.",
+    "legacy": {
+      "origin": "AG-DICT-AMALTUS-M3-IMPORT-099",
+      "batch": "BATCH_1",
+      "amaltusKey": "зэпэ",
+      "type": "prefix"
+    }
+  },
+  {
+    "idStatus": "CONFIRMED",
+    "id": "M-ZEF1E",
+    "form": "зэфӀэ-",
+    "ipa": "/zafʼa/",
+    "gloss": "yoğunluk / bitkin düşme, kilitlenme (birleşik önek)",
+    "role": "compound_prefix",
+    "autonomy": "bound",
+    "attachment": "prefix",
+    "dialectScope": "kabardian",
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "зэфIэ",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "AG-DICT-AMALTUS-M3-IMPORT-099 (BATCH_1): Непродуктивные префиксальные морфы: зэфIэ- (зэфIэ-лIэн)."
+      },
+      {
+        "sourceId": "KCHYA_2VOL",
+        "locator": "s. 208",
+        "evidenceType": "bibliographic",
+        "verification": "verified_page",
+        "reviewNote": "AG-DICT-AMALTUS-M3-IMPORT-099 (BATCH_1): Bileşik önek зэфӀэ- (< зэ- + фӀэ-)."
+      }
+    ],
+    "notes": "[099 BATCH_1 CONFIRMED] KBD kaynaklı Amaltus (зэфIэ) + KCHYA_2VOL (s. 208) ile doğrulandı. M3 canlı entegrasyon NO-GO.",
+    "legacy": {
+      "origin": "AG-DICT-AMALTUS-M3-IMPORT-099",
+      "batch": "BATCH_1",
+      "amaltusKey": "зэфIэ",
+      "type": "prefix"
+    }
+  },
+  {
+    "idStatus": "CONFIRMED",
+    "id": "M-ZEKHUE",
+    "form": "зэхуэ-",
+    "ipa": "/zaxwa/",
+    "gloss": "her yönden merkeze toplanma (birleşik önek)",
+    "role": "compound_prefix",
+    "autonomy": "bound",
+    "attachment": "prefix",
+    "dialectScope": "kabardian",
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "зэхуэ",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "AG-DICT-AMALTUS-M3-IMPORT-099 (BATCH_1): Малопродуктивные префиксальные морфы: зэхуэ- (зэхуэ-сын)."
+      },
+      {
+        "sourceId": "KCHYA_2VOL",
+        "locator": "s. 186",
+        "evidenceType": "bibliographic",
+        "verification": "verified_page",
+        "reviewNote": "AG-DICT-AMALTUS-M3-IMPORT-099 (BATCH_1): зэхуэ- прерывистая основа (-сы- kökü ile: зэхуэсын)."
+      }
+    ],
+    "notes": "[099 BATCH_1 CONFIRMED] KBD kaynaklı Amaltus (зэхуэ) + KCHYA_2VOL (s. 186) ile doğrulandı. M3 canlı entegrasyon NO-GO.",
+    "legacy": {
+      "origin": "AG-DICT-AMALTUS-M3-IMPORT-099",
+      "batch": "BATCH_1",
+      "amaltusKey": "зэхуэ",
+      "type": "prefix"
+    }
+  },
+  {
+    "idStatus": "CONFIRMED",
+    "id": "M-ZESHCH1E",
+    "form": "зэщӀэ-",
+    "ipa": "/zaɕʼa/",
+    "gloss": "bütünüyle, tamamen / yoğunluk (birleşik önek)",
+    "role": "compound_prefix",
+    "autonomy": "bound",
+    "attachment": "prefix",
+    "dialectScope": "kabardian",
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "зэщIэ",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "AG-DICT-AMALTUS-M3-IMPORT-099 (BATCH_1): Малопродуктивные префиксальные морфы: зэщIэ- (зэщIэ-гъэблэн)."
+      },
+      {
+        "sourceId": "KCHYA_2VOL",
+        "locator": "s. 207",
+        "evidenceType": "bibliographic",
+        "verification": "verified_page",
+        "reviewNote": "AG-DICT-AMALTUS-M3-IMPORT-099 (BATCH_1): Bileşik önek зэщӀэ- (< зэ- + щӀэ-)."
+      }
+    ],
+    "notes": "[099 BATCH_1 CONFIRMED] KBD kaynaklı Amaltus (зэщIэ) + KCHYA_2VOL (s. 207) ile doğrulandı. M3 canlı entegrasyon NO-GO.",
+    "legacy": {
+      "origin": "AG-DICT-AMALTUS-M3-IMPORT-099",
+      "batch": "BATCH_1",
+      "amaltusKey": "зэщIэ",
+      "type": "prefix"
+    }
+  },
+  {
+    "idStatus": "CONFIRMED",
+    "id": "M-LHYKUE",
+    "form": "лъыкъуэ-",
+    "ipa": "/ɬəqwa/",
+    "gloss": "yanında, arkasında / birinde beliren (birleşik preverb)",
+    "role": "compound_prefix",
+    "autonomy": "bound",
+    "attachment": "prefix",
+    "dialectScope": "kabardian",
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "лъыкъуэ",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "AG-DICT-AMALTUS-M3-IMPORT-099 (BATCH_1): Непродуктивные префиксальные морфы: лъыкъуэ-."
+      },
+      {
+        "sourceId": "KUMAKHOV_1989",
+        "locator": "s. 226",
+        "evidenceType": "bibliographic",
+        "verification": "verified_page",
+        "reviewNote": "AG-DICT-AMALTUS-M3-IMPORT-099 (BATCH_1): Ortak Çerkesçe bileşik preverb лъыкъуэ- (< лъэ + къуэ)."
+      }
+    ],
+    "notes": "[099 BATCH_1 CONFIRMED] KBD kaynaklı Amaltus (лъыкъуэ) + KUMAKHOV_1989 (s. 226) ile doğrulandı. M3 canlı entegrasyon NO-GO.",
+    "legacy": {
+      "origin": "AG-DICT-AMALTUS-M3-IMPORT-099",
+      "batch": "BATCH_1",
+      "amaltusKey": "лъыкъуэ",
+      "type": "prefix"
+    }
+  },
+  {
+    "idStatus": "CONFIRMED",
+    "id": "M-LHESHCH1Y",
+    "form": "лъэщӀы-",
+    "ipa": "/ɬaɕʼə/",
+    "gloss": "peşinden yetişme / üzerinden silme (birleşik preverb)",
+    "role": "compound_prefix",
+    "autonomy": "bound",
+    "attachment": "prefix",
+    "dialectScope": "kabardian",
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "лъэщIы",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "AG-DICT-AMALTUS-M3-IMPORT-099 (BATCH_1): Непродуктивные префиксальные морфы: лъэщIы- (лъэщIы-хьэн)."
+      },
+      {
+        "sourceId": "KCHYA_2VOL",
+        "locator": "s. 218",
+        "evidenceType": "bibliographic",
+        "verification": "verified_page",
+        "reviewNote": "AG-DICT-AMALTUS-M3-IMPORT-099 (BATCH_1): Bileşik preverb лъэщӀы- (къы-те-лъэщӀы-хьы-н)."
+      }
+    ],
+    "notes": "[099 BATCH_1 CONFIRMED] KBD kaynaklı Amaltus (лъэщIы) + KCHYA_2VOL (s. 218) ile doğrulandı. M3 canlı entegrasyon NO-GO.",
+    "legacy": {
+      "origin": "AG-DICT-AMALTUS-M3-IMPORT-099",
+      "batch": "BATCH_1",
+      "amaltusKey": "лъэщIы",
+      "type": "prefix"
+    }
+  },
+  {
+    "idStatus": "CONFIRMED",
+    "id": "M-PESHCH1E",
+    "form": "пэщӀэ-",
+    "ipa": "/paɕʼa/",
+    "gloss": "önünde aşağıda, karşıda (birleşik preverb)",
+    "role": "compound_prefix",
+    "autonomy": "bound",
+    "attachment": "prefix",
+    "dialectScope": "kabardian",
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "пэщIэ",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "AG-DICT-AMALTUS-M3-IMPORT-099 (BATCH_1): Непродуктивные префиксальные морфы: пэщIэ- (пэщIэ-увэн)."
+      },
+      {
+        "sourceId": "KCHYA_2VOL",
+        "locator": "s. 204",
+        "evidenceType": "bibliographic",
+        "verification": "verified_page",
+        "reviewNote": "AG-DICT-AMALTUS-M3-IMPORT-099 (BATCH_1): Bileşik preverb пэщӀэ- (< пэ- + щӀэ-)."
+      }
+    ],
+    "notes": "[099 BATCH_1 CONFIRMED] KBD kaynaklı Amaltus (пэщIэ) + KCHYA_2VOL (s. 204) ile doğrulandı. M3 canlı entegrasyon NO-GO.",
+    "legacy": {
+      "origin": "AG-DICT-AMALTUS-M3-IMPORT-099",
+      "batch": "BATCH_1",
+      "amaltusKey": "пэщIэ",
+      "type": "prefix"
+    }
+  },
+  {
+    "idStatus": "CONFIRMED",
+    "id": "M-KHYF1E",
+    "form": "хыфӀэ-",
+    "ipa": "/xəfʼa/",
+    "gloss": "fırlatıp atma (birleşik preverb)",
+    "role": "compound_prefix",
+    "autonomy": "bound",
+    "attachment": "prefix",
+    "dialectScope": "kabardian",
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "хыфIэ",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "AG-DICT-AMALTUS-M3-IMPORT-099 (BATCH_1): Непродуктивные префиксальные морфы: хыфIэ- (хыфIэ-утIыпщхьэн)."
+      },
+      {
+        "sourceId": "KCHYA_2VOL",
+        "locator": "s. 187",
+        "evidenceType": "bibliographic",
+        "verification": "verified_page",
+        "reviewNote": "AG-DICT-AMALTUS-M3-IMPORT-099 (BATCH_1): Birleşik morfem хыфӀэ- (хыфӀэ-дзэ-н 'fırlatmak')."
+      }
+    ],
+    "notes": "[099 BATCH_1 CONFIRMED] KBD kaynaklı Amaltus (хыфIэ) + KCHYA_2VOL (s. 187) ile doğrulandı. M3 canlı entegrasyon NO-GO.",
+    "legacy": {
+      "origin": "AG-DICT-AMALTUS-M3-IMPORT-099",
+      "batch": "BATCH_1",
+      "amaltusKey": "хыфIэ",
+      "type": "prefix"
+    }
+  },
+  {
+    "idStatus": "CONFIRMED",
+    "id": "M-SHCHHEDE",
+    "form": "щхьэдэ-",
+    "ipa": "/ɕħada/",
+    "gloss": "üstünden aşma, atlama (birleşik preverb)",
+    "role": "compound_prefix",
+    "autonomy": "bound",
+    "attachment": "prefix",
+    "dialectScope": "kabardian",
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "щхьэдэ",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "AG-DICT-AMALTUS-M3-IMPORT-099 (BATCH_1): Малопродуктивные префиксальные морфы: щхьэдэ- (щхьэдэ-хын)."
+      },
+      {
+        "sourceId": "KCHYA_2VOL",
+        "locator": "s. 186",
+        "evidenceType": "bibliographic",
+        "verification": "verified_page",
+        "reviewNote": "AG-DICT-AMALTUS-M3-IMPORT-099 (BATCH_1): Ayrık gövdeli bileşik preverb щхьэдэ...хы-."
+      }
+    ],
+    "notes": "[099 BATCH_1 CONFIRMED] KBD kaynaklı Amaltus (щхьэдэ) + KCHYA_2VOL (s. 186) ile doğrulandı. M3 canlı entegrasyon NO-GO.",
+    "legacy": {
+      "origin": "AG-DICT-AMALTUS-M3-IMPORT-099",
+      "batch": "BATCH_1",
+      "amaltusKey": "щхьэдэ",
+      "type": "prefix"
+    }
+  },
+  {
+    "idStatus": "CONFIRMED",
+    "id": "M-SHCHHEPYRY",
+    "form": "щхьэпыры-",
+    "ipa": "/ɕħapərə/",
+    "gloss": "başının üstünden, üzerinden geçerek (birleşik preverb)",
+    "role": "compound_prefix",
+    "autonomy": "bound",
+    "attachment": "prefix",
+    "dialectScope": "kabardian",
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "щхьэпыры",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "AG-DICT-AMALTUS-M3-IMPORT-099 (BATCH_1): Малопродуктивные префиксальные морфы: щхьэпыры- (щхьэпыры-кIын)."
+      },
+      {
+        "sourceId": "KCHYA_2VOL",
+        "locator": "s. 206",
+        "evidenceType": "bibliographic",
+        "verification": "verified_page",
+        "reviewNote": "AG-DICT-AMALTUS-M3-IMPORT-099 (BATCH_1): Bileşik preverb щхьэпыры- (< щхьэ + пы/пэ + -ры-)."
+      }
+    ],
+    "notes": "[099 BATCH_1 CONFIRMED] KBD kaynaklı Amaltus (щхьэпыры) + KCHYA_2VOL (s. 206) ile doğrulandı. M3 canlı entegrasyon NO-GO.",
+    "legacy": {
+      "origin": "AG-DICT-AMALTUS-M3-IMPORT-099",
+      "batch": "BATCH_1",
+      "amaltusKey": "щхьэпыры",
+      "type": "prefix"
+    }
+  },
+  {
+    "idStatus": "CONFIRMED",
+    "id": "M-SHCHHESHCHY",
+    "form": "щхьэщы-",
+    "ipa": "/ɕħaɕə/",
+    "gloss": "üstünde, tepesinde (birleşik preverb)",
+    "role": "compound_prefix",
+    "autonomy": "bound",
+    "attachment": "prefix",
+    "dialectScope": "kabardian",
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "щхьэщы",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "AG-DICT-AMALTUS-M3-IMPORT-099 (BATCH_1): Малопродуктивные префиксальные морфы: щхьэщы- (щхьэщы-тын)."
+      },
+      {
+        "sourceId": "KCHYA_2VOL",
+        "locator": "s. 200",
+        "evidenceType": "bibliographic",
+        "verification": "verified_page",
+        "reviewNote": "AG-DICT-AMALTUS-M3-IMPORT-099 (BATCH_1): Bileşik preverb щхьэщы- (щхьэщы-хын 'üstünden almak')."
+      }
+    ],
+    "notes": "[099 BATCH_1 CONFIRMED] KBD kaynaklı Amaltus (щхьэщы) + KCHYA_2VOL (s. 200) ile doğrulandı. M3 canlı entegrasyon NO-GO.",
+    "legacy": {
+      "origin": "AG-DICT-AMALTUS-M3-IMPORT-099",
+      "batch": "BATCH_1",
+      "amaltusKey": "щхьэщы",
+      "type": "prefix"
+    }
+  },
+  {
+    "idStatus": "CONFIRMED",
+    "id": "M-O-PRES",
+    "form": "о-",
+    "ipa": "/wa/",
+    "gloss": "şimdiki zaman / dinamiklik öneki (1/2. şahıs ve dolaylı nesneli fiiller)",
+    "role": "inflectional",
+    "autonomy": "bound",
+    "attachment": "prefix",
+    "dialectScope": "kabardian",
+    "allomorphs": [
+      {
+        "surfaceForm": "уэ-",
+        "dialect": "kabardian",
+        "condition": "ünlü/fonolojik varyant",
+        "conditionType": "phonological",
+        "certainty": "attested"
+      }
+    ],
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "о",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "AG-DICT-AMALTUS-M3-IMPORT-099 (BATCH_1): Префиксы настоящего времени и динамичности: о- (с-о-тх)."
+      },
+      {
+        "sourceId": "KCHYA_2VOL",
+        "locator": "s. 115",
+        "evidenceType": "bibliographic",
+        "verification": "verified_page",
+        "reviewNote": "AG-DICT-AMALTUS-M3-IMPORT-099 (BATCH_1): Dinamik fiillerde şimdiki zaman/dinamiklik öneki о-(уэ-)."
+      }
+    ],
+    "notes": "[099 BATCH_1 CONFIRMED] KBD kaynaklı Amaltus (о) + KCHYA_2VOL (s. 115) ile doğrulandı. M3 canlı entegrasyon NO-GO.",
+    "legacy": {
+      "origin": "AG-DICT-AMALTUS-M3-IMPORT-099",
+      "batch": "BATCH_1",
+      "amaltusKey": "о",
+      "type": "prefix"
+    }
+  },
+  {
+    "idStatus": "CONFIRMED",
+    "id": "M-GHUAF1E",
+    "form": "-гъуафӀэ",
+    "ipa": "/ʁwaːfʼa/",
+    "gloss": "yapılması kolay / elverişli (fiilden sıfat türetim soneki)",
+    "role": "derivational",
+    "autonomy": "bound",
+    "attachment": "suffix",
+    "dialectScope": "kabardian",
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "гъуафIэ",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "AG-DICT-AMALTUS-M3-IMPORT-099 (BATCH_1): Суффиксальные морфы прилагательных: -гъуафIэ."
+      },
+      {
+        "sourceId": "KCHYA_2VOL",
+        "locator": "s. 98",
+        "evidenceType": "bibliographic",
+        "verification": "verified_page",
+        "reviewNote": "AG-DICT-AMALTUS-M3-IMPORT-099 (BATCH_1): Fiil tabanlarından üretken sıfat soneki -гъуафӀэ."
+      }
+    ],
+    "notes": "[099 BATCH_1 CONFIRMED] KBD kaynaklı Amaltus (гъуафIэ) + KCHYA_2VOL (s. 98) ile doğrulandı. M3 canlı entegrasyon NO-GO.",
+    "legacy": {
+      "origin": "AG-DICT-AMALTUS-M3-IMPORT-099",
+      "batch": "BATCH_1",
+      "amaltusKey": "гъуафIэ",
+      "type": "suffix"
+    }
+  },
+  {
+    "idStatus": "CONFIRMED",
+    "id": "M-NED",
+    "form": "-нэд",
+    "ipa": "/nad/",
+    "gloss": "yatkınlık / eğilim (fiilden sıfat türetim soneki)",
+    "role": "derivational",
+    "autonomy": "bound",
+    "attachment": "suffix",
+    "dialectScope": "kabardian",
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "нэд",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "AG-DICT-AMALTUS-M3-IMPORT-099 (BATCH_1): Непродуктивные суффиксальные морфы прилагательных: -нэд."
+      },
+      {
+        "sourceId": "KCHYA_2VOL",
+        "locator": "s. 98",
+        "evidenceType": "bibliographic",
+        "verification": "verified_page",
+        "reviewNote": "AG-DICT-AMALTUS-M3-IMPORT-099 (BATCH_1): § 5.6.1.4 üretken olmayan sıfat soneki -нэд (жей-нэд)."
+      }
+    ],
+    "notes": "[099 BATCH_1 CONFIRMED] KBD kaynaklı Amaltus (нэд) + KCHYA_2VOL (s. 98) ile doğrulandı. M3 canlı entegrasyon NO-GO.",
+    "legacy": {
+      "origin": "AG-DICT-AMALTUS-M3-IMPORT-099",
+      "batch": "BATCH_1",
+      "amaltusKey": "нэд",
+      "type": "suffix"
+    }
+  },
+  {
+    "idStatus": "CONFIRMED",
+    "id": "M-PKE",
+    "form": "-пкъэ",
+    "ipa": "/pqa/",
+    "gloss": "hasat sonrası tarla / anız (isimden isim türetim soneki)",
+    "role": "derivational",
+    "autonomy": "bound",
+    "attachment": "suffix",
+    "dialectScope": "kabardian",
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "пкъэ",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "AG-DICT-AMALTUS-M3-IMPORT-099 (BATCH_1): Малопродуктивные суффиксальные морфы: -пкъэ (гуэдзы-пкъэ)."
+      },
+      {
+        "sourceId": "KCHYA_2VOL",
+        "locator": "s. 83",
+        "evidenceType": "bibliographic",
+        "verification": "verified_page",
+        "reviewNote": "AG-DICT-AMALTUS-M3-IMPORT-099 (BATCH_1): Hasat sonrası tarla anlamlı isim soneki -пкъэ (гуэдзы-пкъэ)."
+      }
+    ],
+    "notes": "[099 BATCH_1 CONFIRMED] KBD kaynaklı Amaltus (пкъэ) + KCHYA_2VOL (s. 83) ile doğrulandı. M3 canlı entegrasyon NO-GO.",
+    "legacy": {
+      "origin": "AG-DICT-AMALTUS-M3-IMPORT-099",
+      "batch": "BATCH_1",
+      "amaltusKey": "пкъэ",
+      "type": "suffix"
+    }
+  },
+  {
+    "idStatus": "CONFIRMED",
+    "id": "M-PKHY-SFX",
+    "form": "-пхъы",
+    "ipa": "/pχə/",
+    "gloss": "azıcık, hafifçe (fiil türetim soneki)",
+    "role": "derivational",
+    "autonomy": "bound",
+    "attachment": "suffix",
+    "dialectScope": "kabardian",
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "пхъы",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "AG-DICT-AMALTUS-M3-IMPORT-099 (BATCH_1): Суффиксальные морфы, образующие глаголы: -пхъы."
+      },
+      {
+        "sourceId": "GKLJA_1970",
+        "locator": "s. 183",
+        "evidenceType": "bibliographic",
+        "verification": "verified_page",
+        "reviewNote": "AG-DICT-AMALTUS-M3-IMPORT-099 (BATCH_1): Tekil/seyrek fiil soneki -пхъы (гъэвэпхъын 'hafifçe haşlamak')."
+      }
+    ],
+    "notes": "[099 BATCH_1 CONFIRMED] KBD kaynaklı Amaltus (пхъы) + GKLJA_1970 (s. 183) ile doğrulandı. M3 canlı entegrasyon NO-GO.",
+    "legacy": {
+      "origin": "AG-DICT-AMALTUS-M3-IMPORT-099",
+      "batch": "BATCH_1",
+      "amaltusKey": "пхъы",
+      "type": "suffix"
+    }
+  },
+  {
+    "idStatus": "CONFIRMED",
+    "id": "M-RINE",
+    "form": "-ринэ",
+    "ipa": "/rəna/",
+    "gloss": "eğilim / düşkünlük (fiilden sıfat türetim soneki)",
+    "role": "derivational",
+    "autonomy": "bound",
+    "attachment": "suffix",
+    "dialectScope": "kabardian",
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "ринэ",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "AG-DICT-AMALTUS-M3-IMPORT-099 (BATCH_1): Непродуктивные суффиксальные морфы прилагательных: -ринэ (гъы-ринэ)."
+      },
+      {
+        "sourceId": "KCHYA_2VOL",
+        "locator": "s. 98",
+        "evidenceType": "bibliographic",
+        "verification": "verified_page",
+        "reviewNote": "AG-DICT-AMALTUS-M3-IMPORT-099 (BATCH_1): § 5.6.1.3 sıfat soneki -рилэ/-ринэ (гъы-ринэ 'ağlak')."
+      }
+    ],
+    "notes": "[099 BATCH_1 CONFIRMED] KBD kaynaklı Amaltus (ринэ) + KCHYA_2VOL (s. 98) ile doğrulandı. M3 canlı entegrasyon NO-GO.",
+    "legacy": {
+      "origin": "AG-DICT-AMALTUS-M3-IMPORT-099",
+      "batch": "BATCH_1",
+      "amaltusKey": "ринэ",
+      "type": "suffix"
+    }
+  },
+  {
+    "idStatus": "CONFIRMED",
+    "id": "M-SHCHXU-SFX",
+    "form": "-щхъу",
+    "ipa": "/ɕχw/",
+    "gloss": "tamamlanmamışlık / olumsuz sonuç (fiil türetim soneki)",
+    "role": "derivational",
+    "autonomy": "bound",
+    "attachment": "suffix",
+    "dialectScope": "kabardian",
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "щхъу",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "AG-DICT-AMALTUS-M3-IMPORT-099 (BATCH_1): Глагольные непродуктивные морфы/суффикс: -щхъу."
+      },
+      {
+        "sourceId": "GKLJA_1970",
+        "locator": "s. 183",
+        "evidenceType": "bibliographic",
+        "verification": "verified_page",
+        "reviewNote": "AG-DICT-AMALTUS-M3-IMPORT-099 (BATCH_1): Üretken olmayan fiil soneki -щхъу (başarısızlık/eksiklik)."
+      }
+    ],
+    "notes": "[099 BATCH_1 CONFIRMED] KBD kaynaklı Amaltus (щхъу) + GKLJA_1970 (s. 183) ile doğrulandı. M3 canlı entegrasyon NO-GO.",
+    "legacy": {
+      "origin": "AG-DICT-AMALTUS-M3-IMPORT-099",
+      "batch": "BATCH_1",
+      "amaltusKey": "щхъу",
+      "type": "suffix"
+    }
   }
 ]
