@@ -43,7 +43,7 @@ INVENTORY,wf_linked_lexemes,COMMON,,6184,6195,99.82,wordFamilyId non-empty
 VERIFIED_DERIVATION,derivation_field_nonempty,COMMON,,3783,6195,61.07,any non-empty derivation field
 VERIFIED_DERIVATION,derivation_components_present,COMMON,,1426,6195,23.02,derivation.components non-empty
 VERIFIED_DERIVATION,derivation_morphemeIds_present,COMMON,,0,6195,0.0,derivation.morphemeIds non-empty
-INVENTORY,unrooted_ady_total_vs_adr007_ref,ADY,,6778,9292,72.94,"ADR-ROOTS-007 ref=6257; breakdown={'native': 6335, 'inherited': 142, 'explicit_adr_note': 258, 'borrowed': 20, 'loanword': 23}"
+INVENTORY,unrooted_ady_total_vs_adr007_ref,ADY,,6778,9292,72.94,"ADR-ROOTS-007 ref=6257; breakdown={'native': 6335, 'explicit_adr_note': 258, 'inherited': 142, 'borrowed': 20, 'loanword': 23}"
 TOP_N_ANY_ROOT_TOTAL,top_100_vs_all_lexemes,ALL,100,25041,48729,51.39,unique lexeme union via rootIds
 TOP_N_ANY_ROOT_ROOTED,top_100_vs_rooted_lexemes,ALL,100,25041,41899,59.77,unique lexeme union vs rooted
 TOP_N_PRIMARY_ROOT_TOTAL,top_100_primary_vs_all,ALL,100,22527,48729,46.23,unique lexeme union via rootId
