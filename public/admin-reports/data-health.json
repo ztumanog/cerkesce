@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-27T11:58:46.848Z",
+  "generatedAt": "2026-12-27T13:01:03.255Z",
   "schemaVersion": "data-health-v2",
-  "gitCommit": "db01c426",
+  "gitCommit": "9583c97d",
   "lexemes": 48729,
   "roots": 4671,
   "wordFamilies": 7949,
@@ -16,8 +16,8 @@
     "duplicateMorphemeIds": 0,
     "invalidDerivationLinks": 0,
     "totalStructuralErrors": 0,
-    "emptyRootLinksNotAnError": 6830,
-    "emptyWordFamilyLinksNotAnError": 6832
+    "emptyRootLinksNotAnError": 6831,
+    "emptyWordFamilyLinksNotAnError": 6833
   },
   "byDialect": {
     "ALL": {
@@ -26,17 +26,17 @@
       "brokenRefs": 0,
       "fill": {
         "root": {
-          "filled": 41899,
-          "absent": 6829,
+          "filled": 41898,
+          "absent": 6830,
           "empty": 1,
-          "totalMissing": 6830,
+          "totalMissing": 6831,
           "fillPct": 85.98
         },
         "wordFamily": {
-          "filled": 41897,
-          "absent": 6831,
+          "filled": 41896,
+          "absent": 6832,
           "empty": 1,
-          "totalMissing": 6832,
+          "totalMissing": 6833,
           "fillPct": 85.98
         },
         "concept": {
@@ -166,17 +166,17 @@
       "brokenRefs": 0,
       "fill": {
         "root": {
-          "filled": 33200,
-          "absent": 42,
+          "filled": 33199,
+          "absent": 43,
           "empty": 0,
-          "totalMissing": 42,
+          "totalMissing": 43,
           "fillPct": 99.87
         },
         "wordFamily": {
-          "filled": 33200,
-          "absent": 42,
+          "filled": 33199,
+          "absent": 43,
           "empty": 0,
-          "totalMissing": 42,
+          "totalMissing": 43,
           "fillPct": 99.87
         },
         "concept": {
@@ -378,8 +378,8 @@
       "m3V2Proposed": 6,
       "m3V2Hold": 1,
       "ady031UniqueOpenKeys": 25,
-      "emptyRootLinks": 6830,
-      "emptyWordFamilyLinks": 6832,
+      "emptyRootLinks": 6831,
+      "emptyWordFamilyLinks": 6833,
       "emptyExamples": 10664,
       "emptyTranslations": {
         "en": 102,
