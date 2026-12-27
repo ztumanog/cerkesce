@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-27T14:39:59.172Z",
+  "generatedAt": "2026-12-27T17:04:24.336Z",
   "schemaVersion": "data-health-v2",
-  "gitCommit": "4f7e55ff",
-  "lexemes": 48856,
+  "gitCommit": "fdd9a7bd",
+  "lexemes": 48905,
   "roots": 4671,
   "wordFamilies": 7949,
-  "activeConcepts": 17871,
+  "activeConcepts": 17883,
   "otherOrInvalidDialectCount": 0,
   "structuralIntegrity": {
     "duplicateLexemeIds": 0,
@@ -16,73 +16,73 @@
     "duplicateMorphemeIds": 0,
     "invalidDerivationLinks": 0,
     "totalStructuralErrors": 0,
-    "emptyRootLinksNotAnError": 6958,
-    "emptyWordFamilyLinksNotAnError": 6960
+    "emptyRootLinksNotAnError": 7007,
+    "emptyWordFamilyLinksNotAnError": 7009
   },
   "byDialect": {
     "ALL": {
       "dialect": "ALL",
-      "lexemes": 48856,
+      "lexemes": 48905,
       "brokenRefs": 0,
       "fill": {
         "root": {
           "filled": 41898,
-          "absent": 6957,
+          "absent": 7006,
           "empty": 1,
-          "totalMissing": 6958,
-          "fillPct": 85.76
+          "totalMissing": 7007,
+          "fillPct": 85.67
         },
         "wordFamily": {
           "filled": 41896,
-          "absent": 6959,
+          "absent": 7008,
           "empty": 1,
-          "totalMissing": 6960,
-          "fillPct": 85.75
+          "totalMissing": 7009,
+          "fillPct": 85.67
         },
         "concept": {
-          "filled": 48856,
+          "filled": 48905,
           "absent": 0,
           "empty": 0,
           "totalMissing": 0,
           "fillPct": 100
         },
         "tr": {
-          "filled": 48856,
+          "filled": 48905,
           "absent": 0,
           "empty": 0,
           "totalMissing": 0,
           "fillPct": 100
         },
         "en": {
-          "filled": 48754,
+          "filled": 48803,
           "absent": 0,
           "empty": 102,
           "totalMissing": 102,
           "fillPct": 99.79
         },
         "ru": {
-          "filled": 48247,
+          "filled": 48296,
           "absent": 121,
           "empty": 488,
           "totalMissing": 609,
           "fillPct": 98.75
         },
         "ar": {
-          "filled": 46973,
-          "absent": 1882,
+          "filled": 46975,
+          "absent": 1929,
           "empty": 1,
-          "totalMissing": 1883,
-          "fillPct": 96.15
+          "totalMissing": 1930,
+          "fillPct": 96.05
         },
         "examples": {
           "filled": 38065,
-          "absent": 10688,
+          "absent": 10737,
           "empty": 103,
-          "totalMissing": 10791,
-          "fillPct": 77.91
+          "totalMissing": 10840,
+          "fillPct": 77.83
         },
         "ipa": {
-          "filled": 48856,
+          "filled": 48905,
           "absent": 0,
           "empty": 0,
           "totalMissing": 0,
@@ -92,67 +92,67 @@
     },
     "ADY": {
       "dialect": "ADY",
-      "lexemes": 9419,
+      "lexemes": 9468,
       "brokenRefs": 0,
       "fill": {
         "root": {
           "filled": 2514,
-          "absent": 6905,
+          "absent": 6954,
           "empty": 0,
-          "totalMissing": 6905,
-          "fillPct": 26.69
+          "totalMissing": 6954,
+          "fillPct": 26.55
         },
         "wordFamily": {
           "filled": 2513,
-          "absent": 6906,
+          "absent": 6955,
           "empty": 0,
-          "totalMissing": 6906,
-          "fillPct": 26.68
+          "totalMissing": 6955,
+          "fillPct": 26.54
         },
         "concept": {
-          "filled": 9419,
+          "filled": 9468,
           "absent": 0,
           "empty": 0,
           "totalMissing": 0,
           "fillPct": 100
         },
         "tr": {
-          "filled": 9419,
+          "filled": 9468,
           "absent": 0,
           "empty": 0,
           "totalMissing": 0,
           "fillPct": 100
         },
         "en": {
-          "filled": 9317,
+          "filled": 9366,
           "absent": 0,
           "empty": 102,
           "totalMissing": 102,
           "fillPct": 98.92
         },
         "ru": {
-          "filled": 8924,
+          "filled": 8973,
           "absent": 7,
           "empty": 488,
           "totalMissing": 495,
-          "fillPct": 94.74
+          "fillPct": 94.77
         },
         "ar": {
-          "filled": 7539,
-          "absent": 1879,
+          "filled": 7541,
+          "absent": 1926,
           "empty": 1,
-          "totalMissing": 1880,
-          "fillPct": 80.04
+          "totalMissing": 1927,
+          "fillPct": 79.65
         },
         "examples": {
           "filled": 6528,
-          "absent": 2889,
+          "absent": 2938,
           "empty": 2,
-          "totalMissing": 2891,
-          "fillPct": 69.31
+          "totalMissing": 2940,
+          "fillPct": 68.95
         },
         "ipa": {
-          "filled": 9419,
+          "filled": 9468,
           "absent": 0,
           "empty": 0,
           "totalMissing": 0,
@@ -303,9 +303,9 @@
   },
   "evidence": {
     "lexemeSourceAttestation": {
-      "attested": 32088,
+      "attested": 32137,
       "unattested": 16768,
-      "attestationPct": 65.68,
+      "attestationPct": 65.71,
       "disclaimer": "Sözlük/kaynak tanıklığı morfolojik doğrulama anlamına gelmez."
     },
     "canonicalMorphemeLinkedLexemes": 16,
@@ -344,8 +344,8 @@
   "v3Governance": {
     "version": "v3",
     "sourceTraceability": {
-      "lexemesWithSources": 32088,
-      "lexemesWithSourcesPct": 65.68,
+      "lexemesWithSources": 32137,
+      "lexemesWithSourcesPct": 65.71,
       "lexemesWithDerivationSource": 15,
       "lexemesWithDerivationSourcePct": 0.03,
       "lexemesWithExamples": 38065,
@@ -357,8 +357,8 @@
     },
     "evidenceLevels": {
       "sourceAttestation": {
-        "count": 32088,
-        "pct": 65.68,
+        "count": 32137,
+        "pct": 65.71,
         "label": "Kaynak / Sözlük Tanıklığı (morfolojik doğrulama değildir)"
       },
       "morphologicalEvidence": {
@@ -369,8 +369,8 @@
       "multilingualFill": {
         "enPct": 99.79,
         "ruPct": 98.75,
-        "arPct": 96.15,
-        "examplesPct": 77.91,
+        "arPct": 96.05,
+        "examplesPct": 77.83,
         "disclaimer": "Alan doluluğu veri doğruluğu değildir."
       }
     },
@@ -378,13 +378,13 @@
       "m3V2Proposed": 6,
       "m3V2Hold": 1,
       "ady031UniqueOpenKeys": 25,
-      "emptyRootLinks": 6958,
-      "emptyWordFamilyLinks": 6960,
-      "emptyExamples": 10791,
+      "emptyRootLinks": 7007,
+      "emptyWordFamilyLinks": 7009,
+      "emptyExamples": 10840,
       "emptyTranslations": {
         "en": 102,
         "ru": 609,
-        "ar": 1883
+        "ar": 1930
       },
       "placeholderDerivationRootsWithEmptyRootId": 0
     },

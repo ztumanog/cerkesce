@@ -109,13 +109,13 @@ describe('AG-DICT-DATA-QUALITY-090 — Veri Kalitesi Regresyon Testleri', () => 
     expect(byId.get('L-ADY-M75-005')?.translations?.ar).toBe('مائة');
 
     const trAudit = readJson<Record<string, any>>(path.join(REPORTS_DIR, 'translations-audit.json'));
-    expect(trAudit.arEmpty).toBe(1883);
+    expect(trAudit.arEmpty).toBe(1930);
     expect(trAudit.trEqualsEn).toBe(0);
     expect(trAudit.trCyrillic).toBe(0);
     expect(trAudit.trArabic).toBe(0);
 
-    // 65 eşyazımlı/mükerrer grup ve 48.856 lexeme sayısı korunur (otomatik birleştirme/silme yok)
-    expect(lexemes).toHaveLength(48856);
+    // 65 eşyazımlı/mükerrer grup ve 48.905 lexeme sayısı korunur (otomatik birleştirme/silme yok)
+    expect(lexemes).toHaveLength(48905);
     expect(byId.has('L-BITKI-00223')).toBe(true);
     expect(byId.has('L-BITKI-00234')).toBe(true);
     const posAudit = readJson<Record<string, any>>(path.join(REPORTS_DIR, 'pos-audit.json'));
