@@ -128,4 +128,28 @@ describe('AG-DICT-AMALTUS-M3-IMPORT-099 regression checks (Batch 1 + Batch 2)', 
       expect(code).not.toContain('MorphemeReferenceContract');
     }
   });
+
+  it('links KUMAKHOV_VAMLING_1995 bi-directionally to M-O-PRES without altering M-ME, R-SHU, or R-GE', () => {
+    const kvSource = sourceRegistry.sources.find((s) => s.sourceId === 'KUMAKHOV_VAMLING_1995');
+    expect(kvSource).toBeDefined();
+    expect(
+      kvSource?.pageEvidence.some(
+        (pe) => pe.recordId === 'M-O-PRES' && pe.locator === 's. 92, 97, 99, 101, 103, 104, 106, 109',
+      ),
+    ).toBe(true);
+
+    const mOPres = v2.find((r) => r.id === 'M-O-PRES');
+    expect(mOPres?.sources?.some(
+      (s) =>
+        s.sourceId === 'KUMAKHOV_VAMLING_1995' &&
+        s.locator === 's. 92, 97, 99, 101, 103, 104, 106, 109' &&
+        s.verification === 'verified_page',
+    )).toBe(true);
+
+    const mMe = v2.find((r) => r.id === 'M-ME');
+    expect(mMe?.idStatus).toBe('CONFIRMED');
+    expect(mMe?.sources?.some((s) => s.sourceId === 'KUMAKHOV_VAMLING_1995')).toBe(false);
+    expect(v2.find((r) => r.legacyId === 'R-SHU')?.idStatus).toBe('PROPOSED');
+    expect(v2.find((r) => r.legacyId === 'R-GE')?.idStatus).toBe('HOLD');
+  });
 });

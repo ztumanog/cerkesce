@@ -16011,9 +16011,16 @@
         "evidenceType": "bibliographic",
         "verification": "verified_page",
         "reviewNote": "AG-DICT-AMALTUS-M3-IMPORT-099 (BATCH_1): Dinamik fiillerde şimdiki zaman/dinamiklik öneki о-(уэ-)."
+      },
+      {
+        "sourceId": "KUMAKHOV_VAMLING_1995",
+        "locator": "s. 92, 97, 99, 101, 103, 104, 106, 109",
+        "evidenceType": "bibliographic",
+        "verification": "verified_page",
+        "reviewNote": "AG-DICT-AMALTUS-M3-IMPORT-099 (EK): GLOSSED_EXAMPLE (j-o-Z#e -> й-о-джэ, w-o-k’˚a-pe -> у-о-кӀуа-пэ, s-o-s'’e -> с-о-щӀэ; DYN = Dynamic s. 109)."
       }
     ],
-    "notes": "[099 BATCH_1 CONFIRMED] KBD kaynaklı Amaltus (о) + KCHYA_2VOL (s. 115) ile doğrulandı. M3 canlı entegrasyon NO-GO.",
+    "notes": "[099 BATCH_1 CONFIRMED] KBD kaynaklı Amaltus (о) + KCHYA_2VOL (s. 115) + KUMAKHOV_VAMLING_1995 (s. 92, 97, 99, 101, 103, 104, 106, 109) ile doğrulandı. M3 canlı entegrasyon NO-GO.",
     "legacy": {
       "origin": "AG-DICT-AMALTUS-M3-IMPORT-099",
       "batch": "BATCH_1",
