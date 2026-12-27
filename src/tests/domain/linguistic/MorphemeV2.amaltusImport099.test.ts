@@ -52,11 +52,18 @@ describe('AG-DICT-AMALTUS-M3-IMPORT-099 regression checks (Batch 1 + Batch 2)', 
   const v2 = JSON.parse(fs.readFileSync(V2_PATH, 'utf8')) as MorphemeV2Record[];
   const sourceRegistry = JSON.parse(fs.readFileSync(SOURCES_PATH, 'utf8')) as SourceRegistry;
 
-  it('maintains exact V2 counts (435 total: 433 CONFIRMED, 1 PROPOSED, 1 HOLD) and zero duplicate CONFIRMED IDs', () => {
+  it('maintains exact V2 counts (440 total: 433 CONFIRMED, 6 PROPOSED, 1 HOLD) and zero duplicate CONFIRMED IDs', () => {
     const confirmed = v2.filter((r) => r.idStatus === 'CONFIRMED');
-    expect(v2).toHaveLength(435);
+    expect(v2).toHaveLength(440);
     expect(confirmed).toHaveLength(433);
-    expect(v2.filter((r) => r.idStatus === 'PROPOSED').map((r) => r.legacyId)).toEqual(['R-SHU']);
+    expect(v2.filter((r) => r.idStatus === 'PROPOSED').map((r) => r.legacyId)).toEqual([
+      'R-SHU',
+      'M-GHEY',
+      'M-XXE',
+      'M-VEKH',
+      'M-ZEGUY',
+      'M-RIZE',
+    ]);
     expect(v2.filter((r) => r.idStatus === 'HOLD').map((r) => r.legacyId)).toEqual(['R-GE']);
     expect(new Set(confirmed.map((r) => r.id)).size).toBe(confirmed.length);
   });

@@ -16976,5 +16976,312 @@
       "batch": "BATCH_A",
       "type": "conjunction"
     }
+  },
+  {
+    "idStatus": "PROPOSED",
+    "id": null,
+    "legacyId": "M-GHEY",
+    "legacyIds": [
+      "M-GHEY"
+    ],
+    "proposedId": "M-GHEY",
+    "expertApproval": "PENDING",
+    "form": "-гъей",
+    "ipa": "",
+    "gloss": "aşırı, pek çok (fiil tabanlarından aşırı/yoğun nitelik bildiren sıfat türetme eki)",
+    "role": "derivational",
+    "autonomy": "bound",
+    "attachment": "suffix",
+    "dialectScope": "kabardian",
+    "translations": {
+      "tr": "aşırı, pek çok (fiilden sıfat türetme eki)",
+      "en": "excessively, very (deverbal intensive adjective suffix)"
+    },
+    "morphFunction": "intensifying_deverbal_adjective",
+    "allomorphs": [
+      {
+        "surfaceForm": "-гъайэ",
+        "dialect": "adyghe",
+        "condition": "Karşılaştırmalı Batı Adığece/Çerkesçe karşılığı (ayrı V2 kaydı açılmaz)",
+        "conditionType": "unknown",
+        "certainty": "attested"
+      }
+    ],
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "гъей",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "AG-DICT-AMALTUS-FINAL-107: Продуктивные и малопродуктивные суффиксальные морфы; губжьы-гъей."
+      },
+      {
+        "sourceId": "KUMAKHOV_1989",
+        "locator": "gl1 s. 71 (PDF s. 62)",
+        "evidenceType": "bibliographic",
+        "verification": "verified_page",
+        "reviewNote": "AG-DICT-AMALTUS-FINAL-107: черк. гуыбжъыгъей «очень сердитый, гневный» (избыточность/чрезмерность признака)."
+      },
+      {
+        "sourceId": "URUSOV_1980",
+        "locator": "dizin s. 245",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "AG-DICT-AMALTUS-FINAL-107: -гъей/-гъайэ dizin kaydı (PDF s. 194)."
+      }
+    ],
+    "notes": "L-GHEY (kıtlık, isim) ile homonim ayrımı korunur. IPA doğrulanana kadar boş.",
+    "legacy": {
+      "type": "suffix",
+      "origin": "AG-DICT-AMALTUS-V2-INTEGRATION-109",
+      "sourceBatch": "V2_ONERI_34",
+      "amaltusKey": "гъей"
+    }
+  },
+  {
+    "idStatus": "PROPOSED",
+    "id": null,
+    "legacyId": "M-XXE",
+    "legacyIds": [
+      "M-XXE"
+    ],
+    "proposedId": "M-XXE",
+    "expertApproval": "PENDING",
+    "form": "-ххэ",
+    "ipa": "",
+    "gloss": "pekiştirme eki (üleştirme/sayı ve zaman zarflarında vurgu ve pekiştirme)",
+    "role": "inflectional",
+    "autonomy": "bound",
+    "attachment": "suffix",
+    "dialectScope": "kabardian",
+    "translations": {
+      "tr": "pekiştirme eki (sayı ve zarflarda)",
+      "en": "emphatic/intensifying suffix (on distributive numerals and adverbs)"
+    },
+    "morphFunction": "intensifier",
+    "allomorphs": [
+      {
+        "surfaceForm": "-хх",
+        "dialect": "kabardian",
+        "condition": "URUSOV_1980 s.270-271 biçim varyantı",
+        "conditionType": "unknown",
+        "certainty": "attested"
+      }
+    ],
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "ххэ",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "AG-DICT-AMALTUS-FINAL-107: Формообразующие усилительные суффиксы (разделительные числительные)."
+      },
+      {
+        "sourceId": "URUSOV_1980",
+        "locator": "s. 270-271 (PDF s. 136)",
+        "evidenceType": "bibliographic",
+        "verification": "verified_page",
+        "reviewNote": "AG-DICT-AMALTUS-FINAL-107: -ххэ, -хх каб. усилительное значение; fiil kullanımı s. 256 (PDF s. 129) ile ayrılmış."
+      },
+      {
+        "sourceId": "YAKOVLEV_1948",
+        "locator": "s. 301",
+        "evidenceType": "bibliographic",
+        "verification": "verified_page",
+        "reviewNote": "AG-DICT-AMALTUS-FINAL-107: Karşılaştırmalı fiil soneki (-ххэ, -хэ «сначала, сперва; совсем») — sayı/zarf kullanımından ayrı."
+      }
+    ],
+    "notes": "Fiil içi kullanım (Urusov s.256, Yakovlev s.301) ayrı işlev olarak not edilmiştir. IPA doğrulanana kadar boş.",
+    "legacy": {
+      "type": "suffix",
+      "origin": "AG-DICT-AMALTUS-V2-INTEGRATION-109",
+      "sourceBatch": "V2_ONERI_34",
+      "amaltusKey": "ххэ"
+    }
+  },
+  {
+    "idStatus": "PROPOSED",
+    "id": null,
+    "legacyId": "M-VEKH",
+    "legacyIds": [
+      "M-VEKH"
+    ],
+    "proposedId": "M-VEKH",
+    "expertApproval": "PENDING",
+    "form": "-вэх",
+    "ipa": "",
+    "gloss": "yüksek derece / yoğunluk bildiren ek (дыгъэ-вэх kavurucu güneşli, хуэбэ-вэх aşırı sıcak)",
+    "role": "derivational",
+    "autonomy": "bound",
+    "attachment": "suffix",
+    "dialectScope": "kabardian",
+    "translations": {
+      "tr": "yüksek derece / yoğunluk bildiren ek",
+      "en": "high-degree intensifying suffix"
+    },
+    "morphFunction": "intensifying_degree",
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "вэх",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "AG-DICT-AMALTUS-FINAL-107: дыгъэ-вэх «знойный», хуэбэ-вэх «жарища»."
+      },
+      {
+        "sourceId": "URUSOV_1980",
+        "locator": "dizin s. 267; gövde PDF s. 134-135",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "AG-DICT-AMALTUS-FINAL-107: -вэх/-жъуэркъ dizin s.267; PDF s.134 OCR kısmi дыгъэ-вз ve PDF s.135 «жарища»."
+      }
+    ],
+    "notes": "URUSOV_1980 gövde OCR kısmi olduğundan verified_entry işaretlendi. IPA doğrulanana kadar boş.",
+    "legacy": {
+      "type": "suffix",
+      "origin": "AG-DICT-AMALTUS-V2-INTEGRATION-109",
+      "sourceBatch": "V2_ONERI_EK7",
+      "amaltusKey": "вэх"
+    }
+  },
+  {
+    "idStatus": "PROPOSED",
+    "id": null,
+    "legacyId": "M-ZEGUY",
+    "legacyIds": [
+      "M-ZEGUY"
+    ],
+    "proposedId": "M-ZEGUY",
+    "expertApproval": "PENDING",
+    "form": "зэгуэ-",
+    "ipa": "",
+    "gloss": "birleşik yerel/durumsal preverb (зэ- + гуэ-; зэгуэ-пын kızmak, öfkelenmek)",
+    "role": "compound_prefix",
+    "autonomy": "bound",
+    "attachment": "prefix",
+    "dialectScope": "kabardian",
+    "translations": {
+      "tr": "birleşik preverb (зэ- + гуэ-)",
+      "en": "compound preverb (зэ- + гуэ-)"
+    },
+    "morphFunction": "compound_locative_preverb",
+    "components": [
+      "M-ZA",
+      "M-GUE"
+    ],
+    "allomorphs": [
+      {
+        "surfaceForm": "зэгуы-",
+        "dialect": "kabardian",
+        "condition": "Amaltus anahtarı ve Urusov varyantı",
+        "conditionType": "phonological",
+        "certainty": "attested"
+      },
+      {
+        "surfaceForm": "зэгу-",
+        "dialect": "kabardian",
+        "condition": "Urusov s.216-217 kısaltılmış biçim",
+        "conditionType": "phonological",
+        "certainty": "attested"
+      }
+    ],
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "зэгуы",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "AG-DICT-AMALTUS-FINAL-107: зэгуэ-пын «злиться, нервничать, раздражаться, возмущаться»."
+      },
+      {
+        "sourceId": "URUSOV_1980",
+        "locator": "s. 216-217 (PDF s. 109)",
+        "evidenceType": "bibliographic",
+        "verification": "verified_page",
+        "reviewNote": "AG-DICT-AMALTUS-FINAL-107: Tam gövde maddesi зэгуэ-, зэгуы-, зэгу-."
+      },
+      {
+        "sourceId": "KCHYA_2VOL",
+        "locator": "s. 258 (PDF s. 276)",
+        "evidenceType": "bibliographic",
+        "verification": "verified_page",
+        "reviewNote": "AG-DICT-AMALTUS-FINAL-107: Edebî tanıklık иризэгуэпу."
+      }
+    ],
+    "notes": "Bileşenler (M-ZA, M-GUE) mevcut 435 V2 envanterinde doğrulandı. IPA doğrulanana kadar boş.",
+    "legacy": {
+      "type": "prefix",
+      "origin": "AG-DICT-AMALTUS-V2-INTEGRATION-109",
+      "sourceBatch": "V2_ONERI_EK7",
+      "amaltusKey": "зэгуы"
+    }
+  },
+  {
+    "idStatus": "PROPOSED",
+    "id": null,
+    "legacyId": "M-RIZE",
+    "legacyIds": [
+      "M-RIZE"
+    ],
+    "proposedId": "M-RIZE",
+    "expertApproval": "PENDING",
+    "form": "-ризэ",
+    "ipa": "",
+    "gloss": "yalnızca, sadece (zaman zarflarına eklenen teklik/sınırlama soneki)",
+    "role": "derivational",
+    "autonomy": "bound",
+    "attachment": "suffix",
+    "dialectScope": "kabardian",
+    "translations": {
+      "tr": "yalnızca, sadece (zaman zarfı soneki)",
+      "en": "only, just (temporal adverb limiting suffix)"
+    },
+    "morphFunction": "limiting_temporal_adverb",
+    "allomorphs": [
+      {
+        "surfaceForm": "-ризэм",
+        "dialect": "kabardian",
+        "condition": "Eğik/zarf hâl biçimi (KCHYA_2VOL s.251 Ныжэбэризэм)",
+        "conditionType": "morphosyntactic",
+        "certainty": "attested"
+      },
+      {
+        "surfaceForm": "-риза",
+        "dialect": "kabardian",
+        "condition": "Amaltus örneği нобэ-риза",
+        "conditionType": "unknown",
+        "certainty": "attested"
+      }
+    ],
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "ризэ",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "AG-DICT-AMALTUS-FINAL-107: дыгъуасэ-ризэ «только вчера», нобэ-риза «только сегодня»."
+      },
+      {
+        "sourceId": "URUSOV_1980",
+        "locator": "s. 308-309 (PDF s. 155)",
+        "evidenceType": "bibliographic",
+        "verification": "verified_page",
+        "reviewNote": "AG-DICT-AMALTUS-FINAL-107: -рей, -ризэ, -рилэ; дыгъуэтшыхь-ризэм."
+      },
+      {
+        "sourceId": "KCHYA_2VOL",
+        "locator": "s. 251 (PDF s. 269)",
+        "evidenceType": "bibliographic",
+        "verification": "verified_page",
+        "reviewNote": "AG-DICT-AMALTUS-FINAL-107: ризэм (значение неповторяемости), Ныжэбэризэм."
+      }
+    ],
+    "notes": "Metoş taslağındaki hatalı «eğilim sıfatı» gloss değeri düzeltilmiştir. KCHYA_2VOL s.856 Иризэ özel addır, kanıt değildir. IPA doğrulanana kadar boş.",
+    "legacy": {
+      "type": "suffix",
+      "origin": "AG-DICT-AMALTUS-V2-INTEGRATION-109",
+      "sourceBatch": "V2_ONERI_EK7",
+      "amaltusKey": "ризэ"
+    }
   }
 ]

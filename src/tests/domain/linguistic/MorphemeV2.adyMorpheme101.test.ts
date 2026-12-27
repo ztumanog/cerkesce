@@ -58,12 +58,19 @@ describe('AG-DICT-ADY-MORPHEME-101 regression checks (Batch A + Batch B)', () =>
   const byId = new Map(v2.filter((r) => r.id).map((r) => [r.id as string, r]));
   const sourceMap = new Map(sourceRegistry.sources.map((s) => [s.sourceId, s]));
 
-  it('maintains exact V2 totals (435 total: 433 CONFIRMED, 1 PROPOSED, 1 HOLD), zero duplicate IDs, and frozen V1 (373)', () => {
+  it('maintains exact V2 totals (440 total: 433 CONFIRMED, 6 PROPOSED, 1 HOLD), zero duplicate IDs, and frozen V1 (373)', () => {
     const confirmed = v2.filter((r) => r.idStatus === 'CONFIRMED');
     expect(v1).toHaveLength(373);
-    expect(v2).toHaveLength(435);
+    expect(v2).toHaveLength(440);
     expect(confirmed).toHaveLength(433);
-    expect(v2.filter((r) => r.idStatus === 'PROPOSED').map((r) => r.legacyId)).toEqual(['R-SHU']);
+    expect(v2.filter((r) => r.idStatus === 'PROPOSED').map((r) => r.legacyId)).toEqual([
+      'R-SHU',
+      'M-GHEY',
+      'M-XXE',
+      'M-VEKH',
+      'M-ZEGUY',
+      'M-RIZE',
+    ]);
     expect(v2.filter((r) => r.idStatus === 'HOLD').map((r) => r.legacyId)).toEqual(['R-GE']);
     expect(new Set(confirmed.map((r) => r.id)).size).toBe(confirmed.length);
   });

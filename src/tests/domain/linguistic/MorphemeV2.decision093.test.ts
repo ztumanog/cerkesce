@@ -62,14 +62,14 @@ describe('AG-DICT-M3-FINAL-DECISIONS-093 regression checks', () => {
   const sourceRegistry = JSON.parse(fs.readFileSync(SOURCES_PATH, 'utf8')) as SourceRegistry;
   const roots = JSON.parse(fs.readFileSync(ROOTS_PATH, 'utf8')) as Array<{ id: string }>;
 
-  it('maintains exact V2 status counts (435 total: 433 CONFIRMED, 1 PROPOSED, 1 HOLD after 101 Batch A) and zero duplicate CONFIRMED IDs', () => {
+  it('maintains exact V2 status counts (440 total: 433 CONFIRMED, 6 PROPOSED, 1 HOLD after 109) and zero duplicate CONFIRMED IDs', () => {
     const confirmed = v2.filter((r) => r.idStatus === 'CONFIRMED');
     const proposed = v2.filter((r) => r.idStatus === 'PROPOSED');
     const hold = v2.filter((r) => r.idStatus === 'HOLD');
 
-    expect(v2).toHaveLength(435);
+    expect(v2).toHaveLength(440);
     expect(confirmed).toHaveLength(433);
-    expect(proposed).toHaveLength(1);
+    expect(proposed).toHaveLength(6);
     expect(hold).toHaveLength(1);
     expect(new Set(confirmed.map((r) => r.id)).size).toBe(confirmed.length);
   });
@@ -128,7 +128,14 @@ describe('AG-DICT-M3-FINAL-DECISIONS-093 regression checks', () => {
     for (const id of PROMOTED_092_IDS) {
       expect(v2.some((r) => r.idStatus === 'CONFIRMED' && r.id === id), `Missing 092 record ${id}`).toBe(true);
     }
-    expect(v2.filter((r) => r.idStatus === 'PROPOSED').map((r) => r.legacyId)).toEqual(['R-SHU']);
+    expect(v2.filter((r) => r.idStatus === 'PROPOSED').map((r) => r.legacyId)).toEqual([
+      'R-SHU',
+      'M-GHEY',
+      'M-XXE',
+      'M-VEKH',
+      'M-ZEGUY',
+      'M-RIZE',
+    ]);
     expect(v2.filter((r) => r.idStatus === 'HOLD').map((r) => r.legacyId)).toEqual(['R-GE']);
     expect(v2.some((r) => r.idStatus === 'CONFIRMED' && r.id === 'M-GA')).toBe(true);
     expect(v2.some((r) => r.idStatus === 'CONFIRMED' && r.id === 'M-GHE')).toBe(true);

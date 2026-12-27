@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-27T03:00:53.558Z",
+  "generatedAt": "2026-12-27T03:43:40.233Z",
   "schemaVersion": "data-health-v2",
-  "gitCommit": "9f05f5d8",
+  "gitCommit": "db87b6b4",
   "lexemes": 48729,
   "roots": 4671,
   "wordFamilies": 7949,
@@ -311,9 +311,9 @@
     "canonicalMorphemeLinkedLexemes": 16,
     "m3Inventory": {
       "v1FrozenCount": 373,
-      "v2Total": 435,
+      "v2Total": 440,
       "v2Confirmed": 433,
-      "v2Proposed": 1,
+      "v2Proposed": 6,
       "v2Hold": 1,
       "v2AdygheScope": 22,
       "v2BothScope": 109,
@@ -375,7 +375,7 @@
       }
     },
     "reviewHoldSummary": {
-      "m3V2Proposed": 1,
+      "m3V2Proposed": 6,
       "m3V2Hold": 1,
       "ady031UniqueOpenKeys": 25,
       "emptyRootLinks": 6830,
@@ -390,11 +390,11 @@
     },
     "m3SafetyStatus": {
       "v1FrozenCount": 373,
-      "v2Total": 435,
+      "v2Total": 440,
       "v2Confirmed": 433,
-      "v2Proposed": 1,
+      "v2Proposed": 6,
       "v2Hold": 1,
-      "v1V2DeltaCount": 62,
+      "v1V2DeltaCount": 67,
       "liveIntegrationStatus": "NO-GO",
       "brokenDerivationMorphemeRefs": 0,
       "invalidDerivationLinks": 0,

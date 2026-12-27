@@ -81,7 +81,7 @@ describe('AG-DICT-DATA-QUALITY-090 — Veri Kalitesi Regresyon Testleri', () => 
     }
 
     const trAudit = readJson<Record<string, any>>(path.join(REPORTS_DIR, 'translations-audit.json'));
-    expect(trAudit.ruEmpty).toBe(615);
+    expect(trAudit.ruEmpty).toBe(609);
     expect(trAudit.ruLatinWords).toBe(0);
   });
 
@@ -109,7 +109,7 @@ describe('AG-DICT-DATA-QUALITY-090 — Veri Kalitesi Regresyon Testleri', () => 
     expect(byId.get('L-ADY-M75-005')?.translations?.ar).toBe('مائة');
 
     const trAudit = readJson<Record<string, any>>(path.join(REPORTS_DIR, 'translations-audit.json'));
-    expect(trAudit.arEmpty).toBe(1842);
+    expect(trAudit.arEmpty).toBe(1763);
     expect(trAudit.trEqualsEn).toBe(0);
     expect(trAudit.trCyrillic).toBe(0);
     expect(trAudit.trArabic).toBe(0);
