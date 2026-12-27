@@ -2864,15 +2864,15 @@
     "form": "чӀэ",
     "ipa": "/t͡ʃʼa/",
     "gloss": "altinda",
-    "role": "unclassified",
-    "autonomy": "unknown",
-    "attachment": "unspecified",
-    "dialectScope": "kabardian",
+    "role": "inflectional",
+    "autonomy": "bound",
+    "attachment": "prefix",
+    "dialectScope": "adyghe",
     "exampleLexemeIds": [
       "L-KBD-05364",
       "L-WIKT-KBD-33013"
     ],
-    "notes": "C-11.4: lokal preverb. Kok: чӀэ (dip).",
+    "notes": "C-11.4: lokal preverb. Kok: чӀэ (dip). [101 BATCH_B] dialectScope kabardian->adyghe, role/autonomy/attachment düzeltildi (GT 2010 s. 9, 23, 24). M-SH1E-PREV ile ayrıdır.",
     "legacy": {
       "id": "M-CH1E",
       "form": "чӀэ",
@@ -2885,7 +2885,16 @@
         "L-KBD-05364",
         "L-WIKT-KBD-33013"
       ]
-    }
+    },
+    "sources": [
+      {
+        "sourceId": "GUNCHOKOVA_TERCHUKOVA_2010",
+        "locator": "s. 9, 23, 24",
+        "evidenceType": "bibliographic",
+        "verification": "verified_page",
+        "reviewNote": "AG-DICT-ADY-MORPHEME-101 (BATCH_B): ADY yer preverbi чӀэ- (чӀэт, чӀэс, чӀэлъ, чӀэхьэ); KBD M-SH1E-PREV (щӀэ-) ile birleştirilmez."
+      }
+    ]
   },
   {
     "idStatus": "CONFIRMED",
@@ -3268,10 +3277,10 @@
     "form": "-рэ",
     "ipa": "/ra/",
     "gloss": "COORD",
-    "role": "unclassified",
-    "autonomy": "unknown",
+    "role": "inflectional",
+    "autonomy": "bound",
     "attachment": "suffix",
-    "dialectScope": "unspecified",
+    "dialectScope": "both",
     "functionCategory": "conjunction",
     "legacy": {
       "id": "M-RE",
@@ -3281,7 +3290,24 @@
       "category": "conjunction",
       "ipa": "/ra/",
       "type": "grammatical"
-    }
+    },
+    "sources": [
+      {
+        "sourceId": "TAOV_1967",
+        "locator": "s. 26",
+        "evidenceType": "bibliographic",
+        "verification": "verified_page",
+        "reviewNote": "AG-DICT-ADY-MORPHEME-101 (BATCH_B): Bağlayıcı/sıralama eki -рэ (COORD)."
+      },
+      {
+        "sourceId": "GUNCHOKOVA_TERCHUKOVA_2010",
+        "locator": "s. 30",
+        "evidenceType": "bibliographic",
+        "verification": "verified_page",
+        "reviewNote": "AG-DICT-ADY-MORPHEME-101 (BATCH_B): ADY sıralama bağlaç parçacığı -рэ."
+      }
+    ],
+    "notes": "[101 BATCH_B] Bağlayıcı/sıralama eki (COORD) işlevi her iki lehçede doğrulandı (Taov 1967 s. 26; GT 2010 s. 30). 20+ katlama sayı soneki (-рэ, GT s. 19) ve zarf işlevi (куэд-рэ, Taov s. 14) ayrı işlevler olup bu kayda karıştırılmaz."
   },
   {
     "idStatus": "CONFIRMED",
@@ -15502,7 +15528,7 @@
     "role": "compound_prefix",
     "autonomy": "bound",
     "attachment": "prefix",
-    "dialectScope": "kabardian",
+    "dialectScope": "both",
     "allomorphs": [
       {
         "surfaceForm": "зэды-",
@@ -15526,9 +15552,16 @@
         "evidenceType": "bibliographic",
         "verification": "verified_page",
         "reviewNote": "AG-DICT-AMALTUS-M3-IMPORT-099 (BATCH_1): Birliktelik kategorisi öneki зэдэ-//зэды- (зэдэ-кӀуэн)."
+      },
+      {
+        "sourceId": "GUNCHOKOVA_TERCHUKOVA_2010",
+        "locator": "s. 25, 40, 54, 55",
+        "evidenceType": "bibliographic",
+        "verification": "verified_page",
+        "reviewNote": "AG-DICT-ADY-MORPHEME-101 (BATCH_B): ADY birliktelik (совместность) bileşik öneki зэ-дэ- (зэдэкӀох, зэдэтхэх, зэдэджэгух)."
       }
     ],
-    "notes": "[099 BATCH_1 CONFIRMED] KBD kaynaklı Amaltus (зэдэ) + KCHYA_2VOL (s. 193) ile doğrulandı. M3 canlı entegrasyon NO-GO.",
+    "notes": "[099 BATCH_1 CONFIRMED] KBD kaynaklı Amaltus (зэдэ) + KCHYA_2VOL (s. 193) + [101 BATCH_B] ADY GT 2010 (s. 25, 40, 54, 55) ile both olarak doğrulandı. M3 canlı entegrasyon NO-GO.",
     "legacy": {
       "origin": "AG-DICT-AMALTUS-M3-IMPORT-099",
       "batch": "BATCH_1",

@@ -70,7 +70,7 @@ describe('AG-DICT-AMALTUS-M3-IMPORT-099 regression checks (Batch 1 + Batch 2)', 
       expect(rec, `Missing ${id}`).toBeDefined();
       expect(rec?.idStatus).toBe('CONFIRMED');
       expect(rec?.autonomy).toBe('bound');
-      expect(rec?.dialectScope).toBe('kabardian');
+      expect(rec?.dialectScope).toBe(id === 'M-ZEDE' ? 'both' : 'kabardian');
       expect(rec?.sources?.some((s) => s.sourceId === 'AMALTUS_MORF')).toBe(true);
       expect(rec?.sources?.some((s) => s.sourceId !== 'AMALTUS_MORF' && s.verification === 'verified_page')).toBe(true);
 
