@@ -105,15 +105,11 @@ describe('AG-DICT-M3-CONSUMER-CONTRACT-030: M3 V1/V2 referans sözleşmesi', () 
   it('4) PROPOSED ve HOLD (R-GE) morfemlerin otomatik bağlanmasını engeller', () => {
     const res = validateDerivationMorphemeIds(
       registry,
-      ['R-GE', 'R-SYD', 'M-SYD', 'R-ARA', 'M-ARA', 'R-SHU', 'M-SHU'],
+      ['R-GE', 'R-SHU', 'M-SHU'],
       { dialect: 'KBD' },
     );
     expect(res.valid).toBe(false);
     expect(res.errors.find((e) => e.id === 'R-GE')?.code).toBe('HOLD_MORPHEME_FORBIDDEN');
-    expect(res.errors.find((e) => e.id === 'R-SYD')?.code).toBe('PROPOSED_MORPHEME_FORBIDDEN');
-    expect(res.errors.find((e) => e.id === 'M-SYD')?.code).toBe('PROPOSED_MORPHEME_FORBIDDEN');
-    expect(res.errors.find((e) => e.id === 'R-ARA')?.code).toBe('PROPOSED_MORPHEME_FORBIDDEN');
-    expect(res.errors.find((e) => e.id === 'M-ARA')?.code).toBe('PROPOSED_MORPHEME_FORBIDDEN');
     expect(res.errors.find((e) => e.id === 'R-SHU')?.code).toBe('PROPOSED_MORPHEME_FORBIDDEN');
     expect(res.errors.find((e) => e.id === 'M-SHU')?.code).toBe('PROPOSED_MORPHEME_FORBIDDEN');
   });

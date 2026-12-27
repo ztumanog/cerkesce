@@ -65,14 +65,14 @@ describe('AG-DICT-M3-EVIDENCE-DECISION-092 regression checks', () => {
   const sourceRegistry = JSON.parse(fs.readFileSync(SOURCES_PATH, 'utf8')) as SourceRegistry;
   const roots = JSON.parse(fs.readFileSync(ROOTS_PATH, 'utf8')) as Array<{ id: string }>;
 
-  it('maintains exact V2 status counts (387 total: 383 CONFIRMED, 3 PROPOSED, 1 HOLD) and zero duplicate CONFIRMED IDs', () => {
+  it('maintains exact V2 status counts (387 total: 385 CONFIRMED, 1 PROPOSED, 1 HOLD after 093) and zero duplicate CONFIRMED IDs', () => {
     const confirmed = v2.filter((r) => r.idStatus === 'CONFIRMED');
     const proposed = v2.filter((r) => r.idStatus === 'PROPOSED');
     const hold = v2.filter((r) => r.idStatus === 'HOLD');
 
     expect(v2).toHaveLength(387);
-    expect(confirmed).toHaveLength(383);
-    expect(proposed).toHaveLength(3);
+    expect(confirmed).toHaveLength(385);
+    expect(proposed).toHaveLength(1);
     expect(hold).toHaveLength(1);
 
     const confirmedIds = confirmed.map((r) => r.id);
@@ -138,12 +138,12 @@ describe('AG-DICT-M3-EVIDENCE-DECISION-092 regression checks', () => {
     }
   });
 
-  it('keeps the 4 disputed/uncertain records untouched (R-SYD, R-ARA, R-SHU PROPOSED; R-GE HOLD)', () => {
+  it('keeps remaining disputed/uncertain records untouched (R-SHU PROPOSED; R-GE HOLD)', () => {
     const proposedLegacyIds = v2
       .filter((r) => r.idStatus === 'PROPOSED')
       .map((r) => r.legacyId)
       .sort();
-    expect(proposedLegacyIds).toEqual(['R-ARA', 'R-SHU', 'R-SYD']);
+    expect(proposedLegacyIds).toEqual(['R-SHU']);
 
     const holdLegacyIds = v2
       .filter((r) => r.idStatus === 'HOLD')

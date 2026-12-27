@@ -7016,31 +7016,57 @@
     }
   },
   {
-    "idStatus": "PROPOSED",
-    "id": null,
-    "legacyId": "R-SYD",
+    "idStatus": "CONFIRMED",
+    "id": "M-SYD",
     "legacyIds": [
       "R-SYD"
     ],
-    "proposedId": "M-SYD",
-    "collisionTypes": [],
-    "expertApproval": "PENDING",
-    "form": "сыда",
-    "ipa": "/sədaː/",
-    "gloss": "niye? / ne?",
-    "role": "unclassified",
-    "autonomy": "unknown",
-    "attachment": "unspecified",
+    "form": "сыд",
+    "ipa": "/səd/",
+    "gloss": "ne? (KBD ikincil: neden, niye?)",
+    "role": "lexical_word",
+    "autonomy": "free",
+    "attachment": "free",
     "wordClass": "pronoun",
-    "dialectScope": "unspecified",
-    "translations": {
-      "tr": "niye? / ne?",
-      "en": "why? / what?"
+    "dialectScope": "both",
+    "dialectEquivalents": {
+      "adyghe": "сыд",
+      "kabardian": "сыт"
     },
-    "morphFunction": "interrogative",
     "exampleLexemeIds": [
       "L-SYDA"
     ],
+    "sources": [
+      {
+        "sourceId": "TOPCU_TDK",
+        "locator": "сыд / сыт",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "AG-DICT-M3-FINAL-DECISIONS-093: ADY сыд /səd/, KBD сыт /sət/ soru zamiri; temel anlam 'ne?', KBD ikincil 'neden, niye?'."
+      },
+      {
+        "sourceId": "KCHYA_2VOL",
+        "locator": "s. 86",
+        "evidenceType": "bibliographic",
+        "verification": "verified_page",
+        "reviewNote": "AG-DICT-M3-FINAL-DECISIONS-093: § 4.5 (basılı s. 86, PDF 104) nesne sınıfı soru zamiri сыт 'что'."
+      },
+      {
+        "sourceId": "ROGAVA_KERASHEVA_1966",
+        "locator": "s. 52",
+        "evidenceType": "bibliographic",
+        "verification": "verified_page",
+        "reviewNote": "AG-DICT-M3-FINAL-DECISIONS-093: ADY soru zamiri сыд? 'что?'."
+      },
+      {
+        "sourceId": "GKLJA_1957",
+        "locator": "s. 86",
+        "evidenceType": "bibliographic",
+        "verification": "verified_page",
+        "reviewNote": "AG-DICT-M3-FINAL-DECISIONS-093: KBD nesne sınıfı soru zamiri сыт?."
+      }
+    ],
+    "notes": "[093 CONFIRMED] ADY сыд (/səd/) ve KBD сыт (/sət/) aynı soru zamiri işlevinin lehçe varyantlarıdır; temel anlam 'ne?', KBD ikincil kullanım 'neden, niye?'. Çekimli/ilişkili biçimler (сыда, сыдэу, сытыр, сытым) ayrı morfem yapılmaz; özgün V1 kaydı (R-SYD / сыда) legacy bloğunda korunur.",
     "legacy": {
       "id": "R-SYD",
       "form": "сыда",
@@ -7056,31 +7082,64 @@
     }
   },
   {
-    "idStatus": "PROPOSED",
-    "id": null,
-    "legacyId": "R-ARA",
+    "idStatus": "CONFIRMED",
+    "id": "M-ARA",
     "legacyIds": [
       "R-ARA"
     ],
-    "proposedId": "M-ARA",
-    "collisionTypes": [],
-    "expertApproval": "PENDING",
     "form": "аращ",
     "ipa": "/aːraːɕ/",
-    "gloss": "odur",
-    "role": "unclassified",
-    "autonomy": "unknown",
-    "attachment": "unspecified",
+    "gloss": "öyle, evet; bu nedenle, bu sebepten",
+    "role": "lexical_word",
+    "autonomy": "free",
+    "attachment": "free",
     "wordClass": "particle",
-    "dialectScope": "unspecified",
-    "translations": {
-      "tr": "odur",
-      "en": "that is"
+    "dialectScope": "kabardian",
+    "dialectEquivalents": {
+      "kabardian": "аращ",
+      "adyghe": "ары"
     },
-    "morphFunction": "affirmative",
     "exampleLexemeIds": [
       "L-ARASHCH"
     ],
+    "sources": [
+      {
+        "sourceId": "TOPCU_TDK",
+        "locator": "аращ",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "AG-DICT-M3-FINAL-DECISIONS-093: KBD аращ /aːraːɕ/, tür 'ed.', anlamlar 'öyle, evet; bu nedenle, bu sebepten'."
+      },
+      {
+        "sourceId": "KCHYA_2VOL",
+        "locator": "s. 67, 119, 241",
+        "evidenceType": "bibliographic",
+        "verification": "verified_page",
+        "reviewNote": "AG-DICT-M3-FINAL-DECISIONS-093: basılı s. 67 yüklem ögesi, s. 119 sonuç kullanımı, s. 241 zamir kökenli yüklem (местоименный предикатив) арщ//аращ."
+      },
+      {
+        "sourceId": "WIKTIONARY_KBD",
+        "locator": "аращ",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "AG-DICT-M3-FINAL-DECISIONS-093: Kabardeyce Wiktionary аращ maddesi (zarf sınıflandırması; а+р+а+щ kaynak atıflı hipotezdir)."
+      },
+      {
+        "sourceId": "GKLJA_1957",
+        "locator": "s. 100",
+        "evidenceType": "bibliographic",
+        "verification": "verified_page",
+        "reviewNote": "AG-DICT-M3-FINAL-DECISIONS-093: KBD bağlamsal аращ tanıklığı."
+      },
+      {
+        "sourceId": "GKLJA_1970",
+        "locator": "s. 125",
+        "evidenceType": "bibliographic",
+        "verification": "verified_page",
+        "reviewNote": "AG-DICT-M3-FINAL-DECISIONS-093: KBD bağlamsal аращ ikinci baskı teyidi."
+      }
+    ],
+    "notes": "[093 CONFIRMED] KBD аращ (/aːraːɕ/): yüklemsel ve sonuç bildiren kullanımlar ('öyle, evet; bu nedenle, bu sebepten'). Kaynak bazlı tür kayıtları korunur: Topçu 'ed.', Wiktionary 'zarf', önceki M3 'particle', Kumahov 2013 (s. 241) 'местоименный предикатив'. а + р + а + щ çözümlemesi yalnızca kaynak atıflı hipotezdir (kesin morfem ayrıştırması yapılmaz). аращи ve аращ-тӀэ ayrı bağımsız morfem yapılmaz.",
     "legacy": {
       "id": "R-ARA",
       "form": "аращ",

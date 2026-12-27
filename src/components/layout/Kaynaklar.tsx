@@ -76,7 +76,7 @@ interface MorphemeSourceKaydi {
   sourceId: string;
   author: string;
   title: string;
-  year: number;
+  year: number | string | null;
   publisher: string;
   citation: string;
   bibliographicVerification: string;
@@ -568,7 +568,9 @@ export default function Kaynaklar({
                       style={{ color: aktifTema.yaziAlt }}
                       className="mt-1 text-xs"
                     >
-                      {source.author} · {source.year} · {source.publisher}
+                      {[source.author, source.year, source.publisher]
+                        .filter(Boolean)
+                        .join(" · ")}
                     </p>
                   </div>
                   <span

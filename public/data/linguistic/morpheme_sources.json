@@ -118,6 +118,13 @@
           "locator": "s. 205",
           "relation": "supports",
           "summary": "Adığece 2. tekil iyelik öneki уи-унэ."
+        },
+        {
+          "recordId": "M-SYD",
+          "form": "сыд",
+          "locator": "s. 52",
+          "relation": "supports",
+          "summary": "Adığece soru zamiri сыд? 'что?' ve çekim açıklaması."
         }
       ]
     },
@@ -140,6 +147,20 @@
           "locator": "s. 86",
           "relation": "supports",
           "summary": "İnsan sınıfına ait soru zamiri хэт?."
+        },
+        {
+          "recordId": "M-SYD",
+          "form": "сыт",
+          "locator": "s. 86",
+          "relation": "supports",
+          "summary": "Kabardeyce nesne sınıfı soru zamiri сыт?."
+        },
+        {
+          "recordId": "M-ARA",
+          "form": "аращ",
+          "locator": "s. 100",
+          "relation": "supports",
+          "summary": "Kabardeyce bağlamsal аращ kullanım tanıklığı."
         }
       ]
     },
@@ -183,6 +204,13 @@
           "locator": "s. 110",
           "relation": "supports",
           "summary": "2. tekil iyelik (posesif) öneki уи-."
+        },
+        {
+          "recordId": "M-ARA",
+          "form": "аращ",
+          "locator": "s. 125",
+          "relation": "supports",
+          "summary": "Kabardeyce bağlamsal аращ kullanımının 1970 baskısı teyidi."
         }
       ]
     },
@@ -240,6 +268,20 @@
           "locator": "s. 92",
           "relation": "supports",
           "summary": "Kabardeyce 1. çoğul iyelik öneki ди-."
+        },
+        {
+          "recordId": "M-SYD",
+          "form": "сыт",
+          "locator": "s. 86",
+          "relation": "supports",
+          "summary": "§ 4.5 (basılı s. 86, PDF 104): nesne sınıfı soru zamiri сыт 'что'."
+        },
+        {
+          "recordId": "M-ARA",
+          "form": "аращ",
+          "locator": "s. 67, 119, 241",
+          "relation": "supports",
+          "summary": "Yüklem ögesi (s. 67), sonuç bildirimi (s. 119) ve zamir kökenli yüklem арщ//аращ (s. 241)."
         }
       ]
     },
@@ -342,6 +384,57 @@
           "locator": "s. 31",
           "relation": "supports",
           "summary": "Adığece bağımsız onay parçacığı ары 'evet'."
+        }
+      ]
+    },
+    {
+      "sourceId": "TOPCU_TDK",
+      "author": "Muhtar Topçu",
+      "title": "Çerkesçe Sözlük",
+      "transliteratedTitle": "Çerkesçe Sözlük",
+      "year": null,
+      "publisher": "TDK Yayınları",
+      "citation": "Topçu, Muhtar. Çerkesçe Sözlük. TDK Yayınları.",
+      "work": "Topçu, Muhtar. Çerkesçe Sözlük. TDK Yayınları.",
+      "bibliographicVerification": "verified_entry",
+      "evidenceType": "bibliographic",
+      "notes": "AG-DICT-M3-FINAL-DECISIONS-093 kapsamında kullanılan TDK Yayınları sözlük referansı (yıl alanı kaynak talimatında belirtilmediği için boş bırakıldı).",
+      "pageEvidence": [
+        {
+          "recordId": "M-SYD",
+          "form": "сыд / сыт",
+          "locator": "сыд / сыт",
+          "relation": "supports",
+          "summary": "ADY сыд /səd/, KBD сыт /sət/ soru zamiri; temel anlam 'ne?', KBD ikincil 'neden, niye?'."
+        },
+        {
+          "recordId": "M-ARA",
+          "form": "аращ",
+          "locator": "аращ",
+          "relation": "supports",
+          "summary": "KBD аращ /aːraːɕ/, tür 'ed.', anlamlar 'öyle, evet; bu nedenle, bu sebepten'."
+        }
+      ]
+    },
+    {
+      "sourceId": "WIKTIONARY_KBD",
+      "author": "Kabardeyce Wiktionary (katkıda bulunanlar)",
+      "title": "Kabardeyce Wiktionary",
+      "transliteratedTitle": "Kabardeyce Wiktionary",
+      "year": null,
+      "publisher": "Wiktionary (kbd)",
+      "citation": "Kabardeyce Wiktionary. аращ maddesi.",
+      "work": "Kabardeyce Wiktionary. аращ maddesi.",
+      "bibliographicVerification": "verified_entry",
+      "evidenceType": "bibliographic",
+      "notes": "AG-DICT-M3-FINAL-DECISIONS-093 kapsamında аращ zarf sınıflandırması ve а+р+а+щ kaynak atıflı hipotezi için kaydedildi.",
+      "pageEvidence": [
+        {
+          "recordId": "M-ARA",
+          "form": "аращ",
+          "locator": "аращ",
+          "relation": "supports",
+          "summary": "аращ maddesi: zarf sınıflandırması; а+р+а+щ çözümlemesi kesin ayrıştırma değil hipotez olarak kaydedilir."
         }
       ]
     }
