@@ -733,13 +733,34 @@ class CanonicalTransaction:
                     tmp_path.unlink(missing_ok=True)
             raise
 
-        # Phase 4: atomic replace with automatic multi-file rollback on ANY error
+        # Phase 4: atomic replace under 118 inter-process canonical lock with multi-file rollback on ANY error
+        try:
+            from canonical_safe_writer import acquire_canonical_lock, release_canonical_lock
+        except ImportError:
+            _sw_dir = str(Path(__file__).resolve().parent)
+            if _sw_dir not in sys.path:
+                sys.path.insert(0, _sw_dir)
+            from canonical_safe_writer import acquire_canonical_lock, release_canonical_lock
+
+        lock_handles = []
         replaced: list[str] = []
         created_new: list[str] = []
         after_hashes: dict[str, str] = {}
         try:
+            for fname in sorted(updates.keys()):
+                lock_handles.append(
+                    acquire_canonical_lock(
+                        self.ling_dir / fname,
+                        owner="ady-ingestion-pipeline",
+                        task_id="CanonicalTransaction",
+                    )
+                )
             for fname in updates.keys():
                 target = self.ling_dir / fname
+                if fname in files_meta:
+                    expected_sha = str(files_meta[fname].get("sha256") or "").upper()
+                    if expected_sha and sha256_file(target) != expected_sha:
+                        raise RuntimeError(f"SHA_MISMATCH before atomic replace on {fname}")
                 existed_before = fname in files_meta
                 os.replace(staged_tmp[fname], target)
                 replaced.append(fname)
@@ -778,6 +799,9 @@ class CanonicalTransaction:
             raise RuntimeError(
                 f"Transaction failed ({exc}); rolled_back={rollback_ok}; restored={json.dumps(restored_hashes, ensure_ascii=False)}"
             ) from exc
+        finally:
+            for lh in reversed(lock_handles):
+                release_canonical_lock(lh)
 
         return {
             "mode": "APPLY",
