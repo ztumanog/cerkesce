@@ -109,8 +109,15 @@ describe('AG-DICT-DATA-QUALITY-P2-117 — P2 veri kalitesi regresyon testleri', 
     }
   });
 
-  it('5) P2-D: root IPA HOLD invariant — no guessed or auto-promoted root IPA', () => {
-    expect(roots.filter((r) => !nonEmpty(r.ipa)).length).toBe(3749);
+  it('5) P2-D / 124-C2: Root IPA invariant — user-authorized BASE_IPA_MAP fill, zero Cyrillic, 117 uncovered HOLD', () => {
+    const emptyRoots = roots.filter((r) => !nonEmpty(r.ipa));
+    expect(emptyRoots.length).toBeLessThanOrEqual(117);
+    const cyrRe = /[А-Яа-яЁёӀӏІі]/;
+    for (const r of roots) {
+      if (nonEmpty(r.ipa)) {
+        expect(cyrRe.test(String(r.ipa)), `${r.id} has Cyrillic in IPA: ${r.ipa}`).toBe(false);
+      }
+    }
   });
 
   it('6) P2-G: source-attested example sentences carry provenance and remain present', () => {
