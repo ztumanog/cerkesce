@@ -128,4 +128,21 @@ describe('AG-DICT-DATA-INTEGRITY-111 — targeted POS, Concept-translation and o
     }
     expect(auto.conceptId).toBe('FELT_MAKING');
   });
+
+  it('7) хы homonyms separate Arabic translations (L-KHY -> بحر, L-NUM-6 -> ستة)', () => {
+    const khy = byId.get('L-KHY')!;
+    expect(khy.translations?.ar).toBe('بحر');
+    expect(khy.ar).toBe('بحر');
+    expect(khy.senses?.[0]?.ar).toBe('بحر');
+    expect((khy.senses?.[0]?.translations as Record<string, string> | undefined)?.ar).toBe('بحر');
+    expect(resolveCanonicalTranslation(khy, 'ar')).toBe('بحر');
+
+    const six = byId.get('L-NUM-6')!;
+    expect(six.pos).toBe('num');
+    expect(six.conceptId).toBe('SIX');
+    expect(six.translations?.ar).toBe('ستة');
+    expect(six.ar).toBe('ستة');
+    expect(six.senses?.[0]?.ar).toBe('ستة');
+    expect(resolveCanonicalTranslation(six, 'ar')).toBe('ستة');
+  });
 });

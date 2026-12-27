@@ -31,7 +31,7 @@ Tam karar tablosu: [`AG_DICT_DATA_INTEGRITY_111_DECISIONS.csv`](AG_DICT_DATA_INT
 | C | `L-ADY-GHO-GOAL` (ADY, `SPORTS_GOAL`) | **`INSUFFICIENT_EVIDENCE`** | `conceptId=SPORTS_GOAL`, `translations.*` = RED_HAIRED kopyası | değişmedi | Hiçbir yerel kaynak *гъо = kale (spor)* anlamını tanıklamıyor (AIG, ThreeVolumes, 1960, Adam, Huvaj yalnızca *рыжий / нора / time*). Concept değişikliği açık kanıt gerektirdiğinden kayıt incelemeye bırakıldı |
 | **D. `L-AUTO-00516`** | `гъэхуэдэн` (COMMON, `FELT_MAKING`) | **`VERIFIED_FIX`** | `шерcть` (Latin `c`, U+0063) ×3 | `шерсть` (Kiril `с`, U+0441) | Kanonik alan `translations.ru`; aynı değerin birebir kopyaları `ru` ve `senses[0].ru`. Hata `data/corpus/kbdwiktionary-dump.xml` kaynağının kendisinde de bulunuyor; aynı açıklama sözcüğü ilk geçişte doğru yazıyor. Ham döküm değiştirilmedi |
 
-> **Ek gözlem (değiştirilmedi):** `L-KHY.translations.ar` = *ستة; بحري* (*altı; deniz*) sayı anlamını da içeriyor (`13.Kbd-Ar-Jonty` iki eşseslinin birleşik kaydı). Temiz yalnız-SEA AR kaynağı olmadığı için `CONFLICT_REQUIRES_REVIEW` olarak işaretlendi.
+> **Ek gözlem (111-AR ile çözüldü):** İlk 111 çalışmasında `CONFLICT_REQUIRES_REVIEW` olarak bırakılan `L-KHY.translations.ar` = *ستة; بحري* değeri, kullanıcı onayı ve `2.Ady-Ara.json` (Lash 2013: *I البحر / II ستة*) kaynağına dayanılarak aşağıdaki §7 ek düzeltmesiyle `بحر` olarak güncellenmiştir (`L-NUM-6` = *ستة* korundu).
 
 ---
 
@@ -86,3 +86,22 @@ Yeni regresyon paketi: [`src/tests/governance/DataIntegrity111.test.ts`](../../.
 
 - Commit: `fix(data): apply verified POS, translation and orthography fixes for хы, гъуэ, L-AUTO-00516 (AG-DICT-DATA-INTEGRITY-111)`
 - Kapsam: `lexemes.json`, `public/admin-reports/*.json` (yenilenen yönetişim raporları), `DataIntegrity111.test.ts`, bu rapor ve karar CSV'si. Başka ajan dosyaları stage edilmedi; force push / rebase / etiket değişikliği yok.
+
+---
+
+## 7. Onaylı Ek Düzeltme — `L-KHY` Arapça Karşılığı (`111-AR`)
+
+- **Tarih / Taban HEAD:** `2026-12-27` · `db01c426b17cef3799f186b93840aa162a722378` (`HEAD == origin/main`)
+- **Kullanıcı kararı:** `хы` eşseslileri birleştirilmeden ayrı tutulacak; `L-KHY` (`COMMON`, `noun`, `SEA`, tek anlam) Arapça karşılığı **`بحر`** yapılacak, sayı eşseslisi `L-NUM-6` (`COMMON`, `num`, `SIX`, **`ستة`**) değiştirilmeyecek.
+- **Kaynak kanıtı:** `2.Ady-Ara.json` (Lash 2013: *I البحر / II ستة*) iki eşsesliyi ayırır; önceki `ستة; بحري` değeri `13.Kbd-Ar-Jonty` birleşik kaydından sızmış sayı (`ستة`) ve sıfat (`بحري`, "denize ait") biçimlerini taşıyordu.
+- **Uygulanan alan farkları (`4` alan / `1` lexeme, `48.729` kayıtta beklenmeyen fark `0`):**
+  - `L-KHY.translations.ar`: `ستة; بحري` → `بحر`
+  - `L-KHY.ar`: `ستة; بحري` → `بحر`
+  - `L-KHY.senses[0].ar`: `ستة; بحري` → `بحر`
+  - `L-KHY.senses[0].translations.ar`: `ستة; بحري` → `بحر`
+- **SHA-256 doğrulaması:**
+  - `public/data/linguistic/lexemes.json`: `D6C8339C2D676A83B56E6C2E2276DAD475C112A48CEA9400125CA72BFD3B041C` → `9394DE985CBDC3B316B9CEB5E9A0DF954E178BDB9421D50F376F0AA3E156782C`
+  - Diğer `9/9` korunan dosya (`roots.json`, `word_families.json`, `families.json`, `concepts.json`, `morphemes.json`, `morphemes_v2.json`, `morpheme_sources.json`, `public/data/dictionaries.json`, `src/data/dictionaries.json`): **değişmedi**.
+- **Regresyon testi:** [`src/tests/governance/DataIntegrity111.test.ts`](../../../src/tests/governance/DataIntegrity111.test.ts) test `7)` eklendi (`7/7 PASS` — `L-KHY` → `بحر`, `L-NUM-6` → `ستة` ayrımı).
+- **Commit:** `fix(data): set L-KHY (хы, SEA) Arabic translation to بحر per user approval and Lash 2013 (111-AR)`
+- **M3 canlı entegrasyon:** `NO-GO` (korundu).
