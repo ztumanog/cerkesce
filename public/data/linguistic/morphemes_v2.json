@@ -16651,5 +16651,297 @@
       "amaltusKey": "Iэу",
       "type": "interjection"
     }
+  },
+  {
+    "idStatus": "CONFIRMED",
+    "id": "M-Y-ERG-ADY",
+    "form": "-ы",
+    "gloss": "ünsüz sonlu isimlerde (özellikle özel adlarda) belirliliksiz ergatif soneki",
+    "role": "inflectional",
+    "autonomy": "bound",
+    "attachment": "suffix",
+    "dialectScope": "adyghe",
+    "sources": [
+      {
+        "sourceId": "TAOV_1967",
+        "locator": "s. 21",
+        "evidenceType": "bibliographic",
+        "verification": "verified_page",
+        "reviewNote": "AG-DICT-ADY-MORPHEME-101 (BATCH_A): ADY ünsüz sonlu isim ergatifi -ы (Биболэты); KBD karşılığı eksiz."
+      }
+    ],
+    "notes": "[101 BATCH_A CONFIRMED] Taov (1967, s. 21) ile doğrulandı. M-M (-м) ile karıştırılmaz. M3 canlı entegrasyon NO-GO.",
+    "legacy": {
+      "origin": "AG-DICT-ADY-MORPHEME-101",
+      "batch": "BATCH_A",
+      "type": "suffix"
+    }
+  },
+  {
+    "idStatus": "CONFIRMED",
+    "id": "M-SHCH-ERG-ADY",
+    "form": "-щ",
+    "gloss": "işaret zamirlerinde ergatif soneki (а-щ, мы-щ, мо-щ)",
+    "role": "inflectional",
+    "autonomy": "bound",
+    "attachment": "suffix",
+    "dialectScope": "adyghe",
+    "sources": [
+      {
+        "sourceId": "TAOV_1967",
+        "locator": "s. 22, 23, 24, 25, 48",
+        "evidenceType": "bibliographic",
+        "verification": "verified_page",
+        "reviewNote": "AG-DICT-ADY-MORPHEME-101 (BATCH_A): ADY işaret zamirleri ergatifi -щ (а-щ, мы-щ, мо-щ)."
+      },
+      {
+        "sourceId": "GUNCHOKOVA_TERCHUKOVA_2010",
+        "locator": "s. 14, 15",
+        "evidenceType": "bibliographic",
+        "verification": "verified_page",
+        "reviewNote": "AG-DICT-ADY-MORPHEME-101 (BATCH_A): ADY ащ örnekleri (ащ ы-нэ, ащ и-унэ)."
+      }
+    ],
+    "notes": "[101 BATCH_A CONFIRMED] KBD M-BY-ERG-KBD (-бы) ve türetim M-SHCH/M-SHCH2 kayıtlarından ayrıdır. M3 canlı entegrasyon NO-GO.",
+    "legacy": {
+      "origin": "AG-DICT-ADY-MORPHEME-101",
+      "batch": "BATCH_A",
+      "type": "suffix"
+    }
+  },
+  {
+    "idStatus": "CONFIRMED",
+    "id": "M-BY-ERG-KBD",
+    "form": "-бы",
+    "gloss": "işaret zamirlerinde ergatif soneki (а-бы, мы-бы, мо-бы; çoğul а-бы-хэ-м)",
+    "role": "inflectional",
+    "autonomy": "bound",
+    "attachment": "suffix",
+    "dialectScope": "kabardian",
+    "sources": [
+      {
+        "sourceId": "TAOV_1967",
+        "locator": "s. 22, 23, 24, 31, 32, 48",
+        "evidenceType": "bibliographic",
+        "verification": "verified_page",
+        "reviewNote": "AG-DICT-ADY-MORPHEME-101 (BATCH_A): KBD işaret zamirleri ergatifi -бы (а-бы, мы-бы, мо-бы)."
+      }
+    ],
+    "notes": "[101 BATCH_A CONFIRMED] ADY M-SHCH-ERG-ADY (-щ) ve sözcüksel kök M-BY kayıtlarından ayrıdır. M3 canlı entegrasyon NO-GO.",
+    "legacy": {
+      "origin": "AG-DICT-ADY-MORPHEME-101",
+      "batch": "BATCH_A",
+      "type": "suffix"
+    }
+  },
+  {
+    "idStatus": "CONFIRMED",
+    "id": "M-Y-POSS3-ADY",
+    "form": "ы-",
+    "gloss": "3. tekil şahıs organik/ayrılamaz iyelik öneki (пшъашъэм ы-нэхэр, ащ ы-нэ)",
+    "role": "inflectional",
+    "autonomy": "bound",
+    "attachment": "prefix",
+    "dialectScope": "adyghe",
+    "sources": [
+      {
+        "sourceId": "GUNCHOKOVA_TERCHUKOVA_2010",
+        "locator": "s. 14",
+        "evidenceType": "bibliographic",
+        "verification": "verified_page",
+        "reviewNote": "AG-DICT-ADY-MORPHEME-101 (BATCH_A): ADY 3SG organik/ayrılamaz iyelik öneki ы-."
+      }
+    ],
+    "notes": "[101 BATCH_A CONFIRMED] Mülkiyet (ayrılabilir) M-I (и-) önekinden ayrıdır. M3 canlı entegrasyon NO-GO.",
+    "legacy": {
+      "origin": "AG-DICT-ADY-MORPHEME-101",
+      "batch": "BATCH_A",
+      "type": "prefix"
+    }
+  },
+  {
+    "idStatus": "CONFIRMED",
+    "id": "M-GHOT-OPT-ADY",
+    "form": "-гъот",
+    "gloss": "istek / dilek kipi soneki (ты-кӀуа-гъот, у-шха-гъот, шъу-джэгу-гъот)",
+    "role": "inflectional",
+    "autonomy": "bound",
+    "attachment": "suffix",
+    "dialectScope": "adyghe",
+    "sources": [
+      {
+        "sourceId": "GUNCHOKOVA_TERCHUKOVA_2010",
+        "locator": "s. 21",
+        "evidenceType": "bibliographic",
+        "verification": "verified_page",
+        "reviewNote": "AG-DICT-ADY-MORPHEME-101 (BATCH_A): ADY желательное наклонение -гъот."
+      }
+    ],
+    "notes": "[101 BATCH_A CONFIRMED] KBD M-RET-OPT (-рэт) kaydından ayrıdır. M3 canlı entegrasyon NO-GO.",
+    "legacy": {
+      "origin": "AG-DICT-ADY-MORPHEME-101",
+      "batch": "BATCH_A",
+      "type": "suffix"
+    }
+  },
+  {
+    "idStatus": "CONFIRMED",
+    "id": "M-EP-NEG-ADY",
+    "form": "-эп",
+    "gloss": "bildirme kipi ve statik fiil olumsuzluk soneki (сы-кӀо-щт-эп, ис-эп, сыфае-п)",
+    "role": "inflectional",
+    "autonomy": "bound",
+    "attachment": "suffix",
+    "dialectScope": "adyghe",
+    "allomorphs": [
+      {
+        "surfaceForm": "-п",
+        "dialect": "adyghe",
+        "condition": "ünlü sonlu gövdelerden sonra",
+        "conditionType": "phonological",
+        "certainty": "attested"
+      }
+    ],
+    "sources": [
+      {
+        "sourceId": "GUNCHOKOVA_TERCHUKOVA_2010",
+        "locator": "s. 21, 22, 53, 72",
+        "evidenceType": "bibliographic",
+        "verification": "verified_page",
+        "reviewNote": "AG-DICT-ADY-MORPHEME-101 (BATCH_A): ADY olumsuzluk soneki -эп / ünlü sonrası -п."
+      }
+    ],
+    "notes": "[101 BATCH_A CONFIRMED] KBD M-QEM (-къэм) ve M-K1YM (-къым) kayıtlarından ayrıdır. M3 canlı entegrasyon NO-GO.",
+    "legacy": {
+      "origin": "AG-DICT-ADY-MORPHEME-101",
+      "batch": "BATCH_A",
+      "type": "suffix"
+    }
+  },
+  {
+    "idStatus": "CONFIRMED",
+    "id": "M-GHUAY-ADY",
+    "form": "-гъуай",
+    "gloss": "zorluk bildiren fiil/sıfat parçacığı-soneki (Мы хатэр тӀы-гъуай, щэчыгъуай)",
+    "role": "derivational",
+    "autonomy": "bound",
+    "attachment": "suffix",
+    "dialectScope": "adyghe",
+    "sources": [
+      {
+        "sourceId": "GUNCHOKOVA_TERCHUKOVA_2010",
+        "locator": "s. 22, 183",
+        "evidenceType": "bibliographic",
+        "verification": "verified_page",
+        "reviewNote": "AG-DICT-ADY-MORPHEME-101 (BATCH_A): ADY zorluk parçacığı -гъуай (тӀы-гъуай, щэчыгъуай)."
+      }
+    ],
+    "notes": "[101 BATCH_A CONFIRMED] KBD M-GUEY (гъуей) kaydından ayrıdır. M3 canlı entegrasyon NO-GO.",
+    "legacy": {
+      "origin": "AG-DICT-ADY-MORPHEME-101",
+      "batch": "BATCH_A",
+      "type": "suffix"
+    }
+  },
+  {
+    "idStatus": "CONFIRMED",
+    "id": "M-GHOSH1U-ADY",
+    "form": "-гъошӀу",
+    "gloss": "kolaylık bildiren fiil/sıfat parçacığı-soneki (еджэ-гъошӀу-х)",
+    "role": "derivational",
+    "autonomy": "bound",
+    "attachment": "suffix",
+    "dialectScope": "adyghe",
+    "sources": [
+      {
+        "sourceId": "GUNCHOKOVA_TERCHUKOVA_2010",
+        "locator": "s. 22",
+        "evidenceType": "bibliographic",
+        "verification": "verified_page",
+        "reviewNote": "AG-DICT-ADY-MORPHEME-101 (BATCH_A): ADY kolaylık parçacığı -гъошӀу (еджэ-гъошӀу-х)."
+      }
+    ],
+    "notes": "[101 BATCH_A CONFIRMED] KBD M-GHUAF1E (-гъуафӀэ) kaydından ayrıdır. M3 canlı entegrasyon NO-GO.",
+    "legacy": {
+      "origin": "AG-DICT-ADY-MORPHEME-101",
+      "batch": "BATCH_A",
+      "type": "suffix"
+    }
+  },
+  {
+    "idStatus": "CONFIRMED",
+    "id": "M-SHWU-POT-ADY",
+    "form": "-шъу",
+    "gloss": "dinamik ve statik fiillerde imkân / yeterlilik parçacığı-soneki (одэ-шъу, дэкӀое-шъу)",
+    "role": "inflectional",
+    "autonomy": "bound",
+    "attachment": "suffix",
+    "dialectScope": "adyghe",
+    "sources": [
+      {
+        "sourceId": "GUNCHOKOVA_TERCHUKOVA_2010",
+        "locator": "s. 22",
+        "evidenceType": "bibliographic",
+        "verification": "verified_page",
+        "reviewNote": "AG-DICT-ADY-MORPHEME-101 (BATCH_A): ADY imkân/yeterlilik parçacığı -шъу (одэ-шъу, дэкӀое-шъу)."
+      }
+    ],
+    "notes": "[101 BATCH_A CONFIRMED] M-SHWO-2PL-ADY (шъо-) 2PL önekinden ayrıdır. M3 canlı entegrasyon NO-GO.",
+    "legacy": {
+      "origin": "AG-DICT-ADY-MORPHEME-101",
+      "batch": "BATCH_A",
+      "type": "suffix"
+    }
+  },
+  {
+    "idStatus": "CONFIRMED",
+    "id": "M-1O-DEG-ADY",
+    "form": "-Ӏо",
+    "gloss": "ölçü / derece parçacığı 'biraz fazla' (ины-Ӏо, чыжьа-Ӏо, стыры-Ӏо; -щэ ile zıt)",
+    "role": "derivational",
+    "autonomy": "bound",
+    "attachment": "suffix",
+    "dialectScope": "adyghe",
+    "sources": [
+      {
+        "sourceId": "GUNCHOKOVA_TERCHUKOVA_2010",
+        "locator": "s. 22, 23",
+        "evidenceType": "bibliographic",
+        "verification": "verified_page",
+        "reviewNote": "AG-DICT-ADY-MORPHEME-101 (BATCH_A): ADY ölçü/derece parçacığı -Ӏо 'biraz fazla'."
+      }
+    ],
+    "notes": "[101 BATCH_A CONFIRMED] KBD kökleri M-1UE/M-1UE-2 kayıtlarından ayrıdır. M3 canlı entegrasyon NO-GO.",
+    "legacy": {
+      "origin": "AG-DICT-ADY-MORPHEME-101",
+      "batch": "BATCH_A",
+      "type": "suffix"
+    }
+  },
+  {
+    "idStatus": "CONFIRMED",
+    "id": "M-YK1I-CONJ-ADY",
+    "form": "ыкӀи",
+    "gloss": "bağımsız sıralama bağlacı 've' (самостоятельный союз ыкӀи)",
+    "role": "lexical_word",
+    "autonomy": "free",
+    "attachment": "free",
+    "dialectScope": "adyghe",
+    "wordClass": "conjunction",
+    "sources": [
+      {
+        "sourceId": "GUNCHOKOVA_TERCHUKOVA_2010",
+        "locator": "s. 30, 34, 54, 58, 108, 109",
+        "evidenceType": "bibliographic",
+        "verification": "verified_page",
+        "reviewNote": "AG-DICT-ADY-MORPHEME-101 (BATCH_A): ADY bağımsız sıralama bağlacı ыкӀи 've'."
+      }
+    ],
+    "notes": "[101 BATCH_A CONFIRMED] Ek M-RI (ри) kaydından ayrıdır. M3 canlı entegrasyon NO-GO.",
+    "legacy": {
+      "origin": "AG-DICT-ADY-MORPHEME-101",
+      "batch": "BATCH_A",
+      "type": "conjunction"
+    }
   }
 ]

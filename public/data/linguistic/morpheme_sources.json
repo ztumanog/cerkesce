@@ -643,6 +643,69 @@
           "locator": "s. 31",
           "relation": "supports",
           "summary": "Adığece bağımsız onay parçacığı ары 'evet'."
+        },
+        {
+          "recordId": "M-SHCH-ERG-ADY",
+          "form": "-щ",
+          "locator": "s. 14, 15",
+          "relation": "supports",
+          "summary": "ADY işaret zamiri ergatif kullanımı ащ (ащ ы-нэ, ащ и-унэ)."
+        },
+        {
+          "recordId": "M-Y-POSS3-ADY",
+          "form": "ы-",
+          "locator": "s. 14",
+          "relation": "supports",
+          "summary": "ADY 3SG organik/ayrılamaz iyelik öneki ы- (пшъашъэм ы-нэхэр, сабыим ыӀэ)."
+        },
+        {
+          "recordId": "M-GHOT-OPT-ADY",
+          "form": "-гъот",
+          "locator": "s. 21",
+          "relation": "supports",
+          "summary": "ADY istek/dilek kipi soneki -гъот (ты-кӀуа-гъот, у-шха-гъот, шъу-джэгу-гъот)."
+        },
+        {
+          "recordId": "M-EP-NEG-ADY",
+          "form": "-эп / -п",
+          "locator": "s. 21, 22, 53, 72",
+          "relation": "supports",
+          "summary": "ADY bildirme kipi ve statik fiil olumsuzluk soneki -эп / -п (сы-кӀо-щт-эп, ис-эп, сыфае-п)."
+        },
+        {
+          "recordId": "M-GHUAY-ADY",
+          "form": "-гъуай",
+          "locator": "s. 22, 183",
+          "relation": "supports",
+          "summary": "ADY zorluk bildiren parçacık-sonek -гъуай (Мы хатэр тӀы-гъуай, щэчыгъуай)."
+        },
+        {
+          "recordId": "M-GHOSH1U-ADY",
+          "form": "-гъошӀу",
+          "locator": "s. 22",
+          "relation": "supports",
+          "summary": "ADY kolaylık bildiren parçacık-sonek -гъошӀу (еджэ-гъошӀу-х)."
+        },
+        {
+          "recordId": "M-SHWU-POT-ADY",
+          "form": "-шъу",
+          "locator": "s. 22",
+          "relation": "supports",
+          "summary": "ADY imkân/yeterlilik parçacık-soneki -шъу (одэ-шъу, дэкӀое-шъу)."
+        },
+        {
+          "recordId": "M-1O-DEG-ADY",
+          "form": "-Ӏо",
+          "locator": "s. 22, 23",
+          "relation": "supports",
+          "summary": "ADY ölçü/derece parçacık-soneki -Ӏо 'biraz fazla' (ины-Ӏо, чыжьа-Ӏо, стыры-Ӏо)."
+        },
+        {
+          "recordId": "M-YK1I-CONJ-ADY",
+          "form": "ыкӀи",
+          "locator": "s. 30, 34, 54, 58, 108, 109",
+          "relation": "supports",
+          "summary": "ADY bağımsız sıralama bağlacı ыкӀи 've' (самостоятельный союз)."
         }
       ]
     },
@@ -990,6 +1053,42 @@
           "locator": "s. 92, 97, 99, 101, 103, 104, 106, 109",
           "relation": "supports",
           "summary": "Kabardeyce dinamiklik öneki о- (GLOSSED_EXAMPLE: j-o-Z#e -> й-о-джэ, w-o-k’˚a-pe -> у-о-кӀуа-пэ, s-o-s'’e -> с-о-щӀэ; s. 109 DYN = Dynamic)."
+        }
+      ]
+    },
+    {
+      "sourceId": "TAOV_1967",
+      "author": "Kh. T. Taov (Х. Т. Таов)",
+      "title": "Склонение в адыгских языках в сравнительном аспекте",
+      "transliteratedTitle": "Sklonenie v adygskikh jazykakh v sravnitel'nom aspekte",
+      "year": 1967,
+      "publisher": "Nalchik: Кабардино-Балкарское книжное издательство (КБНИИ)",
+      "citation": "Taov, Kh. T. 1967. Sklonenie v adygskikh jazykakh v sravnitel'nom aspekte. Nalchik: Kabardino-Balkarskoe knizhnoe izdatel'stvo.",
+      "work": "Taov, Kh. T. 1967. Sklonenie v adygskikh jazykakh v sravnitel'nom aspekte. Nalchik.",
+      "bibliographicVerification": "verified_entry",
+      "evidenceType": "bibliographic",
+      "notes": "AG-DICT-ADY-MORPHEME-100/101 kapsamında doğrulanan karşılaştırmalı Adığe dilleri çekim monografisi (1967).",
+      "pageEvidence": [
+        {
+          "recordId": "M-Y-ERG-ADY",
+          "form": "-ы",
+          "locator": "s. 21",
+          "relation": "supports",
+          "summary": "ADY ünsüz sonlu isimlerde (özellikle özel adlarda) belirliliksiz ergatif soneki -ы (Биболэты)."
+        },
+        {
+          "recordId": "M-SHCH-ERG-ADY",
+          "form": "-щ",
+          "locator": "s. 22, 23, 24, 25, 48",
+          "relation": "supports",
+          "summary": "ADY işaret zamirlerinde ergatif soneki -щ (а-щ, мы-щ, мо-щ); KBD -бы ile ayrı."
+        },
+        {
+          "recordId": "M-BY-ERG-KBD",
+          "form": "-бы",
+          "locator": "s. 22, 23, 24, 31, 32, 48",
+          "relation": "supports",
+          "summary": "KBD işaret zamirlerinde ergatif soneki -бы (а-бы, мы-бы, мо-бы; çoğul а-бы-хэ-м)."
         }
       ]
     }
