@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-27T22:14:12.777Z",
+  "generatedAt": "2026-12-27T23:22:49.456Z",
   "schemaVersion": "data-health-v2",
-  "gitCommit": "59ef94a2",
+  "gitCommit": "61dcbb40",
   "lexemes": 48906,
   "roots": 4671,
   "wordFamilies": 7949,
@@ -75,11 +75,11 @@
           "fillPct": 96.04
         },
         "examples": {
-          "filled": 39004,
-          "absent": 9807,
+          "filled": 39285,
+          "absent": 9526,
           "empty": 95,
-          "totalMissing": 9902,
-          "fillPct": 79.75
+          "totalMissing": 9621,
+          "fillPct": 80.33
         },
         "ipa": {
           "filled": 48906,
@@ -145,11 +145,11 @@
           "fillPct": 79.6
         },
         "examples": {
-          "filled": 7267,
-          "absent": 2206,
+          "filled": 7547,
+          "absent": 1926,
           "empty": 1,
-          "totalMissing": 2207,
-          "fillPct": 76.7
+          "totalMissing": 1927,
+          "fillPct": 79.66
         },
         "ipa": {
           "filled": 9474,
@@ -215,11 +215,11 @@
           "fillPct": 99.99
         },
         "examples": {
-          "filled": 25941,
-          "absent": 7216,
+          "filled": 25942,
+          "absent": 7215,
           "empty": 86,
-          "totalMissing": 7302,
-          "fillPct": 78.03
+          "totalMissing": 7301,
+          "fillPct": 78.04
         },
         "ipa": {
           "filled": 33243,
@@ -348,9 +348,9 @@
       "lexemesWithSourcesPct": 65.71,
       "lexemesWithDerivationSource": 15,
       "lexemesWithDerivationSourcePct": 0.03,
-      "lexemesWithExamples": 39004,
-      "lexemesWithExamplesSource": 6335,
-      "totalExamples": 68461,
+      "lexemesWithExamples": 39285,
+      "lexemesWithExamplesSource": 6616,
+      "totalExamples": 68742,
       "examplesWithSource": 492,
       "relatedConceptsLiveEdges": 1532,
       "taxonomyV2Edges": 1534
@@ -370,7 +370,7 @@
         "enPct": 99.79,
         "ruPct": 98.75,
         "arPct": 96.04,
-        "examplesPct": 79.75,
+        "examplesPct": 80.33,
         "disclaimer": "Alan doluluğu veri doğruluğu değildir."
       }
     },
@@ -380,7 +380,7 @@
       "ady031UniqueOpenKeys": 25,
       "emptyRootLinks": 7012,
       "emptyWordFamilyLinks": 7014,
-      "emptyExamples": 9902,
+      "emptyExamples": 9621,
       "emptyTranslations": {
         "en": 102,
         "ru": 609,
