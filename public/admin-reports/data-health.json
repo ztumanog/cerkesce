@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-27T21:39:19.921Z",
+  "generatedAt": "2026-12-27T22:14:12.777Z",
   "schemaVersion": "data-health-v2",
-  "gitCommit": "3f5d1b30",
+  "gitCommit": "59ef94a2",
   "lexemes": 48906,
   "roots": 4671,
   "wordFamilies": 7949,
@@ -75,11 +75,11 @@
           "fillPct": 96.04
         },
         "examples": {
-          "filled": 38654,
-          "absent": 10154,
-          "empty": 98,
-          "totalMissing": 10252,
-          "fillPct": 79.04
+          "filled": 39004,
+          "absent": 9807,
+          "empty": 95,
+          "totalMissing": 9902,
+          "fillPct": 79.75
         },
         "ipa": {
           "filled": 48906,
@@ -145,11 +145,11 @@
           "fillPct": 79.6
         },
         "examples": {
-          "filled": 7000,
-          "absent": 2473,
+          "filled": 7267,
+          "absent": 2206,
           "empty": 1,
-          "totalMissing": 2474,
-          "fillPct": 73.89
+          "totalMissing": 2207,
+          "fillPct": 76.7
         },
         "ipa": {
           "filled": 9474,
@@ -215,11 +215,11 @@
           "fillPct": 99.99
         },
         "examples": {
-          "filled": 25862,
-          "absent": 7295,
+          "filled": 25941,
+          "absent": 7216,
           "empty": 86,
-          "totalMissing": 7381,
-          "fillPct": 77.8
+          "totalMissing": 7302,
+          "fillPct": 78.03
         },
         "ipa": {
           "filled": 33243,
@@ -285,11 +285,11 @@
           "fillPct": 99.98
         },
         "examples": {
-          "filled": 5792,
-          "absent": 386,
-          "empty": 11,
-          "totalMissing": 397,
-          "fillPct": 93.59
+          "filled": 5796,
+          "absent": 385,
+          "empty": 8,
+          "totalMissing": 393,
+          "fillPct": 93.65
         },
         "ipa": {
           "filled": 6189,
@@ -348,9 +348,9 @@
       "lexemesWithSourcesPct": 65.71,
       "lexemesWithDerivationSource": 15,
       "lexemesWithDerivationSourcePct": 0.03,
-      "lexemesWithExamples": 38654,
-      "lexemesWithExamplesSource": 5985,
-      "totalExamples": 68055,
+      "lexemesWithExamples": 39004,
+      "lexemesWithExamplesSource": 6335,
+      "totalExamples": 68461,
       "examplesWithSource": 492,
       "relatedConceptsLiveEdges": 1532,
       "taxonomyV2Edges": 1534
@@ -370,7 +370,7 @@
         "enPct": 99.79,
         "ruPct": 98.75,
         "arPct": 96.04,
-        "examplesPct": 79.04,
+        "examplesPct": 79.75,
         "disclaimer": "Alan doluluğu veri doğruluğu değildir."
       }
     },
@@ -380,7 +380,7 @@
       "ady031UniqueOpenKeys": 25,
       "emptyRootLinks": 7012,
       "emptyWordFamilyLinks": 7014,
-      "emptyExamples": 10252,
+      "emptyExamples": 9902,
       "emptyTranslations": {
         "en": 102,
         "ru": 609,
