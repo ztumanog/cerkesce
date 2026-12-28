@@ -1,8 +1,8 @@
-# AG-DICT-ADY-EXPANSION-121 — Checkpoint (PAUSED_SAFE)
+# AG-DICT-ADY-EXPANSION-121 — Checkpoint (PAUSED_SAFE → CLOSED)
 
 **Tarih:** 2026-12-28
-**Durum:** `PAUSED_SAFE` — kanonik yazma kilidi yok, canonical dosyalar temiz, bekleyen veri yazımı yok.
-**Mola nedeni:** Gravity, Görev 128-B kapsamında 5 Word Family + 13 Lexeme bağlantısını `main` üzerinde uygulayacak. 121 yazma yapmayacak; Gravity tamamlandıktan sonra güncel `main` üzerinden kaldığı yerden devam edilecek.
+**Durum:** `CLOSED` — Gravity'nin Görev 128-B commit'leri (`60d73bd5`, `2d2c913c`, `5e146061`) `main`'e alındıktan sonra 121 kapsamı doğrulandı; tüm kapılar PASS.
+**Mola notu:** `PAUSED_SAFE` döneminde Gravity, Görev 128-B kapsamında 5 Word Family + 13 Lexeme bağlantısını `main` üzerinde uyguladı; 121 yazma yapmadı. Devam sonrası HEAD `5e146061` üzerinde doğrulama yapıldı.
 
 ## Kaldığım Yer
 
@@ -32,6 +32,9 @@
 - `storage/locks/` — boş; `safeWriteCanonicalJson` kilitleri her yazım sonunda serbest bırakıldı.
 - Diğer canonical dosyalar (`families.json`, `roots.json`, `word_families.json`, `morphemes*.json`, `concept-tr.json`) 121 kapsamında değiştirilmedi.
 
-## Sıradaki Adım (Gravity sonrası)
+## Sıradaki Adım (Gravity sonrası — tamamlandı)
 
-121 kapsamında bekleyen veri yazımı, commit veya push **yoktur** — görev `PAUSED_SAFE` durumundadır. Gravity'nin Görev 128-B (5 WF + 13 Lexeme) commit'ini `origin/main`'e göndermesi yeterlidir; 121 adına yapılacak ek işlem gerekmez. Gravity sonrası yalnız gerekirse `git fetch origin && git status` ile `main`'in temiz olduğu doğrulanır; envanter sayıları 128-B sonrası değişirse ilgili baseline testleri ayrı bir görevde güncellenmelidir.
+121 kapsamında bekleyen veri yazımı, commit veya push **yoktur** — görev `CLOSED` durumundadır. Gravity'nin Görev 128-B commit'leri `origin/main`'e (`5e146061`) gönderildikten sonra devam doğrulaması yapıldı:
+
+- `npm run validate:data`: **TÜM KONTROLLER GEÇTİ** · `npx tsc --noEmit`: **0 hata** · `npm run test:cert -- --maxWorkers=2`: **23/23 dosya · 103/103 test PASS** · `npx vitest run --maxWorkers=2`: **314/314 dosya · 1803/1803 test PASS** · `npm run build`: **PASS** · `git diff --check`: **0 bulgu**.
+- Envanter değişmedi: lexemes `49.028`, ADY `9.596`, KBD `33.243`, COMMON `6.189`, concepts `17.916` — 121 raporlarındaki sayılarla birebir.
