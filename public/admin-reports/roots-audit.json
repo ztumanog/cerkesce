@@ -1,14 +1,63 @@
 {
-  "generatedAt": "2026-12-28T02:41:29.871Z",
-  "rootIdMissing": 7134,
-  "rootIdsMissing": 7134,
+  "generatedAt": "2026-12-28T17:50:43.144Z",
+  "rootIdMissing": 7150,
+  "rootIdsMissing": 7150,
   "rootIdMissingWhenRootIdsPresent": 0,
   "rootIdMismatch": 0,
   "brokenRootRefs": 0,
-  "unusedRoots": 0,
-  "orphanRoots": [],
-  "unusedWordFamilies": 0,
-  "orphanWordFamilies": [],
+  "unusedRoots": 3,
+  "orphanRoots": [
+    {
+      "id": "R-BEMP",
+      "form": "бэмпӀ",
+      "primaryMeaning": "özlemek"
+    },
+    {
+      "id": "R-SAMP_EIMYHE",
+      "form": "сампӀэимыхьэ",
+      "primaryMeaning": "söz dinlemez, dik başlı (kınına girmeyen)"
+    },
+    {
+      "id": "R-ZEXEP1YK1YN",
+      "form": "зэхэпӀыкӀын",
+      "primaryMeaning": "büyütüp yetiştirmek, terbiye etmek"
+    }
+  ],
+  "unusedWordFamilies": 8,
+  "orphanWordFamilies": [
+    {
+      "id": "WF-PIE",
+      "rootForm": "пӀэщӀэ"
+    },
+    {
+      "id": "WF-BEMP",
+      "rootForm": "бэмпӀ"
+    },
+    {
+      "id": "WF-ZETEP",
+      "rootForm": "зэтепӀа"
+    },
+    {
+      "id": "WF-ZEXEP_YK_YN",
+      "rootForm": "зэхэпӀыкӀын"
+    },
+    {
+      "id": "WF-P_AK",
+      "rootForm": "пӀакӀуэ"
+    },
+    {
+      "id": "WF-P_ASHCH_ERYSHCH",
+      "rootForm": "пӀащӀэрыщӀэ"
+    },
+    {
+      "id": "WF-P_ASHCH_ETKHYTKHEU",
+      "rootForm": "пӀащӀэтхъытхъэу"
+    },
+    {
+      "id": "WF-SAMP_EIMYH",
+      "rootForm": "сампӀэимыхьэ"
+    }
+  ],
   "rootIdMissingSamples": [
     "L-URYS",
     "L-DENE",
