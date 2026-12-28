@@ -89,6 +89,11 @@ export interface RootCandidate {
   rootForm: string | null;
   rootInConverted: boolean;
   rootInKbd: boolean;
+  rootPositionOk: boolean;
+  rootPositionReason: string | null;
+  rootCompound: boolean;
+  rootPrimaryMeaning: string;
+  rootMeaningConsistent: boolean;
   rootGraphemeLength: number;
   blockedRoot: boolean;
   shortRoot: boolean;
@@ -143,19 +148,69 @@ export function isBlockedRoot(rootId: string | null | undefined): boolean {
   return Boolean(rootId && BLOCKED_ROOT_IDS.has(rootId));
 }
 
-/** needle, haystack içinde grafem sınırını bozmadan geçiyor mu? */
-export function containsAtGraphemeBoundary(haystack: string, needle: string): boolean {
+/** needle, haystack içinde grafem sınırını bozmadan geçen ilk konum (yoksa -1). */
+export function findAtGraphemeBoundary(haystack: string, needle: string): number {
   const h = normalizeMatchForm(haystack);
   const n = normalizeMatchForm(needle);
-  if (!h || !n) return false;
+  if (!h || !n) return -1;
   let idx = h.indexOf(n);
   while (idx >= 0) {
     if (!splitsCircassianGrapheme(h, idx) && !splitsCircassianGrapheme(h, idx + n.length)) {
-      return true;
+      return idx;
     }
     idx = h.indexOf(n, idx + 1);
   }
-  return false;
+  return -1;
+}
+
+/** needle, haystack içinde grafem sınırını bozmadan geçiyor mu? */
+export function containsAtGraphemeBoundary(haystack: string, needle: string): boolean {
+  return findAtGraphemeBoundary(haystack, needle) >= 0;
+}
+
+/** Bilinen işlevsel/çekim önekleri (RootExtractor INFLECTIONAL_PREFIXES + dönüşlülük önekleri). */
+export const KNOWN_ROOT_PREFIXES: readonly string[] = [
+  'къыхуэ', 'къэгъэ', 'зэхуэ', 'зэгъэ', 'хуэгъэ',
+  'хуэ', 'ху', 'къэ', 'гъэ', 'зэ', 'те', 'дэ', 'хэ', 'щы', 'Ӏу', 'пы',
+  'зыпы', 'зы', 'мэ', 'мы',
+];
+
+/** Tek harfli fiil kişi önekleri (yalnız yalnız başına kaldığında kabul edilir). */
+export const PERSON_PREFIX_CHARS: ReadonlySet<string> = new Set(['е', 'и', 'у', 'д', 'с', 'ф', 'ш', 'т', 'п', 'о', 'м']);
+
+/**
+ * Kök formun KBD sözcük içindeki konumunu denetler:
+ * - kök başta (idx 0) → ok
+ * - kök öncesi parça başka bir kök formu → compound (ok, ek anlam kapısı gerekir)
+ * - kök öncesi parça bilinen öneklerden soyulup bitiyor (veya kalan kısım kök) → ok
+ * - aksi halde yapısal kanıt zayıf → REVIEW
+ */
+export function analyzeRootPosition(
+  kbdForm: string,
+  rootForm: string,
+  rootForms: ReadonlySet<string>,
+): { ok: boolean; compound: boolean; reason: string | null } {
+  const idx = findAtGraphemeBoundary(kbdForm, rootForm);
+  if (idx < 0) return { ok: false, compound: false, reason: 'ROOT_NOT_AT_BOUNDARY' };
+  if (idx === 0) return { ok: true, compound: false, reason: null };
+  const h = normalizeMatchForm(kbdForm);
+  let prefix = h.slice(0, idx);
+  if (rootForms.has(prefix)) return { ok: true, compound: true, reason: null };
+  let changed = true;
+  while (changed && prefix) {
+    changed = false;
+    for (const pfx of KNOWN_ROOT_PREFIXES) {
+      if (prefix.startsWith(pfx) && prefix.length > pfx.length && !splitsCircassianGrapheme(prefix, pfx.length)) {
+        prefix = prefix.slice(pfx.length);
+        changed = true;
+        break;
+      }
+    }
+    if (prefix && rootForms.has(prefix)) prefix = '';
+  }
+  if (!prefix) return { ok: true, compound: false, reason: null };
+  if (prefix.length === 1 && PERSON_PREFIX_CHARS.has(prefix)) return { ok: true, compound: false, reason: null };
+  return { ok: false, compound: false, reason: 'ROOT_PREFIX_UNRECOGNIZED' };
 }
 
 /** Levenshtein tabanlı normalize benzerlik (0..1). Yalnızca aday sıralama puanıdır. */
@@ -392,7 +447,19 @@ function makeCandidate(
   const root = kbd.rootId ? indexes.rootById.get(kbd.rootId) : undefined;
   const rootForm = root?.form ? normalizeMatchForm(root.form) : null;
   const homonymRoots = rootForm ? indexes.rootByForm.get(rootForm) || [] : [];
+  const rootFormSet = new Set(indexes.rootByForm.keys());
+  const rootPos = rootForm
+    ? analyzeRootPosition(kbd.form, rootForm, rootFormSet)
+    : { ok: false, compound: false, reason: 'NO_ROOT_FORM' as string | null };
   const family = checkFamilyCompatibility(ady, kbd, indexes);
+  const rootMeaningTokens = new Set(meaningTokens(root?.primaryMeaning || ''));
+  for (const extra of root?.secondaryMeanings || []) for (const t of meaningTokens(extra)) rootMeaningTokens.add(t);
+  const wordTokens = new Set<string>();
+  for (const field of ['tr', 'en', 'ru']) {
+    for (const t of meaningTokens(lexemeMeaningText(ady, field))) wordTokens.add(t);
+    for (const t of meaningTokens(lexemeMeaningText(kbd, field))) wordTokens.add(t);
+  }
+  const rootMeaningConsistent = rootMeaningTokens.size > 0 && [...rootMeaningTokens].some((t) => wordTokens.has(t));
   return {
     adyLexemeId: ady.id,
     adyForm: ady.form,
@@ -408,6 +475,11 @@ function makeCandidate(
     rootForm,
     rootInConverted: Boolean(rootForm && containsAtGraphemeBoundary(convertedForm, rootForm)),
     rootInKbd: Boolean(rootForm && containsAtGraphemeBoundary(kbd.form, rootForm)),
+    rootPositionOk: rootPos.ok,
+    rootPositionReason: rootPos.reason,
+    rootCompound: rootPos.compound,
+    rootPrimaryMeaning: root?.primaryMeaning || '',
+    rootMeaningConsistent,
     rootGraphemeLength: rootForm ? graphemeLength(rootForm) : 0,
     blockedRoot: isBlockedRoot(kbd.rootId),
     shortRoot: !rootForm || isShortRoot(rootForm),
@@ -510,6 +582,15 @@ export function evaluateCandidate(
   }
   if (candidate.homonymRootIds.length > 1) {
     return { decision: 'REVIEW', reasonCodes: ['HOMONYM_ROOT_FORM'] };
+  }
+  if (!candidate.rootPositionOk) {
+    return {
+      decision: formalIdentity ? 'REVIEW' : 'REJECTED',
+      reasonCodes: [candidate.rootPositionReason || 'ROOT_POSITION_INVALID'],
+    };
+  }
+  if (candidate.rootCompound && !candidate.familyCompatible && !candidate.rootMeaningConsistent) {
+    return { decision: 'REVIEW', reasonCodes: ['COMPOUND_ROOT_MEANING_UNCONFIRMED'] };
   }
 
   if (formalIdentity) {

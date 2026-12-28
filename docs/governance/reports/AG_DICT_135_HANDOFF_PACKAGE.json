@@ -1,0 +1,3188 @@
+{
+ "meta": {
+  "task": "AG-DICT-135",
+  "snapshot": "4c5eea68",
+  "snapshotMeta": {
+   "task": "AG-DICT-135",
+   "snapshot": "4c5eea68",
+   "rootlessAdy": 5341,
+   "decisionCounts": {
+    "HOLD": 1637,
+    "CANDIDATE": 1265,
+    "REVIEW": 386,
+    "REJECTED": 1993,
+    "VERIFIED_ROOT": 15,
+    "VERIFIED_FAMILY": 45
+   },
+   "candidateVerdictCounts": {
+    "CANDIDATE": 1768,
+    "REJECTED": 3564,
+    "REVIEW": 443,
+    "VERIFIED_ROOT": 16,
+    "VERIFIED_FAMILY": 46
+   }
+  },
+  "currentHeadRootlessAdy": 5322,
+  "note": "Bu paket canonical veriye yazmaz; Metoş uygular.",
+  "counts": {
+   "VERIFIED_FAMILY": 45,
+   "VERIFIED_ROOT": 15,
+   "CANDIDATE": 1265,
+   "REVIEW": 386
+  }
+ },
+ "verifiedFamily": [
+  {
+   "id": "ADY-110-0099",
+   "ady_form": "къухьэзеф",
+   "ady_pos": "noun",
+   "tr": "gemici",
+   "decision": "VERIFIED_FAMILY",
+   "rootId": "R-KKHUXY",
+   "rootIds": [
+    "R-KKHUXY"
+   ],
+   "wordFamilyId": "WF-KKHUXY",
+   "wordFamilyIdObservedOnKbd": "WF-KKHUXY",
+   "rootForm": "кхъухь",
+   "kbdLexemeId": "L-KKHUXYZEXUE",
+   "kbdForm": "кхъухьзехуэ",
+   "kbdDialect": "KBD",
+   "convertedForm": "кхъухьзехуэ",
+   "signals": [
+    "CONVERSION_EXACT"
+   ],
+   "similarityScore": 1,
+   "familyReasons": [
+    "FAMILY_CONCEPT:CAPTAIN"
+   ],
+   "meaningFields": [
+    "en"
+   ],
+   "adySources": [
+    "Lash (2013)",
+    "Huvaj (2007)",
+    "Adel abdulsalam lash",
+    "Хъуажь - Circassian to Turkish (2007)",
+    "Хъуажь - Turkish to Circassian (2007)",
+    "ady_source_attestations.csv",
+    "corpus:sozluk_adigece_turkce(fahri huvaj):p102",
+    "corpus:sozluk_adigece_turkce(fahri huvaj):p386"
+   ],
+   "kbdSources": [
+    "dictionary.db:28:Хъуажь - Turkish to Circassian (2007)",
+    "dictionary.db:8:Хъуажь - Circassian to Turkish (2007)",
+    "tum:huvaj_circ_tr_2007",
+    "tum:huvaj_tr_circ_2007",
+    "corpus:cerkes_aliy:p43",
+    "corpus:vdoc.pub_-:p290"
+   ],
+   "rootMorphemeEvidence": null,
+   "reasonCodes": [
+    "ROOT_AND_FAMILY_VERIFIED"
+   ],
+   "alreadyBoundAtHead": false,
+   "currentHeadRootId": null,
+   "currentHeadRootless": true,
+   "applyMode": "rootId+rootIds+wordFamilyId",
+   "applyInstruction": "Yalnızca rootId boşsa yaz; rootIds=[rootId]; wordFamilyId sadece applyMode root+family ise; başka alana dokunma."
+  },
+  {
+   "id": "ADY-110-0107",
+   "ady_form": "лъэкӀахьын",
+   "ady_pos": "verb",
+   "tr": "yetişmek",
+   "decision": "VERIFIED_FAMILY",
+   "rootId": "R-LHE",
+   "rootIds": [
+    "R-LHE"
+   ],
+   "wordFamilyId": "WF-LHE",
+   "wordFamilyIdObservedOnKbd": "WF-LHE",
+   "rootForm": "лъэ",
+   "kbdLexemeId": "L-KBD-03435",
+   "kbdForm": "лъэщӀыхьэн",
+   "kbdDialect": "KBD",
+   "convertedForm": "лъэщӀыхьэн",
+   "signals": [
+    "CONVERSION_EXACT"
+   ],
+   "similarityScore": 1,
+   "familyReasons": [
+    "FAMILY_MEMBER_MEANING:L-KEYLHESHCH-YHEN:tr"
+   ],
+   "meaningFields": [
+    "en"
+   ],
+   "adySources": [
+    "Huvaj (2007)"
+   ],
+   "kbdSources": [
+    "ALMATUS_KESHOKOV — Alim Keşokov Dili Sözlüğü (amaltus.com)"
+   ],
+   "rootMorphemeEvidence": "AMALTUS_KUMAHOV:DIRECT:p66",
+   "reasonCodes": [
+    "AMALTUS_KUMAKHOV_ROOT_MORPHEME",
+    "ROOT_AND_FAMILY_VERIFIED"
+   ],
+   "alreadyBoundAtHead": false,
+   "currentHeadRootId": null,
+   "currentHeadRootless": true,
+   "applyMode": "rootId+rootIds+wordFamilyId",
+   "applyInstruction": "Yalnızca rootId boşsa yaz; rootIds=[rootId]; wordFamilyId sadece applyMode root+family ise; başka alana dokunma."
+  },
+  {
+   "id": "ADY-110-0563",
+   "ady_form": "лъэгъугъуашӀо",
+   "ady_pos": "noun",
+   "tr": "sevimli, hoş görünümlü",
+   "decision": "VERIFIED_FAMILY",
+   "rootId": "R-LA_1",
+   "rootIds": [
+    "R-LA_1"
+   ],
+   "wordFamilyId": "WF-LA_1",
+   "wordFamilyIdObservedOnKbd": "WF-LA_1",
+   "rootForm": "лъагъу",
+   "kbdLexemeId": "L-LHAGHUGHUAF-E",
+   "kbdForm": "лъагъугъуафӀэ",
+   "kbdDialect": "KBD",
+   "convertedForm": "лъагъугъуафӀэ",
+   "signals": [
+    "CONVERSION_EXACT",
+    "REVERSE_DIALECT_VARIANT"
+   ],
+   "similarityScore": 1,
+   "familyReasons": [
+    "FAMILY_CONCEPT:PLEASANT_TO_SEE"
+   ],
+   "meaningFields": [
+    "tr",
+    "en",
+    "ru"
+   ],
+   "adySources": [
+    "Huvaj (2007)"
+   ],
+   "kbdSources": [
+    "ALMATUS_KESHOKOV — Alim Keşokov Dili Sözlüğü (amaltus.com)"
+   ],
+   "rootMorphemeEvidence": null,
+   "reasonCodes": [
+    "ROOT_AND_FAMILY_VERIFIED"
+   ],
+   "alreadyBoundAtHead": false,
+   "currentHeadRootId": null,
+   "currentHeadRootless": true,
+   "applyMode": "rootId+rootIds+wordFamilyId",
+   "applyInstruction": "Yalnızca rootId boşsa yaz; rootIds=[rootId]; wordFamilyId sadece applyMode root+family ise; başka alana dokunma."
+  },
+  {
+   "id": "L-ADY-132-0048",
+   "ady_form": "шъыпкъэмкӀэ",
+   "ady_pos": "adv",
+   "tr": "GERÇİ; doğrusu; sahiden",
+   "decision": "VERIFIED_FAMILY",
+   "rootId": "R-PEZH",
+   "rootIds": [
+    "R-PEZH"
+   ],
+   "wordFamilyId": "WF-PEZH",
+   "wordFamilyIdObservedOnKbd": "WF-PEZH",
+   "rootForm": "пэж",
+   "kbdLexemeId": "L-PEZHU",
+   "kbdForm": "пэжу",
+   "kbdDialect": "COMMON",
+   "convertedForm": "пэжу",
+   "signals": [
+    "CONVERSION_EXACT",
+    "REVERSE_DIALECT_VARIANT"
+   ],
+   "similarityScore": 1,
+   "familyReasons": [
+    "FAMILY_CONCEPT:TRULY"
+   ],
+   "meaningFields": [
+    "tr"
+   ],
+   "adySources": [
+    "Adam Shagash's English to Adyghe Dictionary (2020)",
+    "Хъуажь - Turkish to Circassian (2007)",
+    "Adam Shagash's Adyghe to English Dictionary (2020)",
+    "Хъуажь - Circassian to Turkish (2007)",
+    "Т1эшъу (1991)",
+    "wikt:huvaj_v5",
+    "ady_source_attestations.csv",
+    "ТӀэшъу (1991)"
+   ],
+   "kbdSources": [
+    "ALMATUS_KESHOKOV — Alim Keşokov Dili Sözlüğü (amaltus.com)",
+    "dictionary.db:28:Хъуажь - Turkish to Circassian (2007)",
+    "dictionary.db:8:Хъуажь - Circassian to Turkish (2007)",
+    "lexemes(2).csv",
+    "tum:huvaj_circ_tr_2007",
+    "corpus:ADYGEBZER-DYG_UASE_NOBE_PSchEDEJ:p2",
+    "corpus:ADYGEBZER-DYG_UASE_NOBE_PSchEDEJ:p4"
+   ],
+   "rootMorphemeEvidence": "AMALTUS_KUMAHOV:DIRECT:p333",
+   "reasonCodes": [
+    "AMALTUS_KUMAKHOV_ROOT_MORPHEME",
+    "ROOT_AND_FAMILY_VERIFIED"
+   ],
+   "alreadyBoundAtHead": false,
+   "currentHeadRootId": null,
+   "currentHeadRootless": true,
+   "applyMode": "rootId+rootIds+wordFamilyId",
+   "applyInstruction": "Yalnızca rootId boşsa yaz; rootIds=[rootId]; wordFamilyId sadece applyMode root+family ise; başka alana dokunma."
+  },
+  {
+   "id": "L-ADY-B76-076",
+   "ady_form": "унашъо",
+   "ady_pos": "noun",
+   "tr": "buyruk, emir",
+   "decision": "VERIFIED_FAMILY",
+   "rootId": "R-UNAF",
+   "rootIds": [
+    "R-UNAF"
+   ],
+   "wordFamilyId": "WF-UNAFE",
+   "wordFamilyIdObservedOnKbd": "WF-UNAFE",
+   "rootForm": "унаф",
+   "kbdLexemeId": "L-UNAFE",
+   "kbdForm": "унафэ",
+   "kbdDialect": "COMMON",
+   "convertedForm": "унафэ",
+   "signals": [
+    "CONVERSION_EXACT"
+   ],
+   "similarityScore": 1,
+   "familyReasons": [
+    "FAMILY_MEMBER_MEANING:L-UNAFE-IDIOM-03:en"
+   ],
+   "meaningFields": [
+    "tr",
+    "en"
+   ],
+   "adySources": [
+    "Lash (2013)",
+    "Enstitüsü (2011)",
+    "Shagash (2020)",
+    "Kitaplar/wordlist_full.csv",
+    "dictionary.db:10:Adam Shagash's English to Adyghe Dictionary (2020)",
+    "dictionary.db:24:Одэжьдэкъо (1960)",
+    "dictionary.db:28:Хъуажь - Turkish to Circassian (2007)",
+    "corpus:Sözlük (A-J):p36",
+    "corpus:Sözlük (A-J):p70"
+   ],
+   "kbdSources": [
+    "Хъуажь - Turkish to Circassian (2007)",
+    "dictionary.db:28:Хъуажь - Turkish to Circassian (2007)",
+    "dictionary.db:8:Хъуажь - Circassian to Turkish (2007)",
+    "lexemes(2).csv",
+    "corpus:ADYGEBZER-DYG_UASE_NOBE_PSchEDEJ:p1",
+    "corpus:ADYGEBZER-DYG_UASE_NOBE_PSchEDEJ:p8"
+   ],
+   "rootMorphemeEvidence": null,
+   "reasonCodes": [
+    "ROOT_AND_FAMILY_VERIFIED"
+   ],
+   "alreadyBoundAtHead": false,
+   "currentHeadRootId": null,
+   "currentHeadRootless": true,
+   "applyMode": "rootId+rootIds+wordFamilyId",
+   "applyInstruction": "Yalnızca rootId boşsa yaz; rootIds=[rootId]; wordFamilyId sadece applyMode root+family ise; başka alana dokunma."
+  },
+  {
+   "id": "L-ADY-COV-326",
+   "ady_form": "пщыгъо",
+   "ady_pos": "noun",
+   "tr": "beylik, prenslik",
+   "decision": "VERIFIED_FAMILY",
+   "rootId": "R-PSHCHY_1",
+   "rootIds": [
+    "R-PSHCHY_1"
+   ],
+   "wordFamilyId": "WF-PSHCHY_1",
+   "wordFamilyIdObservedOnKbd": "WF-PSHCHY_1",
+   "rootForm": "пщыгъуэ",
+   "kbdLexemeId": "L-PSHCHYGHUE",
+   "kbdForm": "пщыгъуэ",
+   "kbdDialect": "COMMON",
+   "convertedForm": "пщыгъуэ",
+   "signals": [
+    "CONVERSION_EXACT",
+    "DIALECT_VARIANT"
+   ],
+   "similarityScore": 1,
+   "familyReasons": [
+    "FAMILY_CONCEPT:PRINCIPALITY"
+   ],
+   "meaningFields": [
+    "en"
+   ],
+   "adySources": [
+    "30-Ady-Rus_ThreeVolumes",
+    "33-Ady-Rus-1960",
+    "ady_source_attestations.csv",
+    "bulk_source_evidence.csv",
+    "corpus:Sözlük (A-J):p132",
+    "corpus:Sözlük (A-J):p227"
+   ],
+   "kbdSources": [
+    "examples_041_applied.csv",
+    "tum:huvaj_circ_tr_2007",
+    "corpus:45.04.01_35:p28",
+    "corpus:vdoc.pub_-:p379"
+   ],
+   "rootMorphemeEvidence": null,
+   "reasonCodes": [
+    "ROOT_AND_FAMILY_VERIFIED"
+   ],
+   "alreadyBoundAtHead": false,
+   "currentHeadRootId": null,
+   "currentHeadRootless": true,
+   "applyMode": "rootId+rootIds+wordFamilyId",
+   "applyInstruction": "Yalnızca rootId boşsa yaz; rootIds=[rootId]; wordFamilyId sadece applyMode root+family ise; başka alana dokunma."
+  },
+  {
+   "id": "L-ADY-KOLEZHW",
+   "ady_form": "къолэжъ",
+   "ady_pos": "noun",
+   "tr": "kuzgun, kara karga",
+   "decision": "VERIFIED_FAMILY",
+   "rootId": "R-KUEARGH",
+   "rootIds": [
+    "R-KUEARGH"
+   ],
+   "wordFamilyId": "WF-KUARG",
+   "wordFamilyIdObservedOnKbd": "WF-KUARG",
+   "rootForm": "къуаргъ",
+   "kbdLexemeId": "L-KUEARGH",
+   "kbdForm": "къуаргъ",
+   "kbdDialect": "COMMON",
+   "convertedForm": "къуаргъ",
+   "signals": [
+    "CONVERSION_EXACT",
+    "REVERSE_DIALECT_VARIANT"
+   ],
+   "similarityScore": 1,
+   "familyReasons": [
+    "ROOT_MEANING:en"
+   ],
+   "meaningFields": [
+    "tr",
+    "en",
+    "ru"
+   ],
+   "adySources": [
+    "AIG (Adığece Açıklamalı Sözlük)",
+    "Adığece-Arapça Sözlük",
+    "Adığece-İngilizce Sözlük",
+    "Adam (Adyghe-English)",
+    "Tharkaho (1991)",
+    "Üç Ciltlik Adığece-Rusça Sözlük",
+    "Adığece-Rusça Sözlük (1960)",
+    "Huvaj (2007)",
+    "Huvaj TR-ADY (2007)",
+    "Tharkaho & Teshu TR-ADY",
+    "dictionary.db:0:Адыгабзэм изэхэф гущы1алъ (2006)",
+    "dictionary.db:10:Adam Shagash's English to Adyghe Dictionary (2020)",
+    "dictionary.db:23:Блэгъожъ (1991)",
+    "dictionary.db:24:Одэжьдэкъо (1960)",
+    "corpus:Sözlük (A-J):p328",
+    "corpus:Sözlük (K-Z):p27"
+   ],
+   "kbdSources": [
+    "corpus:kbdwiktionary_entries",
+    "dictionary.db:28:Хъуажь - Turkish to Circassian (2007)",
+    "dictionary.db:31:Ацумыжъ Хилми (2013)",
+    "dictionary.db:8:Хъуажь - Circassian to Turkish (2007)",
+    "corpus:Adigabze-Nalchik-Elbrus-1984:p83",
+    "corpus:Adigabze-Nalchik-Elbrus-1984:p85"
+   ],
+   "rootMorphemeEvidence": "AMALTUS_KUMAHOV:LEXICAL:p350",
+   "reasonCodes": [
+    "AMALTUS_KUMAKHOV_ROOT_MORPHEME",
+    "ROOT_AND_FAMILY_VERIFIED"
+   ],
+   "alreadyBoundAtHead": false,
+   "currentHeadRootId": null,
+   "currentHeadRootless": true,
+   "applyMode": "rootId+rootIds+wordFamilyId",
+   "applyInstruction": "Yalnızca rootId boşsa yaz; rootIds=[rootId]; wordFamilyId sadece applyMode root+family ise; başka alana dokunma."
+  },
+  {
+   "id": "L-ADY-M75-112",
+   "ady_form": "лъэӀуакӀо",
+   "ady_pos": "noun",
+   "tr": "dilenci",
+   "decision": "VERIFIED_FAMILY",
+   "rootId": "R-LHE",
+   "rootIds": [
+    "R-LHE"
+   ],
+   "wordFamilyId": "WF-LHE",
+   "wordFamilyIdObservedOnKbd": "WF-LHE",
+   "rootForm": "лъэ",
+   "kbdLexemeId": "L-LHE-UAK-UE",
+   "kbdForm": "лъэӀуакӀуэ",
+   "kbdDialect": "KBD",
+   "convertedForm": "лъэӀуакӀуэ",
+   "signals": [
+    "CONVERSION_EXACT"
+   ],
+   "similarityScore": 1,
+   "familyReasons": [
+    "FAMILY_CONCEPT:BEGGAR"
+   ],
+   "meaningFields": [
+    "ru"
+   ],
+   "adySources": [
+    "AIG (2006)",
+    "Lash (2013)",
+    "Enstitüsü (2011)",
+    "Şıgaje (1960)",
+    "Shagash (2020)"
+   ],
+   "kbdSources": [
+    "Wiktionary (2023)",
+    "ALMATUS_KESHOKOV — Alim Keşokov Dili Sözlüğü (amaltus.com)"
+   ],
+   "rootMorphemeEvidence": "AMALTUS_KUMAHOV:DIRECT:p66",
+   "reasonCodes": [
+    "AMALTUS_KUMAKHOV_ROOT_MORPHEME",
+    "ROOT_AND_FAMILY_VERIFIED"
+   ],
+   "alreadyBoundAtHead": false,
+   "currentHeadRootId": null,
+   "currentHeadRootless": true,
+   "applyMode": "rootId+rootIds+wordFamilyId",
+   "applyInstruction": "Yalnızca rootId boşsa yaz; rootIds=[rootId]; wordFamilyId sadece applyMode root+family ise; başka alana dokunma."
+  },
+  {
+   "id": "L-ADY-M75-123",
+   "ady_form": "ефыжьэн",
+   "ady_pos": "verb",
+   "tr": "kovalamak",
+   "decision": "VERIFIED_FAMILY",
+   "rootId": "R-KHUZH",
+   "rootIds": [
+    "R-KHUZH"
+   ],
+   "wordFamilyId": "WF-KHUZH",
+   "wordFamilyIdObservedOnKbd": "WF-KHUZH",
+   "rootForm": "хужь",
+   "kbdLexemeId": "L-EXUZHEN",
+   "kbdForm": "ехужьэн",
+   "kbdDialect": "KBD",
+   "convertedForm": "ехужьэн",
+   "signals": [
+    "CONVERSION_EXACT"
+   ],
+   "similarityScore": 1,
+   "familyReasons": [
+    "FAMILY_CONCEPT:CHASE_SB_AWAY"
+   ],
+   "meaningFields": [
+    "en",
+    "ru"
+   ],
+   "adySources": [
+    "AIG (2006)",
+    "Lash (2013)",
+    "Enstitüsü (2011)",
+    "Şıgaje (1960)",
+    "Tharkaho (1991)",
+    "1. 27.08.11г. Изучаем адыгейский язык М.А.Гунчокова, Л.П. Терчукова.pdf",
+    "ady_source_attestations.csv",
+    "bulk_semantic_matrix.csv",
+    "corpus:freq_ady",
+    "corpus:Sözlük (A-J):p144",
+    "corpus:Sözlük (K-Z):p80"
+   ],
+   "kbdSources": [
+    "ALMATUS_KESHOKOV — Alim Keşokov Dili Sözlüğü (amaltus.com)",
+    "lexemes(2).csv",
+    "corpus:vdoc.pub_-:p109",
+    "corpus:2.sınıf book:p50"
+   ],
+   "rootMorphemeEvidence": null,
+   "reasonCodes": [
+    "ROOT_AND_FAMILY_VERIFIED"
+   ],
+   "alreadyBoundAtHead": false,
+   "currentHeadRootId": null,
+   "currentHeadRootless": true,
+   "applyMode": "rootId+rootIds+wordFamilyId",
+   "applyInstruction": "Yalnızca rootId boşsa yaz; rootIds=[rootId]; wordFamilyId sadece applyMode root+family ise; başka alana dokunma."
+  },
+  {
+   "id": "L-ADY-M75-179",
+   "ady_form": "фышхъо",
+   "ady_pos": "noun",
+   "tr": "ilaç",
+   "decision": "VERIFIED_FAMILY",
+   "rootId": "R-SCHKHWA",
+   "rootIds": [
+    "R-SCHKHWA"
+   ],
+   "wordFamilyId": "WF-SCHKHWA",
+   "wordFamilyIdObservedOnKbd": "WF-SCHKHWA",
+   "rootForm": "щхъу",
+   "kbdLexemeId": "L-XUSHCHKHUE",
+   "kbdForm": "хущхъуэ",
+   "kbdDialect": "COMMON",
+   "convertedForm": "хущхъуэ",
+   "signals": [
+    "CONVERSION_EXACT",
+    "REVERSE_DIALECT_VARIANT"
+   ],
+   "similarityScore": 1,
+   "familyReasons": [
+    "FAMILY_CONCEPT:MEDICINE"
+   ],
+   "meaningFields": [
+    "tr",
+    "en"
+   ],
+   "adySources": [
+    "AIG (2006)",
+    "Lash (2013)",
+    "Enstitüsü (2011)",
+    "Şıgaje (1960)",
+    "Shagash (2020)",
+    "ady_source_attestations.csv",
+    "dictionary.db:0:Адыгабзэм изэхэф гущы1алъ (2006)",
+    "dictionary.db:10:Adam Shagash's English to Adyghe Dictionary (2020)",
+    "dictionary.db:28:Хъуажь - Turkish to Circassian (2007)",
+    "corpus:Sözlük (A-J):p390",
+    "corpus:Sözlük (A-J):p451"
+   ],
+   "kbdSources": [
+    "ALMATUS_KESHOKOV — Alim Keşokov Dili Sözlüğü (amaltus.com)",
+    "lexemes(2).csv",
+    "tum:huvaj_circ_tr_2007",
+    "tum:huvaj_tr_circ_2007",
+    "corpus:202291995729302-adığece öğretim programı:p35",
+    "corpus:Adigabze-Nalchik-Elbrus-1984:p96"
+   ],
+   "rootMorphemeEvidence": "AMALTUS_KUMAHOV:LEXICAL:p56",
+   "reasonCodes": [
+    "AMALTUS_KUMAKHOV_ROOT_MORPHEME",
+    "ROOT_AND_FAMILY_VERIFIED"
+   ],
+   "alreadyBoundAtHead": false,
+   "currentHeadRootId": null,
+   "currentHeadRootless": true,
+   "applyMode": "rootId+rootIds+wordFamilyId",
+   "applyInstruction": "Yalnızca rootId boşsa yaz; rootIds=[rootId]; wordFamilyId sadece applyMode root+family ise; başka alana dokunma."
+  },
+  {
+   "id": "L-ADY-M75-199",
+   "ady_form": "чылапхъ",
+   "ady_pos": "noun",
+   "tr": "tohum",
+   "decision": "VERIFIED_FAMILY",
+   "rootId": "R-ZHYL",
+   "rootIds": [
+    "R-ZHYL"
+   ],
+   "wordFamilyId": "WF-ZHYL",
+   "wordFamilyIdObservedOnKbd": "WF-ZHYL",
+   "rootForm": "жылэ",
+   "kbdLexemeId": "L-ZHYLE",
+   "kbdForm": "жылэ",
+   "kbdDialect": "COMMON",
+   "convertedForm": "жылэ",
+   "signals": [
+    "CONVERSION_EXACT"
+   ],
+   "similarityScore": 1,
+   "familyReasons": [
+    "FAMILY_CONCEPT:SEED"
+   ],
+   "meaningFields": [
+    "tr",
+    "ru"
+   ],
+   "adySources": [
+    "AIG (2006)",
+    "Derleme Kaynak",
+    "Enstitüsü (2011)",
+    "Şıgaje (1960)",
+    "Tharkaho (1991)",
+    "dictionary.db:0:Адыгабзэм изэхэф гущы1алъ (2006)",
+    "dictionary.db:23:Блэгъожъ (1991)",
+    "dictionary.db:28:Хъуажь - Turkish to Circassian (2007)",
+    "dictionary.db:29:Т1эшъу (1991)",
+    "corpus:Sözlük (K-Z):p53",
+    "corpus:Sözlük (K-Z):p192"
+   ],
+   "kbdSources": [
+    "Gutova L.A. (derleme, Rusca ceviri, giris ve yorumlar), «АДЫГЭ ПСАЛЪЭЖЬХЭМРЭ ПСАЛЪЭ ШЭРЫУЭХЭМРЭ» (Adige Atasozleri ve Deyimler), Nalchik: IGI KBNC RAN. Amaltus.com uzerinden egitim amacli alintilanmistir.",
+    "Gutova, Amaltus - Atasozleri",
+    "Хъуажь - Turkish to Circassian (2007)",
+    "dictionary.db:28:Хъуажь - Turkish to Circassian (2007)",
+    "dictionary.db:8:Хъуажь - Circassian to Turkish (2007)",
+    "lexemes(2).csv",
+    "corpus:Adigabze-Nalchik-Elbrus-1984:p32",
+    "corpus:Adigabze-Nalchik-Elbrus-1984:p69"
+   ],
+   "rootMorphemeEvidence": null,
+   "reasonCodes": [
+    "ROOT_AND_FAMILY_VERIFIED"
+   ],
+   "alreadyBoundAtHead": false,
+   "currentHeadRootId": null,
+   "currentHeadRootless": true,
+   "applyMode": "rootId+rootIds+wordFamilyId",
+   "applyInstruction": "Yalnızca rootId boşsa yaz; rootIds=[rootId]; wordFamilyId sadece applyMode root+family ise; başka alana dokunma."
+  },
+  {
+   "id": "L-ADY-M77-002",
+   "ady_form": "мэлы",
+   "ady_pos": "noun",
+   "tr": "koyun",
+   "decision": "VERIFIED_FAMILY",
+   "rootId": "R-MEL_2",
+   "rootIds": [
+    "R-MEL_2"
+   ],
+   "wordFamilyId": "WF-MEL",
+   "wordFamilyIdObservedOnKbd": "WF-MEL",
+   "rootForm": "мэл",
+   "kbdLexemeId": "L-MEL",
+   "kbdForm": "мэл",
+   "kbdDialect": "COMMON",
+   "convertedForm": "мэл",
+   "signals": [
+    "CONVERSION_EXACT"
+   ],
+   "similarityScore": 1,
+   "familyReasons": [
+    "FAMILY_CONCEPT:SHEEP"
+   ],
+   "meaningFields": [
+    "tr",
+    "en",
+    "ru"
+   ],
+   "adySources": [
+    "AIG (2006)",
+    "Lash (2013)",
+    "Derleme Kaynak",
+    "Enstitüsü (2011)",
+    "Şıgaje (1960)",
+    "Shagash (2020)",
+    "Tharkaho (1991)",
+    "dictionary.db:0:Адыгабзэм изэхэф гущы1алъ (2006)",
+    "dictionary.db:10:Adam Shagash's English to Adyghe Dictionary (2020)",
+    "dictionary.db:23:Блэгъожъ (1991)",
+    "dictionary.db:24:Одэжьдэкъо (1960)",
+    "corpus:20120303 NF Essensials 55x85-4:p46",
+    "corpus:Taov_Kh_T__Batyrova_L_Kh_-_Adyge_kalendar:p24"
+   ],
+   "kbdSources": [
+    "ALMATUS_KESHOKOV — Alim Keşokov Dili Sözlüğü (amaltus.com)",
+    "Adam Shagash's Adyghe to English Dictionary (2020)",
+    "Хъуажь - Turkish to Circassian (2007)",
+    "31-Tu-Ady_Hilmi",
+    "Kitaplar/wordlist_full.csv",
+    "corpus:A_Grammar_of_East_Circassian_Kabardian:p60",
+    "corpus:Adigabze-Nalchik-Elbrus-1984:p32"
+   ],
+   "rootMorphemeEvidence": null,
+   "reasonCodes": [
+    "ROOT_AND_FAMILY_VERIFIED"
+   ],
+   "alreadyBoundAtHead": false,
+   "currentHeadRootId": null,
+   "currentHeadRootless": true,
+   "applyMode": "rootId+rootIds+wordFamilyId",
+   "applyInstruction": "Yalnızca rootId boşsa yaz; rootIds=[rootId]; wordFamilyId sadece applyMode root+family ise; başka alana dokunma."
+  },
+  {
+   "id": "L-ADY-M79-015",
+   "ady_form": "пчъагъэ",
+   "ady_pos": "noun",
+   "tr": "sayı",
+   "decision": "VERIFIED_FAMILY",
+   "rootId": "R-BZHY",
+   "rootIds": [
+    "R-BZHY"
+   ],
+   "wordFamilyId": "WF-BZHY",
+   "wordFamilyIdObservedOnKbd": "WF-BZHY",
+   "rootForm": "бжыгъэ",
+   "kbdLexemeId": "L-BZHYGHE",
+   "kbdForm": "бжыгъэ",
+   "kbdDialect": "KBD",
+   "convertedForm": "бжыгъэ",
+   "signals": [
+    "CONVERSION_EXACT"
+   ],
+   "similarityScore": 1,
+   "familyReasons": [
+    "FAMILY_MEMBER_MEANING:L-GISHEV-323:tr+en"
+   ],
+   "meaningFields": [
+    "tr",
+    "en"
+   ],
+   "adySources": [
+    "AIG (2006)",
+    "Derleme Kaynak",
+    "Şıgaje (1960)",
+    "Shagash (2020)",
+    "Kitaplar/wordlist_full.csv",
+    "dictionary.db:0:Адыгабзэм изэхэф гущы1алъ (2006)",
+    "dictionary.db:10:Adam Shagash's English to Adyghe Dictionary (2020)",
+    "dictionary.db:23:Блэгъожъ (1991)",
+    "corpus:Sözlük (A-J):p103",
+    "corpus:Sözlük (A-J):p137"
+   ],
+   "kbdSources": [
+    "Wiktionary (2023)",
+    "ALMATUS_KESHOKOV — Alim Keşokov Dili Sözlüğü (amaltus.com)",
+    "corpus:kbdwiktionary_entries",
+    "dictionary.db:28:Хъуажь - Turkish to Circassian (2007)",
+    "dictionary.db:8:Хъуажь - Circassian to Turkish (2007)",
+    "tum:ap_kbd_ru_2008",
+    "corpus:Adyge_psalezhkhemre_psalafekhemre_-_Circassian_P:p135",
+    "corpus:Bakov:p6"
+   ],
+   "rootMorphemeEvidence": null,
+   "reasonCodes": [
+    "ROOT_AND_FAMILY_VERIFIED"
+   ],
+   "alreadyBoundAtHead": false,
+   "currentHeadRootId": null,
+   "currentHeadRootless": true,
+   "applyMode": "rootId+rootIds+wordFamilyId",
+   "applyInstruction": "Yalnızca rootId boşsa yaz; rootIds=[rootId]; wordFamilyId sadece applyMode root+family ise; başka alana dokunma."
+  },
+  {
+   "id": "L-ADY-M79-070",
+   "ady_form": "атэшыпхъу",
+   "ady_pos": "noun",
+   "tr": "hala",
+   "decision": "VERIFIED_FAMILY",
+   "rootId": "R-ADE",
+   "rootIds": [
+    "R-ADE"
+   ],
+   "wordFamilyId": "WF-ADE",
+   "wordFamilyIdObservedOnKbd": "WF-ADE",
+   "rootForm": "адэ",
+   "kbdLexemeId": "L-ADESHYPHUE",
+   "kbdForm": "адэшыпхъу",
+   "kbdDialect": "KBD",
+   "convertedForm": "адэшыпхъу",
+   "signals": [
+    "CONVERSION_EXACT",
+    "DIALECT_VARIANT"
+   ],
+   "similarityScore": 1,
+   "familyReasons": [
+    "FAMILY_CONCEPT:AUNT_PATERNAL"
+   ],
+   "meaningFields": [
+    "tr",
+    "en"
+   ],
+   "adySources": [
+    "AIG (2006)",
+    "Şıgaje (1960)",
+    "Shagash (2020)",
+    "Adam Shagash's Adyghe to English Dictionary (2020)",
+    "Адыгабзэм изэхэф гущыӏалъ (2006)",
+    "Адыгабзэм изэхэф гущыӏалъ жъы (1960)",
+    "1. 27.08.11г. Изучаем адыгейский язык М.А.Гунчокова, Л.П. Терчукова.pdf",
+    "corpus:Sözlük (A-J):p3",
+    "corpus:Sözlük (A-J):p9"
+   ],
+   "kbdSources": [
+    "Хъуажь - Circassian to Turkish (2007)",
+    "ady_source_attestations.csv",
+    "dictionary.db:28:Хъуажь - Turkish to Circassian (2007)",
+    "dictionary.db:8:Хъуажь - Circassian to Turkish (2007)",
+    "corpus:Adıgebze - Tırkubze  :p154",
+    "corpus:ResimliSozluk:p74"
+   ],
+   "rootMorphemeEvidence": null,
+   "reasonCodes": [
+    "ROOT_AND_FAMILY_VERIFIED"
+   ],
+   "alreadyBoundAtHead": false,
+   "currentHeadRootId": null,
+   "currentHeadRootless": true,
+   "applyMode": "rootId+rootIds+wordFamilyId",
+   "applyInstruction": "Yalnızca rootId boşsa yaz; rootIds=[rootId]; wordFamilyId sadece applyMode root+family ise; başka alana dokunma."
+  },
+  {
+   "id": "L-ADY-M80-0207",
+   "ady_form": "илъэшъон",
+   "ady_pos": "verb",
+   "tr": "bulaştırmak, içine çekmek",
+   "decision": "VERIFIED_FAMILY",
+   "rootId": "R-LHEF",
+   "rootIds": [
+    "R-LHEF"
+   ],
+   "wordFamilyId": "WF-LHEF",
+   "wordFamilyIdObservedOnKbd": "WF-LHEF",
+   "rootForm": "лъэф",
+   "kbdLexemeId": "L-WIKT-KBD-31823",
+   "kbdForm": "илъэфэн",
+   "kbdDialect": "KBD",
+   "convertedForm": "илъэфэн",
+   "signals": [
+    "CONVERSION_EXACT"
+   ],
+   "similarityScore": 1,
+   "familyReasons": [
+    "FAMILY_CONCEPT:INVOLVE"
+   ],
+   "meaningFields": [
+    "tr"
+   ],
+   "adySources": [
+    "Lash (2013)",
+    "Derleme Kaynak",
+    "Enstitüsü (2011)",
+    "Shagash (2020)",
+    "Tharkaho (1991)",
+    "ady_source_attestations.csv",
+    "bulk_semantic_matrix.csv",
+    "corpus:corpus_5000",
+    "corpus:freq_ady"
+   ],
+   "kbdSources": [
+    "Wiktionary (2023)",
+    "corpus:vdoc.pub_-:p173",
+    "corpus:adigebze-ber-hikmet:p321"
+   ],
+   "rootMorphemeEvidence": null,
+   "reasonCodes": [
+    "ROOT_AND_FAMILY_VERIFIED"
+   ],
+   "alreadyBoundAtHead": false,
+   "currentHeadRootId": null,
+   "currentHeadRootless": true,
+   "applyMode": "rootId+rootIds+wordFamilyId",
+   "applyInstruction": "Yalnızca rootId boşsa yaz; rootIds=[rootId]; wordFamilyId sadece applyMode root+family ise; başka alana dokunma."
+  },
+  {
+   "id": "L-ADY-M80-0293",
+   "ady_form": "чъыгыпкъ",
+   "ady_pos": "noun",
+   "tr": "ağaç gövdesi",
+   "decision": "VERIFIED_FAMILY",
+   "rootId": "R-ZHYG_2",
+   "rootIds": [
+    "R-ZHYG_2"
+   ],
+   "wordFamilyId": "WF-ZHYG_2",
+   "wordFamilyIdObservedOnKbd": "WF-ZHYG_2",
+   "rootForm": "жыг",
+   "kbdLexemeId": "L-HAKUNOV-TERM-002",
+   "kbdForm": "жыгыпкъ",
+   "kbdDialect": "KBD",
+   "convertedForm": "жыгыпкъ",
+   "signals": [
+    "CONVERSION_EXACT",
+    "DIALECT_VARIANT"
+   ],
+   "similarityScore": 1,
+   "familyReasons": [
+    "FAMILY_CONCEPT:BOTANY_TERM"
+   ],
+   "meaningFields": [
+    "tr",
+    "ru"
+   ],
+   "adySources": [
+    "Lash (2013)",
+    "Derleme Kaynak",
+    "Enstitüsü (2011)",
+    "Tharkaho (1991)",
+    "Adel abdulsalam lash",
+    "Адыгэбзэ-инджылыбзэ гущыӏалъэ",
+    "Тхьаркъуахъо (1991)",
+    "30-Ady-Rus_ThreeVolumes"
+   ],
+   "kbdSources": [
+    "corpus:adige_kakigatseher:p11",
+    "corpus:cerkes_aliy:p56"
+   ],
+   "rootMorphemeEvidence": "AMALTUS_KUMAHOV:DIRECT:p86",
+   "reasonCodes": [
+    "AMALTUS_KUMAKHOV_ROOT_MORPHEME",
+    "ROOT_AND_FAMILY_VERIFIED"
+   ],
+   "alreadyBoundAtHead": false,
+   "currentHeadRootId": null,
+   "currentHeadRootless": true,
+   "applyMode": "rootId+rootIds+wordFamilyId",
+   "applyInstruction": "Yalnızca rootId boşsa yaz; rootIds=[rootId]; wordFamilyId sadece applyMode root+family ise; başka alana dokunma."
+  },
+  {
+   "id": "L-ADY-M80-0541",
+   "ady_form": "щэфэн",
+   "ady_pos": "verb",
+   "tr": "satın almak, aldırtmak",
+   "decision": "VERIFIED_FAMILY",
+   "rootId": "R-SHCHEXU",
+   "rootIds": [
+    "R-SHCHEXU"
+   ],
+   "wordFamilyId": "WF-SHCHEXU",
+   "wordFamilyIdObservedOnKbd": "WF-SHCHEXU",
+   "rootForm": "щэху",
+   "kbdLexemeId": "L-SHCHEXUEN",
+   "kbdForm": "щэхуэн",
+   "kbdDialect": "KBD",
+   "convertedForm": "щэхуэн",
+   "signals": [
+    "CONVERSION_EXACT"
+   ],
+   "similarityScore": 1,
+   "familyReasons": [
+    "FAMILY_CONCEPT:BUY"
+   ],
+   "meaningFields": [
+    "tr",
+    "ru"
+   ],
+   "adySources": [
+    "AIG (2006)",
+    "Derleme Kaynak",
+    "Şıgaje (1960)",
+    "Адыгабзэм изэхэф гущыӏалъ (2006)",
+    "Адыгабзэм изэхэф гущыӏалъ жъы (1960)",
+    "Адыгэбзэ-инджылыбзэ гущыӏалъэ",
+    "33-Ady-Rus-1960",
+    "corpus:Sözlük (A-J):p47",
+    "corpus:Sözlük (A-J):p52"
+   ],
+   "kbdSources": [
+    "Wiktionary (2023)",
+    "corpus:Adıgebze - Tırkubze  :p15",
+    "corpus:vdoc.pub_-:p584"
+   ],
+   "rootMorphemeEvidence": null,
+   "reasonCodes": [
+    "ROOT_AND_FAMILY_VERIFIED"
+   ],
+   "alreadyBoundAtHead": false,
+   "currentHeadRootId": null,
+   "currentHeadRootless": true,
+   "applyMode": "rootId+rootIds+wordFamilyId",
+   "applyInstruction": "Yalnızca rootId boşsa yaz; rootIds=[rootId]; wordFamilyId sadece applyMode root+family ise; başka alana dokunma."
+  },
+  {
+   "id": "L-ADY-M80-0557",
+   "ady_form": "мэкъощ",
+   "ady_pos": "noun",
+   "tr": "otluk",
+   "decision": "VERIFIED_FAMILY",
+   "rootId": "R-MEQHU",
+   "rootIds": [
+    "R-MEQHU"
+   ],
+   "wordFamilyId": "WF-MEQU",
+   "wordFamilyIdObservedOnKbd": "WF-MEQU",
+   "rootForm": "мэкъу",
+   "kbdLexemeId": "L-KBD-03575",
+   "kbdForm": "мэкъуэщ",
+   "kbdDialect": "KBD",
+   "convertedForm": "мэкъуэщ",
+   "signals": [
+    "CONVERSION_EXACT"
+   ],
+   "similarityScore": 1,
+   "familyReasons": [
+    "FAMILY_CONCEPT:HAYLOFT"
+   ],
+   "meaningFields": [
+    "en",
+    "ru"
+   ],
+   "adySources": [
+    "Lash (2013)",
+    "Enstitüsü (2011)",
+    "Tharkaho (1991)",
+    "Adel abdulsalam lash",
+    "Адыгабзэм изэхэф гущыӏалъ томищ мэхъу (2011)",
+    "Ацумыжъ Хилми (2013)",
+    "Одэжьдэкъо (1960)",
+    "corpus:Sözlük (K-Z):p203",
+    "corpus:AF2019-Book:p98"
+   ],
+   "kbdSources": [
+    "ALMATUS_KESHOKOV — Alim Keşokov Dili Sözlüğü (amaltus.com)",
+    "corpus:Adıgebze - Tırkubze  :p266",
+    "corpus:vdoc.pub_-:p320"
+   ],
+   "rootMorphemeEvidence": null,
+   "reasonCodes": [
+    "ROOT_AND_FAMILY_VERIFIED"
+   ],
+   "alreadyBoundAtHead": false,
+   "currentHeadRootId": null,
+   "currentHeadRootless": true,
+   "applyMode": "rootId+rootIds+wordFamilyId",
+   "applyInstruction": "Yalnızca rootId boşsa yaz; rootIds=[rootId]; wordFamilyId sadece applyMode root+family ise; başka alana dokunma."
+  },
+  {
+   "id": "L-ADY-M80-0768",
+   "ady_form": "кооперацие",
+   "ady_pos": "noun",
+   "tr": "iş birliği, kooperasyon",
+   "decision": "VERIFIED_FAMILY",
+   "rootId": "R-KOOPYERATS",
+   "rootIds": [
+    "R-KOOPYERATS"
+   ],
+   "wordFamilyId": "WF-KOOPYERATS",
+   "wordFamilyIdObservedOnKbd": "WF-KOOPYERATS",
+   "rootForm": "кооперац",
+   "kbdLexemeId": "L-KOOPERATSE",
+   "kbdForm": "кооперацэ",
+   "kbdDialect": "KBD",
+   "convertedForm": "кооперацэ",
+   "signals": [
+    "CONVERSION_EXACT",
+    "DIALECT_VARIANT"
+   ],
+   "similarityScore": 1,
+   "familyReasons": [
+    "FAMILY_CONCEPT:COOPERATION"
+   ],
+   "meaningFields": [
+    "tr",
+    "en",
+    "ru"
+   ],
+   "adySources": [
+    "AIG (2006)",
+    "Enstitüsü (2011)",
+    "Şıgaje (1960)",
+    "Адыгабзэм изэхэф гущыӏалъ (2006)",
+    "Адыгабзэм изэхэф гущыӏалъ жъы (1960)",
+    "Адыгабзэм изэхэф гущыӏалъ томищ мэхъу (2011)",
+    "30-Ady-Rus_ThreeVolumes"
+   ],
+   "kbdSources": [
+    "Wiktionary (2023)",
+    "ALMATUS_KESHOKOV — Alim Keşokov Dili Sözlüğü (amaltus.com)",
+    "cefr-envanter-2026-12-24(1).csv",
+    "manuel:tsv",
+    "corpus:vdoc.pub_-:p190",
+    "corpus:Яковлев Н. Ф. - Грамматика литературного кабардино-черкесского языка-Издательство Академии Наук СССР (1948):p139"
+   ],
+   "rootMorphemeEvidence": null,
+   "reasonCodes": [
+    "ROOT_AND_FAMILY_VERIFIED"
+   ],
+   "alreadyBoundAtHead": false,
+   "currentHeadRootId": null,
+   "currentHeadRootless": true,
+   "applyMode": "rootId+rootIds+wordFamilyId",
+   "applyInstruction": "Yalnızca rootId boşsa yaz; rootIds=[rootId]; wordFamilyId sadece applyMode root+family ise; başka alana dokunma."
+  },
+  {
+   "id": "L-ADY-M80-0851",
+   "ady_form": "зыужьыжьын",
+   "ady_pos": "verb",
+   "tr": "Yeniden Ayağa Kalkmak, İyileşmek",
+   "decision": "VERIFIED_FAMILY",
+   "rootId": "R-UZH",
+   "rootIds": [
+    "R-UZH"
+   ],
+   "wordFamilyId": "WF-UZH",
+   "wordFamilyIdObservedOnKbd": "WF-UZH",
+   "rootForm": "ужь",
+   "kbdLexemeId": "L-ZYUZHYZHYN",
+   "kbdForm": "зыужьыжын",
+   "kbdDialect": "KBD",
+   "convertedForm": "зыужьыжын",
+   "signals": [
+    "CONVERSION_EXACT"
+   ],
+   "similarityScore": 1,
+   "familyReasons": [
+    "FAMILY_MEMBER_MEANING:L-ZYKEEUZHYN:ru"
+   ],
+   "meaningFields": [
+    "ru"
+   ],
+   "adySources": [
+    "Lash (2013)",
+    "Enstitüsü (2011)",
+    "Tharkaho (1991)",
+    "Adel abdulsalam lash",
+    "Адыгабзэм изэхэф гущыӏалъ томищ мэхъу (2011)",
+    "Ацумыжъ Хилми (2013)",
+    "Одэжьдэкъо (1960)",
+    "corpus:Sözlük (A-J):p241"
+   ],
+   "kbdSources": [
+    "Wiktionary (2023)",
+    "ALMATUS_KESHOKOV — Alim Keşokov Dili Sözlüğü (amaltus.com)",
+    "manuel:tsv"
+   ],
+   "rootMorphemeEvidence": null,
+   "reasonCodes": [
+    "ROOT_AND_FAMILY_VERIFIED"
+   ],
+   "alreadyBoundAtHead": false,
+   "currentHeadRootId": null,
+   "currentHeadRootless": true,
+   "applyMode": "rootId+rootIds+wordFamilyId",
+   "applyInstruction": "Yalnızca rootId boşsa yaz; rootIds=[rootId]; wordFamilyId sadece applyMode root+family ise; başka alana dokunma."
+  },
+  {
+   "id": "L-ADY-M80-1371",
+   "ady_form": "хэунэхъон",
+   "ady_pos": "verb",
+   "tr": "iflas etmek, perişan olmak",
+   "decision": "VERIFIED_FAMILY",
+   "rootId": "R-UNE",
+   "rootIds": [
+    "R-UNE"
+   ],
+   "wordFamilyId": "WF-WNA",
+   "wordFamilyIdObservedOnKbd": "WF-WNA",
+   "rootForm": "унэ",
+   "kbdLexemeId": "L-XEUNEKHUEN",
+   "kbdForm": "хэунэхъуэн",
+   "kbdDialect": "KBD",
+   "convertedForm": "хэунэхъуэн",
+   "signals": [
+    "CONVERSION_EXACT",
+    "DIALECT_VARIANT"
+   ],
+   "similarityScore": 1,
+   "familyReasons": [
+    "FAMILY_CONCEPT:GO_BANKRUPT"
+   ],
+   "meaningFields": [
+    "tr",
+    "en",
+    "ru"
+   ],
+   "adySources": [
+    "Lash (2013)",
+    "Enstitüsü (2011)",
+    "Adel abdulsalam lash",
+    "Адыгабзэм изэхэф гущыӏалъ томищ мэхъу (2011)",
+    "30-Ady-Rus_ThreeVolumes",
+    "ady_source_attestations.csv",
+    "corpus:gishev_nt_sravnitelnyi_analiz_adygskikh_iazykov:p252"
+   ],
+   "kbdSources": [
+    "ALMATUS_KESHOKOV — Alim Keşokov Dili Sözlüğü (amaltus.com)",
+    "corpus:vdoc.pub_-:p489",
+    "corpus:Токмакова М. Х. - Эмотивная лексика кабардино-черкесского языка-Издательство М. и В. Котляровых (2017):p259"
+   ],
+   "rootMorphemeEvidence": "AMALTUS_KUMAHOV:DIRECT:p68",
+   "reasonCodes": [
+    "AMALTUS_KUMAKHOV_ROOT_MORPHEME",
+    "ROOT_AND_FAMILY_VERIFIED"
+   ],
+   "alreadyBoundAtHead": false,
+   "currentHeadRootId": null,
+   "currentHeadRootless": true,
+   "applyMode": "rootId+rootIds+wordFamilyId",
+   "applyInstruction": "Yalnızca rootId boşsa yaz; rootIds=[rootId]; wordFamilyId sadece applyMode root+family ise; başka alana dokunma."
+  },
+  {
+   "id": "L-ADY-M80-1529",
+   "ady_form": "зэщытхъужьын",
+   "ady_pos": "verb",
+   "tr": "birbirini övmek",
+   "decision": "VERIFIED_FAMILY",
+   "rootId": "R-TKHU",
+   "rootIds": [
+    "R-TKHU"
+   ],
+   "wordFamilyId": "WF-TKHU",
+   "wordFamilyIdObservedOnKbd": "WF-TKHU",
+   "rootForm": "тхъу",
+   "kbdLexemeId": "L-WIKT-KBD-34913",
+   "kbdForm": "зэщытхъужын",
+   "kbdDialect": "KBD",
+   "convertedForm": "зэщытхъужын",
+   "signals": [
+    "CONVERSION_EXACT"
+   ],
+   "similarityScore": 1,
+   "familyReasons": [
+    "FAMILY_CONCEPT:PRAISE_EACH_OTHER"
+   ],
+   "meaningFields": [
+    "ru"
+   ],
+   "adySources": [
+    "Lash (2013)",
+    "Enstitüsü (2011)",
+    "Adel abdulsalam lash",
+    "Адыгабзэм изэхэф гущыӏалъ томищ мэхъу (2011)",
+    "30-Ady-Rus_ThreeVolumes",
+    "ady_source_attestations.csv"
+   ],
+   "kbdSources": [
+    "Wiktionary (2023)",
+    "corpus:kbdwiktionary_entries",
+    "tum:ap_kbd_ru_2008",
+    "tum:jaimoukha_kbd_en",
+    "tum:kbd_ru_en",
+    "corpus:vdoc.pub_-:p152"
+   ],
+   "rootMorphemeEvidence": "AMALTUS_KUMAHOV:DIRECT:p204",
+   "reasonCodes": [
+    "AMALTUS_KUMAKHOV_ROOT_MORPHEME",
+    "ROOT_AND_FAMILY_VERIFIED"
+   ],
+   "alreadyBoundAtHead": false,
+   "currentHeadRootId": null,
+   "currentHeadRootless": true,
+   "applyMode": "rootId+rootIds+wordFamilyId",
+   "applyInstruction": "Yalnızca rootId boşsa yaz; rootIds=[rootId]; wordFamilyId sadece applyMode root+family ise; başka alana dokunma."
+  },
+  {
+   "id": "L-ADY-M80-1540",
+   "ady_form": "елъэшъохын",
+   "ady_pos": "verb",
+   "tr": "çekip sıyırmak",
+   "decision": "VERIFIED_FAMILY",
+   "rootId": "R-LHEF",
+   "rootIds": [
+    "R-LHEF"
+   ],
+   "wordFamilyId": "WF-LHEF",
+   "wordFamilyIdObservedOnKbd": "WF-LHEF",
+   "rootForm": "лъэф",
+   "kbdLexemeId": "L-WIKT-KBD-31617",
+   "kbdForm": "елъэфэхын",
+   "kbdDialect": "KBD",
+   "convertedForm": "елъэфэхын",
+   "signals": [
+    "CONVERSION_EXACT"
+   ],
+   "similarityScore": 1,
+   "familyReasons": [
+    "FAMILY_MEMBER_MEANING:L-TELHEFYN:ru"
+   ],
+   "meaningFields": [
+    "en"
+   ],
+   "adySources": [
+    "Lash (2013)",
+    "Tharkaho (1991)",
+    "Adam Shagash's English to Adyghe Dictionary (2020)",
+    "Adel abdulsalam lash",
+    "Тхьаркъуахъо (1991)",
+    "ady_source_attestations.csv"
+   ],
+   "kbdSources": [
+    "Wiktionary (2023)",
+    "corpus:vdoc.pub_-:p103"
+   ],
+   "rootMorphemeEvidence": null,
+   "reasonCodes": [
+    "ROOT_AND_FAMILY_VERIFIED"
+   ],
+   "alreadyBoundAtHead": false,
+   "currentHeadRootId": null,
+   "currentHeadRootless": true,
+   "applyMode": "rootId+rootIds+wordFamilyId",
+   "applyInstruction": "Yalnızca rootId boşsa yaz; rootIds=[rootId]; wordFamilyId sadece applyMode root+family ise; başka alana dokunma."
+  },
+  {
+   "id": "L-ADY-M80-1592",
+   "ady_form": "мэлышъо",
+   "ady_pos": "noun",
+   "tr": "koyun postu",
+   "decision": "VERIFIED_FAMILY",
+   "rootId": "R-MEL_2",
+   "rootIds": [
+    "R-MEL_2"
+   ],
+   "wordFamilyId": "WF-MEL",
+   "wordFamilyIdObservedOnKbd": "WF-MEL",
+   "rootForm": "мэл",
+   "kbdLexemeId": "L-MELYFE",
+   "kbdForm": "мэлыфэ",
+   "kbdDialect": "COMMON",
+   "convertedForm": "мэлыфэ",
+   "signals": [
+    "CONVERSION_EXACT"
+   ],
+   "similarityScore": 1,
+   "familyReasons": [
+    "FAMILY_CONCEPT:SHEEPSKIN"
+   ],
+   "meaningFields": [
+    "tr",
+    "en",
+    "ru"
+   ],
+   "adySources": [
+    "Enstitüsü (2011)",
+    "Shagash (2020)",
+    "Adam Shagash's Adyghe to English Dictionary (2020)",
+    "1. 27.08.11г. Изучаем адыгейский язык М.А.Гунчокова, Л.П. Терчукова.pdf",
+    "30-Ady-Rus_ThreeVolumes",
+    "31-Tu-Ady_Hilmi",
+    "corpus:Sözlük (A-J):p196",
+    "corpus:Sözlük (A-J):p359"
+   ],
+   "kbdSources": [
+    "Ацумыжъ Хилми (2013)",
+    "ТӀэшъу (1991)",
+    "ady_source_attestations.csv",
+    "dictionary.db:29:Т1эшъу (1991)",
+    "corpus:Adyge_psalezhkhemre_psalafekhemre_-_Circassian_P:p38",
+    "corpus:Adyge_psalezhkhemre_psalafekhemre_-_Circassian_P:p155"
+   ],
+   "rootMorphemeEvidence": null,
+   "reasonCodes": [
+    "ROOT_AND_FAMILY_VERIFIED"
+   ],
+   "alreadyBoundAtHead": false,
+   "currentHeadRootId": null,
+   "currentHeadRootless": true,
+   "applyMode": "rootId+rootIds+wordFamilyId",
+   "applyInstruction": "Yalnızca rootId boşsa yaz; rootIds=[rootId]; wordFamilyId sadece applyMode root+family ise; başka alana dokunma."
+  },
+  {
+   "id": "L-ADY-M80-1742",
+   "ady_form": "игъушъыкӀын",
+   "ady_pos": "verb",
+   "tr": "kurumak, zayıflamak",
+   "decision": "VERIFIED_FAMILY",
+   "rootId": "R-GHWSCH",
+   "rootIds": [
+    "R-GHWSCH"
+   ],
+   "wordFamilyId": "WF-GHWSCH",
+   "wordFamilyIdObservedOnKbd": "WF-GHWSCH",
+   "rootForm": "гъущ",
+   "kbdLexemeId": "L-IGHUSHCHYK-YN",
+   "kbdForm": "игъущыкӀын",
+   "kbdDialect": "KBD",
+   "convertedForm": "игъущыкӀын",
+   "signals": [
+    "CONVERSION_EXACT"
+   ],
+   "similarityScore": 1,
+   "familyReasons": [
+    "FAMILY_MEMBER_MEANING:L-WIKT-KBD-35167:tr"
+   ],
+   "meaningFields": [
+    "tr",
+    "ru"
+   ],
+   "adySources": [
+    "Lash (2013)",
+    "Tharkaho (1991)"
+   ],
+   "kbdSources": [
+    "Wiktionary (2023)"
+   ],
+   "rootMorphemeEvidence": null,
+   "reasonCodes": [
+    "ROOT_AND_FAMILY_VERIFIED"
+   ],
+   "alreadyBoundAtHead": false,
+   "currentHeadRootId": null,
+   "currentHeadRootless": true,
+   "applyMode": "rootId+rootIds+wordFamilyId",
+   "applyInstruction": "Yalnızca rootId boşsa yaz; rootIds=[rootId]; wordFamilyId sadece applyMode root+family ise; başka alana dokunma."
+  },
+  {
+   "id": "L-ADY-M80-1752",
+   "ady_form": "пкӀэнчъэу",
+   "ady_pos": "adv",
+   "tr": "boşuna",
+   "decision": "VERIFIED_FAMILY",
+   "rootId": "R-PSHCHI",
+   "rootIds": [
+    "R-PSHCHI"
+   ],
+   "wordFamilyId": "WF-PSHCHI",
+   "wordFamilyIdObservedOnKbd": "WF-PSHCHI",
+   "rootForm": "пщӀэ",
+   "kbdLexemeId": "L-PSHCH-ENSHEU",
+   "kbdForm": "пщӀэншэу",
+   "kbdDialect": "KBD",
+   "convertedForm": "пщӀэншэуэ",
+   "signals": [
+    "REVERSE_DIALECT_VARIANT"
+   ],
+   "similarityScore": 0.89,
+   "familyReasons": [
+    "FAMILY_MEMBER_MEANING:L-PSHCH-ENSHE:tr"
+   ],
+   "meaningFields": [
+    "tr",
+    "en"
+   ],
+   "adySources": [
+    "Derleme Kaynak"
+   ],
+   "kbdSources": [
+    "ALMATUS_KESHOKOV — Alim Keşokov Dili Sözlüğü (amaltus.com)"
+   ],
+   "rootMorphemeEvidence": null,
+   "reasonCodes": [
+    "ROOT_AND_FAMILY_VERIFIED"
+   ],
+   "alreadyBoundAtHead": false,
+   "currentHeadRootId": null,
+   "currentHeadRootless": true,
+   "applyMode": "rootId+rootIds+wordFamilyId",
+   "applyInstruction": "Yalnızca rootId boşsa yaz; rootIds=[rootId]; wordFamilyId sadece applyMode root+family ise; başka alana dokunma."
+  },
+  {
+   "id": "L-ADY-M80-1782",
+   "ady_form": "ныбачъэ",
+   "ady_pos": "noun",
+   "tr": "ishal",
+   "decision": "VERIFIED_FAMILY",
+   "rootId": "R-BAZHA",
+   "rootIds": [
+    "R-BAZHA"
+   ],
+   "wordFamilyId": "WF-BAZHA",
+   "wordFamilyIdObservedOnKbd": "WF-BAZHA",
+   "rootForm": "бажэ",
+   "kbdLexemeId": "L-NYBAZHE",
+   "kbdForm": "ныбажэ",
+   "kbdDialect": "COMMON",
+   "convertedForm": "ныбажэ",
+   "signals": [
+    "CONVERSION_EXACT"
+   ],
+   "similarityScore": 1,
+   "familyReasons": [
+    "FAMILY_CONCEPT:DIARRHEA"
+   ],
+   "meaningFields": [
+    "tr",
+    "en",
+    "ru"
+   ],
+   "adySources": [
+    "Enstitüsü (2011)",
+    "Адыгабзэм изэхэф гущыӏалъ томищ мэхъу (2011)",
+    "Ацумыжъ Хилми (2013)",
+    "ТӀэшъу (1991)",
+    "30-Ady-Rus_ThreeVolumes",
+    "corpus:Sözlük (A-J):p58",
+    "corpus:Sözlük (A-J):p243"
+   ],
+   "kbdSources": [
+    "ALMATUS_KESHOKOV — Alim Keşokov Dili Sözlüğü (amaltus.com)",
+    "dictionary.db:28:Хъуажь - Turkish to Circassian (2007)",
+    "dictionary.db:8:Хъуажь - Circassian to Turkish (2007)",
+    "lexemes(2).csv",
+    "tum:huvaj_circ_tr_2007",
+    "corpus:Adyge_psalezhkhemre_psalafekhemre_-_Circassian_P:p109",
+    "corpus:Adıgebze - Tırkubze  :p17"
+   ],
+   "rootMorphemeEvidence": "AMALTUS_KUMAHOV:LEXICAL:p33",
+   "reasonCodes": [
+    "AMALTUS_KUMAKHOV_ROOT_MORPHEME",
+    "ROOT_AND_FAMILY_VERIFIED"
+   ],
+   "alreadyBoundAtHead": false,
+   "currentHeadRootId": null,
+   "currentHeadRootless": true,
+   "applyMode": "rootId+rootIds+wordFamilyId",
+   "applyInstruction": "Yalnızca rootId boşsa yaz; rootIds=[rootId]; wordFamilyId sadece applyMode root+family ise; başka alana dokunma."
+  },
+  {
+   "id": "L-ADY-M80-1840",
+   "ady_form": "шъабэу",
+   "ady_pos": "adv",
+   "tr": "yumuşakça, nazikçe",
+   "decision": "VERIFIED_FAMILY",
+   "rootId": "R-SHABE",
+   "rootIds": [
+    "R-SHABE"
+   ],
+   "wordFamilyId": "WF-SHABE",
+   "wordFamilyIdObservedOnKbd": "WF-SHABE",
+   "rootForm": "щабэ",
+   "kbdLexemeId": "L-SHCHABEU",
+   "kbdForm": "щабэу",
+   "kbdDialect": "COMMON",
+   "convertedForm": "щабэу",
+   "signals": [
+    "CONVERSION_EXACT"
+   ],
+   "similarityScore": 1,
+   "familyReasons": [
+    "FAMILY_CONCEPT:SOFTLY"
+   ],
+   "meaningFields": [
+    "tr",
+    "en"
+   ],
+   "adySources": [
+    "Derleme Kaynak",
+    "Simple English to Adyghe dictionary",
+    "Адыгэбзэ-инджылыбзэ гущыӏалъэ",
+    "Ацумыжъ Хилми (2013)",
+    "Блэгъожъ (1991)",
+    "corpus:Sözlük (A-J):p442",
+    "corpus:Sözlük (K-Z):p196"
+   ],
+   "kbdSources": [
+    "lexemes(2).csv",
+    "corpus:Adigabze-Nalchik-Elbrus-1984:p73",
+    "corpus:adige_kakigatseher:p135"
+   ],
+   "rootMorphemeEvidence": null,
+   "reasonCodes": [
+    "ROOT_AND_FAMILY_VERIFIED"
+   ],
+   "alreadyBoundAtHead": false,
+   "currentHeadRootId": null,
+   "currentHeadRootless": true,
+   "applyMode": "rootId+rootIds+wordFamilyId",
+   "applyInstruction": "Yalnızca rootId boşsa yaz; rootIds=[rootId]; wordFamilyId sadece applyMode root+family ise; başka alana dokunma."
+  },
+  {
+   "id": "L-ADY-M80-1848",
+   "ady_form": "епхъон",
+   "ady_pos": "verb",
+   "tr": "yakalamak",
+   "decision": "VERIFIED_FAMILY",
+   "rootId": "R-PKHU",
+   "rootIds": [
+    "R-PKHU"
+   ],
+   "wordFamilyId": "WF-PKHW",
+   "wordFamilyIdObservedOnKbd": "WF-PKHW",
+   "rootForm": "пхъу",
+   "kbdLexemeId": "L-EPKHUEN",
+   "kbdForm": "епхъуэн",
+   "kbdDialect": "COMMON",
+   "convertedForm": "епхъуэн",
+   "signals": [
+    "CONVERSION_EXACT"
+   ],
+   "similarityScore": 1,
+   "familyReasons": [
+    "FAMILY_MEMBER_MEANING:L-KEEPKHUETEN:en"
+   ],
+   "meaningFields": [
+    "tr"
+   ],
+   "adySources": [
+    "Tharkaho (1991)",
+    "Ацумыжъ Хилми (2013)",
+    "Тхьаркъуахъо (1991)",
+    "Хъуажь - Circassian to Turkish (2007)",
+    "ady_source_attestations.csv",
+    "corpus:Sözlük (K-Z):p268",
+    "corpus:sozluk_adigece_turkce(fahri huvaj):p296"
+   ],
+   "kbdSources": [
+    "ALMATUS_KESHOKOV — Alim Keşokov Dili Sözlüğü (amaltus.com)",
+    "Хъуажь - Turkish to Circassian (2007)",
+    "m3_lexeme_link_candidates_high.csv",
+    "tum:huvaj_circ_tr_2007",
+    "corpus:Adıgebze - Tırkubze  :p311",
+    "corpus:vdoc.pub_-:p105"
+   ],
+   "rootMorphemeEvidence": "AMALTUS_KUMAHOV:EXAMPLE:p618",
+   "reasonCodes": [
+    "AMALTUS_KUMAKHOV_ROOT_MORPHEME",
+    "ROOT_AND_FAMILY_VERIFIED"
+   ],
+   "alreadyBoundAtHead": false,
+   "currentHeadRootId": null,
+   "currentHeadRootless": true,
+   "applyMode": "rootId+rootIds+wordFamilyId",
+   "applyInstruction": "Yalnızca rootId boşsa yaz; rootIds=[rootId]; wordFamilyId sadece applyMode root+family ise; başka alana dokunma."
+  },
+  {
+   "id": "L-ADY-M80-1876",
+   "ady_form": "къэлъэӀуфэн",
+   "ady_pos": "verb",
+   "tr": "dilenerek elde etmek",
+   "decision": "VERIFIED_FAMILY",
+   "rootId": "R-LHE",
+   "rootIds": [
+    "R-LHE"
+   ],
+   "wordFamilyId": "WF-LHE",
+   "wordFamilyIdObservedOnKbd": "WF-LHE",
+   "rootForm": "лъэ",
+   "kbdLexemeId": "L-KBD-03195",
+   "kbdForm": "къэлъэӀухуэн",
+   "kbdDialect": "KBD",
+   "convertedForm": "къэлъэӀухуэн",
+   "signals": [
+    "CONVERSION_EXACT",
+    "DIALECT_VARIANT"
+   ],
+   "similarityScore": 1,
+   "familyReasons": [
+    "FAMILY_CONCEPT:BEG_OUT"
+   ],
+   "meaningFields": [
+    "en",
+    "ru"
+   ],
+   "adySources": [
+    "Tharkaho (1991)"
+   ],
+   "kbdSources": [
+    "ALMATUS_KESHOKOV — Alim Keşokov Dili Sözlüğü (amaltus.com)"
+   ],
+   "rootMorphemeEvidence": "AMALTUS_KUMAHOV:DIRECT:p66",
+   "reasonCodes": [
+    "AMALTUS_KUMAKHOV_ROOT_MORPHEME",
+    "ROOT_AND_FAMILY_VERIFIED"
+   ],
+   "alreadyBoundAtHead": false,
+   "currentHeadRootId": null,
+   "currentHeadRootless": true,
+   "applyMode": "rootId+rootIds+wordFamilyId",
+   "applyInstruction": "Yalnızca rootId boşsa yaz; rootIds=[rootId]; wordFamilyId sadece applyMode root+family ise; başka alana dokunma."
+  },
+  {
+   "id": "L-ADY-M80-2037",
+   "ady_form": "къэӀотэжьын",
+   "ady_pos": "verb",
+   "tr": "yeniden anlatmak",
+   "decision": "VERIFIED_FAMILY",
+   "rootId": "R-UET",
+   "rootIds": [
+    "R-UET"
+   ],
+   "wordFamilyId": "WF-UET",
+   "wordFamilyIdObservedOnKbd": "WF-UET",
+   "rootForm": "Ӏуэт",
+   "kbdLexemeId": "L-KEE-UETEZHYN",
+   "kbdForm": "къэӀуэтэжын",
+   "kbdDialect": "KBD",
+   "convertedForm": "къэӀуэтэжын",
+   "signals": [
+    "CONVERSION_EXACT"
+   ],
+   "similarityScore": 1,
+   "familyReasons": [
+    "FAMILY_CONCEPT:RECOUNT_OR_TELL"
+   ],
+   "meaningFields": [
+    "ru"
+   ],
+   "adySources": [
+    "Tharkaho (1991)"
+   ],
+   "kbdSources": [
+    "Wiktionary (2023)",
+    "ALMATUS_KESHOKOV — Alim Keşokov Dili Sözlüğü (amaltus.com)"
+   ],
+   "rootMorphemeEvidence": null,
+   "reasonCodes": [
+    "ROOT_AND_FAMILY_VERIFIED"
+   ],
+   "alreadyBoundAtHead": false,
+   "currentHeadRootId": null,
+   "currentHeadRootless": true,
+   "applyMode": "rootId+rootIds+wordFamilyId",
+   "applyInstruction": "Yalnızca rootId boşsa yaz; rootIds=[rootId]; wordFamilyId sadece applyMode root+family ise; başka alana dokunma."
+  },
+  {
+   "id": "L-ADY-M80-2061",
+   "ady_form": "сигнализацие",
+   "ady_pos": "noun",
+   "tr": "alarm, uyarı sistemi",
+   "decision": "VERIFIED_FAMILY",
+   "rootId": "R-SIGNALIZATS",
+   "rootIds": [
+    "R-SIGNALIZATS"
+   ],
+   "wordFamilyId": "WF-SIGNALIZATS",
+   "wordFamilyIdObservedOnKbd": "WF-SIGNALIZATS",
+   "rootForm": "сигнализац",
+   "kbdLexemeId": "L-SIGNALIZATSE",
+   "kbdForm": "сигнализацэ",
+   "kbdDialect": "KBD",
+   "convertedForm": "сигнализацэ",
+   "signals": [
+    "CONVERSION_EXACT",
+    "DIALECT_VARIANT"
+   ],
+   "similarityScore": 1,
+   "familyReasons": [
+    "FAMILY_CONCEPT:SIGNALING"
+   ],
+   "meaningFields": [
+    "en",
+    "ru"
+   ],
+   "adySources": [
+    "Enstitüsü (2011)",
+    "Адыгабзэм изэхэф гущыӏалъ томищ мэхъу (2011)",
+    "Ацумыжъ Хилми (2013)",
+    "Одэжьдэкъо (1960)",
+    "30-Ady-Rus_ThreeVolumes",
+    "corpus:Sözlük (A-J):p482"
+   ],
+   "kbdSources": [
+    "Wiktionary (2023)",
+    "corpus:vdoc.pub_-:p401"
+   ],
+   "rootMorphemeEvidence": null,
+   "reasonCodes": [
+    "ROOT_AND_FAMILY_VERIFIED"
+   ],
+   "alreadyBoundAtHead": false,
+   "currentHeadRootId": null,
+   "currentHeadRootless": true,
+   "applyMode": "rootId+rootIds+wordFamilyId",
+   "applyInstruction": "Yalnızca rootId boşsa yaz; rootIds=[rootId]; wordFamilyId sadece applyMode root+family ise; başka alana dokunma."
+  },
+  {
+   "id": "L-ADY-M80-2298",
+   "ady_form": "къэгушхожьын",
+   "ady_pos": "verb",
+   "tr": "cesaretlenmek",
+   "decision": "VERIFIED_FAMILY",
+   "rootId": "R-GUSHXU",
+   "rootIds": [
+    "R-GUSHXU"
+   ],
+   "wordFamilyId": "WF-GUSHXU",
+   "wordFamilyIdObservedOnKbd": "WF-GUSHXU",
+   "rootForm": "гушху",
+   "kbdLexemeId": "L-WIKT-KBD-35776",
+   "kbdForm": "къэгушхуэжын",
+   "kbdDialect": "KBD",
+   "convertedForm": "къэгушхуэжын",
+   "signals": [
+    "CONVERSION_EXACT",
+    "DIALECT_VARIANT"
+   ],
+   "similarityScore": 1,
+   "familyReasons": [
+    "FAMILY_CONCEPT:HEER_UP"
+   ],
+   "meaningFields": [
+    "tr",
+    "en",
+    "ru"
+   ],
+   "adySources": [
+    "Tharkaho (1991)",
+    "Тхьаркъуахъо (1991)",
+    "ady_source_attestations.csv",
+    "bulk_semantic_matrix.csv",
+    "dictionary.db:7:Тхьаркъуахъо (1991)"
+   ],
+   "kbdSources": [
+    "Wiktionary (2023)",
+    "corpus:Токмакова М. Х. - Эмотивная лексика кабардино-черкесского языка-Издательство М. и В. Котляровых (2017):p147",
+    "corpus:Токмакова М. Х. - Эмотивная лексика кабардино-черкесского языка-Издательство М. и В. Котляровых (2017):p239"
+   ],
+   "rootMorphemeEvidence": null,
+   "reasonCodes": [
+    "ROOT_AND_FAMILY_VERIFIED"
+   ],
+   "alreadyBoundAtHead": false,
+   "currentHeadRootId": null,
+   "currentHeadRootless": true,
+   "applyMode": "rootId+rootIds+wordFamilyId",
+   "applyInstruction": "Yalnızca rootId boşsa yaz; rootIds=[rootId]; wordFamilyId sadece applyMode root+family ise; başka alana dokunma."
+  },
+  {
+   "id": "L-ADY-M82-0141",
+   "ady_form": "ныкъохъу",
+   "ady_pos": "adj",
+   "tr": "ham, olmamış",
+   "decision": "VERIFIED_FAMILY",
+   "rootId": "R-NYK",
+   "rootIds": [
+    "R-NYK"
+   ],
+   "wordFamilyId": "WF-NYK",
+   "wordFamilyIdObservedOnKbd": "WF-NYK",
+   "rootForm": "ныкъуэ",
+   "kbdLexemeId": "L-NYKUEEKHU",
+   "kbdForm": "ныкъуэхъу",
+   "kbdDialect": "KBD",
+   "convertedForm": "ныкъуэхъу",
+   "signals": [
+    "CONVERSION_EXACT",
+    "DIALECT_VARIANT"
+   ],
+   "similarityScore": 1,
+   "familyReasons": [
+    "FAMILY_CONCEPT:UNRIPE"
+   ],
+   "meaningFields": [
+    "en",
+    "ru"
+   ],
+   "adySources": [
+    "AIG (2006)",
+    "Lash (2013)",
+    "Enstitüsü (2011)",
+    "Tharkaho (1991)",
+    "Adel abdulsalam lash",
+    "Адыгабзэм изэхэф гущыӏалъ (2006)",
+    "Адыгабзэм изэхэф гущыӏалъ томищ мэхъу (2011)",
+    "Тхьаркъуахъо (1991)",
+    "corpus:Sözlük (K-Z):p2",
+    "corpus:mehmet_yasin_celikkiran_turkce_adigece_sozluk:p79"
+   ],
+   "kbdSources": [
+    "corpus:kbdwiktionary_entries",
+    "manuel:tsv",
+    "tum:ap_kbd_ru_2008",
+    "tum:jaimoukha_kbd_en",
+    "corpus:Adıgebze - Tırkubze  :p202",
+    "corpus:vdoc.pub_-:p32"
+   ],
+   "rootMorphemeEvidence": null,
+   "reasonCodes": [
+    "ROOT_AND_FAMILY_VERIFIED"
+   ],
+   "alreadyBoundAtHead": false,
+   "currentHeadRootId": null,
+   "currentHeadRootless": true,
+   "applyMode": "rootId+rootIds+wordFamilyId",
+   "applyInstruction": "Yalnızca rootId boşsa yaz; rootIds=[rootId]; wordFamilyId sadece applyMode root+family ise; başka alana dokunma."
+  },
+  {
+   "id": "L-ADY-M82-0365",
+   "ady_form": "чъыгыуӀу",
+   "ady_pos": "noun",
+   "tr": "Ağaçkakan",
+   "decision": "VERIFIED_FAMILY",
+   "rootId": "R-ZHYG_2",
+   "rootIds": [
+    "R-ZHYG_2"
+   ],
+   "wordFamilyId": "WF-ZHYG",
+   "wordFamilyIdObservedOnKbd": "WF-ZHYG",
+   "rootForm": "жыг",
+   "kbdLexemeId": "L-ZHYGYU-U",
+   "kbdForm": "жыгыуӀу",
+   "kbdDialect": "KBD",
+   "convertedForm": "жыгыуӀу",
+   "signals": [
+    "CONVERSION_EXACT"
+   ],
+   "similarityScore": 1,
+   "familyReasons": [
+    "FAMILY_CONCEPT:WOODPECKER"
+   ],
+   "meaningFields": [
+    "en",
+    "ru"
+   ],
+   "adySources": [
+    "Lash (2013)",
+    "Tharkaho (1991)"
+   ],
+   "kbdSources": [
+    "Wiktionary (2023)"
+   ],
+   "rootMorphemeEvidence": "AMALTUS_KUMAHOV:DIRECT:p86",
+   "reasonCodes": [
+    "AMALTUS_KUMAKHOV_ROOT_MORPHEME",
+    "ROOT_AND_FAMILY_VERIFIED"
+   ],
+   "alreadyBoundAtHead": false,
+   "currentHeadRootId": null,
+   "currentHeadRootless": true,
+   "applyMode": "rootId+rootIds+wordFamilyId",
+   "applyInstruction": "Yalnızca rootId boşsa yaz; rootIds=[rootId]; wordFamilyId sadece applyMode root+family ise; başka alana dokunma."
+  },
+  {
+   "id": "L-ADY-S81-0055",
+   "ady_form": "пхъэӀушкӀэн",
+   "ady_pos": "noun",
+   "tr": "yonga",
+   "decision": "VERIFIED_FAMILY",
+   "rootId": "R-QHUASHCH1IY",
+   "rootIds": [
+    "R-QHUASHCH1IY"
+   ],
+   "wordFamilyId": "WF-QUESH1IY",
+   "wordFamilyIdObservedOnKbd": "WF-QUESH1IY",
+   "rootForm": "къуэщӀий",
+   "kbdLexemeId": "L-KUEESHCH-IY",
+   "kbdForm": "къуэщӀий",
+   "kbdDialect": "KBD",
+   "convertedForm": "къуэщӀий",
+   "signals": [
+    "CONVERSION_EXACT"
+   ],
+   "similarityScore": 1,
+   "familyReasons": [
+    "FAMILY_CONCEPT:WOOD_CHIP"
+   ],
+   "meaningFields": [
+    "tr"
+   ],
+   "adySources": [
+    "AIG (2006)",
+    "Lash (2013)",
+    "Enstitüsü (2011)",
+    "Şıgaje (1960)",
+    "Tharkaho (1991)"
+   ],
+   "kbdSources": [
+    "Wiktionary (2023)"
+   ],
+   "rootMorphemeEvidence": null,
+   "reasonCodes": [
+    "ROOT_AND_FAMILY_VERIFIED"
+   ],
+   "alreadyBoundAtHead": false,
+   "currentHeadRootId": null,
+   "currentHeadRootless": true,
+   "applyMode": "rootId+rootIds+wordFamilyId",
+   "applyInstruction": "Yalnızca rootId boşsa yaz; rootIds=[rootId]; wordFamilyId sadece applyMode root+family ise; başka alana dokunma."
+  },
+  {
+   "id": "L-ADY-T87-017",
+   "ady_form": "елъэшъожьэн",
+   "ady_pos": "verb",
+   "tr": "sürüklemek, çekip götürmek",
+   "decision": "VERIFIED_FAMILY",
+   "rootId": "R-LHEF",
+   "rootIds": [
+    "R-LHEF"
+   ],
+   "wordFamilyId": "WF-LHEF",
+   "wordFamilyIdObservedOnKbd": "WF-LHEF",
+   "rootForm": "лъэф",
+   "kbdLexemeId": "L-VERIFIED-00824",
+   "kbdForm": "елъэфэжьэн",
+   "kbdDialect": "KBD",
+   "convertedForm": "елъэфэжьэн",
+   "signals": [
+    "CONVERSION_EXACT",
+    "DIALECT_VARIANT"
+   ],
+   "similarityScore": 1,
+   "familyReasons": [
+    "FAMILY_CONCEPT:DRAG"
+   ],
+   "meaningFields": [
+    "ru"
+   ],
+   "adySources": [
+    "Lash (2013)",
+    "Enstitüsü (2011)",
+    "Shagash (2020)",
+    "Tharkaho (1991)",
+    "Adam Shagash's Adyghe to English Dictionary (2020)",
+    "Adel abdulsalam lash",
+    "Адыгабзэм изэхэф гущыӏалъ томищ мэхъу (2011)",
+    "Тхьаркъуахъо (1991)"
+   ],
+   "kbdSources": [
+    "ALMATUS_KESHOKOV — Alim Keşokov Dili Sözlüğü (amaltus.com)",
+    "lexemes(2).csv",
+    "corpus:vdoc.pub_-:p103"
+   ],
+   "rootMorphemeEvidence": null,
+   "reasonCodes": [
+    "ROOT_AND_FAMILY_VERIFIED"
+   ],
+   "alreadyBoundAtHead": false,
+   "currentHeadRootId": null,
+   "currentHeadRootless": true,
+   "applyMode": "rootId+rootIds+wordFamilyId",
+   "applyInstruction": "Yalnızca rootId boşsa yaz; rootIds=[rootId]; wordFamilyId sadece applyMode root+family ise; başka alana dokunma."
+  },
+  {
+   "id": "L-ADY-T87-018",
+   "ady_form": "кӀоцӀыон",
+   "ady_pos": "verb",
+   "tr": "vurmak, dövmek, yumruklamak",
+   "decision": "VERIFIED_FAMILY",
+   "rootId": "R-KIU",
+   "rootIds": [
+    "R-KIU"
+   ],
+   "wordFamilyId": "WF-KIU",
+   "wordFamilyIdObservedOnKbd": "WF-KIU",
+   "rootForm": "кӀуэцӀ",
+   "kbdLexemeId": "L-K-UETS-YUEN",
+   "kbdForm": "кӀуэцӀыуэн",
+   "kbdDialect": "KBD",
+   "convertedForm": "кӀуэцӀыуэн",
+   "signals": [
+    "CONVERSION_EXACT",
+    "DIALECT_VARIANT"
+   ],
+   "similarityScore": 1,
+   "familyReasons": [
+    "FAMILY_CONCEPT:PUNCH"
+   ],
+   "meaningFields": [
+    "en",
+    "ru"
+   ],
+   "adySources": [
+    "Lash (2013)",
+    "Enstitüsü (2011)",
+    "Şıgaje (1960)",
+    "Tharkaho (1991)"
+   ],
+   "kbdSources": [
+    "Wiktionary (2023)"
+   ],
+   "rootMorphemeEvidence": null,
+   "reasonCodes": [
+    "ROOT_AND_FAMILY_VERIFIED"
+   ],
+   "alreadyBoundAtHead": false,
+   "currentHeadRootId": null,
+   "currentHeadRootless": true,
+   "applyMode": "rootId+rootIds+wordFamilyId",
+   "applyInstruction": "Yalnızca rootId boşsa yaz; rootIds=[rootId]; wordFamilyId sadece applyMode root+family ise; başka alana dokunma."
+  },
+  {
+   "id": "L-ADY-T87-076",
+   "ady_form": "елъэдэкъэон",
+   "ady_pos": "verb",
+   "tr": "mahmuzlamak, hızlandırmak, adımı sıklaştırmak",
+   "decision": "VERIFIED_FAMILY",
+   "rootId": "R-LHED",
+   "rootIds": [
+    "R-LHED"
+   ],
+   "wordFamilyId": "WF-LHED",
+   "wordFamilyIdObservedOnKbd": "WF-LHED",
+   "rootForm": "лъэд",
+   "kbdLexemeId": "L-ELHEDEKEEUEN",
+   "kbdForm": "елъэдэкъэуэн",
+   "kbdDialect": "KBD",
+   "convertedForm": "елъэдэкъэуэн",
+   "signals": [
+    "CONVERSION_EXACT",
+    "DIALECT_VARIANT"
+   ],
+   "similarityScore": 1,
+   "familyReasons": [
+    "FAMILY_CONCEPT:ACCELERATE"
+   ],
+   "meaningFields": [
+    "en",
+    "ru"
+   ],
+   "adySources": [
+    "Lash (2013)",
+    "Enstitüsü (2011)",
+    "Adel abdulsalam lash",
+    "Адыгабзэм изэхэф гущыӏалъ томищ мэхъу (2011)",
+    "Ацумыжъ Хилми (2013)",
+    "ТӀэшъу (1991)",
+    "corpus:Sözlük (A-J):p89",
+    "corpus:Sözlük (K-Z):p118"
+   ],
+   "kbdSources": [
+    "ALMATUS_KESHOKOV — Alim Keşokov Dili Sözlüğü (amaltus.com)",
+    "lexemes(2).csv",
+    "corpus:vdoc.pub_-:p103",
+    "corpus:vdoc.pub_-:p575"
+   ],
+   "rootMorphemeEvidence": null,
+   "reasonCodes": [
+    "ROOT_AND_FAMILY_VERIFIED"
+   ],
+   "alreadyBoundAtHead": false,
+   "currentHeadRootId": null,
+   "currentHeadRootless": true,
+   "applyMode": "rootId+rootIds+wordFamilyId",
+   "applyInstruction": "Yalnızca rootId boşsa yaz; rootIds=[rootId]; wordFamilyId sadece applyMode root+family ise; başka alana dokunma."
+  },
+  {
+   "id": "L-ADY-T87-080",
+   "ady_form": "пхъэнкӀакӀо",
+   "ady_pos": "noun",
+   "tr": "temizlikçi, süpürgeci",
+   "decision": "VERIFIED_FAMILY",
+   "rootId": "R-PKHA",
+   "rootIds": [
+    "R-PKHA"
+   ],
+   "wordFamilyId": "WF-PKHA",
+   "wordFamilyIdObservedOnKbd": "WF-PKHA",
+   "rootForm": "пхъэ",
+   "kbdLexemeId": "L-PKHENK-AK-UE",
+   "kbdForm": "пхъэнкӀакӀуэ",
+   "kbdDialect": "KBD",
+   "convertedForm": "пхъэнкӀакӀуэ",
+   "signals": [
+    "CONVERSION_EXACT",
+    "DIALECT_VARIANT"
+   ],
+   "similarityScore": 1,
+   "familyReasons": [
+    "FAMILY_CONCEPT:MAID"
+   ],
+   "meaningFields": [
+    "tr",
+    "en",
+    "ru"
+   ],
+   "adySources": [
+    "Lash (2013)",
+    "Enstitüsü (2011)"
+   ],
+   "kbdSources": [
+    "Wiktionary (2023)"
+   ],
+   "rootMorphemeEvidence": "AMALTUS_KUMAHOV:DIRECT:p100",
+   "reasonCodes": [
+    "AMALTUS_KUMAKHOV_ROOT_MORPHEME",
+    "ROOT_AND_FAMILY_VERIFIED"
+   ],
+   "alreadyBoundAtHead": false,
+   "currentHeadRootId": null,
+   "currentHeadRootless": true,
+   "applyMode": "rootId+rootIds+wordFamilyId",
+   "applyInstruction": "Yalnızca rootId boşsa yaz; rootIds=[rootId]; wordFamilyId sadece applyMode root+family ise; başka alana dokunma."
+  },
+  {
+   "id": "L-ADY-UTSY",
+   "ady_form": "уцы",
+   "ady_pos": "noun",
+   "tr": "ot, çimen",
+   "decision": "VERIFIED_FAMILY",
+   "rootId": "R-UDZ",
+   "rootIds": [
+    "R-UDZ"
+   ],
+   "wordFamilyId": "WF-UDZ",
+   "wordFamilyIdObservedOnKbd": "WF-UDZ",
+   "rootForm": "удз",
+   "kbdLexemeId": "L-UDZ",
+   "kbdForm": "удз",
+   "kbdDialect": "KBD",
+   "convertedForm": "удз",
+   "signals": [
+    "CONVERSION_EXACT",
+    "DIALECT_VARIANT",
+    "REVERSE_DIALECT_VARIANT"
+   ],
+   "similarityScore": 1,
+   "familyReasons": [
+    "FAMILY_CONCEPT:GRASS"
+   ],
+   "meaningFields": [
+    "tr",
+    "en",
+    "ru"
+   ],
+   "adySources": [
+    "AIG (Adığece Açıklamalı Sözlük)",
+    "Adığece-Arapça Sözlük",
+    "Adığece-İngilizce Sözlük",
+    "Adam (Adyghe-English)",
+    "Tharkaho (1991)",
+    "Üç Ciltlik Adığece-Rusça Sözlük",
+    "Adığece-Rusça Sözlük (1960)",
+    "Huvaj (2007)",
+    "Huvaj TR-ADY (2007)",
+    "Tharkaho & Teshu TR-ADY",
+    "dictionary.db:0:Адыгабзэм изэхэф гущы1алъ (2006)",
+    "dictionary.db:10:Adam Shagash's English to Adyghe Dictionary (2020)",
+    "dictionary.db:23:Блэгъожъ (1991)",
+    "dictionary.db:24:Одэжьдэкъо (1960)",
+    "corpus:Cerkes_Alfabeleri___Circa:p80",
+    "corpus:Sözlük (A-J):p86"
+   ],
+   "kbdSources": [
+    "corpus:kbdwiktionary_entries",
+    "dictionary.db:28:Хъуажь - Turkish to Circassian (2007)",
+    "dictionary.db:8:Хъуажь - Circassian to Turkish (2007)",
+    "tum:ap_kbd_ru_2008",
+    "corpus:Adigabze-Nalchik-Elbrus-1984:p99",
+    "corpus:Adyge_psalezhkhemre_psalafekhemre_-_Circassian_P:p65"
+   ],
+   "rootMorphemeEvidence": "AMALTUS_KUMAHOV:LEXICAL:p52",
+   "reasonCodes": [
+    "AMALTUS_KUMAKHOV_ROOT_MORPHEME",
+    "ROOT_AND_FAMILY_VERIFIED"
+   ],
+   "alreadyBoundAtHead": false,
+   "currentHeadRootId": null,
+   "currentHeadRootless": true,
+   "applyMode": "rootId+rootIds+wordFamilyId",
+   "applyInstruction": "Yalnızca rootId boşsa yaz; rootIds=[rootId]; wordFamilyId sadece applyMode root+family ise; başka alana dokunma."
+  },
+  {
+   "id": "L-ADY-ZEON",
+   "ady_form": "зэон",
+   "ady_pos": "verb",
+   "tr": "savaşmak, dövüşmek",
+   "decision": "VERIFIED_FAMILY",
+   "rootId": "R-ZAU",
+   "rootIds": [
+    "R-ZAU"
+   ],
+   "wordFamilyId": "WF-ZAU",
+   "wordFamilyIdObservedOnKbd": "WF-ZAU",
+   "rootForm": "зауэ",
+   "kbdLexemeId": "L-ZAUEN",
+   "kbdForm": "зауэн",
+   "kbdDialect": "KBD",
+   "convertedForm": "зауэн",
+   "signals": [
+    "CONVERSION_EXACT",
+    "DIALECT_VARIANT",
+    "REVERSE_DIALECT_VARIANT"
+   ],
+   "similarityScore": 1,
+   "familyReasons": [
+    "FAMILY_CONCEPT:WAR_BATTLE"
+   ],
+   "meaningFields": [
+    "tr",
+    "ru"
+   ],
+   "adySources": [
+    "AIG (Adığece Açıklamalı Sözlük)",
+    "Adığece-Arapça Sözlük",
+    "Adığece-İngilizce Sözlük",
+    "Adam (Adyghe-English)",
+    "Tharkaho (1991)",
+    "Üç Ciltlik Adığece-Rusça Sözlük",
+    "Adığece-Rusça Sözlük (1960)",
+    "Huvaj (2007)",
+    "Huvaj TR-ADY (2007)",
+    "Tharkaho & Teshu TR-ADY",
+    "dictionary.db:0:Адыгабзэм изэхэф гущы1алъ (2006)",
+    "dictionary.db:10:Adam Shagash's English to Adyghe Dictionary (2020)",
+    "dictionary.db:23:Блэгъожъ (1991)",
+    "dictionary.db:24:Одэжьдэкъо (1960)",
+    "corpus:Sözlük (A-J):p356",
+    "corpus:Sözlük (K-Z):p278"
+   ],
+   "kbdSources": [
+    "dictionary.db:28:Хъуажь - Turkish to Circassian (2007)",
+    "dictionary.db:8:Хъуажь - Circassian to Turkish (2007)",
+    "tum:huvaj_circ_tr_2007",
+    "corpus:Adıgebze - Tırkubze  :p299",
+    "corpus:birds_adygabza:p67"
+   ],
+   "rootMorphemeEvidence": null,
+   "reasonCodes": [
+    "ROOT_AND_FAMILY_VERIFIED"
+   ],
+   "alreadyBoundAtHead": false,
+   "currentHeadRootId": null,
+   "currentHeadRootless": true,
+   "applyMode": "rootId+rootIds+wordFamilyId",
+   "applyInstruction": "Yalnızca rootId boşsa yaz; rootIds=[rootId]; wordFamilyId sadece applyMode root+family ise; başka alana dokunma."
+  },
+  {
+   "id": "L-HARVEST-ADY-00345",
+   "ady_form": "лъэныкъо",
+   "ady_pos": "noun",
+   "tr": "taraf; dilim; etraf; güzergâh; kenar; kote; semt; yön; yüz",
+   "decision": "VERIFIED_FAMILY",
+   "rootId": "R-LHE",
+   "rootIds": [
+    "R-LHE"
+   ],
+   "wordFamilyId": "WF-LHE",
+   "wordFamilyIdObservedOnKbd": "WF-LHE",
+   "rootForm": "лъэ",
+   "kbdLexemeId": "L-LHENYKUEE",
+   "kbdForm": "лъэныкъуэ",
+   "kbdDialect": "COMMON",
+   "convertedForm": "лъэныкъуэ",
+   "signals": [
+    "CONVERSION_EXACT"
+   ],
+   "similarityScore": 1,
+   "familyReasons": [
+    "FAMILY_CONCEPT:SIDE"
+   ],
+   "meaningFields": [
+    "tr",
+    "en",
+    "ru"
+   ],
+   "adySources": [
+    "Т1эшъу (1991)",
+    "Ацумыжъ Хилми (2013)",
+    "Одэжьдэкъо (1960)",
+    "Adam Shagash's English to Adyghe Dictionary (2020)",
+    "Adam Shagash's Adyghe to English Dictionary (2020)",
+    "ТӀэшъу (1991)",
+    "corpus:Sözlük (A-J):p39",
+    "corpus:Sözlük (A-J):p49"
+   ],
+   "kbdSources": [
+    "Wiktionary (2023)",
+    "ALMATUS_KESHOKOV — Alim Keşokov Dili Sözlüğü (amaltus.com)",
+    "ady_matching_matrix.csv",
+    "lexemes(2).csv",
+    "corpus:Adigabze-Nalchik-Elbrus-1984:p140",
+    "corpus:45.04.01_35:p22"
+   ],
+   "rootMorphemeEvidence": "AMALTUS_KUMAHOV:DIRECT:p66",
+   "reasonCodes": [
+    "AMALTUS_KUMAKHOV_ROOT_MORPHEME",
+    "ROOT_AND_FAMILY_VERIFIED"
+   ],
+   "alreadyBoundAtHead": false,
+   "currentHeadRootId": null,
+   "currentHeadRootless": true,
+   "applyMode": "rootId+rootIds+wordFamilyId",
+   "applyInstruction": "Yalnızca rootId boşsa yaz; rootIds=[rootId]; wordFamilyId sadece applyMode root+family ise; başka alana dokunma."
+  },
+  {
+   "id": "L-HARVEST-ADY-00407",
+   "ady_form": "цӏэрыӏо",
+   "ady_pos": "adj",
+   "tr": "namlı; nüfuzlu",
+   "decision": "VERIFIED_FAMILY",
+   "rootId": "R-TS1E",
+   "rootIds": [
+    "R-TS1E"
+   ],
+   "wordFamilyId": "WF-TS1E",
+   "wordFamilyIdObservedOnKbd": "WF-TS1E",
+   "rootForm": "цӀэ",
+   "kbdLexemeId": "L-TS-ERY-UE",
+   "kbdForm": "цӀэрыӀуэ",
+   "kbdDialect": "COMMON",
+   "convertedForm": "цӀэрыӀуэ",
+   "signals": [
+    "CONVERSION_EXACT"
+   ],
+   "similarityScore": 1,
+   "familyReasons": [
+    "FAMILY_MEMBER_MEANING:L-TS-ERY-U:en"
+   ],
+   "meaningFields": [
+    "en",
+    "ru"
+   ],
+   "adySources": [
+    "Т1эшъу (1991)",
+    "Одэжьдэкъо (1960)",
+    "Adam Shagash's English to Adyghe Dictionary (2020)",
+    "Adam Shagash's Adyghe to English Dictionary (2020)",
+    "Ацумыжъ Хилми (2013)"
+   ],
+   "kbdSources": [
+    "ALMATUS_KESHOKOV — Alim Keşokov Dili Sözlüğü (amaltus.com)"
+   ],
+   "rootMorphemeEvidence": null,
+   "reasonCodes": [
+    "ROOT_AND_FAMILY_VERIFIED"
+   ],
+   "alreadyBoundAtHead": false,
+   "currentHeadRootId": null,
+   "currentHeadRootless": true,
+   "applyMode": "rootId+rootIds+wordFamilyId",
+   "applyInstruction": "Yalnızca rootId boşsa yaz; rootIds=[rootId]; wordFamilyId sadece applyMode root+family ise; başka alana dokunma."
+  },
+  {
+   "id": "L-HARVEST-ADY-01102",
+   "ady_form": "шӏошъ хъун",
+   "ady_pos": "verb",
+   "tr": "inanmak; kanmak",
+   "decision": "VERIFIED_FAMILY",
+   "rootId": "R-FIE",
+   "rootIds": [
+    "R-FIE"
+   ],
+   "wordFamilyId": "WF-FIE",
+   "wordFamilyIdObservedOnKbd": "WF-FIE",
+   "rootForm": "фӀэщ",
+   "kbdLexemeId": "L-AUTO-01608",
+   "kbdForm": "фӀэщ хъун",
+   "kbdDialect": "COMMON",
+   "convertedForm": "фӀэщ хъун",
+   "signals": [
+    "CONVERSION_EXACT"
+   ],
+   "similarityScore": 1,
+   "familyReasons": [
+    "FAMILY_CONCEPT:BELIEVE"
+   ],
+   "meaningFields": [
+    "tr",
+    "ru"
+   ],
+   "adySources": [
+    "Ацумыжъ Хилми (2013)",
+    "Блэгъожъ (1991)",
+    "Т1эшъу (1991)",
+    "Адыгэбзэ-инджылыбзэ гущы1алъэ",
+    "Adam Shagash's Adyghe to English Dictionary (2020)"
+   ],
+   "kbdSources": [
+    "ALMATUS_KESHOKOV — Alim Keşokov Dili Sözlüğü (amaltus.com)"
+   ],
+   "rootMorphemeEvidence": null,
+   "reasonCodes": [
+    "ROOT_AND_FAMILY_VERIFIED"
+   ],
+   "alreadyBoundAtHead": false,
+   "currentHeadRootId": null,
+   "currentHeadRootless": true,
+   "applyMode": "rootId+rootIds+wordFamilyId",
+   "applyInstruction": "Yalnızca rootId boşsa yaz; rootIds=[rootId]; wordFamilyId sadece applyMode root+family ise; başka alana dokunma."
+  }
+ ],
+ "verifiedRoot": [
+  {
+   "id": "ADY-110-0038",
+   "ady_form": "нышыпхъу",
+   "ady_pos": "noun",
+   "tr": "teyze, hala",
+   "decision": "VERIFIED_ROOT",
+   "rootId": "R-ANE",
+   "rootIds": [
+    "R-ANE"
+   ],
+   "wordFamilyId": null,
+   "wordFamilyIdObservedOnKbd": "WF-ANE",
+   "rootForm": "анэ",
+   "kbdLexemeId": "L-ANESHYPHUE",
+   "kbdForm": "анэшыпхъу",
+   "kbdDialect": "COMMON",
+   "convertedForm": "анэшыпхъу",
+   "signals": [
+    "CONVERSION_EXACT",
+    "REVERSE_DIALECT_VARIANT"
+   ],
+   "similarityScore": 1,
+   "familyReasons": [],
+   "meaningFields": [
+    "tr"
+   ],
+   "adySources": [
+    "Huvaj (2007)",
+    "Ацумыжъ Хилми (2013)",
+    "Хъуажь - Circassian to Turkish (2007)",
+    "Хъуажь - Turkish to Circassian (2007)",
+    "31-Tu-Ady_Hilmi",
+    "corpus:Sözlük (K-Z):p372",
+    "corpus:TheLanguagePath:p177"
+   ],
+   "kbdSources": [
+    "dictionary.db:0:Адыгабзэм изэхэф гущы1алъ (2006)",
+    "dictionary.db:10:Adam Shagash's English to Adyghe Dictionary (2020)",
+    "dictionary.db:28:Хъуажь - Turkish to Circassian (2007)",
+    "dictionary.db:29:Т1эшъу (1991)",
+    "corpus:ResimliSozluk:p74",
+    "corpus:ResimliSozluk:p99"
+   ],
+   "rootMorphemeEvidence": "AMALTUS_KUMAHOV:DIRECT:p123",
+   "reasonCodes": [
+    "AMALTUS_KUMAKHOV_ROOT_MORPHEME",
+    "ROOT_VERIFIED_FAMILY_UNCONFIRMED"
+   ],
+   "alreadyBoundAtHead": false,
+   "currentHeadRootId": null,
+   "currentHeadRootless": true,
+   "applyMode": "rootId+rootIds",
+   "applyInstruction": "Yalnızca rootId boşsa yaz; rootIds=[rootId]; wordFamilyId sadece applyMode root+family ise; başka alana dokunma."
+  },
+  {
+   "id": "ADY-110-0168",
+   "ady_form": "къэгъэшӀын",
+   "ady_pos": "verb",
+   "tr": "meydana getirmek, yaratmak",
+   "decision": "VERIFIED_ROOT",
+   "rootId": "R-SH1Y",
+   "rootIds": [
+    "R-SH1Y"
+   ],
+   "wordFamilyId": null,
+   "wordFamilyIdObservedOnKbd": "WF-SCHY",
+   "rootForm": "щӀы",
+   "kbdLexemeId": "L-KQEGHESHCH1YN",
+   "kbdForm": "къэгъэщӀын",
+   "kbdDialect": "KBD",
+   "convertedForm": "къэгъэщӀын",
+   "signals": [
+    "CONVERSION_EXACT"
+   ],
+   "similarityScore": 1,
+   "familyReasons": [],
+   "meaningFields": [
+    "tr",
+    "en"
+   ],
+   "adySources": [
+    "Huvaj (2007)"
+   ],
+   "kbdSources": [
+    "ALMATUS_KESHOKOV — Alim Keşokov Dili Sözlüğü (amaltus.com)"
+   ],
+   "rootMorphemeEvidence": null,
+   "reasonCodes": [
+    "ROOT_VERIFIED_FAMILY_UNCONFIRMED"
+   ],
+   "alreadyBoundAtHead": false,
+   "currentHeadRootId": null,
+   "currentHeadRootless": true,
+   "applyMode": "rootId+rootIds",
+   "applyInstruction": "Yalnızca rootId boşsa yaz; rootIds=[rootId]; wordFamilyId sadece applyMode root+family ise; başka alana dokunma."
+  },
+  {
+   "id": "ADY-110-0258",
+   "ady_form": "гъэлъыхъужьын",
+   "ady_pos": "verb",
+   "tr": "döllemek",
+   "decision": "VERIFIED_ROOT",
+   "rootId": "R-LHYKHU",
+   "rootIds": [
+    "R-LHYKHU"
+   ],
+   "wordFamilyId": null,
+   "wordFamilyIdObservedOnKbd": "WF-LHYKHU",
+   "rootForm": "лъыхъу",
+   "kbdLexemeId": "L-KBD-00760",
+   "kbdForm": "гъэлъыхъужын",
+   "kbdDialect": "KBD",
+   "convertedForm": "гъэлъыхъужын",
+   "signals": [
+    "CONVERSION_EXACT"
+   ],
+   "similarityScore": 1,
+   "familyReasons": [],
+   "meaningFields": [
+    "tr"
+   ],
+   "adySources": [
+    "Huvaj (2007)",
+    "Хъуажь - Circassian to Turkish (2007)",
+    "Хъуажь - Turkish to Circassian (2007)",
+    "ady_source_attestations.csv",
+    "bulk_source_evidence.csv",
+    "corpus:sozluk_adigece_turkce(fahri huvaj):p84",
+    "corpus:sozluk_adigece_turkce(fahri huvaj):p252"
+   ],
+   "kbdSources": [
+    "corpus:kbdwiktionary_entries",
+    "dictionary.db:28:Хъуажь - Turkish to Circassian (2007)",
+    "dictionary.db:8:Хъуажь - Circassian to Turkish (2007)",
+    "tum:ap_kbd_ru_2008",
+    "corpus:sozluk_adigece_turkce(fahri huvaj):p84",
+    "corpus:sozluk_adigece_turkce(fahri huvaj):p252"
+   ],
+   "rootMorphemeEvidence": null,
+   "reasonCodes": [
+    "ROOT_VERIFIED_FAMILY_UNCONFIRMED"
+   ],
+   "alreadyBoundAtHead": false,
+   "currentHeadRootId": null,
+   "currentHeadRootless": true,
+   "applyMode": "rootId+rootIds",
+   "applyInstruction": "Yalnızca rootId boşsa yaz; rootIds=[rootId]; wordFamilyId sadece applyMode root+family ise; başka alana dokunma."
+  },
+  {
+   "id": "L-ADY-B108-154",
+   "ady_form": "пхъэлъэшъу",
+   "ady_pos": "noun",
+   "tr": "çekek yeri, kütük sürükleme yolu",
+   "decision": "VERIFIED_ROOT",
+   "rootId": "R-PKHA",
+   "rootIds": [
+    "R-PKHA"
+   ],
+   "wordFamilyId": null,
+   "wordFamilyIdObservedOnKbd": "WF-PKHA",
+   "rootForm": "пхъэ",
+   "kbdLexemeId": "L-PKHELHEF",
+   "kbdForm": "пхъэлъэф",
+   "kbdDialect": "KBD",
+   "convertedForm": "пхъэлъэф",
+   "signals": [
+    "CONVERSION_EXACT"
+   ],
+   "similarityScore": 1,
+   "familyReasons": [],
+   "meaningFields": [
+    "ru"
+   ],
+   "adySources": [
+    "Lash (2013)",
+    "Enstitüsü (2011)",
+    "Adel abdulsalam lash",
+    "Адыгабзэм изэхэф гущыӏалъ томищ мэхъу (2011)",
+    "30-Ady-Rus_ThreeVolumes",
+    "ady_source_attestations.csv",
+    "corpus:Sözlük (A-J):p257",
+    "corpus:Sözlük (A-J):p393"
+   ],
+   "kbdSources": [
+    "Wiktionary (2023)",
+    "manuel:tsv",
+    "corpus:Adyge_psalezhkhemre_psalafekhemre_-_Circassian_P:p118",
+    "corpus:Adıgebze - Tırkubze  :p357"
+   ],
+   "rootMorphemeEvidence": "AMALTUS_KUMAHOV:DIRECT:p100",
+   "reasonCodes": [
+    "AMALTUS_KUMAKHOV_ROOT_MORPHEME",
+    "ROOT_VERIFIED_FAMILY_UNCONFIRMED"
+   ],
+   "alreadyBoundAtHead": false,
+   "currentHeadRootId": null,
+   "currentHeadRootless": true,
+   "applyMode": "rootId+rootIds",
+   "applyInstruction": "Yalnızca rootId boşsa yaz; rootIds=[rootId]; wordFamilyId sadece applyMode root+family ise; başka alana dokunma."
+  },
+  {
+   "id": "L-ADY-B76-075",
+   "ady_form": "лӀышъхьэ",
+   "ady_pos": "noun",
+   "tr": "şef",
+   "decision": "VERIFIED_ROOT",
+   "rootId": "R-LIY",
+   "rootIds": [
+    "R-LIY"
+   ],
+   "wordFamilyId": null,
+   "wordFamilyIdObservedOnKbd": "WF-LIY",
+   "rootForm": "лӀы",
+   "kbdLexemeId": "L-L-YSHCHHE",
+   "kbdForm": "лӀыщхьэ",
+   "kbdDialect": "COMMON",
+   "convertedForm": "лӀыщхьэ",
+   "signals": [
+    "CONVERSION_EXACT"
+   ],
+   "similarityScore": 1,
+   "familyReasons": [],
+   "meaningFields": [
+    "en"
+   ],
+   "adySources": [
+    "Lash (2013)",
+    "Enstitüsü (2011)",
+    "Shagash (2020)"
+   ],
+   "kbdSources": [
+    "ALMATUS_KESHOKOV — Alim Keşokov Dili Sözlüğü (amaltus.com)"
+   ],
+   "rootMorphemeEvidence": null,
+   "reasonCodes": [
+    "ROOT_VERIFIED_FAMILY_UNCONFIRMED"
+   ],
+   "alreadyBoundAtHead": false,
+   "currentHeadRootId": null,
+   "currentHeadRootless": true,
+   "applyMode": "rootId+rootIds",
+   "applyInstruction": "Yalnızca rootId boşsa yaz; rootIds=[rootId]; wordFamilyId sadece applyMode root+family ise; başka alana dokunma."
+  },
+  {
+   "id": "L-ADY-M75-131",
+   "ady_form": "шъэфэгъу",
+   "ady_pos": "noun",
+   "tr": "sırdaş",
+   "decision": "VERIFIED_ROOT",
+   "rootId": "R-SHCHEXU",
+   "rootIds": [
+    "R-SHCHEXU"
+   ],
+   "wordFamilyId": null,
+   "wordFamilyIdObservedOnKbd": "WF-SHCHEXU",
+   "rootForm": "щэху",
+   "kbdLexemeId": "L-SHCHEXUEGHU",
+   "kbdForm": "щэхуэгъу",
+   "kbdDialect": "KBD",
+   "convertedForm": "щэхуэгъу",
+   "signals": [
+    "CONVERSION_EXACT"
+   ],
+   "similarityScore": 1,
+   "familyReasons": [],
+   "meaningFields": [
+    "tr"
+   ],
+   "adySources": [
+    "AIG (2006)",
+    "Lash (2013)",
+    "Enstitüsü (2011)",
+    "Şıgaje (1960)",
+    "Tharkaho (1991)",
+    "Адыгабзэм изэхэф гущыӏалъ (2006)",
+    "30-Ady-Rus_ThreeVolumes",
+    "31-Tu-Ady_Hilmi",
+    "33-Ady-Rus-1960",
+    "corpus:Sözlük (K-Z):p296",
+    "corpus:eaeaea:p31"
+   ],
+   "kbdSources": [
+    "manuel:tsv",
+    "corpus:Adıgebze - Tırkubze  :p309",
+    "corpus:vdoc.pub_-:p584"
+   ],
+   "rootMorphemeEvidence": null,
+   "reasonCodes": [
+    "ROOT_VERIFIED_FAMILY_UNCONFIRMED"
+   ],
+   "alreadyBoundAtHead": false,
+   "currentHeadRootId": null,
+   "currentHeadRootless": true,
+   "applyMode": "rootId+rootIds",
+   "applyInstruction": "Yalnızca rootId boşsa yaz; rootIds=[rootId]; wordFamilyId sadece applyMode root+family ise; başka alana dokunma."
+  },
+  {
+   "id": "L-ADY-M77-096",
+   "ady_form": "чъэпхъын",
+   "ady_pos": "verb",
+   "tr": "kurumak",
+   "decision": "VERIFIED_ROOT",
+   "rootId": "R-ZHEP",
+   "rootIds": [
+    "R-ZHEP"
+   ],
+   "wordFamilyId": null,
+   "wordFamilyIdObservedOnKbd": "WF-ZHEP",
+   "rootForm": "жэп",
+   "kbdLexemeId": "L-ZHEPKHYN",
+   "kbdForm": "жэпхъын",
+   "kbdDialect": "KBD",
+   "convertedForm": "жэпхъын",
+   "signals": [
+    "CONVERSION_EXACT"
+   ],
+   "similarityScore": 1,
+   "familyReasons": [],
+   "meaningFields": [
+    "ru"
+   ],
+   "adySources": [
+    "Lash (2013)",
+    "Enstitüsü (2011)",
+    "Tharkaho (1991)",
+    "Adel abdulsalam lash",
+    "Адыгабзэм изэхэф гущыӏалъ томищ мэхъу (2011)",
+    "Ацумыжъ Хилми (2013)",
+    "Одэжьдэкъо (1960)",
+    "corpus:Sözlük (K-Z):p94",
+    "corpus:1. 27.08.11г. Изучаем адыгейский язык М.А.Гунчокова, Л.П. Терчукова:p201"
+   ],
+   "kbdSources": [
+    "corpus:birds_adygabza:p190",
+    "corpus:vdoc.pub_-:p113"
+   ],
+   "rootMorphemeEvidence": "AMALTUS_KUMAHOV:NOT_FOUND:p",
+   "reasonCodes": [
+    "AMALTUS_KUMAKHOV_ROOT_MORPHEME",
+    "ROOT_VERIFIED_FAMILY_UNCONFIRMED"
+   ],
+   "alreadyBoundAtHead": false,
+   "currentHeadRootId": null,
+   "currentHeadRootless": true,
+   "applyMode": "rootId+rootIds",
+   "applyInstruction": "Yalnızca rootId boşsa yaz; rootIds=[rootId]; wordFamilyId sadece applyMode root+family ise; başka alana dokunma."
+  },
+  {
+   "id": "L-ADY-M79-094",
+   "ady_form": "лъэшын",
+   "ady_pos": "verb",
+   "tr": "hızlanmak",
+   "decision": "VERIFIED_ROOT",
+   "rootId": "R-LHE",
+   "rootIds": [
+    "R-LHE"
+   ],
+   "wordFamilyId": null,
+   "wordFamilyIdObservedOnKbd": "WF-LHE1",
+   "rootForm": "лъэ",
+   "kbdLexemeId": "L-LESHCHYN",
+   "kbdForm": "лъэщын",
+   "kbdDialect": "KBD",
+   "convertedForm": "лъэщын",
+   "signals": [
+    "CONVERSION_EXACT"
+   ],
+   "similarityScore": 1,
+   "familyReasons": [],
+   "meaningFields": [
+    "ru"
+   ],
+   "adySources": [
+    "Shagash (2020)",
+    "Tharkaho (1991)",
+    "Adam Shagash's Adyghe to English Dictionary (2020)",
+    "Ацумыжъ Хилми (2013)",
+    "Одэжьдэкъо (1960)",
+    "Тхьаркъуахъо (1991)",
+    "corpus:Sözlük (A-J):p180",
+    "corpus:Sözlük (A-J):p413"
+   ],
+   "kbdSources": [
+    "abaze_p20",
+    "Gutova, Amaltus - Atasozleri",
+    "corpus:Adıgebze - Tırkubze  :p148"
+   ],
+   "rootMorphemeEvidence": "AMALTUS_KUMAHOV:DIRECT:p66",
+   "reasonCodes": [
+    "AMALTUS_KUMAKHOV_ROOT_MORPHEME",
+    "ROOT_VERIFIED_FAMILY_UNCONFIRMED"
+   ],
+   "alreadyBoundAtHead": false,
+   "currentHeadRootId": null,
+   "currentHeadRootless": true,
+   "applyMode": "rootId+rootIds",
+   "applyInstruction": "Yalnızca rootId boşsa yaz; rootIds=[rootId]; wordFamilyId sadece applyMode root+family ise; başka alana dokunma."
+  },
+  {
+   "id": "L-ADY-M80-0024",
+   "ady_form": "кӀоцӀыпыджэн",
+   "ady_pos": "verb",
+   "tr": "boynuzla tos vurmak, dürtmek",
+   "decision": "VERIFIED_ROOT",
+   "rootId": "R-KIU",
+   "rootIds": [
+    "R-KIU"
+   ],
+   "wordFamilyId": null,
+   "wordFamilyIdObservedOnKbd": "WF-KIU",
+   "rootForm": "кӀуэцӀ",
+   "kbdLexemeId": "L-K-UETS-YPYDZHEN",
+   "kbdForm": "кӀуэцӀыпыджэн",
+   "kbdDialect": "KBD",
+   "convertedForm": "кӀуэцӀыпыджэн",
+   "signals": [
+    "CONVERSION_EXACT"
+   ],
+   "similarityScore": 1,
+   "familyReasons": [],
+   "meaningFields": [
+    "en",
+    "ru"
+   ],
+   "adySources": [
+    "AIG (2006)",
+    "Lash (2013)",
+    "Enstitüsü (2011)",
+    "Şıgaje (1960)",
+    "Tharkaho (1991)"
+   ],
+   "kbdSources": [
+    "Wiktionary (2023)"
+   ],
+   "rootMorphemeEvidence": null,
+   "reasonCodes": [
+    "ROOT_VERIFIED_FAMILY_UNCONFIRMED"
+   ],
+   "alreadyBoundAtHead": false,
+   "currentHeadRootId": null,
+   "currentHeadRootless": true,
+   "applyMode": "rootId+rootIds",
+   "applyInstruction": "Yalnızca rootId boşsa yaz; rootIds=[rootId]; wordFamilyId sadece applyMode root+family ise; başka alana dokunma."
+  },
+  {
+   "id": "L-ADY-M80-0210",
+   "ady_form": "лъэпшъ",
+   "ady_pos": "noun",
+   "tr": "demir",
+   "decision": "VERIFIED_ROOT",
+   "rootId": "R-LHE",
+   "rootIds": [
+    "R-LHE"
+   ],
+   "wordFamilyId": null,
+   "wordFamilyIdObservedOnKbd": "WF-LHE",
+   "rootForm": "лъэ",
+   "kbdLexemeId": "L-LHEPSHCH",
+   "kbdForm": "лъэпщ",
+   "kbdDialect": "COMMON",
+   "convertedForm": "лъэпщ",
+   "signals": [
+    "CONVERSION_EXACT"
+   ],
+   "similarityScore": 1,
+   "familyReasons": [],
+   "meaningFields": [
+    "ru"
+   ],
+   "adySources": [
+    "AIG (2006)",
+    "Lash (2013)",
+    "Enstitüsü (2011)",
+    "Şıgaje (1960)",
+    "Shagash (2020)",
+    "Adel abdulsalam lash",
+    "Адыгабзэм изэхэф гущыӏалъ (2006)",
+    "30-Ady-Rus_ThreeVolumes",
+    "33-Ady-Rus-1960",
+    "corpus:Encyclopedia_of_the_Circassian_Mythology:p26",
+    "corpus:Encyclopedia_of_the_Circassian_Mythology:p193"
+   ],
+   "kbdSources": [
+    "Хъуажь - Turkish to Circassian (2007)",
+    "dictionary.db:28:Хъуажь - Turkish to Circassian (2007)",
+    "dictionary.db:8:Хъуажь - Circassian to Turkish (2007)",
+    "lexemes(2).csv",
+    "corpus:A_Grammar_of_East_Circassian_Kabardian:p18",
+    "corpus:A_Grammar_of_East_Circassian_Kabardian:p113"
+   ],
+   "rootMorphemeEvidence": "AMALTUS_KUMAHOV:DIRECT:p66",
+   "reasonCodes": [
+    "AMALTUS_KUMAKHOV_ROOT_MORPHEME",
+    "ROOT_VERIFIED_FAMILY_UNCONFIRMED"
+   ],
+   "alreadyBoundAtHead": false,
+   "currentHeadRootId": null,
+   "currentHeadRootless": true,
+   "applyMode": "rootId+rootIds",
+   "applyInstruction": "Yalnızca rootId boşsa yaz; rootIds=[rootId]; wordFamilyId sadece applyMode root+family ise; başka alana dokunma."
+  },
+  {
+   "id": "L-ADY-M80-0252",
+   "ady_form": "бэкъон",
+   "ady_pos": "verb",
+   "tr": "adım atmak, mesafe katetmek",
+   "decision": "VERIFIED_ROOT",
+   "rootId": "R-BEQHU",
+   "rootIds": [
+    "R-BEQHU"
+   ],
+   "wordFamilyId": null,
+   "wordFamilyIdObservedOnKbd": "WF-BAQUE",
+   "rootForm": "бэкъу",
+   "kbdLexemeId": "L-VERIFIED-00486",
+   "kbdForm": "бэкъуэн",
+   "kbdDialect": "KBD",
+   "convertedForm": "бэкъуэн",
+   "signals": [
+    "CONVERSION_EXACT"
+   ],
+   "similarityScore": 1,
+   "familyReasons": [],
+   "meaningFields": [
+    "tr",
+    "en",
+    "ru"
+   ],
+   "adySources": [
+    "AIG (2006)",
+    "Lash (2013)",
+    "Enstitüsü (2011)",
+    "Shagash (2020)",
+    "Tharkaho (1991)",
+    "Адыгабзэм изэхэф гущыӏалъ (2006)",
+    "30-Ady-Rus_ThreeVolumes",
+    "ady_source_attestations.csv",
+    "bulk_semantic_matrix.csv",
+    "corpus:Sözlük (A-J):p96",
+    "corpus:Sözlük (K-Z):p401"
+   ],
+   "kbdSources": [
+    "lexemes(2).csv",
+    "corpus:Adıgebze - Tırkubze  :p124",
+    "corpus:vdoc.pub_-:p35"
+   ],
+   "rootMorphemeEvidence": "AMALTUS_KUMAHOV:DIRECT:p70",
+   "reasonCodes": [
+    "AMALTUS_KUMAKHOV_ROOT_MORPHEME",
+    "ROOT_VERIFIED_FAMILY_UNCONFIRMED"
+   ],
+   "alreadyBoundAtHead": false,
+   "currentHeadRootId": null,
+   "currentHeadRootless": true,
+   "applyMode": "rootId+rootIds",
+   "applyInstruction": "Yalnızca rootId boşsa yaz; rootIds=[rootId]; wordFamilyId sadece applyMode root+family ise; başka alana dokunma."
+  },
+  {
+   "id": "L-ADY-M80-1062",
+   "ady_form": "чӀэтын",
+   "ady_pos": "verb",
+   "tr": "altında durmak",
+   "decision": "VERIFIED_ROOT",
+   "rootId": "R-SH1E",
+   "rootIds": [
+    "R-SH1E"
+   ],
+   "wordFamilyId": null,
+   "wordFamilyIdObservedOnKbd": "WF-SH1E",
+   "rootForm": "щӀэ",
+   "kbdLexemeId": "L-SHCH-ETYN",
+   "kbdForm": "щӀэтын",
+   "kbdDialect": "COMMON",
+   "convertedForm": "щӀэтын",
+   "signals": [
+    "CONVERSION_EXACT"
+   ],
+   "similarityScore": 1,
+   "familyReasons": [],
+   "meaningFields": [
+    "ru"
+   ],
+   "adySources": [
+    "Enstitüsü (2011)",
+    "Shagash (2020)",
+    "Tharkaho (1991)"
+   ],
+   "kbdSources": [
+    "Wiktionary (2023)"
+   ],
+   "rootMorphemeEvidence": null,
+   "reasonCodes": [
+    "ROOT_VERIFIED_FAMILY_UNCONFIRMED"
+   ],
+   "alreadyBoundAtHead": false,
+   "currentHeadRootId": null,
+   "currentHeadRootless": true,
+   "applyMode": "rootId+rootIds",
+   "applyInstruction": "Yalnızca rootId boşsa yaz; rootIds=[rootId]; wordFamilyId sadece applyMode root+family ise; başka alana dokunma."
+  },
+  {
+   "id": "L-ADY-M82-0115",
+   "ady_form": "лӀышъо",
+   "ady_pos": "adj",
+   "tr": "boldly",
+   "decision": "VERIFIED_ROOT",
+   "rootId": "R-LIY",
+   "rootIds": [
+    "R-LIY"
+   ],
+   "wordFamilyId": null,
+   "wordFamilyIdObservedOnKbd": "WF-LIY",
+   "rootForm": "лӀы",
+   "kbdLexemeId": "L-APAZHEV-G9-03",
+   "kbdForm": "лӀыфэ",
+   "kbdDialect": "KBD",
+   "convertedForm": "лӀыфэ",
+   "signals": [
+    "CONVERSION_EXACT"
+   ],
+   "similarityScore": 1,
+   "familyReasons": [],
+   "meaningFields": [
+    "ru"
+   ],
+   "adySources": [
+    "AIG (2006)",
+    "Lash (2013)",
+    "Enstitüsü (2011)",
+    "Şıgaje (1960)"
+   ],
+   "kbdSources": [
+    "Apazhev 2008"
+   ],
+   "rootMorphemeEvidence": null,
+   "reasonCodes": [
+    "ROOT_VERIFIED_FAMILY_UNCONFIRMED"
+   ],
+   "alreadyBoundAtHead": false,
+   "currentHeadRootId": null,
+   "currentHeadRootless": true,
+   "applyMode": "rootId+rootIds",
+   "applyInstruction": "Yalnızca rootId boşsa yaz; rootIds=[rootId]; wordFamilyId sadece applyMode root+family ise; başka alana dokunma."
+  },
+  {
+   "id": "L-ADY-T87-078",
+   "ady_form": "пхъампӀ",
+   "ady_pos": "noun",
+   "tr": "tahta kın, kın",
+   "decision": "VERIFIED_ROOT",
+   "rootId": "R-PKH",
+   "rootIds": [
+    "R-PKH"
+   ],
+   "wordFamilyId": null,
+   "wordFamilyIdObservedOnKbd": "WF-PKH",
+   "rootForm": "пхъ",
+   "kbdLexemeId": "L-PKHAMP-E",
+   "kbdForm": "пхъампӀэ",
+   "kbdDialect": "KBD",
+   "convertedForm": "пхъампӀэ",
+   "signals": [
+    "CONVERSION_EXACT"
+   ],
+   "similarityScore": 1,
+   "familyReasons": [],
+   "meaningFields": [
+    "tr",
+    "ru"
+   ],
+   "adySources": [
+    "Lash (2013)",
+    "Enstitüsü (2011)"
+   ],
+   "kbdSources": [
+    "Wiktionary (2023)"
+   ],
+   "rootMorphemeEvidence": "AMALTUS_KUMAHOV:LEXICAL:p56",
+   "reasonCodes": [
+    "AMALTUS_KUMAKHOV_ROOT_MORPHEME",
+    "ROOT_VERIFIED_FAMILY_UNCONFIRMED"
+   ],
+   "alreadyBoundAtHead": false,
+   "currentHeadRootId": null,
+   "currentHeadRootless": true,
+   "applyMode": "rootId+rootIds",
+   "applyInstruction": "Yalnızca rootId boşsa yaz; rootIds=[rootId]; wordFamilyId sadece applyMode root+family ise; başka alana dokunma."
+  },
+  {
+   "id": "L-HARVEST-ADY-00158",
+   "ady_form": "шӏуцӏэжъ",
+   "ady_pos": "noun",
+   "tr": "karafatma",
+   "decision": "VERIFIED_ROOT",
+   "rootId": "R-FIY",
+   "rootIds": [
+    "R-FIY"
+   ],
+   "wordFamilyId": null,
+   "wordFamilyIdObservedOnKbd": "WF-FIY",
+   "rootForm": "фӀы",
+   "kbdLexemeId": "L-F-YTS-EZH",
+   "kbdForm": "фӀыцӀэжь",
+   "kbdDialect": "KBD",
+   "convertedForm": "фӀыцӀэжь",
+   "signals": [
+    "CONVERSION_EXACT"
+   ],
+   "similarityScore": 1,
+   "familyReasons": [],
+   "meaningFields": [
+    "tr"
+   ],
+   "adySources": [
+    "Одэжьдэкъо (1960)",
+    "Adel Abdulsalam Lash",
+    "Adam Shagash's Adyghe to English Dictionary (2020)",
+    "Хъуажь - Circassian to Turkish (2007)",
+    "Адыгабзэм изэхэф гущы1алъ томищ мэхъу (2011)"
+   ],
+   "kbdSources": [
+    "Wiktionary (2023)"
+   ],
+   "rootMorphemeEvidence": null,
+   "reasonCodes": [
+    "ROOT_VERIFIED_FAMILY_UNCONFIRMED"
+   ],
+   "alreadyBoundAtHead": false,
+   "currentHeadRootId": null,
+   "currentHeadRootless": true,
+   "applyMode": "rootId+rootIds",
+   "applyInstruction": "Yalnızca rootId boşsa yaz; rootIds=[rootId]; wordFamilyId sadece applyMode root+family ise; başka alana dokunma."
+  }
+ ]
+}
