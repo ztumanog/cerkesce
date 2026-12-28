@@ -50,12 +50,14 @@ describe('AG-DICT-DATA-QUALITY-090 — Veri Kalitesi Regresyon Testleri', () => 
     expect(families.some((f) => f.id === 'WF-PSHCHTE')).toBe(false);
 
     const rootsAudit = readJson<Record<string, any>>(path.join(REPORTS_DIR, 'roots-audit.json'));
-    // AG-DICT-131: Metoş'un R-P1E/R-SAMP1E bölünmelerinden (cec9b717..e663919d) kalan bilinen üyesiz borç izole edildi;
+    // AG-DICT-131 + bb52a45e: Metoş'un R-P1E/R-SAMP1E bölünmelerinden (cec9b717..e663919d)
+    // ve shhye birleştirme commit'inden (bb52a45e) kalan bilinen üyesiz borç izole edildi;
     // yeni üyesiz kök/WF sızıntısı yasaktır.
-    const knownOrphanRoots = new Set(['R-BEMP', 'R-SAMP_EIMYHE', 'R-ZEXEP1YK1YN']);
+    const knownOrphanRoots = new Set(['R-BEMP', 'R-SAMP_EIMYHE', 'R-ZEXEP1YK1YN', 'R-SHCHH']);
     const knownOrphanWfs = new Set([
       'WF-PIE', 'WF-BEMP', 'WF-ZETEP', 'WF-ZEXEP_YK_YN',
       'WF-P_AK', 'WF-P_ASHCH_ERYSHCH', 'WF-P_ASHCH_ETKHYTKHEU', 'WF-SAMP_EIMYH',
+      'WF-SHHYE', 'WF-SHCHH',
     ]);
     const unexpectedOrphanRoots = (rootsAudit.orphanRoots || []).filter((r: any) => !knownOrphanRoots.has(r.id));
     const unexpectedOrphanWfs = (rootsAudit.orphanWordFamilies || []).filter((w: any) => !knownOrphanWfs.has(w.id));

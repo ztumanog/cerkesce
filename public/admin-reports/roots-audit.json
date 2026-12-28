@@ -1,16 +1,21 @@
 {
-  "generatedAt": "2026-12-28T18:27:17.062Z",
+  "generatedAt": "2026-12-28T18:45:41.414Z",
   "rootIdMissing": 7108,
   "rootIdsMissing": 7108,
   "rootIdMissingWhenRootIdsPresent": 0,
   "rootIdMismatch": 0,
   "brokenRootRefs": 0,
-  "unusedRoots": 3,
+  "unusedRoots": 4,
   "orphanRoots": [
     {
       "id": "R-BEMP",
       "form": "бэмпӀ",
       "primaryMeaning": "özlemek"
+    },
+    {
+      "id": "R-SHCHH",
+      "form": "щхьэ",
+      "primaryMeaning": "BAŞ"
     },
     {
       "id": "R-SAMP_EIMYHE",
@@ -23,15 +28,23 @@
       "primaryMeaning": "büyütüp yetiştirmek, terbiye etmek"
     }
   ],
-  "unusedWordFamilies": 8,
+  "unusedWordFamilies": 10,
   "orphanWordFamilies": [
     {
       "id": "WF-PIE",
       "rootForm": "пӀэщӀэ"
     },
     {
+      "id": "WF-SHHYE",
+      "rootForm": "щхьэ"
+    },
+    {
       "id": "WF-BEMP",
       "rootForm": "бэмпӀ"
+    },
+    {
+      "id": "WF-SHCHH",
+      "rootForm": "щхь"
     },
     {
       "id": "WF-ZETEP",

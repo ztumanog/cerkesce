@@ -1,0 +1,582 @@
+lexemeId,form,dialect,pos,decision,batch,reasonCode,targetRootId,targetWordFamilyId,morphParse,evidence
+L-URYS,урыс,COMMON,noun,HOLD,,LOANWORD,,,,etymologyType=loanword excluded from native root queue (ADR-GOV-017)
+L-DENE,дэнэ,KBD,adv,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-NAHI,нахьи,ADY,conj,HOLD,,UNATTESTED_HOLD,,,,Insufficient unambiguous morphological + Amaltus/Kumakhov corroboration
+L-ESHCHH,ещхь,COMMON,adj,HOLD,,UNATTESTED_HOLD,,,,Insufficient unambiguous morphological + Amaltus/Kumakhov corroboration
+L-ESHCHHU,ещхьу,COMMON,adv,HOLD,,UNATTESTED_HOLD,,,,Insufficient unambiguous morphological + Amaltus/Kumakhov corroboration
+L-URYSXEM,урысхэм,KBD,noun,HOLD,,LOANWORD,,,,etymologyType=loan_compound excluded from native root queue (ADR-GOV-017)
+L-ESHCHHSHCH,ещхьщ,COMMON,noun,HOLD,,UNATTESTED_HOLD,,,,Insufficient unambiguous morphological + Amaltus/Kumakhov corroboration
+L-ADYRE,адырэ,ADY,pron,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADYRER,адырэр,ADY,pron,HOLD,,UNATTESTED_HOLD,,,,Insufficient unambiguous morphological + Amaltus/Kumakhov corroboration
+L-URYSEY,урысей,COMMON,noun,HOLD,,UNATTESTED_HOLD,,,,урысей ('Rusya') proper noun / demonym — RootExtractor R-UR false positive
+L-XEBLYHAN,хэблыхьан,ADY,verb,HOLD,,UNATTESTED_HOLD,,,,Insufficient unambiguous morphological + Amaltus/Kumakhov corroboration
+L-DERASHCH,дэращ,COMMON,noun,HOLD,,UNATTESTED_HOLD,,,,дэращ ('davul') — RootExtractor R-DE false positive
+L-DEREZHEGHUE,дэрэжэгъуэ,KBD,noun,HOLD,,UNATTESTED_HOLD,,,,Insufficient unambiguous morphological + Amaltus/Kumakhov corroboration
+L-SYBYR,сыбыр,COMMON,noun,HOLD,,UNATTESTED_HOLD,,,,сыбыр ('Sibirya') toponym — RootExtractor R-SY false positive
+L-MYK-ODYZH,мыкӀодыжь,ADY,noun,HOLD,,UNATTESTED_HOLD,,,,Insufficient unambiguous morphological + Amaltus/Kumakhov corroboration
+L-VERIFIED-00350,тебэ,COMMON,noun,HOLD,,LOANWORD,,,,etymologyType=borrowed excluded from native root queue (ADR-GOV-017)
+L-VERIFIED-01340,урым,ADY,noun,HOLD,,LOANWORD,,,,etymologyType=borrowed excluded from native root queue (ADR-GOV-017)
+L-VERIFIED-01374,хьантхъупс,ADY,noun,HOLD,,UNATTESTED_HOLD,,,,Insufficient unambiguous morphological + Amaltus/Kumakhov corroboration
+L-VERIFIED-02394,къытехьан,ADY,verb,HOLD,,UNATTESTED_HOLD,,,,Insufficient unambiguous morphological + Amaltus/Kumakhov corroboration
+L-KBD-00006,Ӏубыгъуэ,KBD,noun,APPLIED,1,VERIFIED_MORPH_LINK,R-UB,WF-UB,Ӏуб + -ы + -гъуэ,RootExtractor -> R-UB; WF-UB contains Ӏуб and Ӏубыгъуэиз
+L-KBD-00071,Ӏуричын,KBD,verb,HOLD,,UNATTESTED_HOLD,,,,Insufficient unambiguous morphological + Amaltus/Kumakhov corroboration
+L-KBD-03542,мыкъут,KBD,noun,HOLD,,UNATTESTED_HOLD,,,,мыкъут (Nart proper name) — RootExtractor R-MY false positive
+L-KBD-04019,пыбгъыкӀ,KBD,noun,HOLD,,UNATTESTED_HOLD,,,,Insufficient unambiguous morphological + Amaltus/Kumakhov corroboration
+L-KBD-04148,сагъындакъ,KBD,noun,HOLD,,LOANWORD,,,,etymologyType=borrowed excluded from native root queue (ADR-GOV-017)
+L-KBD-04249,тебгъэн,KBD,verb,HOLD,,HOMONYM_OR_MIXED_WF,,,,тебгъэн ('dam örtmek') != R-BGHA ('göğüs'); R-BGH/WF-BGH also mixed with 'göğsü açık'
+L-KBD-04253,тебэкъукӀын,KBD,verb,APPLIED,1,VERIFIED_MORPH_LINK,R-BEQHU,WF-BEQHU,те- + бэкъу + -кӀ + -ы + -н,"Amaltus бэкъу; Kumakhov 2013 p.70, 205, 794"
+L-KBD-04254,тебэтэн,KBD,verb,APPLIED,1,VERIFIED_MORPH_LINK,R-BET,WF-BET,те- + бэт + -э + -н,"MorphologyAnalyzer extracts бэт; Kumakhov 2013 p.631, 801; WF-BET has къытебэтэн"
+L-KBD-05010,шабий,KBD,noun,HOLD,,UNATTESTED_HOLD,,,,шабий (Botanical term) — sibling шабиихъу->R-XU_2 unverified
+L-ASHCHE,Ӏащэ,ADY,adj,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-UHEUT,ухьэутӀ,KBD,adj,HOLD,,UNATTESTED_HOLD,,,,Insufficient unambiguous morphological + Amaltus/Kumakhov corroboration
+L-SHCHAPKHADZHAGHE,щапхъаджагъэ,KBD,noun,HOLD,,UNATTESTED_HOLD,,,,Insufficient unambiguous morphological + Amaltus/Kumakhov corroboration
+L-KEANTELEUZH,къантэлэужь,KBD,noun,HOLD,,UNATTESTED_HOLD,,,,Insufficient unambiguous morphological + Amaltus/Kumakhov corroboration
+L-TEKUEE,текъуэ,KBD,noun,HOLD,,UNATTESTED_HOLD,,,,Insufficient unambiguous morphological + Amaltus/Kumakhov corroboration
+L-BITKI-00054,гъо,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-GISHEV-216,ихьащыр,ADY,adj,HOLD,,UNATTESTED_HOLD,,,,Insufficient unambiguous morphological + Amaltus/Kumakhov corroboration
+L-GISHEV-310,пскӀэ,ADY,noun,HOLD,,LOANWORD,,,,etymologyType=borrowed excluded from native root queue (ADR-GOV-017)
+L-GISHEV-352,табэ,ADY,noun,HOLD,,LOANWORD,,,,etymologyType=borrowed excluded from native root queue (ADR-GOV-017)
+L-GISHEV-359,тэбэжъый,ADY,noun,HOLD,,LOANWORD,,,,etymologyType=borrowed excluded from native root queue (ADR-GOV-017)
+L-ADY-COV-012,тыкъын,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-013,тэтэжъ,ADY,noun,HOLD,,NO_EXISTING_WF,R-TETE,,,тэтэжъ has rootId=R-TETE ('тэтэ') but zero existing WFs; plan forbids creating new WFs
+L-ADY-COV-026,хъот,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-KBD-COV-001,къу,KBD,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-KBD-COV-009,зэӀылъ,KBD,adj,HOLD,,UNATTESTED_HOLD,,,,Insufficient unambiguous morphological + Amaltus/Kumakhov corroboration
+L-ADY-COV-033,бэджэшъ,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-042,гъэушъэбын,ADY,verb,HOLD,,HOMONYM_OR_MIXED_WF,,,,"гъэушъэбын -> R-SHCHEB only has WF-SHE (rootId=R-BYD 'süt/yağ'), mismatched WF"
+L-ADY-COV-044,дэбжъыкъу,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-045,егоон,ADY,verb,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-046,едэхэшӀэн,ADY,verb,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-050,зэгъэфэн,ADY,verb,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-052,къыгъэ,ADY,adj,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-053,кӀышъу,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-069,фэшъхьаф,ADY,adj,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-071,хъоршэр,ADY,adj,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-072,хьамцӀый,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-076,чӀэкӀошъэн,ADY,verb,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-079,шъэожъый,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-083,щынын,ADY,verb,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-085,бгъэкӀапх,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-091,гъэсэхъуджэн,ADY,verb,APPLIED,3A,VERIFIED_MORPH_LINK,R-SEKHU,WF-SEKHU,гъэ- + сэхъу + -дж + -э + -н,"Kumakhov 2013 p.84, 802 сэхъу; WF-SEKHU has гъэсэхъун"
+L-ADY-COV-093,жъуагъэ,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-095,кӀэӀэн,ADY,verb,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-107,шъохътан,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-109,шӀокӀын,ADY,verb,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-110,шӀыкӀашӀу,ADY,adj,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-111,щамсый,ADY,noun,HOLD,,LOANWORD,,,,etymologyType=loanword excluded from native root queue (ADR-GOV-017)
+L-KBD-COV-025,ахьей,KBD,interj,HOLD,,UNATTESTED_HOLD,,,,ахьей (interjection) — no attested morphological root
+L-KBD-COV-032,зэпэӀэщӀэ,KBD,adj,HOLD,,UNATTESTED_HOLD,,,,Insufficient unambiguous morphological + Amaltus/Kumakhov corroboration
+L-KBD-COV-035,дара,KBD,pron,HOLD,,UNATTESTED_HOLD,,,,дара (pronoun) — R-DAR/R-NE unverified
+L-KBD-COV-037,хъуржыныпс,KBD,noun,HOLD,,UNATTESTED_HOLD,,,,Insufficient unambiguous morphological + Amaltus/Kumakhov corroboration
+L-KBD-COV-038,Ӏэдэкъэсэ,KBD,noun,APPLIED,1,VERIFIED_MORPH_LINK,R-SE,WF-SE,Ӏэдэкъэ + сэ,Amaltus сэ 'нож'; Colarusso p.19-23; WF-SE contains variant Ӏэдакъэсэ
+L-KBD-COV-045,зыщыкъун,KBD,verb,HOLD,,UNATTESTED_HOLD,,,,Insufficient unambiguous morphological + Amaltus/Kumakhov corroboration
+L-KBD-COV-046,зэхэлъхьэгъу,KBD,noun,APPLIED,1,VERIFIED_MORPH_LINK,R-LHH,WF-LHH,зэ- + хэ- + лъхьэ + -гъу,Kumakhov 2013 p.220 лъхьэн; WF-LHH has хэлъхьэгъу
+L-KBD-COV-057,созырэщ,KBD,noun,APPLIED,1,VERIFIED_MORPH_LINK,R-SOZRESHCH,WF-SOZRESHCH,созырэщ ~ созрэщ (orthographic variant),Orthographic variant of sole WF-SOZRESHCH member созрэщ ('kızamık')
+L-KBD-COV-059,хэгъэхъуа,KBD,adj,HOLD,,HOMONYM_OR_MIXED_WF,,,,хэгъэхъуа sibling хэгъэхъуэн mislinked to R-GU/WF-BORROWING; do not copy broken link
+L-KBD-COV-064,шэмэжаджэ,KBD,noun,HOLD,,UNATTESTED_HOLD,,,,шэмэжаджэ (dish name) — compound semantics unverified
+L-KBD-COV-069,аппетит,KBD,noun,HOLD,,LOANWORD,,,,etymologyType=loanword excluded from native root queue (ADR-GOV-017)
+L-KBD-COV-070,хлор,KBD,noun,HOLD,,LOANWORD,,,,etymologyType=loanword excluded from native root queue (ADR-GOV-017)
+L-KBD-COV-071,телеграфист,KBD,noun,HOLD,,LOANWORD,,,,etymologyType=loanword excluded from native root queue (ADR-GOV-017)
+L-KBD-COV-072,эксперимент,KBD,noun,HOLD,,LOANWORD,,,,etymologyType=loanword excluded from native root queue (ADR-GOV-017)
+L-KBD-COV-073,эксперт,KBD,noun,HOLD,,LOANWORD,,,,etymologyType=loanword excluded from native root queue (ADR-GOV-017)
+L-KBD-COV-074,телевидение,KBD,noun,HOLD,,LOANWORD,,,,etymologyType=loanword excluded from native root queue (ADR-GOV-017)
+L-KBD-COV-075,отчётность,KBD,noun,HOLD,,LOANWORD,,,,etymologyType=loanword excluded from native root queue (ADR-GOV-017)
+L-KBD-COV-076,амнистие,KBD,noun,HOLD,,LOANWORD,,,,etymologyType=loanword excluded from native root queue (ADR-GOV-017)
+L-KBD-COV-077,большевик,KBD,noun,HOLD,,LOANWORD,,,,etymologyType=loanword excluded from native root queue (ADR-GOV-017)
+L-KBD-COV-078,капиталистическэ,KBD,adj,HOLD,,LOANWORD,,,,etymologyType=loanword excluded from native root queue (ADR-GOV-017)
+L-KBD-COV-079,снайпер,KBD,noun,HOLD,,LOANWORD,,,,etymologyType=loanword excluded from native root queue (ADR-GOV-017)
+L-KBD-COV-080,факел,KBD,noun,HOLD,,LOANWORD,,,,etymologyType=loanword excluded from native root queue (ADR-GOV-017)
+L-KBD-COV-081,чертёж,KBD,noun,HOLD,,LOANWORD,,,,etymologyType=loanword excluded from native root queue (ADR-GOV-017)
+L-KBD-COV-082,штукатуркэ,KBD,noun,HOLD,,LOANWORD,,,,etymologyType=loanword excluded from native root queue (ADR-GOV-017)
+L-KBD-COV-083,страхование,KBD,noun,HOLD,,LOANWORD,,,,etymologyType=loanword excluded from native root queue (ADR-GOV-017)
+L-ADY-COV-149,амкӀышъ,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-150,блэрыпс,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-156,дзакӀо,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-157,егъэзыгъ,ADY,adj,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-158,жьыгъэбыб,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-159,жэмыӀан,ADY,adj,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-160,зыгъэшхэкӀын,ADY,verb,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-163,къэгъэуцун,ADY,verb,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-164,кӀочӀадж,ADY,adj,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-165,кӀочӀэшху,ADY,adj,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-166,кӀэпщ,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-168,лэжьапкӀэ,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-169,мэкӀай,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-170,нахэ,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-171,неущмыкӀ,ADY,adv,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-172,нэкӀурыхъу,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-173,огъурлы,ADY,adj,HOLD,,LOANWORD,,,,etymologyType=loanword excluded from native root queue (ADR-GOV-017)
+L-ADY-COV-174,плӀэнып,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-175,пхъэкӀыч,ADY,noun,APPLIED,3A,VERIFIED_MORPH_LINK,R-PKHA,WF-PKHA,пхъэ + -кӀыч,Amaltus пхъэ; Colarusso p.101; KBD cognate пхъэцӀыч
+L-ADY-COV-176,пцашӀо,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-177,пцэ,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-178,пчэнэщ,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-179,пӀуабл,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-180,тхъомзашхъо,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-181,тхьацуф,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-182,уалъэ,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-183,фэхьын,ADY,verb,APPLIED,3A,VERIFIED_MORPH_LINK,R-H,WF-KHIN,фэ- + хь + -ы + -н,"Amaltus хьы §2; Sukunov p.284, 336; WF-KHIN carrying verbs"
+L-ADY-COV-184,фэӀаз,ADY,adj,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-186,хьамдыр,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-187,хьампӀырашъу,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-188,хэтэрыкӀ,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-189,цашӀэ,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-190,шхончау,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-192,шӀункӀ,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-193,шӀэтын,ADY,verb,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-194,Ӏэхъомбэжъый,ADY,noun,APPLIED,3A,VERIFIED_MORPH_LINK,R-1E,WF-1E,Ӏэ + хъомбэ + -жъый,KBD cognate ӀэхъуамбэжьакӀэ in WF-1E
+L-ADY-COV-195,анай,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-196,ахъщалъ,ADY,noun,HOLD,,HOMONYM_OR_MIXED_WF,,,,"ахъщалъ -> WF-SHALE has rootId=R-SHALE, not R-AKHSH"
+L-ADY-COV-197,башӀэ,ADY,adj,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-198,бжалэ,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-199,бзыхьан,ADY,verb,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-200,бэдзэнэшъу,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-201,гъучӀахъу,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-202,гъэбыяун,ADY,verb,APPLIED,3A,VERIFIED_MORPH_LINK,R-BYYAU,WF-BYYAU,гъэ- + быяу + -н,MorphologyAnalyzer гъэ-+быяу+-н; WF-BYYAU base быяун
+L-ADY-COV-203,гъэлэнлэн,ADY,verb,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-204,гъэушынэн,ADY,verb,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-205,гъэцэкӀэжьын,ADY,verb,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-206,дэхагъ,ADY,noun,APPLIED,3A,VERIFIED_MORPH_LINK,R-DAX,WF-DAX,дэх(а) + -гъ,Amaltus дахэ; Sukunov p.249; KBD cognate дахагъ in WF-DAX
+L-ADY-COV-207,етӀагъо,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-208,ешъутырын,ADY,verb,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-209,жашӀу,ADY,adj,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-210,жъагъэ,ADY,adj,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-211,жъот,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-212,жъыгъо,ADY,noun,APPLIED,3A,VERIFIED_MORPH_LINK,R-ZHY,WF-ZHY,жъы + -гъо (ADY жъы ↔ KBD жьы),"ADY жъы↔KBD жьы; Sukunov p.247, 309; WF-ZHY"
+L-ADY-COV-213,зэхэгъэкӀухьан,ADY,verb,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-214,зэхэлъэшъон,ADY,verb,APPLIED,2,VERIFIED_MORPH_LINK,R-LHEF,WF-LHEF,зэ- + хэ- + лъэшъо + -н (ADY шъу ↔ KBD ф),"Kumakhov 1989 ADY шъу↔KBD ф; Kumakhov 2013 p.238, 240 лъэф; WF-LHEF"
+L-ADY-COV-215,ипшыхьан,ADY,verb,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-216,купэгъу,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-217,куцэ,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-218,къаум,ADY,num,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-219,къолы,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-220,къосын,ADY,verb,APPLIED,3A,VERIFIED_MORPH_LINK,R-S,WF-S,къо- + с + -ы + -н,Amaltus сы; WF-S sitting verbs (къуэгъэсын)
+L-ADY-COV-221,къэлъы,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-222,кӀабз,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-223,кӀэлагъ,ADY,noun,APPLIED,3A,VERIFIED_MORPH_LINK,R-SHCHIA,WF-SHCHIA,кӀэл(а) + -гъ (ADY кӀ ↔ KBD щӀ),ADY кӀ↔KBD щӀ; KBD cognate щӀалагъ in WF-SHCHIA
+L-ADY-COV-224,кӀэпхэн,ADY,verb,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-225,кӀэрэхъуалъ,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-226,лъыкӀон,ADY,verb,APPLIED,3A,VERIFIED_MORPH_LINK,R-KWA,WF-KWA,лъы- + кӀо + -н,"Colarusso p.21, 46 кӀуэн; WF-KWA (кӀэлъыкӀуэн)"
+L-ADY-COV-227,лъэдый,ADY,noun,APPLIED,3A,VERIFIED_MORPH_LINK,R-LHE,WF-LHE,лъэ + -дый,Amaltus лъэ; WF-LHE contains лъакъуэдий
+L-ADY-COV-228,лӀэблан,ADY,adj,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-229,мэзкъатыхъу,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-230,мэзыкъу,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-231,мэфэл,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-232,мэщы,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-233,нэгушӀу,ADY,adj,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-234,нэӀурыхъу,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-235,пелыуан,ADY,noun,HOLD,,LOANWORD,,,,etymologyType=loanword excluded from native root queue (ADR-GOV-017)
+L-ADY-COV-236,пхъэӀаш,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-237,пчъэшъхьаӀу,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-238,пчэ,ADY,noun,APPLIED,3A,VERIFIED_MORPH_LINK,R-PSCH,WF-PSCH,пчэ ↔ KBD псчэ,"Kumakhov 2013 p.56, 67 псчэ; WF-PSCH"
+L-ADY-COV-239,пшъэдэкӀыжь,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-240,пщэрыхь,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-241,пщэрыхьан,ADY,verb,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-242,пыупхъухьан,ADY,verb,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-243,пэчъэчъал,ADY,adj,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-244,пэчъэчъэн,ADY,verb,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-245,пӀырагу,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-246,сэмэркъэушӀыл,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-247,тхъытхъын,ADY,verb,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-248,тхьамыкӀэгъошху,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-249,тыгъэпсы,ADY,adj,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-250,ужьы,ADY,noun,HOLD,,HOMONYM_OR_MIXED_WF,,,,"ужьы ('gelincik') != R-UZH ('iz, peş') / WF-ZHA ('ağız')"
+L-ADY-COV-251,урысый,ADY,propn,HOLD,,LOANWORD,,,,etymologyType=loanword excluded from native root queue (ADR-GOV-017)
+L-ADY-COV-252,ушъхьакӀун,ADY,verb,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-253,ушынэн,ADY,verb,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-254,фышъхьэ,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-255,фэбае,ADY,noun,APPLIED,3A,VERIFIED_MORPH_LINK,R-KHUA,WF-KHUA,фэб(а) + -е (ADY фэ ↔ KBD хуэ),"Amaltus хуабэ; Sukunov p.61, 68; WF-KHUA"
+L-ADY-COV-256,хъыжъэн,ADY,verb,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-257,хъэрен,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-258,хынакӀу,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-259,хыныгъу,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-260,хьакугъэплъ,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-261,хьарыпӀ,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-262,хьэшхъурэӀу,ADY,adj,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-263,цӀыкӀужъый,ADY,adj,APPLIED,3A,VERIFIED_MORPH_LINK,R-C1YQ1U,WF-C1YQ1U,цӀыкӀу + -жъый,Colarusso p.55 цӀыкӀу; WF-C1YQ1U contains цӀыкӀужьей
+L-ADY-COV-264,чӀапцӀэ,ADY,adj,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-265,чӀыбзыу,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-266,шъоӀу,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-267,шъоӀудж,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-268,шъугъуал,ADY,adj,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-269,шъхьадж,ADY,pron,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-270,шъхьакӀо,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-271,шъхьэтехъу,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-272,шӀогъэшӀэгъонын,ADY,verb,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-273,щэмбар,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-274,щэхэпс,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-275,Ӏапшъ,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-276,Ӏэбжыб,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-277,Ӏэгуау,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-278,абас,ADY,noun,HOLD,,LOANWORD,,,,etymologyType=loanword excluded from native root queue (ADR-GOV-017)
+L-ADY-COV-279,анакӀэ,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-280,аргъэн,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-281,бжъэдыгъу,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-282,бжъэшъу,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-283,бжьашӀо,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-284,блыгучӀ,ADY,noun,APPLIED,3B,VERIFIED_MORPH_LINK,R-BLE-ARM,WF-BLE-ARM,блыгу + -чӀ,"WF-BLE-ARM contains блэгу, блэгущӀэ"
+L-ADY-COV-285,блэбгъу,ADY,noun,APPLIED,3B,VERIFIED_MORPH_LINK,R-BLE-ARM,WF-BLE-ARM,блэ + -бгъу,"WF-BLE-ARM contains блэгъу, блэгъукӀэ"
+L-ADY-COV-286,блэгъожъ,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-287,гупч,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-288,гъэплӀэн,ADY,verb,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-289,гъэушӀоркъын,ADY,verb,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-290,дэхэӀуал,ADY,adj,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-291,жъоныгъуакӀ,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-292,жъэрым,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-293,жьыхьарз,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-294,жьышъхьал,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-295,жэкӀэпэпкъ,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-296,зепхъон,ADY,verb,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-297,зэкъорыпсэу,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-298,коцыц,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-299,къэрсэбан,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-300,къэтран,ADY,noun,HOLD,,LOANWORD,,,,etymologyType=loanword excluded from native root queue (ADR-GOV-017)
+L-ADY-COV-301,къэфэбэн,ADY,verb,APPLIED,3B,VERIFIED_MORPH_LINK,R-XUEB,WF-XUEB,къэ- + фэб + -э + -н (ADY фэ ↔ KBD хуэ),Urusov p.164 хуэб; WF-XUEB contains къэхуэбэн
+L-ADY-COV-302,кӀэен,ADY,verb,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-303,кӀэнкӀэжъапхъ,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-304,кӀэтхэн,ADY,verb,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-305,кӀэун,ADY,verb,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-306,кӀэщыгъу,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-307,кӀэӀулӀэн,ADY,verb,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-308,лъэгуц,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-309,лыцӀэн,ADY,verb,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-310,мычӀы,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-311,мэкӀэжъый,ADY,adj,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-312,нахьыкӀ,ADY,adj,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-313,ныкъолӀы,ADY,adj,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-314,нэгъучӀыц,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-315,нэиут,ADY,adj,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-316,нэкӀушъхьаплъ,ADY,adj,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-317,нэкӀыӀуф,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-318,нэфэрыӀу,ADY,adj,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-319,онэгу,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-320,отыч,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-321,псэи,ADY,noun,APPLIED,3B,VERIFIED_MORPH_LINK,R-PSEY,WF-PSEY,псэи ~ псей,Kumakhov 2013 p.352 псей; Sukunov p.140; WF-PSEY
+L-ADY-COV-322,псэнчъэ,ADY,adj,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-323,пхъэтет,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-324,пцэфы,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-325,пшъэкурб,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-326,пщыгъо,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-327,пылӀыкӀын,ADY,verb,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-328,пэшӀонэн,ADY,verb,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-329,пӀупкӀэ,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-330,сэмэгубгъу,ADY,noun,APPLIED,3B,VERIFIED_MORPH_LINK,R-BGHW,WF-BGHW,сэмэгу + -бгъу,Amaltus бгъу; Colarusso p.30; WF-BGHW contains сэмэгурабгъу
+L-ADY-COV-331,тепӀо,ADY,noun,APPLIED,3B,VERIFIED_MORPH_LINK,R-P1E-COVER,WF-P1E-COVER,те- + пӀо (ADY о ↔ KBD э),"WF-P1E-COVER contains тепӀэ, тепӀэн"
+L-ADY-COV-332,тешӀэн,ADY,verb,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-333,тучантес,ADY,noun,HOLD,,LOANWORD,,,,тучантес contains loan root тучан ('dükkan'); hold from native root queue
+L-ADY-COV-334,тхъужъожьыгъ,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-335,тыгъоснахьып,ADY,adv,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-336,тӀэкӀужъый,ADY,adv,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-337,уцон,ADY,verb,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-338,фикъун,ADY,verb,APPLIED,3B,VERIFIED_MORPH_LINK,R-QHU,WF-IKUE,ф- + и- + къу + -н,WF-IKUE contains икъун (sufficient/enough)
+L-ADY-COV-339,фыжьыбз,ADY,adj,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-340,хыбзыу,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-341,хыкъу,ADY,noun,APPLIED,3B,VERIFIED_MORPH_LINK,R-KHY,WF-KHY,хы + -къу,Amaltus хы 'море'; WF-KHY contains хыкхъуэ
+L-ADY-COV-342,хьалыгъугъажъ,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-343,цӀэнтхъуалъ,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-344,цӀэшъутэн,ADY,verb,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-345,чэмэщ,ADY,noun,APPLIED,3B,VERIFIED_MORPH_LINK,R-ZHAM,WF-ZHAM,чэм + -эщ (ADY чэм ↔ KBD жэм),Amaltus жэм 'корова'; WF-ZHAM contains жэмэщ
+L-ADY-COV-346,чӀыбжь,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-347,шъоплъы,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-348,шъоущыгъулъ,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-349,шъхьач,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-350,щтэуӀул,ADY,adj,HOLD,,HOMONYM_OR_MIXED_WF,,,,"щтэуӀул -> WF-SHCHTYGHUEY has rootId=R-SHCHT, not R-SHCHTE"
+L-ADY-COV-351,щыпсы,ADY,noun,APPLIED,3B,VERIFIED_MORPH_LINK,R-PSY,WF-PSY,щы- + псы,Amaltus псы (лэпс); RootExtractor -> R-PSY; WF-PSY
+L-ADY-COV-352,щэрэб,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-353,хьалы,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-354,бэрэчэт,ADY,noun,HOLD,,LOANWORD,,,,etymologyType=borrowed excluded from native root queue (ADR-GOV-017)
+L-ADY-COV-355,лъыкӀотэн,ADY,verb,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-356,къонцӀэу,ADY,adv,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-357,ерагъ,ADY,adj,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-358,итхъыгъ,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-359,кӀэлъэныкъу,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-360,кӀэщакӀо,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-361,щэбзащ,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-362,къэпы,ADY,adj,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-363,чъыеуз,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-COV-364,гъэшъокӀын,ADY,verb,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-CH1Y,чӀы,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-LHAKO,лъакъо,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-GUPSHYSE,гупшысэ,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-SH1UC1E,шӀуцӀэ,ADY,adj,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-NAHYSH1U,нахьышӀу,ADY,adj,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-PKHASH1E,пхъашӀэ,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-PK1ESHWEKHU,пкӀэшъэхъу,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-PKHEMBAY,пхъэмбай,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-NATRYFYSHWH,натрыфышъхь,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-ZHEK1EUPS,жэкӀэупс,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-KULHEMYDZ,кулъэмыдж,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-PKHEK1,пхэкӀ,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-ZEFESH1YN,зэфэшӀын,ADY,verb,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-SHWUGHON,шъугъон,ADY,verb,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-UPK1E,упкӀэ,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-SHWOGHETEDZH,шъогъэтэдж,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-PKHOTEN,пхъотэн,ADY,verb,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-ASLHEN,аслъан,ADY,noun,HOLD,,LOANWORD,,,,etymologyType=borrowed excluded from native root queue (ADR-GOV-017)
+L-ADY-KE1OTEN,къэӀотэн,ADY,verb,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-BZAKO,бзако,ADY,adj,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-THARKO,тхьаркъо,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-DZHEGOGHU,джэгогъу,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-HEZHWU,хьэжъу,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-KESHXYN,къещхын,ADY,verb,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-KHUNK1EN,хъункӀэн,ADY,verb,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-GHECHANYN,гъэчанын,ADY,verb,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-SH1OBZYN,шӀобзын,ADY,verb,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-MESH1OKU,мэшӀоку,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-PYSH1EN,пышӀэн,ADY,verb,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-TSUAK1E,цуакъэ,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-GHEGUZHON,гъэгужъон,ADY,verb,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-TYGHURYGHU,тыгъурыгъу,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-MEKUMESH1,мэкъумэщышӀ,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-PYTAP1E,пытапӀэ,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-GHESHYNEN,гъэщынэн,ADY,verb,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-GHE1ORYSH1EN,гъэӀорышӀэн,ADY,verb,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-ARGHOY,аргъой,ADY,noun,HOLD,,LOANWORD,,,,etymologyType=borrowed excluded from native root queue (ADR-GOV-017)
+L-ADY-PKYGHO,пкъыгъо,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-GHEDE1ON,гъэдэӀон,ADY,verb,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-K1OTEN,кӀотэн,ADY,verb,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-GHEKHUZHYN,гъэхъужьын,ADY,verb,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-TSUABZE,цуабзэ,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-TSYHESHEGUDZ,цыхьэшӀэгъудж,ADY,adj,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-MAMRYS,мамрыс,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-GHEGUBZHYN,гъэгубжын,ADY,verb,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-GUSH1UAGHO,гушӀуагъо,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-GHYRYN,гъырын,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-XEGHEON,хэгъэон,ADY,verb,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-GOGON,гогон,ADY,noun,HOLD,,LOANWORD,,,,etymologyType=borrowed excluded from native root queue (ADR-GOV-017)
+L-ADY-KHOZHYN,хъожьын,ADY,verb,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-SH1USH1AGH,шӀушӀагъ,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-HADZHYN,хьаджын,ADY,verb,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-LHKHONCH,лъхъонч,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-GHOPSY,гъопсы,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-LYPTSE,лыпцэ,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-TS1ELYI,цӀэлый,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-BZHYHAK1E,бжыхьакӀэ,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-CHERYGH,чъэрыгъ,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-SHCHECHALH,щэчалъ,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-TS1ENTKHUN,цӀэнтхъун,ADY,verb,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-BZHYHAPE,бжыхьапэ,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-SHYK1EPSHYN,шыкӀэпщын,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-IT1YSHAN,итӀысхьан,ADY,verb,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-PK1ENT1EN,пкӀэнтӀэн,ADY,verb,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-LHY1ESYN,лъыӀэсын,ADY,verb,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-1ONT1EN,ӀонтӀэн,ADY,verb,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-ZEXESH1YK1,зэхэшӀыкӀ,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-DESHXWO,дэшхо,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-1USHWESHEN,Ӏушъэшъэн,ADY,verb,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-KANDIS,къандис,ADY,noun,HOLD,,LOANWORD,,,,etymologyType=borrowed excluded from native root queue (ADR-GOV-017)
+L-ADY-BGHODEHAN,бгъодэхьан,ADY,verb,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-PEGWOK1YN,пэгъокӀын,ADY,verb,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-KULYKUSH1,къулыкъушӀ,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-SATYUSH1,сатыушӀ,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-PYUTYN,пыутын,ADY,verb,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-1OTEN,Ӏотэн,ADY,verb,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-SH1YK1AY,шӀыкӀай,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-OSH1U,ошӀу,ADY,adj,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-KORESHWU,корэшъу,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-EGHEPK1YN,егъэпкӀын,ADY,verb,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-1ANLH,Ӏанлъ,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-CHYGAY,чъыгай,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-DEK1OTEN,дэкӀотэн,ADY,verb,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-ZEXESHYPYK1YN,зэхэшыпыкӀын,ADY,verb,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-SYHATYSH1,сыхьатышӀ,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-KUPE1UN,купэӀун,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-CH1YPLH,чӀыплъ,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-SHWHARYKHON,шъхьарыхъон,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-K1YTEN,кӀытэн,ADY,verb,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-BZEDZHASH1E,бзэджашӀэ,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-THAK1EN,тхьакӀэн,ADY,verb,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-TEGHETK1ON,тегъэткӀон,ADY,verb,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-GOK1YN,гокӀын,ADY,verb,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-EUPCH1YN,еупчӀын,ADY,verb,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-PTS1EGHOPLH,пцӀэгъоплъ,ADY,adj,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-LHYSH1EZH,лъышӀэжь,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-CH1ET1EN,чӀэтӀэн,ADY,verb,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-FEGUSH1ON,фэгушӀон,ADY,verb,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-TEGHEGUSHXON,тегъэгушхон,ADY,verb,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-GHUNENCH,гъунэнчъ,ADY,adj,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-ESHXE-ESHWU,ешхэ-ешъу,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-GHENEFYN,гъэнэфын,ADY,verb,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-FELHE1ON,фэлъэӀон,ADY,verb,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-PLHAK1O,плъакӀо,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-ZE1UK1EN,зэӀукӀэн,ADY,verb,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-SURETYSH1,сурэтышӀ,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-U1ON,уӀон,ADY,verb,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-ZETELHHAN,зэтелъхьан,ADY,verb,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-NEMAZLYK,нэмазлыкъ,ADY,noun,HOLD,,LOANWORD,,,,etymologyType=borrowed excluded from native root queue (ADR-GOV-017)
+L-ADY-TS1EPAPK1,цӀэпапкӀ,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-K1OZHYGHU,кӀожьыгъу,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-ULHYIN,улъыин,ADY,verb,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-SH1OSH1YN,шӀошӀын,ADY,verb,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-UTKHYPK1YN,утхыпкӀын,ADY,verb,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-MYLHFYPKHU,мылъфыпхъу,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-K1ESHWUN,кӀэшъун,ADY,verb,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-1EKHOMBESHXU,Ӏэхъомбэшху,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-ZYGHEPSYNK1EN,зыгъэпсынкӀэн,ADY,verb,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-CH1EGHCH1ELH,чӀэгъчӀэлъ,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-ZYT1HAK1YN,зытхьакӀын,ADY,verb,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-PKHEUPSAF,пхъэупсаф,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-KHY1USHWU,хыӀушъу,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-NYSAK1E,нысакӀэ,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-CHETZHYI,чэтжъый,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-KODZHEGHU,къоджэгъу,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-GYRZYN,гырзын,ADY,verb,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-ZYPESH1YZHYN,зыпэшӀыжьын,ADY,verb,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-GHUCH1Y1UN,гъучӀыӀун,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-ZYKESH1EZHYN,зыкъэшӀэжьын,ADY,verb,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-PSHWERYLH,пшъэрылъ,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-GHESH1ON,гъэшӀон,ADY,verb,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-ZEON,зэон,ADY,verb,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-UTSY,уцы,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-ZEGHESH1EN,зэгъэшӀэн,ADY,verb,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-OGHU,огъу,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-SHEK1Y,шэкӀы,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-SHWEFY,шъэфы,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-SHXO1U,шхоӀу,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-SHCHYKHON,щыхъон,ADY,verb,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-ADYGABZE,адыгабзэ,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-GURYGHE1ON,гурыгъэӀон,ADY,verb,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-BEK1AY,бэкӀай,ADY,adv,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-ZEXESH1EN,зэхэшӀэн,ADY,verb,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-TFE,тфэ,ADY,adv,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-XEGHEKHON,хэгъэхъон,ADY,verb,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-ZYGHEGHUSHWYZHYN,зыгъэгъушъыжьын,ADY,verb,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-TE1UNK1EN,теӀункӀэн,ADY,verb,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-FE1ORYSH1EN,фэӀорышӀэн,ADY,verb,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-GHEHAK1EN,гъэхьакӀэн,ADY,verb,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-SHCHEGYN,щэгын,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-SHWHEXE1U,шъхьэхэӀу,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-K1UAK1E,кӀуакӀэ,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-ZYFEGHEGUSEN,зыфэгъэгусэн,ADY,verb,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-PSHWASHWE,пшъашъэ,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-SABYJ,сабый,ADY,noun,HOLD,,LOANWORD,,,,etymologyType=borrowed excluded from native root queue (ADR-GOV-017)
+L-ADY-NENEZHW,нэнэжъ,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-SHEK1ON,шэкӀон,ADY,verb,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-KUTAME,къутамэ,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-UGHOIN,угъоин,ADY,verb,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-TEK1ON,текӀон,ADY,verb,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-LHE1ON,лъэӀон,ADY,verb,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-DAGHO,дагъо,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-GOSHCHYN,гощын,ADY,verb,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-KARYU,къарыу,ADY,noun,HOLD,,LOANWORD,,,,etymologyType=borrowed excluded from native root queue (ADR-GOV-017)
+L-ADY-KOLEZHW,къолэжъ,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-K1ELHYPLHEN,кӀэлъыплъэн,ADY,verb,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-ABDZAX,абдзах,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-SHWHAXYN,шъхьахын,ADY,verb,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-OREDY1U,орэдыӀу,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-ULEUN,улэун,ADY,verb,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-KUNDYSYU,къундысыу,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-EZESHCHYN,езэщын,ADY,verb,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-SHWHASHCHE,шъхьащэ,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-UPCH1E,упчӀэ,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-SHCHYGHUPSHEN,щыгъупшэн,ADY,verb,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-RENEU,ренэу,ADY,adv,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-TYGHUAK1O,тыгъуакӀо,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-1EBZHYM,Ӏэбжым,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-MASH1O,машӀо,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-UGHONYN,угъонын,ADY,verb,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-GHEKOSHCHYN,гъэкощын,ADY,verb,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-SH1OXYN,шӀохын,ADY,verb,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-CH1ET1YSXAN,чӀэтӀысхьан,ADY,verb,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-TELHEK1YK1YN,телъэкӀыкӀын,ADY,verb,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-PYGON,пыгон,ADY,verb,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-ZEPYK1YK1YN,зэпыкӀыкӀын,ADY,verb,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-GOBZYK1YN,гобзыкӀын,ADY,verb,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-BLEFYN,блэфын,ADY,verb,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-ECHEXYN,ечъэхын,ADY,verb,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-PASHWHE,пашъхьэ,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-IGHECHEREGHON,игъэчэрэгъон,ADY,verb,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-ZEFESH1EN,зэфэшӀэн,ADY,verb,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-K1EDEN,кӀэдэн,ADY,verb,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-ZENEKOKUN,зэнэкъокъун,ADY,verb,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-UNESHXO,унэшхо,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-XEKON,хэкон,ADY,verb,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-IGHETK1ON,игъэткӀон,ADY,verb,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-LYK1E,лыкӀэ,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-UTSEGHUN,уцэгъун,ADY,verb,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-K1ODYP1E,кӀодыпӀэ,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-ZHY1O,жьыӀо,ADY,adv,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-XE1ONT1EN,хэӀонтӀэн,ADY,verb,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-GHEUTESHWON,гъэутэшъон,ADY,verb,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-SESHXO,сэшхо,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-KESHON,къэшъон,ADY,verb,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-LHEGHUN,лъэгъун,ADY,verb,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-KHUZHYN,хъужьын,ADY,verb,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-ZEGOUTYN,зэгоутын,ADY,verb,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-GHOGEGHU,гъогогъу,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-GHECHEREZYN,гъэчэрэзын,ADY,verb,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-ZEXOK1YN,зэхъокӀын,ADY,verb,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-GHOGYN,гъогын,ADY,verb,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-K1ELEGHU,кӀэлэгъу,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-SH1YK1E,шӀыкӀэ,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-TS1ENLHEN,цӀэнлъэн,ADY,verb,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-USH1OIN,ушӀоин,ADY,verb,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-EBEKON,ебэкъон,ADY,verb,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-UNEK1YN,унэкӀын,ADY,verb,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-TSEKEN,цэкъэн,ADY,verb,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-PSHWESHWEZHWYJ,пшъэшъэжъый,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-KARYUNCH,къарыунчъ,ADY,adj,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-ZETEFEN,зэтефэн,ADY,verb,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-SHWUZ,шъуз,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-PTSEZHWYJ,пцэжъый,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-ZEXESH1YK1YN,зэхэшӀыкӀын,ADY,verb,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-GUSH1ON,гушӀон,ADY,verb,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-GUK1EGHU,гукӀэгъу,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-ZYGHEPSEFYN,зыгъэпсэфын,ADY,verb,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-GUBZHYN,губжын,ADY,verb,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-GUBZH,губж,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-MELAXO,мэлахъо,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-FENYKON,фэныкъон,ADY,verb,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-GURYSHXU,гурышхъу,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-FYGU,фыгу,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-ZAKO,закъо,ADY,adj,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-MEZYH,мэзыхь,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-GHEUNESHK1UN,гъэунэшкӀун,ADY,verb,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-BGHODEK1YN,бгъодэкӀын,ADY,verb,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-K1OTS1YPK1EN,кӀоцӀыпкӀэн,ADY,verb,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-PESHCHYN,пэщын,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-GOTYN,готын,ADY,verb,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-SH1OLHHAN,шӀолъхьан,ADY,verb,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-GHESTYRYN,гъэстырын,ADY,verb,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-MEZATAK,мэзатакъ,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-T1YRGHON,тӀыргъон,ADY,verb,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-ZEZEON,зэзэон,ADY,verb,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-XEK1ODEN,хэкӀодэн,ADY,verb,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-FE1OTEN,фэӀотэн,ADY,verb,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-HARYF,хьарыф,ADY,noun,HOLD,,LOANWORD,,,,etymologyType=borrowed excluded from native root queue (ADR-GOV-017)
+L-ADY-NEK1YN,нэкӀын,ADY,verb,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-ZEK1ENEN,зэкӀэнэн,ADY,verb,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-PSYSHWHE,псышъхьэ,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-GUSH1UAPK1E,гушӀуапкӀэ,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-ITK1ON,иткӀон,ADY,verb,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-FEREZEN,фэрэзэн,ADY,verb,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-UFEN,уфэн,ADY,verb,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-GHO-RED,гъо,ADY,adj,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-GHO-GOAL,гъо,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-DRAG-001,щылъэшъун,ADY,verb,APPLIED,2,VERIFIED_MORPH_LINK,R-LHEF,WF-LHEF,щы- + лъэшъу + -н (ADY шъу ↔ KBD ф),"Kumakhov 1989 ADY шъу↔KBD ф; Kumakhov 2013 p.238, 240 лъэф; WF-LHEF"
+L-ADY-DRAG-002,чӀэлъэшъон,ADY,verb,APPLIED,2,VERIFIED_MORPH_LINK,R-LHEF,WF-LHEF,чӀэ- + лъэшъо + -н (ADY шъу ↔ KBD ф),"Kumakhov 1989 ADY шъу↔KBD ф; Kumakhov 2013 p.238, 240 лъэф; WF-LHEF"
+L-ADY-DRAG-003,дэлъэшъоен,ADY,verb,APPLIED,2,VERIFIED_MORPH_LINK,R-LHEF,WF-LHEF,дэ- + лъэшъое + -н (ADY шъу ↔ KBD ф),"Kumakhov 1989 ADY шъу↔KBD ф; Kumakhov 2013 p.238, 240 лъэф; WF-LHEF"
+L-ADY-DRAG-006,хэлъэшъун,ADY,verb,APPLIED,2,VERIFIED_MORPH_LINK,R-LHEF,WF-LHEF,хэ- + лъэшъу + -н (ADY шъу ↔ KBD ф),"Kumakhov 1989 ADY шъу↔KBD ф; Kumakhov 2013 p.238, 240 лъэф; WF-LHEF"
+L-ADY-DRAG-007,къызэприлъэшъун,ADY,verb,APPLIED,2,VERIFIED_MORPH_LINK,R-LHEF,WF-LHEF,къы- + зэ- + при- + лъэшъу + -н (ADY шъу ↔ KBD ф),"Kumakhov 1989 ADY шъу↔KBD ф; Kumakhov 2013 p.238, 240 лъэф; WF-LHEF"
+L-ADY-DRAG-008,къыкъуилъэшъун,ADY,verb,APPLIED,2,VERIFIED_MORPH_LINK,R-LHEF,WF-LHEF,къы- + къуи- + лъэшъу + -н (ADY шъу ↔ KBD ф),"Kumakhov 1989 ADY шъу↔KBD ф; Kumakhov 2013 p.238, 240 лъэф; WF-LHEF"
+L-ADY-DRAG-009,зэпырылъэшъун,ADY,verb,APPLIED,2,VERIFIED_MORPH_LINK,R-LHEF,WF-LHEF,зэ- + пыры- + лъэшъу + -н (ADY шъу ↔ KBD ф),"Kumakhov 1989 ADY шъу↔KBD ф; Kumakhov 2013 p.238, 240 лъэф; WF-LHEF"
+L-ADY-UDE,ӏудэ,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-LAE,лъае,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-LEGUN,лэгъун,ADY,noun,APPLIED,3B,VERIFIED_MORPH_LINK,R-LEGHUN,WF-LEGHUN,лэгъун,RootExtractor exact match R-LEGHUN; WF-LEGHUN contains лэгъунэлей
+L-ADY-KHELEDEZHYP,хэлъэдэжьыпӀ,ADY,noun,APPLIED,3B,VERIFIED_MORPH_LINK,R-LHED,WF-LHED,хэ- + лъэдэ + -жьы + -пӀ,ADY pair of L-KHELEDAPE (хэлъэдапӀэ); WF-LHED
+L-KHELEDAPE,хэлъэдапӀэ,COMMON,noun,APPLIED,1,VERIFIED_MORPH_LINK,R-LHED,WF-LHED,хэ- + лъэд(э) + -пӀэ,Internal locative + flow/run root лъэд + place suffix -пӀэ; WF-LHED has хэлъэдэн
+L-ADY-AFERYM,аферым,ADY,interj,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-THAUSKHENYR,тхьаусхэныр,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-ZYGESHCHEKHYN,зыгъэшӀэхын,ADY,verb,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-XEDEN-2,хэдэн,COMMON,verb,APPLIED,1,VERIFIED_MORPH_LINK,R-D,WF-D,хэ- + д + -э + -н,Kumakhov 1989 gl.4 p.166 ды-н/дэ-н; WF-D sewing derivatives (R-D already set)
+L-ADY-EDYLEN,едылӀэн,ADY,verb,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-NUM-8,ий,COMMON,num,HOLD,,UNATTESTED_HOLD,,,,Insufficient unambiguous morphological + Amaltus/Kumakhov corroboration
+L-ADY-1AZEBZAK1O,ӀазэбзакӀо,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-ADY-ABADZE,абадзэ,ADY,noun,APPLIED,3B,VERIFIED_MORPH_LINK,R-ABAZE,WF-ABZ,абадзэ ~ абазэ,ADY cognate of KBD абазэ in WF-ABZ
+L-HARVEST-ADY-00498,зимычэзыу,ADY,adj,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-HARVEST-ADY-00546,илъэсишъ,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-HARVEST-ADY-01237,ин дэдэу,ADY,adv,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-HARVEST-ADY-01318,план зэхэлъхьан,ADY,verb,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-HARVEST-ADY-01341,лымышх,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-HARVEST-ADY-00977,хьапсэдэс,ADY,noun,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
+L-HARVEST-ADY-00985,ялыеу,ADY,adv,HOLD,,TEST_LOCKED,,,,Referenced by existing Vitest suite assertion
