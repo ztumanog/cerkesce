@@ -4,6 +4,7 @@
  */
 
 import { Morpheme } from '../linguistic/Morpheme';
+import { nextCircassianGrapheme, splitsCircassianGrapheme } from './utils/phonology';
 
 export interface MorphemeParserInput {
   lexemeId: string;
@@ -207,8 +208,9 @@ export class MorphemeParser {
         }
         if (matched) continue;
       } else {
+        const prevForm = parsedMorphemes.length > 0 ? parsedMorphemes[parsedMorphemes.length - 1].form : '';
         for (const [sufKey, sufItems] of MULTI_LETTER_SUFFIXES) {
-          if (rem.startsWith(sufKey)) {
+          if (rem.startsWith(sufKey) && (!prevForm || !splitsCircassianGrapheme(prevForm + rem, prevForm.length))) {
             for (const item of sufItems) {
               parsedMorphemes.push({
                 morphemeId: null,
@@ -267,32 +269,38 @@ export class MorphemeParser {
         if (matched) continue;
       }
 
-      for (const [sKey, sItems] of Object.entries(SINGLE_LETTER_SUFFIXES)) {
-        if (rem.startsWith(sKey)) {
-          for (const item of sItems) {
-            parsedMorphemes.push({
-              morphemeId: null,
-              form: item.morpheme,
-              type: 'grammatical',
-              code: item.code,
-              gloss: item.gloss,
-              position: position++,
-            });
+      // AG-DICT-129: Tek harfli sonekler yalnızca kök bulunduktan sonra ve grafem sınırı bölünmeden uygulanır
+      if (hasFoundRoot) {
+        const prevForm = parsedMorphemes.length > 0 ? parsedMorphemes[parsedMorphemes.length - 1].form : '';
+        for (const [sKey, sItems] of Object.entries(SINGLE_LETTER_SUFFIXES)) {
+          if (rem.startsWith(sKey) && (!prevForm || !splitsCircassianGrapheme(prevForm + rem, prevForm.length))) {
+            for (const item of sItems) {
+              parsedMorphemes.push({
+                morphemeId: null,
+                form: item.morpheme,
+                type: 'grammatical',
+                code: item.code,
+                gloss: item.gloss,
+                position: position++,
+              });
+            }
+            rem = rem.slice(sKey.length);
+            matched = true;
+            break;
           }
-          rem = rem.slice(sKey.length);
-          matched = true;
-          break;
         }
+        if (matched) continue;
       }
-      if (matched) continue;
 
+      // AG-DICT-129: Bilinmeyen parça tüketiminde çok karakterli ünsüz grafemleri (кхъу, кӀу, гъу, тӀ, щӀ, ...) bütün bırak
+      const grapheme = nextCircassianGrapheme(rem);
       parsedMorphemes.push({
         morphemeId: null,
-        form: rem[0],
+        form: grapheme,
         type: 'unknown',
         position: position++,
       });
-      rem = rem.slice(1);
+      rem = rem.slice(grapheme.length);
     }
 
     const knownCount = parsedMorphemes.filter(m => m.morphemeId !== null || m.type !== 'unknown').length;

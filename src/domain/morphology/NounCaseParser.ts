@@ -4,6 +4,7 @@
  */
 
 import { norm } from './MorphemeParser';
+import { splitsCircassianGrapheme } from './utils/phonology';
 
 export type NounCase =
   | 'nominative'
@@ -88,6 +89,10 @@ export class NounCaseParser {
       if (normalized.endsWith(nSuffix)) {
         const stem = normalized.slice(0, normalized.length - nSuffix.length);
         if (stem.length === 0) continue;
+        // AG-DICT-129: Dudaksıl/çok karakterli ünsüz sınırını (ör. г|у, кӀ|у, гъ|у, кхъ|у) bölme
+        if (splitsCircassianGrapheme(normalized, stem.length)) continue;
+        // AG-DICT-129: дахэу -> дахэ + у (adverbial); -хэу çoğul zarfı için en az 3 karakterli gövde
+        if (rule.case === 'plural_adverbial' && stem.length < 3) continue;
 
         return {
           input: normalized,

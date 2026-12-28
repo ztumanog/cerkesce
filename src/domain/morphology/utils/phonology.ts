@@ -48,7 +48,8 @@ const MULTI_SET: ReadonlySet<string> = new Set(CIRCASSIAN_MULTI_CONSONANTS);
 const MULTI_MAX_LEN = 4;
 
 function normalizeForBoundary(text: string): string {
-  return normalizePalochka(text).toLowerCase();
+  // .toLowerCase() U+04C0 -> U+04CF dönüştürdüğü için normalizePalochka SONRA çağrılmalıdır.
+  return normalizePalochka(text.toLowerCase());
 }
 
 /**
