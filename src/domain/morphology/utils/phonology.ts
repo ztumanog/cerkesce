@@ -105,3 +105,113 @@ export function splitsCircassianGrapheme(word: string, cutIndex: number): boolea
   }
   return false;
 }
+
+export interface StemAlternationCandidate {
+  candidate: string;
+  rule: string;
+  citation: string;
+}
+
+const KBD_EXCLUSIVE_RE = /(?:кхъ|щӀ|фӀ)/;
+const ADY_EXCLUSIVE_RE = /(?:шӀу|шъу|жъу|цӀу|шӀ|жъ|шъ|чъ|чӀ)/;
+
+/**
+ * AG-DICT-133: Ortografik lehçe imzası belirler.
+ * Yalnızca açık ADY veya KBD grafemleri varsa sınıflandırır; belirsiz ise 'UNDETERMINED' döner.
+ */
+export function detectOrthographicDialect(word: string): 'ADY' | 'KBD' | 'UNDETERMINED' {
+  if (!word) return 'UNDETERMINED';
+  const norm = normalizeForBoundary(word);
+  const hasKbd = KBD_EXCLUSIVE_RE.test(norm);
+  const hasAdy = ADY_EXCLUSIVE_RE.test(norm);
+  if (hasKbd && !hasAdy) return 'KBD';
+  if (hasAdy && !hasKbd) return 'ADY';
+  return 'UNDETERMINED';
+}
+
+/**
+ * AG-DICT-133: Ek öncesi ünlü düşmesi (apokop), ADY dudaksıllaşma dönüşümü (Cu ↔ Co/Cuэ)
+ * ve vurgu öncesi açık ünlü daralması (а → э) için doğrulanacak gövde adayları üretir.
+ *
+ * Adaylar TEK BAŞINA kök kabul edilmez; yalnızca sözlükte doğrulanmış bir girdiyle
+ * eşleştiğinde kullanılır.
+ */
+export function generateStemAlternationCandidates(rawStem: string): StemAlternationCandidate[] {
+  const stem = normalizeForBoundary(rawStem.trim());
+  if (!stem) return [];
+
+  const seen = new Set<string>();
+  const out: StemAlternationCandidate[] = [];
+  const push = (candidate: string, rule: string, citation: string) => {
+    const clean = normalizeForBoundary(candidate);
+    if (!clean || clean.length < 1 || seen.has(clean)) return;
+    seen.add(clean);
+    out.push({ candidate: clean, rule, citation });
+  };
+
+  // 1) Doğrudan normalize gövde
+  push(stem, 'exact', 'Kanonik Sözlük Envanteri (lexemes.json / roots.json)');
+
+  // 2) Ünlüyle başlayan ek öncesi düşen son ünlü onarımı (+э, +ы, +о)
+  const lastChar = stem.slice(-1);
+  if (!CIRCASSIAN_VOWELS_SET.has(lastChar)) {
+    push(
+      stem + 'э',
+      'final-vowel-restore-e',
+      'Kumakhov (1989), Morfologiya adygskikh yazykov / Sravnitelno-istoricheskaya fonetika, s. 34–52',
+    );
+    push(
+      stem + 'ы',
+      'final-vowel-restore-y',
+      'Kumakhov (1989), Morfologiya adygskikh yazykov / Sravnitelno-istoricheskaya fonetika, s. 34–52',
+    );
+    push(
+      stem + 'о',
+      'ady-final-vowel-restore-o',
+      'Rogava & Kerasheva (1966), Grammatika adygeyskogo yazyka, s. 24–29',
+    );
+  }
+
+  // 3) ADY dudaksıllaşma / ünlüleşme dönüşümü: Cu ↔ Co / Cuэ (ör. кӀу- ↔ кӀо / кӀуэ, лъэшъу ↔ лъэшъо)
+  const labialPairs: Array<[string, string[]]> = [
+    ['уэ', ['о', 'у']],
+    ['у', ['о', 'уэ']],
+    ['о', ['уэ', 'у']],
+  ];
+  for (const [from, targets] of labialPairs) {
+    if (stem.endsWith(from) && stem.length > from.length) {
+      const base = stem.slice(0, -from.length);
+      for (const to of targets) {
+        push(
+          base + to,
+          `labialization-${from}->${to}`,
+          'Rogava & Kerasheva (1966), Grammatika adygeyskogo yazyka, s. 24–29; Kumakhov (1989), gl. 1',
+        );
+      }
+    }
+  }
+
+  // 4) Vurgu öncesi açık ünlü daralması onarımı: CэC -> CаC (+э)
+  // ör. дэх- -> дахэ, кӀэл- -> кӀалэ, щӀэл- -> щӀалэ, псэлъ- -> псалъэ
+  const graphemes = tokenizeCircassianGraphemes(stem);
+  for (let i = graphemes.length - 1; i >= 0; i--) {
+    if (graphemes[i] === 'э' && i > 0 && i < graphemes.length - 1) {
+      const restored = graphemes.slice();
+      restored[i] = 'а';
+      const base = restored.join('');
+      push(
+        base,
+        'pretonic-vowel-restore-e->a',
+        'Kumakhov (1989), Morfologiya adygskikh yazykov / Sravnitelno-istoricheskaya fonetika, s. 38–44',
+      );
+      push(
+        base + 'э',
+        'pretonic-vowel-restore-e->a+e',
+        'Kumakhov (1989), Morfologiya adygskikh yazykov / Sravnitelno-istoricheskaya fonetika, s. 38–44',
+      );
+      break;
+    }
+  }
+
+  return out;
+}
