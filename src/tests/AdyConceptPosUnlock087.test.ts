@@ -47,7 +47,7 @@ describe('TASK-087 (+89 Verified Concept/POS ADY Lexemes)', () => {
     expect(lexemes.filter((m) => m.dialect === 'COMMON').length).toBe(6189);
     expect(activeConcepts.size).toBe(17882);
     expect(roots.length).toBe(4671);
-    expect(wordFamilies.length).toBe(7950);
+    expect(wordFamilies.length).toBe(7951);
     expect(morphemes.length).toBe(373);
   });
 

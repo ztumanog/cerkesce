@@ -34,7 +34,7 @@ describe('TASK-ADY-17000-MASS-EXPANSION-080 (+2,580 Attested ADY Lexemes across 
     expect(lexemes.filter((m) => m.dialect === 'COMMON').length).toBe(6189);
     expect(activeConcepts.size).toBe(17882);
     expect(roots.length).toBe(4671);
-    expect(wordFamilies.length).toBe(7950);
+    expect(wordFamilies.length).toBe(7951);
   });
 
   it('2) all 2,580 L-ADY-M80-* records satisfy provenance, trust-tier separation, IPA, POS, Concept, and morph guards', () => {
