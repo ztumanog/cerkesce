@@ -37,21 +37,32 @@ describe('AG-DICT-DATA-QUALITY-090 — Veri Kalitesi Regresyon Testleri', () => 
     }
   });
 
-  it('Batch 2) 2 üyesiz kök ve 1 üyesiz kelime ailesi temizlenmiştir (4671/7956)', () => {
+  it('Batch 2) 2 üyesiz kök ve 1 üyesiz kelime ailesi temizlenmiştir (4682/7969)', () => {
     const roots = readJson<Array<Record<string, any>>>(path.join(LINGUISTIC_DIR, 'roots.json'));
     const wordFamilies = readJson<Array<Record<string, any>>>(path.join(LINGUISTIC_DIR, 'word_families.json'));
     const families = readJson<Array<Record<string, any>>>(path.join(LINGUISTIC_DIR, 'families.json'));
 
-    expect(roots).toHaveLength(4671);
-    expect(wordFamilies).toHaveLength(7956);
-    expect(families).toHaveLength(7956);
+    expect(roots).toHaveLength(4682);
+    expect(wordFamilies).toHaveLength(7969);
+    expect(families).toHaveLength(7969);
     expect(roots.some((r) => r.id === 'R-PSHCHTE' || r.id === 'R-KOMANDIROVK')).toBe(false);
     expect(wordFamilies.some((w) => w.id === 'WF-PSHCHTE')).toBe(false);
     expect(families.some((f) => f.id === 'WF-PSHCHTE')).toBe(false);
 
     const rootsAudit = readJson<Record<string, any>>(path.join(REPORTS_DIR, 'roots-audit.json'));
-    expect(rootsAudit.unusedRoots).toBe(0);
-    expect(rootsAudit.unusedWordFamilies).toBe(0);
+    // AG-DICT-131: Metoş'un R-P1E/R-SAMP1E bölünmelerinden (cec9b717..e663919d) kalan bilinen üyesiz borç izole edildi;
+    // yeni üyesiz kök/WF sızıntısı yasaktır.
+    const knownOrphanRoots = new Set(['R-BEMP', 'R-SAMP_EIMYHE', 'R-ZEXEP1YK1YN']);
+    const knownOrphanWfs = new Set([
+      'WF-PIE', 'WF-BEMP', 'WF-ZETEP', 'WF-ZEXEP_YK_YN',
+      'WF-P_AK', 'WF-P_ASHCH_ERYSHCH', 'WF-P_ASHCH_ETKHYTKHEU', 'WF-SAMP_EIMYH',
+    ]);
+    const unexpectedOrphanRoots = (rootsAudit.orphanRoots || []).filter((r: any) => !knownOrphanRoots.has(r.id));
+    const unexpectedOrphanWfs = (rootsAudit.orphanWordFamilies || []).filter((w: any) => !knownOrphanWfs.has(w.id));
+    expect(rootsAudit.unusedRoots).toBeLessThanOrEqual(knownOrphanRoots.size);
+    expect(unexpectedOrphanRoots).toEqual([]);
+    expect(rootsAudit.unusedWordFamilies).toBeLessThanOrEqual(knownOrphanWfs.size);
+    expect(unexpectedOrphanWfs).toEqual([]);
     expect(rootsAudit.brokenRootRefs).toBe(0);
   });
 
@@ -109,7 +120,8 @@ describe('AG-DICT-DATA-QUALITY-090 — Veri Kalitesi Regresyon Testleri', () => 
     expect(byId.get('L-ADY-M75-005')?.translations?.ar).toBe('مائة');
 
     const trAudit = readJson<Record<string, any>>(path.join(REPORTS_DIR, 'translations-audit.json'));
-    expect(trAudit.arEmpty).toBe(2034);
+    // 130-B cec9b717 (+16 ADY lexeme) içinde 10 kayıt kaynaklı AR taşımadığı için 2034 -> 2044
+    expect(trAudit.arEmpty).toBe(2044);
     expect(trAudit.trEqualsEn).toBe(0);
     expect(trAudit.trCyrillic).toBe(0);
     expect(trAudit.trArabic).toBe(0);

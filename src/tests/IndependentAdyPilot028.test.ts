@@ -41,9 +41,9 @@ describe('TASK-INDEPENDENT-ADY-PILOT-028 — Bağımsız ADY Lexeme Pilotu', () 
     expect(lexemes.filter((l) => l.dialect === 'ADY')).toHaveLength(9612);
     expect(lexemes.filter((l) => l.dialect === 'KBD')).toHaveLength(33243);
     expect(lexemes.filter((l) => l.dialect === 'COMMON')).toHaveLength(6189);
-    expect(roots).toHaveLength(4671);
-    expect(families).toHaveLength(7956);
-    expect(wordFamilies).toHaveLength(7956);
+    expect(roots).toHaveLength(4682);
+    expect(families).toHaveLength(7969);
+    expect(wordFamilies).toHaveLength(7969);
     expect(activeConcepts).toHaveLength(17916);
   });
 
