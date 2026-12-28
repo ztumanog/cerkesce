@@ -8,7 +8,7 @@
 
 - **Veri aktarımı tamamlandı:** 490 kalan HOLD adayının tamamı incelendi; **122 kaynak-doğrulanmış ADY lexeme** ve **34 yeni concept** 3 partide (41 + 41 + 40) kanonik sözlüğe eklendi, commit + fast-forward push edildi.
 - **368 aday gerekçeli HOLD:** `gloss_unverified` 291, `sense_unconfirmed` 39, `source_conflict` 17, `pos_mismatch` 14, `canonical_duplicate` 7. Kalan veri işi yoktur; HOLD adaylar yeni kaynak kanıtı olmadan eklenmeyecek.
-- **Devam eden tek iş:** 121 kapanış (governance) commit'i — raporlar, karar CSV'si, regresyon testleri ve baseline güncellemeleri.
+- **121 kapanış (governance) commit'i tamamlandı ve push edildi:** `3cc31bdc` — raporlar, karar CSV'si, regresyon testleri, baseline güncellemeleri, admin raporları. Tüm kapılar PASS (`tsc` 0 hata, `validate:data` PASS, cert 103/103, vitest 1803/1803, build PASS, `git diff --check` 0).
 
 ## Tamamlanan Kayıtlar
 
@@ -34,6 +34,4 @@
 
 ## Sıradaki Adım (Gravity sonrası)
 
-1. `git fetch origin` → `main` üzerinde Gravity'nin 5 WF + 13 Lexeme commit'ini doğrula; 121 kapanış governance commit'ini güncel `main` üzerine fast-forward uygula (çakışma varsa yalnız kendi dosyalarını yeniden üret: CSV, raporlar, baseline testleri).
-2. `npx tsc --noEmit`, `npm run validate:data`, `npm run test:cert -- --maxWorkers=2`, `npx vitest run --maxWorkers=2`, `npm run build`, `git diff --check` kapılarını Gravity sonrası envanter sayılarına göre tazele (lexemes/concepts sayıları değişirse baseline testlerini güncelle).
-3. Kapanış commit'ini push et ve nihai raporu sun. Yeni veri partisi yoktur; HOLD adaylar gerekçeli olarak kapalıdır.
+121 kapsamında bekleyen veri yazımı, commit veya push **yoktur** — görev `PAUSED_SAFE` durumundadır. Gravity'nin Görev 128-B (5 WF + 13 Lexeme) commit'ini `origin/main`'e göndermesi yeterlidir; 121 adına yapılacak ek işlem gerekmez. Gravity sonrası yalnız gerekirse `git fetch origin && git status` ile `main`'in temiz olduğu doğrulanır; envanter sayıları 128-B sonrası değişirse ilgili baseline testleri ayrı bir görevde güncellenmelidir.
