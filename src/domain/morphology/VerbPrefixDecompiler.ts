@@ -3,6 +3,7 @@
  * ADR-0042 + Wikipedia Kabardian_verbs (-12..-1) + Arkadiev (2020) Table 2-3
  */
 import { normalizePalochka } from './utils/textUtils';
+import { CIRCASSIAN_VOWELS_SET, splitsCircassianGrapheme } from './utils/phonology';
 
 export interface VerbPrefix {
   type: 'causative' | 'reflexive' | 'reciprocal' | 'person' | 'locative' | 'directional' | 'applicative' | 'prefix';
@@ -43,8 +44,10 @@ const LOCATIVE_PREVERBS: Array<[string, string]> = [
   ['жьэдэ', 'Ağzından / Çenesinden Öneki'],
   ['щӀэ', 'Altında / İçinde Öneki'],
   ['щӀы', 'Altında / İçinde Öneki (-6)'],
+  ['чӀэ', 'Altında / İçinde Öneki (ADY — чӀэ-)'],
   ['къуэ', 'Arkasında / Köşesinde Öneki (-6)'],
   ['гуэ', 'Yanında / Kenarında Öneki (-6)'],
+  ['го', 'Yanında / Kenarında Öneki (ADY — го-)'],
   ['блэ', 'Yanından Geçme Öneki'],
   ['те', 'Üzerine / Üstünde Öneki'],
   ['де', 'Birliktelik / Yer Öneki'],
@@ -78,7 +81,7 @@ export class VerbPrefixDecompiler {
       take(2, 'person', '1. Çoğul Şahıs (Biz)');
     } else if (stem.startsWith('фы') && stem.length > 3 && !stem.startsWith('фыз')) {
       take(2, 'person', '2. Çoğul Şahıs (Siz)');
-    } else if (stem.startsWith('у') && stem.length > 2 && !stem.startsWith('ун') && !stem.startsWith('ур') && !stem.startsWith('уа') && !stem.startsWith('уэ')) {
+    } else if (stem.startsWith('у') && stem.length > 2 && !splitsCircassianGrapheme(stem, 1) && !stem.startsWith('ун') && !stem.startsWith('ур') && !stem.startsWith('уа') && !stem.startsWith('уэ')) {
       take(1, 'person', '2. Tekil Şahıs (Sen)');
     } else if (stem.startsWith('ире') && stem.length - 3 >= 2) {
       take(3, 'prefix', 'İstek / Emir Öneki (3. Tekil / Jussive — ире-)');
@@ -89,12 +92,13 @@ export class VerbPrefixDecompiler {
     } else if (
       stem.startsWith('т') &&
       stem.length > 2 &&
+      !splitsCircassianGrapheme(stem, 1) &&
       (!stem.startsWith('тх') || stem.startsWith('тху')) &&
       !stem.startsWith('те') &&
       !stem.startsWith('ты')
     ) {
       take(1, 'person', '1. Çoğul Şahıs (Biz)');
-    } else if (stem.startsWith('ф') && stem.length > 2 && !stem.startsWith('фэ') && !stem.startsWith('ху')) {
+    } else if (stem.startsWith('ф') && stem.length > 2 && !splitsCircassianGrapheme(stem, 1) && !stem.startsWith('фэ') && !stem.startsWith('ху')) {
       take(1, 'person', '2. Çoğul Şahıs (Siz)');
     }
 
@@ -122,7 +126,7 @@ export class VerbPrefixDecompiler {
     if (hasDeicticOrManner || prefixes.length > 0) {
       for (const [pat, gloss] of ARKADIEV_ALLOMORPHS) {
         const match = stem.match(pat);
-        if (match && stem.length - match[0].length >= 2) {
+        if (match && stem.length - match[0].length >= 2 && !splitsCircassianGrapheme(stem, match[0].length)) {
           take(match[0].length, 'person', gloss);
           break;
         }
@@ -173,6 +177,12 @@ export class VerbPrefixDecompiler {
     if (!matchedCompoundZe) {
       for (const [loc, gloss] of LOCATIVE_PREVERBS) {
         if (stem.startsWith(loc) && stem.length - loc.length >= 2) {
+          // AG-DICT-129: Çok karakterli grafem sınırını bölme
+          if (splitsCircassianGrapheme(stem, loc.length)) continue;
+          // AG-DICT-129: Ӏу- yer öneki ünlüyle başlayan gövde önüne gelmez (Ӏуэтэн, Ӏуэху korunur)
+          if (loc === 'Ӏу' && CIRCASSIAN_VOWELS_SET.has(stem[loc.length])) continue;
+          // AG-DICT-129: ADY го- preverbi en az 3 karakterli ve ünsüz başlangıçlı gövde bekler (гори korunur)
+          if (loc === 'го' && (stem.length - loc.length < 3 || CIRCASSIAN_VOWELS_SET.has(stem[loc.length]) || stem.startsWith('гори'))) continue;
           take(loc.length, 'locative', gloss);
           break;
         }
