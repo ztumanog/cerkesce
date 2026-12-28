@@ -182,7 +182,11 @@ export function combineMorphemesPhonologically(prefix: string, stem: string): st
 /**
  * Gövde sonundaki ünlüyü düşürerek yalın kök adayını döndürür (stem_normalize uyumlu).
  */
-const LABIALIZED_CONSONANTS = ['кӀу', 'къу', 'хъу', 'гъу', 'гу', 'ку', 'Ӏу'];
+const LABIALIZED_CONSONANTS = [
+  'кхъу',
+  'кӀу', 'къу', 'хъу', 'гъу', 'хьу', 'щӀу', 'шӀу', 'жъу', 'шъу', 'тӀу', 'пӀу', 'дзу', 'цӀу',
+  'гу', 'ку', 'ху', 'Ӏу',
+];
 
 export function stripStemFinalVowel(stem: string): string {
   if (!stem) return stem;
