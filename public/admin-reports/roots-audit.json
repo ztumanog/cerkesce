@@ -1,21 +1,346 @@
 {
-  "generatedAt": "2026-12-28T18:45:41.414Z",
-  "rootIdMissing": 7108,
-  "rootIdsMissing": 7108,
+  "generatedAt": "2026-12-28T22:44:26.213Z",
+  "rootIdMissing": 5375,
+  "rootIdsMissing": 5375,
   "rootIdMissingWhenRootIdsPresent": 0,
   "rootIdMismatch": 0,
   "brokenRootRefs": 0,
-  "unusedRoots": 4,
+  "unusedRoots": 69,
   "orphanRoots": [
+    {
+      "id": "R-1USHE",
+      "form": "1ushe",
+      "primaryMeaning": "eğri, yamuk, çarpık"
+    },
+    {
+      "id": "R-TKHESH1",
+      "form": "тхьэщӀын",
+      "primaryMeaning": "yıkamak, temizlemek. тхьэщӀын = yıkamak."
+    },
+    {
+      "id": "R-ALHANDERE",
+      "form": "алъандэрэ",
+      "primaryMeaning": "o zamandan beri (zarf)"
+    },
+    {
+      "id": "R-YELHEN",
+      "form": "елъэн",
+      "primaryMeaning": "atlamak (лъэ turevi)"
+    },
+    {
+      "id": "R-PSHAKHUALHE",
+      "form": "пшахъуалъэ",
+      "primaryMeaning": "col"
+    },
+    {
+      "id": "R-MYVALHE",
+      "form": "мывалъэ",
+      "primaryMeaning": "tasli"
+    },
+    {
+      "id": "R-UBALHE",
+      "form": "убалъэ",
+      "primaryMeaning": "?"
+    },
+    {
+      "id": "R-TUTYNYLHE",
+      "form": "тутынылъэ",
+      "primaryMeaning": "portatif sigara"
+    },
+    {
+      "id": "R-PYLELYN",
+      "form": "пылэлын",
+      "primaryMeaning": "sarkmak"
+    },
+    {
+      "id": "R-SELAM-CHALAM",
+      "form": "сэлам-чэлам",
+      "primaryMeaning": "selamsiz"
+    },
+    {
+      "id": "R-UBAK1UE",
+      "form": "убакӀуэ",
+      "primaryMeaning": "alcak"
+    },
+    {
+      "id": "R-KYED",
+      "form": "кед",
+      "primaryMeaning": "sedir"
+    },
+    {
+      "id": "R-MEQHYSHCHIHE",
+      "form": "мэ къыщӀихьэ",
+      "primaryMeaning": "koku almak"
+    },
+    {
+      "id": "R-SHCHIT",
+      "form": "щитӀ",
+      "primaryMeaning": "iki yuz"
+    },
+    {
+      "id": "R-SHCHISH",
+      "form": "щищ",
+      "primaryMeaning": "uc yuz"
+    },
+    {
+      "id": "R-SHCHIPL",
+      "form": "щиплӀ",
+      "primaryMeaning": "dort yuz"
+    },
+    {
+      "id": "R-ER",
+      "form": "эр",
+      "primaryMeaning": "сэры / сэращ"
+    },
+    {
+      "id": "R-CHYZHE",
+      "form": "чыжьэ",
+      "primaryMeaning": "miyop"
+    },
+    {
+      "id": "R-TYD",
+      "form": "тыд",
+      "primaryMeaning": "еплъ >"
+    },
+    {
+      "id": "R-UEXU",
+      "form": "уэху",
+      "primaryMeaning": "междом"
+    },
+    {
+      "id": "R-EYTY",
+      "form": "эйты",
+      "primaryMeaning": "ЗЭЙТЫН ОЛИВ ZEYTİN"
+    },
+    {
+      "id": "R-LHYJ",
+      "form": "лъыдж",
+      "primaryMeaning": "acai̇p"
+    },
+    {
+      "id": "R-SHTEN",
+      "form": "штэн",
+      "primaryMeaning": "randevu"
+    },
+    {
+      "id": "R-MYAREZY",
+      "form": "мыарэзы",
+      "primaryMeaning": "dissatisfied, displeased, discontented, ill-pleased"
+    },
+    {
+      "id": "R-OMI",
+      "form": "оми",
+      "primaryMeaning": "üç ruble"
+    },
+    {
+      "id": "R-SHAMBYR",
+      "form": "шамбыр",
+      "primaryMeaning": "бот. бамбук"
+    },
+    {
+      "id": "R-ZHEZHYEY",
+      "form": "жьэжьей",
+      "primaryMeaning": "Böbrek"
+    },
+    {
+      "id": "R-KODY",
+      "form": "кӀоды",
+      "primaryMeaning": "gidermek"
+    },
     {
       "id": "R-BEMP",
       "form": "бэмпӀ",
       "primaryMeaning": "özlemek"
     },
     {
-      "id": "R-SHCHH",
-      "form": "щхьэ",
-      "primaryMeaning": "BAŞ"
+      "id": "R-ARGUAZH",
+      "form": "аргуажь",
+      "primaryMeaning": "Hasır"
+    },
+    {
+      "id": "R-KUPR",
+      "form": "купр",
+      "primaryMeaning": "çi̇vi̇t"
+    },
+    {
+      "id": "R-TOPGHA",
+      "form": "топгъа",
+      "primaryMeaning": "gunner"
+    },
+    {
+      "id": "R-SHCHAYUTS",
+      "form": "щайуц",
+      "primaryMeaning": "чай Щайуц"
+    },
+    {
+      "id": "R-YEGHEZHENYGHE",
+      "form": "егъэжьэныгъэ",
+      "primaryMeaning": "егъэжьэныгъэ"
+    },
+    {
+      "id": "R-NYRYLAZHE",
+      "form": "нырылажьэ",
+      "primaryMeaning": "person who strictly observes the rites, etc"
+    },
+    {
+      "id": "R-YEZHEZHYNYGHE",
+      "form": "ежьэжыныгъэ",
+      "primaryMeaning": "ежьэжыныгъэ"
+    },
+    {
+      "id": "R-MEZHAL",
+      "form": "мэжалӀ",
+      "primaryMeaning": "aç"
+    },
+    {
+      "id": "R-BALI",
+      "form": "бали",
+      "primaryMeaning": "Vişne ağacı"
+    },
+    {
+      "id": "R-UNKYBZ",
+      "form": "ӀункӀыбз",
+      "primaryMeaning": "Anahtar"
+    },
+    {
+      "id": "R-GHUNAPQH",
+      "form": "гъунапкъ",
+      "primaryMeaning": "GÜMRÜK"
+    },
+    {
+      "id": "R-LHAPSE",
+      "form": "лъапсэ",
+      "primaryMeaning": "KÖKEN"
+    },
+    {
+      "id": "R-KHYRBYDZ",
+      "form": "хъырбыдз",
+      "primaryMeaning": "KARPUZ"
+    },
+    {
+      "id": "R-KHUPQHE",
+      "form": "хъупкъэ",
+      "primaryMeaning": "İDEAL"
+    },
+    {
+      "id": "R-TSYBYRYB",
+      "form": "цыбырыб",
+      "primaryMeaning": "gücenmek"
+    },
+    {
+      "id": "R-USHCHQHUL",
+      "form": "ущкъул",
+      "primaryMeaning": "AŞINMAK"
+    },
+    {
+      "id": "R-MYPASHCHE",
+      "form": "мыпӀащӀэ",
+      "primaryMeaning": "YAVAŞ-CA"
+    },
+    {
+      "id": "R-QHERMEF",
+      "form": "къэрмэф",
+      "primaryMeaning": "karanfil"
+    },
+    {
+      "id": "R-SHCHKHYRYB",
+      "form": "щхъырыб",
+      "primaryMeaning": "BEKTAŞIÜZÜMBITKISI"
+    },
+    {
+      "id": "R-ZYEZYGHAK",
+      "form": "зезыгъакӀ",
+      "primaryMeaning": "itici"
+    },
+    {
+      "id": "R-KEPTS",
+      "form": "кӀэпцӀ",
+      "primaryMeaning": "KIZILAĞAÇ"
+    },
+    {
+      "id": "R-KALYENDAR",
+      "form": "календарь",
+      "primaryMeaning": "takvim"
+    },
+    {
+      "id": "R-MYSQHAR",
+      "form": "мыскъар",
+      "primaryMeaning": "ŞAKLABAN"
+    },
+    {
+      "id": "R-PAPSHCH",
+      "form": "папщӀ",
+      "primaryMeaning": "yerine"
+    },
+    {
+      "id": "R-SHARF",
+      "form": "шарф",
+      "primaryMeaning": "GÖREV"
+    },
+    {
+      "id": "R-APSHCHEKE",
+      "form": "апщэкӀэ",
+      "primaryMeaning": "how much"
+    },
+    {
+      "id": "R-UNAFESHCH",
+      "form": "унафэщӀ",
+      "primaryMeaning": "yönetmek"
+    },
+    {
+      "id": "R-ZERYJYEY",
+      "form": "зэрыджей",
+      "primaryMeaning": "ADIKARTOPU"
+    },
+    {
+      "id": "R-GU-DIGER",
+      "form": "gu-diger",
+      "primaryMeaning": "IPOTEKLI"
+    },
+    {
+      "id": "R-DEZHYG",
+      "form": "дэжыг",
+      "primaryMeaning": "spekülatör"
+    },
+    {
+      "id": "R-QHAMYSH",
+      "form": "къамыш",
+      "primaryMeaning": "kalfa"
+    },
+    {
+      "id": "R-ZHESHX",
+      "form": "жьэ+шх",
+      "primaryMeaning": "çiğnemek"
+    },
+    {
+      "id": "R-ZHELH",
+      "form": "жьэ+лъ",
+      "primaryMeaning": "ağızda olmak"
+    },
+    {
+      "id": "R-ZHEPLH",
+      "form": "жьэ+плъ",
+      "primaryMeaning": "ağzını incelemek; dik dik bakmak"
+    },
+    {
+      "id": "R-UNSHCHEN",
+      "form": "ӀунщӀэн",
+      "primaryMeaning": "itmek"
+    },
+    {
+      "id": "R-BEDZU",
+      "form": "бэдз+у",
+      "primaryMeaning": "sinekleri kovmak"
+    },
+    {
+      "id": "R-BASHCHXHWE",
+      "form": "бащхъу",
+      "primaryMeaning": "uykulu uykulu, mahmurlukla"
+    },
+    {
+      "id": "R-MURAD",
+      "form": "мурад",
+      "primaryMeaning": "amaç, niyet, murat"
     },
     {
       "id": "R-SAMP_EIMYHE",
@@ -77,50 +402,50 @@
     "L-NAHI",
     "L-ESHCHH",
     "L-ESHCHHU",
-    "L-URYSXEM",
     "L-ESHCHHSHCH",
-    "L-ADYRE",
-    "L-ADYRER",
     "L-URYSEY",
     "L-XEBLYHAN",
-    "L-DERASHCH",
     "L-DEREZHEGHUE",
     "L-SYBYR",
     "L-MYK-ODYZH",
     "L-VERIFIED-00350",
     "L-VERIFIED-01340",
-    "L-VERIFIED-01374",
-    "L-VERIFIED-02394",
     "L-KBD-00071",
     "L-KBD-03542",
     "L-KBD-04019",
     "L-KBD-04148",
     "L-KBD-04249",
     "L-KBD-05010",
-    "L-ASHCHE",
     "L-UHEUT",
     "L-SHCHAPKHADZHAGHE",
     "L-KEANTELEUZH",
     "L-TEKUEE",
-    "L-BITKI-00054",
     "L-GISHEV-216",
     "L-GISHEV-310",
     "L-GISHEV-352",
     "L-GISHEV-359",
     "L-ADY-COV-012",
     "L-ADY-COV-026",
-    "L-KBD-COV-001",
     "L-KBD-COV-009",
     "L-ADY-COV-033",
     "L-ADY-COV-042",
     "L-ADY-COV-044",
     "L-ADY-COV-045",
-    "L-ADY-COV-046",
     "L-ADY-COV-050",
     "L-ADY-COV-052",
     "L-ADY-COV-053",
     "L-ADY-COV-069",
     "L-ADY-COV-071",
-    "L-ADY-COV-072"
+    "L-ADY-COV-072",
+    "L-ADY-COV-076",
+    "L-ADY-COV-079",
+    "L-ADY-COV-083",
+    "L-ADY-COV-085",
+    "L-ADY-COV-093",
+    "L-ADY-COV-095",
+    "L-ADY-COV-107",
+    "L-ADY-COV-109",
+    "L-ADY-COV-110",
+    "L-ADY-COV-111"
   ]
 }
