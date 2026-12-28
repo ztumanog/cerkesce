@@ -44,8 +44,8 @@ describe('TASK-CONCEPT-IDENTITY-RESOLUTION-033 — Kavram Kimliği, Homonim Ayr�
     expect(concepts).toHaveLength(17882);
     expect(concepts.every((c) => c.status === 'active')).toBe(true);
     expect(roots).toHaveLength(4671);
-    expect(families).toHaveLength(7949);
-    expect(wordFamilies).toHaveLength(7949);
+    expect(families).toHaveLength(7950);
+    expect(wordFamilies).toHaveLength(7950);
     expect(morphemes).toHaveLength(373);
   });
 
@@ -114,7 +114,7 @@ describe('TASK-CONCEPT-IDENTITY-RESOLUTION-033 — Kavram Kimliği, Homonim Ayr�
     expect(kbd?.dialect).toBe('KBD');
     expect(kbd?.rootId).toBe('R-GU');
     expect(kbd?.rootIds).toEqual(['R-GU', 'R-N', 'R-P']);
-    expect(kbd?.wordFamilyId).toBe('WF-GU');
+    expect(kbd?.wordFamilyId).toBe('WF-GU-CART');
 
     expect(ady?.conceptId).toBe('AXLE_PIN');
     expect(ady?.concept).toBe('AXLE_PIN');

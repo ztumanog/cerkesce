@@ -44,7 +44,7 @@ describe('TASK-084 (+58 Verified Multi-Source ADY Lexemes)', () => {
     expect(lexemes.filter((m) => m.dialect === 'COMMON').length).toBe(6189);
     expect(activeConcepts.size).toBe(17882);
     expect(roots.length).toBe(4671);
-    expect(wordFamilies.length).toBe(7949);
+    expect(wordFamilies.length).toBe(7950);
   });
 
   it('2) all 58 L-ADY-T84-* records satisfy independent tradition, IPA, POS, Concept, TR/RU, and morph guards', () => {

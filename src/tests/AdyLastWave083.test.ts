@@ -34,7 +34,7 @@ describe('TASK-ADY-LAST-WAVE-083 (+6 Multi-Source ADY Lexemes)', () => {
     expect(lexemes.filter((m) => m.dialect === 'COMMON').length).toBe(6189);
     expect(activeConcepts.size).toBe(17882);
     expect(roots.length).toBe(4671);
-    expect(wordFamilies.length).toBe(7949);
+    expect(wordFamilies.length).toBe(7950);
   });
 
   it('2) all 6 L-ADY-W83-* records satisfy multi-source provenance, IPA, POS, Concept, TR/RU, and morph guards', () => {

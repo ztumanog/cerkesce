@@ -48,8 +48,8 @@ describe('AG-DICT-FINAL-INTEGRITY-124 — final cross-layer integrity & cross-ru
     expect(lexemes).toHaveLength(48906);
     expect(concepts).toHaveLength(17882);
     expect(roots).toHaveLength(4671);
-    expect(wfs).toHaveLength(7949);
-    expect(fams).toHaveLength(7949);
+    expect(wfs).toHaveLength(7950);
+    expect(fams).toHaveLength(7950);
     expect(m1).toHaveLength(373);
     expect(m2).toHaveLength(440);
     const dist = { ADY: 0, KBD: 0, COMMON: 0 } as Record<string, number>;
