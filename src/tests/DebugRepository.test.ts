@@ -1,4 +1,4 @@
-﻿/**
+/**
  * File: src/tests/DebugRepository.test.ts
  * Purpose: Repository.findByMeaning() debug
  */

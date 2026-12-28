@@ -1,4 +1,4 @@
-﻿/// <reference types="node" />
+/// <reference types="node" />
 // ADR-GOV-014: REV ∩ LEXICON celiski testi - REQUIRED, fail = exit 1.
 // Kural: REV varsa ve LEXICON varsa, REV === LEXICON olmali.
 // REV iceride (export edilmemis) oldugu icin test, celiskiyi motor
