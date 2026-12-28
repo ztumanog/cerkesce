@@ -1,0 +1,22 @@
+grapheme,category,dialect_scope,expected_atomic,lexemes_ending_with_u_or_ue_impact,status_before,status_after,evidence_source,module_fix
+гу,digraph_labialized,COMMON,true,2212 total C+u lexemes (shared),SPLIT: г+у (NCP/MP/IH/Analyzer),PROTECTED: гу,Kumakhov 1989 gl1/gl4; Amaltus morf,phonology.ts + NounCaseParser + AdverbDecompiler + InflectionHandler + MorphemeParser + grammar.ts
+ку,digraph_labialized,COMMON,true,2212 total C+u lexemes (shared),SPLIT: к+у (NCP/MP/IH/Analyzer),PROTECTED: ку,Kumakhov 1989 gl1/gl4,phonology.ts + NounCaseParser + AdverbDecompiler + InflectionHandler + MorphemeParser + grammar.ts
+кӀу,trigraph_ejective_labialized,COMMON,true,2212 total C+u lexemes (shared),SPLIT: кӀ+у (NCP/ADV/IH/RE) & к+Ӏ+у (MP),PROTECTED: кӀу,Kumakhov 1989 gl4 s.166/245,phonology.ts (U+04C0 fix) + NCP + ADV + IH + MP + RootExtractor + grammar.ts
+ху,digraph_labialized,KBD,true,2212 total C+u lexemes (shared),SPLIT: х+у (NCP/ADV/IH/MP/Analyzer),PROTECTED: ху,Kumakhov 1989 gl4 s.166; grammar.ts missing,phonology.ts + grammar.ts + NCP + ADV + IH + MP
+гъу,trigraph_labialized,COMMON,true,2212 total C+u lexemes (shared),SPLIT: гъ+у (NCP/ADV/IH) & г+ъ+у (MP),PROTECTED: гъу,Kumakhov 1989 gl1 s.76-79,phonology.ts + NCP + ADV + IH + MP + grammar.ts
+хъу,trigraph_labialized,COMMON,true,2212 total C+u lexemes (shared),SPLIT: хъ+у (NCP/ADV/IH) & х+ъ+у (MP),PROTECTED: хъу,Kumakhov 1989 gl1; Amaltus morf,phonology.ts + NCP + ADV + IH + MP + grammar.ts
+къу,trigraph_labialized,COMMON,true,2212 total C+u lexemes (shared),SPLIT: къ+у (NCP/ADV/IH) & к+ъ+у (MP),PROTECTED: къу,Kumakhov 1989 gl1; Amaltus morf,phonology.ts + NCP + ADV + IH + MP + grammar.ts
+кхъу,quadgraph_labialized,KBD,true,2212 total C+u lexemes (shared),SPLIT: кхъ+у (NCP/ADV/IH) & к+х+ъ+у (MP),PROTECTED: кхъу,grammar.ts missing; Amaltus morf,phonology.ts + grammar.ts + NCP + ADV + IH + MP
+Ӏу,digraph_labialized,COMMON,true,2212 total C+u + 62 Ӏуэ- lexemes,SPLIT: Ӏ+у (NCP/IH/MP) & Ӏу+этэн (VPD/RE),PROTECTED: Ӏу (and Ӏуэ- not stripped),Kumakhov 1989 gl4 s.245,phonology.ts + VPD + RootExtractor + NCP + ADV + IH + MP
+шӀу,trigraph_ejective_labialized,ADY,true,2212 total C+u lexemes (shared),SPLIT: шӀ+у (NCP/ADV/IH) & ш+Ӏ+у (MP),PROTECTED: шӀу,grammar.ts missing; ADY orthography,phonology.ts + grammar.ts + NCP + ADV + IH + MP
+шъу,trigraph_labialized,ADY,true,2212 total C+u lexemes (shared),SPLIT: шъ+у (NCP/ADV/IH/Analyzer),PROTECTED: шъу,grammar.ts missing; ADY orthography,phonology.ts + grammar.ts + NCP + ADV + IH + MP
+тӀу,trigraph_ejective_labialized,COMMON,true,200 тӀ- lexemes + C+u,SPLIT: т+Ӏу (VPD) & тӀ+у (NCP/ADV/IH),PROTECTED: тӀу & тӀ,grammar.ts missing; Kumakhov 1989 gl1 s.76,phonology.ts + grammar.ts + VPD + NCP + ADV + IH + MP
+пӀу,trigraph_ejective_labialized,COMMON,true,2212 total C+u lexemes (shared),SPLIT: п+Ӏу (VPD Arkadiev) & пӀ+у (NCP/ADV/IH),PROTECTED: пӀу & пӀ,grammar.ts missing,phonology.ts + grammar.ts + VPD + NCP + ADV + IH + MP
+фӀ,digraph_ejective,KBD,true,334 фӀ- lexemes (172 verbs),SPLIT: ф+Ӏ (VPD person/Arkadiev),PROTECTED: фӀ (фӀэ- applicative restored),Amaltus morf; KBD orthography,phonology.ts (U+04C0 fix) + VerbPrefixDecompiler
+чӀэ,preverb_ady,ADY,true,79 чӀэ- lexemes (66 verbs),MISSING in VPD LOCATIVE_PREVERBS,SUPPORTED as separate ADY preverb (not merged with щӀэ),Kumakhov 1989 gl4 s.219-237,VerbPrefixDecompiler
+го,preverb_ady,ADY,true,78 го- lexemes (35 verbs),MISSING in VPD LOCATIVE_PREVERBS,SUPPORTED as separate ADY preverb (not merged with гуэ),ADY orthography; Kumakhov 1989 gl4 s.132,VerbPrefixDecompiler
+гъо/гъуэ,dialect_pair,ADY_vs_KBD,true,dialect correspondence,NO merge (kept distinct),PRESERVED distinct (no auto-merge),Task 129 §6; Kumakhov 1989,Verified in PhonologyMorphophonology129.test.ts
+ко/куэ,dialect_pair,ADY_vs_KBD,true,dialect correspondence,NO merge (kept distinct),PRESERVED distinct (no auto-merge),Task 129 §6; Kumakhov 1989,Verified in PhonologyMorphophonology129.test.ts
+кӀон/кӀуэн,dialect_pair,ADY_vs_KBD,true,dialect correspondence,NO merge (kept distinct),PRESERVED distinct (no auto-merge),Task 129 §6; Kumakhov 1989,Verified in PhonologyMorphophonology129.test.ts
+Ӏотэн/Ӏуэтэн,dialect_pair,ADY_vs_KBD,true,dialect correspondence,Ӏуэтэн falsely split Ӏу+этэн; Ӏотэн RE->R-IIE,PROTECTED (both intact; no merge),Kumakhov 1989 gl4 s.245,VerbPrefixDecompiler + RootExtractor
+госын/гуэсын,dialect_pair,ADY_vs_KBD,true,dialect correspondence,госын unparsed; гуэсын parsed,SEPARATE preverbs (го vs гуэ) -> shared bound root -сы,Kumakhov 1989 gl4 s.132,VerbPrefixDecompiler
