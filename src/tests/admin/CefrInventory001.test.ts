@@ -18,7 +18,7 @@ describe('CEFR-ADMIN-EXPORT-001', () => {
       .toEqual(['LINKED', 'NON_TAXONOMIC_FUNCTION_OR_MODIFIER']);
   });
 
-  it('join semantiği H8 ile aynı (KBD 788 variants + 14 dialect = 802 / ADY 782 / lexemesiz 1)', () => {
+  it('join semantiği H8 ile aynı (KBD 788 variants + 14 dialect = 802 / ADY 783 / lexemesiz 1)', () => {
     const perConcept = new Map<string, { kbd: boolean; ady: boolean; kbdSource: string | null; adySource: string | null }>();
     for (const r of inv.rows) {
       const c = perConcept.get(r.conceptId) ?? {
@@ -35,8 +35,8 @@ describe('CEFR-ADMIN-EXPORT-001', () => {
     expect(v.filter((x) => x.kbd).length).toBe(802);
     expect(v.filter((x) => x.kbdSource === 'variants').length).toBe(788);
     expect(v.filter((x) => x.kbdSource === 'dialect').length).toBe(14);
-    expect(v.filter((x) => x.ady).length).toBe(782);
-    expect(v.filter((x) => x.adySource === 'variants').length).toBe(782);
+    expect(v.filter((x) => x.ady).length).toBe(783);
+    expect(v.filter((x) => x.adySource === 'variants').length).toBe(783);
     expect(inv.summary.missing.lexemes).toBe(1);
     expect(inv.summary.missing.tr).toBe(1);
   });

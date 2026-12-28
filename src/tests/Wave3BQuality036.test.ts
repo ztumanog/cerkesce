@@ -34,11 +34,11 @@ describe('TASK-WAVE-3B-036 — POS, Homonim ve Rusça Parser Kalitesi', () => {
   const groupsByConcept = getProjectedGroups();
 
   it('1) kanonik sayılar değişmeden korunur', () => {
-    expect(lexemes).toHaveLength(48906);
-    expect(lexemes.filter((l) => l.dialect === 'ADY')).toHaveLength(9474);
+    expect(lexemes).toHaveLength(49028);
+    expect(lexemes.filter((l) => l.dialect === 'ADY')).toHaveLength(9596);
     expect(lexemes.filter((l) => l.dialect === 'KBD')).toHaveLength(33243);
     expect(lexemes.filter((l) => l.dialect === 'COMMON')).toHaveLength(6189);
-    expect(concepts.filter((c) => c.status === 'active')).toHaveLength(17882);
+    expect(concepts.filter((c) => c.status === 'active')).toHaveLength(17916);
     expect(roots).toHaveLength(4671);
     expect(families).toHaveLength(7951);
     expect(wordFamilies).toHaveLength(7951);

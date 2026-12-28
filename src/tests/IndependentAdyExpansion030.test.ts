@@ -94,14 +94,14 @@ describe('TASK-ADY-EXPANSION-030 — 50 Kaynaklı Bağımsız ADY Lexeme Genişl
   const groupsByConcept = getProjectedGroups();
 
   it('1) kanonik sayılar hedef değerlerle birebir eşleşir', () => {
-    expect(lexemes).toHaveLength(48906);
-    expect(lexemes.filter((l) => l.dialect === 'ADY')).toHaveLength(9474);
+    expect(lexemes).toHaveLength(49028);
+    expect(lexemes.filter((l) => l.dialect === 'ADY')).toHaveLength(9596);
     expect(lexemes.filter((l) => l.dialect === 'KBD')).toHaveLength(33243);
     expect(lexemes.filter((l) => l.dialect === 'COMMON')).toHaveLength(6189);
     expect(roots).toHaveLength(4671);
     expect(families).toHaveLength(7951);
     expect(wordFamilies).toHaveLength(7951);
-    expect(activeConcepts).toHaveLength(17882);
+    expect(activeConcepts).toHaveLength(17916);
     expect(morphemes).toHaveLength(373);
   });
 

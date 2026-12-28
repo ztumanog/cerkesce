@@ -189,4 +189,28 @@ describe('AG-DICT-ADY-EXPANSION-121 (kalan 490 ADY HOLD adayı)', () => {
     expect(new Set(lexemes.map((l) => l.id)).size).toBe(lexemes.length);
     expect(new Set(concepts.map((c) => c.id)).size).toBe(concepts.length);
   });
+
+  it('6) envanter: 121 sonrası 49.028 lexeme / 9.596 ADY / 17.916 concept', () => {
+    expect(lexemes).toHaveLength(49028);
+    const dist: Record<string, number> = {};
+    for (const l of lexemes) dist[l.dialect] = (dist[l.dialect] ?? 0) + 1;
+    expect(dist).toEqual({ ADY: 9596, KBD: 33243, COMMON: 6189 });
+    expect(concepts).toHaveLength(17916);
+    expect(activeConcepts.size).toBe(17916);
+  });
+
+  it('7) yeni 121 concept AR etiketi yalnız kaynak ar varsa yazılır', () => {
+    // AR'li 121 lexeme sayısı kaynak attestasyonu kadardır (Lash 2013)
+    const arLexemes = harvest121.filter((l) => (l.ar ?? '').trim().length > 0);
+    expect(arLexemes).toHaveLength(imports.filter((d) => d.ar.trim().length > 0).length);
+    expect(arLexemes.length).toBe(24);
+    for (const row of imports.filter((d) => d.concept_origin === 'new_121')) {
+      const c = activeConcepts.get(row.concept_id)!;
+      if (row.concept_ar.trim().length > 0) {
+        expect(c.ar).toBe(row.concept_ar);
+      } else {
+        expect(c.ar).toBeUndefined();
+      }
+    }
+  });
 });

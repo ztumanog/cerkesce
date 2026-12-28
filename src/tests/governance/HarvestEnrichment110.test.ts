@@ -150,18 +150,25 @@ describe('AG-DICT-ADY-HARVEST-ENRICHMENT-110 regression checks', () => {
   const concepts = JSON.parse(fs.readFileSync(CONCEPTS_PATH, 'utf-8')) as ConceptShape[];
   const conceptById = new Map(concepts.map((c) => [c.id, c]));
   const decisions = parseDecisions();
-  const harvest = lexemes.filter((l) => l.id.startsWith('L-HARVEST-ADY-'));
+  // 121 expansion batch'leri ayrı test dosyasında kapsanır (AdyExpansion121.test.ts)
+  const harvest = lexemes.filter((l) => l.id.startsWith('L-HARVEST-ADY-') && !(l.notes ?? '').includes('AG-DICT-ADY-EXPANSION-121'));
   const phase2Harvest = harvest.filter((l) => (l.notes ?? '').includes('phase=2_sense_review'));
   const IMPORTED_116 = new Set(['L-HARVEST-ADY-00498','L-HARVEST-ADY-00546','L-HARVEST-ADY-00977','L-HARVEST-ADY-00985','L-HARVEST-ADY-01237','L-HARVEST-ADY-01318','L-HARVEST-ADY-01341']);
   const phase1Harvest = harvest.filter((l) => !(l.notes ?? '').includes('phase=2_sense_review') && !IMPORTED_116.has(l.id));
+  // 121 expansion batch'leri 110'un SENSE_REVIEW HOLD havuzundan kalan 490 adaydan 122'sini ekledi
+  const IMPORTED_121 = new Set(
+    lexemes
+      .filter((l) => (l.notes ?? '').includes('AG-DICT-ADY-EXPANSION-121'))
+      .map((l) => l.id),
+  );
   const finalDecisions = parseDecisions(FINAL_DECISIONS_PATH);
 
-  it('1) preserves exact canonical inventory after phase 2 (48,905 lexemes / 9,468 ADY / 17,883 concepts)', () => {
-    expect(lexemes).toHaveLength(48906);
+  it('1) preserves exact canonical inventory after phase 2 (+ 121 expansion; 49,028 lexemes / 9,596 ADY / 17,916 concepts)', () => {
+    expect(lexemes).toHaveLength(49028);
     const dist = { ADY: 0, KBD: 0, COMMON: 0 } as Record<string, number>;
     for (const l of lexemes) dist[l.dialect] = (dist[l.dialect] ?? 0) + 1;
-    expect(dist).toEqual({ ADY: 9474, KBD: 33243, COMMON: 6189 });
-    expect(concepts).toHaveLength(17882);
+    expect(dist).toEqual({ ADY: 9596, KBD: 33243, COMMON: 6189 });
+    expect(concepts).toHaveLength(17916);
     expect(phase1Harvest).toHaveLength(127);
     expect(phase2Harvest).toHaveLength(49);
     expect(harvest).toHaveLength(183); // 176 (110) + 7 (116 P1-C)
@@ -254,7 +261,7 @@ describe('AG-DICT-ADY-HARVEST-ENRICHMENT-110 regression checks', () => {
     expect(p2Approved.map((d) => d.candidate_id).sort()).toEqual(phase2Harvest.map((h) => h.id).sort());
     for (const row of p2Hold) {
       expect(row.reasons.trim().length, row.candidate_id).toBeGreaterThan(0);
-      expect(byId.has(row.candidate_id), `${row.candidate_id} must stay HOLD`).toBe(IMPORTED_116.has(row.candidate_id));
+      expect(byId.has(row.candidate_id), `${row.candidate_id} must stay HOLD`).toBe(IMPORTED_116.has(row.candidate_id) || IMPORTED_121.has(row.candidate_id));
     }
     expect(p2Approved.filter((d) => d.batch_id === 'phase2_batch1')).toHaveLength(25);
     expect(p2Approved.filter((d) => d.batch_id === 'phase2_batch2')).toHaveLength(24);

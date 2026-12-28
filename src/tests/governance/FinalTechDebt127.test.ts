@@ -54,7 +54,8 @@ describe('AG-DICT-127 — Concept EN/AR, RU stubs, Root IPA, ESLint 9 & baseline
     const enEmpty = concepts.filter((c) => !nonEmpty(c.en)).length;
     const arEmpty = concepts.filter((c) => !nonEmpty(c.ar)).length;
     expect(enEmpty).toBeLessThanOrEqual(1234);
-    expect(arEmpty).toBeLessThanOrEqual(2427);
+    // 121 (AG-DICT-ADY-EXPANSION-121) 34 yeni concept ekledi; 13'ü kaynaklı AR taşır, 21'i AR'siz (2427 + 21 = 2448)
+    expect(arEmpty).toBeLessThanOrEqual(2448);
 
     // Ensure Arabic field contains actual Arabic script and zero Cyrillic/Latin
     const arScriptRe = /[\u0600-\u06FF]/;
