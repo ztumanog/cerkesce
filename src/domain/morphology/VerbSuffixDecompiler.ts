@@ -71,9 +71,11 @@ export class VerbSuffixDecompiler {
     } else if (stem.endsWith('рэп') && stem.length - 3 >= 2) {
       takeEnd(1, 'negative', 'Olumsuzluk Eki (ADY -п)', 'ADY', SOURCE_REFS.GUNCHOKOVA_TERCHUKOVA_2010);
       takeEnd(2, 'verb_suffix', 'Dinamik Şimdiki Zaman Eki (ADY -рэ)', 'ADY', SOURCE_REFS.ROGAVA_KERASHEVA_1966);
+    } else if (stem.endsWith('щтэп') && stem.length - 4 >= 2) {
+      takeEnd(2, 'negative', 'Olumsuzluk Eki (ADY -эп)', 'ADY', SOURCE_REFS.GUNCHOKOVA_TERCHUKOVA_2010);
+      takeEnd(2, 'future_tense', 'Gelecek Zaman Eki (ADY -щт)', 'ADY', SOURCE_REFS.ROGAVA_KERASHEVA_1966);
     } else {
       const finiteRules: Array<[string, VerbSuffix['type'], string, VerbSuffix['dialect'], string]> = [
-        ['щтэп', 'negative', 'Olumsuz Gelecek Zaman Eki', 'KBD', SOURCE_REFS.KUMAKHOV_2013],
         ['къым', 'negative', 'Olumsuzluk Eki', 'KBD', SOURCE_REFS.KUMAKHOV_2013],
         ['теп', 'negative', 'Geçmiş Zaman Olumsuzluk Eki', 'COMMON', SOURCE_REFS.KUMAKHOV_1989],
         ['тэп', 'negative', 'Sürekli Geçmiş Olumsuzluk Eki', 'COMMON', SOURCE_REFS.KUMAKHOV_1989],
@@ -174,13 +176,12 @@ export class VerbSuffixDecompiler {
       const canStripModal = (sufLen: number): boolean => {
         if (stem.length - sufLen < 2) return false;
         if (splitsCircassianGrapheme(stem, stem.length - sufLen)) return false;
+        // 'лъэф' / 'лъэшъу' (sürüklemek) kök sonu olduğundan yeterlilik eki (-ф / -шъу) değildir
+        if (stem.endsWith('лъэшъу') || stem.endsWith('лъэф')) return false;
         if (isAttested) {
           const wholeIsAttested = isAttested(stem);
           const baseIsAttested = isAttested(stem.slice(0, -sufLen));
           if (wholeIsAttested && !baseIsAttested) return false;
-          if (!baseIsAttested && suffixes.length > 0 && stem.endsWith('лъэшъу')) return false;
-        } else if (stem.endsWith('лъэшъу') || stem.endsWith('лъэф')) {
-          return false;
         }
         return true;
       };
