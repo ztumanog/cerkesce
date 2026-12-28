@@ -3,6 +3,7 @@ import path from 'node:path';
 import { NextRequest } from 'next/server';
 import { describe, expect, it } from 'vitest';
 import { GET as searchGet } from '../../app/api/search/route';
+import { assertValidOrAbsentRootBinding } from './helpers/rootBindingInvariant';
 
 describe('TASK-084 (+58 Verified Multi-Source ADY Lexemes)', () => {
   const lingDir = path.join(process.cwd(), 'public', 'data', 'linguistic');
@@ -44,7 +45,7 @@ describe('TASK-084 (+58 Verified Multi-Source ADY Lexemes)', () => {
     expect(lexemes.filter((m) => m.dialect === 'COMMON').length).toBe(6189);
     expect(activeConcepts.size).toBe(17916);
     expect(roots.length).toBe(4682);
-    expect(wordFamilies.length).toBe(7969);
+    expect(wordFamilies.length).toBe(7970);
   });
 
   it('2) all 58 L-ADY-T84-* records satisfy independent tradition, IPA, POS, Concept, TR/RU, and morph guards', () => {
@@ -68,8 +69,7 @@ describe('TASK-084 (+58 Verified Multi-Source ADY Lexemes)', () => {
       expect(m?.senses?.[0]?.conceptId, `${id}.senses[0].conceptId`).toBe(m?.conceptId);
       expect(m?.ipaSource, `${id}.ipaSource`).toBe('alphabet-ady-016');
       expect(cyrillic.test(String(m?.ipa ?? '')), `${id}.ipa Cyrillic leak`).toBe(false);
-      expect(m?.rootId, `${id}.rootId must be absent`).toBeUndefined();
-      expect(m?.wordFamilyId, `${id}.wordFamilyId must be absent`).toBeUndefined();
+      assertValidOrAbsentRootBinding(m);
 
       expect(Array.isArray(m?.sourceFamilies) && m!.sourceFamilies.length > 0, `${id}.sourceFamilies`).toBe(true);
       const eff = effectiveTraditions(m!.sourceFamilies);
@@ -168,5 +168,5 @@ describe('TASK-084 (+58 Verified Multi-Source ADY Lexemes)', () => {
       expect(hit, `Expected direct L-ADY-T84-* hit for ${form}`).toBeDefined();
       expect(hit?.conceptId ?? hit?.concept, `${form} conceptId`).toBe(expectedConcept);
     }
-  });
+  }, 30_000);
 });

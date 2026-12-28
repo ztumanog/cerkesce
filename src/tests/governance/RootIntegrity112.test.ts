@@ -49,20 +49,20 @@ describe('AG-DICT-ROOT-INTEGRITY-112 — verified root defects and 4-file sync',
   const famById = new Map(fams.map((f) => [f.id, f]));
 
   it('1) preserves canonical counts and dialect distribution', () => {
-    expect(lexemes).toHaveLength(49044);
+    expect(lexemes).toHaveLength(49099);
     expect(roots).toHaveLength(4682);
-    expect(wfs).toHaveLength(7969);
-    expect(fams).toHaveLength(7969);
+    expect(wfs).toHaveLength(7970);
+    expect(fams).toHaveLength(7970);
     const dist = { ADY: 0, KBD: 0, COMMON: 0 } as Record<string, number>;
     for (const l of lexemes) dist[l.dialect] = (dist[l.dialect] ?? 0) + 1;
-    expect(dist).toEqual({ ADY: 9612, KBD: 33243, COMMON: 6189 });
+    expect(dist).toEqual({ ADY: 9667, KBD: 33243, COMMON: 6189 });
   });
 
   it('2) fixes R-EB primaryMeaning while keeping ебэн unlinked from R-EB', () => {
     const reb = rootById.get('R-EB')!;
     expect(reb.form).toBe('Ӏэб');
     expect(reb.primaryMeaning).toBe('el uzatmak, dokunmak');
-    expect(reb.lexemeIds).toHaveLength(59);
+    expect(reb.lexemeIds).toHaveLength(49);
 
     const z = lexById.get('L-WIKT-KBD-34310')!;
     expect(z.rootId).toBe('R-EB');
@@ -123,7 +123,7 @@ describe('AG-DICT-ROOT-INTEGRITY-112 — verified root defects and 4-file sync',
 
   it('5) keeps хэзых off R-ZYX and keeps къыӀущӀэн held for ROOT_SENSE_REVIEW', () => {
     const khezykh = lexById.get('L-KHEZYKH')!;
-    expect(khezykh.rootId).toBe('R-X');
+    expect(khezykh.rootId).toBe('R-KHEKH');
     expect(khezykh.wordFamilyId).toBe('WF-KHEKH');
     expect(rootById.get('R-ZYX')!.lexemeIds.includes('L-KHEZYKH')).toBe(false);
 

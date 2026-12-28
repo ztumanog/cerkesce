@@ -6,6 +6,7 @@ import KavramlarPage from '../../app/kavramlar/page';
 import { GET as searchGet } from '../../app/api/search/route';
 import type { ConceptTranslationGroup } from '@/lib/concept/kavramlarModel';
 import { buildLexemeIndex, normKey } from '@/lib/lexemeIndex';
+import { assertValidOrAbsentRootBinding } from './helpers/rootBindingInvariant';
 
 const LING_DIR = path.join(process.cwd(), 'public', 'data', 'linguistic');
 
@@ -128,8 +129,8 @@ describe('TASK-ADY-EXPANSION-035 — 76 Kaynaklı Bağımsız ADY Lexeme Genişl
     expect(lexemes.filter((l) => l.dialect === 'KBD')).toHaveLength(33243);
     expect(lexemes.filter((l) => l.dialect === 'COMMON')).toHaveLength(6189);
     expect(roots).toHaveLength(4682);
-    expect(families).toHaveLength(7969);
-    expect(wordFamilies).toHaveLength(7969);
+    expect(families).toHaveLength(7970);
+    expect(wordFamilies).toHaveLength(7970);
     expect(activeConcepts).toHaveLength(17916);
     expect(morphemes).toHaveLength(373);
   });
@@ -151,9 +152,7 @@ describe('TASK-ADY-EXPANSION-035 — 76 Kaynaklı Bağımsız ADY Lexeme Genişl
       expect(Array.isArray(lx?.sources) && lx.sources.length >= 4).toBe(true);
       expect(typeof lx?.ipa === 'string' && lx.ipa.length >= 3).toBe(true);
       expect(cyrRe.test(String(lx?.ipa ?? ''))).toBe(false);
-      expect(lx?.rootId).toBeUndefined();
-      expect(lx?.rootIds).toBeUndefined();
-      expect(lx?.wordFamilyId).toBeUndefined();
+      assertValidOrAbsentRootBinding(lx);
       expect(lx?.derivation).toBeUndefined();
     }
   });

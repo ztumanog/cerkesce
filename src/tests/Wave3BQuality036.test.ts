@@ -3,6 +3,7 @@ import path from 'node:path';
 import { describe, expect, it } from 'vitest';
 import KavramlarPage from '../../app/kavramlar/page';
 import type { ConceptTranslationGroup } from '@/lib/concept/kavramlarModel';
+import { assertValidOrAbsentRootBinding } from './helpers/rootBindingInvariant';
 
 const LING_DIR = path.join(process.cwd(), 'public', 'data', 'linguistic');
 
@@ -40,8 +41,8 @@ describe('TASK-WAVE-3B-036 — POS, Homonim ve Rusça Parser Kalitesi', () => {
     expect(lexemes.filter((l) => l.dialect === 'COMMON')).toHaveLength(6189);
     expect(concepts.filter((c) => c.status === 'active')).toHaveLength(17916);
     expect(roots).toHaveLength(4682);
-    expect(families).toHaveLength(7969);
-    expect(wordFamilies).toHaveLength(7969);
+    expect(families).toHaveLength(7970);
+    expect(wordFamilies).toHaveLength(7970);
     expect(morphemes).toHaveLength(373);
   });
 
@@ -107,8 +108,7 @@ describe('TASK-WAVE-3B-036 — POS, Homonim ve Rusça Parser Kalitesi', () => {
     expect(exp35).toHaveLength(76);
     for (const lx of exp35) {
       expect(lx.dialect).toBe('ADY');
-      expect(lx.rootId).toBeUndefined();
-      expect(lx.wordFamilyId).toBeUndefined();
+      assertValidOrAbsentRootBinding(lx);
     }
   });
 });

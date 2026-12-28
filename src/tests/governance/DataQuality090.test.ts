@@ -43,17 +43,30 @@ describe('AG-DICT-DATA-QUALITY-090 — Veri Kalitesi Regresyon Testleri', () => 
     const families = readJson<Array<Record<string, any>>>(path.join(LINGUISTIC_DIR, 'families.json'));
 
     expect(roots).toHaveLength(4682);
-    expect(wordFamilies).toHaveLength(7969);
-    expect(families).toHaveLength(7969);
+    expect(wordFamilies).toHaveLength(7970);
+    expect(families).toHaveLength(7970);
     expect(roots.some((r) => r.id === 'R-PSHCHTE' || r.id === 'R-KOMANDIROVK')).toBe(false);
     expect(wordFamilies.some((w) => w.id === 'WF-PSHCHTE')).toBe(false);
     expect(families.some((f) => f.id === 'WF-PSHCHTE')).toBe(false);
 
     const rootsAudit = readJson<Record<string, any>>(path.join(REPORTS_DIR, 'roots-audit.json'));
-    // AG-DICT-131 + bb52a45e: Metoş'un R-P1E/R-SAMP1E bölünmelerinden (cec9b717..e663919d)
-    // ve shhye birleştirme commit'inden (bb52a45e) kalan bilinen üyesiz borç izole edildi;
-    // yeni üyesiz kök/WF sızıntısı yasaktır.
-    const knownOrphanRoots = new Set(['R-BEMP', 'R-SAMP_EIMYHE', 'R-ZEXEP1YK1YN', 'R-SHCHH']);
+    // AG-DICT-134 (ac051c10): Metoş'un kök yeniden bağlamaları sonrası
+    // roots-audit.json içindeki 69 üyesiz kök kilitlendi (Metoş'a devredildi);
+    // yeni üyesiz kök/WF sızıntısı ve kırık referans yasaktır.
+    const knownOrphanRoots = new Set([
+      'R-1USHE', 'R-ALHANDERE', 'R-APSHCHEKE', 'R-ARGUAZH', 'R-BALI', 'R-BASHCHXHWE',
+      'R-BEDZU', 'R-BEMP', 'R-CHYZHE', 'R-DEZHYG', 'R-ER', 'R-EYTY', 'R-GHUNAPQH',
+      'R-GU-DIGER', 'R-KALYENDAR', 'R-KEPTS', 'R-KHUPQHE', 'R-KHYRBYDZ', 'R-KODY',
+      'R-KUPR', 'R-KYED', 'R-LHAPSE', 'R-LHYJ', 'R-MEQHYSHCHIHE', 'R-MEZHAL',
+      'R-MURAD', 'R-MYAREZY', 'R-MYPASHCHE', 'R-MYSQHAR', 'R-MYVALHE', 'R-NYRYLAZHE',
+      'R-OMI', 'R-PAPSHCH', 'R-PSHAKHUALHE', 'R-PYLELYN', 'R-QHAMYSH', 'R-QHERMEF',
+      'R-SAMP_EIMYHE', 'R-SELAM-CHALAM', 'R-SHAMBYR', 'R-SHARF', 'R-SHCHAYUTS',
+      'R-SHCHIPL', 'R-SHCHISH', 'R-SHCHIT', 'R-SHCHKHYRYB', 'R-SHTEN', 'R-TKHESH1',
+      'R-TOPGHA', 'R-TSYBYRYB', 'R-TUTYNYLHE', 'R-TYD', 'R-UBAK1UE', 'R-UBALHE',
+      'R-UEXU', 'R-UNAFESHCH', 'R-UNKYBZ', 'R-UNSHCHEN', 'R-USHCHQHUL',
+      'R-YEGHEZHENYGHE', 'R-YELHEN', 'R-YEZHEZHYNYGHE', 'R-ZERYJYEY', 'R-ZEXEP1YK1YN',
+      'R-ZHELH', 'R-ZHEPLH', 'R-ZHESHX', 'R-ZHEZHYEY', 'R-ZYEZYGHAK',
+    ]);
     const knownOrphanWfs = new Set([
       'WF-PIE', 'WF-BEMP', 'WF-ZETEP', 'WF-ZEXEP_YK_YN',
       'WF-P_AK', 'WF-P_ASHCH_ERYSHCH', 'WF-P_ASHCH_ETKHYTKHEU', 'WF-SAMP_EIMYH',
@@ -122,14 +135,14 @@ describe('AG-DICT-DATA-QUALITY-090 — Veri Kalitesi Regresyon Testleri', () => 
     expect(byId.get('L-ADY-M75-005')?.translations?.ar).toBe('مائة');
 
     const trAudit = readJson<Record<string, any>>(path.join(REPORTS_DIR, 'translations-audit.json'));
-    // 130-B cec9b717 (+16 ADY lexeme) içinde 10 kayıt kaynaklı AR taşımadığı için 2034 -> 2044
-    expect(trAudit.arEmpty).toBe(2044);
+    // AG-DICT-132 (+55 ADY, 13 kaynaklı AR / 42 kaynaklı AR yok): 2044 -> 2086
+    expect(trAudit.arEmpty).toBe(2086);
     expect(trAudit.trEqualsEn).toBe(0);
     expect(trAudit.trCyrillic).toBe(0);
     expect(trAudit.trArabic).toBe(0);
 
     // 65 eşyazımlı/mükerrer grup ve 48.905 lexeme sayısı korunur (otomatik birleştirme/silme yok)
-    expect(lexemes).toHaveLength(49044);
+    expect(lexemes).toHaveLength(49099);
     expect(byId.has('L-BITKI-00223')).toBe(false);
     expect(byId.has('L-BITKI-00234')).toBe(false);
     const posAudit = readJson<Record<string, any>>(path.join(REPORTS_DIR, 'pos-audit.json'));

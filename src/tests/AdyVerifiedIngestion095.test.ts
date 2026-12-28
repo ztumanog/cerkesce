@@ -7,6 +7,7 @@ import {
   resolveLexemeSources,
 } from '@/lib/normalizers/lexemeProvenanceResolver';
 import { GET as searchGet } from '../../app/api/search/route';
+import { assertValidOrAbsentRootBinding } from './helpers/rootBindingInvariant';
 
 const EXCLUDED_REVIEW_IDS = [
   'L-ADY-T94-026',
@@ -54,7 +55,7 @@ describe('TASK-095 (+61 Verified ADY Lexemes: 57 TASK-094 + 4 TASK-093H)', () =>
     expect(lexemes.filter((m) => m.dialect === 'COMMON').length).toBe(6189);
     expect(activeConcepts.size).toBe(17916);
     expect(roots.length).toBe(4682);
-    expect(wordFamilies.length).toBe(7969);
+    expect(wordFamilies.length).toBe(7970);
     expect(morphemes.length).toBe(373);
   });
 
@@ -86,8 +87,7 @@ describe('TASK-095 (+61 Verified ADY Lexemes: 57 TASK-094 + 4 TASK-093H)', () =>
       expect(m.senses?.[0]?.conceptId, `${id}.senses[0].conceptId`).toBe(m.conceptId);
       expect(m.ipaSource, `${id}.ipaSource`).toBe('alphabet-ady-016');
       expect(cyrillic.test(String(m.ipa ?? '')), `${id}.ipa Cyrillic leak`).toBe(false);
-      expect(m.rootId, `${id}.rootId must be absent`).toBeUndefined();
-      expect(m.wordFamilyId, `${id}.wordFamilyId must be absent`).toBeUndefined();
+      assertValidOrAbsentRootBinding(m);
 
       const resolved = resolveLexemeSources(m.sources ?? []);
       expect(

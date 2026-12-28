@@ -1,6 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { describe, expect, it } from 'vitest';
+import { assertValidOrAbsentRootBinding } from '../helpers/rootBindingInvariant';
 
 const REPO_ROOT = process.cwd();
 const LEXEMES_PATH = path.join(REPO_ROOT, 'public/data/linguistic/lexemes.json');
@@ -138,8 +139,7 @@ describe('AG-DICT-ADY-EXPANSION-121 (kalan 490 ADY HOLD adayı)', () => {
       expect(l.senses![0].conceptIds).toEqual([l.conceptId]);
       expect(Array.isArray(l.sources) && l.sources.length > 0).toBe(true);
       expect(l.relatedConcepts).toEqual([]);
-      expect(l.rootId).toBeUndefined();
-      expect(l.wordFamilyId).toBeUndefined();
+      assertValidOrAbsentRootBinding(l);
       expect(l.notes).toContain(`candidate=${l.id};`);
       expect(l.notes).toContain(`concept=${l.conceptId};`);
       expect(l.notes).toContain('source=AG-DICT-HARVEST-READY-106;');
@@ -191,10 +191,10 @@ describe('AG-DICT-ADY-EXPANSION-121 (kalan 490 ADY HOLD adayı)', () => {
   });
 
   it('6) envanter: 121 sonrası 49.028 lexeme / 9.596 ADY / 17.916 concept', () => {
-    expect(lexemes).toHaveLength(49044);
+    expect(lexemes).toHaveLength(49099);
     const dist: Record<string, number> = {};
     for (const l of lexemes) dist[l.dialect] = (dist[l.dialect] ?? 0) + 1;
-    expect(dist).toEqual({ ADY: 9612, KBD: 33243, COMMON: 6189 });
+    expect(dist).toEqual({ ADY: 9667, KBD: 33243, COMMON: 6189 });
     expect(concepts).toHaveLength(17916);
     expect(activeConcepts.size).toBe(17916);
   });

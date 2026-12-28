@@ -3,6 +3,7 @@ import path from 'node:path';
 import { NextRequest } from 'next/server';
 import { describe, expect, it } from 'vitest';
 import { GET as searchGet } from '../../app/api/search/route';
+import { assertValidOrAbsentRootBinding } from './helpers/rootBindingInvariant';
 
 describe('TASK-ADY-SEMANTIC-MASS-EXPANSION-077 (+149 Attested ADY Lexemes)', () => {
   const lingDir = path.join(process.cwd(), 'public', 'data', 'linguistic');
@@ -52,8 +53,7 @@ describe('TASK-ADY-SEMANTIC-MASS-EXPANSION-077 (+149 Attested ADY Lexemes)', () 
       expect(forbiddenConcepts.has(m?.conceptId), `${id} forbidden concept ${m?.conceptId}`).toBe(false);
       expect(m?.senses?.[0]?.conceptId, `${id}.senses[0].conceptId`).toBe(m?.conceptId);
       expect(m?.ipaSource, `${id}.ipaSource`).toBe('alphabet-ady-016');
-      expect(m?.rootId, `${id}.rootId must be absent`).toBeUndefined();
-      expect(m?.wordFamilyId, `${id}.wordFamilyId must be absent`).toBeUndefined();
+      assertValidOrAbsentRootBinding(m);
 
       const minSrc = i <= 57 ? 4 : 2;
       expect(Array.isArray(m?.sources) ? m!.sources.length : 0, `${id} sources`).toBeGreaterThanOrEqual(minSrc);

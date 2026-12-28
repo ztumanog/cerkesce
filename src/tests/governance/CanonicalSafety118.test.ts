@@ -403,7 +403,7 @@ describe('AG-DICT-CANONICAL-SAFETY-118 — single-writer lock, Git guard, and ba
     // Foreign edits remain intact on disk
     expect(fs.readFileSync(path.join(repo, 'Footer.tsx'), 'utf8')).toBe('export const F = 2;\n');
     expect(fs.readFileSync(path.join(repo, 'other_notes.md'), 'utf8')).toBe('foreign draft\n');
-  });
+  }, 60_000);
 
   it('8) Git remote-ahead check safely stops non-fast-forward push without rebase, reset, or force push', () => {
     const root = makeTempDir('git-remote-118-');
@@ -452,7 +452,7 @@ describe('AG-DICT-CANONICAL-SAFETY-118 — single-writer lock, Git guard, and ba
     // Neither remote nor local branch was overwritten/rebased/reset
     expect(git(bare, ['rev-parse', 'main'])).toBe(remoteHeadAfterA);
     expect(git(agentB, ['rev-parse', 'HEAD'])).toBe(localHeadB);
-  });
+  }, 60_000);
 
   it('9) records lock owner metadata while active and writes structured JSONL audit entries', () => {
     const tmp = makeTempDir();

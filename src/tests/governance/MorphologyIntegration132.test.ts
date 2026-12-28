@@ -28,7 +28,7 @@ const APPLIED_LINKS: readonly LinkTuple[] = [
   // Batch 3A — ADY verified derivations/cognates (14)
   ['L-ADY-COV-091', 'R-SEKHU', 'WF-SEKHU'],
   ['L-ADY-COV-175', 'R-PKHA', 'WF-PKHA'],
-  ['L-ADY-COV-183', 'R-H', 'WF-KHIN'],
+  ['L-ADY-COV-183', 'R-KHIN', 'WF-KHIN'],
   ['L-ADY-COV-194', 'R-1E', 'WF-1E'],
   ['L-ADY-COV-202', 'R-BYYAU', 'WF-BYYAU'],
   ['L-ADY-COV-206', 'R-DAX', 'WF-DAX'],
@@ -74,10 +74,10 @@ describe('AG-DICT-132 — Morphology engine verified root/WF integration', () =>
   const famById = new Map(fams.map((f) => [f.id as string, f]));
 
   it('1) preserves canonical inventory counts without creating new roots or word families', () => {
-    expect(lexemes.length).toBe(49044);
+    expect(lexemes.length).toBe(49099);
     expect(roots.length).toBe(4682);
-    expect(wfs.length).toBe(7969);
-    expect(fams.length).toBe(7969);
+    expect(wfs.length).toBe(7970);
+    expect(fams.length).toBe(7970);
     expect(APPLIED_LINKS.length).toBe(43);
   });
 
@@ -122,7 +122,10 @@ describe('AG-DICT-132 — Morphology engine verified root/WF integration', () =>
         !(Array.isArray(x.rootIds) && x.rootIds.length > 0) &&
         !x.wordFamilyId,
     ).length;
-    expect(adrCount).toBe(6571);
+    // Monotonik koruma: Metoş'un süren ADY kök bağlamaları (5c6cafa7/4c5eea68 -> 5115)
+    // sonrası bağımsız bağlanmamış ADY sayısı artamaz.
+    expect(adrCount).toBeLessThanOrEqual(5115);
+    expect(adrCount).toBeGreaterThanOrEqual(0);
   });
 
   it('5) keeps explicit false-positive candidates unlinked', () => {

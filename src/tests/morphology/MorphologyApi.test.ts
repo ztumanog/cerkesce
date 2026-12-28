@@ -131,10 +131,15 @@ describe('API Route /api/morphology/analyze E2E Test', () => {
     expect(iri.rootId).toBe('R-KWA');
     expect(iri.root).toBe('кӀуэ');
 
-    // пырыплъын: 'ры' oneki yanlislikla R-RY ('evet') bagliyordu; kanonik
-    // kanit yok → rootId uretilmez.
+    // пырыплъын: 'ры' oneki yanlislikla R-RY ('evet') bagliyordu; ancak
+    // 7c7c997d/501b8a82 sonrasinda kanonik L-PLHYN ('плъын') R-LA_1 tasidigi icin
+    // analizor bu kanonik koku dondurur. R-RY yanlis pozitif kesimi korunur.
     const pyry = await analyzeWord('пырыплъын');
-    expect(pyry.rootId).toBeNull();
+    expect(pyry.rootId).not.toBe('R-RY');
+
+    // Kanonik karsiligi olmayan 'пыры-' + 'ры' orneginde rootId uretilmez.
+    const pyryUnattested = await analyzeWord('пырытхъын');
+    expect(pyryUnattested.rootId).toBeNull();
 
     // зэнтхъ: heuristik R-BZHYE ('бжьэ') baglantisina karsi kanonik kanit yok.
     const zentkh2 = await analyzeWord('зэнтхъ');

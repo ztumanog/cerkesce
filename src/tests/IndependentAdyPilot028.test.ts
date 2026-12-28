@@ -4,6 +4,7 @@ import { describe, expect, it } from 'vitest';
 import KavramlarPage from '../../app/kavramlar/page';
 import type { ConceptTranslationGroup } from '@/lib/concept/kavramlarModel';
 import { buildLexemeIndex, normKey } from '@/lib/lexemeIndex';
+import { assertValidOrAbsentRootBinding } from './helpers/rootBindingInvariant';
 
 const LING_DIR = path.join(process.cwd(), 'public', 'data', 'linguistic');
 
@@ -42,8 +43,8 @@ describe('TASK-INDEPENDENT-ADY-PILOT-028 — Bağımsız ADY Lexeme Pilotu', () 
     expect(lexemes.filter((l) => l.dialect === 'KBD')).toHaveLength(33243);
     expect(lexemes.filter((l) => l.dialect === 'COMMON')).toHaveLength(6189);
     expect(roots).toHaveLength(4682);
-    expect(families).toHaveLength(7969);
-    expect(wordFamilies).toHaveLength(7969);
+    expect(families).toHaveLength(7970);
+    expect(wordFamilies).toHaveLength(7970);
     expect(activeConcepts).toHaveLength(17916);
   });
 
@@ -65,9 +66,7 @@ describe('TASK-INDEPENDENT-ADY-PILOT-028 — Bağımsız ADY Lexeme Pilotu', () 
       expect(Array.isArray(lx?.senses) && lx.senses.length > 0).toBe(true);
       expect(Array.isArray(lx?.sources) && lx.sources.length > 0).toBe(true);
 
-      expect(lx?.rootId).toBeUndefined();
-      expect(lx?.rootIds).toBeUndefined();
-      expect(lx?.wordFamilyId).toBeUndefined();
+      assertValidOrAbsentRootBinding(lx);
       expect(lx?.root).toBeUndefined();
       expect(lx?.rootForm).toBeUndefined();
       expect(lx?.derivation).toBeUndefined();

@@ -7,6 +7,7 @@ import { GET as searchGet } from '../../app/api/search/route';
 import type { ConceptTranslationGroup } from '@/lib/concept/kavramlarModel';
 import { buildLexemeIndex, normKey } from '@/lib/lexemeIndex';
 import { resolveLexemeSources } from '@/lib/normalizers/lexemeProvenanceResolver';
+import { assertValidOrAbsentRootBinding } from './helpers/rootBindingInvariant';
 
 const LING_DIR = path.join(process.cwd(), 'public', 'data', 'linguistic');
 
@@ -55,8 +56,8 @@ describe('TASK-ARCHITECTURAL-EXECUTION-043B — 5 Kayıtlı Gerçek ADY Kabul Ha
     expect(lexemes.filter((l) => l.dialect === 'COMMON')).toHaveLength(6189);
     expect(activeConcepts).toHaveLength(17916);
     expect(roots).toHaveLength(4682);
-    expect(families).toHaveLength(7969);
-    expect(wordFamilies).toHaveLength(7969);
+    expect(families).toHaveLength(7970);
+    expect(wordFamilies).toHaveLength(7970);
     expect(morphemes).toHaveLength(373);
   });
 
@@ -79,9 +80,7 @@ describe('TASK-ARCHITECTURAL-EXECUTION-043B — 5 Kayıtlı Gerçek ADY Kabul Ha
       expect(resolved.length).toBeGreaterThanOrEqual(6);
       expect(resolved.every((r) => r.matched)).toBe(true);
       expect(lx?.senses?.[0]?.conceptId).toBe(conceptId);
-      expect(lx?.rootId).toBeUndefined();
-      expect(lx?.rootIds).toBeUndefined();
-      expect(lx?.wordFamilyId).toBeUndefined();
+      assertValidOrAbsentRootBinding(lx);
       expect(lx?.derivation).toBeUndefined();
       expect(byId.get(kbdId)?.dialect).toBe('KBD');
       expect(byId.get(kbdId)?.conceptId).toBe(conceptId);

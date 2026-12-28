@@ -4,6 +4,7 @@ import { NextRequest } from 'next/server';
 import { describe, expect, it } from 'vitest';
 import { GET as searchGet } from '../../app/api/search/route';
 import { formatIpaProvenance } from '@/lib/normalizers/lexemeProvenanceResolver';
+import { assertValidOrAbsentRootBinding } from './helpers/rootBindingInvariant';
 
 const ADDED_055: Array<[string, string, string, string]> = [
   ['L-ADY-GHEUTSUN', 'гъэуцун', 'verb', 'BUILD'],
@@ -55,8 +56,7 @@ describe('TASK-055 — Controlled ADY Expansion (+18 Attested ADY Lexemes)', () 
       expect(lx!.senses[0].conceptId).toBe(cid);
       expect(lx!.senses[0].conceptIds).toEqual([cid]);
       expect(kbdOnly.test(lx!.form)).toBe(false);
-      expect(lx!.rootId).toBeUndefined();
-      expect(lx!.wordFamilyId).toBeUndefined();
+      assertValidOrAbsentRootBinding(lx!);
       expect(lx!.sources.length).toBeGreaterThanOrEqual(6);
       expect(lx!.ipaSource).toBe('alphabet-ady-016');
       expect(formatIpaProvenance(lx!.ipaSource)?.isRuleBased).toBe(true);

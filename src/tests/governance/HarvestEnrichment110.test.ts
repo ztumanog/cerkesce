@@ -1,6 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { describe, expect, it } from 'vitest';
+import { assertValidOrAbsentRootBinding } from '../helpers/rootBindingInvariant';
 
 const REPO_ROOT = process.cwd();
 const LEXEMES_PATH = path.join(REPO_ROOT, 'public/data/linguistic/lexemes.json');
@@ -170,10 +171,10 @@ describe('AG-DICT-ADY-HARVEST-ENRICHMENT-110 regression checks', () => {
   const finalDecisions = parseDecisions(FINAL_DECISIONS_PATH);
 
   it('1) preserves exact canonical inventory after phase 2 (+ 121 & 130-B expansion; 49,044 lexemes / 9,612 ADY / 17,916 concepts)', () => {
-    expect(lexemes).toHaveLength(49044);
+    expect(lexemes).toHaveLength(49099);
     const dist = { ADY: 0, KBD: 0, COMMON: 0 } as Record<string, number>;
     for (const l of lexemes) dist[l.dialect] = (dist[l.dialect] ?? 0) + 1;
-    expect(dist).toEqual({ ADY: 9612, KBD: 33243, COMMON: 6189 });
+    expect(dist).toEqual({ ADY: 9667, KBD: 33243, COMMON: 6189 });
     expect(concepts).toHaveLength(17916);
     expect(phase1Harvest).toHaveLength(127);
     expect(phase2Harvest).toHaveLength(49);
@@ -198,9 +199,7 @@ describe('AG-DICT-ADY-HARVEST-ENRICHMENT-110 regression checks', () => {
     for (const lex of harvest) {
       expect(lex.dialect, lex.id).toBe('ADY');
       expect(lex.pos, lex.id).toBe(lex.partOfSpeech);
-      expect(lex.rootId, lex.id).toBeUndefined();
-      expect(lex.rootIds, lex.id).toBeUndefined();
-      expect(lex.wordFamilyId, lex.id).toBeUndefined();
+      assertValidOrAbsentRootBinding(lex);
       expect(['alphabet-ady-016','user-116','ipa-klavye-ady'], lex.id).toContain(lex.ipaSource);
       expect(lex.ipa ?? '', lex.id).toMatch(/^\/.+\/$/);
       expect(lex.ipa ?? '', lex.id).not.toMatch(/[а-яА-ЯёЁ]/);

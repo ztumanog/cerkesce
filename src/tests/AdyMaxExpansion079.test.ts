@@ -3,6 +3,7 @@ import path from 'node:path';
 import { NextRequest } from 'next/server';
 import { describe, expect, it } from 'vitest';
 import { GET as searchGet } from '../../app/api/search/route';
+import { assertValidOrAbsentRootBinding } from './helpers/rootBindingInvariant';
 
 describe('TASK-ADY-MAXIMUM-EXPANSION-079 (+168 Attested ADY Lexemes)', () => {
   const lingDir = path.join(process.cwd(), 'public', 'data', 'linguistic');
@@ -55,8 +56,7 @@ describe('TASK-ADY-MAXIMUM-EXPANSION-079 (+168 Attested ADY Lexemes)', () => {
       expect(m?.senses?.[0]?.conceptId, `${id}.senses[0].conceptId`).toBe(m?.conceptId);
       expect(m?.ipaSource, `${id}.ipaSource`).toBe('alphabet-ady-016');
       expect(cyrillic.test(String(m?.ipa ?? '')), `${id}.ipa Cyrillic leak`).toBe(false);
-      expect(m?.rootId, `${id}.rootId must be absent`).toBeUndefined();
-      expect(m?.wordFamilyId, `${id}.wordFamilyId must be absent`).toBeUndefined();
+      assertValidOrAbsentRootBinding(m);
 
       const minSrc = i <= 44 ? 4 : 2;
       expect(Array.isArray(m?.sources) ? m!.sources.length : 0, `${id} sources`).toBeGreaterThanOrEqual(minSrc);

@@ -3,6 +3,7 @@ import path from 'node:path';
 import { describe, expect, it } from 'vitest';
 import KavramlarPage from '../../app/kavramlar/page';
 import type { ConceptTranslationGroup } from '@/lib/concept/kavramlarModel';
+import { assertValidOrAbsentRootBinding } from './helpers/rootBindingInvariant';
 
 const LING_DIR = path.join(process.cwd(), 'public', 'data', 'linguistic');
 
@@ -44,8 +45,8 @@ describe('TASK-CONCEPT-IDENTITY-RESOLUTION-033 — Kavram Kimliği, Homonim Ayr�
     expect(concepts).toHaveLength(17916);
     expect(concepts.every((c) => c.status === 'active')).toBe(true);
     expect(roots).toHaveLength(4682);
-    expect(families).toHaveLength(7969);
-    expect(wordFamilies).toHaveLength(7969);
+    expect(families).toHaveLength(7970);
+    expect(wordFamilies).toHaveLength(7970);
     expect(morphemes).toHaveLength(373);
   });
 
@@ -78,8 +79,7 @@ describe('TASK-CONCEPT-IDENTITY-RESOLUTION-033 — Kavram Kimliği, Homonim Ayr�
     expect(ady?.dialect).toBe('ADY');
     expect(ady?.senses?.[0]?.conceptId).toBe('VILLAIN');
     expect(ady?.senses?.[0]?.conceptIds).toEqual(['VILLAIN']);
-    expect(ady?.rootId).toBeUndefined();
-    expect(ady?.wordFamilyId).toBeUndefined();
+    assertValidOrAbsentRootBinding(ady);
 
     expect(lexemes.filter((l) => l.conceptId === 'VILLIAN' || l.concept === 'VILLIAN')).toHaveLength(0);
     expect(roots.some((r) => JSON.stringify(r).includes('VILLIAN'))).toBe(false);
@@ -122,8 +122,7 @@ describe('TASK-CONCEPT-IDENTITY-RESOLUTION-033 — Kavram Kimliği, Homonim Ayr�
     expect(ady?.dialect).toBe('ADY');
     expect(ady?.senses?.[0]?.conceptId).toBe('AXLE_PIN');
     expect(ady?.senses?.[0]?.conceptIds).toEqual(['AXLE_PIN']);
-    expect(ady?.rootId).toBeUndefined();
-    expect(ady?.wordFamilyId).toBeUndefined();
+    assertValidOrAbsentRootBinding(ady);
 
     const axleMembers = lexemes.filter((l) => l.conceptId === 'AXLE');
     expect(conceptById.has('AXLE')).toBe(true);

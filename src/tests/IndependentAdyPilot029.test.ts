@@ -6,6 +6,7 @@ import KavramlarPage from '../../app/kavramlar/page';
 import { GET as searchGet } from '../../app/api/search/route';
 import type { ConceptTranslationGroup } from '@/lib/concept/kavramlarModel';
 import { buildLexemeIndex, normKey } from '@/lib/lexemeIndex';
+import { assertValidOrAbsentRootBinding } from './helpers/rootBindingInvariant';
 
 const LING_DIR = path.join(process.cwd(), 'public', 'data', 'linguistic');
 
@@ -80,8 +81,8 @@ describe('TASK-INDEPENDENT-ADY-LEXEME-PILOT-029 — İkinci Pilot (25 Bağımsı
     expect(lexemes.filter((l) => l.dialect === 'KBD')).toHaveLength(33243);
     expect(lexemes.filter((l) => l.dialect === 'COMMON')).toHaveLength(6189);
     expect(roots).toHaveLength(4682);
-    expect(families).toHaveLength(7969);
-    expect(wordFamilies).toHaveLength(7969);
+    expect(families).toHaveLength(7970);
+    expect(wordFamilies).toHaveLength(7970);
     expect(activeConcepts).toHaveLength(17916);
   });
 
@@ -101,9 +102,7 @@ describe('TASK-INDEPENDENT-ADY-LEXEME-PILOT-029 — İkinci Pilot (25 Bağımsı
       expect(String(lx?.ipa || '').trim().length).toBeGreaterThan(2);
       expect(String(lx?.ipa || '')).not.toMatch(/[А-Яа-яЁёӀӏІі]/);
 
-      expect(lx?.rootId).toBeUndefined();
-      expect(lx?.rootIds).toBeUndefined();
-      expect(lx?.wordFamilyId).toBeUndefined();
+      assertValidOrAbsentRootBinding(lx);
       expect(lx?.root).toBeUndefined();
       expect(lx?.rootForm).toBeUndefined();
       expect(lx?.derivation).toBeUndefined();

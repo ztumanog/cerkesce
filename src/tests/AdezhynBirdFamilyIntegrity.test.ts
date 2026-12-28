@@ -80,7 +80,7 @@ describe('TASK-LEX-BRATOV-BIRD-001 — адэжын Kök ve Aile Ayrıştırmas�
 
     const rAda = roots.find((r) => r.id === 'R-ADA');
     expect(rAda).toBeDefined();
-    expect(rAda?.lexemeIds).toEqual(['L-DADE', 'L-SHYQHUADE', 'L-ADEM', 'L-APAZHEV-P1-038']);
+    expect(rAda?.lexemeIds).toEqual([...KINSHIP_IDS]);
 
     const fAda = families.find((f) => f.id === 'WF-ADA');
     expect(fAda?.lexemeCount).toBe(9);

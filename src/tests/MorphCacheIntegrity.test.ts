@@ -1,6 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { describe, expect, it } from 'vitest';
+import { assertValidOrAbsentRootBinding } from './helpers/rootBindingInvariant';
 
 const LING_DIR = path.join(process.cwd(), 'public', 'data', 'linguistic');
 
@@ -46,8 +47,8 @@ describe('TASK-MORPH-CACHE-INTEGRITY-002 — Morfolojik Önbellek Bütünlüğü
   it('1) kanonik kayıt sayıları korunur (42.429 lexeme, 4.674 root, 7.952 family/WF)', () => {
     expect(lexemes).toHaveLength(49099);
     expect(roots).toHaveLength(4682);
-    expect(families).toHaveLength(7969);
-    expect(wordFamilies).toHaveLength(7969);
+    expect(families).toHaveLength(7970);
+    expect(wordFamilies).toHaveLength(7970);
   });
 
   it('2) families.json türetilmiş alanları (lexemeCount, dialects, conceptIds, rootIds, rootCount) eksiksiz eşleşir', () => {
@@ -197,11 +198,11 @@ describe('TASK-MORPH-CACHE-INTEGRITY-002 — Morfolojik Önbellek Bütünlüğü
   it('7) TASK-MORPH-CURATION-BZ-SEB-010 Faz B: R-BZ/R-BZE ayrımı, homonimler ve sıfır-бз kirlilik temizliği korunur', () => {
     const byId = new Map(lexemes.map((lx) => [String(lx.id), lx]));
 
-    // R-BZ (kesmek/biçmek = 36) ve R-BZE (dil/konuşma = 138) ayrı kökler olarak korunur
+    // AG-DICT-132 / 8445f104: R-BZ (kesmek/biçmek = 26) ve R-BZE (dil/konuşma = 172) ayrı kökler olarak korunur
     const bzIds = new Set((primaryByRoot.get('R-BZ') ?? []).map((x) => String(x.id)));
     const bzeIds = new Set((primaryByRoot.get('R-BZE') ?? []).map((x) => String(x.id)));
-    expect(bzIds.size).toBe(36);
-    expect(bzeIds.size).toBe(138);
+    expect(bzIds.size).toBe(26);
+    expect(bzeIds.size).toBe(172);
 
     // Paket B1: R-BZ -> R-BZE dil/konuşma örnekleri ve boş olmayan WF-BZAGUE
     expect(bzeIds.has('L-BZAGUE')).toBe(true);
@@ -223,7 +224,7 @@ describe('TASK-MORPH-CACHE-INTEGRITY-002 — Morfolojik Önbellek Bütünlüğü
 
     expect(byId.get('L-KEEBZE')?.rootId).toBe('R-QHEBZ');
     expect(byId.get('L-TEBZE')?.rootId).toBe('R-BZ');
-    expect(byId.get('L-YABZYN')?.rootId).toBe('R-BZ');
+    expect(byId.get('L-YABZYN')?.rootId).toBe('R-BZE');
     expect(byId.get('L-YABZYN')?.wordFamilyId).toBe('WF-BZE-BLADE');
     expect(byId.get('L-XEBZENCHE')?.rootId).toBe('R-KHABZA');
 
@@ -239,9 +240,7 @@ describe('TASK-MORPH-CACHE-INTEGRITY-002 — Morfolojik Önbellek Bütünlüğü
 
     for (const lid of ['L-URYS', 'L-ASHCHE']) {
       const lx = byId.get(lid);
-      expect(lx?.rootId).toBeUndefined();
-      expect(lx?.rootIds).toBeUndefined();
-      expect(lx?.wordFamilyId).toBeUndefined();
+      assertValidOrAbsentRootBinding(lx, lid);
       expect(bzeIds.has(lid)).toBe(false);
     }
 
@@ -304,7 +303,7 @@ describe('TASK-MORPH-CACHE-INTEGRITY-002 — Morfolojik Önbellek Bütünlüğü
       expect(lx?.dialect).toBe('ADY');
       expect(lx?.isLemma).toBe(true);
       expect(lx?.conceptId).toBe(conceptId);
-      expect(lx?.rootId).toBeUndefined();
+      assertValidOrAbsentRootBinding(lx, id);
       expect(String(lx?.form)).not.toContain('\u04cf');
     }
     expect(byId.get('L-ADY-COV-354')?.etymologyType).toBe('borrowed');
