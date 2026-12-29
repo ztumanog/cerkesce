@@ -144,7 +144,7 @@ export const Footer: React.FC<FooterProps> = ({ onKaynaklarAc }) => {
               </li>
               <li>
                 <a
-                  href="https://play.google.com/store/apps/details?id=com.adigece.sozluk"
+                  href="https://play.google.com/store/apps/details?id=org.cerkesce.sozluk"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="hover:text-[var(--ds-footer-text)] transition-colors inline-flex items-center gap-1.5"

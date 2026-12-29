@@ -98,7 +98,7 @@ describe('AG-DICT-RADIX-DESIGN-SYSTEM-081R — Radix UI, ortak tasarım değişk
     expect(footer).toContain('href="/sozluk/converter"');
     expect(footer).toContain('href="/sozluk/alfabe"');
     expect(footer).not.toMatch(/facebook\.com|instagram\.com/i);
-    expect(footer).toContain('https://play.google.com/store/apps/details?id=com.adigece.sozluk');
+    expect(footer).toContain('https://play.google.com/store/apps/details?id=org.cerkesce.sozluk');
     expect(footer).not.toContain('/cerkesce-sozluk-v1.0.apk');
 
     const nextConfig = readSrc('next.config.ts');

@@ -93,16 +93,16 @@ describe('AG-DICT-142 — Deployment Config Cleanup & cerkesce.org Consistency',
 
   it('6) Android, Google Play ve Footer kimlik/sürüm sözleşmesi korunmuştur', () => {
     const cap = readText('capacitor.config.ts');
-    expect(cap).toContain("appId: 'com.adigece.sozluk'");
+    expect(cap).toContain("appId: 'org.cerkesce.sozluk'");
     expect(cap).toContain("url: 'https://cerkesce.org'");
 
     const gradle = readText('android/app/build.gradle');
-    expect(gradle).toContain('applicationId "com.adigece.sozluk"');
+    expect(gradle).toContain('applicationId "org.cerkesce.sozluk"');
     expect(gradle).toContain('versionCode 2');
     expect(gradle).toContain('versionName "1.1"');
 
     const footer = readText('src/components/layout/Footer.tsx');
-    expect(footer).toContain('https://play.google.com/store/apps/details?id=com.adigece.sozluk');
+    expect(footer).toContain('https://play.google.com/store/apps/details?id=org.cerkesce.sozluk');
     expect(footer).toContain('https://acikkitap.com.tr');
     expect(footer).toContain('mailto:acikmektep@gmail.com');
   });

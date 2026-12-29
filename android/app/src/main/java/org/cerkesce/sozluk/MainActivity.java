@@ -1,4 +1,4 @@
-package com.adigece.sozluk;
+package org.cerkesce.sozluk;
 
 import com.getcapacitor.BridgeActivity;
 

@@ -1,11 +1,11 @@
 apply plugin: 'com.android.application'
 
 android {
-    namespace = "com.adigece.sozluk"
+    namespace = "org.cerkesce.sozluk"
     compileSdk = libs.versions.compileSdk.get().toInteger()
 
 defaultConfig {
-    applicationId "com.adigece.sozluk"
+    applicationId "org.cerkesce.sozluk"
     minSdkVersion rootProject.ext.minSdkVersion
     targetSdkVersion rootProject.ext.targetSdkVersion
     versionCode 2

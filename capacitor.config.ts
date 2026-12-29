@@ -1,7 +1,7 @@
 import type { CapacitorConfig } from '@capacitor/cli';
 
 const config: CapacitorConfig = {
-  appId: 'com.adigece.sozluk',
+  appId: 'org.cerkesce.sozluk',
   appName: 'Çerkesce Sözlük',
   webDir: 'out',
   server: {
