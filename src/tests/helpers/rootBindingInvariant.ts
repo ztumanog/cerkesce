@@ -12,11 +12,14 @@ interface LexemeLike {
 interface MembershipLike {
   id: string;
   lexemeIds?: string[];
+  rootId?: string | null;
+  wordFamily?: { id?: string } | null;
 }
 
 interface BindingIndex {
   rootsById: Map<string, MembershipLike>;
   wfById: Map<string, MembershipLike>;
+  wfIdsByRootId: Map<string, string[]>;
 }
 
 let cachedIndex: BindingIndex | null = null;
@@ -29,9 +32,18 @@ function getBindingIndex(): BindingIndex {
     | MembershipLike[]
     | { families: MembershipLike[] };
   const wfs = Array.isArray(wfRaw) ? wfRaw : wfRaw.families;
+  const wfIdsByRootId = new Map<string, string[]>();
+  for (const w of wfs) {
+    if (w.rootId) {
+      const arr = wfIdsByRootId.get(w.rootId) ?? [];
+      arr.push(w.id);
+      wfIdsByRootId.set(w.rootId, arr);
+    }
+  }
   cachedIndex = {
     rootsById: new Map(roots.map((r) => [r.id, r])),
     wfById: new Map(wfs.map((w) => [w.id, w])),
+    wfIdsByRootId,
   };
   return cachedIndex;
 }
@@ -60,13 +72,20 @@ export function assertValidOrAbsentRootBinding(lexeme: LexemeLike | undefined, l
   }
 
   expect(hasRoot, `${ctx} has wordFamilyId=${wordFamilyId} but missing rootId`).toBe(true);
-  expect(hasWf, `${ctx} has rootId=${rootId} but missing wordFamilyId`).toBe(true);
   expect(lexeme!.rootIds?.[0], `${ctx}.rootIds[0] must match rootId`).toBe(rootId);
 
-  const { rootsById, wfById } = getBindingIndex();
+  const { rootsById, wfById, wfIdsByRootId } = getBindingIndex();
   const root = rootsById.get(rootId!);
   expect(root, `${ctx}.rootId ${rootId} must exist in roots.json`).toBeDefined();
   expect(root!.lexemeIds, `${rootId}.lexemeIds must include ${lexeme!.id}`).toContain(lexeme!.id);
+
+  if (!hasWf) {
+    // Allow root-only binding strictly when the canonical root genuinely has NO Word Family yet
+    // (e.g., R-GHUENSHEJ for L-GHUENSHEDZH / L-ADY-M82-0001). If the root owns a WF, wordFamilyId is mandatory.
+    expect(root!.wordFamily?.id ?? null, `${ctx} has rootId=${rootId} with root.wordFamily=${root!.wordFamily?.id} but missing wordFamilyId`).toBeNull();
+    expect(wfIdsByRootId.get(rootId!) ?? [], `${ctx} has rootId=${rootId} with WFs but missing wordFamilyId`).toEqual([]);
+    return;
+  }
 
   const wf = wfById.get(wordFamilyId!);
   expect(wf, `${ctx}.wordFamilyId ${wordFamilyId} must exist in word_families.json`).toBeDefined();

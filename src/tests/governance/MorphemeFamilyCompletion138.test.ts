@@ -120,7 +120,8 @@ describe('AG-DICT-138 — Üyesiz Word Family Temizliği ve Doğrulanmış deriv
     const linked = lexemes.filter(
       (l) => l.derivation && Array.isArray(l.derivation.morphemeIds) && l.derivation.morphemeIds.length > 0,
     );
-    expect(linked).toHaveLength(166);
+    // AG-DICT-138 delivered 166; AG-DICT-141 Paket C promoted +116 verified V1∩V2 reserves (-> 282).
+    expect(linked.length).toBeGreaterThanOrEqual(166);
 
     for (const lx of linked) {
       for (const mid of lx.derivation.morphemeIds as string[]) {
