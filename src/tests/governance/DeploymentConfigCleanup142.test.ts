@@ -98,8 +98,8 @@ describe('AG-DICT-142 — Deployment Config Cleanup & cerkesce.org Consistency',
 
     const gradle = readText('android/app/build.gradle');
     expect(gradle).toContain('applicationId "org.cerkesce.sozluk"');
-    expect(gradle).toContain('versionCode 2');
-    expect(gradle).toContain('versionName "1.1"');
+    expect(gradle).toContain('versionCode 3');
+    expect(gradle).toContain('versionName "1.2"');
 
     const footer = readText('src/components/layout/Footer.tsx');
     expect(footer).toContain('https://play.google.com/store/apps/details?id=org.cerkesce.sozluk');
