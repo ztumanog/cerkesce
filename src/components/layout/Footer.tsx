@@ -116,13 +116,22 @@ export const Footer: React.FC<FooterProps> = ({ onKaynaklarAc }) => {
             </h4>
             <ul className="space-y-2 text-sm text-[var(--ds-footer-muted)]">
               <li>
-                <button
-                  type="button"
-                  onClick={onKaynaklarAc}
-                  className="hover:text-[var(--ds-footer-text)] transition-colors focus:outline-none focus-visible:underline"
-                >
-                  Kaynaklar
-                </button>
+                {onKaynaklarAc ? (
+                  <button
+                    type="button"
+                    onClick={onKaynaklarAc}
+                    className="hover:text-[var(--ds-footer-text)] transition-colors focus:outline-none focus-visible:underline"
+                  >
+                    Kaynaklar
+                  </button>
+                ) : (
+                  <Link
+                    href="/kaynaklar"
+                    className="hover:text-[var(--ds-footer-text)] transition-colors focus:outline-none focus-visible:underline"
+                  >
+                    Kaynaklar
+                  </Link>
+                )}
               </li>
               <li>
                 <a

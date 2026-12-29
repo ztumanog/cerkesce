@@ -1,0 +1,2124 @@
+{
+  "taskId": "AG-DICT-139",
+  "generatedAt": "2026-12-29T01:02:09.808Z",
+  "note": "Kaynak alanının dolu olması morfolojik doğrulama kanıtı değildir. Dahili işleme etiketleri (TUM, corpus:, cefr-, Kitaplar/, batch etiketleri vb.) akademik kaynak sayılmaz.",
+  "catalogTotal": 63,
+  "byCategory": {
+    "dictionaries": 42,
+    "grammar_morphology": 13,
+    "academic_studies": 3,
+    "corpora_texts": 3,
+    "digital_sources": 2
+  },
+  "uniqueLabelsExamined": 715,
+  "catalogMatchedLabels": 308,
+  "catalogMatchedSourceIds": [
+    "ADIGEBZE_ORG",
+    "ADYGE_MAQ_CORPUS",
+    "ALMATUS_KESHOKOV",
+    "AYDIN_2015",
+    "BAGHY_ADIGABZE",
+    "BRATOV_2007",
+    "DICT_00_AIG_2006",
+    "DICT_01_APAZHEV_2008",
+    "DICT_02_LASH_2013",
+    "DICT_03_ADY_EN",
+    "DICT_04_SHAGASH_ADY_EN_2020",
+    "DICT_05_KARDANOV_1957",
+    "DICT_06_SHERDJES_1994",
+    "DICT_07_THARKAHO_1991",
+    "DICT_08_HUVAJ_ADY_TR_2007",
+    "DICT_09_EN_ADY",
+    "DICT_10_SHAGASH_EN_ADY_2020",
+    "DICT_11_JONTY_EN_KBD_2018",
+    "DICT_12_ZIWAR_EN_KBD",
+    "DICT_13_JONTY_KBD_AR_2018",
+    "DICT_14_JONTY_KBD_EN2_2023",
+    "DICT_15_JONTY_KBD_EN_2018",
+    "DICT_16_ZIWAR_KBD_EN",
+    "DICT_17_JAIMOUKHA_1997",
+    "DICT_18_APAZHEV_KOKOV_2008",
+    "DICT_19_JONTY_KBD_RU2_2018",
+    "DICT_20_JONTY_KBD_RU_2018",
+    "DICT_21_JONTY_KBD_TR_2018",
+    "DICT_22_JONTY_RU_KBD_2018",
+    "DICT_23_BLAGHOJ_1991",
+    "DICT_24_ODEZHDEKO_1960",
+    "DICT_25_UASP_1991",
+    "DICT_26_JONTY_TR_KBD_2018",
+    "DICT_27_ABAZE_2005",
+    "DICT_28_HUVAJ_TR_ADY_2007",
+    "DICT_29_TESHU_1991",
+    "DICT_30_THREEVOLUMES_2011",
+    "DICT_31_HILMI_2013",
+    "DICT_32_NALCHIK_2013",
+    "DICT_33_SHIGAJE_1960",
+    "DICT_34_SUKUNOV_1998",
+    "DICT_36_APAZHEV_KOKOV_LSD_2008",
+    "GKLJA_1957",
+    "GKLJA_1970",
+    "GUNCHOKOVA_TERCHUKOVA_2010",
+    "GUTOVA_PROVERBS",
+    "HAKUNOV_1992",
+    "KCHYA_2VOL",
+    "KMOKSY_CINAR_2010",
+    "KUIPERS_1960",
+    "KUMAKHOV_1971",
+    "KUMAKHOV_1989",
+    "KUMAKHOV_VAMLING_1995",
+    "MASHBASH_ISHAK",
+    "MATASOVIC_2010",
+    "ROGAVA_KERASHEVA_1966",
+    "TAOV_1967",
+    "TOPCU_TDK",
+    "URUSOV_1980",
+    "WIKTIONARY_KBD",
+    "YAKOVLEV_1948"
+  ],
+  "unusedCatalogSourceIds": [
+    "ARKADIEV_MAISAK_2018",
+    "CIRCASSIAN_CORPUS_FTS5"
+  ],
+  "internalPipelineLabels": [
+    {
+      "label": "lexemes-sync-2026",
+      "field": "roots._source",
+      "count": 2858
+    },
+    {
+      "label": "lexemes-sync-2026",
+      "field": "word_families._source",
+      "count": 2295
+    },
+    {
+      "label": "mixed-batch-2026-safe",
+      "field": "word_families._source",
+      "count": 878
+    },
+    {
+      "label": "roots.json",
+      "field": "word_families._source",
+      "count": 499
+    },
+    {
+      "label": "word_families.json",
+      "field": "word_families._source",
+      "count": 347
+    },
+    {
+      "label": "notebooklm-curation-2026",
+      "field": "roots._source",
+      "count": 317
+    },
+    {
+      "label": "curation-paket6c",
+      "field": "word_families._source",
+      "count": 261
+    },
+    {
+      "label": "notebooklm-curation-2026",
+      "field": "word_families._source",
+      "count": 244
+    },
+    {
+      "label": "loan-batch4-2026-safe",
+      "field": "word_families._source",
+      "count": 88
+    },
+    {
+      "label": "loan-batch3-2026-safe",
+      "field": "word_families._source",
+      "count": 87
+    },
+    {
+      "label": "mixed-batch27-2026-safe",
+      "field": "word_families._source",
+      "count": 80
+    },
+    {
+      "label": "loan-batch13-2026-safe",
+      "field": "word_families._source",
+      "count": 79
+    },
+    {
+      "label": "faz15b_migration",
+      "field": "roots.source",
+      "count": 64
+    },
+    {
+      "label": "tum:shagash_en_ady_2020_rev",
+      "field": "lexemes.sources",
+      "count": 63
+    },
+    {
+      "label": "auto-batch-2026-safe",
+      "field": "word_families._source",
+      "count": 63
+    },
+    {
+      "label": "latin-orphan-2026-10-12",
+      "field": "roots.source",
+      "count": 56
+    },
+    {
+      "label": "ady_source_attestations.csv",
+      "field": "lexemes.sources",
+      "count": 54
+    },
+    {
+      "label": "p3-gray-zone-2026",
+      "field": "roots.source",
+      "count": 49
+    },
+    {
+      "label": "orphan-root-sync-2026",
+      "field": "word_families._source",
+      "count": 49
+    },
+    {
+      "label": "migration-v2",
+      "field": "roots.source",
+      "count": 48
+    },
+    {
+      "label": "faz2_adim73_grup5_6-2026",
+      "field": "roots.source",
+      "count": 47
+    },
+    {
+      "label": "loan-batch5-2026-safe",
+      "field": "word_families._source",
+      "count": 45
+    },
+    {
+      "label": "mixed-batch9-2026-safe",
+      "field": "word_families._source",
+      "count": 45
+    },
+    {
+      "label": "mixed-batch54-2026-safe",
+      "field": "word_families._source",
+      "count": 45
+    },
+    {
+      "label": "loan-batch6-2026-safe",
+      "field": "word_families._source",
+      "count": 44
+    },
+    {
+      "label": "loan-batch17-2026-safe",
+      "field": "word_families._source",
+      "count": 44
+    },
+    {
+      "label": "mixed-batch17-2026-safe",
+      "field": "word_families._source",
+      "count": 44
+    },
+    {
+      "label": "native-batch1-2026-safe",
+      "field": "word_families._source",
+      "count": 43
+    },
+    {
+      "label": "mixed-batch19-2026-safe",
+      "field": "word_families._source",
+      "count": 43
+    },
+    {
+      "label": "mixed-batch21-2026-safe",
+      "field": "word_families._source",
+      "count": 43
+    },
+    {
+      "label": "mixed-batch30-2026-safe",
+      "field": "word_families._source",
+      "count": 43
+    },
+    {
+      "label": "mixed-batch43-2026-safe",
+      "field": "word_families._source",
+      "count": 43
+    },
+    {
+      "label": "tum:hilmi_2013_rev",
+      "field": "lexemes.sources",
+      "count": 42
+    },
+    {
+      "label": "loan-batch2-2026-safe",
+      "field": "word_families._source",
+      "count": 42
+    },
+    {
+      "label": "loan-batch15-2026-safe",
+      "field": "word_families._source",
+      "count": 42
+    },
+    {
+      "label": "mixed-batch11-2026-safe",
+      "field": "word_families._source",
+      "count": 42
+    },
+    {
+      "label": "mixed-batch13-2026-safe",
+      "field": "word_families._source",
+      "count": 42
+    },
+    {
+      "label": "loanword-batch1",
+      "field": "word_families._source",
+      "count": 41
+    },
+    {
+      "label": "loan-batch8-2026-safe",
+      "field": "word_families._source",
+      "count": 41
+    },
+    {
+      "label": "loan-batch9-2026-safe",
+      "field": "word_families._source",
+      "count": 41
+    },
+    {
+      "label": "loan-batch10-2026-safe",
+      "field": "word_families._source",
+      "count": 41
+    },
+    {
+      "label": "native-batch2-2026-safe",
+      "field": "word_families._source",
+      "count": 41
+    },
+    {
+      "label": "native-batch7-2026-safe",
+      "field": "word_families._source",
+      "count": 41
+    },
+    {
+      "label": "mixed-batch15-2026-safe",
+      "field": "word_families._source",
+      "count": 41
+    },
+    {
+      "label": "mixed-batch40-2026-safe",
+      "field": "word_families._source",
+      "count": 41
+    },
+    {
+      "label": "mixed-batch48-2026-safe",
+      "field": "word_families._source",
+      "count": 41
+    },
+    {
+      "label": "loan-batch7-2026-safe",
+      "field": "word_families._source",
+      "count": 39
+    },
+    {
+      "label": "mixed-batch44-2026-safe",
+      "field": "word_families._source",
+      "count": 39
+    },
+    {
+      "label": "loan-batch14-2026-safe",
+      "field": "word_families._source",
+      "count": 38
+    },
+    {
+      "label": "mixed-batch38-2026-safe",
+      "field": "word_families._source",
+      "count": 38
+    },
+    {
+      "label": "faz2_adim73_grup5_6-2026",
+      "field": "word_families._source",
+      "count": 38
+    },
+    {
+      "label": "curation-paket5",
+      "field": "word_families._source",
+      "count": 38
+    },
+    {
+      "label": "loan-batch12-2026-safe",
+      "field": "word_families._source",
+      "count": 37
+    },
+    {
+      "label": "mixed-batch25-2026-safe",
+      "field": "word_families._source",
+      "count": 37
+    },
+    {
+      "label": "mixed-batch29-2026-safe",
+      "field": "word_families._source",
+      "count": 37
+    },
+    {
+      "label": "loan-batch11-2026-safe",
+      "field": "word_families._source",
+      "count": 36
+    },
+    {
+      "label": "loan-batch19-2026-safe",
+      "field": "word_families._source",
+      "count": 36
+    },
+    {
+      "label": "loan-batch20-2026-safe",
+      "field": "word_families._source",
+      "count": 36
+    },
+    {
+      "label": "mixed-batch36-2026-safe",
+      "field": "word_families._source",
+      "count": 36
+    },
+    {
+      "label": "mixed-batch50-2026-safe",
+      "field": "word_families._source",
+      "count": 36
+    },
+    {
+      "label": "loan-batch16-2026-safe",
+      "field": "word_families._source",
+      "count": 35
+    },
+    {
+      "label": "mixed-batch23-2026-safe",
+      "field": "word_families._source",
+      "count": 35
+    },
+    {
+      "label": "Sozluk_Ara2_Manuel_Dogrulama",
+      "field": "lexemes.source",
+      "count": 34
+    },
+    {
+      "label": "migration-v3",
+      "field": "roots.source",
+      "count": 34
+    },
+    {
+      "label": "mixed-batch32-2026-safe",
+      "field": "word_families._source",
+      "count": 34
+    },
+    {
+      "label": "mixed-batch34-2026-safe",
+      "field": "word_families._source",
+      "count": 34
+    },
+    {
+      "label": "mixed-batch46-2026-safe",
+      "field": "word_families._source",
+      "count": 34
+    },
+    {
+      "label": "mixed-batch52-2026-safe",
+      "field": "word_families._source",
+      "count": 34
+    },
+    {
+      "label": "faz2-adim71-2026",
+      "field": "roots.source",
+      "count": 33
+    },
+    {
+      "label": "tum:teshu_1991_rev",
+      "field": "lexemes.sources",
+      "count": 32
+    },
+    {
+      "label": "loan-batch21-2026-safe",
+      "field": "word_families._source",
+      "count": 32
+    },
+    {
+      "label": "faz2_adim76_grup9_10-2026",
+      "field": "roots.source",
+      "count": 31
+    },
+    {
+      "label": "native-batch3-2026-safe",
+      "field": "word_families._source",
+      "count": 31
+    },
+    {
+      "label": "native-batch5-2026-safe",
+      "field": "word_families._source",
+      "count": 31
+    },
+    {
+      "label": "faz4-gu35-split",
+      "field": "word_families._source",
+      "count": 30
+    },
+    {
+      "label": "p3-gray-zone-2026",
+      "field": "word_families._source",
+      "count": 30
+    },
+    {
+      "label": "faz2-adim71-2026",
+      "field": "word_families._source",
+      "count": 30
+    },
+    {
+      "label": "faz2_adim78_grup11_12-2026",
+      "field": "roots.source",
+      "count": 29
+    },
+    {
+      "label": "faz2_adim80_grup12_14-2026",
+      "field": "roots.source",
+      "count": 29
+    },
+    {
+      "label": "loan-batch18-2026-safe",
+      "field": "word_families._source",
+      "count": 29
+    },
+    {
+      "label": "native-batch6-2026-safe",
+      "field": "word_families._source",
+      "count": 28
+    },
+    {
+      "label": "mixed-batch42-2026-safe",
+      "field": "word_families._source",
+      "count": 28
+    },
+    {
+      "label": "faz2_adim76_grup9_10-2026",
+      "field": "word_families._source",
+      "count": 27
+    },
+    {
+      "label": "ady83_parca4_2026-12-04",
+      "field": "roots._source",
+      "count": 26
+    },
+    {
+      "label": "ady83_parca4_2026-12-04",
+      "field": "word_families._source",
+      "count": 26
+    },
+    {
+      "label": "tum:odezhdeko_1960_rev",
+      "field": "lexemes.sources",
+      "count": 25
+    },
+    {
+      "label": "faz2-adim70-2026",
+      "field": "roots.source",
+      "count": 25
+    },
+    {
+      "label": "ady113_parca3_2026-12-04",
+      "field": "roots._source",
+      "count": 24
+    },
+    {
+      "label": "ady53_parca5_2026-12-04",
+      "field": "roots._source",
+      "count": 24
+    },
+    {
+      "label": "curation-paket7",
+      "field": "roots.source",
+      "count": 24
+    },
+    {
+      "label": "curation-paket7",
+      "field": "word_families._source",
+      "count": 24
+    },
+    {
+      "label": "wikt:huvaj_v5",
+      "field": "lexemes.sources",
+      "count": 23
+    },
+    {
+      "label": "ady113_parca3_2026-12-04",
+      "field": "word_families._source",
+      "count": 23
+    },
+    {
+      "label": "ady53_parca5_2026-12-04",
+      "field": "word_families._source",
+      "count": 23
+    },
+    {
+      "label": "Kitaplar/wordlist_full.csv",
+      "field": "lexemes.sources",
+      "count": 22
+    },
+    {
+      "label": "migration-v4",
+      "field": "roots.source",
+      "count": 22
+    },
+    {
+      "label": "faz2_adim74_grup7_8-2026",
+      "field": "roots.source",
+      "count": 22
+    },
+    {
+      "label": "ady143_parca2_2026-12-04",
+      "field": "roots._source",
+      "count": 22
+    },
+    {
+      "label": "faz2-adim70-2026",
+      "field": "word_families._source",
+      "count": 22
+    },
+    {
+      "label": "ady143_parca2_2026-12-04",
+      "field": "word_families._source",
+      "count": 22
+    },
+    {
+      "label": "curation-paket2d",
+      "field": "roots.source",
+      "count": 21
+    },
+    {
+      "label": "p2-borrowed-2026",
+      "field": "roots.source",
+      "count": 20
+    },
+    {
+      "label": "ady23_parca6_2026-12-04",
+      "field": "roots._source",
+      "count": 20
+    },
+    {
+      "label": "ady23_parca6_2026-12-04",
+      "field": "word_families._source",
+      "count": 20
+    },
+    {
+      "label": "tum:shagash_ady_en_2020",
+      "field": "lexemes.sources",
+      "count": 19
+    },
+    {
+      "label": "faz2_adim72_grup3_4-2026",
+      "field": "roots.source",
+      "count": 19
+    },
+    {
+      "label": "curation-paket1b",
+      "field": "roots.source",
+      "count": 19
+    },
+    {
+      "label": "faz4-split-wf-k1ue",
+      "field": "word_families._source",
+      "count": 19
+    },
+    {
+      "label": "faz2_adim79_grup11_12-2026",
+      "field": "roots.source",
+      "count": 18
+    },
+    {
+      "label": "faz2_adim77_grup10_11-2026",
+      "field": "roots.source",
+      "count": 17
+    },
+    {
+      "label": "ady173_parca1_2026-12-04",
+      "field": "roots._source",
+      "count": 17
+    },
+    {
+      "label": "faz2_adim78_grup11_12-2026",
+      "field": "word_families._source",
+      "count": 17
+    },
+    {
+      "label": "ady173_parca1_2026-12-04",
+      "field": "word_families._source",
+      "count": 17
+    },
+    {
+      "label": "kue99-2a",
+      "field": "word_families._source",
+      "count": 16
+    },
+    {
+      "label": "faz2_adim72_grup3_4-2026",
+      "field": "word_families._source",
+      "count": 16
+    },
+    {
+      "label": "curation-paket6b",
+      "field": "word_families._source",
+      "count": 16
+    },
+    {
+      "label": "faz2_adim74_grup7_8-2026",
+      "field": "word_families._source",
+      "count": 15
+    },
+    {
+      "label": "corpus:ru_ady_parallel",
+      "field": "lexemes.sources",
+      "count": 14
+    },
+    {
+      "label": "eksik_adaylar_temiz.csv",
+      "field": "lexemes.sources",
+      "count": 14
+    },
+    {
+      "label": "curation-paket2e",
+      "field": "roots.source",
+      "count": 14
+    },
+    {
+      "label": "curation-paket3d",
+      "field": "roots.source",
+      "count": 13
+    },
+    {
+      "label": "p2-borrowed-2026",
+      "field": "word_families._source",
+      "count": 13
+    },
+    {
+      "label": "faz2_adim77_grup10_11-2026",
+      "field": "word_families._source",
+      "count": 13
+    },
+    {
+      "label": "faz2_adim80_grup12_14-2026",
+      "field": "word_families._source",
+      "count": 13
+    },
+    {
+      "label": "curation-paket3d",
+      "field": "word_families._source",
+      "count": 13
+    },
+    {
+      "label": "faz2_adim75_grup8_9-2026",
+      "field": "roots.source",
+      "count": 12
+    },
+    {
+      "label": "curation-paket3c",
+      "field": "roots.source",
+      "count": 12
+    },
+    {
+      "label": "kue-temizlik",
+      "field": "word_families._source",
+      "count": 12
+    },
+    {
+      "label": "asama-3c",
+      "field": "word_families._source",
+      "count": 12
+    },
+    {
+      "label": "curation-paket3c",
+      "field": "word_families._source",
+      "count": 12
+    },
+    {
+      "label": "curation-paket2c",
+      "field": "roots.source",
+      "count": 11
+    },
+    {
+      "label": "curation-paket3e",
+      "field": "roots.source",
+      "count": 11
+    },
+    {
+      "label": "curation-paket4a",
+      "field": "roots.source",
+      "count": 11
+    },
+    {
+      "label": "faz4-i4-split",
+      "field": "word_families._source",
+      "count": 11
+    },
+    {
+      "label": "grup-h-3a",
+      "field": "word_families._source",
+      "count": 11
+    },
+    {
+      "label": "curation-paket3e",
+      "field": "word_families._source",
+      "count": 11
+    },
+    {
+      "label": "curation-paket3b",
+      "field": "roots.source",
+      "count": 10
+    },
+    {
+      "label": "faz4-diger-2-qw",
+      "field": "word_families._source",
+      "count": 10
+    },
+    {
+      "label": "faz4-diger-3",
+      "field": "word_families._source",
+      "count": 10
+    },
+    {
+      "label": "stem-match-2026-safe",
+      "field": "word_families._source",
+      "count": 10
+    },
+    {
+      "label": "wf-1e-paket1",
+      "field": "word_families._source",
+      "count": 10
+    },
+    {
+      "label": "faz2_adim75_grup8_9-2026",
+      "field": "word_families._source",
+      "count": 10
+    },
+    {
+      "label": "curation-paket3b",
+      "field": "word_families._source",
+      "count": 10
+    },
+    {
+      "label": "faz12_migration",
+      "field": "roots.source",
+      "count": 9
+    },
+    {
+      "label": "curation-paket1a",
+      "field": "roots.source",
+      "count": 9
+    },
+    {
+      "label": "faz4-i6-fix",
+      "field": "word_families._source",
+      "count": 9
+    },
+    {
+      "label": "faz2_adim79_grup11_12-2026",
+      "field": "word_families._source",
+      "count": 9
+    },
+    {
+      "label": "faz4-i6-fix",
+      "field": "roots.source",
+      "count": 8
+    },
+    {
+      "label": "curation-paket2a",
+      "field": "roots.source",
+      "count": 8
+    },
+    {
+      "label": "faz4-nape-split",
+      "field": "word_families._source",
+      "count": 8
+    },
+    {
+      "label": "loanword-batch5-2026-safe",
+      "field": "word_families._source",
+      "count": 8
+    },
+    {
+      "label": "tum:ady_en",
+      "field": "lexemes.sources",
+      "count": 7
+    },
+    {
+      "label": "cyr-to-lat-2026-10-12",
+      "field": "roots.source",
+      "count": 7
+    },
+    {
+      "label": "migration-v5",
+      "field": "roots.source",
+      "count": 7
+    },
+    {
+      "label": "faz11b_migration",
+      "field": "roots.source",
+      "count": 6
+    },
+    {
+      "label": "loanword-batch3-2026-safe",
+      "field": "word_families._source",
+      "count": 6
+    },
+    {
+      "label": "native-batch6-fixed",
+      "field": "word_families._source",
+      "count": 6
+    },
+    {
+      "label": "temkinli_nohit_2026-12-04",
+      "field": "roots._source",
+      "count": 5
+    },
+    {
+      "label": "curation-paket2b",
+      "field": "roots.source",
+      "count": 5
+    },
+    {
+      "label": "curation-paket3a",
+      "field": "roots.source",
+      "count": 5
+    },
+    {
+      "label": "kue99-1",
+      "field": "word_families._source",
+      "count": 5
+    },
+    {
+      "label": "loanword-batch6-2026-safe",
+      "field": "word_families._source",
+      "count": 5
+    },
+    {
+      "label": "temkinli_nohit_2026-12-04",
+      "field": "word_families._source",
+      "count": 5
+    },
+    {
+      "label": "curation-paket3a",
+      "field": "word_families._source",
+      "count": 5
+    },
+    {
+      "label": "curation-paket6a",
+      "field": "word_families._source",
+      "count": 5
+    },
+    {
+      "label": "AG-DICT-128B-amaltus-morf",
+      "field": "word_families._source",
+      "count": 5
+    },
+    {
+      "label": "tum:ady_expl_2006",
+      "field": "lexemes.sources",
+      "count": 4
+    },
+    {
+      "label": "tum:huvaj_tr_circ_2007",
+      "field": "lexemes.sources",
+      "count": 4
+    },
+    {
+      "label": "manual-add",
+      "field": "roots.source",
+      "count": 4
+    },
+    {
+      "label": "faz4-split-wf-nyk",
+      "field": "word_families._source",
+      "count": 4
+    },
+    {
+      "label": "grup-h-3b",
+      "field": "word_families._source",
+      "count": 4
+    },
+    {
+      "label": "wf_rebuild_001",
+      "field": "word_families._source",
+      "count": 4
+    },
+    {
+      "label": "tum:blegozh_1991_rev",
+      "field": "lexemes.sources",
+      "count": 3
+    },
+    {
+      "label": "imla-fix",
+      "field": "roots.source",
+      "count": 3
+    },
+    {
+      "label": "loan-group-roots",
+      "field": "roots.source",
+      "count": 3
+    },
+    {
+      "label": "temkinli_ady7_2026-12-04",
+      "field": "roots._source",
+      "count": 3
+    },
+    {
+      "label": "curation-paket4b",
+      "field": "roots.source",
+      "count": 3
+    },
+    {
+      "label": "karar18-layer-curation-2026",
+      "field": "roots.source",
+      "count": 3
+    },
+    {
+      "label": "cleanup_2026-12-08",
+      "field": "roots._source",
+      "count": 3
+    },
+    {
+      "label": "faz4-kue-99",
+      "field": "word_families._source",
+      "count": 3
+    },
+    {
+      "label": "loan-merge",
+      "field": "word_families._source",
+      "count": 3
+    },
+    {
+      "label": "loanword-batch7-2026-safe",
+      "field": "word_families._source",
+      "count": 3
+    },
+    {
+      "label": "borrowed-ar-group-2026",
+      "field": "word_families._source",
+      "count": 3
+    },
+    {
+      "label": "curation-paket4a",
+      "field": "word_families._source",
+      "count": 3
+    },
+    {
+      "label": "curation-paket4b",
+      "field": "word_families._source",
+      "count": 3
+    },
+    {
+      "label": "tum:huvaj_circ_tr_2007",
+      "field": "lexemes.sources",
+      "count": 2
+    },
+    {
+      "label": "tum:simple_en_ady_rev",
+      "field": "lexemes.sources",
+      "count": 2
+    },
+    {
+      "label": "temkinli_ady8_2026-12-04",
+      "field": "roots._source",
+      "count": 2
+    },
+    {
+      "label": "temkinli_tyrku_teter_2026-12-04",
+      "field": "roots._source",
+      "count": 2
+    },
+    {
+      "label": "curation-paket6a",
+      "field": "roots.source",
+      "count": 2
+    },
+    {
+      "label": "curation-paket6b",
+      "field": "roots.source",
+      "count": 2
+    },
+    {
+      "label": "cleanup_batch2_2026-12-08",
+      "field": "roots._source",
+      "count": 2
+    },
+    {
+      "label": "loan-final",
+      "field": "word_families._source",
+      "count": 2
+    },
+    {
+      "label": "p0-drift-fix-2026",
+      "field": "word_families._source",
+      "count": 2
+    },
+    {
+      "label": "temkinli_ady7_2026-12-04",
+      "field": "word_families._source",
+      "count": 2
+    },
+    {
+      "label": "temkinli_tyrku_teter_2026-12-04",
+      "field": "word_families._source",
+      "count": 2
+    },
+    {
+      "label": "karar17-curation-2026",
+      "field": "word_families._source",
+      "count": 2
+    },
+    {
+      "label": "cleanup_2026-12-08",
+      "field": "word_families._source",
+      "count": 2
+    },
+    {
+      "label": "cleanup_batch2_2026-12-08",
+      "field": "word_families._source",
+      "count": 2
+    },
+    {
+      "label": "AG-DICT-ADY-MORPH-COVERAGE-038 (base:L-PSHCHTEN, V1+V2-CONFIRMED:M-GA)",
+      "field": "derivation.source",
+      "count": 1
+    },
+    {
+      "label": "Manuel Split (Sprint R)",
+      "field": "lexemes.source",
+      "count": 1
+    },
+    {
+      "label": "AG-DICT-ADY-MORPH-COVERAGE-038 (base:L-MEHANE, V1+V2-CONFIRMED:M-SHXUE)",
+      "field": "derivation.source",
+      "count": 1
+    },
+    {
+      "label": "AG-DICT-ADY-MORPH-COVERAGE-038 (base:L-VERIFIED-01533, V1+V2-CONFIRMED:M-GA)",
+      "field": "derivation.source",
+      "count": 1
+    },
+    {
+      "label": "AG-DICT-138 (base:L-HEREMYGHE, V2-CONFIRMED:M-NSHE2, engine:MorphologyAnalyzer)",
+      "field": "derivation.source",
+      "count": 1
+    },
+    {
+      "label": "AG-DICT-138 (base:L-AUTO-00111, V2-CONFIRMED:M-NSHE2, engine:MorphologyAnalyzer)",
+      "field": "derivation.source",
+      "count": 1
+    },
+    {
+      "label": "AG-DICT-138 (base:L-SHCHYUAGHE, V2-CONFIRMED:M-NSHE2, engine:MorphologyAnalyzer)",
+      "field": "derivation.source",
+      "count": 1
+    },
+    {
+      "label": "AG-DICT-ADY-MORPH-COVERAGE-038 (base:L-K-ELE, V1+V2-CONFIRMED:M-C1YQ1U)",
+      "field": "derivation.source",
+      "count": 1
+    },
+    {
+      "label": "AG-DICT-138 (base:L-LHAGHUN, V2-CONFIRMED:M-GHUAF1E, engine:MorphologyAnalyzer)",
+      "field": "derivation.source",
+      "count": 1
+    },
+    {
+      "label": "AG-DICT-138 (base:L-BZHYGHE, V2-CONFIRMED:M-NSHE2, engine:MorphologyAnalyzer)",
+      "field": "derivation.source",
+      "count": 1
+    },
+    {
+      "label": "AG-DICT-ADY-MORPH-COVERAGE-038 (base:L-UNEZEN, V1+V2-CONFIRMED:M-GA)",
+      "field": "derivation.source",
+      "count": 1
+    },
+    {
+      "label": "AG-DICT-ADY-MORPH-COVERAGE-038 (base:L-VERIFIED-02395, V1+V2-CONFIRMED:M-GA)",
+      "field": "derivation.source",
+      "count": 1
+    },
+    {
+      "label": "AG-DICT-138 (base:L-LHAGHUN, V2-CONFIRMED:M-GUEY, engine:MorphologyAnalyzer)",
+      "field": "derivation.source",
+      "count": 1
+    },
+    {
+      "label": "AG-DICT-138 (base:L-ESHCH-AGHE, V2-CONFIRMED:M-NSHE2, engine:MorphologyAnalyzer)",
+      "field": "derivation.source",
+      "count": 1
+    },
+    {
+      "label": "AG-DICT-138 (base:L-BELDZHYLY, V2-CONFIRMED:M-NSHE2, engine:MorphologyAnalyzer)",
+      "field": "derivation.source",
+      "count": 1
+    },
+    {
+      "label": "AG-DICT-138 (base:L-GUGHE, V2-CONFIRMED:M-NSHE2, engine:MorphologyAnalyzer)",
+      "field": "derivation.source",
+      "count": 1
+    },
+    {
+      "label": "AG-DICT-138 (base:L-GUZHEIN-KBD, V2-CONFIRMED:M-GHUAF1E, engine:MorphologyAnalyzer)",
+      "field": "derivation.source",
+      "count": 1
+    },
+    {
+      "label": "AG-DICT-138 (base:L-KBD-00550, V2-CONFIRMED:M-NSHE2, engine:MorphologyAnalyzer)",
+      "field": "derivation.source",
+      "count": 1
+    },
+    {
+      "label": "AG-DICT-138 (base:L-GURYSHCHKHUE, V2-CONFIRMED:M-NSHE2, engine:MorphologyAnalyzer)",
+      "field": "derivation.source",
+      "count": 1
+    },
+    {
+      "label": "AG-DICT-138 (base:L-GUF1EGHUE, V2-CONFIRMED:M-NSHE2, engine:MorphologyAnalyzer)",
+      "field": "derivation.source",
+      "count": 1
+    },
+    {
+      "label": "AG-DICT-138 (base:L-LHEK-YNYGHE, V2-CONFIRMED:M-NSHE2, engine:MorphologyAnalyzer)",
+      "field": "derivation.source",
+      "count": 1
+    },
+    {
+      "label": "AG-DICT-138 (base:L-LHEPQU, V2-CONFIRMED:M-NSHE2, engine:MorphologyAnalyzer)",
+      "field": "derivation.source",
+      "count": 1
+    },
+    {
+      "label": "AG-DICT-138 (base:L-PSHCHY, V2-CONFIRMED:M-SHXUE, engine:MorphologyAnalyzer)",
+      "field": "derivation.source",
+      "count": 1
+    },
+    {
+      "label": "AG-DICT-138 (base:L-FEBZH, V2-CONFIRMED:M-NSHE2, engine:MorphologyAnalyzer)",
+      "field": "derivation.source",
+      "count": 1
+    },
+    {
+      "label": "AG-DICT-138 (base:L-SHY, V2-CONFIRMED:M-NSHE2, engine:MorphologyAnalyzer)",
+      "field": "derivation.source",
+      "count": 1
+    },
+    {
+      "label": "AG-DICT-138 (base:L-SHCH-YK-E, V2-CONFIRMED:M-NSHE2, engine:MorphologyAnalyzer)",
+      "field": "derivation.source",
+      "count": 1
+    },
+    {
+      "label": "AG-DICT-138 (base:L-SHCH-YH, V2-CONFIRMED:M-NSHE2, engine:MorphologyAnalyzer)",
+      "field": "derivation.source",
+      "count": 1
+    },
+    {
+      "label": "AG-DICT-138 (base:L-SHCH-EN, V2-CONFIRMED:M-GUEY, engine:MorphologyAnalyzer)",
+      "field": "derivation.source",
+      "count": 1
+    },
+    {
+      "label": "AG-DICT-138 (base:L-SHHXHE2, V2-CONFIRMED:M-NSHE2, engine:MorphologyAnalyzer)",
+      "field": "derivation.source",
+      "count": 1
+    },
+    {
+      "label": "AG-DICT-138 (base:L-SHCHHETEP-E, V2-CONFIRMED:M-NSHE2, engine:MorphologyAnalyzer)",
+      "field": "derivation.source",
+      "count": 1
+    },
+    {
+      "label": "AG-DICT-ADY-MORPH-COVERAGE-038 (base:L-ADY-M75-015, V1+V2-CONFIRMED:M-C1YQ1U)",
+      "field": "derivation.source",
+      "count": 1
+    },
+    {
+      "label": "AG-DICT-138 (base:L-IMAN, V2-CONFIRMED:M-NSHE2, engine:MorphologyAnalyzer)",
+      "field": "derivation.source",
+      "count": 1
+    },
+    {
+      "label": "AG-DICT-138 (base:L-L1Y, V2-CONFIRMED:M-SHXUE, engine:MorphologyAnalyzer)",
+      "field": "derivation.source",
+      "count": 1
+    },
+    {
+      "label": "AG-DICT-138 (base:L-T-YSYP-E, V2-CONFIRMED:M-NSHE2, engine:MorphologyAnalyzer)",
+      "field": "derivation.source",
+      "count": 1
+    },
+    {
+      "label": "AG-DICT-138 (base:L-KHUESHCHYN, V2-CONFIRMED:M-SHXUE, engine:MorphologyAnalyzer)",
+      "field": "derivation.source",
+      "count": 1
+    },
+    {
+      "label": "AG-DICT-138 (base:L-LHAGHUNYGHE, V2-CONFIRMED:M-SHXUE, engine:MorphologyAnalyzer)",
+      "field": "derivation.source",
+      "count": 1
+    },
+    {
+      "label": "AG-DICT-138 (base:L-GURYYUEN, V2-CONFIRMED:M-GHUAF1E, engine:MorphologyAnalyzer)",
+      "field": "derivation.source",
+      "count": 1
+    },
+    {
+      "label": "AG-DICT-138 (base:L-1EMAL, V2-CONFIRMED:M-NSHE2, engine:MorphologyAnalyzer)",
+      "field": "derivation.source",
+      "count": 1
+    },
+    {
+      "label": "AG-DICT-138 (base:L-UPLHEN, V2-CONFIRMED:M-GUEY, engine:MorphologyAnalyzer)",
+      "field": "derivation.source",
+      "count": 1
+    },
+    {
+      "label": "AG-DICT-138 (base:L-PROMPT-00015, V2-CONFIRMED:M-NSHE2, engine:MorphologyAnalyzer)",
+      "field": "derivation.source",
+      "count": 1
+    },
+    {
+      "label": "AG-DICT-138 (base:L-EDEB, V2-CONFIRMED:M-NSHE2, engine:MorphologyAnalyzer)",
+      "field": "derivation.source",
+      "count": 1
+    },
+    {
+      "label": "AG-DICT-138 (base:L-WIKT-KBD-31082, V2-CONFIRMED:M-GHUAF1E, engine:MorphologyAnalyzer)",
+      "field": "derivation.source",
+      "count": 1
+    },
+    {
+      "label": "AG-DICT-138 (base:L-GHEDE-UEN, V2-CONFIRMED:M-GUEY, engine:MorphologyAnalyzer)",
+      "field": "derivation.source",
+      "count": 1
+    },
+    {
+      "label": "AG-DICT-138 (base:L-KBD-00157, V2-CONFIRMED:M-NSHE2, engine:MorphologyAnalyzer)",
+      "field": "derivation.source",
+      "count": 1
+    },
+    {
+      "label": "AG-DICT-138 (base:L-WIKT-KBD-32374, V2-CONFIRMED:M-GA, engine:MorphologyAnalyzer)",
+      "field": "derivation.source",
+      "count": 1
+    },
+    {
+      "label": "AG-DICT-138 (base:L-WIKT-KBD-32418, V2-CONFIRMED:M-GA, engine:MorphologyAnalyzer)",
+      "field": "derivation.source",
+      "count": 1
+    },
+    {
+      "label": "AG-DICT-138 (base:L-LHEKHUAMBE, V2-CONFIRMED:M-SHXUE, engine:MorphologyAnalyzer)",
+      "field": "derivation.source",
+      "count": 1
+    },
+    {
+      "label": "AG-DICT-138 (base:L-WIKT-KBD-28651, V2-CONFIRMED:M-GA, engine:MorphologyAnalyzer)",
+      "field": "derivation.source",
+      "count": 1
+    },
+    {
+      "label": "AG-DICT-138 (base:L-SHTEN, V2-CONFIRMED:M-GHUAF1E, engine:MorphologyAnalyzer)",
+      "field": "derivation.source",
+      "count": 1
+    },
+    {
+      "label": "AG-DICT-138 (base:L-GUKEEK, V2-CONFIRMED:M-NSHE2, engine:MorphologyAnalyzer)",
+      "field": "derivation.source",
+      "count": 1
+    },
+    {
+      "label": "AG-DICT-138 (base:L-HERF, V2-CONFIRMED:M-SHXUE, engine:MorphologyAnalyzer)",
+      "field": "derivation.source",
+      "count": 1
+    },
+    {
+      "label": "AG-DICT-138 (base:L-KEEGHESHYN, V2-CONFIRMED:M-GHUAF1E, engine:MorphologyAnalyzer)",
+      "field": "derivation.source",
+      "count": 1
+    },
+    {
+      "label": "AG-DICT-138 (base:L-KBD-00540, V2-CONFIRMED:M-GA, engine:MorphologyAnalyzer)",
+      "field": "derivation.source",
+      "count": 1
+    },
+    {
+      "label": "AG-DICT-138 (base:L-AMAL, V2-CONFIRMED:M-NSHE2, engine:MorphologyAnalyzer)",
+      "field": "derivation.source",
+      "count": 1
+    },
+    {
+      "label": "AG-DICT-138 (base:L-1EF1, V2-CONFIRMED:M-NSHE2, engine:MorphologyAnalyzer)",
+      "field": "derivation.source",
+      "count": 1
+    },
+    {
+      "label": "AG-DICT-138 (base:L-BEZER, V2-CONFIRMED:M-SHXUE, engine:MorphologyAnalyzer)",
+      "field": "derivation.source",
+      "count": 1
+    },
+    {
+      "label": "AG-DICT-138 (base:L-WIKT-KBD-29991, V2-CONFIRMED:M-NSHE2, engine:MorphologyAnalyzer)",
+      "field": "derivation.source",
+      "count": 1
+    },
+    {
+      "label": "AG-DICT-138 (base:L-SHCHKEYSHCHKEYN, V2-CONFIRMED:M-GA, engine:MorphologyAnalyzer)",
+      "field": "derivation.source",
+      "count": 1
+    },
+    {
+      "label": "AG-DICT-138 (base:L-KBD-02182, V2-CONFIRMED:M-GA, engine:MorphologyAnalyzer)",
+      "field": "derivation.source",
+      "count": 1
+    },
+    {
+      "label": "AG-DICT-138 (base:L-MAMYRYN, V2-CONFIRMED:M-GA, engine:MorphologyAnalyzer)",
+      "field": "derivation.source",
+      "count": 1
+    },
+    {
+      "label": "AG-DICT-138 (base:L-KEEGHESHYN, V2-CONFIRMED:M-GUEY, engine:MorphologyAnalyzer)",
+      "field": "derivation.source",
+      "count": 1
+    },
+    {
+      "label": "AG-DICT-138 (base:L-LEGEN, V2-CONFIRMED:M-GA, engine:MorphologyAnalyzer)",
+      "field": "derivation.source",
+      "count": 1
+    },
+    {
+      "label": "AG-DICT-138 (base:L-KEERAL, V2-CONFIRMED:M-SHXUE, engine:MorphologyAnalyzer)",
+      "field": "derivation.source",
+      "count": 1
+    },
+    {
+      "label": "AG-DICT-138 (base:L-1ESHCH, V2-CONFIRMED:M-SHXUE, engine:MorphologyAnalyzer)",
+      "field": "derivation.source",
+      "count": 1
+    },
+    {
+      "label": "AG-DICT-138 (base:L-AUTO-00110, V2-CONFIRMED:M-NSHE2, engine:MorphologyAnalyzer)",
+      "field": "derivation.source",
+      "count": 1
+    },
+    {
+      "label": "AG-DICT-138 (base:L-BGY, V2-CONFIRMED:M-SHXUE, engine:MorphologyAnalyzer)",
+      "field": "derivation.source",
+      "count": 1
+    },
+    {
+      "label": "AG-DICT-138 (base:L-WIKT-KBD-35815, V2-CONFIRMED:M-GUEY, engine:MorphologyAnalyzer)",
+      "field": "derivation.source",
+      "count": 1
+    },
+    {
+      "label": "AG-DICT-138 (base:L-GUGHUEGHE, V2-CONFIRMED:M-NSHE2, engine:MorphologyAnalyzer)",
+      "field": "derivation.source",
+      "count": 1
+    },
+    {
+      "label": "AG-DICT-138 (base:L-GUPSYSE, V2-CONFIRMED:M-NSHE2, engine:MorphologyAnalyzer)",
+      "field": "derivation.source",
+      "count": 1
+    },
+    {
+      "label": "AG-DICT-138 (base:L-GUXEKHUE, V2-CONFIRMED:M-NSHE2, engine:MorphologyAnalyzer)",
+      "field": "derivation.source",
+      "count": 1
+    },
+    {
+      "label": "AG-DICT-138 (base:L-UMP-EF-EN, V2-CONFIRMED:M-GA, engine:MorphologyAnalyzer)",
+      "field": "derivation.source",
+      "count": 1
+    },
+    {
+      "label": "AG-DICT-138 (base:L-BLEN, V2-CONFIRMED:M-GA, engine:MorphologyAnalyzer)",
+      "field": "derivation.source",
+      "count": 1
+    },
+    {
+      "label": "AG-DICT-138 (base:L-GHUEGYN, V2-CONFIRMED:M-GA, engine:MorphologyAnalyzer)",
+      "field": "derivation.source",
+      "count": 1
+    },
+    {
+      "label": "AG-DICT-138 (base:L-DE-UEN, V2-CONFIRMED:M-GA, engine:MorphologyAnalyzer)",
+      "field": "derivation.source",
+      "count": 1
+    },
+    {
+      "label": "AG-DICT-138 (base:L-WIKT-KBD-32401, V2-CONFIRMED:M-GA, engine:MorphologyAnalyzer)",
+      "field": "derivation.source",
+      "count": 1
+    },
+    {
+      "label": "AG-DICT-138 (base:L-ZICHYN, V2-CONFIRMED:M-GUEY, engine:MorphologyAnalyzer)",
+      "field": "derivation.source",
+      "count": 1
+    },
+    {
+      "label": "AG-DICT-138 (base:L-LHEPXHUAMBE, V2-CONFIRMED:M-SHXUE, engine:MorphologyAnalyzer)",
+      "field": "derivation.source",
+      "count": 1
+    },
+    {
+      "label": "AG-DICT-138 (base:L-KHUMAK-UE, V2-CONFIRMED:M-NSHE2, engine:MorphologyAnalyzer)",
+      "field": "derivation.source",
+      "count": 1
+    },
+    {
+      "label": "AG-DICT-138 (base:L-UP-EREP-EN, V2-CONFIRMED:M-GA, engine:MorphologyAnalyzer)",
+      "field": "derivation.source",
+      "count": 1
+    },
+    {
+      "label": "AG-DICT-138 (base:L-EPKHUAMBE, V2-CONFIRMED:M-SHXUE, engine:MorphologyAnalyzer)",
+      "field": "derivation.source",
+      "count": 1
+    },
+    {
+      "label": "AG-DICT-138 (base:L-KBD-00513, V2-CONFIRMED:M-GA, engine:MorphologyAnalyzer)",
+      "field": "derivation.source",
+      "count": 1
+    },
+    {
+      "label": "AG-DICT-138 (base:L-F-YGHUE, V2-CONFIRMED:M-SHXUE, engine:MorphologyAnalyzer)",
+      "field": "derivation.source",
+      "count": 1
+    },
+    {
+      "label": "AG-DICT-138 (base:L-EUELHAUE, V2-CONFIRMED:M-SHXUE, engine:MorphologyAnalyzer)",
+      "field": "derivation.source",
+      "count": 1
+    },
+    {
+      "label": "AG-DICT-138 (base:L-WIKT-KBD-33118, V2-CONFIRMED:M-GHUAF1E, engine:MorphologyAnalyzer)",
+      "field": "derivation.source",
+      "count": 1
+    },
+    {
+      "label": "AG-DICT-138 (base:L-WIKT-KBD-33118, V2-CONFIRMED:M-GUEY, engine:MorphologyAnalyzer)",
+      "field": "derivation.source",
+      "count": 1
+    },
+    {
+      "label": "AG-DICT-138 (base:L-LHYNTXUE, V2-CONFIRMED:M-SHXUE, engine:MorphologyAnalyzer)",
+      "field": "derivation.source",
+      "count": 1
+    },
+    {
+      "label": "AG-DICT-138 (base:L-BZE, V2-CONFIRMED:M-NSHE2, engine:MorphologyAnalyzer)",
+      "field": "derivation.source",
+      "count": 1
+    },
+    {
+      "label": "AG-DICT-138 (base:L-EIN, V2-CONFIRMED:M-GA, engine:MorphologyAnalyzer)",
+      "field": "derivation.source",
+      "count": 1
+    },
+    {
+      "label": "AG-DICT-138 (base:L-UTS-YPLHYN, V2-CONFIRMED:M-GA, engine:MorphologyAnalyzer)",
+      "field": "derivation.source",
+      "count": 1
+    },
+    {
+      "label": "AG-DICT-138 (base:L-XUL-EN, V2-CONFIRMED:M-GA, engine:MorphologyAnalyzer)",
+      "field": "derivation.source",
+      "count": 1
+    },
+    {
+      "label": "AG-DICT-138 (base:L-KEALEN, V2-CONFIRMED:M-NSHE2, engine:MorphologyAnalyzer)",
+      "field": "derivation.source",
+      "count": 1
+    },
+    {
+      "label": "AG-DICT-138 (base:L-WIKT-KBD-35770, V2-CONFIRMED:M-GHUAF1E, engine:MorphologyAnalyzer)",
+      "field": "derivation.source",
+      "count": 1
+    },
+    {
+      "label": "AG-DICT-138 (base:L-LEZHYN, V2-CONFIRMED:M-GHUAF1E, engine:MorphologyAnalyzer)",
+      "field": "derivation.source",
+      "count": 1
+    },
+    {
+      "label": "AG-DICT-138 (base:L-MURAD, V2-CONFIRMED:M-NSHE2, engine:MorphologyAnalyzer)",
+      "field": "derivation.source",
+      "count": 1
+    },
+    {
+      "label": "AG-DICT-ADY-MORPH-COVERAGE-038 (base:L-AUTO-00038, V1+V2-CONFIRMED:M-SHXUE)",
+      "field": "derivation.source",
+      "count": 1
+    },
+    {
+      "label": "AG-DICT-138 (base:L-BYBYN, V2-CONFIRMED:M-GA, engine:MorphologyAnalyzer)",
+      "field": "derivation.source",
+      "count": 1
+    },
+    {
+      "label": "AG-DICT-138 (base:L-VERIFIED-01081, V2-CONFIRMED:M-GA, engine:MorphologyAnalyzer)",
+      "field": "derivation.source",
+      "count": 1
+    },
+    {
+      "label": "AG-DICT-138 (base:L-PSELHEN, V2-CONFIRMED:M-GA, engine:MorphologyAnalyzer)",
+      "field": "derivation.source",
+      "count": 1
+    },
+    {
+      "label": "AG-DICT-138 (base:L-UVY-EP-E, V2-CONFIRMED:M-NSHE2, engine:MorphologyAnalyzer)",
+      "field": "derivation.source",
+      "count": 1
+    },
+    {
+      "label": "AG-DICT-138 (base:L-MESHCH1EN, V2-CONFIRMED:M-GA, engine:MorphologyAnalyzer)",
+      "field": "derivation.source",
+      "count": 1
+    },
+    {
+      "label": "AG-DICT-138 (base:L-WIKT-KBD-31082, V2-CONFIRMED:M-GUEY, engine:MorphologyAnalyzer)",
+      "field": "derivation.source",
+      "count": 1
+    },
+    {
+      "label": "AG-DICT-138 (base:L-MATEKKHUEY, V2-CONFIRMED:M-C1YQ1U, engine:MorphologyAnalyzer)",
+      "field": "derivation.source",
+      "count": 1
+    },
+    {
+      "label": "AG-DICT-138 (base:L-BYRSYRYN, V2-CONFIRMED:M-GA, engine:MorphologyAnalyzer)",
+      "field": "derivation.source",
+      "count": 1
+    },
+    {
+      "label": "AG-DICT-138 (base:L-BEMP-EN, V2-CONFIRMED:M-GA, engine:MorphologyAnalyzer)",
+      "field": "derivation.source",
+      "count": 1
+    },
+    {
+      "label": "AG-DICT-138 (base:L-GUMESHCH-EN, V2-CONFIRMED:M-GA, engine:MorphologyAnalyzer)",
+      "field": "derivation.source",
+      "count": 1
+    },
+    {
+      "label": "AG-DICT-138 (base:L-DYZHEN, V2-CONFIRMED:M-GA, engine:MorphologyAnalyzer)",
+      "field": "derivation.source",
+      "count": 1
+    },
+    {
+      "label": "AG-DICT-138 (base:L-WIKT-KBD-31464, V2-CONFIRMED:M-GA, engine:MorphologyAnalyzer)",
+      "field": "derivation.source",
+      "count": 1
+    },
+    {
+      "label": "AG-DICT-138 (base:L-WIKT-KBD-28591, V2-CONFIRMED:M-GA, engine:MorphologyAnalyzer)",
+      "field": "derivation.source",
+      "count": 1
+    },
+    {
+      "label": "AG-DICT-138 (base:L-WIKT-KBD-28592, V2-CONFIRMED:M-GA, engine:MorphologyAnalyzer)",
+      "field": "derivation.source",
+      "count": 1
+    },
+    {
+      "label": "AG-DICT-138 (base:L-K1UEZHYN, V2-CONFIRMED:M-GA, engine:MorphologyAnalyzer)",
+      "field": "derivation.source",
+      "count": 1
+    },
+    {
+      "label": "AG-DICT-138 (base:L-K1UEN, V2-CONFIRMED:M-GA, engine:MorphologyAnalyzer)",
+      "field": "derivation.source",
+      "count": 1
+    },
+    {
+      "label": "AG-DICT-138 (base:L-WIKT-KBD-32053, V2-CONFIRMED:M-GA, engine:MorphologyAnalyzer)",
+      "field": "derivation.source",
+      "count": 1
+    },
+    {
+      "label": "AG-DICT-138 (base:L-KBD-02180, V2-CONFIRMED:M-GA, engine:MorphologyAnalyzer)",
+      "field": "derivation.source",
+      "count": 1
+    },
+    {
+      "label": "AG-DICT-138 (base:L-WIKT-KBD-28623, V2-CONFIRMED:M-GA, engine:MorphologyAnalyzer)",
+      "field": "derivation.source",
+      "count": 1
+    },
+    {
+      "label": "AG-DICT-138 (base:L-BLEK-YP-E, V2-CONFIRMED:M-NSHE2, engine:MorphologyAnalyzer)",
+      "field": "derivation.source",
+      "count": 1
+    },
+    {
+      "label": "AG-DICT-138 (base:L-VAKEE, V2-CONFIRMED:M-NSHE2, engine:MorphologyAnalyzer)",
+      "field": "derivation.source",
+      "count": 1
+    },
+    {
+      "label": "AG-DICT-138 (base:L-ABAZE-P4-017, V2-CONFIRMED:M-NSHE2, engine:MorphologyAnalyzer)",
+      "field": "derivation.source",
+      "count": 1
+    },
+    {
+      "label": "AG-DICT-138 (base:L-WIKT-KBD-30922, V2-CONFIRMED:M-GA, engine:MorphologyAnalyzer)",
+      "field": "derivation.source",
+      "count": 1
+    },
+    {
+      "label": "AG-DICT-138 (base:L-NYKUEEN, V2-CONFIRMED:M-GA, engine:MorphologyAnalyzer)",
+      "field": "derivation.source",
+      "count": 1
+    },
+    {
+      "label": "AG-DICT-138 (base:L-WIKT-KBD-28641, V2-CONFIRMED:M-GA, engine:MorphologyAnalyzer)",
+      "field": "derivation.source",
+      "count": 1
+    },
+    {
+      "label": "AG-DICT-138 (base:L-DAGHE, V2-CONFIRMED:M-NSHE2, engine:MorphologyAnalyzer)",
+      "field": "derivation.source",
+      "count": 1
+    },
+    {
+      "label": "AG-DICT-138 (base:L-DZE, V2-CONFIRMED:M-SHXUE, engine:MorphologyAnalyzer)",
+      "field": "derivation.source",
+      "count": 1
+    },
+    {
+      "label": "AG-DICT-138 (base:L-WIKT-KBD-30453, V2-CONFIRMED:M-NSHE2, engine:MorphologyAnalyzer)",
+      "field": "derivation.source",
+      "count": 1
+    },
+    {
+      "label": "AG-DICT-138 (base:L-MATE, V2-CONFIRMED:M-SHXUE, engine:MorphologyAnalyzer)",
+      "field": "derivation.source",
+      "count": 1
+    },
+    {
+      "label": "AG-DICT-138 (base:L-WIKT-KBD-27996, V2-CONFIRMED:M-NSHE2, engine:MorphologyAnalyzer)",
+      "field": "derivation.source",
+      "count": 1
+    },
+    {
+      "label": "AG-DICT-ADY-MORPH-COVERAGE-038 (base:L-MEZ, V1+V2-CONFIRMED:M-C1YQ1U)",
+      "field": "derivation.source",
+      "count": 1
+    },
+    {
+      "label": "AG-DICT-138 (base:L-SYMADZHESHCH, V2-CONFIRMED:M-C1YQ1U, engine:MorphologyAnalyzer)",
+      "field": "derivation.source",
+      "count": 1
+    },
+    {
+      "label": "AG-DICT-138 (base:L-XASE, V2-CONFIRMED:M-SHXUE, engine:MorphologyAnalyzer)",
+      "field": "derivation.source",
+      "count": 1
+    },
+    {
+      "label": "AG-DICT-138 (base:L-XEKU, V2-CONFIRMED:M-NSHE2, engine:MorphologyAnalyzer)",
+      "field": "derivation.source",
+      "count": 1
+    },
+    {
+      "label": "AG-DICT-138 (base:L-FERYSHCH1AGE, V2-CONFIRMED:M-NSHE2, engine:MorphologyAnalyzer)",
+      "field": "derivation.source",
+      "count": 1
+    },
+    {
+      "label": "AG-DICT-138 (base:L-F-YGHE, V2-CONFIRMED:M-NSHE2, engine:MorphologyAnalyzer)",
+      "field": "derivation.source",
+      "count": 1
+    },
+    {
+      "label": "AG-DICT-138 (base:L-XASE, V2-CONFIRMED:M-NSHE2, engine:MorphologyAnalyzer)",
+      "field": "derivation.source",
+      "count": 1
+    },
+    {
+      "label": "AG-DICT-138 (base:L-UFENSHCH-YN, V2-CONFIRMED:M-GA, engine:MorphologyAnalyzer)",
+      "field": "derivation.source",
+      "count": 1
+    },
+    {
+      "label": "Adyghe core lexicon (Batı Çerkesçesi)",
+      "field": "lexemes.source",
+      "count": 1
+    },
+    {
+      "label": "Adyghe core lexicon (Batı Çerkesçesi)",
+      "field": "lexemes.sources",
+      "count": 1
+    },
+    {
+      "label": "AG-DICT-138 (base:L-KBD-04961, V2-CONFIRMED:M-C1YQ1U, engine:MorphologyAnalyzer)",
+      "field": "derivation.source",
+      "count": 1
+    },
+    {
+      "label": "AG-DICT-138 (base:L-BZHYN, V2-CONFIRMED:M-C1YQ1U, engine:MorphologyAnalyzer)",
+      "field": "derivation.source",
+      "count": 1
+    },
+    {
+      "label": "AG-DICT-138 (base:L-DZHESH, V2-CONFIRMED:M-C1YQ1U, engine:MorphologyAnalyzer)",
+      "field": "derivation.source",
+      "count": 1
+    },
+    {
+      "label": "AG-DICT-138 (base:L-BGHE, V2-CONFIRMED:M-SHXUE, engine:MorphologyAnalyzer)",
+      "field": "derivation.source",
+      "count": 1
+    },
+    {
+      "label": "AG-DICT-138 (base:L-BZHENDEKHU, V2-CONFIRMED:M-C1YQ1U, engine:MorphologyAnalyzer)",
+      "field": "derivation.source",
+      "count": 1
+    },
+    {
+      "label": "AG-DICT-138 (base:L-BRATOV-012, V2-CONFIRMED:M-C1YQ1U, engine:MorphologyAnalyzer)",
+      "field": "derivation.source",
+      "count": 1
+    },
+    {
+      "label": "AG-DICT-138 (base:L-BORENPEZHE, V2-CONFIRMED:M-C1YQ1U, engine:MorphologyAnalyzer)",
+      "field": "derivation.source",
+      "count": 1
+    },
+    {
+      "label": "AG-DICT-138 (base:L-ZHYGYU-U, V2-CONFIRMED:M-C1YQ1U, engine:MorphologyAnalyzer)",
+      "field": "derivation.source",
+      "count": 1
+    },
+    {
+      "label": "AG-DICT-138 (base:L-KEAZHYKE, V2-CONFIRMED:M-C1YQ1U, engine:MorphologyAnalyzer)",
+      "field": "derivation.source",
+      "count": 1
+    },
+    {
+      "label": "AG-DICT-138 (base:L-KEEBTS-ATS-E, V2-CONFIRMED:M-C1YQ1U, engine:MorphologyAnalyzer)",
+      "field": "derivation.source",
+      "count": 1
+    },
+    {
+      "label": "AG-DICT-ADY-MORPH-COVERAGE-038 (base:L-GISHEV-043, V1+V2-CONFIRMED:M-GA)",
+      "field": "derivation.source",
+      "count": 1
+    },
+    {
+      "label": "AG-DICT-138 (base:L-ZHYNDU, V2-CONFIRMED:M-C1YQ1U, engine:MorphologyAnalyzer)",
+      "field": "derivation.source",
+      "count": 1
+    },
+    {
+      "label": "AG-DICT-ADY-MORPH-COVERAGE-038 (base:L-BZEGU, V1+V2-CONFIRMED:M-ZHYEY)",
+      "field": "derivation.source",
+      "count": 1
+    },
+    {
+      "label": "AG-DICT-ADY-MORPH-COVERAGE-038 (base:L-GUMEK-YN, V1+V2-CONFIRMED:M-GA)",
+      "field": "derivation.source",
+      "count": 1
+    },
+    {
+      "label": "AG-DICT-138 (base:L-ADY-B76-086, V2-CONFIRMED:M-GA, engine:MorphologyAnalyzer)",
+      "field": "derivation.source",
+      "count": 1
+    },
+    {
+      "label": "AG-DICT-138 (base:L-ADY-GUSH1ON, V2-CONFIRMED:M-GA, engine:MorphologyAnalyzer)",
+      "field": "derivation.source",
+      "count": 1
+    },
+    {
+      "label": "AG-DICT-138 (base:L-ADY-B76-001, V2-CONFIRMED:M-GA, engine:MorphologyAnalyzer)",
+      "field": "derivation.source",
+      "count": 1
+    },
+    {
+      "label": "AG-DICT-138 (base:L-BYYAUN, V2-CONFIRMED:M-GA, engine:MorphologyAnalyzer)",
+      "field": "derivation.source",
+      "count": 1
+    },
+    {
+      "label": "AG-DICT-138 (base:L-ADY-M75-030, V2-CONFIRMED:M-GA, engine:MorphologyAnalyzer)",
+      "field": "derivation.source",
+      "count": 1
+    },
+    {
+      "label": "AG-DICT-138 (base:L-ADY-M80-0990, V2-CONFIRMED:M-GA, engine:MorphologyAnalyzer)",
+      "field": "derivation.source",
+      "count": 1
+    },
+    {
+      "label": "AG-DICT-138 (base:L-ADY-M80-1002, V2-CONFIRMED:M-GA, engine:MorphologyAnalyzer)",
+      "field": "derivation.source",
+      "count": 1
+    },
+    {
+      "label": "AG-DICT-138 (base:L-ADY-K1OTEN, V2-CONFIRMED:M-GA, engine:MorphologyAnalyzer)",
+      "field": "derivation.source",
+      "count": 1
+    },
+    {
+      "label": "AG-DICT-138 (base:L-ADY-LHE1ON, V2-CONFIRMED:M-GA, engine:MorphologyAnalyzer)",
+      "field": "derivation.source",
+      "count": 1
+    },
+    {
+      "label": "AG-DICT-ADY-MORPH-COVERAGE-038 (base:L-PE, V1+V2-CONFIRMED:M-SHXUE)",
+      "field": "derivation.source",
+      "count": 1
+    },
+    {
+      "label": "AG-DICT-138 (base:L-PE, V2-CONFIRMED:M-NSHE2, engine:MorphologyAnalyzer)",
+      "field": "derivation.source",
+      "count": 1
+    },
+    {
+      "label": "AG-DICT-138 (base:L-PLAN, V2-CONFIRMED:M-NSHE2, engine:MorphologyAnalyzer)",
+      "field": "derivation.source",
+      "count": 1
+    },
+    {
+      "label": "AG-DICT-138 (base:L-SISTEME, V2-CONFIRMED:M-NSHE2, engine:MorphologyAnalyzer)",
+      "field": "derivation.source",
+      "count": 1
+    },
+    {
+      "label": "AG-DICT-138 (base:L-GU, V2-CONFIRMED:M-SHXUE, engine:MorphologyAnalyzer)",
+      "field": "derivation.source",
+      "count": 1
+    },
+    {
+      "label": "AG-DICT-ADY-MORPH-COVERAGE-038 (base:L-INY, V1+V2-CONFIRMED:M-SHXUE)",
+      "field": "derivation.source",
+      "count": 1
+    },
+    {
+      "label": "AG-DICT-ADY-MORPH-COVERAGE-038 (base:L-NE, V1+V2-CONFIRMED:M-SHXUE)",
+      "field": "derivation.source",
+      "count": 1
+    },
+    {
+      "label": "AG-DICT-138 (base:L-ADY-K15-012, V2-CONFIRMED:M-GA, engine:MorphologyAnalyzer)",
+      "field": "derivation.source",
+      "count": 1
+    },
+    {
+      "label": "AG-DICT-138 (base:L-ADY-P1ONK1YN, V2-CONFIRMED:M-GA, engine:MorphologyAnalyzer)",
+      "field": "derivation.source",
+      "count": 1
+    },
+    {
+      "label": "mini_dictionary.xlsx",
+      "field": "lexemes.sources",
+      "count": 1
+    },
+    {
+      "label": "tum:adel_ar",
+      "field": "lexemes.sources",
+      "count": 1
+    },
+    {
+      "label": "tum:tharkaho_1991",
+      "field": "lexemes.sources",
+      "count": 1
+    },
+    {
+      "label": "Kitaplar\\ÇERKEZCE DİLBİLGİSİA1.pdf",
+      "field": "lexemes.sources",
+      "count": 1
+    },
+    {
+      "label": "tum:jonty_kbd_en2",
+      "field": "lexemes.sources",
+      "count": 1
+    },
+    {
+      "label": "tum:jonty_kbd_ru2",
+      "field": "lexemes.sources",
+      "count": 1
+    },
+    {
+      "label": "ocr:aday_inceleme",
+      "field": "lexemes.sources",
+      "count": 1
+    },
+    {
+      "label": "lexemes(2).csv",
+      "field": "lexemes.sources",
+      "count": 1
+    },
+    {
+      "label": "ady_en",
+      "field": "lexemes.sources",
+      "count": 1
+    },
+    {
+      "label": "ru_ady_parallel",
+      "field": "lexemes.sources",
+      "count": 1
+    },
+    {
+      "label": "ady_expl_2006",
+      "field": "lexemes.sources",
+      "count": 1
+    },
+    {
+      "label": "tum:ady_3vol_2011",
+      "field": "lexemes.sources",
+      "count": 1
+    },
+    {
+      "label": "AG-DICT-138 (base:L-ADY-M75-036, V2-CONFIRMED:M-GA, engine:MorphologyAnalyzer)",
+      "field": "derivation.source",
+      "count": 1
+    },
+    {
+      "label": "manuel:tsv",
+      "field": "lexemes.sources",
+      "count": 1
+    },
+    {
+      "label": "sprint-r-tashih-2026",
+      "field": "roots.source",
+      "count": 1
+    },
+    {
+      "label": "Dil Kurasyonu / L-BISKVIT",
+      "field": "roots.source",
+      "count": 1
+    },
+    {
+      "label": "Dil Kurasyonu / L-K-YRYK",
+      "field": "roots.source",
+      "count": 1
+    },
+    {
+      "label": "p1-manual-2026",
+      "field": "roots._source",
+      "count": 1
+    },
+    {
+      "label": "p0-drift-fix-2026",
+      "field": "roots._source",
+      "count": 1
+    },
+    {
+      "label": "curation-adim2",
+      "field": "roots.source",
+      "count": 1
+    },
+    {
+      "label": "reconcile_wf",
+      "field": "word_families._source",
+      "count": 1
+    },
+    {
+      "label": "manual-fix",
+      "field": "word_families._source",
+      "count": 1
+    },
+    {
+      "label": "merge-fix",
+      "field": "word_families._source",
+      "count": 1
+    },
+    {
+      "label": "Dil Kurasyonu / L-K-YRYK",
+      "field": "word_families.source",
+      "count": 1
+    },
+    {
+      "label": "temkinli_ady8_2026-12-04",
+      "field": "word_families._source",
+      "count": 1
+    },
+    {
+      "label": "curation-adim2",
+      "field": "word_families._source",
+      "count": 1
+    },
+    {
+      "label": "task-plha-wf-completion-2026",
+      "field": "word_families._source",
+      "count": 1
+    },
+    {
+      "label": "AG_DICT_125C_WF_GU_PILOT_REPORT",
+      "field": "word_families._source",
+      "count": 1
+    },
+    {
+      "label": "AG_DICT_126_LHE_PILOT",
+      "field": "word_families._source",
+      "count": 1
+    }
+  ],
+  "unresolvedLabels": [
+    {
+      "label": "Botanik Terimleri Sözlüğü (s. 8-10)",
+      "field": "lexemes.source",
+      "count": 24
+    },
+    {
+      "label": "Ber Hikmet 2005 + Amaltus + native",
+      "field": "lexemes.source",
+      "count": 2
+    },
+    {
+      "label": "Circassian_Family_Names_and_Emblems.pdf",
+      "field": "lexemes.sources",
+      "count": 2
+    },
+    {
+      "label": "shagirov-1989-b75",
+      "field": "roots.source",
+      "count": 2
+    },
+    {
+      "label": "shagirov-1989-b75",
+      "field": "word_families._source",
+      "count": 2
+    },
+    {
+      "label": "bitki sözlüğü s.34 (Gemoş Bölüm I)",
+      "field": "lexemes.source",
+      "count": 1
+    },
+    {
+      "label": "DANEF Sözlük",
+      "field": "lexemes.sources",
+      "count": 1
+    },
+    {
+      "label": "Унарокова 2007 / Шоров 1993",
+      "field": "lexemes.sources",
+      "count": 1
+    },
+    {
+      "label": "Берсиров Б.М.",
+      "field": "lexemes.sources",
+      "count": 1
+    },
+    {
+      "label": "vikisozluk + aparsev-2008 + colarusso",
+      "field": "roots.source",
+      "count": 1
+    },
+    {
+      "label": "Abaze (2005), Huvaj (2007), Vikisozluk",
+      "field": "roots.source",
+      "count": 1
+    },
+    {
+      "label": "Vikisözlük / Адыгэбзэ псалъалъэ",
+      "field": "word_families._source",
+      "count": 1
+    }
+  ],
+  "duplicateSourceIds": [],
+  "aliasCollisions": [],
+  "coverageRateAmongBibliographic": 0.9625
+}

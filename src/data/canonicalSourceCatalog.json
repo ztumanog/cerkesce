@@ -1,0 +1,1512 @@
+[
+  {
+    "sourceId": "DICT_00_AIG_2006",
+    "category": "dictionaries",
+    "title": "Адыгабзэм изэхэф гущı1алъ (Adıgece Açıklamalı Sözlük)",
+    "originalTitle": "Адыгабзэм изэхэф гущыӀалъ",
+    "author": "Adıgey Sosyal Bilimler Araştırma Enstitüsü (AIG)",
+    "editor": "A. N. Abregov, N. T. Gışev",
+    "publisher": "Maykop",
+    "year": "2006",
+    "dialectScope": "ADY",
+    "sourceLanguage": "ady",
+    "targetLanguage": "ady",
+    "sourceType": "dictionary",
+    "dictionaryFile": "0.Ady-Ady_AIG.json",
+    "sourceFamily": "AIG_SHIGAJE_1960_TRAD",
+    "usageAreas": [
+      "lexemes"
+    ],
+    "bibliographicVerification": "verified_entry",
+    "aliases": [
+      "0.Ady-Ady_AIG.json",
+      "AIG (2006)",
+      "AIG (0)",
+      "AIG (Adığece Açıklamalı Sözlük)",
+      "Adıgece Açıklamalı Sözlük (AIG) (2006)",
+      "Адыгабзэм изэхэф гущы1алъ (2006)",
+      "Адыгабзэм изэхэф гущыӏалъ (2006)",
+      "Адыгабзэм изэхэф гущыӀалъ (1960/2006)",
+      "Ady_AIG 2006",
+      "AIG_2006"
+    ]
+  },
+  {
+    "sourceId": "DICT_01_APAZHEV_2008",
+    "category": "dictionaries",
+    "title": "Kabardeyce-Rusça Sözlük",
+    "originalTitle": "Адыгэ-урыс псалъалъэ",
+    "author": "Prof. Dr. Mirabil L. Apaşev",
+    "publisher": "Nalçik (Elbrus)",
+    "year": "2008",
+    "dialectScope": "KBD",
+    "sourceLanguage": "kbd",
+    "targetLanguage": "ru",
+    "sourceType": "dictionary",
+    "dictionaryFile": "1.Ady-Ady_AP.json",
+    "sourceFamily": "APAZHEV_KOKOV_2008",
+    "usageAreas": [
+      "lexemes"
+    ],
+    "bibliographicVerification": "verified_entry",
+    "aliases": [
+      "1.Ady-Ady_AP.json",
+      "1.Ady-Ady_AP",
+      "1.Ady-Rus_AP.json",
+      "Apazhev 2008",
+      "Apashev (2008)",
+      "Apashev 2008 (KARAR-17)",
+      "Apashev 2008 / Адыгэ-урыс (KARAR-17)",
+      "Apaşev (2008)",
+      "Apaşev 2008",
+      "Apasev 2008",
+      "Aparsev (2008)",
+      "Адыгэ-урыс псалъалъэ",
+      "adyge-urys-psalhalhe",
+      "APAZHEV_2008"
+    ],
+    "note": "Dosya adı tarihsel olarak '1.Ady-Ady_AP.json' olsa da içerik Kabardeyce-Rusça (DOGU / kbd -> ru) Apaşev (2008) sözlüğüdür; ADY (Batı) tanıklığı için kullanılmaz."
+  },
+  {
+    "sourceId": "DICT_10_SHAGASH_EN_ADY_2020",
+    "category": "dictionaries",
+    "title": "English-Adyghe Dictionary",
+    "author": "Adam Shagash",
+    "publisher": "Dijital Yayın",
+    "year": "2020",
+    "dialectScope": "ADY",
+    "sourceLanguage": "en",
+    "targetLanguage": "ady",
+    "sourceType": "dictionary",
+    "dictionaryFile": "10.En-Ady_Adam.json",
+    "sourceFamily": "SHAGASH_ADAM_2020",
+    "usageAreas": [
+      "lexemes"
+    ],
+    "bibliographicVerification": "verified_entry",
+    "aliases": [
+      "10.En-Ady_Adam.json",
+      "Adam Shagash's English to Adyghe Dictionary (2020)",
+      "shagash_en_ady_2020_rev"
+    ]
+  },
+  {
+    "sourceId": "DICT_11_JONTY_EN_KBD_2018",
+    "category": "dictionaries",
+    "title": "English-Kabardian Dictionary",
+    "author": "Jonty Yamisha",
+    "publisher": "Circassian Language Institute",
+    "year": "2018",
+    "dialectScope": "KBD",
+    "sourceLanguage": "en",
+    "targetLanguage": "kbd",
+    "sourceType": "dictionary",
+    "dictionaryFile": "11.En-Kbd-Jonty.json",
+    "sourceFamily": "JONTY_YAMISHA",
+    "usageAreas": [
+      "lexemes"
+    ],
+    "bibliographicVerification": "verified_entry",
+    "aliases": [
+      "11.En-Kbd-Jonty.json"
+    ]
+  },
+  {
+    "sourceId": "DICT_12_ZIWAR_EN_KBD",
+    "category": "dictionaries",
+    "title": "English-Kabardian Circassian Dictionary",
+    "author": "Ziwar Gish (Zıwar Gış)",
+    "publisher": "Dijital Korpus",
+    "dialectScope": "KBD",
+    "sourceLanguage": "en",
+    "targetLanguage": "kbd",
+    "sourceType": "dictionary",
+    "dictionaryFile": "12.En-Kbd-Ziwar.json",
+    "sourceFamily": "ZIWAR_GISH",
+    "usageAreas": [
+      "lexemes"
+    ],
+    "bibliographicVerification": "partial_unverified",
+    "aliases": [
+      "12.En-Kbd-Ziwar.json",
+      "Ziwar (KBD)"
+    ]
+  },
+  {
+    "sourceId": "DICT_13_JONTY_KBD_AR_2018",
+    "category": "dictionaries",
+    "title": "Kabardian-Arabic Dictionary (قاموس قباردي - عربي)",
+    "author": "Jonty Yamisha",
+    "year": "2018",
+    "dialectScope": "KBD",
+    "sourceLanguage": "kbd",
+    "targetLanguage": "ar",
+    "sourceType": "dictionary",
+    "dictionaryFile": "13.Kbd-Ar-Jonty.json",
+    "sourceFamily": "JONTY_YAMISHA",
+    "usageAreas": [
+      "lexemes"
+    ],
+    "bibliographicVerification": "verified_entry",
+    "aliases": [
+      "13.Kbd-Ar-Jonty.json",
+      "Jonty Yamisha (KBD-AR)"
+    ]
+  },
+  {
+    "sourceId": "DICT_14_JONTY_KBD_EN2_2023",
+    "category": "dictionaries",
+    "title": "Kabardian-English Dictionary (Version 2)",
+    "author": "Jonty Yamisha",
+    "year": "2023",
+    "dialectScope": "KBD",
+    "sourceLanguage": "kbd",
+    "targetLanguage": "en",
+    "sourceType": "dictionary",
+    "dictionaryFile": "14.Kbd-En-2-Jonty.json",
+    "sourceFamily": "JONTY_YAMISHA",
+    "usageAreas": [
+      "lexemes"
+    ],
+    "bibliographicVerification": "verified_entry",
+    "aliases": [
+      "14.Kbd-En-2-Jonty.json"
+    ]
+  },
+  {
+    "sourceId": "DICT_15_JONTY_KBD_EN_2018",
+    "category": "dictionaries",
+    "title": "Kabardian-English Dictionary (Version 1)",
+    "author": "Jonty Yamisha",
+    "year": "2018",
+    "dialectScope": "KBD",
+    "sourceLanguage": "kbd",
+    "targetLanguage": "en",
+    "sourceType": "dictionary",
+    "dictionaryFile": "15.Kbd-En-Jonty.json",
+    "sourceFamily": "JONTY_YAMISHA",
+    "usageAreas": [
+      "lexemes"
+    ],
+    "bibliographicVerification": "verified_entry",
+    "aliases": [
+      "15.Kbd-En-Jonty.json",
+      "Jonty Yamisha",
+      "Jonty Yamisha (KBD-EN)",
+      "Yamisha (2018)",
+      "Yamisha 2018",
+      "Jonty (KBD)"
+    ]
+  },
+  {
+    "sourceId": "DICT_16_ZIWAR_KBD_EN",
+    "category": "dictionaries",
+    "title": "Kabardian-English Dictionary",
+    "author": "Ziwar Gish",
+    "dialectScope": "KBD",
+    "sourceLanguage": "kbd",
+    "targetLanguage": "en",
+    "sourceType": "dictionary",
+    "dictionaryFile": "16.Kbd-En-Ziwar.json",
+    "sourceFamily": "ZIWAR_GISH",
+    "usageAreas": [
+      "lexemes"
+    ],
+    "bibliographicVerification": "partial_unverified",
+    "aliases": [
+      "16.Kbd-En-Ziwar.json",
+      "Ziwar Gish (KBD-EN)"
+    ]
+  },
+  {
+    "sourceId": "DICT_17_JAIMOUKHA_1997",
+    "category": "dictionaries",
+    "title": "Kabardian-English Dictionary",
+    "author": "Amjad Jaimoukha (Amcad Camuha)",
+    "publisher": "San Marcos",
+    "year": "1997",
+    "dialectScope": "KBD",
+    "sourceLanguage": "kbd",
+    "targetLanguage": "en",
+    "sourceType": "dictionary",
+    "dictionaryFile": "17.Kbd-En_Amjad.json",
+    "usageAreas": [
+      "lexemes"
+    ],
+    "bibliographicVerification": "verified_entry",
+    "aliases": [
+      "17.Kbd-En_Amjad.json",
+      "Amjad Jaimoukha (1997)",
+      "Amcad Camuha (1997)",
+      "Amcad Camuha 1997"
+    ]
+  },
+  {
+    "sourceId": "DICT_18_APAZHEV_KOKOV_2008",
+    "category": "dictionaries",
+    "title": "Kabardeyce - Rusça & İngilizce Çok Dilli Sözlük",
+    "author": "M. L. Apazhev, Dzh. N. Kokov",
+    "publisher": "Dijital Veri Tabanı",
+    "year": "2008",
+    "dialectScope": "KBD",
+    "sourceLanguage": "kbd",
+    "targetLanguage": "ru",
+    "sourceType": "dictionary",
+    "dictionaryFile": "18.Kbd-Ru&En.json",
+    "sourceFamily": "APAZHEV_KOKOV_2008",
+    "usageAreas": [
+      "lexemes"
+    ],
+    "bibliographicVerification": "verified_entry",
+    "aliases": [
+      "18.Kbd-Ru&En.json",
+      "Apazhev & Kokov (2008) — Адыгэ-урыс псалъалъэ",
+      "Apazhev-Kokov (2008)",
+      "Apazhev-Kokov 2008 (KBD)",
+      "Kokov (2008)",
+      "Kokov 2008",
+      "DIALECT-AUDIT-001 (Apazhev-Kokov 2008)",
+      "Apazhev-Kokov 2008 (KBD); Akademik metin (2018)"
+    ]
+  },
+  {
+    "sourceId": "DICT_19_JONTY_KBD_RU2_2018",
+    "category": "dictionaries",
+    "title": "Кабардинско-русский словарь (Version 2)",
+    "author": "Jonty Yamisha",
+    "year": "2018",
+    "dialectScope": "KBD",
+    "sourceLanguage": "kbd",
+    "targetLanguage": "ru",
+    "sourceType": "dictionary",
+    "dictionaryFile": "19.Kbd-Ru-2-Jonty.json",
+    "sourceFamily": "JONTY_YAMISHA",
+    "usageAreas": [
+      "lexemes"
+    ],
+    "bibliographicVerification": "verified_entry",
+    "aliases": [
+      "19.Kbd-Ru-2-Jonty.json"
+    ]
+  },
+  {
+    "sourceId": "DICT_02_LASH_2013",
+    "category": "dictionaries",
+    "title": "Adıgece-Arapça Sözlük (قاموس شركسي - عربي)",
+    "author": "Dr. Adel Abdulsalam Lash",
+    "publisher": "Şam/Amman",
+    "year": "2013",
+    "dialectScope": "ADY",
+    "sourceLanguage": "ady",
+    "targetLanguage": "ar",
+    "sourceType": "dictionary",
+    "dictionaryFile": "2.Ady-Ara.json",
+    "usageAreas": [
+      "lexemes"
+    ],
+    "bibliographicVerification": "verified_entry",
+    "aliases": [
+      "2.Ady-Ara.json",
+      "Lash (2013)",
+      "Adığece-Arapça Sözlük",
+      "Adıgece-Arapça Sözlük",
+      "Adel Abdulsalam Lash",
+      "ADY-Arapça (2)"
+    ]
+  },
+  {
+    "sourceId": "DICT_20_JONTY_KBD_RU_2018",
+    "category": "dictionaries",
+    "title": "Кабардинско-русский словарь (Version 1)",
+    "author": "Jonty Yamisha",
+    "year": "2018",
+    "dialectScope": "KBD",
+    "sourceLanguage": "kbd",
+    "targetLanguage": "ru",
+    "sourceType": "dictionary",
+    "dictionaryFile": "20.Kbd-Ru-Jonty.json",
+    "sourceFamily": "JONTY_YAMISHA",
+    "usageAreas": [
+      "lexemes"
+    ],
+    "bibliographicVerification": "verified_entry",
+    "aliases": [
+      "20.Kbd-Ru-Jonty.json"
+    ]
+  },
+  {
+    "sourceId": "DICT_21_JONTY_KBD_TR_2018",
+    "category": "dictionaries",
+    "title": "Kabardeyce-Türkçe Sözlük",
+    "author": "Jonty Yamisha",
+    "year": "2018",
+    "dialectScope": "KBD",
+    "sourceLanguage": "kbd",
+    "targetLanguage": "tr",
+    "sourceType": "dictionary",
+    "dictionaryFile": "21.Kbd-Tu-Jonty.json",
+    "sourceFamily": "JONTY_YAMISHA",
+    "usageAreas": [
+      "lexemes"
+    ],
+    "bibliographicVerification": "verified_entry",
+    "aliases": [
+      "21.Kbd-Tu-Jonty.json"
+    ]
+  },
+  {
+    "sourceId": "DICT_22_JONTY_RU_KBD_2018",
+    "category": "dictionaries",
+    "title": "Русско-кабардинский словарь",
+    "author": "Jonty Yamisha",
+    "year": "2018",
+    "dialectScope": "KBD",
+    "sourceLanguage": "ru",
+    "targetLanguage": "kbd",
+    "sourceType": "dictionary",
+    "dictionaryFile": "22.Ru-Kbd-Jonty.json",
+    "sourceFamily": "JONTY_YAMISHA",
+    "usageAreas": [
+      "lexemes"
+    ],
+    "bibliographicVerification": "verified_entry",
+    "aliases": [
+      "22.Ru-Kbd-Jonty.json"
+    ]
+  },
+  {
+    "sourceId": "DICT_23_BLAGHOJ_1991",
+    "category": "dictionaries",
+    "title": "Русско-адыгейский словарь (Rusça-Adıgece Sözlük)",
+    "author": "Prof. Dr. Ramazan Blaghoj",
+    "publisher": "Maykop",
+    "year": "1991",
+    "dialectScope": "ADY",
+    "sourceLanguage": "ru",
+    "targetLanguage": "ady",
+    "sourceType": "dictionary",
+    "dictionaryFile": "23.Rus-Ady_Blaghoj.json",
+    "usageAreas": [
+      "lexemes"
+    ],
+    "bibliographicVerification": "verified_entry",
+    "aliases": [
+      "23.Rus-Ady_Blaghoj.json",
+      "Блэгъожъ (1991)",
+      "Blaghoj (1991)"
+    ]
+  },
+  {
+    "sourceId": "DICT_24_ODEZHDEKO_1960",
+    "category": "dictionaries",
+    "title": "Русско-адыгейский словарь (Rusça-Adıgece Sözlük)",
+    "author": "U. A. Gethanoko, X. D. Odezhdeko",
+    "publisher": "Maykop",
+    "year": "1960",
+    "dialectScope": "ADY",
+    "sourceLanguage": "ru",
+    "targetLanguage": "ady",
+    "sourceType": "dictionary",
+    "dictionaryFile": "24.Rus-Ady_UAG.json",
+    "usageAreas": [
+      "lexemes"
+    ],
+    "bibliographicVerification": "verified_entry",
+    "aliases": [
+      "24.Rus-Ady_UAG.json",
+      "Одэжьдэкъо (1960)",
+      "Odezhdeko (1960)",
+      "UAG (1960)",
+      "Gethanoko-Odezhde (1960)"
+    ]
+  },
+  {
+    "sourceId": "DICT_25_UASP_1991",
+    "category": "dictionaries",
+    "title": "Русско-кабардино-черкесский школьный словарь (Rusça-Kabardeyce Okul Sözlüğü)",
+    "originalTitle": "Урыс-адыгэ школ псалъалъэ",
+    "author": "UASP",
+    "year": "1991",
+    "dialectScope": "KBD",
+    "sourceLanguage": "ru",
+    "targetLanguage": "kbd",
+    "sourceType": "dictionary",
+    "dictionaryFile": "25.Rus-Ady_UASP.json",
+    "usageAreas": [
+      "lexemes"
+    ],
+    "bibliographicVerification": "verified_entry",
+    "aliases": [
+      "25.Rus-Ady_UASP.json",
+      "UASP (1991)"
+    ],
+    "note": "Dosya adı tarihsel olarak '25.Rus-Ady_UASP.json' olsa da gömülü başlık (Урыс-адыгэ школ псалъалъэ, Ru->Kbd) ve içerik (%99,3 KBD) Kabardeycedir; yayınevi bağımsız kaynakla doğrulanmadığı için belirtilmemiştir."
+  },
+  {
+    "sourceId": "DICT_26_JONTY_TR_KBD_2018",
+    "category": "dictionaries",
+    "title": "Türkçe-Kabardeyce Sözlük",
+    "author": "Jonty Yamisha",
+    "year": "2018",
+    "dialectScope": "KBD",
+    "sourceLanguage": "tr",
+    "targetLanguage": "kbd",
+    "sourceType": "dictionary",
+    "dictionaryFile": "26.Tu-Kbd-Jonty.json",
+    "sourceFamily": "JONTY_YAMISHA",
+    "usageAreas": [
+      "lexemes"
+    ],
+    "bibliographicVerification": "verified_entry",
+    "aliases": [
+      "26.Tu-Kbd-Jonty.json"
+    ]
+  },
+  {
+    "sourceId": "DICT_27_ABAZE_2005",
+    "category": "dictionaries",
+    "title": "Türkçe-Adıgece (Kabardeyce) Sözlük",
+    "author": "İbrahim Alhas Abaze",
+    "publisher": "Ankara",
+    "year": "2005",
+    "dialectScope": "KBD",
+    "sourceLanguage": "tr",
+    "targetLanguage": "kbd",
+    "sourceType": "dictionary",
+    "dictionaryFile": "27.Tur-Ady_Abaze.json",
+    "usageAreas": [
+      "lexemes"
+    ],
+    "bibliographicVerification": "verified_entry",
+    "aliases": [
+      "27.Tur-Ady_Abaze.json",
+      "Abaze (2005)",
+      "Abaze İbrahim Alhas",
+      "Abaze İbrahim Alhas (abaze_p24)",
+      "Abaze + Yerel35/Amaltus"
+    ],
+    "note": "Dosya adı tarihsel olarak '27.Tur-Ady_Abaze.json' olsa da gömülü başlık (Tr->Kbd) ve içerik (%99,6 KBD) Kabardeycedir."
+  },
+  {
+    "sourceId": "DICT_28_HUVAJ_TR_ADY_2007",
+    "category": "dictionaries",
+    "title": "Türkçe-Çerkesçe Sözlük",
+    "author": "Fahri Huvaj",
+    "publisher": "KAFDAV Yayınları",
+    "year": "2007",
+    "dialectScope": "COMMON",
+    "sourceLanguage": "tr",
+    "targetLanguage": "ady/kbd",
+    "sourceType": "dictionary",
+    "dictionaryFile": "28.Tur-Ady_Huvaj.json",
+    "sourceFamily": "HUVAJ_2007",
+    "usageAreas": [
+      "lexemes"
+    ],
+    "bibliographicVerification": "verified_entry",
+    "aliases": [
+      "28.Tur-Ady_Huvaj.json",
+      "Huvaj TR-ADY (2007)",
+      "Хъуажь - Turkish to Circassian (2007)",
+      "Fahri Huvaj (Türkçe-Adıgece Sözlük)",
+      "Huvaj — Türkçe-Adıgece Sözlük (Ortak: ikna olmak, razı olmak)"
+    ],
+    "note": "İçerik Batı (ADY) ve Doğu (KBD) karşılıklarını birlikte ('ADY / <b>KBD</b>') verir (Tr->Ady/Kbd); ortak çift lehçeli sözlüktür."
+  },
+  {
+    "sourceId": "DICT_29_TESHU_1991",
+    "category": "dictionaries",
+    "title": "Türkçe-Adıgece Sözlük",
+    "author": "Cevdet Tharkaho, Teshu Hasan",
+    "publisher": "Maykop / Ankara",
+    "year": "1991",
+    "dialectScope": "ADY",
+    "sourceLanguage": "tr",
+    "targetLanguage": "ady",
+    "sourceType": "dictionary",
+    "dictionaryFile": "29.Tur-Ady_Teshu.json",
+    "usageAreas": [
+      "lexemes"
+    ],
+    "bibliographicVerification": "verified_entry",
+    "aliases": [
+      "29.Tur-Ady_Teshu.json",
+      "Tharkaho & Teshu TR-ADY",
+      "Т1эшъу (1991)",
+      "ТӀэшъу (1991)",
+      "Teshu (1991)",
+      "Hasan (1991)",
+      "teshu_1991_rev"
+    ]
+  },
+  {
+    "sourceId": "DICT_03_ADY_EN",
+    "category": "dictionaries",
+    "title": "Адыгэбзэ-инджылыбзэ гущı1алъэ (Adıgece-İngilizce Sözlük)",
+    "author": "Çevrim içi dijital veri tabanı",
+    "dialectScope": "ADY",
+    "sourceLanguage": "ady",
+    "targetLanguage": "en",
+    "sourceType": "dictionary",
+    "dictionaryFile": "3.Ady-En.json",
+    "usageAreas": [
+      "lexemes"
+    ],
+    "bibliographicVerification": "partial_unverified",
+    "aliases": [
+      "3.Ady-En.json",
+      "Derleme Kaynak",
+      "Adığece-İngilizce Sözlük",
+      "Адыгэбзэ-инджылыбзэ гущы1алъэ",
+      "Адыгэбзэ-инджылыбзэ гущыӏалъэ",
+      "Ady-En (3)"
+    ]
+  },
+  {
+    "sourceId": "DICT_30_THREEVOLUMES_2011",
+    "category": "dictionaries",
+    "title": "Толковый словарь адыгейского языка в 3-х томах (3 Ciltlik Açıklamalı Sözlük)",
+    "author": "Adıgey Sosyal Bilimler Araştırma Enstitüsü",
+    "publisher": "Maykop",
+    "year": "2011",
+    "dialectScope": "ADY",
+    "sourceLanguage": "ady",
+    "targetLanguage": "ru",
+    "sourceType": "dictionary",
+    "dictionaryFile": "30.Ady-Rus_ThreeVolumes.json",
+    "usageAreas": [
+      "lexemes"
+    ],
+    "bibliographicVerification": "verified_entry",
+    "aliases": [
+      "30.Ady-Rus_ThreeVolumes.json",
+      "30-Ady-Rus_ThreeVolumes",
+      "Enstitüsü (2011)",
+      "Üç Ciltlik Adığece-Rusça Sözlük",
+      "Адыгабзэм изэхэф гущы1алъ томищ мэхъу (2011)",
+      "Адыгабзэм изэхэф гущыӏалъ томищ мэхъу (2011)",
+      "ThreeVolumes (30)",
+      "ThreeVolumes (2011)",
+      "ThreeVolumes 2011",
+      "Толковый словарь адыгейского языка в 3-х томах, 2011",
+      "THREEVOL_ADY"
+    ]
+  },
+  {
+    "sourceId": "DICT_31_HILMI_2013",
+    "category": "dictionaries",
+    "title": "Türkçe-Adıgece Sözlük",
+    "author": "Açumıj Hilmi",
+    "publisher": "KAFDAV Yayınları",
+    "year": "2013",
+    "dialectScope": "ADY",
+    "sourceLanguage": "tr",
+    "targetLanguage": "ady",
+    "sourceType": "dictionary",
+    "dictionaryFile": "31.Tu-Ady_Hilmi.json",
+    "usageAreas": [
+      "lexemes"
+    ],
+    "bibliographicVerification": "verified_entry",
+    "aliases": [
+      "31.Tu-Ady_Hilmi.json",
+      "31-Tu-Ady_Hilmi",
+      "Ацумыжъ Хилми (2013)",
+      "Açumıj Hilmi TR-ADY",
+      "Hilmi (2013)",
+      "Hilmi 2013",
+      "Asemez 2013",
+      "Aşemez (2013)",
+      "hilmi_2013_rev"
+    ]
+  },
+  {
+    "sourceId": "DICT_32_NALCHIK_2013",
+    "category": "dictionaries",
+    "title": "Русско-кабардино-черкесский словарь для школ",
+    "author": "Kabardey-Balkar Sosyal Bilimler Enstitüsü",
+    "publisher": "El-Fa Yayınları, Nalçik",
+    "year": "2013",
+    "dialectScope": "KBD",
+    "sourceLanguage": "ru",
+    "targetLanguage": "kbd",
+    "sourceType": "dictionary",
+    "dictionaryFile": "32.Rus-Kbd_Nalchik_2013.json",
+    "usageAreas": [
+      "lexemes"
+    ],
+    "bibliographicVerification": "verified_entry",
+    "aliases": [
+      "32.Rus-Kbd_Nalchik_2013.json",
+      "Enstitüsü (2013)",
+      "Nalchik (2013)"
+    ]
+  },
+  {
+    "sourceId": "DICT_33_SHIGAJE_1960",
+    "category": "dictionaries",
+    "title": "Адыгейско-русский словарь (Adıgece-Rusça Sözlük)",
+    "author": "J. A. Şıgaje (Baş Editör)",
+    "publisher": "Moskova / Maykop",
+    "year": "1960",
+    "dialectScope": "ADY",
+    "sourceLanguage": "ady",
+    "targetLanguage": "ru",
+    "sourceType": "dictionary",
+    "dictionaryFile": "33.Ady-Rus-1960.json",
+    "sourceFamily": "AIG_SHIGAJE_1960_TRAD",
+    "usageAreas": [
+      "lexemes"
+    ],
+    "bibliographicVerification": "verified_entry",
+    "aliases": [
+      "33.Ady-Rus-1960.json",
+      "33-Ady-Rus-1960",
+      "Şıgaje (1960)",
+      "Shigaje (1960)",
+      "Adığece-Rusça Sözlük (1960)",
+      "Adıgece-Rusça (1960)",
+      "Адыгабзэм изэхэф гущы1алъ жъы (1960)",
+      "Адыгабзэм изэхэф гущыӏалъ жъы (1960)"
+    ]
+  },
+  {
+    "sourceId": "DICT_04_SHAGASH_ADY_EN_2020",
+    "category": "dictionaries",
+    "title": "Adyghe-English Dictionary",
+    "author": "Adam Shagash (Şıgaje Adam)",
+    "publisher": "Dijital Yayın",
+    "year": "2020",
+    "dialectScope": "ADY",
+    "sourceLanguage": "ady",
+    "targetLanguage": "en",
+    "sourceType": "dictionary",
+    "dictionaryFile": "4.Ady-En_Adam.json",
+    "sourceFamily": "SHAGASH_ADAM_2020",
+    "usageAreas": [
+      "lexemes"
+    ],
+    "bibliographicVerification": "verified_entry",
+    "aliases": [
+      "4.Ady-En_Adam.json",
+      "Shagash (2020)",
+      "Şıgaje Adam (2020)",
+      "Adam Shagash (2020)",
+      "Adam (Adyghe-English)",
+      "Adam (4)",
+      "Adam Shagash's Adyghe to English Dictionary (2020)",
+      "shagash_ady_en_2020"
+    ]
+  },
+  {
+    "sourceId": "DICT_05_KARDANOV_1957",
+    "category": "dictionaries",
+    "title": "Кабардинско-русский словарь (Kabardeyce-Rusça Sözlük)",
+    "author": "Prof. Dr. Balo M. Kardanov",
+    "publisher": "Moskova",
+    "year": "1957",
+    "dialectScope": "KBD",
+    "sourceLanguage": "kbd",
+    "targetLanguage": "ru",
+    "sourceType": "dictionary",
+    "dictionaryFile": "5.Ady-Rus_Qarden.json",
+    "usageAreas": [
+      "lexemes"
+    ],
+    "bibliographicVerification": "verified_entry",
+    "aliases": [
+      "5.Ady-Rus_Qarden.json",
+      "Kardanov (1957)",
+      "Kardanov 1957",
+      "Qarden",
+      "Qarden (1957)"
+    ]
+  },
+  {
+    "sourceId": "DICT_06_SHERDJES_1994",
+    "category": "dictionaries",
+    "title": "Kabardeyce/Adıgece-Rusça Sözlük",
+    "originalTitle": "Hak Etmediğimiz Halde Unuttuğumuz Kelimeler",
+    "author": "Ali İ. Çerkes (Sherdjes Aliy)",
+    "publisher": "Nalçik",
+    "year": "1994",
+    "dialectScope": "KBD",
+    "sourceLanguage": "kbd",
+    "targetLanguage": "ru",
+    "sourceType": "dictionary",
+    "dictionaryFile": "6.Ady-Rus_Sherdjes.json",
+    "usageAreas": [
+      "lexemes"
+    ],
+    "bibliographicVerification": "verified_entry",
+    "aliases": [
+      "6.Ady-Rus_Sherdjes.json",
+      "Sherdjes",
+      "Sherdjes Aliy (1994)",
+      "Çerkes (1994)",
+      "Шэрджэс Алий (2009)"
+    ]
+  },
+  {
+    "sourceId": "DICT_07_THARKAHO_1991",
+    "category": "dictionaries",
+    "title": "Адыгейско-русский словарь (Adıgece-Rusça Sözlük)",
+    "author": "Prof. Dr. Cevdet Tharkaho (Tharkaho Yoxıyt)",
+    "publisher": "Maykop",
+    "year": "1991",
+    "dialectScope": "ADY",
+    "sourceLanguage": "ady",
+    "targetLanguage": "ru",
+    "sourceType": "dictionary",
+    "dictionaryFile": "7.Ady-Rus_Tharkaho.json",
+    "usageAreas": [
+      "lexemes"
+    ],
+    "bibliographicVerification": "verified_entry",
+    "aliases": [
+      "7.Ady-Rus_Tharkaho.json",
+      "Tharkaho (1991)",
+      "Tharkaho 1991",
+      "Tharkaho (7)",
+      "Тхьаркъуахъо (1991)"
+    ]
+  },
+  {
+    "sourceId": "DICT_08_HUVAJ_ADY_TR_2007",
+    "category": "dictionaries",
+    "title": "Adıgece-Türkçe Sözlük",
+    "author": "Fahri Huvaj",
+    "publisher": "Kafkas Vakfı / KAFDAV Yayınları",
+    "year": "2007",
+    "dialectScope": "COMMON",
+    "sourceLanguage": "ady/kbd",
+    "targetLanguage": "tr",
+    "sourceType": "dictionary",
+    "dictionaryFile": "8.Ady-Tur_Huvaj.json",
+    "sourceFamily": "HUVAJ_2007",
+    "usageAreas": [
+      "lexemes"
+    ],
+    "bibliographicVerification": "verified_entry",
+    "aliases": [
+      "8.Ady-Tur_Huvaj.json",
+      "Huvaj (2007)",
+      "Fahri Huvaj",
+      "Fahri Huvaj (Circassian to Turkish 2007)",
+      "Хъуажь - Circassian to Turkish (2007)",
+      "HUVAJ_2007"
+    ],
+    "note": "İçerik Batı (ADY) ve Doğu (KBD) madde başlarını birlikte ('ADY / <b>KBD</b>') verir (Ady/Kbd->Tr); ortak çift lehçeli sözlüktür."
+  },
+  {
+    "sourceId": "DICT_09_EN_ADY",
+    "category": "dictionaries",
+    "title": "English-Adyghe Dictionary (İngilizce-Adıgece Sözlük)",
+    "author": "Çevrim içi dijital korpus",
+    "dialectScope": "ADY",
+    "sourceLanguage": "en",
+    "targetLanguage": "ady",
+    "sourceType": "dictionary",
+    "dictionaryFile": "9.En-Ady.json",
+    "usageAreas": [
+      "lexemes"
+    ],
+    "bibliographicVerification": "verified_entry",
+    "aliases": [
+      "9.En-Ady.json",
+      "Simple English to Adyghe dictionary",
+      "Dijital Korpus"
+    ]
+  },
+  {
+    "sourceId": "DICT_34_SUKUNOV_1998",
+    "category": "dictionaries",
+    "title": "Kabardeyce-Rusça-İngilizce-Türkçe Resimli Sözlük",
+    "originalTitle": "Кабардино-черкесско-русско-англо-турецкий словарь в иллюстрациях",
+    "author": "H. H. Sukunov, I. H. Sukunova",
+    "editor": "A. N. Baskakov",
+    "publisher": "Эль-Фа, Nalçik",
+    "year": "1998",
+    "dialectScope": "KBD",
+    "sourceLanguage": "kbd",
+    "targetLanguage": "tr",
+    "sourceType": "dictionary",
+    "dictionaryFile": "34.Kbd-Ru&En&Tr_Sukunov.json",
+    "usageAreas": [
+      "lexemes"
+    ],
+    "bibliographicVerification": "verified_entry",
+    "aliases": [
+      "34.Kbd-Ru&En&Tr_Sukunov.json",
+      "Sukunov (1998)",
+      "sukunov-1998"
+    ],
+    "note": "4 dilli, resimli, konsept bazlı, array format"
+  },
+  {
+    "sourceId": "DICT_36_APAZHEV_KOKOV_LSD_2008",
+    "category": "dictionaries",
+    "title": "Кабардинско-русский толковый словарь (Kabardeyce-Rusça Açıklamalı Sözlük — LSD)",
+    "originalTitle": "Адыгэ-урыс псалъалъэ (Lingvo LSD)",
+    "author": "M. L. Apazhev, Dzh. N. Kokov",
+    "publisher": "Nalçik (Elbrus / Lingvo LSD)",
+    "year": "2008",
+    "dialectScope": "KBD",
+    "sourceLanguage": "kbd",
+    "targetLanguage": "ru",
+    "sourceType": "dictionary",
+    "dictionaryFile": "36.Kbd-Rus-Aciklamali-LSD.json",
+    "sourceFamily": "APAZHEV_KOKOV_2008",
+    "usageAreas": [
+      "lexemes"
+    ],
+    "bibliographicVerification": "verified_entry",
+    "aliases": [
+      "36.Kbd-Rus-Aciklamali-LSD.json",
+      "36.Kbd-Rus-Aciklamali-LSD",
+      "36_lsd",
+      "Apazhev-Kokov LSD (2008)"
+    ],
+    "note": "Lingvo LSD kaynaklı KBD-RU açıklamalı sözlük, array format ({kbd, rus})"
+  },
+  {
+    "sourceId": "ALMATUS_KESHOKOV",
+    "category": "dictionaries",
+    "title": "Alim Keşokov Dili Sözlüğü (Kabardeyce açıklamalı)",
+    "originalTitle": "Алим Къэщокъ и бзэр",
+    "author": "Б. Ч. Бижоев (derleme: Alim Keşokov eserleri)",
+    "editor": "amaltus.com",
+    "publisher": "amaltus.com (çevrimiçi)",
+    "dialectScope": "KBD",
+    "sourceLanguage": "kbd",
+    "targetLanguage": "kbd",
+    "sourceType": "external_dictionary",
+    "sourceFamily": "ALMATUS_KESHOKOV",
+    "usageAreas": [
+      "lexemes"
+    ],
+    "bibliographicVerification": "partial_unverified",
+    "aliases": [
+      "ALMATUS_KESHOKOV",
+      "ALMATUS_KESHOKOV — Alim Keşokov Dili Sözlüğü (amaltus.com)",
+      "КӀыщокъуэ Алим (БищӀо Б.Ч.)",
+      "КӀыщокъуэ Алим и Бзэм и Псалъалъэ (БищӀо Б.Ч.)",
+      "БищӀо Б.Ч."
+    ],
+    "url": "https://amaltus.com",
+    "note": "Alim Keşokov'un dilinden derlenen ayrı sözlük (KCHYA 2013 iki ciltlik akademik eserinden farklıdır)."
+  },
+  {
+    "sourceId": "TOPCU_TDK",
+    "category": "dictionaries",
+    "title": "Çerkesçe Sözlük",
+    "author": "Muhtar Topçu",
+    "publisher": "TDK Yayınları",
+    "dialectScope": "COMMON",
+    "sourceLanguage": "ady/kbd",
+    "targetLanguage": "tr",
+    "sourceType": "dictionary",
+    "usageAreas": [
+      "lexemes",
+      "morphemes_v2"
+    ],
+    "bibliographicVerification": "verified_entry",
+    "url": "https://www.cerkessozluk.com",
+    "morphemeSourceIds": [
+      "TOPCU_TDK"
+    ],
+    "aliases": [
+      "TOPCU_TDK",
+      "Murat Topçu (cerkessozluk.com)",
+      "Topçu — cerkessozluk.com (Doğu дэн II, Batı дэн I)",
+      "cerkessozluk.com",
+      "cerkessozluk.com (чэщы)",
+      "Çerkesçe Sözlük (TDK Yayınları) - Batı"
+    ],
+    "note": "morpheme_sources.json içinde Muhtar Topçu (TDK Yayınları, yıl doğrulanmadı) olarak kayıtlıdır; dış katalogda Murat Topçu (Papşu) / cerkessozluk.com olarak da anılır."
+  },
+  {
+    "sourceId": "BAGHY_ADIGABZE",
+    "category": "dictionaries",
+    "title": "Адыгэбзэ Псалъалъэ",
+    "turkishTitle": "Adığece (Kabardeyce) Sözlük",
+    "author": "П. М. Багъы (P. M. Baghy)",
+    "publisher": "adigabze.ru",
+    "dialectScope": "KBD",
+    "sourceLanguage": "kbd",
+    "targetLanguage": "ru",
+    "sourceType": "dictionary",
+    "usageAreas": [
+      "lexemes",
+      "examples"
+    ],
+    "bibliographicVerification": "partial_unverified",
+    "url": "https://adigabze.ru",
+    "aliases": [
+      "Багъы П.М. — Адыгэбзэ Псалъалъэ (adigabze.ru)",
+      "Адыгэбзэ Псалъалъэ (Багъы П.М.)",
+      "Багъы П.М.",
+      "Багъы П.М. I",
+      "Baghy — Адыгэбзэ Псалъалъэ (ӏудэ: кружева; бахрома)",
+      "Адыгэбзэ псалъалъэ",
+      "adygebeze-psalhalhe"
+    ]
+  },
+  {
+    "sourceId": "HAKUNOV_1992",
+    "category": "dictionaries",
+    "title": "Адыгэ къэкӀыгъэцӀэхэр",
+    "turkishTitle": "Adığece Bitki Adları Sözlüğü",
+    "author": "Б. Ю. Хьэкун (B. Hakunov)",
+    "year": "1992",
+    "dialectScope": "KBD",
+    "sourceLanguage": "kbd",
+    "targetLanguage": "ru",
+    "sourceType": "terminology_dictionary",
+    "usageAreas": [
+      "lexemes"
+    ],
+    "bibliographicVerification": "verified_entry",
+    "aliases": [
+      "B. Hakunov — Адыгэ къэкӀыгъэцӀэхэр (rasteniya_hakunov.pdf)",
+      "Adige Kakigatseher (Hakun Beresbiy 1992)",
+      "Adige Kakigatseher",
+      "Hakunov 1992",
+      "КъэкӀыгъэхэр (Bitkiler Sözlüğü)"
+    ],
+    "copyrightNote": "Telif hakkı korumalı PDF yerel arşivdedir; herkese açık yayımlanmaz."
+  },
+  {
+    "sourceId": "BRATOV_2007",
+    "category": "dictionaries",
+    "title": "Фауна в лексике черкесов, Т. 1: Мир птиц",
+    "turkishTitle": "Çerkes Söz Varlığında Fauna, Cilt 1: Kuşlar Dünyası",
+    "author": "Х. С. Братов (H. S. Bratov)",
+    "year": "2007",
+    "dialectScope": "KBD",
+    "sourceLanguage": "kbd",
+    "targetLanguage": "ru",
+    "sourceType": "terminology_dictionary",
+    "usageAreas": [
+      "lexemes"
+    ],
+    "bibliographicVerification": "verified_entry",
+    "aliases": [
+      "H. S. Bratov (2007) — Фауна в лексике черкесов, Т. 1: Мир птиц"
+    ],
+    "copyrightNote": "Telif hakkı korumalı PDF yerel arşivdedir; herkese açık yayımlanmaz."
+  },
+  {
+    "sourceId": "GUTOVA_PROVERBS",
+    "category": "dictionaries",
+    "title": "Адыгэ псалъэжьхэмрэ псалъэ шэрыуэхэмрэ",
+    "turkishTitle": "Adığe Atasözleri ve Deyimler",
+    "author": "Л. А. Гутова (L. A. Gutova)",
+    "publisher": "Nalchik: ИГИ КБНЦ РАН (amaltus.com üzerinden alıntı)",
+    "dialectScope": "KBD",
+    "sourceLanguage": "kbd",
+    "targetLanguage": "ru",
+    "sourceType": "proverbs_dictionary",
+    "usageAreas": [
+      "lexemes"
+    ],
+    "bibliographicVerification": "verified_entry",
+    "url": "https://amaltus.com",
+    "aliases": [
+      "Gutova L.A. (derleme, Rusca ceviri, giris ve yorumlar), «АДЫГЭ ПСАЛЪЭЖЬХЭМРЭ ПСАЛЪЭ ШЭРЫУЭХЭМРЭ» (Adige Atasozleri ve Deyimler), Nalchik: IGI KBNC RAN. Amaltus.com uzerinden egitim amacli alintilanmistir.",
+      "Gutova, Amaltus - Atasozleri"
+    ],
+    "note": "KCHYA (2013) ve Alim Keşokov sözlüğünden ayrı bir atasözü/deyim derlemesidir."
+  },
+  {
+    "sourceId": "KCHYA_2VOL",
+    "category": "grammar_morphology",
+    "title": "Кабардино-черкесский язык",
+    "turkishTitle": "Kabardey-Çerkes Dili",
+    "transliteratedTitle": "Kabardino-čerkesskij jazyk",
+    "author": "М. А. Кумахов (Proje sahibi ve baş editör)",
+    "editor": "М. А. Кумахов",
+    "editorialBoard": [
+      "М. Л. Апажев",
+      "Б. Ч. Бижоев",
+      "Н. Н. Зекореев",
+      "Х. Т. Таов"
+    ],
+    "publisher": "Институт гуманитарных исследований Правительства КБР и КБНЦ РАН",
+    "year": "2013",
+    "volumes": [
+      "Cilt I: Yazı tarihi, fonetik, fonoloji, morfoloji, sözdizimi.",
+      "Cilt II: Söz varlığı, deyimbilim, diyalektoloji, sözlü şiir dili, onomastik."
+    ],
+    "dialectScope": "KBD",
+    "sourceType": "grammar_morphology",
+    "usageAreas": [
+      "morphemes_v1",
+      "morphemes_v2",
+      "lexemes"
+    ],
+    "bibliographicVerification": "verified_entry",
+    "citation": "Кумахов, М. А. (гл. ред.). 2013. Кабардино-черкесский язык (2 т.). Нальчик: Институт гуманитарных исследований Правительства КБР и КБНЦ РАН.",
+    "morphemeSourceIds": [
+      "KCHYA_2VOL",
+      "AMALTUS_MORF"
+    ],
+    "aliases": [
+      "KCHYA_2VOL",
+      "AMALTUS_MORF",
+      "Amaltus",
+      "amaltus-morf",
+      "Amaltus MORFEM Sözlüğü",
+      "amaltus.com",
+      "Amaltus kabru capraz ref"
+    ],
+    "copyrightNote": "Telif hakkı korumalı eser; yalnızca bibliyografik kaynak olarak tanıtılır, PDF dosyası herkese açık yayımlanmaz.",
+    "note": "Önceki kayıtta 'Amaltus' adıyla geçen morfolojik kaynak, bu iki ciltlik eserin bibliyografik kimliğiyle birleştirilmiş ve eski 'Amaltus' / 'AMALTUS_MORF' kimlikleri geriye dönük uyumluluk için takma ad olarak korunmuştur. Alim Keşokov sözlüğü (ALMATUS_KESHOKOV) ve Gutova atasözleri derlemesi (GUTOVA_PROVERBS) ayrı eserlerdir."
+  },
+  {
+    "sourceId": "KUMAKHOV_1989",
+    "category": "grammar_morphology",
+    "title": "Сравнительно-историческая грамматика адыгских (черкесских) языков",
+    "turkishTitle": "Adığe (Çerkes) Dillerinin Karşılaştırmalı-Tarihsel Grameri",
+    "transliteratedTitle": "Sravnitel’no-istoričeskaja grammatika adygskix (čerkesskix) jazykov",
+    "author": "Mukhadin A. Kumakhov (М. А. Кумахов)",
+    "publisher": "Moscow: Nauka",
+    "year": "1989",
+    "dialectScope": "COMMON",
+    "sourceType": "grammar_morphology",
+    "usageAreas": [
+      "morphemes_v2"
+    ],
+    "bibliographicVerification": "verified_entry",
+    "citation": "Kumakhov, Mukhadin A. 1989. Sravnitel’no-istoričeskaja grammatika adygskix (čerkesskix) jazykov. Moscow: Nauka.",
+    "morphemeSourceIds": [
+      "KUMAKHOV_1989"
+    ],
+    "aliases": [
+      "KUMAKHOV_1989"
+    ],
+    "copyrightNote": "Telif hakkı korumalı akademik eser; PDF dosyası herkese açık yayımlanmaz."
+  },
+  {
+    "sourceId": "KUMAKHOV_1971",
+    "category": "grammar_morphology",
+    "title": "Словоизменение адыгских языков",
+    "turkishTitle": "Adığe Dillerinde Sözcük Çekimi",
+    "transliteratedTitle": "Slovoizmenenie adygskikh jazykov",
+    "author": "Mukhadin A. Kumakhov (М. А. Кумахов)",
+    "publisher": "Moscow: Наука",
+    "year": "1971",
+    "dialectScope": "COMMON",
+    "sourceType": "grammar_morphology",
+    "usageAreas": [
+      "morphemes_v2"
+    ],
+    "bibliographicVerification": "verified_entry",
+    "citation": "Kumakhov, Mukhadin A. 1971. Slovoizmenenie adygskikh jazykov. Moscow: Nauka.",
+    "morphemeSourceIds": [
+      "KUMAKHOV_1971"
+    ],
+    "aliases": [
+      "KUMAKHOV_1971"
+    ],
+    "copyrightNote": "Telif hakkı korumalı akademik eser; PDF dosyası herkese açık yayımlanmaz."
+  },
+  {
+    "sourceId": "ROGAVA_KERASHEVA_1966",
+    "category": "grammar_morphology",
+    "title": "Грамматика адыгейского языка",
+    "turkishTitle": "Adığece Grameri",
+    "transliteratedTitle": "Grammatika adygejskogo jazyka",
+    "author": "G. V. Rogava, Z. I. Kerasheva (Г. В. Рогава, З. И. Керашева)",
+    "publisher": "Krasnodar–Maykop: Краснодарское книжное издательство",
+    "year": "1966",
+    "dialectScope": "ADY",
+    "sourceType": "grammar_morphology",
+    "usageAreas": [
+      "morphemes_v2"
+    ],
+    "bibliographicVerification": "verified_entry",
+    "citation": "Rogava, G. V., & Kerasheva, Z. I. 1966. Grammatika adygejskogo jazyka. Krasnodar–Maykop: Krasnodarskoe knizhnoe izdatel'stvo.",
+    "morphemeSourceIds": [
+      "ROGAVA_KERASHEVA_1966"
+    ],
+    "aliases": [
+      "ROGAVA_KERASHEVA_1966"
+    ],
+    "copyrightNote": "Telif hakkı korumalı akademik eser; PDF dosyası herkese açık yayımlanmaz."
+  },
+  {
+    "sourceId": "GKLJA_1957",
+    "category": "grammar_morphology",
+    "title": "Грамматика кабардино-черкесского литературного языка",
+    "turkishTitle": "Edebî Kabardey-Çerkes Dili Grameri (1957)",
+    "transliteratedTitle": "Grammatika kabardino-čerkesskogo literaturnogo jazyka",
+    "author": "AN SSSR (Академия наук СССР)",
+    "publisher": "Moscow: Издательство Академии наук СССР",
+    "year": "1957",
+    "dialectScope": "KBD",
+    "sourceType": "grammar_morphology",
+    "usageAreas": [
+      "morphemes_v2"
+    ],
+    "bibliographicVerification": "verified_entry",
+    "citation": "AN SSSR. 1957. Grammatika kabardino-čerkesskogo literaturnogo jazyka. Moscow: Izdatel'stvo Akademii nauk SSSR.",
+    "morphemeSourceIds": [
+      "GKLJA_1957"
+    ],
+    "aliases": [
+      "GKLJA_1957"
+    ],
+    "copyrightNote": "Telif hakkı korumalı akademik eser; PDF dosyası herkese açık yayımlanmaz."
+  },
+  {
+    "sourceId": "GKLJA_1970",
+    "category": "grammar_morphology",
+    "title": "Грамматика кабардино-черкесского литературного языка. Часть I: Фонетика и морфология",
+    "turkishTitle": "Edebî Kabardey-Çerkes Dili Grameri, Bölüm I: Fonetik ve Morfoloji (1970)",
+    "transliteratedTitle": "Grammatika kabardino-čerkesskogo literaturnogo jazyka. Čast' I: Fonetika i morfologija",
+    "author": "Collective / Nauka (Коллектив авторов)",
+    "publisher": "Moscow: Наука",
+    "year": "1970",
+    "dialectScope": "KBD",
+    "sourceType": "grammar_morphology",
+    "usageAreas": [
+      "morphemes_v2"
+    ],
+    "bibliographicVerification": "verified_entry",
+    "citation": "Grammatika kabardino-čerkesskogo literaturnogo jazyka. Čast' I: Fonetika i morfologija. 1970. Moscow: Nauka.",
+    "morphemeSourceIds": [
+      "GKLJA_1970"
+    ],
+    "aliases": [
+      "GKLJA_1970"
+    ],
+    "copyrightNote": "Telif hakkı korumalı akademik eser; PDF dosyası herkese açık yayımlanmaz."
+  },
+  {
+    "sourceId": "YAKOVLEV_1948",
+    "category": "grammar_morphology",
+    "title": "Грамматика литературного кабардино-черкесского языка",
+    "turkishTitle": "Edebî Kabardey-Çerkes Dili Grameri (1948)",
+    "transliteratedTitle": "Grammatika literaturnogo kabardino-čerkesskogo jazyka",
+    "author": "N. F. Yakovlev (Н. Ф. Яковлев)",
+    "publisher": "Moscow–Leningrad: Издательство Академии наук СССР",
+    "year": "1948",
+    "dialectScope": "KBD",
+    "sourceType": "grammar_morphology",
+    "usageAreas": [
+      "morphemes_v2"
+    ],
+    "bibliographicVerification": "verified_entry",
+    "citation": "Yakovlev, N. F. 1948. Grammatika literaturnogo kabardino-čerkesskogo jazyka. Moscow–Leningrad: Izdatel'stvo Akademii nauk SSSR.",
+    "morphemeSourceIds": [
+      "YAKOVLEV_1948"
+    ],
+    "aliases": [
+      "YAKOVLEV_1948"
+    ],
+    "copyrightNote": "Telif hakkı korumalı akademik eser; PDF dosyası herkese açık yayımlanmaz."
+  },
+  {
+    "sourceId": "URUSOV_1980",
+    "category": "grammar_morphology",
+    "title": "Морфемика адыгских языков",
+    "turkishTitle": "Adığe Dillerinin Morfemiği",
+    "transliteratedTitle": "Morfemika adygskikh jazykov",
+    "author": "Kh. Sh. Urusov (Х. Ш. Урусов)",
+    "publisher": "Nalchik: КБНИИ ИФЭ",
+    "year": "1980",
+    "dialectScope": "COMMON",
+    "sourceType": "grammar_morphology",
+    "usageAreas": [
+      "morphemes_v2"
+    ],
+    "bibliographicVerification": "verified_entry",
+    "citation": "Urusov, Kh. Sh. 1980. Morfemika adygskikh jazykov. Nalchik: KBNII IFE.",
+    "morphemeSourceIds": [
+      "URUSOV_1980"
+    ],
+    "aliases": [
+      "URUSOV_1980"
+    ],
+    "copyrightNote": "Telif hakkı korumalı akademik eser; PDF dosyası herkese açık yayımlanmaz."
+  },
+  {
+    "sourceId": "TAOV_1967",
+    "category": "grammar_morphology",
+    "title": "Склонение в адыгских языках в сравнительном аспекте",
+    "turkishTitle": "Karşılaştırmalı Açıdan Adığe Dillerinde Hâl Çekimi",
+    "transliteratedTitle": "Sklonenie v adygskikh jazykakh v sravnitel'nom aspekte",
+    "author": "Kh. T. Taov (Х. Т. Таов)",
+    "publisher": "Nalchik: Кабардино-Балкарское книжное издательство (КБНИИ)",
+    "year": "1967",
+    "dialectScope": "COMMON",
+    "sourceType": "grammar_morphology",
+    "usageAreas": [
+      "morphemes_v2"
+    ],
+    "bibliographicVerification": "verified_entry",
+    "citation": "Taov, Kh. T. 1967. Sklonenie v adygskikh jazykakh v sravnitel'nom aspekte. Nalchik: Kabardino-Balkarskoe knizhnoe izdatel'stvo.",
+    "morphemeSourceIds": [
+      "TAOV_1967"
+    ],
+    "aliases": [
+      "TAOV_1967"
+    ],
+    "copyrightNote": "Telif hakkı korumalı akademik eser; PDF dosyası herkese açık yayımlanmaz."
+  },
+  {
+    "sourceId": "GUNCHOKOVA_TERCHUKOVA_2010",
+    "category": "grammar_morphology",
+    "title": "Изучаем адыгейский язык",
+    "turkishTitle": "Adığece Öğreniyoruz",
+    "transliteratedTitle": "Izučaem adygejskij jazyk",
+    "author": "M. A. Gunchokova, L. P. Terchukova (М. А. Гунчокова, Л. П. Терчукова)",
+    "publisher": "Maykop",
+    "year": "2010",
+    "dialectScope": "ADY",
+    "sourceType": "grammar_morphology",
+    "usageAreas": [
+      "morphemes_v2"
+    ],
+    "bibliographicVerification": "verified_entry",
+    "citation": "Gunchokova, M. A., & Terchukova, L. P. 2010. Izučaem adygejskij jazyk. Maykop.",
+    "morphemeSourceIds": [
+      "GUNCHOKOVA_TERCHUKOVA_2010"
+    ],
+    "aliases": [
+      "GUNCHOKOVA_TERCHUKOVA_2010",
+      "1. 27.08.11г. Изучаем адыгейский язык М.А.Гунчокова, Л.П. Терчукова.pdf"
+    ],
+    "copyrightNote": "Telif hakkı korumalı akademik eser; PDF dosyası herkese açık yayımlanmaz."
+  },
+  {
+    "sourceId": "MATASOVIC_2010",
+    "category": "grammar_morphology",
+    "title": "A Short Grammar of East Circassian (Kabardian)",
+    "turkishTitle": "Doğu Çerkesçesinin (Kabardeyce) Kısa Grameri",
+    "author": "Ranko Matasović",
+    "year": "2010",
+    "dialectScope": "KBD",
+    "sourceType": "grammar_morphology",
+    "usageAreas": [
+      "morphemes_v1",
+      "morphemes_v2"
+    ],
+    "bibliographicVerification": "verified_entry",
+    "citation": "Matasović, Ranko. 2010. A Short Grammar of East Circassian (Kabardian).",
+    "aliases": [
+      "MATASOVIC_2010",
+      "Matasović 2010"
+    ],
+    "copyrightNote": "Telif hakkı korumalı akademik eser; PDF dosyası herkese açık yayımlanmaz."
+  },
+  {
+    "sourceId": "KUIPERS_1960",
+    "category": "grammar_morphology",
+    "title": "Phoneme and Morpheme in Kabardian (Eastern Adyghe)",
+    "turkishTitle": "Kabardeycede (Doğu Adığece) Fonem ve Morfem",
+    "author": "Aert H. Kuipers",
+    "publisher": "'s-Gravenhage: Mouton",
+    "year": "1960",
+    "dialectScope": "KBD",
+    "sourceType": "grammar_morphology",
+    "usageAreas": [
+      "morphemes_v1",
+      "morphemes_v2"
+    ],
+    "bibliographicVerification": "verified_entry",
+    "citation": "Kuipers, Aert H. 1960. Phoneme and Morpheme in Kabardian (Eastern Adyghe). 's-Gravenhage: Mouton.",
+    "aliases": [
+      "KUIPERS_1960",
+      "Kuipers 1960"
+    ],
+    "copyrightNote": "Telif hakkı korumalı akademik eser; PDF dosyası herkese açık yayımlanmaz."
+  },
+  {
+    "sourceId": "AYDIN_2015",
+    "category": "grammar_morphology",
+    "title": "Çerkes Alfabeleri — Çerkeslerin Alfabe Girişimlerinin Kısa Tarihi ve Günümüz Çerkes Alfabeleri",
+    "author": "Şamil Emre Aydın (Жыкъуэ Щамил)",
+    "publisher": "E-Kitap (ISBN 978-605-65691-0-4)",
+    "year": "2015",
+    "dialectScope": "COMMON",
+    "sourceLanguage": "kbd/ady",
+    "targetLanguage": "tr",
+    "sourceType": "orthography_reference",
+    "dictionaryFile": "Cerkes_Alfabeleri_2015.pdf",
+    "usageAreas": [
+      "lexemes"
+    ],
+    "bibliographicVerification": "verified_entry",
+    "aliases": [
+      "Cerkes_Alfabeleri_2015.pdf",
+      "Cerkes_Alfabeleri___Circa.pdf",
+      "Şamil Emre Aydın — Çerkes Alfabeleri (2015)",
+      "Aydın (2015)"
+    ],
+    "copyrightNote": "E-kitap künyesi kaynak olarak gösterilir; PDF dosyası herkese açık yayımlanmaz."
+  },
+  {
+    "sourceId": "KUMAKHOV_VAMLING_1995",
+    "category": "academic_studies",
+    "title": "On root and subordinate clause structure in Kabardian",
+    "turkishTitle": "Kabardeycede Kök ve Yan Tümce Yapısı Üzerine",
+    "author": "Mukhadin Kumakhov, Karina Vamling",
+    "publisher": "Lund University, Department of Linguistics (Working Papers 44, pp. 91–110)",
+    "year": "1995",
+    "dialectScope": "KBD",
+    "sourceType": "academic_paper",
+    "usageAreas": [
+      "morphemes_v2"
+    ],
+    "bibliographicVerification": "verified_entry",
+    "citation": "Kumakhov, Mukhadin, & Vamling, Karina. 1995. On root and subordinate clause structure in Kabardian. Lund University, Department of Linguistics, Working Papers 44, 91–110.",
+    "morphemeSourceIds": [
+      "KUMAKHOV_VAMLING_1995"
+    ],
+    "aliases": [
+      "KUMAKHOV_VAMLING_1995"
+    ],
+    "copyrightNote": "Telif hakkı korumalı makale; PDF dosyası herkese açık yayımlanmaz."
+  },
+  {
+    "sourceId": "ARKADIEV_MAISAK_2018",
+    "category": "academic_studies",
+    "title": "Grammaticalization in the North Caucasian languages",
+    "turkishTitle": "Kuzey Kafkas Dillerinde Dilbilgiselleşme",
+    "author": "Peter Arkadiev, Timur Maisak",
+    "publisher": "Oxford University Press (ed. Heino Narrog & Bernd Heine, pp. 116–145)",
+    "year": "2018",
+    "dialectScope": "COMMON",
+    "sourceType": "academic_chapter",
+    "usageAreas": [
+      "morphology_reference"
+    ],
+    "bibliographicVerification": "verified_entry",
+    "url": "https://academic.oup.com/book/26797/chapter-abstract/195749852",
+    "citation": "Arkadiev, Peter, & Maisak, Timur. 2018. Grammaticalization in the North Caucasian languages. In Grammaticalization from a Typological Perspective, ed. H. Narrog & B. Heine, 116–145. Oxford: Oxford University Press.",
+    "aliases": [
+      "ARKADIEV_MAISAK_2018",
+      "Arkadiev & Maisak (2018)"
+    ]
+  },
+  {
+    "sourceId": "KMOKSY_CINAR_2010",
+    "category": "academic_studies",
+    "title": "Eastern Circassian Ornithonymy (KMOKSY)",
+    "turkishTitle": "Doğu Çerkesçesi Kuş Adları Çalışması",
+    "author": "Ü. Çınar (KMOKSY)",
+    "year": "2010",
+    "dialectScope": "KBD",
+    "sourceType": "academic_study",
+    "usageAreas": [
+      "lexemes"
+    ],
+    "bibliographicVerification": "verified_entry",
+    "aliases": [
+      "KMOKSY Eastern Circassian Ornithonymy (Ü. Çınar, 2010)",
+      "KMOKSY_CINAR_2010"
+    ]
+  },
+  {
+    "sourceId": "ADYGE_MAQ_CORPUS",
+    "category": "corpora_texts",
+    "title": "Адыгэ Макъ / Adığe Metin Korpusu",
+    "publisher": "djarez.club",
+    "dialectScope": "ADY",
+    "sourceType": "corpus",
+    "usageAreas": [
+      "lexemes"
+    ],
+    "bibliographicVerification": "partial_unverified",
+    "url": "https://corpus.djarez.club",
+    "aliases": [
+      "Адыгэ Макъ",
+      "Адыгэ Макъ (corpus.djarez.club)",
+      "Адыгэ Корпус (Адыгэ Макъ, Nart/Folklor)"
+    ]
+  },
+  {
+    "sourceId": "MASHBASH_ISHAK",
+    "category": "corpora_texts",
+    "title": "МэщбэшӀэ Исхьакъ — Edebî Metin Tanıklıkları",
+    "author": "Исхьакъ МэщбэшӀэ (İshak Maşbaş)",
+    "dialectScope": "ADY",
+    "sourceType": "literary_text",
+    "usageAreas": [
+      "lexemes"
+    ],
+    "bibliographicVerification": "partial_unverified",
+    "aliases": [
+      "МэщбэшӀэ Исхьакъ"
+    ],
+    "note": "Eser adı ve yayın yılı doğrulanmadı; yalnızca edebî tanıklık etiketi olarak listelenir."
+  },
+  {
+    "sourceId": "CIRCASSIAN_CORPUS_FTS5",
+    "category": "corpora_texts",
+    "title": "Yerel Akademik OCR Referans Korpusu (FTS5, Erişime Kapalı)",
+    "author": "Proje içi akademik indeks",
+    "dialectScope": "COMMON",
+    "sourceType": "local_corpus_index",
+    "usageAreas": [
+      "verification_only"
+    ],
+    "bibliographicVerification": "internal_reference",
+    "aliases": [
+      "CIRCASSIAN_CORPUS_FTS5"
+    ],
+    "copyrightNote": "Telif hakkı korumalı kitapların yerel OCR indeksidir; PDF veya tam metin dosyaları herkese açık yayımlanmaz."
+  },
+  {
+    "sourceId": "WIKTIONARY_KBD",
+    "category": "digital_sources",
+    "title": "Kabardeyce / Adığece Wiktionary",
+    "author": "Wiktionary katkıda bulunanları",
+    "publisher": "Wikimedia Foundation",
+    "dialectScope": "COMMON",
+    "sourceType": "digital_wiki",
+    "usageAreas": [
+      "lexemes",
+      "morphemes_v2"
+    ],
+    "bibliographicVerification": "verified_entry",
+    "url": "https://kbd.wiktionary.org",
+    "morphemeSourceIds": [
+      "WIKTIONARY_KBD"
+    ],
+    "aliases": [
+      "WIKTIONARY_KBD",
+      "WIKTIONARY",
+      "Wiktionary (2023)",
+      "Wiktionary (kbd.wiktionary.org)",
+      "Wiktionary (KBD)",
+      "Wiktionary (KBD - Verified)",
+      "Wiktionary KBD (havuz wikt_eklenecek_adaylar.json)",
+      "Wiktionary (KBD) + Adyghe dictionary entry",
+      "wiktionary",
+      "wiki",
+      "Vikisozluk",
+      "Adygea Wiktionary",
+      "kbd.wiktionary.org"
+    ]
+  },
+  {
+    "sourceId": "ADIGEBZE_ORG",
+    "category": "digital_sources",
+    "title": "adigebze.org Çevrim İçi Çerkesçe Sözlük",
+    "author": "adigebze.org",
+    "publisher": "adigebze.org",
+    "dialectScope": "COMMON",
+    "sourceType": "digital_dictionary",
+    "usageAreas": [
+      "lexemes"
+    ],
+    "bibliographicVerification": "partial_unverified",
+    "url": "https://adigebze.org",
+    "aliases": [
+      "adigebze.org"
+    ]
+  }
+]
