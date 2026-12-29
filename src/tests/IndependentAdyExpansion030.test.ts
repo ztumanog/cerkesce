@@ -95,14 +95,14 @@ describe('TASK-ADY-EXPANSION-030 — 50 Kaynaklı Bağımsız ADY Lexeme Genişl
   const groupsByConcept = getProjectedGroups();
 
   it('1) kanonik sayılar hedef değerlerle birebir eşleşir', () => {
-    expect(lexemes).toHaveLength(49099);
-    expect(lexemes.filter((l) => l.dialect === 'ADY')).toHaveLength(9667);
+    expect(lexemes).toHaveLength(49179);
+    expect(lexemes.filter((l) => l.dialect === 'ADY')).toHaveLength(9747);
     expect(lexemes.filter((l) => l.dialect === 'KBD')).toHaveLength(33243);
     expect(lexemes.filter((l) => l.dialect === 'COMMON')).toHaveLength(6189);
     expect(roots).toHaveLength(4682);
-    expect(families).toHaveLength(7970);
-    expect(wordFamilies).toHaveLength(7970);
-    expect(activeConcepts).toHaveLength(17916);
+    expect(families).toHaveLength(7960);
+    expect(wordFamilies).toHaveLength(7960);
+    expect(activeConcepts).toHaveLength(17937);
     expect(morphemes).toHaveLength(373);
   });
 
@@ -124,7 +124,13 @@ describe('TASK-ADY-EXPANSION-030 — 50 Kaynaklı Bağımsız ADY Lexeme Genişl
       assertValidOrAbsentRootBinding(lx);
       expect(lx?.root).toBeUndefined();
       expect(lx?.rootForm).toBeUndefined();
-      expect(lx?.derivation).toBeUndefined();
+      if (id === 'L-ADY-GHEDE1ON') {
+        expect(lx?.derivation?.morphemeIds).toEqual(['M-GA']);
+        expect(lx?.derivation?.rootIds).toEqual(['R-DE']);
+        expect(String(lx?.derivation?.source ?? '')).toContain('AG-DICT-138');
+      } else {
+        expect(lx?.derivation).toBeUndefined();
+      }
     }
   });
 

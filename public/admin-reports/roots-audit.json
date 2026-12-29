@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-28T23:17:00.031Z",
-  "rootIdMissing": 5365,
-  "rootIdsMissing": 5365,
+  "generatedAt": "2026-12-29T01:56:24.431Z",
+  "rootIdMissing": 5445,
+  "rootIdsMissing": 5445,
   "rootIdMissingWhenRootIdsPresent": 0,
   "rootIdMismatch": 0,
   "brokenRootRefs": 0,
@@ -353,49 +353,8 @@
       "primaryMeaning": "büyütüp yetiştirmek, terbiye etmek"
     }
   ],
-  "unusedWordFamilies": 10,
-  "orphanWordFamilies": [
-    {
-      "id": "WF-PIE",
-      "rootForm": "пӀэщӀэ"
-    },
-    {
-      "id": "WF-SHHYE",
-      "rootForm": "щхьэ"
-    },
-    {
-      "id": "WF-BEMP",
-      "rootForm": "бэмпӀ"
-    },
-    {
-      "id": "WF-SHCHH",
-      "rootForm": "щхь"
-    },
-    {
-      "id": "WF-ZETEP",
-      "rootForm": "зэтепӀа"
-    },
-    {
-      "id": "WF-ZEXEP_YK_YN",
-      "rootForm": "зэхэпӀыкӀын"
-    },
-    {
-      "id": "WF-P_AK",
-      "rootForm": "пӀакӀуэ"
-    },
-    {
-      "id": "WF-P_ASHCH_ERYSHCH",
-      "rootForm": "пӀащӀэрыщӀэ"
-    },
-    {
-      "id": "WF-P_ASHCH_ETKHYTKHEU",
-      "rootForm": "пӀащӀэтхъытхъэу"
-    },
-    {
-      "id": "WF-SAMP_EIMYH",
-      "rootForm": "сампӀэимыхьэ"
-    }
-  ],
+  "unusedWordFamilies": 0,
+  "orphanWordFamilies": [],
   "rootIdMissingSamples": [
     "L-URYS",
     "L-DENE",

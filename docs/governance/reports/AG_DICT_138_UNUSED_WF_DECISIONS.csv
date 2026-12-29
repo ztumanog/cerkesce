@@ -1,0 +1,11 @@
+wordFamilyId,rootId,rootForm,familyKind,source,lexemeCount,decision,replacementWfIds,replacementLexemeCounts,status,evidence
+WF-BEMP,R-BEMP,бэмпӀ,root-family,lexemes-sync-2026,0,REMOVE,WF-BAMP,WF-BAMP:18,APPLIED,0 lexemes/roots reference WF-BEMP; superseded by WF-BAMP (R-BAMP).
+WF-SAMP_EIMYH,R-SAMP_EIMYHE,сампӀэимыхьэ,root-family,mixed-batch38-2026-safe,0,REMOVE,WF-SAMP1E,WF-SAMP1E:4,APPLIED,0 lexemes/roots reference WF-SAMP_EIMYH; lexeme L-SAMP-EIMYHE (сампӀэимыхьэ) resides in WF-SAMP1E.
+WF-ZEXEP_YK_YN,R-ZEXEP1YK1YN,зэхэпӀыкӀын,root-family,mixed-batch-2026-safe,0,REMOVE,WF-P1Y-RAISE,WF-P1Y-RAISE:16,APPLIED,0 lexemes/roots reference WF-ZEXEP_YK_YN; lexeme L-ZEXEP-YK-YN (зэхэпӀыкӀын) resides in WF-P1Y-RAISE.
+WF-P_AK,,пӀакӀуэ,root-family,mixed-batch36-2026-safe,0,REMOVE,WF-P1Y-RAISE,WF-P1Y-RAISE:16,APPLIED,0 lexemes/roots reference WF-P_AK (rootId=null); lexeme L-P-AK-UE (пӀакӀуэ) resides in WF-P1Y-RAISE.
+WF-ZETEP,R-P1E,зэтепӀа,root-family,mixed-batch15-2026-safe,0,REMOVE,WF-P1E-COVER|WF-P,WF-P1E-COVER:12|WF-P:45,APPLIED,0 lexemes/roots reference WF-ZETEP; L-ZETEP-A (зэтепӀа) is in WF-P1E-COVER and L-ZETEP-EN (зэтепӀэн) is in WF-P.
+WF-PIE,R-P1ASHCH1,пӀэщӀэ,root-family,roots.json,0,REMOVE,WF-P1ASHCH1|WF-P1E,WF-P1ASHCH1:8|WF-P1E:146,APPLIED,0 lexemes/roots reference WF-PIE; superseded by WF-P1ASHCH1 and WF-P1E.
+WF-P_ASHCH_ERYSHCH,R-P1ASHCH1,пӀащӀэрыщӀэ,root-family,mixed-batch-2026-safe,0,REMOVE,WF-P1ESHCH1,WF-P1ESHCH1:14,APPLIED,0 lexemes/roots reference WF-P_ASHCH_ERYSHCH; lexeme L-P-ASHCH-ERYSHCH-E (пӀащӀэрыщӀэ) resides in WF-P1ESHCH1.
+WF-P_ASHCH_ETKHYTKHEU,R-P1ASHCH1,пӀащӀэтхъытхъэу,root-family,mixed-batch-2026-safe,0,REMOVE,WF-P1ESHCH1,WF-P1ESHCH1:14,APPLIED,0 lexemes/roots reference WF-P_ASHCH_ETKHYTKHEU; lexeme L-P-ASHCH-ETKHYTKHEU (пӀащӀэтхъытхъэу) resides in WF-P1ESHCH1.
+WF-SHCHH,R-BZHE,щхь,umbrella,lexemes-sync-2026,0,REMOVE,WF-BZHE|WF-PCHE|WF-SHHA,WF-BZHE:65|WF-PCHE:2|WF-SHHA:958,APPLIED,0 lexemes/roots reference WF-SHCHH (umbrella); superseded post-bb52a45e by WF-BZHE/WF-PCHE/WF-SHHA.
+WF-SHHYE,R-SHHYE,щхьэ,umbrella,roots.json,0,REMOVE,WF-SHHA,WF-SHHA:958,APPLIED,0 lexemes/roots reference WF-SHHYE (umbrella); lexeme L-SHHXHE2 (щхьэ) resides in WF-SHHA.
