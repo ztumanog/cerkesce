@@ -66,7 +66,7 @@ export default function RootLayout({
       </head>
       <body
         suppressHydrationWarning
-        className="flex flex-col min-h-screen bg-white dark:bg-slate-950 text-slate-900 dark:text-slate-50 transition-colors duration-200 antialiased"
+        className="flex flex-col min-h-screen bg-[var(--ds-bg)] text-[var(--ds-text)] transition-colors duration-200 antialiased"
       >
         {/* RADIX THEME SARMALAYICISI BURADA BAŞLIYOR (Parti 3-B: ThemeSync, html.dark'ı izler) */}
         <ThemeSync>

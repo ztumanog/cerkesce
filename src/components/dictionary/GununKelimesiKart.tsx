@@ -39,9 +39,9 @@ interface GununKelimesiKartProps {
 }
 
 const DIALECT_BADGE_CLS: Record<'ADY' | 'KBD' | 'COMMON', string> = {
-  ADY: 'border-amber-200 bg-amber-50 text-amber-900',
-  KBD: 'border-sky-200 bg-sky-50 text-sky-900',
-  COMMON: 'border-emerald-200 bg-emerald-50 text-emerald-900',
+  ADY: 'border-amber-200 bg-amber-50 text-amber-900 dark:border-amber-700/60 dark:bg-amber-950/60 dark:text-amber-200',
+  KBD: 'border-sky-200 bg-sky-50 text-sky-900 dark:border-sky-700/60 dark:bg-sky-950/60 dark:text-sky-200',
+  COMMON: 'border-emerald-200 bg-emerald-50 text-emerald-900 dark:border-emerald-700/60 dark:bg-emerald-950/60 dark:text-emerald-200',
 };
 
 function formatDisplayDate(isoDate?: string): string | null {
@@ -255,11 +255,11 @@ export default function GununKelimesiKart({
     return (
       <section
         aria-label="Günün kelimesi yükleniyor"
-        className={`w-full min-w-0 overflow-hidden rounded-[var(--ds-radius-card)] border border-indigo-200/80 bg-gradient-to-br from-[#F4F2FB] via-[#FAF9FE] to-[var(--ds-surface)] p-4 sm:p-[var(--ds-pad-card)] motion-safe:animate-pulse ${className}`}
+        className={`w-full min-w-0 overflow-hidden rounded-[var(--ds-radius-card)] border border-indigo-200/80 bg-gradient-to-br from-[#F4F2FB] via-[#FAF9FE] to-[var(--ds-surface)] dark:border-indigo-800/60 dark:from-[#161B30] dark:via-[#121829] dark:to-[var(--ds-surface)] p-4 sm:p-[var(--ds-pad-card)] motion-safe:animate-pulse ${className}`}
       >
-        <div className="h-6 w-36 rounded bg-indigo-200/60 mb-4" />
-        <div className="h-9 w-48 rounded bg-indigo-200/70 mb-2" />
-        <div className="h-5 w-2/3 rounded bg-indigo-100" />
+        <div className="h-6 w-36 rounded bg-indigo-200/60 dark:bg-indigo-800/50 mb-4" />
+        <div className="h-9 w-48 rounded bg-indigo-200/70 dark:bg-indigo-800/60 mb-2" />
+        <div className="h-5 w-2/3 rounded bg-indigo-100 dark:bg-indigo-900/50" />
       </section>
     );
   }
@@ -269,19 +269,19 @@ export default function GununKelimesiKart({
       <section
         role="alert"
         aria-label="Günün kelimesi yükleme hatası"
-        className={`w-full min-w-0 overflow-hidden rounded-[var(--ds-radius-card)] border border-rose-200 bg-rose-50/80 p-4 sm:p-[var(--ds-pad-card)] space-y-3 ${className}`}
+        className={`w-full min-w-0 overflow-hidden rounded-[var(--ds-radius-card)] border border-rose-200 bg-rose-50/80 dark:border-rose-800 dark:bg-rose-950/40 p-4 sm:p-[var(--ds-pad-card)] space-y-3 ${className}`}
       >
-        <div className="flex items-start gap-2.5 text-rose-900">
+        <div className="flex items-start gap-2.5 text-rose-900 dark:text-rose-200">
           <AlertCircle className="h-5 w-5 shrink-0 mt-0.5" aria-hidden="true" />
           <div className="min-w-0 space-y-1">
             <h2 className="text-sm font-bold">Günün Kelimesi Yüklenemedi</h2>
-            <p className="text-xs sm:text-sm text-rose-800">{loadError}</p>
+            <p className="text-xs sm:text-sm text-rose-800 dark:text-rose-200/90">{loadError}</p>
           </div>
         </div>
         <button
           type="button"
           onClick={() => setReloadTick((t) => t + 1)}
-          className="inline-flex h-[var(--ds-h-filter)] items-center gap-1.5 rounded-lg border border-rose-300 bg-white px-3 text-xs font-semibold text-rose-800 transition hover:bg-rose-100 focus:outline-none focus-visible:ring-2 focus-visible:ring-rose-500"
+          className="inline-flex h-[var(--ds-h-filter)] items-center gap-1.5 rounded-lg border border-rose-300 bg-white px-3 text-xs font-semibold text-rose-800 transition hover:bg-rose-100 dark:border-rose-700 dark:bg-slate-900 dark:text-rose-200 dark:hover:bg-rose-950/60 focus:outline-none focus-visible:ring-2 focus-visible:ring-rose-500"
         >
           <RefreshCw className="h-3.5 w-3.5" aria-hidden="true" />
           <span>Tekrar Dene</span>
@@ -306,13 +306,15 @@ export default function GununKelimesiKart({
     bugunKelimesi;
   const kaynakEtiketi = formatDailyWordSource(kaynak);
   const gosterimTarihi = formatDisplayDate(tarih || activeDate);
-  const badgeCls = lehceKodu ? DIALECT_BADGE_CLS[lehceKodu] : 'border-stone-200 bg-stone-100 text-stone-700';
+  const badgeCls = lehceKodu
+    ? DIALECT_BADGE_CLS[lehceKodu]
+    : 'border-stone-200 bg-stone-100 text-stone-700 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-200';
 
   return (
     <>
       <section
         aria-label="Günün kelimesi"
-        className={`relative w-full min-w-0 overflow-hidden rounded-[var(--ds-radius-card)] border border-indigo-200/80 bg-gradient-to-br from-[#F4F2FB] via-[#FAF9FE] to-[var(--ds-surface)] p-4 sm:p-[var(--ds-pad-card)] shadow-sm space-y-[var(--ds-gap)] ${className}`}
+        className={`relative w-full min-w-0 overflow-hidden rounded-[var(--ds-radius-card)] border border-indigo-200/80 bg-gradient-to-br from-[#F4F2FB] via-[#FAF9FE] to-[var(--ds-surface)] dark:border-indigo-800/60 dark:from-[#161B30] dark:via-[#121829] dark:to-[var(--ds-surface)] p-4 sm:p-[var(--ds-pad-card)] shadow-sm space-y-[var(--ds-gap)] ${className}`}
       >
         {/* Soluk Çerkes geometrik motifi (yalnızca görsel arka plan) */}
         <svg
@@ -320,7 +322,7 @@ export default function GununKelimesiKart({
           viewBox="0 0 180 120"
           fill="none"
           xmlns="http://www.w3.org/2000/svg"
-          className="pointer-events-none absolute -right-4 -top-4 h-36 w-52 text-indigo-600/[0.07]"
+          className="pointer-events-none absolute -right-4 -top-4 h-36 w-52 text-indigo-600/[0.07] dark:text-indigo-300/[0.08]"
         >
           <path d="M90 8L142 60L90 112L38 60L90 8Z" stroke="currentColor" strokeWidth="2.5" />
           <path d="M90 26L124 60L90 94L56 60L90 26Z" stroke="currentColor" strokeWidth="2" />
@@ -332,7 +334,7 @@ export default function GununKelimesiKart({
         {/* Üst satır: etiket + tarih + kanonik lehçe rozeti */}
         <div className="relative z-10 flex flex-wrap items-center justify-between gap-2">
           <div className="flex flex-wrap items-center gap-2 min-w-0">
-            <span className="inline-flex h-[var(--ds-h-badge)] items-center gap-1 rounded-full border border-indigo-200 bg-indigo-100/80 px-2.5 text-[11px] font-bold text-indigo-900">
+            <span className="inline-flex h-[var(--ds-h-badge)] items-center gap-1 rounded-full border border-indigo-200 bg-indigo-100/80 dark:border-indigo-700/60 dark:bg-indigo-950/80 px-2.5 text-[11px] font-bold text-indigo-900 dark:text-indigo-200">
               <BookOpen className="h-3 w-3 shrink-0" aria-hidden="true" />
               <span>Günün Kelimesi</span>
             </span>
@@ -357,7 +359,7 @@ export default function GununKelimesiKart({
           <Heading
             as="h2"
             size="8"
-            className="text-2xl sm:text-4xl font-extrabold tracking-tight text-[#2D2A5E] break-words leading-tight"
+            className="text-2xl sm:text-4xl font-extrabold tracking-tight text-[#2D2A5E] dark:text-indigo-200 break-words leading-tight"
           >
             {kelime}
           </Heading>
@@ -372,9 +374,9 @@ export default function GununKelimesiKart({
 
         {/* Kaynaklı örnek cümle */}
         {ornekCiftleri && ornekCiftleri.length > 0 ? (
-          <div className="relative z-10 rounded-xl border border-indigo-200/70 bg-white/80 p-3.5 space-y-2">
+          <div className="relative z-10 rounded-xl border border-indigo-200/70 bg-white/80 dark:border-indigo-800/60 dark:bg-slate-900/75 p-3.5 space-y-2">
             <div className="flex flex-wrap items-center justify-between gap-2">
-              <span className="text-[11px] font-bold uppercase tracking-wider text-indigo-900">
+              <span className="text-[11px] font-bold uppercase tracking-wider text-indigo-900 dark:text-indigo-200">
                 Örnek Kullanım
               </span>
               {kaynakEtiketi && (
@@ -399,9 +401,9 @@ export default function GununKelimesiKart({
             </ul>
           </div>
         ) : ornekler && ornekler.length > 0 ? (
-          <div className="relative z-10 rounded-xl border border-indigo-200/70 bg-white/80 p-3.5 space-y-2">
+          <div className="relative z-10 rounded-xl border border-indigo-200/70 bg-white/80 dark:border-indigo-800/60 dark:bg-slate-900/75 p-3.5 space-y-2">
             <div className="flex flex-wrap items-center justify-between gap-2">
-              <span className="text-[11px] font-bold uppercase tracking-wider text-indigo-900">
+              <span className="text-[11px] font-bold uppercase tracking-wider text-indigo-900 dark:text-indigo-200">
                 Örnek Kullanım
               </span>
               {kaynakEtiketi && (
@@ -428,7 +430,7 @@ export default function GununKelimesiKart({
         ) : null}
 
         {!ornekCiftleri?.length && !ornekler?.length && meta?.notlar && meta.notlar !== 'Örnek cümle yok' && (
-          <figure className="relative z-10 rounded-xl border border-indigo-200/70 bg-white/80 p-3">
+          <figure className="relative z-10 rounded-xl border border-indigo-200/70 bg-white/80 dark:border-indigo-800/60 dark:bg-slate-900/75 p-3">
             <blockquote className="text-sm font-medium text-[var(--ds-text)] italic break-words">
               &ldquo;{meta.notlar}&rdquo;
             </blockquote>
@@ -440,7 +442,7 @@ export default function GununKelimesiKart({
           gap="2"
           wrap="wrap"
           align="center"
-          className="relative z-10 pt-3 border-t border-indigo-200/70"
+          className="relative z-10 pt-3 border-t border-indigo-200/70 dark:border-indigo-800/60"
         >
           <RadixTooltip content="Kart görseli oluştur ve indir/paylaş">
             <Button
@@ -505,37 +507,37 @@ export default function GununKelimesiKart({
 
         {/* Diğer Sözcükler (açılır liste) & Bildirim Ayarı */}
         {digerKelimeler.length > 0 && (
-          <details className="relative z-10 group/more rounded-xl border border-indigo-200/70 bg-white/75">
-            <summary className="list-none cursor-pointer flex items-center justify-between gap-2 px-3.5 py-2.5 text-xs font-bold uppercase tracking-wider text-indigo-900 min-h-[44px] focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-600 rounded-xl">
+          <details className="relative z-10 group/more rounded-xl border border-indigo-200/70 bg-white/75 dark:border-indigo-800/60 dark:bg-slate-900/75">
+            <summary className="list-none cursor-pointer flex items-center justify-between gap-2 px-3.5 py-2.5 text-xs font-bold uppercase tracking-wider text-indigo-900 dark:text-indigo-200 min-h-[44px] focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-600 rounded-xl">
               <span>Diğer Kelimeler ({digerKelimeler.length})</span>
               <ChevronDown
-                className="h-4 w-4 text-indigo-700 transition-transform group-open/more:rotate-180"
+                className="h-4 w-4 text-indigo-700 dark:text-indigo-300 transition-transform group-open/more:rotate-180"
                 aria-hidden="true"
               />
             </summary>
 
-            <div className="px-3.5 pb-3.5 pt-1 space-y-2 border-t border-indigo-100">
+            <div className="px-3.5 pb-3.5 pt-1 space-y-2 border-t border-indigo-100 dark:border-indigo-800/60">
               {digerKelimeler.map((kelimeItem) => {
                 const isOpen = acikKelimeId === kelimeItem.id;
                 const itemBadgeCls = kelimeItem.lehceKodu
                   ? DIALECT_BADGE_CLS[kelimeItem.lehceKodu]
-                  : 'border-stone-200 bg-stone-100 text-stone-700';
+                  : 'border-stone-200 bg-stone-100 text-stone-700 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-200';
                 const itemSource = formatDailyWordSource(kelimeItem.kaynak);
 
                 return (
                   <div
                     key={kelimeItem.id}
-                    className="rounded-lg border border-indigo-100 bg-[#FAF9FE] overflow-hidden"
+                    className="rounded-lg border border-indigo-100 bg-[#FAF9FE] dark:border-indigo-800/50 dark:bg-slate-900/85 overflow-hidden"
                   >
                     <button
                       type="button"
                       aria-expanded={isOpen}
                       onClick={() => setAcikKelimeId(isOpen ? null : kelimeItem.id)}
-                      className="w-full text-left px-3 py-2 flex items-center justify-between gap-2 hover:bg-indigo-50/80 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-indigo-600 min-h-[44px]"
+                      className="w-full text-left px-3 py-2 flex items-center justify-between gap-2 hover:bg-indigo-50/80 dark:hover:bg-indigo-950/60 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-indigo-600 min-h-[44px]"
                     >
                       <div className="flex-1 min-w-0">
                         <div className="flex flex-wrap items-center gap-1.5">
-                          <span className="text-sm font-bold text-[#2D2A5E] break-words">
+                          <span className="text-sm font-bold text-[#2D2A5E] dark:text-indigo-200 break-words">
                             {kelimeItem.kelime}
                           </span>
                           {(kelimeItem.lehceKodu || kelimeItem.lehce) && (
@@ -551,7 +553,7 @@ export default function GununKelimesiKart({
                         </p>
                       </div>
                       <ChevronDown
-                        className={`h-4 w-4 shrink-0 text-indigo-700 transition-transform ${
+                        className={`h-4 w-4 shrink-0 text-indigo-700 dark:text-indigo-300 transition-transform ${
                           isOpen ? 'rotate-180' : ''
                         }`}
                         aria-hidden="true"
@@ -559,7 +561,7 @@ export default function GununKelimesiKart({
                     </button>
 
                     {isOpen && (
-                      <div className="px-3 pb-3 pt-2 space-y-2 border-t border-indigo-100 bg-white/80">
+                      <div className="px-3 pb-3 pt-2 space-y-2 border-t border-indigo-100 bg-white/80 dark:border-indigo-800/50 dark:bg-slate-900/75">
                         {itemSource && (
                           <p className="text-[11px] text-[var(--ds-text-muted)]">
                             Kaynak: <span className="font-medium text-[var(--ds-text)]">{itemSource}</span>
@@ -602,7 +604,7 @@ export default function GununKelimesiKart({
                 );
               })}
 
-              <div className="pt-2 border-t border-indigo-100">
+              <div className="pt-2 border-t border-indigo-100 dark:border-indigo-800/60">
                 <BildirimAyar
                   gununKelimesi={{
                     kelime: bugunKelimesi.kelime || '',

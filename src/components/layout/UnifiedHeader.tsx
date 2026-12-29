@@ -92,36 +92,36 @@ export default function UnifiedHeader() {
     ].some((route) => pathname === route || pathname?.startsWith(`${route}/`));
 
   const topLink =
-    'px-2.5 py-1.5 rounded-lg outline-none select-none transition-colors text-slate-700 dark:text-slate-200 hover:text-emerald-600 dark:hover:text-emerald-400';
+    'px-2.5 py-1.5 rounded-lg outline-none select-none transition-colors text-[var(--ds-text)] hover:text-emerald-600 dark:hover:text-emerald-400';
   const activeLink = 'text-emerald-600 dark:text-emerald-400';
   const itemCls =
-    'flex items-center gap-2.5 rounded-lg px-3 py-2 text-sm text-slate-700 dark:text-slate-100 outline-none transition-colors hover:bg-slate-100 dark:hover:bg-slate-800 hover:text-emerald-600 dark:hover:text-emerald-400 focus:bg-slate-100 dark:focus:bg-slate-800 focus:text-emerald-600 dark:focus:text-emerald-400';
+    'flex items-center gap-2.5 rounded-lg px-3 py-2 text-sm text-[var(--ds-text)] outline-none transition-colors hover:bg-[var(--ds-surface-muted)] hover:text-emerald-600 dark:hover:text-emerald-400 focus:bg-[var(--ds-surface-muted)] focus:text-emerald-600 dark:focus:text-emerald-400';
 
   if (!mounted) {
     // İskelet yükleme durumu (eski Header'dan korundu)
     return (
-      <header className="border-b border-slate-200 dark:border-slate-800 px-3 py-2.5 sm:px-8 sm:py-4 bg-white/90 dark:bg-[#090d16]/90 backdrop-blur-md relative z-10">
-        <div className="max-w-6xl mx-auto flex flex-wrap items-center justify-between gap-2 sm:gap-4">
+      <header className="border-b border-[var(--ds-border)] px-3 py-2.5 sm:px-8 sm:py-4 bg-[var(--ds-surface)]/90 backdrop-blur-md relative z-10">
+        <div className="max-w-[var(--ds-max-w)] mx-auto flex flex-wrap items-center justify-between gap-2 sm:gap-4">
           <div className="flex items-center gap-2 sm:gap-3 min-w-0">
-            <div className="relative h-9 w-9 sm:h-11 sm:w-11 flex items-center justify-center rounded-lg sm:rounded-xl overflow-hidden shrink-0 border border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-900">
-              <div className="w-full h-full bg-slate-200 dark:bg-slate-700 animate-pulse" />
+            <div className="relative h-9 w-9 sm:h-11 sm:w-11 flex items-center justify-center rounded-lg sm:rounded-xl overflow-hidden shrink-0 border border-[var(--ds-border)] bg-[var(--ds-surface-muted)]">
+              <div className="w-full h-full bg-[var(--ds-border)] animate-pulse" />
             </div>
             <div className="min-w-0">
-              <div className="h-5 w-32 bg-slate-200 dark:bg-slate-700 rounded animate-pulse" />
+              <div className="h-5 w-32 bg-[var(--ds-border)] rounded animate-pulse" />
             </div>
           </div>
-          <div className="h-10 w-36 sm:w-48 bg-slate-200 dark:bg-slate-700 rounded animate-pulse" />
+          <div className="h-10 w-36 sm:w-48 bg-[var(--ds-border)] rounded animate-pulse" />
         </div>
       </header>
     );
   }
 
   return (
-    <header className="border-b border-slate-200 dark:border-slate-800 px-3 py-2.5 sm:px-8 sm:py-4 bg-white/90 dark:bg-[#090d16]/90 backdrop-blur-md relative z-10 transition-colors duration-300">
-      <div className="max-w-6xl mx-auto flex flex-wrap items-center justify-between gap-2 sm:gap-4">
+    <header className="border-b border-[var(--ds-border)] px-3 py-2.5 sm:px-8 sm:py-4 bg-[var(--ds-surface)]/90 backdrop-blur-md relative z-10 transition-colors duration-300">
+      <div className="max-w-[var(--ds-max-w)] mx-auto flex flex-wrap items-center justify-between gap-2 sm:gap-4">
         {/* SOL: logo + başlık */}
         <div className="flex items-center gap-2 sm:gap-3 min-w-0">
-          <div className="relative h-9 w-9 sm:h-11 sm:w-11 flex items-center justify-center rounded-lg sm:rounded-xl overflow-hidden shrink-0 border border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-900 transition-colors duration-300">
+          <div className="relative h-9 w-9 sm:h-11 sm:w-11 flex items-center justify-center rounded-lg sm:rounded-xl overflow-hidden shrink-0 border border-[var(--ds-border)] bg-[var(--ds-surface-muted)] transition-colors duration-300">
             <Image
               src="/icons/icon-192.png"
               alt="Çerkesce Sözlük Logosu"
@@ -139,13 +139,13 @@ export default function UnifiedHeader() {
           <div className="min-w-0">
             <Link
               href="/sozluk"
-              className="text-base sm:text-lg font-bold text-slate-900 dark:text-white leading-tight truncate transition-colors duration-300 hover:text-emerald-600 dark:hover:text-emerald-400"
+              className="text-base sm:text-lg font-bold text-[var(--ds-text)] leading-tight truncate transition-colors duration-300 hover:text-emerald-600 dark:hover:text-emerald-400"
               title="Çerkesce Sözlük"
             >
               Çerkesce Sözlük
             </Link>
-            <p className="hidden sm:block text-xs text-slate-600 dark:text-slate-300 transition-colors duration-300">
-              Адыгэбзэ Псалъалъэ
+            <p className="hidden sm:block text-xs text-[var(--ds-text-muted)] transition-colors duration-300">
+              Адыгэ Псэлъалъэ
             </p>
           </div>
         </div>
@@ -158,8 +158,8 @@ export default function UnifiedHeader() {
                 <button
                   type="button"
                   aria-label="Sözlük menüsünü aç"
-                  className={`inline-flex items-center gap-1.5 rounded-lg px-2.5 py-1.5 outline-none select-none transition-colors hover:bg-slate-100 dark:hover:bg-slate-800 hover:text-emerald-600 dark:hover:text-emerald-400 text-slate-700 dark:text-slate-200 ${
-                    isSozlukGroup ? 'bg-slate-100 dark:bg-slate-800 text-emerald-600 dark:text-emerald-400' : ''
+                  className={`inline-flex items-center gap-1.5 rounded-lg px-2.5 py-1.5 outline-none select-none transition-colors hover:bg-[var(--ds-surface-muted)] hover:text-emerald-600 dark:hover:text-emerald-400 text-[var(--ds-text)] ${
+                    isSozlukGroup ? 'bg-[var(--ds-surface-muted)] text-emerald-600 dark:text-emerald-400' : ''
                   }`}
                 >
                   <span>Sözlük</span>
@@ -173,7 +173,7 @@ export default function UnifiedHeader() {
                   onMouseEnter={handleEnter}
                   onMouseLeave={handleLeave}
                   onCloseAutoFocus={(e) => e.preventDefault()}
-                  className="z-50 min-w-56 rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-1.5 text-sm text-slate-700 dark:text-slate-100 shadow-xl shadow-black/10 dark:shadow-black/40"
+                  className="z-50 min-w-56 rounded-xl border border-[var(--ds-border)] bg-[var(--ds-surface)] p-1.5 text-sm text-[var(--ds-text)] shadow-xl shadow-black/10 dark:shadow-black/40"
                 >
                   <DropdownMenu.Group>
                     <DropdownMenu.Label className="px-3 pt-2 pb-1 text-[10px] font-bold uppercase tracking-wider text-slate-400 dark:text-slate-500">
@@ -186,7 +186,7 @@ export default function UnifiedHeader() {
                       <Link href="/dialect-search" className={itemCls}>Lehçeler Arası Arama</Link>
                     </DropdownMenu.Item>
                   </DropdownMenu.Group>
-                  <DropdownMenu.Separator className="my-1 h-px bg-slate-200 dark:bg-slate-800" />
+                  <DropdownMenu.Separator className="my-1 h-px bg-[var(--ds-border)]" />
                   <DropdownMenu.Group>
                     <DropdownMenu.Label className="px-3 pt-2 pb-1 text-[10px] font-bold uppercase tracking-wider text-slate-400 dark:text-slate-500">
                       Keşfet
@@ -201,7 +201,7 @@ export default function UnifiedHeader() {
                       <Link href="/explorer" className={itemCls}>Kavram Ağı</Link>
                     </DropdownMenu.Item>
                   </DropdownMenu.Group>
-                  <DropdownMenu.Separator className="my-1 h-px bg-slate-200 dark:bg-slate-800" />
+                  <DropdownMenu.Separator className="my-1 h-px bg-[var(--ds-border)]" />
                   <DropdownMenu.Group>
                     <DropdownMenu.Label className="px-3 pt-2 pb-1 text-[10px] font-bold uppercase tracking-wider text-slate-400 dark:text-slate-500">
                       Öğrenme
@@ -210,7 +210,7 @@ export default function UnifiedHeader() {
                       <Link href="/sozluk/alfabe" className={itemCls}>Alfabe &amp; Sesletim</Link>
                     </DropdownMenu.Item>
                   </DropdownMenu.Group>
-                  <DropdownMenu.Separator className="my-1 h-px bg-slate-200 dark:bg-slate-800" />
+                  <DropdownMenu.Separator className="my-1 h-px bg-[var(--ds-border)]" />
                   <DropdownMenu.Group>
                     <DropdownMenu.Label className="px-3 pt-2 pb-1 text-[10px] font-bold uppercase tracking-wider text-slate-400 dark:text-slate-500">
                       Kişisel ve Katkı
@@ -247,18 +247,26 @@ export default function UnifiedHeader() {
         </nav>
 
         {/* SAĞ: erişilebilirlik (eski Header'dan) */}
-        <div className="flex flex-wrap items-center justify-end gap-0.5 sm:gap-1 max-w-full min-w-0 bg-slate-100 dark:bg-[#131b2e] p-1 rounded-lg sm:rounded-xl border border-slate-300 dark:border-slate-700 transition-colors duration-300 order-2 sm:order-3">
-          <div className="flex items-center">
-            {(['sm', 'md', 'lg', 'xl'] as const).map((size) => (
+        <div className="flex flex-wrap items-center justify-end gap-0.5 sm:gap-1 max-w-full min-w-0 bg-[var(--ds-surface-muted)] p-1 rounded-lg sm:rounded-xl border border-[var(--ds-border)] transition-colors duration-300 order-2 sm:order-3">
+          <div className="flex items-center" role="group" aria-label="Yazı boyutu">
+            {([
+              { size: 'sm', label: 'Küçük', cls: 'text-[10px]' },
+              { size: 'md', label: 'Normal', cls: 'text-xs' },
+              { size: 'lg', label: 'Büyük', cls: 'text-sm' },
+              { size: 'xl', label: 'Çok Büyük', cls: 'text-base' },
+            ] as const).map(({ size, label, cls }) => (
               <button
                 key={size}
+                type="button"
+                aria-pressed={font === size}
+                aria-label={`Yazı boyutu: ${label}`}
                 onClick={() => setFont(size)}
-                className={`px-1.5 sm:px-2 py-1 text-[11px] sm:text-xs font-semibold rounded-lg transition-all duration-200 ${
+                className={`px-1.5 sm:px-2 py-1 ${cls} leading-none font-semibold rounded-lg transition-all duration-200 ${
                   font === size
                     ? 'bg-amber-500 text-white'
-                    : 'text-slate-700 dark:text-slate-200 hover:bg-slate-200 dark:hover:bg-slate-700'
+                    : 'text-[var(--ds-text)] hover:bg-slate-200 dark:hover:bg-slate-700'
                 }`}
-                title={`Yazı boyutu: ${size === 'sm' ? 'Küçük' : size === 'md' ? 'Normal' : size === 'lg' ? 'Büyük' : 'Çok Büyük'}`}
+                title={`Yazı boyutu: ${label}`}
               >
                 A
               </button>
@@ -266,22 +274,26 @@ export default function UnifiedHeader() {
           </div>
 
           <select
+            aria-label="Satır aralığı"
             value={line}
             onChange={(e) => setLine(e.target.value as 'tight' | 'normal' | 'loose')}
-            className="px-1.5 sm:px-2 py-1 text-[11px] sm:text-xs font-semibold text-slate-700 dark:text-slate-200 bg-transparent border border-slate-300 dark:border-slate-700 rounded-lg cursor-pointer focus:outline-none focus:ring-2 focus:ring-amber-500"
+            className="px-1.5 sm:px-2 py-1 text-[11px] sm:text-xs font-semibold text-[var(--ds-text)] bg-transparent border border-[var(--ds-border)] rounded-lg cursor-pointer focus:outline-none focus:ring-2 focus:ring-amber-500"
             title="Satır aralığı"
           >
-            <option value="tight">Sıkı</option>
-            <option value="normal">Normal</option>
-            <option value="loose">Geniş</option>
+            <option value="tight" className="bg-[var(--ds-surface)] text-[var(--ds-text)]">Sıkı</option>
+            <option value="normal" className="bg-[var(--ds-surface)] text-[var(--ds-text)]">Normal</option>
+            <option value="loose" className="bg-[var(--ds-surface)] text-[var(--ds-text)]">Geniş</option>
           </select>
 
           <button
+            type="button"
+            aria-pressed={letter === 'wide'}
+            aria-label={`Harf aralığı: ${letter === 'wide' ? 'Geniş' : 'Normal'}`}
             onClick={() => setLetter(letter === 'wide' ? 'normal' : 'wide')}
             className={`px-1.5 sm:px-2 py-1 text-[11px] sm:text-xs font-semibold rounded-lg transition-all duration-200 ${
               letter === 'wide'
                 ? 'bg-sky-500 text-white'
-                : 'text-slate-700 dark:text-slate-200 hover:bg-slate-200 dark:hover:bg-slate-700'
+                : 'text-[var(--ds-text)] hover:bg-slate-200 dark:hover:bg-slate-700'
             }`}
             title={`Harf aralığı: ${letter === 'wide' ? 'Geniş' : 'Normal'}`}
           >
@@ -289,11 +301,14 @@ export default function UnifiedHeader() {
           </button>
 
           <button
+            type="button"
+            aria-pressed={contrast === 'high'}
+            aria-label={`Kontrast modu: ${contrast === 'high' ? 'Yüksek' : 'Normal'}`}
             onClick={() => setContrast(contrast === 'high' ? 'normal' : 'high')}
             className={`px-1.5 sm:px-2 py-1 text-[11px] sm:text-xs font-semibold rounded-lg transition-all duration-200 ${
               contrast === 'high'
                 ? 'bg-purple-500 text-white'
-                : 'text-slate-700 dark:text-slate-200 hover:bg-slate-200 dark:hover:bg-slate-700'
+                : 'text-[var(--ds-text)] hover:bg-slate-200 dark:hover:bg-slate-700'
             }`}
             title={`Kontrast modu (Ctrl + C) - Şu an: ${contrast === 'high' ? 'Yüksek' : 'Normal'}`}
           >
@@ -304,11 +319,15 @@ export default function UnifiedHeader() {
             href="/sozluk/favoriler"
             className="flex items-center gap-1 px-1.5 sm:px-2 py-1 text-[11px] sm:text-xs font-semibold text-yellow-700 dark:text-yellow-300 hover:bg-yellow-500/20 rounded-lg transition-all duration-200"
             title="Favoriler"
+            aria-label="Favoriler"
           >
             <Star size={14} className="text-yellow-500" fill="currentColor" />
           </Link>
 
           <button
+            type="button"
+            aria-pressed={theme === 'dark'}
+            aria-label={`Tema değiştir: şu an ${theme === 'dark' ? 'Karanlık' : 'Aydınlık'}`}
             onClick={toggleTheme}
             disabled={!themeReady}
             className="px-1.5 sm:px-2 py-1 text-[11px] sm:text-xs font-semibold text-amber-700 dark:text-amber-300 hover:bg-amber-500/20 rounded-lg transition-all duration-200 disabled:opacity-40"

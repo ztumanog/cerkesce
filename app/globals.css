@@ -89,7 +89,22 @@
     --ds-h-badge: 24px;
   }
 
-  /* Yazı Boyutu */
+  /* Karanlık Tema tokenları (html.dark) */
+  html.dark {
+    --ds-bg: #0B1120;
+    --ds-surface: #111827;
+    --ds-surface-muted: #1E293B;
+    --ds-border: #334155;
+    --ds-text: #F1F5F9;
+    --ds-text-muted: #CBD5E1;
+    --ds-accent: #14B8A6;
+    --ds-accent-hover: #0D9488;
+  }
+
+  /* Yazı Boyutu — root rem ölçeklenir ki Tailwind text-* sınıfları da büyüsün/küçülsün */
+  html {
+    font-size: calc(16px * var(--font-scale));
+  }
   html[data-font="sm"]  { --font-scale: 0.875; }
   html[data-font="md"]  { --font-scale: 1; }
   html[data-font="lg"]  { --font-scale: 1.125; }
@@ -105,14 +120,52 @@
   html[data-letter="wide"]   { --letter-spacing: 0.05em; }
 
   /* Kontrast */
-  html[data-contrast="high"] { --contrast-boost: 1; }
+  html[data-contrast="high"] {
+    --contrast-boost: 1;
+    --ds-bg: #FFFFFF;
+    --ds-surface: #FFFFFF;
+    --ds-surface-muted: #F3F4F6;
+    --ds-border: #000000;
+    --ds-text: #000000;
+    --ds-text-muted: #111111;
+    --ds-accent: #004D40;
+    --ds-accent-hover: #00332B;
+  }
+
+  html.dark[data-contrast="high"] {
+    --contrast-boost: 1;
+    --ds-bg: #000000;
+    --ds-surface: #000000;
+    --ds-surface-muted: #111111;
+    --ds-border: #FFFFFF;
+    --ds-text: #FFFFFF;
+    --ds-text-muted: #F3F4F6;
+    --ds-accent: #5EEAD4;
+    --ds-accent-hover: #99F6E4;
+  }
 
   body {
     background-color: var(--ds-bg);
     color: var(--ds-text);
     line-height: var(--line-height);
     letter-spacing: var(--letter-spacing);
-    font-size: calc(1rem * var(--font-scale));
+    font-size: 1rem;
+  }
+
+  .radix-themes {
+    background-color: var(--ds-bg);
+    color: var(--ds-text);
+  }
+
+  /* Satır ve harf aralığını Tailwind leading-* / tracking-* sınıflarının üzerine yay */
+  html[data-line="tight"] main :is(p, span, li, td, th, dd, dt, a, label, blockquote, article, h1, h2, h3, h4, button),
+  html[data-line="loose"] main :is(p, span, li, td, th, dd, dt, a, label, blockquote, article, h1, h2, h3, h4, button) {
+    line-height: var(--line-height) !important;
+  }
+
+  html[data-letter="wide"] main,
+  html[data-letter="wide"] main * {
+    letter-spacing: var(--letter-spacing) !important;
   }
 
   /* Yüksek Kontrast Modu */
@@ -127,7 +180,7 @@
   }
 
   html[data-contrast="high"] * {
-    border-color: currentColor !important;
+    border-color: var(--ds-border) !important;
   }
 
   /* Sistem Tercihleri */
