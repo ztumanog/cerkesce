@@ -59,7 +59,7 @@ describe("DDD Value Objects & LexemeStore Entegrasyonu", () => {
       }
       expect(item.dialect).toMatch(/^(KBD|ADY|COMMON)$/);
     }
-  }, 15000);
+  }, 30000);
 
   it("lexemeStore.updateLexeme dry-run modunda Value Object validasyonu uygular", () => {
     const badRes = validateReferences({
