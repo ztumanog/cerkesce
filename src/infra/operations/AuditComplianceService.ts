@@ -45,7 +45,7 @@ export class AuditComplianceService {
       timestamp: new Date().toISOString(),
       category: 'deployment',
       status: 'warning',
-      message: 'Vercel: Next.js canli, Express API deploy bekliyor',
+      message: 'Hedef alan adi: https://cerkesce.org (Docker standalone; otomatik CI dagitimi kapali)',
     });
 
     const passed = entries.filter(e => e.status === 'pass').length;

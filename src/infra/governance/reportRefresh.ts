@@ -12,7 +12,7 @@ import path from 'node:path';
  *
  * - Debounce: birbirini izleyen kaydetmeler tek yenilemeye toplanır.
  * - Kaydetme akışı asla bloklanmaz; yenileme hatası kaydetmeyi etkilemez.
- * - Dağıtım ortamında (Vercel) rapor repo'dan gelen JSON ile servis edilir;
+ * - Dağıtım ortamında (uretim sunucusu / Docker standalone) rapor repo'dan gelen JSON ile servis edilir;
  *   script yoksa veya yazma başarısızsa sessizce atlanır.
  */
 

@@ -14,9 +14,26 @@ import { TercihProvider } from '@/contexts/TercihContext';
 import { TemaBaslatici } from '@/components/features/TemaBaslatici';
 import './globals.css';
 
+const SITE_URL =
+  process.env.NEXT_PUBLIC_SITE_URL ||
+  process.env.NEXT_PUBLIC_APP_URL ||
+  'https://cerkesce.org';
+
 export const metadata: Metadata = {
+  metadataBase: new URL(SITE_URL),
   title: 'Çerkesce Sözlük',
   description: 'Çerkesce - Türkçe - İngilizce - Rusça - Arapça Sözlük Platformu',
+  alternates: {
+    canonical: '/',
+  },
+  openGraph: {
+    type: 'website',
+    locale: 'tr_TR',
+    url: 'https://cerkesce.org',
+    siteName: 'Çerkesçe Sözlük ve Dil Korpusu',
+    title: 'Çerkesçe Sözlük ve Dil Korpusu',
+    description: 'Çerkesce - Türkçe - İngilizce - Rusça - Arapça Sözlük Platformu',
+  },
   manifest: '/manifest.webmanifest',
   appleWebApp: {
     capable: true,
