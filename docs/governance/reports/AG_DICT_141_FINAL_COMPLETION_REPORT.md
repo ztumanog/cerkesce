@@ -197,11 +197,12 @@ Toplam **210 satır**: `APPLY: 116` · `REVIEW: 6` · `HOLD: 88`.
 
 ---
 
-## 12. Yayın ve Dağıtım (Vercel / GitHub Actions) Durumu
+## 12. Yayın ve Dağıtım (cerkesce.org & acikmektep Google Play) Durumu
 
-- **Sürüm Etiketi:** `v12.2.0` (annotated tag, `origin` üzerine push edilir).
-- **CI/CD Yapılandırması:** `.github/workflows/production.yml`, `main` dalına her push'ta `npm ci` → `npx tsc --noEmit` → `npm test` → `npm run build` → `amondnet/vercel-action@v25` (`--prod`) → `/api/health` adımlarını tetikler.
-- **Dürüst Canlı Ortam Beyanı:** Bu yerel makineden Vercel kimlik bilgilerine, GitHub Actions çalışma sonucuna veya canlı üretim `/api/health` uç noktasına doğrudan erişim **yoktur**. Bu nedenle canlı Vercel dağıtımının başarıyla tamamlandığı **iddia edilmemektedir**; push sonrasında GitHub Actions `Production Deploy` akışı ve canlı `/api/health` yanıtı kullanıcı tarafından doğrulanmalıdır.
+- **Canlı Web Hedefi:** `https://cerkesce.org` (Vercel kullanılmamaktadır; repodaki eski `.github/workflows/production.yml` Vercel iş akışı bu görev kapsamında değiştirilmemiştir).
+- **Android / Mobil Yayın:** `acikmektep` Google Play hesabı altında `com.adigece.sozluk` (`android/app/build.gradle`: `versionCode 2`, `versionName "1.1"`, `capacitor.config.ts`: `server.url = "https://cerkesce.org"` — uygulama canlı `https://cerkesce.org` adresini yükler).
+- **Sürüm Etiketi:** `v12.2.0` (`origin` üzerine push edildi; önceki korunan etiketlere dokunulmadı).
+- **Dürüst Canlı Ortam Beyanı:** Bu yerel makineden `cerkesce.org` sunucusuna veya `acikmektep` Google Play Console hesabına doğrudan erişim **yoktur**. Bu nedenle canlı yayın doğrulaması kullanıcı tarafından `cerkesce.org` ve Google Play üzerinden yapılmalıdır.
 
 ---
 
