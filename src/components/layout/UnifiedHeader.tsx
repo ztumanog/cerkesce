@@ -123,7 +123,7 @@ export default function UnifiedHeader() {
         <div className="flex items-center gap-2 sm:gap-3 min-w-0">
           <div className="relative h-9 w-9 sm:h-11 sm:w-11 flex items-center justify-center rounded-lg sm:rounded-xl overflow-hidden shrink-0 border border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-900 transition-colors duration-300">
             <Image
-              src="/icons/favicon.svg"
+              src="/icons/icon-192.png"
               alt="Çerkesce Sözlük Logosu"
               fill
               className="object-cover"

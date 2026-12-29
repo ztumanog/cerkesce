@@ -1,12 +1,31 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32">
-  <rect width="32" height="32" rx="8" fill="#0F172A"/>
-  <text 
-    x="16" 
-    y="20" 
-    text-anchor="middle" 
-    fill="#F8FAFC" 
-    font-family="sans-serif" 
-    font-weight="bold" 
-    font-size="15" 
-    letter-spacing="1">АП</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="38%" r="68%">
+      <stop offset="0%" stop-color="#F03D33"/>
+      <stop offset="65%" stop-color="#DA251D"/>
+      <stop offset="100%" stop-color="#C81D16"/>
+    </radialGradient>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFE680"/>
+      <stop offset="50%" stop-color="#FFD13B"/>
+      <stop offset="100%" stop-color="#D99B00"/>
+    </linearGradient>
+    <polygon id="st" points="0,-16 4.2,-5.4 15.2,-4.9 6.6,2.2 9.4,13 0,6.6 -9.4,13 -6.6,2.2 -15.2,-4.9 -4.2,-5.4" fill="url(#gold)"/>
+  </defs>
+  <rect width="512" height="512" rx="64" fill="url(#bg)"/>
+  <g>
+    <use href="#st" transform="translate(136,120) scale(0.75)"/>
+    <use href="#st" transform="translate(162,107) scale(0.82)"/>
+    <use href="#st" transform="translate(192,98) scale(0.90)"/>
+    <use href="#st" transform="translate(223,92) scale(0.96)"/>
+    <use href="#st" transform="translate(256,89) scale(1.06)"/>
+    <use href="#st" transform="translate(289,92) scale(0.96)"/>
+    <use href="#st" transform="translate(320,98) scale(0.90)"/>
+    <use href="#st" transform="translate(350,107) scale(0.82)"/>
+    <use href="#st" transform="translate(376,120) scale(0.75)"/>
+    <use href="#st" transform="translate(210,162) scale(0.82)"/>
+    <use href="#st" transform="translate(256,154) scale(0.96)"/>
+    <use href="#st" transform="translate(302,162) scale(0.82)"/>
+  </g>
+  <text x="256" y="346" text-anchor="middle" fill="url(#gold)" stroke="#9A6600" stroke-width="2" font-family="Georgia, 'Times New Roman', serif" font-weight="700" font-size="188" letter-spacing="8">АП</text>
 </svg>

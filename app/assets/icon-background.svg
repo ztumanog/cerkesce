@@ -1,9 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#DC2626"/>
-      <stop offset="100%" stop-color="#7F1D1D"/>
-    </linearGradient>
+    <radialGradient id="bg" cx="50%" cy="38%" r="68%">
+      <stop offset="0%" stop-color="#F03D33"/>
+      <stop offset="65%" stop-color="#DA251D"/>
+      <stop offset="100%" stop-color="#C81D16"/>
+    </radialGradient>
   </defs>
-  <rect width="1024" height="1024" fill="url(#bg)"/>
+  <rect width="512" height="512" fill="url(#bg)"/>
 </svg>
