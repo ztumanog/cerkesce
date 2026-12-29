@@ -1,14 +1,12 @@
-name: Production Deploy
+name: Production Deploy (Guarded)
 
 on:
-  push:
-    branches: [main]
   workflow_dispatch:
 
 jobs:
-  deploy-production:
+  verify-production-build:
+    name: Verify Production Build
     runs-on: ubuntu-latest
-    environment: production
     steps:
       - uses: actions/checkout@v4
 
@@ -24,22 +22,24 @@ jobs:
       - name: TypeScript check
         run: npx tsc --noEmit
 
+      - name: Linguistic data validation
+        run: npm run validate:data
+
       - name: Run tests
         run: npm test
 
       - name: Build
         run: npm run build
 
-      - name: Deploy to Vercel (Production)
-        uses: amondnet/vercel-action@v25
-        with:
-          vercel-token: ${{ secrets.VERCEL_TOKEN }}
-          vercel-org-id: ${{ secrets.VERCEL_ORG_ID }}
-          vercel-project-id: ${{ secrets.VERCEL_PROJECT_ID }}
-          vercel-args: '--prod'
-          scope: ${{ secrets.VERCEL_ORG_ID }}
-
-      - name: Production Health Check
+  deploy-production:
+    name: Deploy to cerkesce.org (Disabled Until Configured)
+    needs: verify-production-build
+    runs-on: ubuntu-latest
+    environment: production
+    steps:
+      - name: Guard — Automated deployment disabled
         run: |
-          sleep 30
-          curl -f ${{ secrets.PRODUCTION_URL }}/api/health || exit 1
+          echo "::error::Vercel deployment was removed (AG-DICT-142). Live target is https://cerkesce.org (Docker standalone via docker-compose.prod.yml)."
+          echo "::error::Automated server deployment is disabled until target host, SSH/registry credentials, and reverse-proxy configuration are supplied."
+          echo "Manual post-deploy health check: curl -f https://cerkesce.org/api/health"
+          exit 1
