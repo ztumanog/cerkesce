@@ -68,7 +68,7 @@ export default function PaylasimGorseliModal({
   const shareText = [
     `${cleanHtml(kelime.kelime)}${kelime.lehce ? ` (${cleanHtml(kelime.lehce)})` : ''}`,
     cleanHtml(kelime.anlam),
-    shareUrl || 'https://acikmektep.com',
+    shareUrl || 'https://cerkesce.org',
   ]
     .filter(Boolean)
     .join(' — ');
@@ -163,7 +163,7 @@ export default function PaylasimGorseliModal({
       ornekLines.length > 0 ? `\nÖrnekler:\n${ornekLines.join('\n')}` : '',
       kaynakText ? `Kaynak: ${kaynakText}` : '',
       '',
-      shareUrl || 'https://acikmektep.com',
+      shareUrl || 'https://cerkesce.org',
     ]
       .join('\n')
       .replace(/\n{3,}/g, '\n\n')

@@ -54,7 +54,7 @@ export interface ShareCardLayout {
   };
 }
 
-const DEFAULT_SITE_ORIGIN = 'https://acikmektep.com';
+const DEFAULT_SITE_ORIGIN = 'https://cerkesce.org';
 const CANONICAL_LEXEME_ID_RE = /^(?:L-|ADY-|KBD-|LEX-)[A-Za-z0-9._-]+$/i;
 const INVALID_YEAR_PAREN_RE = /\s*\((?:0+|unknown|—|-)\)\s*/gi;
 
@@ -911,7 +911,7 @@ export async function olusturPaylasimGorseli(
       ctx.textBaseline = 'middle';
       ctx.fillStyle = '#FFFFFF';
       ctx.font = `800 ${isStory ? 28 : 24}px system-ui, -apple-system, "Segoe UI", sans-serif`;
-      ctx.fillText('acikmektep.com', layout.card.x + 8, qrY + layout.footer.qrSize * 0.36);
+      ctx.fillText('cerkesce.org', layout.card.x + 8, qrY + layout.footer.qrSize * 0.36);
       ctx.fillStyle = 'rgba(255, 255, 255, 0.95)';
       ctx.font = `600 ${isStory ? 21 : 18}px system-ui, -apple-system, "Segoe UI", sans-serif`;
       ctx.fillText(
@@ -929,7 +929,7 @@ export async function olusturPaylasimGorseli(
     ctx.fillStyle = '#FFFFFF';
     ctx.font = `800 ${isStory ? 28 : 24}px system-ui, -apple-system, "Segoe UI", sans-serif`;
     ctx.fillText(
-      'acikmektep.com · Çerkesçe Sözlük ve Dil Korpusu',
+      'cerkesce.org · Çerkesçe Sözlük ve Dil Korpusu',
       centerX,
       layout.footer.urlY - (isStory ? 70 : 54),
     );

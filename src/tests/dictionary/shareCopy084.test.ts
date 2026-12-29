@@ -110,7 +110,7 @@ describe('AG-DICT-SHARE-COPY-084 — Paylaşım görseli ve tam metin kopyalama'
     expect(text).toContain('EN: well, spring, source');
     expect(text).toContain('RU: колодец, родник, источник');
     expect(text).toContain('AR: عين الماء، الينبوع/ البئر');
-    expect(text).toContain('Bağlantı: https://acikmektep.com/lexeme/L-PSYNE');
+    expect(text).toContain('Bağlantı: https://cerkesce.org/lexeme/L-PSYNE');
   });
 
   it('4) Dört dilli sözcükte hiçbir dil alanı TR fallback ile kirletilmez', () => {
@@ -295,8 +295,8 @@ describe('AG-DICT-SHARE-COPY-084 — Paylaşım görseli ve tam metin kopyalama'
   });
 
   it('13) QR URL doğrulaması: gerçek kanonik ID URL üretir, geçersiz/eksik ID QR çizmez', () => {
-    expect(resolveVerifiedShareUrl({ id: 'L-PSYNE' })).toBe('https://acikmektep.com/lexeme/L-PSYNE');
-    expect(resolveVerifiedShareUrl({ id: 'L-ADY-TSUAK1E' })).toBe('https://acikmektep.com/lexeme/L-ADY-TSUAK1E');
+    expect(resolveVerifiedShareUrl({ id: 'L-PSYNE' })).toBe('https://cerkesce.org/lexeme/L-PSYNE');
+    expect(resolveVerifiedShareUrl({ id: 'L-ADY-TSUAK1E' })).toBe('https://cerkesce.org/lexeme/L-ADY-TSUAK1E');
     expect(resolveVerifiedShareUrl({ id: 'DICT-psine' })).toBeNull();
     expect(resolveVerifiedShareUrl({ id: 'abaze-1' })).toBeNull();
     expect(resolveVerifiedShareUrl({})).toBeNull();

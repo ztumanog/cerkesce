@@ -202,7 +202,7 @@ export default function GununKelimesiKart({
         await Share.share({
           title: 'Çerkesçe Sözlük — Günün Kelimesi',
           text: metin,
-          url: 'https://acikmektep.com',
+          url: 'https://cerkesce.org',
           dialogTitle: 'Metni Paylaş',
         });
         toast.success('Metin paylaşıldı');
@@ -210,7 +210,7 @@ export default function GununKelimesiKart({
         await navigator.share({
           title: 'Çerkesçe Sözlük — Günün Kelimesi',
           text: metin,
-          url: 'https://acikmektep.com',
+          url: 'https://cerkesce.org',
         });
         toast.success('Metin paylaşıldı');
       } else if (typeof navigator !== 'undefined' && navigator.clipboard) {

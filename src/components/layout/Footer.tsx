@@ -144,12 +144,13 @@ export const Footer: React.FC<FooterProps> = ({ onKaynaklarAc }) => {
               </li>
               <li>
                 <a
-                  href="/cerkesce-sozluk-v1.0.apk"
-                  download
+                  href="https://play.google.com/store/apps/details?id=com.adigece.sozluk"
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="hover:text-[var(--ds-footer-text)] transition-colors inline-flex items-center gap-1.5"
                 >
                   <DownloadIcon />
-                  <span>APK İndir (Android)</span>
+                  <span>Google Play (Android)</span>
                 </a>
               </li>
               <li className="pt-1 flex flex-wrap items-center gap-3">
