@@ -52,4 +52,25 @@ describe('AG-DICT-144 — Dependency security, Dockerfile, and workflow guards',
     expect(rollbackWf).not.toMatch(/^\s*push:/m);
     expect(rollbackWf).toContain('Automated rollback is disabled');
   });
+
+  it('keeps Capacitor 8 CLI >= 8.7.2 (patched tar) and preserves Android/Next.js config invariants (AG-DICT-146)', () => {
+    const pkg = JSON.parse(read('package.json')) as {
+      devDependencies?: Record<string, string>;
+    };
+    const capCli = pkg.devDependencies?.['@capacitor/cli'] ?? '';
+    expect(capCli).toMatch(/^\^8\.(7\.(?:[2-9]|\d{2,})|(?:[8-9]|\d{2,})\.\d+)/);
+
+    const capConfig = read('capacitor.config.ts');
+    expect(capConfig).toContain("appId: 'org.cerkesce.sozluk'");
+    expect(capConfig).toContain("url: 'https://cerkesce.org'");
+
+    const nextConfig = read('next.config.ts');
+    expect(nextConfig).toContain("output: 'standalone'");
+    expect(nextConfig).not.toContain("output: 'export'");
+
+    const gradle = read('android/app/build.gradle');
+    expect(gradle).toContain('applicationId "org.cerkesce.sozluk"');
+    expect(gradle).toContain('versionCode 3');
+    expect(gradle).toContain('versionName "1.2"');
+  });
 });
