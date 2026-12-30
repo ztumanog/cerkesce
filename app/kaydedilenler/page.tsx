@@ -37,7 +37,7 @@ export default function KaydedilenlerPage() {
             className="p-2 rounded-lg hover:bg-slate-200 dark:hover:bg-slate-800 transition-colors"
             aria-label="Geri dön"
           >
-            <ArrowLeft size={20} />
+            <ArrowLeft size={20} aria-hidden="true" />
           </Link>
           <h1 className="text-2xl font-bold text-indigo-700 dark:text-indigo-300">
             💾 Kaydedilenler ({kayitlilar.length})
@@ -49,10 +49,12 @@ export default function KaydedilenlerPage() {
           <div className="relative">
             <Search
               size={18}
+              aria-hidden="true"
               className="absolute left-3 top-1/2 -translate-y-1/2 text-slate-400"
             />
             <input
               type="text"
+              aria-label="Kaydedilen kelimelerde ara"
               value={arama}
               onChange={(e) => setArama(e.target.value)}
               placeholder="Kelime veya anlam ara..."
@@ -66,6 +68,7 @@ export default function KaydedilenlerPage() {
           <div className="text-center py-12 bg-white/50 dark:bg-slate-900/50 rounded-2xl border border-slate-200 dark:border-slate-800">
             <BookmarkX
               size={48}
+              aria-hidden="true"
               className="mx-auto text-slate-300 dark:text-slate-700 mb-3"
             />
             <h2 className="text-lg font-semibold text-slate-700 dark:text-slate-300 mb-1">

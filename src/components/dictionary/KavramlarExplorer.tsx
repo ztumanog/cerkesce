@@ -359,6 +359,7 @@ export default function KavramlarExplorer({ groups, totalLexemeCount, hypernymsB
             <Search className="pointer-events-none absolute left-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-slate-400" aria-hidden="true" />
             <input
               type="text"
+              aria-label="Kavramlarda ara"
               value={query}
               onChange={(e) => { setQuery(e.target.value); setVisibleCount(PAGE_SIZE); }}
               placeholder="Türkçe anlam (örn. boşuna, su, kalp, dargın), Kirilce kelime veya kavram kodu ara..."
@@ -379,6 +380,7 @@ export default function KavramlarExplorer({ groups, totalLexemeCount, hypernymsB
           <div className="relative flex items-center">
             <ArrowUpDown className="pointer-events-none absolute left-3.5 h-4 w-4 text-slate-400" aria-hidden="true" />
             <select
+              aria-label="Kavram sıralama düzeni"
               value={sortMode}
               onChange={(e) => setSortMode(e.target.value as SortMode)}
               className="h-11 w-full sm:w-auto rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800/70 pl-10 pr-8 text-sm font-medium text-slate-700 dark:text-slate-200 focus:border-indigo-500 focus:outline-none"

@@ -151,8 +151,10 @@ export default function CSVPage(){
           ].map(x=>{
             const isActive = activeLangs.includes(x.l);
             return (
-              <div 
-                key={x.l} 
+              <button
+                key={x.l}
+                type="button"
+                aria-pressed={isActive}
                 onClick={() => toggleLang(x.l)}
                 style={{
                   borderRadius:12,
@@ -169,13 +171,14 @@ export default function CSVPage(){
               >
                 {x.l}<br/>
                 <span style={{fontSize:10}}>{isActive ? "✓ Seçili" : "✗ Pasif"}</span>
-              </div>
+              </button>
             );
           })}
         </div>
 
         {/* CSV Metin Alanı */}
         <textarea 
+          aria-label="CSV veri alanı"
           value={csv} 
           onChange={e=>setCsv(e.target.value)} 
           placeholder="CSV buraya yapıştır veya Export sonrası burada gör..." 

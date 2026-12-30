@@ -146,7 +146,7 @@ export function UnifiedSearchField({
             onClick={onSubmit}
             suppressHydrationWarning
             disabled={Boolean(submitLoading)}
-            className="shrink-0 inline-flex h-[var(--ds-h-btn)] items-center justify-center rounded-lg bg-[var(--ds-accent)] px-4 sm:px-6 text-sm font-bold text-white shadow-sm transition hover:bg-[var(--ds-accent-hover)] focus:outline-none focus:ring-2 focus:ring-emerald-600 disabled:opacity-50"
+            className="shrink-0 inline-flex h-[var(--ds-h-btn)] items-center justify-center rounded-lg bg-[var(--ds-accent)] px-4 sm:px-6 text-sm font-bold text-[var(--ds-accent-fg)] shadow-sm transition hover:bg-[var(--ds-accent-hover)] focus:outline-none focus:ring-2 focus:ring-emerald-600 disabled:opacity-50"
           >
             {submitLoading ? (submitLoadingLabel ?? submitLabel) : submitLabel}
           </button>

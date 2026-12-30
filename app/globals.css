@@ -73,6 +73,7 @@
     --ds-text-muted: #5C5B57;
     --ds-accent: #0F766E;
     --ds-accent-hover: #115E59;
+    --ds-accent-fg: #FFFFFF;
     --ds-footer-bg: #18191F;
     --ds-footer-border: #2A2C36;
     --ds-footer-text: #F3F4F6;
@@ -98,7 +99,8 @@
     --ds-text: #F1F5F9;
     --ds-text-muted: #CBD5E1;
     --ds-accent: #14B8A6;
-    --ds-accent-hover: #0D9488;
+    --ds-accent-hover: #2DD4BF;
+    --ds-accent-fg: #042F2E;
   }
 
   /* Yazı Boyutu — root rem ölçeklenir ki Tailwind text-* sınıfları da büyüsün/küçülsün */
@@ -130,6 +132,7 @@
     --ds-text-muted: #111111;
     --ds-accent: #004D40;
     --ds-accent-hover: #00332B;
+    --ds-accent-fg: #FFFFFF;
   }
 
   html.dark[data-contrast="high"] {
@@ -142,6 +145,7 @@
     --ds-text-muted: #F3F4F6;
     --ds-accent: #5EEAD4;
     --ds-accent-hover: #99F6E4;
+    --ds-accent-fg: #000000;
   }
 
   body {

@@ -44,11 +44,26 @@ export default function UnifiedHeader() {
     setMounted(true);
   }, []);
 
-  // Klavye kısayolları (eski Header'dan korundu): Ctrl+= büyüt, Ctrl=- küçült,
-  // Ctrl+0 sıfırla, Ctrl+C kontrast
+  // Klavye kısayolları: Ctrl+= büyüt, Ctrl=- küçült, Ctrl+0 sıfırla, Alt+Shift+C kontrast
+  // (Ctrl+C / Cmd+C tarayıcı kopyalama kısayoluna ayrılır; metin alanlarında tetiklenmez.)
   useEffect(() => {
     if (!mounted) return;
     const handleKeyDown = (e: KeyboardEvent) => {
+      const target = e.target as HTMLElement | null;
+      if (
+        target &&
+        (target.tagName === 'INPUT' ||
+          target.tagName === 'TEXTAREA' ||
+          target.tagName === 'SELECT' ||
+          target.isContentEditable)
+      ) {
+        return;
+      }
+      if (e.altKey && e.shiftKey && (e.key === 'c' || e.key === 'C')) {
+        e.preventDefault();
+        setContrast(contrast === 'high' ? 'normal' : 'high');
+        return;
+      }
       if (!e.ctrlKey && !e.metaKey) return;
       const fontSizes: Array<'sm' | 'md' | 'lg' | 'xl'> = ['sm', 'md', 'lg', 'xl'];
       if (e.key === '=' || e.key === '+') {
@@ -64,10 +79,6 @@ export default function UnifiedHeader() {
       if (e.key === '0') {
         e.preventDefault();
         setFont('md');
-      }
-      if (e.key === 'c' || e.key === 'C') {
-        e.preventDefault();
-        setContrast(contrast === 'high' ? 'normal' : 'high');
       }
     };
     window.addEventListener('keydown', handleKeyDown);
@@ -92,10 +103,10 @@ export default function UnifiedHeader() {
     ].some((route) => pathname === route || pathname?.startsWith(`${route}/`));
 
   const topLink =
-    'px-2.5 py-1.5 rounded-lg outline-none select-none transition-colors text-[var(--ds-text)] hover:text-emerald-600 dark:hover:text-emerald-400';
+    'px-2.5 py-1.5 rounded-lg select-none transition-colors text-[var(--ds-text)] hover:text-emerald-600 dark:hover:text-emerald-400 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--ds-accent)] focus-visible:ring-offset-1';
   const activeLink = 'text-emerald-600 dark:text-emerald-400';
   const itemCls =
-    'flex items-center gap-2.5 rounded-lg px-3 py-2 text-sm text-[var(--ds-text)] outline-none transition-colors hover:bg-[var(--ds-surface-muted)] hover:text-emerald-600 dark:hover:text-emerald-400 focus:bg-[var(--ds-surface-muted)] focus:text-emerald-600 dark:focus:text-emerald-400';
+    'flex items-center gap-2.5 rounded-lg px-3 py-2 text-sm text-[var(--ds-text)] transition-colors hover:bg-[var(--ds-surface-muted)] hover:text-emerald-600 dark:hover:text-emerald-400 focus:bg-[var(--ds-surface-muted)] focus:text-emerald-600 dark:focus:text-emerald-400 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--ds-accent)] focus-visible:ring-offset-1';
 
   if (!mounted) {
     // İskelet yükleme durumu (eski Header'dan korundu)
@@ -158,7 +169,7 @@ export default function UnifiedHeader() {
                 <button
                   type="button"
                   aria-label="Sözlük menüsünü aç"
-                  className={`inline-flex items-center gap-1.5 rounded-lg px-2.5 py-1.5 outline-none select-none transition-colors hover:bg-[var(--ds-surface-muted)] hover:text-emerald-600 dark:hover:text-emerald-400 text-[var(--ds-text)] ${
+                  className={`inline-flex items-center gap-1.5 rounded-lg px-2.5 py-1.5 select-none transition-colors hover:bg-[var(--ds-surface-muted)] hover:text-emerald-600 dark:hover:text-emerald-400 text-[var(--ds-text)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--ds-accent)] focus-visible:ring-offset-1 ${
                     isSozlukGroup ? 'bg-[var(--ds-surface-muted)] text-emerald-600 dark:text-emerald-400' : ''
                   }`}
                 >
@@ -261,9 +272,9 @@ export default function UnifiedHeader() {
                 aria-pressed={font === size}
                 aria-label={`Yazı boyutu: ${label}`}
                 onClick={() => setFont(size)}
-                className={`px-1.5 sm:px-2 py-1 ${cls} leading-none font-semibold rounded-lg transition-all duration-200 ${
+                className={`min-h-8 min-w-8 inline-flex items-center justify-center px-1.5 sm:px-2 py-1 ${cls} leading-none font-semibold rounded-lg transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--ds-accent)] ${
                   font === size
-                    ? 'bg-amber-500 text-white'
+                    ? 'bg-amber-700 text-white'
                     : 'text-[var(--ds-text)] hover:bg-slate-200 dark:hover:bg-slate-700'
                 }`}
                 title={`Yazı boyutu: ${label}`}
@@ -290,9 +301,9 @@ export default function UnifiedHeader() {
             aria-pressed={letter === 'wide'}
             aria-label={`Harf aralığı: ${letter === 'wide' ? 'Geniş' : 'Normal'}`}
             onClick={() => setLetter(letter === 'wide' ? 'normal' : 'wide')}
-            className={`px-1.5 sm:px-2 py-1 text-[11px] sm:text-xs font-semibold rounded-lg transition-all duration-200 ${
+            className={`min-h-8 min-w-8 inline-flex items-center justify-center px-1.5 sm:px-2 py-1 text-[11px] sm:text-xs font-semibold rounded-lg transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--ds-accent)] ${
               letter === 'wide'
-                ? 'bg-sky-500 text-white'
+                ? 'bg-sky-700 text-white'
                 : 'text-[var(--ds-text)] hover:bg-slate-200 dark:hover:bg-slate-700'
             }`}
             title={`Harf aralığı: ${letter === 'wide' ? 'Geniş' : 'Normal'}`}
@@ -305,23 +316,23 @@ export default function UnifiedHeader() {
             aria-pressed={contrast === 'high'}
             aria-label={`Kontrast modu: ${contrast === 'high' ? 'Yüksek' : 'Normal'}`}
             onClick={() => setContrast(contrast === 'high' ? 'normal' : 'high')}
-            className={`px-1.5 sm:px-2 py-1 text-[11px] sm:text-xs font-semibold rounded-lg transition-all duration-200 ${
+            className={`min-h-8 min-w-8 inline-flex items-center justify-center px-1.5 sm:px-2 py-1 text-[11px] sm:text-xs font-semibold rounded-lg transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--ds-accent)] ${
               contrast === 'high'
-                ? 'bg-purple-500 text-white'
+                ? 'bg-purple-700 text-white'
                 : 'text-[var(--ds-text)] hover:bg-slate-200 dark:hover:bg-slate-700'
             }`}
-            title={`Kontrast modu (Ctrl + C) - Şu an: ${contrast === 'high' ? 'Yüksek' : 'Normal'}`}
+            title={`Kontrast modu (Alt + Shift + C) - Şu an: ${contrast === 'high' ? 'Yüksek' : 'Normal'}`}
           >
             🌓
           </button>
 
           <Link
             href="/sozluk/favoriler"
-            className="flex items-center gap-1 px-1.5 sm:px-2 py-1 text-[11px] sm:text-xs font-semibold text-yellow-700 dark:text-yellow-300 hover:bg-yellow-500/20 rounded-lg transition-all duration-200"
+            className="min-h-8 min-w-8 inline-flex items-center justify-center gap-1 px-1.5 sm:px-2 py-1 text-[11px] sm:text-xs font-semibold text-yellow-700 dark:text-yellow-300 hover:bg-yellow-500/20 rounded-lg transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--ds-accent)]"
             title="Favoriler"
             aria-label="Favoriler"
           >
-            <Star size={14} className="text-yellow-500" fill="currentColor" />
+            <Star size={14} className="text-yellow-500" fill="currentColor" aria-hidden="true" />
           </Link>
 
           <button
@@ -330,7 +341,7 @@ export default function UnifiedHeader() {
             aria-label={`Tema değiştir: şu an ${theme === 'dark' ? 'Karanlık' : 'Aydınlık'}`}
             onClick={toggleTheme}
             disabled={!themeReady}
-            className="px-1.5 sm:px-2 py-1 text-[11px] sm:text-xs font-semibold text-amber-700 dark:text-amber-300 hover:bg-amber-500/20 rounded-lg transition-all duration-200 disabled:opacity-40"
+            className="min-h-8 min-w-8 inline-flex items-center justify-center px-1.5 sm:px-2 py-1 text-[11px] sm:text-xs font-semibold text-amber-700 dark:text-amber-300 hover:bg-amber-500/20 rounded-lg transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--ds-accent)] disabled:opacity-40"
             title={`Tema: ${theme === 'dark' ? 'Karanlık' : 'Aydınlık'}`}
           >
             {theme === 'dark' ? '☀️' : '🌙'}

@@ -244,7 +244,7 @@ export function DialectConverterComponent() {
             <button
               type="button"
               onClick={toggleDirection}
-              className="inline-flex h-[var(--ds-h-btn)] items-center px-4 rounded-lg bg-[var(--ds-accent)] text-white text-xs sm:text-sm font-semibold hover:bg-[var(--ds-accent-hover)] transition-colors"
+              className="inline-flex h-[var(--ds-h-btn)] items-center px-4 rounded-lg bg-[var(--ds-accent)] text-[var(--ds-accent-fg)] text-xs sm:text-sm font-semibold hover:bg-[var(--ds-accent-hover)] transition-colors"
             >
               ⇄ Yön: {sourceLabel} → {targetLabel}
             </button>

@@ -40,6 +40,7 @@ import { resolveDialectVariantDisplay } from '@/lib/linguistic/dialectVariantsHe
 import { generateNounDeclension } from '@/lib/linguistic/declensionGenerator';
 import { loadTaxoV2Uimap } from '@/lib/linguistic/taxonomyV2Uimap';
 import { loadCefrUimap, type CefrUimapBadge } from '@/lib/linguistic/cefrUimap';
+import { useDialogFocusTrap } from '@/hooks/useDialogFocusTrap';
 
 const FEATURED_PRIORITY = ['yamışa', 'yamisha', 'yamısha', 'şıgaje', 'abaze', 'aşemez', 'huvaj'];
 
@@ -429,14 +430,12 @@ export default function KelimeDetayDrawer({
     }
   }, [isDrawerOpen, seciliKelime]);
 
-  useEffect(() => {
-    const handleKeyDown = (e: KeyboardEvent) => { if (e.key === 'Escape') onClose(); };
-    if (isDrawerOpen) {
-      window.addEventListener('keydown', handleKeyDown);
-      const timer = setTimeout(() => kapatBtnRef.current?.focus(), 50);
-      return () => { clearTimeout(timer); window.removeEventListener('keydown', handleKeyDown); };
-    }
-  }, [isDrawerOpen, onClose]);
+  useDialogFocusTrap({
+    open: isDrawerOpen,
+    containerRef: drawerRef,
+    initialFocusRef: kapatBtnRef,
+    onClose,
+  });
 
   const content = useMemo(() => (seciliKelime ? normalizeDrawerContent(seciliKelime) : null), [seciliKelime]);
   const sourceContents = useMemo(() => (seciliKelime ? normalizeToSourceContents(seciliKelime) : []), [seciliKelime]);

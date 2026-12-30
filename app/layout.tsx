@@ -74,9 +74,15 @@ export default function RootLayout({
           <TercihProvider>
             <SWRegister />
             <BildirimBaslatici />
+            <a
+              href="#main-content"
+              className="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-[100] focus:rounded-lg focus:bg-[var(--ds-accent)] focus:px-4 focus:py-2 focus:text-sm focus:font-semibold focus:text-[var(--ds-accent-fg)] focus:shadow-lg focus:outline-none focus:ring-2 focus:ring-offset-2"
+            >
+              Ana içeriğe geç
+            </a>
             {/* Birleşik üst çubuk (Parti 2-C): menü + erişilebilirlik tek bileşende */}
             <UnifiedHeader />
-            <main className="flex-1 w-full">{children}</main>
+            <main id="main-content" tabIndex={-1} className="flex-1 w-full focus:outline-none">{children}</main>
             <FooterWrapper />
             <Toaster richColors position="bottom-right" />
           </TercihProvider>

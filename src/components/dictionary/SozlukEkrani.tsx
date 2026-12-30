@@ -82,7 +82,11 @@ export default function SozlukEkrani({ initialData }: SozlukEkraniProps = {}) {
 
   useKlavyeKisayollari({
     onEscape: () => {
-      setDrawerAcik(false);
+      if (drawerAcik) {
+        setDrawerAcik(false);
+      } else if (klavyeAcik) {
+        setKlavyeAcik(false);
+      }
     },
   });
 
@@ -367,24 +371,6 @@ export default function SozlukEkrani({ initialData }: SozlukEkraniProps = {}) {
       ? null
       : (POS_FILTER_OPTIONS.find((opt) => opt.value === posFilter)?.label ?? null);
 
-  const etymologyCounts = useMemo(() => {
-    const counts: Record<EtymologyFilterValue, number> = {
-      ALL: sonuclar.length,
-      native: 0,
-      borrowed: 0,
-      loanword: 0,
-      proper_noun: 0,
-      affix: 0,
-    };
-
-    sonuclar.forEach((kelime) => {
-      const cat = normalizeEtymologyCategory(kelime.etymologyType);
-      if (cat) counts[cat]++;
-    });
-
-    return counts;
-  }, [sonuclar]);
-
   const dialectCounts = useMemo(() => {
     const counts: Record<DialectFilterValue, number> = {
       ALL: sonuclar.length,
@@ -434,6 +420,8 @@ export default function SozlukEkrani({ initialData }: SozlukEkraniProps = {}) {
     : filtrelenmisSonuclar.slice(0, 3);
   const dahaFazlaSonucVarmi =
     filtrelenmisSonuclar.length > 3 && !tumunuGoster;
+  const aktifFiltreVarMi =
+    dialectFilter !== 'ALL' || languageFilter !== 'ALL' || etymologyFilter !== 'ALL';
 
   return (
     <SozlukWorkspaceShell
@@ -463,7 +451,6 @@ export default function SozlukEkrani({ initialData }: SozlukEkraniProps = {}) {
       <Flex direction="column" gap="4" width="100%">
         <CircassianMotifDivider />
 
-        {/* Merkezi Arama Kartı + Sözcük Türü Filtreleri (1120px ana içerik genişliğiyle hizalı) */}
         <section
           aria-label="Sözlük arama alanı"
           className="w-full min-w-0 overflow-hidden rounded-[var(--ds-radius-card)] border border-[var(--ds-border)] bg-[var(--ds-surface)] p-4 sm:p-[var(--ds-pad-card)] shadow-sm space-y-[var(--ds-gap)]"
@@ -513,7 +500,7 @@ export default function SozlukEkrani({ initialData }: SozlukEkraniProps = {}) {
                   }}
                   className={`inline-flex h-[var(--ds-h-filter)] items-center rounded-full px-3.5 text-xs font-semibold transition focus:outline-none focus-visible:ring-2 focus-visible:ring-emerald-600 ${
                     active
-                      ? 'bg-[var(--ds-accent)] text-white shadow-sm hover:bg-[var(--ds-accent-hover)]'
+                      ? 'bg-[var(--ds-accent)] text-[var(--ds-accent-fg)] shadow-sm hover:bg-[var(--ds-accent-hover)]'
                       : 'border border-[var(--ds-border)] bg-[var(--ds-bg)] text-[var(--ds-text)] hover:border-[var(--ds-accent)] hover:text-[var(--ds-accent)]'
                   }`}
                 >
@@ -523,6 +510,16 @@ export default function SozlukEkrani({ initialData }: SozlukEkraniProps = {}) {
             })}
           </div>
         </section>
+
+        <div className="sr-only" role="status" aria-live="polite">
+          {yukleniyor
+            ? 'Sözlükte aranıyor.'
+            : aramaMetni
+              ? `${filtrelenmisSonuclar.length} sonuç listeleniyor.`
+              : activePosLabel
+                ? `Öne çıkan kelimeler ${activePosLabel} türüne göre filtrelendi.`
+                : ''}
+        </div>
 
         {gecmis.length > 0 && !aramaMetni && (
           <AramaGecmisi
@@ -568,10 +565,8 @@ export default function SozlukEkrani({ initialData }: SozlukEkraniProps = {}) {
             justify="center"
             gap="2"
             py="6"
-            role="status"
-            aria-live="polite"
           >
-            <Spinner size="3" />
+            <Spinner size="3" aria-hidden="true" />
             <Text size="2" color="gray" weight="medium">
               Sözlükte aranıyor...
             </Text>
@@ -580,34 +575,36 @@ export default function SozlukEkrani({ initialData }: SozlukEkraniProps = {}) {
 
         {sonuclar.length > 0 && (
           <Flex align="center" justify="between" px="1">
-            <Heading as="h2" size="3" weight="bold" role="status" aria-live="polite">
+            <Heading as="h2" size="3" weight="bold">
               Sonuçlar ({filtrelenmisSonuclar.length}
-              {(dialectFilter !== 'ALL' || languageFilter !== 'ALL' || etymologyFilter !== 'ALL') &&
-                ` / ${sonuclar.length}`}
-              )
+              {aktifFiltreVarMi ? ` / ${sonuclar.length}` : ''})
             </Heading>
           </Flex>
         )}
 
-        <Flex direction="column" gap="2" role="region" aria-label="Arama sonuçları">
-          {goruntulenenSonuclar.map((kelime, index) => (
-            <KelimeKarti
-              key={kelime.id ?? `kelime-${index}`}
-              data={kelime}
-              onClick={() => handleKelimeSec(kelime)}
-              favoriMi={kayitliMi(kelime.id)}
-              onFavoriToggle={() =>
-                kayitToggle({
-                  id: kelime.id,
-                  kelime: kelime.kelime,
-                  anlam: kelime.anlam || kelime.ilkAnlam || '',
-                  lehce: kelime.lehce,
-                  tarih: new Date().toISOString(),
-                })
-              }
-            />
-          ))}
-        </Flex>
+        {goruntulenenSonuclar.length > 0 && (
+          <Box role="region" aria-label="Arama sonuçları">
+            <Flex direction="column" gap="2">
+              {goruntulenenSonuclar.map((kelime, index) => (
+                <KelimeKarti
+                  key={kelime.id ?? `kelime-${index}`}
+                  data={kelime}
+                  onClick={() => handleKelimeSec(kelime)}
+                  favoriMi={kayitliMi(kelime.id)}
+                  onFavoriToggle={() =>
+                    kayitToggle({
+                      id: kelime.id,
+                      kelime: kelime.kelime,
+                      anlam: kelime.anlam || kelime.ilkAnlam || '',
+                      lehce: kelime.lehce,
+                      tarih: new Date().toISOString(),
+                    })
+                  }
+                />
+              ))}
+            </Flex>
+          </Box>
+        )}
 
         {!yukleniyor &&
           aramaMetni &&
@@ -671,4 +668,3 @@ export default function SozlukEkrani({ initialData }: SozlukEkraniProps = {}) {
     </SozlukWorkspaceShell>
   );
 }
-

@@ -179,14 +179,15 @@ export default function ExplorerPage() {
       <form onSubmit={(e) => { e.preventDefault(); fetchDiscovery(query); }} className="flex gap-2">
         <input
           type="text"
+          aria-label="Kavram ve anlamsal ağda ara"
           value={query}
           onChange={(e) => setQuery(e.target.value)}
           placeholder="Çerkesce kelime, Latin yazım veya Türkçe anlam girin (örn. псы, su, нэ)..."
-          className="flex-1 px-4 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-sm"
+          className="flex-1 px-4 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-600"
         />
         <button
           type="submit"
-          className="px-5 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-sm font-semibold transition"
+          className="px-5 py-2.5 rounded-xl bg-emerald-700 hover:bg-emerald-800 text-white text-sm font-semibold transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500 focus-visible:ring-offset-2"
         >
           Ağı Keşfet
         </button>

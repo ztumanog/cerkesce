@@ -121,12 +121,12 @@ export default function ModerasyonIncelePage() {
               <table className="w-full text-sm">
                 <thead>
                   <tr className="border-b border-slate-200 text-left text-xs uppercase tracking-wide text-slate-500 dark:border-slate-700">
-                    <th className="py-2 pr-3 font-semibold">Kelime</th>
-                    <th className="py-2 pr-3 font-semibold">Anlamı</th>
-                    <th className="py-2 pr-3 font-semibold">Kavram</th>
-                    <th className="py-2 pr-3 font-semibold">Gönderen</th>
-                    <th className="py-2 pr-3 font-semibold">Durum</th>
-                    <th className="py-2 font-semibold">İşlem</th>
+                    <th scope="col" className="py-2 pr-3 font-semibold">Kelime</th>
+                    <th scope="col" className="py-2 pr-3 font-semibold">Anlamı</th>
+                    <th scope="col" className="py-2 pr-3 font-semibold">Kavram</th>
+                    <th scope="col" className="py-2 pr-3 font-semibold">Gönderen</th>
+                    <th scope="col" className="py-2 pr-3 font-semibold">Durum</th>
+                    <th scope="col" className="py-2 font-semibold">İşlem</th>
                   </tr>
                 </thead>
                 <tbody>

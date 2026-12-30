@@ -402,6 +402,7 @@ export default function Kaynaklar({
           <div className="flex flex-col gap-3 sm:flex-row">
             <input
               type="text"
+              aria-label="Kaynaklarda ara"
               value={aramaMetni}
               onChange={(event) => setAramaMetni(event.target.value)}
               placeholder="Koleksiyonda sözlük, eser, yazar veya kaynak kimliği ara..."
@@ -410,7 +411,7 @@ export default function Kaynaklar({
                 borderColor: aktifTema.kenarlik,
                 color: aktifTema.yaziAna,
               }}
-              className="w-full rounded border px-3 py-2 text-sm outline-none"
+              className="w-full rounded border px-3 py-2 text-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--ds-accent)]"
             />
 
             <div className="flex flex-wrap gap-2">

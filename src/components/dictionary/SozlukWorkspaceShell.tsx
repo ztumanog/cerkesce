@@ -84,7 +84,7 @@ export function SozlukWorkspaceShell({
                     aria-current={active ? 'page' : undefined}
                     className={`inline-flex h-[var(--ds-h-filter)] items-center gap-1.5 rounded-lg px-3 text-xs sm:text-sm font-semibold transition focus:outline-none focus-visible:ring-2 focus-visible:ring-emerald-600 ${
                       active
-                        ? 'bg-[var(--ds-accent)] text-white shadow-sm hover:bg-[var(--ds-accent-hover)]'
+                        ? 'bg-[var(--ds-accent)] text-[var(--ds-accent-fg)] shadow-sm hover:bg-[var(--ds-accent-hover)]'
                         : 'border border-[var(--ds-border)] bg-[var(--ds-bg)] text-[var(--ds-text)] hover:border-[var(--ds-accent)] hover:text-[var(--ds-accent)]'
                     }`}
                   >

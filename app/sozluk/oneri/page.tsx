@@ -96,51 +96,86 @@ export default function KelimeOnerPage() {
         </div>
 
         {/* Öneri formu */}
-        <div className="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-6 shadow-sm space-y-4">
+        <form
+          noValidate
+          onSubmit={(e) => {
+            e.preventDefault();
+            void submit();
+          }}
+          aria-describedby={error ? "oneri-form-error" : undefined}
+          className="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-6 shadow-sm space-y-4"
+        >
           <h2 className="text-lg font-bold text-slate-900 dark:text-slate-100 flex items-center gap-2">
-            <Send className="h-4 w-4 text-violet-600" aria-hidden /> Yeni Öneri
+            <Send className="h-4 w-4 text-violet-600" aria-hidden="true" /> Yeni Öneri
           </h2>
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
             <div>
               <label htmlFor="oner-word" className="mb-1 block text-xs font-semibold text-slate-600 dark:text-slate-300">
-                Çerkesce kelime <span className="text-rose-500">*</span>
+                Çerkesce kelime <span className="text-rose-600" aria-hidden="true">*</span>
               </label>
-              <input id="oner-word" className={inputCls} placeholder="örn: унэ" value={form.word}
-                onChange={e => setForm({ ...form, word: e.target.value })} />
+              <input
+                id="oner-word"
+                required
+                aria-required="true"
+                aria-invalid={Boolean(error) && !form.word.trim()}
+                aria-describedby={error ? "oneri-form-error" : undefined}
+                className={inputCls}
+                placeholder="örn: унэ"
+                value={form.word}
+                onChange={e => setForm({ ...form, word: e.target.value })}
+              />
             </div>
             <div>
               <label htmlFor="oner-meaning" className="mb-1 block text-xs font-semibold text-slate-600 dark:text-slate-300">
-                Türkçe anlamı <span className="text-rose-500">*</span>
+                Türkçe anlamı <span className="text-rose-600" aria-hidden="true">*</span>
               </label>
-              <input id="oner-meaning" className={inputCls} placeholder="örn: ev" value={form.meaning}
-                onChange={e => setForm({ ...form, meaning: e.target.value })} />
+              <input
+                id="oner-meaning"
+                required
+                aria-required="true"
+                aria-invalid={Boolean(error) && !form.meaning.trim()}
+                aria-describedby={error ? "oneri-form-error" : undefined}
+                className={inputCls}
+                placeholder="örn: ev"
+                value={form.meaning}
+                onChange={e => setForm({ ...form, meaning: e.target.value })}
+              />
             </div>
             <div>
               <label htmlFor="oner-concept" className="mb-1 block text-xs font-semibold text-slate-600 dark:text-slate-300">
-                Hangi kavrama ait? <span className="font-normal text-slate-400">(isteğe bağlı)</span>
+                Hangi kavrama ait? <span className="font-normal text-slate-500">(isteğe bağlı)</span>
               </label>
               <input id="oner-concept" className={inputCls} placeholder="örn: HOUSE, WATER" value={form.concept}
                 onChange={e => setForm({ ...form, concept: e.target.value })} />
             </div>
             <div>
               <label htmlFor="oner-author" className="mb-1 block text-xs font-semibold text-slate-600 dark:text-slate-300">
-                Adınız <span className="text-rose-500">*</span>
+                Adınız <span className="text-rose-600" aria-hidden="true">*</span>
               </label>
-              <input id="oner-author" className={inputCls} placeholder="örn: Zeki" value={form.author}
-                onChange={e => setForm({ ...form, author: e.target.value })} />
+              <input
+                id="oner-author"
+                required
+                aria-required="true"
+                aria-invalid={Boolean(error) && !form.author.trim()}
+                aria-describedby={error ? "oneri-form-error" : undefined}
+                className={inputCls}
+                placeholder="örn: Zeki"
+                value={form.author}
+                onChange={e => setForm({ ...form, author: e.target.value })}
+              />
             </div>
           </div>
           {error && (
-            <div role="alert" className="rounded-lg border border-rose-200 bg-rose-50 px-3 py-2 text-sm text-rose-700">{error}</div>
+            <div id="oneri-form-error" role="alert" className="rounded-lg border border-rose-200 bg-rose-50 px-3 py-2 text-sm text-rose-800">{error}</div>
           )}
           {toast && (
-            <div role="status" className="rounded-lg border border-emerald-200 bg-emerald-50 px-3 py-2 text-sm text-emerald-700">{toast}</div>
+            <div role="status" aria-live="polite" className="rounded-lg border border-emerald-200 bg-emerald-50 px-3 py-2 text-sm text-emerald-800">{toast}</div>
           )}
-          <button type="button" onClick={submit} disabled={sending}
-            className="inline-flex cursor-pointer items-center gap-2 rounded-lg bg-violet-600 px-4 py-2.5 text-sm font-semibold text-white shadow-sm transition hover:bg-violet-700 disabled:cursor-not-allowed disabled:opacity-60">
-            <Send className="h-4 w-4" aria-hidden /> {sending ? "Gönderiliyor..." : "Öneriyi Gönder"}
+          <button type="submit" disabled={sending}
+            className="inline-flex cursor-pointer items-center gap-2 rounded-lg bg-violet-700 px-4 py-2.5 text-sm font-semibold text-white shadow-sm transition hover:bg-violet-800 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-violet-500 focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-60">
+            <Send className="h-4 w-4" aria-hidden="true" /> {sending ? "Gönderiliyor..." : "Öneriyi Gönder"}
           </button>
-        </div>
+        </form>
 
         {/* Gönderilen öneriler — salt okunur durum takibi */}
         {proposals.length > 0 && (
