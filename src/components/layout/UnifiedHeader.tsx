@@ -142,6 +142,7 @@ export default function UnifiedHeader() {
               src="/icons/icon-192.png"
               alt="Çerkesce Sözlük Logosu"
               fill
+              sizes="(min-width: 640px) 44px, 36px"
               className="object-cover"
               priority
               onError={(e) => {
