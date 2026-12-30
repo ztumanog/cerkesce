@@ -11,6 +11,12 @@ const FOCUSABLE_SELECTOR = [
   '[tabindex]:not([tabindex="-1"])',
 ].join(', ');
 
+function isElementVisible(el: HTMLElement): boolean {
+  if (el.hidden || el.getAttribute('aria-hidden') === 'true') return false;
+  const style = window.getComputedStyle(el);
+  return style.display !== 'none' && style.visibility !== 'hidden';
+}
+
 export interface UseDialogFocusTrapOptions {
   open: boolean;
   containerRef: RefObject<HTMLElement | null>;
@@ -53,7 +59,7 @@ export function useDialogFocusTrap({
 
       const focusables = Array.from(
         container.querySelectorAll<HTMLElement>(FOCUSABLE_SELECTOR)
-      ).filter((el) => el.offsetParent !== null);
+      ).filter(isElementVisible);
 
       if (focusables.length === 0) {
         event.preventDefault();

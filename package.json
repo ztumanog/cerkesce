@@ -11,6 +11,7 @@
     "test": "vitest run",
     "test:watch": "vitest",
     "test:cert": "vitest run --config vitest.cert.config.ts",
+    "test:a11y": "vitest run --config vitest.a11y.config.ts --maxWorkers=2",
     "validate:data": "node scripts/validate-linguistic.mjs",
     "guard:impact": "tsx scripts/canonical-impact-guard.ts",
     "report:governance": "node scripts/report-governance.mjs",
@@ -58,12 +59,16 @@
   "devDependencies": {
     "@capacitor/cli": "^8.4.2",
     "@tailwindcss/postcss": "^4.3.3",
+    "@testing-library/dom": "^10.4.2",
+    "@testing-library/react": "^16.3.3",
+    "@testing-library/user-event": "^14.6.15",
     "@types/jest": "^30.0.0",
     "@types/node": "^20.19.43",
     "@types/qrcode": "^1.5.6",
     "@types/react": "^19",
     "@types/react-dom": "^19",
     "@vitejs/plugin-react": "^6.1.1",
+    "axe-core": "^4.14.1",
     "eslint": "^9",
     "eslint-config-next": "^15.5.29",
     "jest": "^25.1.0",
@@ -73,7 +78,8 @@
     "tailwindcss": "^4.3.3",
     "tsx": "^4.23.15",
     "typescript": "^5.9.3",
-    "vitest": "^4.1.11"
+    "vitest": "^4.1.11",
+    "vitest-axe": "^0.1.0"
   },
   "allowScripts": {
     "unrs-resolver@1.12.2": true

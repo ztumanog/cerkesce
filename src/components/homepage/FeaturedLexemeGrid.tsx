@@ -95,19 +95,15 @@ export function FeaturedLexemeGrid({
             return (
               <article
                 key={item.id}
-                role="button"
-                tabIndex={0}
-                onClick={() => onSelect(item)}
-                onKeyDown={(e) => {
-                  if (e.key === 'Enter' || e.key === ' ') {
-                    e.preventDefault();
-                    onSelect(item);
-                  }
-                }}
-                aria-label={`${item.form} — ${item.tr} detaylarını aç`}
-                className="group flex flex-col justify-between gap-3 min-w-0 overflow-hidden rounded-[var(--ds-radius-card)] border border-[var(--ds-border)] bg-[var(--ds-surface)] p-4 sm:p-[var(--ds-pad-card)] text-left shadow-sm transition hover:border-[var(--ds-accent)] hover:shadow-md focus:outline-none focus-visible:ring-2 focus-visible:ring-emerald-600 cursor-pointer"
+                className="group flex flex-col justify-between gap-3 min-w-0 overflow-hidden rounded-[var(--ds-radius-card)] border border-[var(--ds-border)] bg-[var(--ds-surface)] p-4 sm:p-[var(--ds-pad-card)] text-left shadow-sm transition hover:border-[var(--ds-accent)] hover:shadow-md"
               >
-                <div className="space-y-2.5">
+                <button
+                  type="button"
+                  onClick={() => onSelect(item)}
+                  aria-label={`${item.form} — ${item.tr} detaylarını aç`}
+                  className="flex flex-1 flex-col gap-2.5 text-left rounded-lg focus:outline-none focus-visible:ring-2 focus-visible:ring-emerald-600 cursor-pointer"
+                >
+                  <div className="space-y-2.5 w-full">
                   <div className="flex items-start justify-between gap-2">
                     <div className="min-w-0 space-y-0.5">
                       <h3 className="text-xl font-bold tracking-tight text-slate-900 dark:text-slate-50 truncate">
@@ -186,25 +182,23 @@ export function FeaturedLexemeGrid({
                     </blockquote>
                   )}
                 </div>
+                <span className="mt-auto border-t border-[var(--ds-border)]/70 pt-2.5 text-xs font-medium text-[var(--ds-accent)] group-hover:underline">
+                  Detayı incele
+                </span>
+                </button>
 
-                <div className="flex items-center justify-between gap-2 border-t border-[var(--ds-border)]/70 pt-2.5 text-xs">
-                  <span className="font-medium text-[var(--ds-accent)] group-hover:underline">
-                    Detayı incele
-                  </span>
-                  {onSearchWord && (
+                {onSearchWord && (
+                  <div className="flex items-center justify-end gap-2 text-xs">
                     <button
                       type="button"
-                      onClick={(e) => {
-                        e.stopPropagation();
-                        onSearchWord(item.form);
-                      }}
+                      onClick={() => onSearchWord(item.form)}
                       className="inline-flex h-[var(--ds-h-filter)] items-center gap-0.5 rounded-lg px-2 font-medium text-[var(--ds-text-muted)] hover:bg-[var(--ds-surface-muted)] hover:text-[var(--ds-accent)] transition focus:outline-none focus-visible:ring-2 focus-visible:ring-emerald-600"
                     >
                       <span>Sözlükte ara</span>
                       <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
                     </button>
-                  )}
-                </div>
+                  </div>
+                )}
               </article>
             );
           })}
