@@ -1,6 +1,6 @@
 import { describe, it, expect } from "vitest";
 import { convertAdyToKbd, convertKbdToAdy } from "@/lib/dialectConverter";
-import ciftler from "../../storage/snapshots/mvp2_latin_20261108/huvaj_ciftler_temiz.json";
+import ciftler from "./fixtures/huvaj_ciftler_temiz.json";
 
 // Palochka varyantlari (U+04C0 Ӏ, U+04CF ӏ, U+0406 І) tek bicime getirilir.
 // Yoksa dogru cevrilmis 180+ cift sırf Unicode farkindan FAIL sayilir.

@@ -201,6 +201,7 @@ scripts/*.code.mjs
 # TASK-TAXO-V2 / MORPHEME-SOURCES: kanonik dilbilim verisi
 !public/data/
 public/data/**
+!public/data/36.Kbd-Rus-Aciklamali-LSD.json
 !public/data/linguistic/
 public/data/linguistic/**
 !public/data/linguistic/taxonomy_v2.json

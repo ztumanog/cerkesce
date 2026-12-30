@@ -16,7 +16,7 @@ const LEXEMES_PATH = path.join(LING_DIR, 'lexemes.json');
 const CONCEPTS_PATH = path.join(LING_DIR, 'concepts.json');
 const ROOTS_PATH = path.join(LING_DIR, 'roots.json');
 const WF_PATH = path.join(LING_DIR, 'word_families.json');
-const ARCHIVE_PATH = path.join(ROOT, 'storage', '_archive', 'graph_001f_option_a_2_karantina_050.json');
+const ARCHIVE_PATH = path.join(ROOT, 'src', 'tests', 'fixtures', 'graph_001f_option_a_2_karantina_050.json');
 
 interface ArchivedEdge {
   lexemeId: string;

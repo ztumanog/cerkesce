@@ -1,0 +1,270 @@
+{
+ "schemaVersion": "2.0.0",
+ "gorev": "TASK-TAXO-V2-IMPLEMENT",
+ "mod": "STAGING — canlıya yazım ayrı Baş Mimar onayı gerektirir",
+ "kaynak": "storage/taxonomy_v2_candidates.json (TASK-GRAPH-002 dry-run çıktısı)",
+ "kanitSozlesmesi": "K8 — TASK_TAXO_002N_HIERARCHY_EVIDENCE_CONTRACT",
+ "kanonikYon": "HYPONYM_TO_HYPERNYM",
+ "notlar": [
+  "V5: diske yalnız alt→üst yönü yazılır; HYPERNYM runtime türetilir.",
+  "Kanıt statüsü tüm kenarlarda SOURCE_CLAIMED_NOT_VERIFIED (PDF sayfaları bağımsız doğrulanmadı).",
+  "Yeni CAT/concept üretilmedi; tüm conceptId kayıtları concepts.json içinde mevcut."
+ ],
+ "edgeCount": 11,
+ "edges": [
+  {
+   "hyponymConceptId": "PINE",
+   "hypernymConceptId": "TREE",
+   "evidence": {
+    "class": "E1",
+    "source": "КЧЯ s.446",
+    "status": "SOURCE_CLAIMED_NOT_VERIFIED",
+    "hyponymForm": "уэздыгъей",
+    "hyponymLexemeId": "L-UEZDYGHEY",
+    "hypernymLexemeId": "L-ZHYG"
+   }
+  },
+  {
+   "hyponymConceptId": "ASH_TREE",
+   "hypernymConceptId": "TREE",
+   "evidence": {
+    "class": "E1",
+    "source": "КЧЯ s.446",
+    "status": "SOURCE_CLAIMED_NOT_VERIFIED",
+    "hyponymForm": "кӀей",
+    "hyponymLexemeId": "L-K1EY",
+    "hypernymLexemeId": "L-ZHYG"
+   }
+  },
+  {
+   "hyponymConceptId": "HORSE",
+   "hypernymConceptId": "CREATURE",
+   "evidence": {
+    "class": "E1",
+    "source": "КЧЯ s.447 bağlamı",
+    "status": "SOURCE_CLAIMED_NOT_VERIFIED",
+    "hyponymForm": "шы",
+    "hyponymLexemeId": "L-SHY",
+    "hypernymLexemeId": "L-PSEUSHHE"
+   }
+  },
+  {
+   "hyponymConceptId": "COW",
+   "hypernymConceptId": "CREATURE",
+   "evidence": {
+    "class": "E1",
+    "source": "КЧЯ s.447 bağlamı",
+    "status": "SOURCE_CLAIMED_NOT_VERIFIED",
+    "hyponymForm": "жэм",
+    "hyponymLexemeId": "L-ZHEM",
+    "hypernymLexemeId": "L-PSEUSHHE"
+   }
+  },
+  {
+   "hyponymConceptId": "SHEEP",
+   "hypernymConceptId": "CREATURE",
+   "evidence": {
+    "class": "E1",
+    "source": "КЧЯ s.447 bağlamı",
+    "status": "SOURCE_CLAIMED_NOT_VERIFIED",
+    "hyponymForm": "мэл",
+    "hyponymLexemeId": "L-MEL",
+    "hypernymLexemeId": "L-PSEUSHHE"
+   }
+  },
+  {
+   "hyponymConceptId": "GOAT",
+   "hypernymConceptId": "CREATURE",
+   "evidence": {
+    "class": "E1",
+    "source": "КЧЯ s.447 bağlamı",
+    "status": "SOURCE_CLAIMED_NOT_VERIFIED",
+    "hyponymForm": "бжэн",
+    "hyponymLexemeId": "L-BZHEN",
+    "hypernymLexemeId": "L-PSEUSHHE"
+   }
+  },
+  {
+   "hyponymConceptId": "OX",
+   "hypernymConceptId": "CREATURE",
+   "evidence": {
+    "class": "E1",
+    "source": "КЧЯ s.447 bağlamı",
+    "status": "SOURCE_CLAIMED_NOT_VERIFIED",
+    "hyponymForm": "вы",
+    "hyponymLexemeId": "L-VY",
+    "hypernymLexemeId": "L-PSEUSHHE"
+   }
+  },
+  {
+   "hyponymConceptId": "BULL",
+   "hypernymConceptId": "CREATURE",
+   "evidence": {
+    "class": "E1",
+    "source": "КЧЯ s.447 bağlamı",
+    "status": "SOURCE_CLAIMED_NOT_VERIFIED",
+    "hyponymForm": "гуу",
+    "hyponymLexemeId": "L-VERIFIED-01113",
+    "hypernymLexemeId": "L-PSEUSHHE"
+   }
+  },
+  {
+   "hyponymConceptId": "WATER_BUFFALO",
+   "hypernymConceptId": "CREATURE",
+   "evidence": {
+    "class": "E1",
+    "source": "КЧЯ s.447 bağlamı",
+    "status": "SOURCE_CLAIMED_NOT_VERIFIED",
+    "hyponymForm": "хыв",
+    "hyponymLexemeId": "L-XYV",
+    "hypernymLexemeId": "L-PSEUSHHE"
+   }
+  },
+  {
+   "hyponymConceptId": "DONKEY",
+   "hypernymConceptId": "CREATURE",
+   "evidence": {
+    "class": "E1",
+    "source": "КЧЯ s.447 bağlamı",
+    "status": "SOURCE_CLAIMED_NOT_VERIFIED",
+    "hyponymForm": "шыд",
+    "hyponymLexemeId": "L-SHYD",
+    "hypernymLexemeId": "L-PSEUSHHE"
+   }
+  },
+  {
+   "hyponymConceptId": "MULE",
+   "hypernymConceptId": "CREATURE",
+   "evidence": {
+    "class": "E1",
+    "source": "КЧЯ s.447 bağlamı",
+    "status": "SOURCE_CLAIMED_NOT_VERIFIED",
+    "hyponymForm": "къыдыр",
+    "hyponymLexemeId": "L-KBD-02686",
+    "hypernymLexemeId": "L-PSEUSHHE"
+   }
+  }
+ ],
+ "reviewRequired": {
+  "karantina": [
+   {
+    "hyponymConceptId": "OAK_TREE",
+    "hypernymConceptId": "TREE",
+    "evidence": {
+     "class": "E1",
+     "source": "КЧЯ s.446",
+     "status": "SOURCE_CLAIMED_NOT_VERIFIED",
+     "hyponymForm": "жыгей",
+     "hyponymLexemeId": "L-ZHYGEY",
+     "hypernymLexemeId": "L-ZHYG"
+    },
+    "sebep": "OAK/OAK_TREE/тхуей şüpheli eşleşmesi — Baş Mimar karantina talimatı (görev C.3)"
+   },
+   {
+    "hyponymConceptId": "OAK",
+    "hypernymConceptId": "TREE",
+    "evidence": {
+     "class": "E1",
+     "source": "КЧЯ s.446",
+     "status": "SOURCE_CLAIMED_NOT_VERIFIED",
+     "hyponymForm": "тхуей",
+     "hyponymLexemeId": "L-VERIFIED-00210",
+     "hypernymLexemeId": "L-ZHYG"
+    },
+    "sebep": "OAK/OAK_TREE/тхуей şüpheli eşleşmesi — Baş Mimar karantina talimatı (görev C.3)"
+   }
+  ],
+  "homonim": [
+   {
+    "kenar": "хьэ -> псэущхьэ / мэлыхъуэхьэ -> хьэ",
+    "adayKavramlar": [
+     "BARLEY",
+     "DOG"
+    ],
+    "sebep": "хьэ homonimi — insan onaylı sense seçimi gerekir"
+   },
+   {
+    "kenar": "kuş türleri -> бзухэр",
+    "adayKavramlar": [
+     "BIRD",
+     "SHOUTING"
+    ],
+    "sebep": "бзухэр sense çatışması (L-BZUKHER=SHOUTING fiil öbeği vs бзу=BIRD çoğul gövde) — 10 kenar"
+   }
+  ],
+  "unmapped": [
+   {
+    "ust": "бзухэр",
+    "alt": "къыдрыгу",
+    "kaynak": "Sukunov s.101–102, 107–108",
+    "satir": "бзухэр → бгъэ, бгъащхъуэ, пцӀащхъуэ, уэрэдбзу, къыдрыгу, уэгунэбзу, хы",
+    "taraf": "alt",
+    "kod": "UNMAPPED_CONCEPT",
+    "altDurum": "NOT_FOUND"
+   },
+   {
+    "ust": "бзухэр",
+    "alt": "щыжьдадэ",
+    "kaynak": "Sukunov s.101–102, 107–108",
+    "satir": "бзухэр → бгъэ, бгъащхъуэ, пцӀащхъуэ, уэрэдбзу, къыдрыгу, уэгунэбзу, хы",
+    "taraf": "alt",
+    "kod": "UNMAPPED_CONCEPT",
+    "altDurum": "NOT_FOUND"
+   },
+   {
+    "ust": "бзухэр",
+    "alt": "псыбабыщыхъу",
+    "kaynak": "Sukunov s.107",
+    "satir": "бзухэр → псыбабыщыхъу, псыджэд, пшахъуэджэд, псыпцӀэбабыщ, псыхэуэ; Su",
+    "taraf": "alt",
+    "kod": "UNMAPPED_CONCEPT",
+    "altDurum": "NOT_FOUND"
+   },
+   {
+    "ust": "бзухэр",
+    "alt": "псыпцӀэбабыщ",
+    "kaynak": "Sukunov s.107",
+    "satir": "бзухэр → псыбабыщыхъу, псыджэд, пшахъуэджэд, псыпцӀэбабыщ, псыхэуэ; Su",
+    "taraf": "alt",
+    "kod": "UNMAPPED_CONCEPT",
+    "altDurum": "NOT_FOUND"
+   },
+   {
+    "ust": "Tarım aletleri",
+    "alt": "бацэжыхапхъэ",
+    "kaynak": "Sukunov s.143 sonrası",
+    "satir": "Tarım aletleri → бацэжыхапхъэ, бел/хьэнцэ, джыдэ, жыласэ; Sukunov s.14",
+    "ustDurum": "NOT_FOUND",
+    "taraf": "ust",
+    "kod": "UNMAPPED_CONCEPT"
+   },
+   {
+    "ust": "Tarım aletleri",
+    "alt": "бел/хьэнцэ",
+    "kaynak": "Sukunov s.143 sonrası",
+    "satir": "Tarım aletleri → бацэжыхапхъэ, бел/хьэнцэ, джыдэ, жыласэ; Sukunov s.14",
+    "ustDurum": "NOT_FOUND",
+    "taraf": "ust",
+    "kod": "UNMAPPED_CONCEPT"
+   },
+   {
+    "ust": "Tarım aletleri",
+    "alt": "джыдэ",
+    "kaynak": "Sukunov s.143 sonrası",
+    "satir": "Tarım aletleri → бацэжыхапхъэ, бел/хьэнцэ, джыдэ, жыласэ; Sukunov s.14",
+    "ustDurum": "NOT_FOUND",
+    "taraf": "ust",
+    "kod": "UNMAPPED_CONCEPT"
+   },
+   {
+    "ust": "Tarım aletleri",
+    "alt": "жыласэ",
+    "kaynak": "Sukunov s.143 sonrası",
+    "satir": "Tarım aletleri → бацэжыхапхъэ, бел/хьэнцэ, джыдэ, жыласэ; Sukunov s.14",
+    "ustDurum": "NOT_FOUND",
+    "taraf": "ust",
+    "kod": "UNMAPPED_CONCEPT"
+   }
+  ]
+ }
+}

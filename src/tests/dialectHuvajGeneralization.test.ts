@@ -44,7 +44,7 @@ function isCorruptedSnapshotRow(c: Cift): boolean {
 
 describe("Huvaj Genelleme - Lexicon'da olmayan dilim (kural gucu)", () => {
   it("Bulk testin gormedigi 1500+ diliminde temiz ciftlerde %99.5+ dogruluk saglar", () => {
-    const yol = join(process.cwd(), "storage/snapshots/mvp2_latin_20261108/huvaj_ciftler_temiz.json");
+    const yol = join(process.cwd(), "src/tests/fixtures/huvaj_ciftler_temiz.json");
     const ciftler: Cift[] = JSON.parse(readFileSync(yol, "utf-8"));
 
     // Kabul kumesi: TUM Huvaj'dan, dilim disindakiler de dahil

@@ -80,7 +80,7 @@ describe("ConceptExplorerService", () => {
  * resolveHierarchy tarafından türetilir.
  */
 describe("Taksonomi V2 — resolveHierarchy", () => {
-  const STAGING_PATH = path.join(process.cwd(), "storage", "taxonomy_v2_staging.json");
+  const STAGING_PATH = path.join(process.cwd(), "src", "tests", "fixtures", "taxonomy_v2_staging.json");
   const LIVE_PATH = path.join(process.cwd(), "public", "data", "linguistic", "taxonomy_v2.json");
   const CEFR_MASTER_PATH = path.join(process.cwd(), "storage", "cefr_a1_c2_master.json");
 

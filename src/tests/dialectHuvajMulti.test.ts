@@ -24,7 +24,7 @@ describe("Huvaj 1'e N - Çok Anlamlı Kabul", () => {
   it("motor çıktısı temiz kabul kümesinde %99.5+ doğruluk sağlar", () => {
     const yol = join(
       process.cwd(),
-      "storage/snapshots/mvp2_latin_20261108/huvaj_ciftler_temiz.json",
+      "src/tests/fixtures/huvaj_ciftler_temiz.json",
     );
     const ciftler: Cift[] = JSON.parse(readFileSync(yol, "utf-8"));
 
