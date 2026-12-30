@@ -14,9 +14,9 @@ import { ConceptProposal } from "@/domain/collaboration/services/CollaborativeMo
  */
 
 const STATUS_VIEW: Record<string, { text: string; icon: typeof Hourglass; className: string }> = {
-  PENDING: { text: "İnceleniyor", icon: Hourglass, className: "bg-amber-100 text-amber-800 border-amber-200" },
-  APPROVED: { text: "Onaylandı — sözlüğe eklenecek", icon: CheckCircle2, className: "bg-emerald-100 text-emerald-800 border-emerald-200" },
-  REJECTED: { text: "Reddedildi", icon: XCircle, className: "bg-rose-100 text-rose-800 border-rose-200" },
+  PENDING: { text: "İnceleniyor", icon: Hourglass, className: "border-dashed bg-amber-100 text-amber-900 border-amber-700" },
+  APPROVED: { text: "Onaylandı — sözlüğe eklenecek", icon: CheckCircle2, className: "border-solid border-2 bg-emerald-100 text-emerald-900 border-emerald-700" },
+  REJECTED: { text: "Reddedildi", icon: XCircle, className: "border-dotted border-2 bg-rose-100 text-rose-900 border-rose-700" },
 };
 
 export default function KelimeOnerPage() {

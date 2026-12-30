@@ -39,9 +39,9 @@ interface GununKelimesiKartProps {
 }
 
 const DIALECT_BADGE_CLS: Record<'ADY' | 'KBD' | 'COMMON', string> = {
-  ADY: 'border-amber-200 bg-amber-50 text-amber-900 dark:border-amber-700/60 dark:bg-amber-950/60 dark:text-amber-200',
-  KBD: 'border-sky-200 bg-sky-50 text-sky-900 dark:border-sky-700/60 dark:bg-sky-950/60 dark:text-sky-200',
-  COMMON: 'border-emerald-200 bg-emerald-50 text-emerald-900 dark:border-emerald-700/60 dark:bg-emerald-950/60 dark:text-emerald-200',
+  ADY: 'border-l-4 border-solid border-amber-700 bg-amber-50 text-amber-900 dark:border-amber-400 dark:bg-amber-950/60 dark:text-amber-200',
+  KBD: 'border-l-4 border-dashed border-sky-700 bg-sky-50 text-sky-900 dark:border-sky-400 dark:bg-sky-950/60 dark:text-sky-200',
+  COMMON: 'border-l-4 border-double border-emerald-700 bg-emerald-50 text-emerald-900 dark:border-emerald-400 dark:bg-emerald-950/60 dark:text-emerald-200',
 };
 
 function formatDisplayDate(isoDate?: string): string | null {

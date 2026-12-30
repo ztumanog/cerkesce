@@ -103,6 +103,31 @@
     --ds-accent-fg: #042F2E;
   }
 
+  /* Renk Körlüğü Dostu Palet (Okabe-Ito CVD-safe: Protanopia / Deuteranopia / Tritanopia) */
+  html[data-cvd="on"] {
+    --ds-accent: #005A9C;
+    --ds-accent-hover: #004477;
+    --ds-accent-fg: #FFFFFF;
+    --ds-cvd-ok: #005A9C;
+    --ds-cvd-warn: #92400E;
+    --ds-cvd-danger: #B54700;
+  }
+
+  html.dark[data-cvd="on"] {
+    --ds-accent: #56B4E9;
+    --ds-accent-hover: #7CC7F0;
+    --ds-accent-fg: #082F49;
+    --ds-cvd-ok: #56B4E9;
+    --ds-cvd-warn: #E69F00;
+    --ds-cvd-danger: #F08A4B;
+  }
+
+  /* Renk körü modunda metin içi bağlantıları yalnızca renkle değil alt çizgiyle de ayır (WCAG 1.4.1) */
+  html[data-cvd="on"] main a {
+    text-decoration-line: underline;
+    text-underline-offset: 3px;
+  }
+
   /* Yazı Boyutu — root rem ölçeklenir ki Tailwind text-* sınıfları da büyüsün/küçülsün */
   html {
     font-size: calc(16px * var(--font-scale));

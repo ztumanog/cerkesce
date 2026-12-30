@@ -22,6 +22,7 @@ export function TemaBaslatici() {
           if (p.line) document.documentElement.dataset.line = p.line;
           if (p.letter) document.documentElement.dataset.letter = p.letter;
           if (p.contrast) document.documentElement.dataset.contrast = p.contrast;
+          if (p.colorBlind) document.documentElement.dataset.cvd = p.colorBlind;
         } catch (e) {}
       }
     } catch (e) {}

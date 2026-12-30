@@ -22,7 +22,7 @@ import { useTheme } from '@/hooks/useTheme';
 export default function UnifiedHeader() {
   const pathname = usePathname();
   const [mounted, setMounted] = useState(false);
-  const { font, setFont, line, setLine, letter, setLetter, contrast, setContrast } = useTercih();
+  const { font, setFont, line, setLine, letter, setLetter, contrast, setContrast, colorBlind, setColorBlind } = useTercih();
   const { theme, toggleTheme, ready: themeReady } = useTheme();
 
   // Sözlük dropdown'u: hover köprüsü (Portal + onMouseLeave titremesi çözümü,
@@ -44,7 +44,7 @@ export default function UnifiedHeader() {
     setMounted(true);
   }, []);
 
-  // Klavye kısayolları: Ctrl+= büyüt, Ctrl=- küçült, Ctrl+0 sıfırla, Alt+Shift+C kontrast
+  // Klavye kısayolları: Ctrl+= büyüt, Ctrl=- küçült, Ctrl+0 sıfırla, Alt+Shift+C kontrast, Alt+Shift+V renk körlüğü dostu palet
   // (Ctrl+C / Cmd+C tarayıcı kopyalama kısayoluna ayrılır; metin alanlarında tetiklenmez.)
   useEffect(() => {
     if (!mounted) return;
@@ -62,6 +62,11 @@ export default function UnifiedHeader() {
       if (e.altKey && e.shiftKey && (e.key === 'c' || e.key === 'C')) {
         e.preventDefault();
         setContrast(contrast === 'high' ? 'normal' : 'high');
+        return;
+      }
+      if (e.altKey && e.shiftKey && (e.key === 'v' || e.key === 'V')) {
+        e.preventDefault();
+        setColorBlind(colorBlind === 'on' ? 'off' : 'on');
         return;
       }
       if (!e.ctrlKey && !e.metaKey) return;
@@ -83,7 +88,7 @@ export default function UnifiedHeader() {
     };
     window.addEventListener('keydown', handleKeyDown);
     return () => window.removeEventListener('keydown', handleKeyDown);
-  }, [font, contrast, mounted, setFont, setContrast]);
+  }, [font, contrast, colorBlind, mounted, setFont, setContrast, setColorBlind]);
 
   const isSozlukGroup =
     pathname === '/sozluk' ||
@@ -104,7 +109,7 @@ export default function UnifiedHeader() {
 
   const topLink =
     'px-2.5 py-1.5 rounded-lg select-none transition-colors text-[var(--ds-text)] hover:text-emerald-600 dark:hover:text-emerald-400 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--ds-accent)] focus-visible:ring-offset-1';
-  const activeLink = 'text-emerald-600 dark:text-emerald-400';
+  const activeLink = 'text-[var(--ds-accent)] font-bold underline underline-offset-4 decoration-2';
   const itemCls =
     'flex items-center gap-2.5 rounded-lg px-3 py-2 text-sm text-[var(--ds-text)] transition-colors hover:bg-[var(--ds-surface-muted)] hover:text-emerald-600 dark:hover:text-emerald-400 focus:bg-[var(--ds-surface-muted)] focus:text-emerald-600 dark:focus:text-emerald-400 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--ds-accent)] focus-visible:ring-offset-1';
 
@@ -170,7 +175,7 @@ export default function UnifiedHeader() {
                   type="button"
                   aria-label="Sözlük menüsünü aç"
                   className={`inline-flex items-center gap-1.5 rounded-lg px-2.5 py-1.5 select-none transition-colors hover:bg-[var(--ds-surface-muted)] hover:text-emerald-600 dark:hover:text-emerald-400 text-[var(--ds-text)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--ds-accent)] focus-visible:ring-offset-1 ${
-                    isSozlukGroup ? 'bg-[var(--ds-surface-muted)] text-emerald-600 dark:text-emerald-400' : ''
+                    isSozlukGroup ? 'bg-[var(--ds-surface-muted)] text-[var(--ds-accent)] font-bold underline underline-offset-4 decoration-2' : ''
                   }`}
                 >
                   <span>Sözlük</span>
@@ -274,7 +279,7 @@ export default function UnifiedHeader() {
                 onClick={() => setFont(size)}
                 className={`min-h-8 min-w-8 inline-flex items-center justify-center px-1.5 sm:px-2 py-1 ${cls} leading-none font-semibold rounded-lg transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--ds-accent)] ${
                   font === size
-                    ? 'bg-amber-700 text-white'
+                    ? 'bg-amber-800 text-white ring-2 ring-offset-1 ring-slate-900 dark:ring-white underline underline-offset-2'
                     : 'text-[var(--ds-text)] hover:bg-slate-200 dark:hover:bg-slate-700'
                 }`}
                 title={`Yazı boyutu: ${label}`}
@@ -303,7 +308,7 @@ export default function UnifiedHeader() {
             onClick={() => setLetter(letter === 'wide' ? 'normal' : 'wide')}
             className={`min-h-8 min-w-8 inline-flex items-center justify-center px-1.5 sm:px-2 py-1 text-[11px] sm:text-xs font-semibold rounded-lg transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--ds-accent)] ${
               letter === 'wide'
-                ? 'bg-sky-700 text-white'
+                ? 'bg-sky-700 text-white ring-2 ring-offset-1 ring-slate-900 dark:ring-white underline underline-offset-2'
                 : 'text-[var(--ds-text)] hover:bg-slate-200 dark:hover:bg-slate-700'
             }`}
             title={`Harf aralığı: ${letter === 'wide' ? 'Geniş' : 'Normal'}`}
@@ -318,12 +323,27 @@ export default function UnifiedHeader() {
             onClick={() => setContrast(contrast === 'high' ? 'normal' : 'high')}
             className={`min-h-8 min-w-8 inline-flex items-center justify-center px-1.5 sm:px-2 py-1 text-[11px] sm:text-xs font-semibold rounded-lg transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--ds-accent)] ${
               contrast === 'high'
-                ? 'bg-purple-700 text-white'
+                ? 'bg-purple-700 text-white ring-2 ring-offset-1 ring-slate-900 dark:ring-white underline underline-offset-2'
                 : 'text-[var(--ds-text)] hover:bg-slate-200 dark:hover:bg-slate-700'
             }`}
             title={`Kontrast modu (Alt + Shift + C) - Şu an: ${contrast === 'high' ? 'Yüksek' : 'Normal'}`}
           >
             🌓
+          </button>
+
+          <button
+            type="button"
+            aria-pressed={colorBlind === 'on'}
+            aria-label={`Renk körlüğü dostu palet: ${colorBlind === 'on' ? 'Açık' : 'Kapalı'}`}
+            onClick={() => setColorBlind(colorBlind === 'on' ? 'off' : 'on')}
+            className={`min-h-8 min-w-8 inline-flex items-center justify-center px-1.5 sm:px-2 py-1 text-[11px] sm:text-xs font-semibold rounded-lg transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--ds-accent)] ${
+              colorBlind === 'on'
+                ? 'bg-blue-700 text-white ring-2 ring-offset-1 ring-slate-900 dark:ring-white underline underline-offset-2'
+                : 'text-[var(--ds-text)] hover:bg-slate-200 dark:hover:bg-slate-700'
+            }`}
+            title={`Renk körlüğü dostu palet (Okabe-Ito, Alt + Shift + V) - Şu an: ${colorBlind === 'on' ? 'Açık' : 'Kapalı'}`}
+          >
+            {colorBlind === 'on' ? '✓ CVD' : 'CVD'}
           </button>
 
           <Link

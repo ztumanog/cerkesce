@@ -54,18 +54,21 @@ export const RelationFilterBar: React.FC<RelationFilterBarProps> = ({
         return (
           <button
             key={String(type)}
+            type="button"
+            aria-pressed={isSelected}
             onClick={() => toggleType(type)}
             title={meta.description}
-            className={`px-2.5 py-1 text-xs rounded-full border transition-all ${
-              isSelected ? 'font-bold shadow-sm' : 'opacity-40 grayscale'
+            className={`inline-flex items-center gap-1 px-2.5 py-1 text-xs rounded-full border transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--ds-accent)] ${
+              isSelected ? 'border-solid font-bold shadow-sm' : 'border-dashed opacity-75'
             }`}
             style={{
-              color: isSelected ? meta.color : '#6b7280',
-              backgroundColor: isSelected ? meta.bgColor : '#ffffff',
-              borderColor: isSelected ? meta.borderColor : '#d1d5db',
+              color: isSelected ? meta.color : '#334155',
+              backgroundColor: isSelected ? meta.bgColor : '#f8fafc',
+              borderColor: isSelected ? meta.borderColor : '#64748b',
             }}
           >
-            {meta.label}
+            <span aria-hidden="true">{isSelected ? `✓ ${meta.symbol}` : meta.symbol}</span>
+            <span>{meta.label}</span>
           </button>
         );
       })}
@@ -73,9 +76,9 @@ export const RelationFilterBar: React.FC<RelationFilterBarProps> = ({
   );
 
   return (
-    <div className="space-y-2 p-3 bg-gray-50 rounded-md border border-gray-200">
-      {renderGroup('Anlam', 'text-emerald-600', MEANING_TYPES)}
-      {renderGroup('Biçim', 'text-sky-600', FORM_TYPES)}
+    <div className="space-y-2 p-3 bg-[var(--ds-surface-muted)] rounded-md border border-[var(--ds-border)]">
+      {renderGroup('≈ Anlam', 'text-teal-800 dark:text-teal-300', MEANING_TYPES)}
+      {renderGroup('◆ Biçim', 'text-sky-800 dark:text-sky-300', FORM_TYPES)}
     </div>
   );
 };

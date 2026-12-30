@@ -2,7 +2,7 @@
 
 import { useState, useEffect, useCallback } from "react";
 import * as Dialog from "@radix-ui/react-dialog";
-import { Check, X, ClipboardList, AlertTriangle } from "lucide-react";
+import { Check, X, ClipboardList, AlertTriangle, Hourglass, CheckCircle2, XCircle } from "lucide-react";
 import { ConceptProposal } from "@/domain/collaboration/services/CollaborativeModerationService";
 
 /**
@@ -16,10 +16,10 @@ import { ConceptProposal } from "@/domain/collaboration/services/CollaborativeMo
  * (öneri: en azından admin gizli anahtarı / basit auth).
  */
 
-const STATUS_LABEL: Record<string, { text: string; className: string }> = {
-  PENDING: { text: "Bekliyor", className: "bg-amber-100 text-amber-800 border-amber-200" },
-  APPROVED: { text: "Onaylandı", className: "bg-emerald-100 text-emerald-800 border-emerald-200" },
-  REJECTED: { text: "Reddedildi", className: "bg-rose-100 text-rose-800 border-rose-200" },
+const STATUS_LABEL: Record<string, { text: string; icon: typeof Hourglass; className: string }> = {
+  PENDING: { text: "Bekliyor", icon: Hourglass, className: "border-dashed bg-amber-100 text-amber-900 border-amber-700" },
+  APPROVED: { text: "Onaylandı", icon: CheckCircle2, className: "border-solid border-2 bg-emerald-100 text-emerald-900 border-emerald-700" },
+  REJECTED: { text: "Reddedildi", icon: XCircle, className: "border-dotted border-2 bg-rose-100 text-rose-900 border-rose-700" },
 };
 
 export default function ModerasyonIncelePage() {
@@ -132,6 +132,7 @@ export default function ModerasyonIncelePage() {
                 <tbody>
                   {proposals.map(p => {
                     const st = STATUS_LABEL[p.status] || STATUS_LABEL.PENDING;
+                    const StIcon = st.icon;
                     return (
                       <tr key={p.proposalId} className="border-b border-slate-100 dark:border-slate-800">
                         <td className="py-2.5 pr-3 font-bold text-slate-900 dark:text-slate-100">{p.proposedLabel}</td>
@@ -139,7 +140,10 @@ export default function ModerasyonIncelePage() {
                         <td className="py-2.5 pr-3 text-slate-600 dark:text-slate-300">{p.conceptId === "UNCLASSIFIED" ? "—" : p.conceptId}</td>
                         <td className="py-2.5 pr-3 text-slate-600 dark:text-slate-300">{p.author}</td>
                         <td className="py-2.5 pr-3">
-                          <span className={`rounded-full border px-2 py-0.5 text-[11px] font-bold ${st.className}`}>{st.text}</span>
+                          <span className={`inline-flex items-center gap-1 rounded-full border px-2 py-0.5 text-[11px] font-bold ${st.className}`}>
+                            <StIcon className="h-3 w-3" aria-hidden="true" />
+                            {st.text}
+                          </span>
                         </td>
                         <td className="py-2.5">
                           {p.status === "PENDING" ? (
@@ -182,7 +186,7 @@ export default function ModerasyonIncelePage() {
                   <button type="button" className="cursor-pointer rounded-lg border border-slate-200 px-4 py-2 text-sm font-semibold text-slate-600 transition hover:bg-slate-50 dark:border-slate-700 dark:text-slate-300 dark:hover:bg-slate-800">Vazgeç</button>
                 </Dialog.Close>
                 <button type="button" onClick={handleTransition}
-                  className={`cursor-pointer rounded-lg px-4 py-2 text-sm font-semibold text-white transition ${confirm?.action === "APPROVED" ? "bg-emerald-600 hover:bg-emerald-700" : "bg-rose-600 hover:bg-rose-700"}`}>
+                  className={`cursor-pointer rounded-lg px-4 py-2 text-sm font-semibold text-white transition ${confirm?.action === "APPROVED" ? "bg-emerald-700 hover:bg-emerald-800" : "bg-rose-700 hover:bg-rose-800"}`}>
                   {confirm?.action === "APPROVED" ? "Onayla" : "Reddet"}
                 </button>
               </div>

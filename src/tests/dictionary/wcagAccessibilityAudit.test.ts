@@ -52,12 +52,23 @@ describe('WCAG accessibility audit fixes and skill installation', () => {
 
     expect(header).toContain('focus-visible:ring-2');
     expect(header).toContain('min-h-8 min-w-8');
-    expect(header).toContain('bg-amber-700 text-white');
+    expect(header).toContain('bg-amber-800 text-white');
     expect(header).toContain('bg-sky-700 text-white');
     expect(header).toContain('bg-purple-700 text-white');
+    expect(header).toContain('bg-blue-700 text-white');
+    expect(header).toContain('Alt + Shift + V');
     expect(header).not.toContain('bg-amber-500 text-white');
+    expect(header).not.toContain('bg-amber-700 text-white');
     expect(header).not.toContain('bg-sky-500 text-white');
     expect(header).not.toContain('bg-purple-500 text-white');
+
+    const css = read('app/globals.css');
+    expect(css).toContain('html[data-cvd="on"]');
+    expect(css).toContain('html.dark[data-cvd="on"]');
+
+    const tercih = read('src/contexts/TercihContext.tsx');
+    expect(tercih).toContain('colorBlind');
+    expect(tercih).toContain('document.documentElement.dataset.cvd = colorBlind');
   });
 
   it('implements useDialogFocusTrap and wires it into KelimeDetayDrawer', () => {

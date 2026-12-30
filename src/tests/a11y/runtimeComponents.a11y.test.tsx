@@ -11,6 +11,9 @@ import { useDialogFocusTrap } from '@/hooks/useDialogFocusTrap';
 import { UnifiedSearchField } from '@/components/dictionary/UnifiedSearchField';
 import { FeaturedLexemeGrid } from '@/components/homepage/FeaturedLexemeGrid';
 import GununKelimesiKart from '@/components/dictionary/GununKelimesiKart';
+import { DialectFilter } from '@/components/dictionary/DialectFilter';
+import { RelationFilterBar } from '@/ui/components/discovery/RelationFilterBar';
+import { DiscoveryRelationType } from '@/domain/discovery/types/DiscoveryRelationType';
 import KelimeOnerPage from '../../../app/sozluk/oneri/page';
 import AdminGirisPage from '../../../app/admin/giris/page';
 import type { GununKelimesi, HomepageFeaturedLexeme } from '@/types/dictionary';
@@ -106,6 +109,7 @@ describe('Runtime vitest-axe, keyboard shortcuts, and focus-order verification',
     delete document.documentElement.dataset.line;
     delete document.documentElement.dataset.letter;
     delete document.documentElement.dataset.contrast;
+    delete document.documentElement.dataset.cvd;
   });
 
   it('UnifiedHeader passes axe, keeps Ctrl+C free, supports Alt+Shift+C, and is keyboard navigable', async () => {
@@ -131,6 +135,16 @@ describe('Runtime vitest-axe, keyboard shortcuts, and focus-order verification',
     fireEvent.keyDown(window, { key: 'C', altKey: true, shiftKey: true });
     expect(document.documentElement.dataset.contrast).toBe('high');
     expect(contrastBtn.getAttribute('aria-pressed')).toBe('true');
+
+    // Alt+Shift+V and button toggle Okabe-Ito color-blind safe mode (data-cvd)
+    const cvdBtn = screen.getByRole('button', { name: /Renk körlüğü dostu palet/i });
+    expect(cvdBtn.getAttribute('aria-pressed')).toBe('false');
+    fireEvent.keyDown(window, { key: 'V', altKey: true, shiftKey: true });
+    expect(document.documentElement.dataset.cvd).toBe('on');
+    expect(cvdBtn.getAttribute('aria-pressed')).toBe('true');
+    await user.click(cvdBtn);
+    expect(document.documentElement.dataset.cvd).toBe('off');
+    expect(cvdBtn.getAttribute('aria-pressed')).toBe('false');
 
     // Font size button updates dataset and aria-pressed
     const largeBtn = screen.getByRole('button', { name: 'Yazı boyutu: Büyük' });
@@ -296,5 +310,34 @@ describe('Runtime vitest-axe, keyboard shortcuts, and focus-order verification',
       </Theme>
     );
     expect(await runAxe(dailyRender.container)).toHaveNoViolations();
+  });
+
+  it('DialectFilter and RelationFilterBar pass axe and expose non-color indicators + aria-pressed', async () => {
+    const dialectRender = render(
+      <DialectFilter
+        value="ADY"
+        onChange={() => {}}
+        counts={{ ALL: 10, ADY: 4, KBD: 6 }}
+      />
+    );
+    expect(await runAxe(dialectRender.container)).toHaveNoViolations();
+    const activeTab = screen.getByRole('tab', { name: /Batı/i });
+    expect(activeTab.getAttribute('aria-selected')).toBe('true');
+    expect(activeTab.textContent).toContain('✓');
+    dialectRender.unmount();
+
+    const relRender = render(
+      <RelationFilterBar
+        selectedTypes={[DiscoveryRelationType.ROOT, DiscoveryRelationType.SYNONYM]}
+        onChange={() => {}}
+      />
+    );
+    expect(await runAxe(relRender.container)).toHaveNoViolations();
+    const rootBtn = screen.getByRole('button', { name: /Kök/i });
+    const antonymBtn = screen.getByRole('button', { name: /Zıt Anlam/i });
+    expect(rootBtn.getAttribute('aria-pressed')).toBe('true');
+    expect(rootBtn.textContent).toContain('✓ ◆');
+    expect(antonymBtn.getAttribute('aria-pressed')).toBe('false');
+    expect(antonymBtn.textContent).toContain('≠');
   });
 });

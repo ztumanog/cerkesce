@@ -33,20 +33,21 @@ export function DialectFilter({ value, onChange, counts }: DialectFilterProps) {
             role="tab"
             aria-selected={isActive}
             onClick={() => onChange(opt.id)}
-            className={`flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-semibold transition-all ${
+            className={`flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-semibold transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--ds-accent)] ${
               isActive
-                ? 'bg-emerald-600 text-white shadow-sm'
-                : 'bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-300 border border-slate-300 dark:border-slate-700 hover:border-emerald-500 hover:text-emerald-600'
+                ? 'bg-[var(--ds-accent)] text-[var(--ds-accent-fg)] shadow-sm ring-2 ring-[var(--ds-accent)]/40'
+                : 'bg-[var(--ds-surface)] text-[var(--ds-text)] border border-[var(--ds-border)] hover:border-[var(--ds-accent)] hover:text-[var(--ds-accent)]'
             }`}
           >
+            {isActive && <span aria-hidden="true">✓</span>}
             <span className="hidden sm:inline">{opt.label}</span>
             <span className="sm:hidden">{opt.short}</span>
             {typeof count === 'number' && (
               <span
                 className={`text-[10px] px-1.5 py-0.5 rounded-full ${
                   isActive
-                    ? 'bg-white/20 text-white'
-                    : 'bg-slate-100 dark:bg-slate-700 text-slate-600 dark:text-slate-400'
+                    ? 'bg-black/15 text-[var(--ds-accent-fg)]'
+                    : 'bg-[var(--ds-surface-muted)] text-[var(--ds-text-muted)]'
                 }`}
               >
                 {count}

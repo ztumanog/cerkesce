@@ -87,10 +87,10 @@ export function FeaturedLexemeGrid({
             const posLabel = formatPosLabel(item.partOfSpeech);
             const dialectCls =
               item.dialect === 'ADY'
-                ? 'border-amber-200 bg-amber-50 text-amber-900 dark:border-amber-800/60 dark:bg-amber-950/50 dark:text-amber-200'
+                ? 'border-l-4 border-solid border-amber-700 bg-amber-50 text-amber-900 dark:border-amber-400 dark:bg-amber-950/50 dark:text-amber-200'
                 : item.dialect === 'KBD'
-                  ? 'border-sky-200 bg-sky-50 text-sky-900 dark:border-sky-800/60 dark:bg-sky-950/50 dark:text-sky-200'
-                  : 'border-emerald-200 bg-emerald-50 text-emerald-900 dark:border-emerald-800/60 dark:bg-emerald-950/50 dark:text-emerald-200';
+                  ? 'border-l-4 border-dashed border-sky-700 bg-sky-50 text-sky-900 dark:border-sky-400 dark:bg-sky-950/50 dark:text-sky-200'
+                  : 'border-l-4 border-double border-emerald-700 bg-emerald-50 text-emerald-900 dark:border-emerald-400 dark:bg-emerald-950/50 dark:text-emerald-200';
 
             return (
               <article

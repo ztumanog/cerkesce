@@ -150,10 +150,10 @@ export default function ExplorerPage() {
                     title={`CEFR ${level}${themes.length ? ` · Tema: ${themes.join(', ')}` : ''}${nonTax ? ' · Taksonomi dışı (pedagojik sınıflandırma)' : ''}`}
                     className={`rounded px-1.5 py-0.5 text-[10px] font-bold ${
                       level.startsWith('A')
-                        ? 'bg-emerald-100 text-emerald-700 dark:bg-emerald-900/40 dark:text-emerald-300'
+                        ? 'border border-solid border-emerald-700 bg-emerald-100 text-emerald-900 dark:border-emerald-400 dark:bg-emerald-900/40 dark:text-emerald-200'
                         : level.startsWith('B')
-                          ? 'bg-blue-100 text-blue-700 dark:bg-blue-900/40 dark:text-blue-300'
-                          : 'bg-purple-100 text-purple-700 dark:bg-purple-900/40 dark:text-purple-300'
+                          ? 'border border-dashed border-blue-700 bg-blue-100 text-blue-900 dark:border-blue-400 dark:bg-blue-900/40 dark:text-blue-200'
+                          : 'border-2 border-double border-purple-700 bg-purple-100 text-purple-900 dark:border-purple-400 dark:bg-purple-900/40 dark:text-purple-200'
                     }`}
                   >
                     {level}

@@ -67,12 +67,13 @@ export function EtymologyFilter({ value, onChange, counts }: EtymologyFilterProp
             role="tab"
             aria-selected={isActive}
             onClick={() => onChange(opt.id)}
-            className={`flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-xs font-semibold transition-all ${
+            className={`flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-xs font-semibold transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-600 ${
               isActive
-                ? 'bg-indigo-600 text-white shadow-sm'
-                : 'bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-300 border border-slate-300 dark:border-slate-700 hover:border-indigo-500 hover:text-indigo-600'
+                ? 'bg-indigo-700 text-white shadow-sm ring-2 ring-indigo-700/40'
+                : 'bg-[var(--ds-surface)] text-[var(--ds-text)] border border-[var(--ds-border)] hover:border-indigo-500 hover:text-indigo-700 dark:hover:text-indigo-300'
             }`}
           >
+            {isActive && <span aria-hidden="true">✓</span>}
             <span>{opt.label}</span>
             {typeof count === 'number' && (
               <span

@@ -6,16 +6,19 @@ type FontSize = 'sm' | 'md' | 'lg' | 'xl';
 type LineHeight = 'tight' | 'normal' | 'loose';
 type LetterSpacing = 'normal' | 'wide';
 type Contrast = 'normal' | 'high';
+type ColorBlindMode = 'off' | 'on';
 
 interface Tercih {
   font: FontSize;
   line: LineHeight;
   letter: LetterSpacing;
   contrast: Contrast;
+  colorBlind: ColorBlindMode;
   setFont: (f: FontSize) => void;
   setLine: (l: LineHeight) => void;
   setLetter: (l: LetterSpacing) => void;
   setContrast: (c: Contrast) => void;
+  setColorBlind: (c: ColorBlindMode) => void;
 }
 
 const Ctx = createContext<Tercih | null>(null);
@@ -25,6 +28,7 @@ export function TercihProvider({ children }: { children: React.ReactNode }) {
   const [line, setLine] = useState<LineHeight>('normal');
   const [letter, setLetter] = useState<LetterSpacing>('normal');
   const [contrast, setContrast] = useState<Contrast>('normal');
+  const [colorBlind, setColorBlind] = useState<ColorBlindMode>('off');
   const [hydrated, setHydrated] = useState(false);
 
   // localStorage'dan oku
@@ -37,6 +41,7 @@ export function TercihProvider({ children }: { children: React.ReactNode }) {
         setLine(p.line ?? 'normal');
         setLetter(p.letter ?? 'normal');
         setContrast(p.contrast ?? 'normal');
+        setColorBlind(p.colorBlind === 'on' ? 'on' : 'off');
       } catch (e) {
         console.error('Tercih okunamadı:', e);
       }
@@ -51,11 +56,28 @@ export function TercihProvider({ children }: { children: React.ReactNode }) {
     document.documentElement.dataset.line = line;
     document.documentElement.dataset.letter = letter;
     document.documentElement.dataset.contrast = contrast;
-    localStorage.setItem('cerkesce-tercih', JSON.stringify({ font, line, letter, contrast }));
-  }, [font, line, letter, contrast, hydrated]);
+    document.documentElement.dataset.cvd = colorBlind;
+    localStorage.setItem(
+      'cerkesce-tercih',
+      JSON.stringify({ font, line, letter, contrast, colorBlind })
+    );
+  }, [font, line, letter, contrast, colorBlind, hydrated]);
 
   return (
-    <Ctx.Provider value={{ font, line, letter, contrast, setFont, setLine, setLetter, setContrast }}>
+    <Ctx.Provider
+      value={{
+        font,
+        line,
+        letter,
+        contrast,
+        colorBlind,
+        setFont,
+        setLine,
+        setLetter,
+        setContrast,
+        setColorBlind,
+      }}
+    >
       {children}
     </Ctx.Provider>
   );
