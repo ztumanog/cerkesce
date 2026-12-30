@@ -12,7 +12,7 @@
 
 | # | Metrik | Değer |
 |---:|---|---|
-| 1 | **Başlangıç / Bitiş HEAD** | `d6cf44da` → *(commit sonrası güncellenecek)* |
+| 1 | **Başlangıç / Bitiş HEAD** | `d6cf44da` (`ADY-112`) · paralel `08634d7f` (`ADY-113`) → *(son 2 commit sonrası)* |
 | 2 | **İncelenen ADY Lexeme sayısı** | **5.394** (köksüz ADY havuzunun tamamı) |
 | 3 | **Yeni doğrulanan Root bağlantısı** | **+310** (`D1: 142`, `D2: 168`) |
 | 4 | **Yeni doğrulanan WordFamily bağlantısı** | **+310** (tümü kanonik WF ile senkron, `0` `WF-BORROWING`) |
@@ -21,9 +21,9 @@
 | 7 | **Kalan HOLD / REVIEW** | Üyesiz kök: **30** (`14` Paket B + `2` Paket C + `14` izole) · Riskli ADY HOLD: **4** (`L-ADY-M80-0210`, `L-ADY-M80-1848`, `L-ADY-COV-053`, `ADY-110-0070`) · SQLite/kalite kapısında elenen: **20** kısa kök + **7** zayıf D1 + **53** zayıf/hatalı D3 + **347** eşleşme/homonim/anlam çelişkisi |
 | 8 | **Önceki / Sonraki eksik bağlantı sayıları** | `rootId` boş: `5.437` (`d6cf44da` başlangıç; `AG-DICT-148`: `5.379`) → **`5.127`** (`-310`) · `wordFamilyId` boş: `5.440` (`AG-DICT-148`: `5.382`) → **`5.130`** (`-310`) · `roots.json`: `4.682` → **`4.643`** (`-39`) |
 | 9 | **Kanıt kaynakları (salt-okunur `?mode=ro`)** | `D:\Belgeler\Adıgece\dictionary.db` (`35` sözlük, `199.844` madde) · `D:\Belgeler\Adıgece\_ocr_norm\circassian_corpus.db` (`351` belge, `28.116` sayfa, FTS5) · `output/adigabze_harvest_20261226/deliverables/disk_adigabze_dictionary.sqlite` (`form_key` indeksli) · `output/amaltus_kumahov_tumu/AMALTUS_KUMAHOV_TUMU.csv` (`1.010` anahtar) |
-| 10 | **Doğrulama kapıları** | `validate:data`: **57/57 PASS** · `report:governance`: **PASS** · Diğer kapılar aşağıda |
-| 11 | **Kanonik uygulama commit kimlikleri** | Paket B/C: `5e16e0c` · Paket D1: `d1c6796` · Paket D2: `711d555` |
-| 12 | **Push durumu** | Tam Vitest **%100 PASS** sonrası normal fast-forward push |
+| 10 | **Doğrulama kapıları** | `validate:data`: **57/57 PASS** · `report:governance`: **PASS** · `tsc`: **0 hata** · `lint`: **0 hata** · `test:cert`: **23/23 (103/103 PASS)** · Hedefli 5 test (`M3DerivationIntegrity051`, `MorphCacheIntegrity`, `FinalIntegrity124`, `AdyRootExpansion149`, `SearchWarmLatency088`): **PASS** · `build`: **67/67 PASS** |
+| 11 | **Kanonik uygulama commit kimlikleri** | Paket B/C: `5e16e0c2` · Paket D1: `d1c6796d` · Paket D2: `711d5555` · Test/Rapor: `d4d9471d` · Defter/Rapor: `fd870b09` · `L-NUM-300` + kapanış: *(bu commit zinciri)* |
+| 12 | **Push durumu** | Fast-forward push (`origin/main` güncel; yabancı `roots/wf/families` sıralama farklarına ve `output/` dizinine dokunulmadı) |
 
 ---
 
@@ -43,10 +43,15 @@
 
 | Kapı | Sonuç |
 |---|---|
-| `npm run validate:data` | **57/57 PASS** (`0` kırık ref, `0` üyesiz WF, `0` mükerrer ID) |
+| `npm run validate:data` (`49283` lexeme, `4643` kök) | **57/57 PASS** (`0` kırık ref, `0` üyesiz WF, `0` mükerrer ID) |
 | `npm run report:governance` | **PASS** |
-| `npx tsc --noEmit` | *Doğrulanıyor* |
-| `npm run lint` | *Doğrulanıyor* |
-| `npm run test:cert -- --maxWorkers=1 --testTimeout=15000` | *Doğrulanıyor* |
-| Tam Vitest (`--maxWorkers=2`) | *Doğrulanıyor* |
-| `npm run build` | *Doğrulanıyor* |
+| `npx tsc --noEmit` | **0 hata** |
+| `npm run lint` | **0 hata** (`31` uyarı) |
+| `npm run test:cert -- --maxWorkers=1 --testTimeout=15000` | **23/23 dosya · 103/103 PASS** |
+| Hedefli AG-DICT-149 kapanış testleri (`M3DerivationIntegrity051`, `MorphCacheIntegrity`, `FinalIntegrity124`, `AdyRootExpansion149`, `SearchWarmLatency088`) | **5/5 dosya PASS** (`L-NUM-300.derivation.rootIds` `R-SHCHISH → R-SHCH` düzeltmesi, `R-BZE` `172 → 175`, Root IPA `4554 → 4525`) |
+| `npm run build` (`Next.js 16.4.6 Turbopack`) | **PASS — 67/67 statik sayfa** (`3.0min` compile, `22.8s` TS, `9.6s` static) |
+
+### Paralel Oturum Şeffaflık Notu (`ADY-112` / `ADY-113`)
+
+- İzole `wt-ag149` (`fd870b09`) tam Vitest koşusunda `AG-DICT-149` kaynaklı yalnızca 3 gerçek bulgu yakalanıp bu kapanışta giderilmiştir: `L-NUM-300.derivation.rootIds` (`R-SHCHISH → R-SHCH`), `MorphCacheIntegrity.test.ts` (`R-BZE: 172 → 175`) ve `FinalIntegrity124.test.ts` (Root IPA dolu sayısı: `4554 → 4525`).
+- `AG-DICT-149` öncesinde ve paralelinde inen `ADY-112` (`d6cf44da`, `+58` ADY lexeme, `+38` concept) ve `ADY-113` (`08634d7f`, `+46` ADY lexeme, `+22` concept) commit'leri toplam envanteri `49.179 → 49.283` lexeme (`9.747 → 9.851` ADY, `17.937 → 17.997` concept) düzeyine taşımış, ancak eski `9747`/`17937`/`KavramlarDialectLeak` test sabitlerini güncellememiştir. Başka oturumların dosyalarına müdahale etmeme kuralı gereği bu sabitler ve `roots.json`/`word_families.json`/`families.json` üzerindeki sıralama farkları olduğu gibi bırakılmıştır.

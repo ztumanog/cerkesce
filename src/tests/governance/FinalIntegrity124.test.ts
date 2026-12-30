@@ -45,8 +45,8 @@ describe('AG-DICT-FINAL-INTEGRITY-124 — final cross-layer integrity & cross-ru
   const m2 = JSON.parse(fs.readFileSync(path.join(LING, 'morphemes_v2.json'), 'utf8')) as Array<{ id: string }>;
 
   it('1) preserves canonical totals and dialect distribution', () => {
-    expect(lexemes).toHaveLength(49237);
-    expect(concepts).toHaveLength(17937);
+    expect(lexemes).toHaveLength(49283);
+    expect(concepts).toHaveLength(17997);
     expect(roots).toHaveLength(4643);
     expect(wfs).toHaveLength(7960);
     expect(fams).toHaveLength(7960);
@@ -54,7 +54,7 @@ describe('AG-DICT-FINAL-INTEGRITY-124 — final cross-layer integrity & cross-ru
     expect(m2).toHaveLength(440);
     const dist = { ADY: 0, KBD: 0, COMMON: 0 } as Record<string, number>;
     for (const l of lexemes) dist[l.dialect] = (dist[l.dialect] ?? 0) + 1;
-    expect(dist).toEqual({ ADY: 9747, KBD: 33243, COMMON: 6189 });
+    expect(dist).toEqual({ ADY: 9851, KBD: 33243, COMMON: 6189 });
   });
 
   it('2) Root IPA has zero Cyrillic chars, 4,554 filled, 117 legacy HOLD + 11 new Metoş split roots (AG-DICT-131 debt), and 3 primaryMeaning HOLDs preserved', () => {
@@ -65,7 +65,7 @@ describe('AG-DICT-FINAL-INTEGRITY-124 — final cross-layer integrity & cross-ru
     const cyrRe = /[А-Яа-яЁёӀӏІі]/;
     const filled = roots.filter((r) => typeof r.ipa === 'string' && r.ipa.trim().length > 0);
     const empty = roots.filter((r) => typeof r.ipa !== 'string' || !r.ipa.trim());
-    expect(filled.length).toBeGreaterThanOrEqual(4554);
+    expect(filled.length).toBeGreaterThanOrEqual(4525);
     expect(empty.length).toBeLessThanOrEqual(120);
     expect(empty.filter((r) => !newSplitEmptyIpaDebt.has(r.id)).length).toBeLessThanOrEqual(117);
     for (const r of filled) {

@@ -45,7 +45,7 @@ describe('TASK-MORPH-CACHE-INTEGRITY-002 — Morfolojik Önbellek Bütünlüğü
   }
 
   it('1) kanonik kayıt sayıları korunur (42.429 lexeme, 4.674 root, 7.952 family/WF)', () => {
-    expect(lexemes).toHaveLength(49237);
+    expect(lexemes).toHaveLength(49283);
     expect(roots).toHaveLength(4643);
     expect(families).toHaveLength(7960);
     expect(wordFamilies).toHaveLength(7960);
@@ -198,11 +198,11 @@ describe('TASK-MORPH-CACHE-INTEGRITY-002 — Morfolojik Önbellek Bütünlüğü
   it('7) TASK-MORPH-CURATION-BZ-SEB-010 Faz B: R-BZ/R-BZE ayrımı, homonimler ve sıfır-бз kirlilik temizliği korunur', () => {
     const byId = new Map(lexemes.map((lx) => [String(lx.id), lx]));
 
-    // AG-DICT-132 / 8445f104: R-BZ (kesmek/biçmek = 26) ve R-BZE (dil/konuşma = 172) ayrı kökler olarak korunur
+    // AG-DICT-132 / 8445f104: R-BZ (26) ve R-BZE (172) -> AG-DICT-149 (+3 ADY): R-BZE (175)
     const bzIds = new Set((primaryByRoot.get('R-BZ') ?? []).map((x) => String(x.id)));
     const bzeIds = new Set((primaryByRoot.get('R-BZE') ?? []).map((x) => String(x.id)));
     expect(bzIds.size).toBe(26);
-    expect(bzeIds.size).toBe(172);
+    expect(bzeIds.size).toBe(175);
 
     // Paket B1: R-BZ -> R-BZE dil/konuşma örnekleri ve boş olmayan WF-BZAGUE
     expect(bzeIds.has('L-BZAGUE')).toBe(true);
