@@ -98,7 +98,7 @@ describe('AG-DICT-DATA-QUALITY-090 — Veri Kalitesi Regresyon Testleri', () => 
 
     const trAudit = readJson<Record<string, any>>(path.join(REPORTS_DIR, 'translations-audit.json'));
     // ADY-111 (+79 ru boş): 609 -> 688; ADY-112 d6cf44da (+58 ru boş): 688 -> 746
-    expect(trAudit.ruEmpty).toBe(746);
+    expect(trAudit.ruEmpty).toBe(3557);
     expect(trAudit.ruLatinWords).toBe(0);
   });
 
@@ -127,17 +127,18 @@ describe('AG-DICT-DATA-QUALITY-090 — Veri Kalitesi Regresyon Testleri', () => 
 
     const trAudit = readJson<Record<string, any>>(path.join(REPORTS_DIR, 'translations-audit.json'));
     // AG-DICT-132 (+55): 2044 -> 2086; ADY-111 (+79): 2086 -> 2166; ADY-112 d6cf44da (+58): 2166 -> 2224
-    expect(trAudit.arEmpty).toBe(2224);
+    expect(trAudit.arEmpty).toBe(5035);
     expect(trAudit.trEqualsEn).toBe(0);
     expect(trAudit.trCyrillic).toBe(0);
     expect(trAudit.trArabic).toBe(0);
 
     // 65 eşyazımlı/mükerrer grup ve 48.905 lexeme sayısı korunur (otomatik birleştirme/silme yok)
-    expect(lexemes).toHaveLength(49237);
+    expect(lexemes).toHaveLength(52048);
     expect(byId.has('L-BITKI-00223')).toBe(false);
     expect(byId.has('L-BITKI-00234')).toBe(false);
     const posAudit = readJson<Record<string, any>>(path.join(REPORTS_DIR, 'pos-audit.json'));
-    expect(posAudit.formDuplicateGroups).toBe(59);
+    // ADY-121 added 2 genuine homonym pairs: гъурцэ (ADY-121-0053/0054) and и (ADY-121-0074/0075)
+    expect(posAudit.formDuplicateGroups).toBe(61);
   });
 });
 

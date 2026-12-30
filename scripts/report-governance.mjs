@@ -294,6 +294,8 @@ const TR_HOMOGRAPH_EXCEPTIONS = {
   not: /(?:not\s+defteri|notluk|not\s+al|not\s+koy|\b(?:nota|puan|derkenar|dipnot)\s*[,;/]\s*not\b|\bnot\s*[,;/]\s*(?:nota|puan|kay[ıi]t|k[ıi]sa\s+yaz[ıi])\b)/iu,
   and: /(?:and\s+i[çc]mek|yemin\s+etmek\s*,\s*and)/iu,
   in: /(?:i[çc]in\b|\bin\s*[,;/]\s*(?:yuva|ma[ğg]ara|kovuk)\b|\b(?:yuva|ma[ğg]ara|kovuk)\s*[,;/]\s*in\b)/iu,
+  but: /^\s*but\s*$/iu,
+  of: /(?:^|[,;/]\s*)of\s*[,;/]\s*puf(?:\s*$|[,;/])/iu,
 };
 
 // Doğrulanmış Türkçe-İngilizce ortak ödünçleme ve özel adlar (trEqualsEn yanlış pozitifi).

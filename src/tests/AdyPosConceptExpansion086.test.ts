@@ -42,11 +42,11 @@ describe('TASK-086 (+87 Verified POS/Concept ADY Lexemes)', () => {
   }
 
   it('1) canonical totals match +87 ADY (47,579 total / 8,164 ADY) with KBD/COMMON/Concepts/Roots/WF/Morphemes untouched', () => {
-    expect(lexemes.length).toBe(49237);
-    expect(lexemes.filter((m) => m.dialect === 'ADY').length).toBe(9747);
+    expect(lexemes.length).toBe(52048);
+    expect(lexemes.filter((m) => m.dialect === 'ADY').length).toBe(12616);
     expect(lexemes.filter((m) => m.dialect === 'KBD').length).toBe(33243);
     expect(lexemes.filter((m) => m.dialect === 'COMMON').length).toBe(6189);
-    expect(activeConcepts.size).toBe(17937);
+    expect(activeConcepts.size).toBe(20152);
     expect(roots.length).toBe(4643);
     expect(wordFamilies.length).toBe(7960);
     expect(morphemes.length).toBe(373);
