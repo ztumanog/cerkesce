@@ -54,7 +54,8 @@ export function downloadBlob(blob: Blob, filename: string) {
  * Build 'fs/stream' hatası verirse → 'exceljs/dist/exceljs.min.js' (tek satır dikiş).
  */
 export async function exportXlsx(rows: CefrInventoryRow[], filename: string): Promise<void> {
-  const mod = await import('exceljs');
+  // @ts-expect-error -- exceljs/dist/exceljs.min.js is the official browser bundle (avoids bundling Node-only unzipper/@aws-sdk/client-s3)
+  const mod = await import('exceljs/dist/exceljs.min.js');
   const ExcelJS: any = (mod as any).default ?? mod;
 
   const wb = new ExcelJS.Workbook();
