@@ -64,7 +64,11 @@ describe('AG-DICT-141 — Final Completion, Integrity & Release Readiness', () =
     expect(applied).toHaveLength(57);
     expect(held).toHaveLength(3);
 
-    for (const riskId of ['L-ADY-COV-326', 'L-ADY-M80-1848', 'L-ADY-M80-0210']) {
+    // AG-DICT-148: L-ADY-COV-326 (пщыгъо) resolved via Urusov/KChY/Huvaj to R-PSHCHY/WF-PSHCHY
+    expect(lexById.get('L-ADY-COV-326')?.rootId).toBe('R-PSHCHY');
+    expect(lexById.get('L-ADY-COV-326')?.wordFamilyId).toBe('WF-PSHCHY');
+
+    for (const riskId of ['L-ADY-M80-1848', 'L-ADY-M80-0210']) {
       expect(lexById.get(riskId)?.rootId ?? null).toBeNull();
     }
   });
