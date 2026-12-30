@@ -123,4 +123,19 @@ describe('WCAG accessibility audit fixes and skill installation', () => {
     const moderasyon = read('app/admin/moderasyon/page.tsx');
     expect(moderasyon.match(/scope="col"/g)?.length).toBe(6);
   });
+
+  it('prevents duplicate main landmark in app/page.tsx, traps focus in AdminShell, and exposes maskable manifest icons', () => {
+    const page = read('app/page.tsx');
+    expect(page).not.toContain('<main');
+    expect(page).not.toContain('id="main-content"');
+
+    const adminShell = read('app/admin/AdminShell.tsx');
+    expect(adminShell).toContain('useDialogFocusTrap');
+    expect(adminShell).toContain('bg-[var(--ds-bg)]');
+    expect(adminShell).toContain('ref={drawerRef}');
+
+    const manifest = read('app/manifest.ts');
+    expect(manifest).toContain("purpose: 'any'");
+    expect(manifest).toContain("purpose: 'maskable'");
+  });
 });

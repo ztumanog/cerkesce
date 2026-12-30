@@ -35,10 +35,13 @@ describe('AG-DICT-FINAL-INTEGRATION-089 (Batch A2) — Unified AdminShell layout
   it('2) AdminShell /admin/giris rotasını atlar, erişilebilir dialog + Escape ve CurationSidebar içerir', () => {
     const shellSrc = fs.readFileSync(path.join(ROOT, 'app', 'admin', 'AdminShell.tsx'), 'utf8');
 
-    expect(shellSrc).toContain("if (pathname === '/admin/giris') return <>{children}</>;");
+    expect(shellSrc).toContain("const ADMIN_LOGIN_PATH = '/admin/giris';");
+    expect(shellSrc).toContain('if (pathname === ADMIN_LOGIN_PATH)');
     expect(shellSrc).toContain('role="dialog"');
     expect(shellSrc).toContain('aria-modal="true"');
-    expect(shellSrc).toContain("e.key === 'Escape'");
+    expect(shellSrc).toContain('useDialogFocusTrap');
+    const trapSrc = fs.readFileSync(path.join(ROOT, 'src', 'hooks', 'useDialogFocusTrap.ts'), 'utf8');
+    expect(trapSrc).toContain("event.key === 'Escape'");
     expect(shellSrc).toContain("import CurationSidebar from './curation/CurationSidebar'");
     expect(shellSrc).toContain('<CurationSidebar />');
   });

@@ -1,4 +1,48 @@
-import type { MetadataRoute } from 'next/types';
+import type { MetadataRoute } from 'next';
+
+type ManifestIcon = NonNullable<MetadataRoute.Manifest['icons']>[number];
+
+const PNG_ICON_SIZES = [48, 72, 96, 144] as const;
+
+const MASKABLE_ICON_SIZES = [
+  { size: 192, file: '/icons/icon-192.png' },
+  { size: 512, file: '/icons/icon-512.png' },
+] as const;
+
+function buildIcons(): ManifestIcon[] {
+  const smallIcons: ManifestIcon[] = PNG_ICON_SIZES.map((size) => ({
+    src: `/icons/icon-${size}x${size}.png`,
+    sizes: `${size}x${size}`,
+    type: 'image/png',
+    purpose: 'any',
+  }));
+
+  const appIcons: ManifestIcon[] = MASKABLE_ICON_SIZES.flatMap(({ size, file }) => [
+    {
+      src: file,
+      sizes: `${size}x${size}`,
+      type: 'image/png',
+      purpose: 'any',
+    },
+    {
+      src: file,
+      sizes: `${size}x${size}`,
+      type: 'image/png',
+      purpose: 'maskable',
+    },
+  ]);
+
+  return [
+    ...smallIcons,
+    ...appIcons,
+    {
+      src: '/icons/favicon.svg',
+      sizes: 'any',
+      type: 'image/svg+xml',
+      purpose: 'any',
+    },
+  ];
+}
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
@@ -11,49 +55,6 @@ export default function manifest(): MetadataRoute.Manifest {
     background_color: '#DA251D',
     theme_color: '#DA251D',
     orientation: 'portrait',
-    icons: [
-      {
-        src: '/icons/icon-48x48.png',
-        sizes: '48x48',
-        type: 'image/png',
-        purpose: 'any',
-      },
-      {
-        src: '/icons/icon-72x72.png',
-        sizes: '72x72',
-        type: 'image/png',
-        purpose: 'any',
-      },
-      {
-        src: '/icons/icon-96x96.png',
-        sizes: '96x96',
-        type: 'image/png',
-        purpose: 'any',
-      },
-      {
-        src: '/icons/icon-144x144.png',
-        sizes: '144x144',
-        type: 'image/png',
-        purpose: 'any',
-      },
-      {
-        src: '/icons/icon-192.png',
-        sizes: '192x192',
-        type: 'image/png',
-        purpose: 'any',
-      },
-      {
-        src: '/icons/icon-512.png',
-        sizes: '512x512',
-        type: 'image/png',
-        purpose: 'any',
-      },
-      {
-        src: '/icons/favicon.svg',
-        sizes: 'any',
-        type: 'image/svg+xml',
-        purpose: 'any',
-      },
-    ],
+    icons: buildIcons(),
   };
 }

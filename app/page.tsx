@@ -1,11 +1,15 @@
+import type { ReactElement } from 'react';
 import SozlukEkrani from '@/components/dictionary/SozlukEkrani';
 import { getHomepageInitialData } from '@/lib/homepage/homepageData';
 
-export default function HomePage() {
-  const initialData = getHomepageInitialData();
+type HomepageInitialData = Awaited<ReturnType<typeof getHomepageInitialData>>;
+
+export default async function HomePage(): Promise<ReactElement> {
+  const initialData: HomepageInitialData = await getHomepageInitialData();
+
   return (
-    <main className="flex-1">
+    <div className="flex-1">
       <SozlukEkrani initialData={initialData} />
-    </main>
+    </div>
   );
 }
