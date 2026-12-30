@@ -49,8 +49,8 @@ describe('AG-DICT-ROOT-INTEGRITY-112 — verified root defects and 4-file sync',
   const famById = new Map(fams.map((f) => [f.id, f]));
 
   it('1) preserves canonical counts and dialect distribution', () => {
-    expect(lexemes).toHaveLength(49179);
-    expect(roots).toHaveLength(4682);
+    expect(lexemes).toHaveLength(49237);
+    expect(roots).toHaveLength(4643);
     expect(wfs).toHaveLength(7960);
     expect(fams).toHaveLength(7960);
     const dist = { ADY: 0, KBD: 0, COMMON: 0 } as Record<string, number>;

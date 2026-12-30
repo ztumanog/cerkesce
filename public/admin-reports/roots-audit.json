@@ -1,131 +1,21 @@
 {
-  "generatedAt": "2026-12-30T14:18:25.574Z",
-  "rootIdMissing": 5379,
-  "rootIdsMissing": 5379,
+  "generatedAt": "2026-12-30T15:33:35.141Z",
+  "rootIdMissing": 5127,
+  "rootIdsMissing": 5127,
   "rootIdMissingWhenRootIdsPresent": 0,
   "rootIdMismatch": 0,
   "brokenRootRefs": 0,
-  "unusedRoots": 69,
+  "unusedRoots": 30,
   "orphanRoots": [
-    {
-      "id": "R-1USHE",
-      "form": "1ushe",
-      "primaryMeaning": "eğri, yamuk, çarpık"
-    },
-    {
-      "id": "R-TKHESH1",
-      "form": "тхьэщӀын",
-      "primaryMeaning": "yıkamak, temizlemek. тхьэщӀын = yıkamak."
-    },
-    {
-      "id": "R-ALHANDERE",
-      "form": "алъандэрэ",
-      "primaryMeaning": "o zamandan beri (zarf)"
-    },
-    {
-      "id": "R-YELHEN",
-      "form": "елъэн",
-      "primaryMeaning": "atlamak (лъэ turevi)"
-    },
-    {
-      "id": "R-PSHAKHUALHE",
-      "form": "пшахъуалъэ",
-      "primaryMeaning": "col"
-    },
-    {
-      "id": "R-MYVALHE",
-      "form": "мывалъэ",
-      "primaryMeaning": "tasli"
-    },
-    {
-      "id": "R-UBALHE",
-      "form": "убалъэ",
-      "primaryMeaning": "?"
-    },
-    {
-      "id": "R-TUTYNYLHE",
-      "form": "тутынылъэ",
-      "primaryMeaning": "portatif sigara"
-    },
-    {
-      "id": "R-PYLELYN",
-      "form": "пылэлын",
-      "primaryMeaning": "sarkmak"
-    },
-    {
-      "id": "R-SELAM-CHALAM",
-      "form": "сэлам-чэлам",
-      "primaryMeaning": "selamsiz"
-    },
-    {
-      "id": "R-UBAK1UE",
-      "form": "убакӀуэ",
-      "primaryMeaning": "alcak"
-    },
     {
       "id": "R-KYED",
       "form": "кед",
       "primaryMeaning": "sedir"
     },
     {
-      "id": "R-MEQHYSHCHIHE",
-      "form": "мэ къыщӀихьэ",
-      "primaryMeaning": "koku almak"
-    },
-    {
-      "id": "R-SHCHIT",
-      "form": "щитӀ",
-      "primaryMeaning": "iki yuz"
-    },
-    {
-      "id": "R-SHCHISH",
-      "form": "щищ",
-      "primaryMeaning": "uc yuz"
-    },
-    {
-      "id": "R-SHCHIPL",
-      "form": "щиплӀ",
-      "primaryMeaning": "dort yuz"
-    },
-    {
-      "id": "R-ER",
-      "form": "эр",
-      "primaryMeaning": "сэры / сэращ"
-    },
-    {
-      "id": "R-CHYZHE",
-      "form": "чыжьэ",
-      "primaryMeaning": "miyop"
-    },
-    {
-      "id": "R-TYD",
-      "form": "тыд",
-      "primaryMeaning": "еплъ >"
-    },
-    {
-      "id": "R-UEXU",
-      "form": "уэху",
-      "primaryMeaning": "междом"
-    },
-    {
-      "id": "R-EYTY",
-      "form": "эйты",
-      "primaryMeaning": "ЗЭЙТЫН ОЛИВ ZEYTİN"
-    },
-    {
       "id": "R-LHYJ",
       "form": "лъыдж",
       "primaryMeaning": "acai̇p"
-    },
-    {
-      "id": "R-SHTEN",
-      "form": "штэн",
-      "primaryMeaning": "randevu"
-    },
-    {
-      "id": "R-MYAREZY",
-      "form": "мыарэзы",
-      "primaryMeaning": "dissatisfied, displeased, discontented, ill-pleased"
     },
     {
       "id": "R-OMI",
@@ -143,11 +33,6 @@
       "primaryMeaning": "Böbrek"
     },
     {
-      "id": "R-KODY",
-      "form": "кӀоды",
-      "primaryMeaning": "gidermek"
-    },
-    {
       "id": "R-BEMP",
       "form": "бэмпӀ",
       "primaryMeaning": "özlemek"
@@ -158,24 +43,9 @@
       "primaryMeaning": "Hasır"
     },
     {
-      "id": "R-KUPR",
-      "form": "купр",
-      "primaryMeaning": "çi̇vi̇t"
-    },
-    {
       "id": "R-TOPGHA",
       "form": "топгъа",
       "primaryMeaning": "gunner"
-    },
-    {
-      "id": "R-SHCHAYUTS",
-      "form": "щайуц",
-      "primaryMeaning": "чай Щайуц"
-    },
-    {
-      "id": "R-YEGHEZHENYGHE",
-      "form": "егъэжьэныгъэ",
-      "primaryMeaning": "егъэжьэныгъэ"
     },
     {
       "id": "R-NYRYLAZHE",
@@ -183,19 +53,9 @@
       "primaryMeaning": "person who strictly observes the rites, etc"
     },
     {
-      "id": "R-YEZHEZHYNYGHE",
-      "form": "ежьэжыныгъэ",
-      "primaryMeaning": "ежьэжыныгъэ"
-    },
-    {
       "id": "R-MEZHAL",
       "form": "мэжалӀ",
       "primaryMeaning": "aç"
-    },
-    {
-      "id": "R-BALI",
-      "form": "бали",
-      "primaryMeaning": "Vişne ağacı"
     },
     {
       "id": "R-UNKYBZ",
@@ -206,11 +66,6 @@
       "id": "R-GHUNAPQH",
       "form": "гъунапкъ",
       "primaryMeaning": "GÜMRÜK"
-    },
-    {
-      "id": "R-LHAPSE",
-      "form": "лъапсэ",
-      "primaryMeaning": "KÖKEN"
     },
     {
       "id": "R-KHYRBYDZ",
@@ -283,19 +138,9 @@
       "primaryMeaning": "how much"
     },
     {
-      "id": "R-UNAFESHCH",
-      "form": "унафэщӀ",
-      "primaryMeaning": "yönetmek"
-    },
-    {
       "id": "R-ZERYJYEY",
       "form": "зэрыджей",
       "primaryMeaning": "ADIKARTOPU"
-    },
-    {
-      "id": "R-GU-DIGER",
-      "form": "gu-diger",
-      "primaryMeaning": "IPOTEKLI"
     },
     {
       "id": "R-DEZHYG",
@@ -308,49 +153,9 @@
       "primaryMeaning": "kalfa"
     },
     {
-      "id": "R-ZHESHX",
-      "form": "жьэ+шх",
-      "primaryMeaning": "çiğnemek"
-    },
-    {
-      "id": "R-ZHELH",
-      "form": "жьэ+лъ",
-      "primaryMeaning": "ağızda olmak"
-    },
-    {
-      "id": "R-ZHEPLH",
-      "form": "жьэ+плъ",
-      "primaryMeaning": "ağzını incelemek; dik dik bakmak"
-    },
-    {
-      "id": "R-UNSHCHEN",
-      "form": "ӀунщӀэн",
-      "primaryMeaning": "itmek"
-    },
-    {
-      "id": "R-BEDZU",
-      "form": "бэдз+у",
-      "primaryMeaning": "sinekleri kovmak"
-    },
-    {
       "id": "R-BASHCHXHWE",
       "form": "бащхъу",
       "primaryMeaning": "uykulu uykulu, mahmurlukla"
-    },
-    {
-      "id": "R-MURAD",
-      "form": "мурад",
-      "primaryMeaning": "amaç, niyet, murat"
-    },
-    {
-      "id": "R-SAMP_EIMYHE",
-      "form": "сампӀэимыхьэ",
-      "primaryMeaning": "söz dinlemez, dik başlı (kınına girmeyen)"
-    },
-    {
-      "id": "R-ZEXEP1YK1YN",
-      "form": "зэхэпӀыкӀын",
-      "primaryMeaning": "büyütüp yetiştirmek, terbiye etmek"
     }
   ],
   "unusedWordFamilies": 0,

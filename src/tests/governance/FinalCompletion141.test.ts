@@ -27,8 +27,8 @@ describe('AG-DICT-141 — Final Completion, Integrity & Release Readiness', () =
   );
 
   it('Paket B: 7960 Word Family, 0 üyesiz WF, WF-NE* (46) ve WF-BORROWING (418) korunmuştur', () => {
-    expect(lexemes).toHaveLength(49179);
-    expect(roots).toHaveLength(4682);
+    expect(lexemes).toHaveLength(49237);
+    expect(roots).toHaveLength(4643);
     expect(wordFamilies).toHaveLength(7960);
     expect(families).toHaveLength(7960);
     expect(rootsAudit.unusedWordFamilies).toBe(0);

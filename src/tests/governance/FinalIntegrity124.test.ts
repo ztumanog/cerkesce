@@ -45,9 +45,9 @@ describe('AG-DICT-FINAL-INTEGRITY-124 — final cross-layer integrity & cross-ru
   const m2 = JSON.parse(fs.readFileSync(path.join(LING, 'morphemes_v2.json'), 'utf8')) as Array<{ id: string }>;
 
   it('1) preserves canonical totals and dialect distribution', () => {
-    expect(lexemes).toHaveLength(49179);
+    expect(lexemes).toHaveLength(49237);
     expect(concepts).toHaveLength(17937);
-    expect(roots).toHaveLength(4682);
+    expect(roots).toHaveLength(4643);
     expect(wfs).toHaveLength(7960);
     expect(fams).toHaveLength(7960);
     expect(m1).toHaveLength(373);

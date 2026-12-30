@@ -42,7 +42,7 @@ describe('AG-DICT-DATA-QUALITY-090 — Veri Kalitesi Regresyon Testleri', () => 
     const wordFamilies = readJson<Array<Record<string, any>>>(path.join(LINGUISTIC_DIR, 'word_families.json'));
     const families = readJson<Array<Record<string, any>>>(path.join(LINGUISTIC_DIR, 'families.json'));
 
-    expect(roots).toHaveLength(4682);
+    expect(roots).toHaveLength(4643);
     expect(wordFamilies).toHaveLength(7960);
     expect(families).toHaveLength(7960);
     expect(roots.some((r) => r.id === 'R-PSHCHTE' || r.id === 'R-KOMANDIROVK')).toBe(false);
@@ -53,19 +53,13 @@ describe('AG-DICT-DATA-QUALITY-090 — Veri Kalitesi Regresyon Testleri', () => 
     // AG-DICT-134 (ac051c10): Metoş'un kök yeniden bağlamaları sonrası
     // roots-audit.json içindeki 69 üyesiz kök kilitlendi (Metoş'a devredildi);
     // AG-DICT-138 Paket A (ae1a0712): 10 üyesiz Word Family temizlendi (7970 -> 7960, unusedWordFamilies: 0).
+    // AG-DICT-149 Paket B/C: 39 doğrulanmış mükerrer/artefakt kök kaldırıldı (69 -> 30 üyesiz kök).
     const knownOrphanRoots = new Set([
-      'R-1USHE', 'R-ALHANDERE', 'R-APSHCHEKE', 'R-ARGUAZH', 'R-BALI', 'R-BASHCHXHWE',
-      'R-BEDZU', 'R-BEMP', 'R-CHYZHE', 'R-DEZHYG', 'R-ER', 'R-EYTY', 'R-GHUNAPQH',
-      'R-GU-DIGER', 'R-KALYENDAR', 'R-KEPTS', 'R-KHUPQHE', 'R-KHYRBYDZ', 'R-KODY',
-      'R-KUPR', 'R-KYED', 'R-LHAPSE', 'R-LHYJ', 'R-MEQHYSHCHIHE', 'R-MEZHAL',
-      'R-MURAD', 'R-MYAREZY', 'R-MYPASHCHE', 'R-MYSQHAR', 'R-MYVALHE', 'R-NYRYLAZHE',
-      'R-OMI', 'R-PAPSHCH', 'R-PSHAKHUALHE', 'R-PYLELYN', 'R-QHAMYSH', 'R-QHERMEF',
-      'R-SAMP_EIMYHE', 'R-SELAM-CHALAM', 'R-SHAMBYR', 'R-SHARF', 'R-SHCHAYUTS',
-      'R-SHCHIPL', 'R-SHCHISH', 'R-SHCHIT', 'R-SHCHKHYRYB', 'R-SHTEN', 'R-TKHESH1',
-      'R-TOPGHA', 'R-TSYBYRYB', 'R-TUTYNYLHE', 'R-TYD', 'R-UBAK1UE', 'R-UBALHE',
-      'R-UEXU', 'R-UNAFESHCH', 'R-UNKYBZ', 'R-UNSHCHEN', 'R-USHCHQHUL',
-      'R-YEGHEZHENYGHE', 'R-YELHEN', 'R-YEZHEZHYNYGHE', 'R-ZERYJYEY', 'R-ZEXEP1YK1YN',
-      'R-ZHELH', 'R-ZHEPLH', 'R-ZHESHX', 'R-ZHEZHYEY', 'R-ZYEZYGHAK',
+      'R-APSHCHEKE', 'R-ARGUAZH', 'R-BASHCHXHWE', 'R-BEMP', 'R-DEZHYG', 'R-GHUNAPQH',
+      'R-KALYENDAR', 'R-KEPTS', 'R-KHUPQHE', 'R-KHYRBYDZ', 'R-KYED', 'R-LHYJ',
+      'R-MEZHAL', 'R-MYPASHCHE', 'R-MYSQHAR', 'R-NYRYLAZHE', 'R-OMI', 'R-PAPSHCH',
+      'R-QHAMYSH', 'R-QHERMEF', 'R-SHAMBYR', 'R-SHARF', 'R-SHCHKHYRYB', 'R-TOPGHA',
+      'R-TSYBYRYB', 'R-UNKYBZ', 'R-USHCHQHUL', 'R-ZERYJYEY', 'R-ZHEZHYEY', 'R-ZYEZYGHAK',
     ]);
     const knownOrphanWfs = new Set<string>();
     const unexpectedOrphanRoots = (rootsAudit.orphanRoots || []).filter((r: any) => !knownOrphanRoots.has(r.id));
@@ -103,8 +97,8 @@ describe('AG-DICT-DATA-QUALITY-090 — Veri Kalitesi Regresyon Testleri', () => 
     }
 
     const trAudit = readJson<Record<string, any>>(path.join(REPORTS_DIR, 'translations-audit.json'));
-    // ADY-111 (72d63c80, +79 kayıt ru boş): 609 -> 688
-expect(trAudit.ruEmpty).toBe(688);
+    // ADY-111 (+79 ru boş): 609 -> 688; ADY-112 d6cf44da (+58 ru boş): 688 -> 746
+    expect(trAudit.ruEmpty).toBe(746);
     expect(trAudit.ruLatinWords).toBe(0);
   });
 
@@ -132,14 +126,14 @@ expect(trAudit.ruEmpty).toBe(688);
     expect(byId.get('L-ADY-M75-005')?.translations?.ar).toBe('مائة');
 
     const trAudit = readJson<Record<string, any>>(path.join(REPORTS_DIR, 'translations-audit.json'));
-    // AG-DICT-132 (+55 ADY): 2044 -> 2086; ADY-111 (+79 BOŞ): 2086 -> 2166
-    expect(trAudit.arEmpty).toBe(2166);
+    // AG-DICT-132 (+55): 2044 -> 2086; ADY-111 (+79): 2086 -> 2166; ADY-112 d6cf44da (+58): 2166 -> 2224
+    expect(trAudit.arEmpty).toBe(2224);
     expect(trAudit.trEqualsEn).toBe(0);
     expect(trAudit.trCyrillic).toBe(0);
     expect(trAudit.trArabic).toBe(0);
 
     // 65 eşyazımlı/mükerrer grup ve 48.905 lexeme sayısı korunur (otomatik birleştirme/silme yok)
-    expect(lexemes).toHaveLength(49179);
+    expect(lexemes).toHaveLength(49237);
     expect(byId.has('L-BITKI-00223')).toBe(false);
     expect(byId.has('L-BITKI-00234')).toBe(false);
     const posAudit = readJson<Record<string, any>>(path.join(REPORTS_DIR, 'pos-audit.json'));
