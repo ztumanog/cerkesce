@@ -2372,7 +2372,39 @@
         "L-FABE"
       ],
       "notes": "Cokluk eki. якъубэ = bircogu."
-    }
+    },
+    "allomorphs": [
+      {
+        "surfaceForm": "-б",
+        "dialect": "kabardian",
+        "condition": "-б см. суффикс -бэ .",
+        "conditionType": "unknown",
+        "certainty": "attested",
+        "sources": [
+          {
+            "sourceId": "AMALTUS_MORF",
+            "locator": "б",
+            "evidenceType": "bibliographic",
+            "verification": "verified_entry"
+          }
+        ]
+      },
+      {
+        "surfaceForm": "-ба",
+        "dialect": "kabardian",
+        "condition": "-ба см. суффикс -бэ .",
+        "conditionType": "unknown",
+        "certainty": "attested",
+        "sources": [
+          {
+            "sourceId": "AMALTUS_MORF",
+            "locator": "ба",
+            "evidenceType": "bibliographic",
+            "verification": "verified_entry"
+          }
+        ]
+      }
+    ]
   },
   {
     "idStatus": "CONFIRMED",
@@ -3719,7 +3751,24 @@
         "L-FYZHY"
       ],
       "type": "grammatical"
-    }
+    },
+    "allomorphs": [
+      {
+        "surfaceForm": "вы-",
+        "dialect": "kabardian",
+        "condition": "вы- см. префикс фы- .",
+        "conditionType": "unknown",
+        "certainty": "attested",
+        "sources": [
+          {
+            "sourceId": "AMALTUS_MORF",
+            "locator": "вы",
+            "evidenceType": "bibliographic",
+            "verification": "verified_entry"
+          }
+        ]
+      }
+    ]
   },
   {
     "idStatus": "CONFIRMED",
@@ -3846,7 +3895,16 @@
         "L-SHCH-YZHYN"
       ],
       "type": "grammatical"
-    }
+    },
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "ж",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "Amaltus (Непродуктивные суффиксальные морфы): косой, кривой; косой, наклонный; неправильный, обратный; задняя часть; неглубокий, мелкий"
+      }
+    ]
   },
   {
     "idStatus": "CONFIRMED",
@@ -4055,7 +4113,33 @@
         "L-ANE"
       ],
       "notes": "derivation.components taramasindan uretildi; kaynak: root.primaryMeaning; 141 lexeme'de bilesen"
-    }
+    },
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "анэ",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "Amaltus (Суффиксальные морфы, образующие разряды имен числительных): одна четвертая; одна пятая; одна двадцатая; и одна десятая; б) в сочетании с префиксом йэ- образует порядковые числительные: е-тIуа"
+      }
+    ],
+    "allomorphs": [
+      {
+        "surfaceForm": "-ан",
+        "dialect": "kabardian",
+        "condition": "-ан см. суффикс -анэ .",
+        "conditionType": "unknown",
+        "certainty": "attested",
+        "sources": [
+          {
+            "sourceId": "AMALTUS_MORF",
+            "locator": "ан",
+            "evidenceType": "bibliographic",
+            "verification": "verified_entry"
+          }
+        ]
+      }
+    ]
   },
   {
     "idStatus": "CONFIRMED",
@@ -4920,7 +5004,16 @@
         "L-BGYRYPX"
       ],
       "notes": "derivation.components taramasindan uretildi; kaynak: lexeme.literalMeaning; 34 lexeme'de bilesen"
-    }
+    },
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "бгы",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "Amaltus (Непродуктивные префиксальные морфы): забросить кого что - л., покинуть кого - что - л"
+      }
+    ]
   },
   {
     "idStatus": "CONFIRMED",
@@ -8717,7 +8810,33 @@
         "L-KHHE"
       ],
       "notes": "-вэ хьэвэ \"стог, скирда\" ( хьэ \"ячмень\"). (124)"
-    }
+    },
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "вэ",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "Amaltus (Суффиксальные морфы. Непродуктивные): большой подъем ноги; щиколотка; песчаное место; слюнявый; толстый, густой"
+      }
+    ],
+    "allomorphs": [
+      {
+        "surfaceForm": "-в",
+        "dialect": "kabardian",
+        "condition": "-в см. суффикс -вэ .",
+        "conditionType": "unknown",
+        "certainty": "attested",
+        "sources": [
+          {
+            "sourceId": "AMALTUS_MORF",
+            "locator": "в",
+            "evidenceType": "bibliographic",
+            "verification": "verified_entry"
+          }
+        ]
+      }
+    ]
   },
   {
     "idStatus": "CONFIRMED",
@@ -10054,7 +10173,16 @@
         "L-BEY"
       ],
       "notes": "ба \"поцелуй\". Ср. ебэун \"поцеловать\" ( еу < еуэ \"бей\" прерывистая основа). (76)"
-    }
+    },
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "ба",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "Amaltus (Корневые морфемы существительных, непродуктивные): поцелуй; поцеловать; бей"
+      }
+    ]
   },
   {
     "idStatus": "CONFIRMED",
@@ -10212,7 +10340,16 @@
         "L-EKHU"
       ],
       "notes": "вей \"помет\". Возможно, основа образовалась из слияния компонентов вы \"вол\" и е \"плохой, зло\", ср. ебз \"навоз\", екхъу \"непереваренная пища в желудке животных\" (126)"
-    }
+    },
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "вей",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "Amaltus (Корневые морфемы существительных, непродуктивные): помет; вол; плохой, зло; навоз; непереваренная пища в желудке животных"
+      }
+    ]
   },
   {
     "idStatus": "CONFIRMED",
@@ -10296,7 +10433,24 @@
         "L-VERIFIED-01081"
       ],
       "notes": "-гы гъуэ-г-ын \"громко плакать, реветь\". Ср. гъуэ-хъуэ-н \"реветь (о животных)\", перен. \"громко плакать\", где гъуэ- \"блеять\". Возможно, суффикс -г представлен и в бэгын \"опухать\"."
-    }
+    },
+    "allomorphs": [
+      {
+        "surfaceForm": "-г",
+        "dialect": "kabardian",
+        "condition": "-г см. суффикс -гы .",
+        "conditionType": "unknown",
+        "certainty": "attested",
+        "sources": [
+          {
+            "sourceId": "AMALTUS_MORF",
+            "locator": "г",
+            "evidenceType": "bibliographic",
+            "verification": "verified_entry"
+          }
+        ]
+      }
+    ]
   },
   {
     "idStatus": "CONFIRMED",
@@ -10332,7 +10486,16 @@
         "L-GEY"
       ],
       "notes": "гей \"пестрый\" (652)"
-    }
+    },
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "гей",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "Amaltus (Корневые морфемы прилагательных, непродуктивные): пестрый"
+      }
+    ]
   },
   {
     "idStatus": "CONFIRMED",
@@ -10406,7 +10569,16 @@
         "L-VERIFIED-01113"
       ],
       "notes": "гуу \"бык - производитель; бугай\" (произносится бгъуӀу ). (139)"
-    }
+    },
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "гуу",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "Amaltus (Корневые морфемы существительных, непродуктивные): бык - производитель; бугай"
+      }
+    ]
   },
   {
     "idStatus": "CONFIRMED",
@@ -10540,7 +10712,16 @@
         "L-WIKT-KBD-28593"
       ],
       "notes": "-да Выражает недостаток: схъы-дэ-н \"похудеть ослабеть\", тэ-дэ-н \"преть, гнить (от сырости и тепла)\" хуэдэ-н \"завянуть; отсыреть\". В приведенных основах корни являются связанными. Может быть, морф -д присутствует и в шхы-дэ-н \"ругаться\", элемент шхы- ср. с шхы - , в дыхьэ-шх-ын \"смеяться\", \"засмеяться\". Возможно, интересующий нас суффикс присутствует также в кӀуэ-дын \"пропасть, погибнуть, испортиться\"."
-    }
+    },
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "да",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "Amaltus (Суффиксальные морфы, образующие глаголы. Непродуктивные): похудеть ослабеть; преть, гнить (от сырости и тепла); завянуть; отсыреть; ругаться; смеяться; засмеяться; пропасть, погибнуть, испорт"
+      }
+    ]
   },
   {
     "idStatus": "CONFIRMED",
@@ -10660,7 +10841,16 @@
         "L-TEMAK"
       ],
       "notes": "джий \"горло, гортань\", тэмакъ (188)"
-    }
+    },
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "джий",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "Amaltus (Корневые морфемы существительных, непродуктивные): горло, гортань"
+      }
+    ]
   },
   {
     "idStatus": "CONFIRMED",
@@ -10802,7 +10992,16 @@
         "L-ZHAGHYSHCHE"
       ],
       "notes": "жагъыщэ \"обаяние\". (202)"
-    }
+    },
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "жагъыщэ",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "Amaltus (Корневые морфемы существительных, непродуктивные): обаяние"
+      }
+    ]
   },
   {
     "idStatus": "CONFIRMED",
@@ -13749,6 +13948,13 @@
         "sourceId": "AMALTUS_MORF",
         "evidenceType": "bibliographic",
         "verification": "claimed"
+      },
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "гуры",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "Amaltus (Непродуктивные префиксальные морфы): внутреннее, сердечное понимание"
       }
     ],
     "productivity": "unproductive",
@@ -14184,6 +14390,13 @@
         "sourceId": "AMALTUS_MORF",
         "evidenceType": "bibliographic",
         "verification": "claimed"
+      },
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "бгъуры",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "Amaltus (Локативные превербы. Продуктивные префиксальные морфемы): бгъуры- означает нахождение сбоку, рядом: бгъуры-щIащ пристегнут сбоку (к лошади), бгъур-елъхьэ кладет сбоку, бгъуры-тын стоять рядом"
       }
     ],
     "productivity": "high",
@@ -15037,6 +15250,13 @@
         "evidenceType": "corpus",
         "verification": "claimed",
         "reviewNote": "AG-DICT-MORPH-CORPUS-026: 710 fiil / 528.795 temiz çekim satırı. Amaltus maddesi sıfat kökü homonimidir."
+      },
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "е",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "Amaltus (Префикс косвенного отношения): е- е-дэн , выбирать что - л. из чего - л., е-дзын накинуть что - л. на что - л. ; е-благъэ добро пожаловать, е-лъэн перепрыгнуть через что -"
       }
     ],
     "notes": "AG-DICT-M3-UNBLOCK-028 ile eklendi (korpus + yerel parser doğrulamalı).",
@@ -15192,6 +15412,13 @@
         "evidenceType": "corpus",
         "verification": "claimed",
         "reviewNote": "AG-DICT-MORPH-CORPUS-026: 13.874 fiil / 1.096.249 temiz çekim satırı."
+      },
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "а",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "Amaltus (Формообразующие суффиксы, выражающие время): он пошел; ты лежал; он сшил то"
       }
     ],
     "notes": "AG-DICT-M3-UNBLOCK-028 ile eklendi (korpus + VerbConjugator/LemmaBuilderV2 destekli).",
@@ -17282,6 +17509,5059 @@
       "origin": "AG-DICT-AMALTUS-V2-INTEGRATION-109",
       "sourceBatch": "V2_ONERI_EK7",
       "amaltusKey": "ризэ"
+    }
+  },
+  {
+    "idStatus": "CONFIRMED",
+    "id": "M-AM-A-RT",
+    "form": "а",
+    "ipa": "",
+    "gloss": "тот, та, то, он, она, оно; тот дом; но; там, так, просто так, даром; там, туда; не иди туда",
+    "role": "lexical_root",
+    "autonomy": "free",
+    "attachment": "free",
+    "dialectScope": "kabardian",
+    "translations": {
+      "tr": "",
+      "en": ""
+    },
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "а",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "Amaltus (Местоименные корневые морфемы, непродуктивные): тот, та, то, он, она, оно; тот дом; но; там, так, просто так, даром; там, туда; не иди туда"
+      }
+    ],
+    "notes": "а- ар \"тот, та, то, он, она, оно\", а унэр \"тот дом\", ауэ \"но\" (союз); \"там, так, просто так, даром\", абы \"там, туда\" умыкIуэ абы \"не иди туда\" (789)",
+    "legacy": {
+      "id": "M-AM-A-RT",
+      "form": "а",
+      "type": "lexical",
+      "origin": "AG-DICT-AMALTUS-INTEGRATION-2026",
+      "amaltusKey": "а",
+      "amaltusFuncIndex": 1,
+      "amaltusCategory": "Местоименные корневые морфемы, непродуктивные",
+      "amaltusRef": "789"
+    },
+    "wordClass": "pronoun",
+    "productivity": "low",
+    "dialectEquivalents": {
+      "kabardian": "а",
+      "adyghe": ""
+    }
+  },
+  {
+    "idStatus": "CONFIRMED",
+    "id": "M-AM-ABRAGYUE-RT",
+    "form": "абрагьуэ",
+    "ipa": "",
+    "gloss": "большой, огромный",
+    "role": "lexical_root",
+    "autonomy": "free",
+    "attachment": "free",
+    "dialectScope": "kabardian",
+    "translations": {
+      "tr": "",
+      "en": ""
+    },
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "абрагьуэ",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "Amaltus (Корневые морфемы прилагательных, непродуктивные): большой, огромный"
+      }
+    ],
+    "notes": "абрагьуэ \"большой, огромный\" (637)",
+    "legacy": {
+      "id": "M-AM-ABRAGYUE-RT",
+      "form": "абрагьуэ",
+      "type": "lexical",
+      "origin": "AG-DICT-AMALTUS-INTEGRATION-2026",
+      "amaltusKey": "абрагьуэ",
+      "amaltusFuncIndex": 1,
+      "amaltusCategory": "Корневые морфемы прилагательных, непродуктивные",
+      "amaltusRef": "637"
+    },
+    "wordClass": "adjective",
+    "productivity": "low",
+    "dialectEquivalents": {
+      "kabardian": "абрагьуэ",
+      "adyghe": ""
+    }
+  },
+  {
+    "idStatus": "CONFIRMED",
+    "id": "M-AM-ABRE-RT",
+    "form": "абрэ",
+    "ipa": "",
+    "gloss": "огромной величины камень; большой, огромный",
+    "role": "lexical_root",
+    "autonomy": "free",
+    "attachment": "free",
+    "dialectScope": "kabardian",
+    "translations": {
+      "tr": "",
+      "en": ""
+    },
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "абрэ",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "Amaltus (Корневые морфемы существительных, непродуктивные): огромной величины камень; большой, огромный"
+      }
+    ],
+    "notes": "абрэ абрэ мывэ \"огромной величины камень\", ср. абрагъуэ \"большой, огромный\". (68)",
+    "legacy": {
+      "id": "M-AM-ABRE-RT",
+      "form": "абрэ",
+      "type": "lexical",
+      "origin": "AG-DICT-AMALTUS-INTEGRATION-2026",
+      "amaltusKey": "абрэ",
+      "amaltusFuncIndex": 1,
+      "amaltusCategory": "Корневые морфемы существительных, непродуктивные",
+      "amaltusRef": "68"
+    },
+    "wordClass": "noun",
+    "productivity": "low",
+    "dialectEquivalents": {
+      "kabardian": "абрэ",
+      "adyghe": ""
+    }
+  },
+  {
+    "idStatus": "CONFIRMED",
+    "id": "M-AM-ADYGE-RT",
+    "form": "адыгэ",
+    "ipa": "",
+    "gloss": "адыг, черкес",
+    "role": "lexical_root",
+    "autonomy": "free",
+    "attachment": "free",
+    "dialectScope": "kabardian",
+    "translations": {
+      "tr": "",
+      "en": ""
+    },
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "адыгэ",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "Amaltus (Корневые морфемы существительных, непродуктивные): адыг, черкес"
+      }
+    ],
+    "notes": "адыгэ \"адыг, черкес\" (70)",
+    "legacy": {
+      "id": "M-AM-ADYGE-RT",
+      "form": "адыгэ",
+      "type": "lexical",
+      "origin": "AG-DICT-AMALTUS-INTEGRATION-2026",
+      "amaltusKey": "адыгэ",
+      "amaltusFuncIndex": 1,
+      "amaltusCategory": "Корневые морфемы существительных, непродуктивные",
+      "amaltusRef": "70"
+    },
+    "wordClass": "noun",
+    "productivity": "low",
+    "dialectEquivalents": {
+      "kabardian": "адыгэ",
+      "adyghe": ""
+    }
+  },
+  {
+    "idStatus": "CONFIRMED",
+    "id": "M-AM-AZHMYZH-RT",
+    "form": "ажмыж",
+    "ipa": "",
+    "gloss": "физически недоразвитый человек, лилипут, карлик",
+    "role": "lexical_root",
+    "autonomy": "free",
+    "attachment": "free",
+    "dialectScope": "kabardian",
+    "translations": {
+      "tr": "",
+      "en": ""
+    },
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "ажмыж",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "Amaltus (Корневые морфемы прилагательных, непродуктивные): физически недоразвитый человек, лилипут, карлик"
+      }
+    ],
+    "notes": "ажмыж \"физически недоразвитый человек, лилипут, карлик\". (638)",
+    "legacy": {
+      "id": "M-AM-AZHMYZH-RT",
+      "form": "ажмыж",
+      "type": "lexical",
+      "origin": "AG-DICT-AMALTUS-INTEGRATION-2026",
+      "amaltusKey": "ажмыж",
+      "amaltusFuncIndex": 1,
+      "amaltusCategory": "Корневые морфемы прилагательных, непродуктивные",
+      "amaltusRef": "638"
+    },
+    "wordClass": "adjective",
+    "productivity": "low",
+    "dialectEquivalents": {
+      "kabardian": "ажмыж",
+      "adyghe": ""
+    }
+  },
+  {
+    "idStatus": "CONFIRMED",
+    "id": "M-AM-AZHMYZH-RT-2",
+    "form": "ажьмыжь",
+    "ipa": "",
+    "gloss": "физически недоразвитый человек, лилипут, карлик",
+    "role": "lexical_root",
+    "autonomy": "free",
+    "attachment": "free",
+    "dialectScope": "kabardian",
+    "translations": {
+      "tr": "",
+      "en": ""
+    },
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "ажьмыжь",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "Amaltus (Корневые морфемы прилагательных, непродуктивные): физически недоразвитый человек, лилипут, карлик"
+      }
+    ],
+    "notes": "ажьмыжь \"физически недоразвитый человек, лилипут, карлик\". (638)",
+    "legacy": {
+      "id": "M-AM-AZHMYZH-RT-2",
+      "form": "ажьмыжь",
+      "type": "lexical",
+      "origin": "AG-DICT-AMALTUS-INTEGRATION-2026",
+      "amaltusKey": "ажьмыжь",
+      "amaltusFuncIndex": 1,
+      "amaltusCategory": "Корневые морфемы прилагательных, непродуктивные",
+      "amaltusRef": "638"
+    },
+    "wordClass": "adjective",
+    "productivity": "low",
+    "dialectEquivalents": {
+      "kabardian": "ажьмыжь",
+      "adyghe": ""
+    }
+  },
+  {
+    "idStatus": "CONFIRMED",
+    "id": "M-AM-ASMYZH-RT",
+    "form": "асмыж",
+    "ipa": "",
+    "gloss": "физически недоразвитый человек, лилипут, карлик",
+    "role": "lexical_root",
+    "autonomy": "free",
+    "attachment": "free",
+    "dialectScope": "kabardian",
+    "translations": {
+      "tr": "",
+      "en": ""
+    },
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "асмыж",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "Amaltus (Корневые морфемы прилагательных, непродуктивные): физически недоразвитый человек, лилипут, карлик"
+      }
+    ],
+    "notes": "асмыж \"физически недоразвитый человек, лилипут, карлик\". (638)",
+    "legacy": {
+      "id": "M-AM-ASMYZH-RT",
+      "form": "асмыж",
+      "type": "lexical",
+      "origin": "AG-DICT-AMALTUS-INTEGRATION-2026",
+      "amaltusKey": "асмыж",
+      "amaltusFuncIndex": 1,
+      "amaltusCategory": "Корневые морфемы прилагательных, непродуктивные",
+      "amaltusRef": "638"
+    },
+    "wordClass": "adjective",
+    "productivity": "low",
+    "dialectEquivalents": {
+      "kabardian": "асмыж",
+      "adyghe": ""
+    }
+  },
+  {
+    "idStatus": "CONFIRMED",
+    "id": "M-AM-AFE-RT",
+    "form": "афэ",
+    "ipa": "",
+    "gloss": "кольчуга; кольчужная рубашка; рука; защита; Абидов; рука крепкая; Ашхотов; находить",
+    "role": "lexical_root",
+    "autonomy": "free",
+    "attachment": "free",
+    "dialectScope": "kabardian",
+    "translations": {
+      "tr": "",
+      "en": ""
+    },
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "афэ",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "Amaltus (Корневые морфемы существительных, непродуктивные): кольчуга; кольчужная рубашка; рука; защита; Абидов; рука крепкая; Ашхотов; находить"
+      }
+    ],
+    "notes": "афэ \"кольчуга\", ср. афэ джанэ \"кольчужная рубашка\". Возможно, афэ восходит Iэфэ ( Iэ \"рука\" фэ \"защита\"). В кабардино - черкесском в фамилиях отмечаются случаи изменения начального Iэ в а : абыдэ < Iэбыдэ \"Абидов\", букв.: \"рука крепкая\", Iэщхъуэт < Iэщ ~ гъуэт \"Ашхотов\" ( гъуэт \"находить\") (72)",
+    "legacy": {
+      "id": "M-AM-AFE-RT",
+      "form": "афэ",
+      "type": "lexical",
+      "origin": "AG-DICT-AMALTUS-INTEGRATION-2026",
+      "amaltusKey": "афэ",
+      "amaltusFuncIndex": 1,
+      "amaltusCategory": "Корневые морфемы существительных, непродуктивные",
+      "amaltusRef": "72"
+    },
+    "wordClass": "noun",
+    "productivity": "low",
+    "dialectEquivalents": {
+      "kabardian": "афэ",
+      "adyghe": ""
+    }
+  },
+  {
+    "idStatus": "CONFIRMED",
+    "id": "M-AM-ASHTYM-RT",
+    "form": "аштым",
+    "ipa": "",
+    "gloss": "очиток белый",
+    "role": "lexical_root",
+    "autonomy": "free",
+    "attachment": "free",
+    "dialectScope": "kabardian",
+    "translations": {
+      "tr": "",
+      "en": ""
+    },
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "аштым",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "Amaltus (Корневые морфемы существительных, непродуктивные): очиток белый"
+      }
+    ],
+    "notes": "аштым \"очиток белый\" (название травы) (75)",
+    "legacy": {
+      "id": "M-AM-ASHTYM-RT",
+      "form": "аштым",
+      "type": "lexical",
+      "origin": "AG-DICT-AMALTUS-INTEGRATION-2026",
+      "amaltusKey": "аштым",
+      "amaltusFuncIndex": 1,
+      "amaltusCategory": "Корневые морфемы существительных, непродуктивные",
+      "amaltusRef": "75"
+    },
+    "wordClass": "noun",
+    "productivity": "low",
+    "dialectEquivalents": {
+      "kabardian": "аштым",
+      "adyghe": ""
+    }
+  },
+  {
+    "idStatus": "CONFIRMED",
+    "id": "M-AM-B-SFX",
+    "form": "-б",
+    "ipa": "",
+    "gloss": "спина, хребет, задний двор; позади, сзади; поверхность; сверху, наверху",
+    "role": "derivational",
+    "autonomy": "bound",
+    "attachment": "suffix",
+    "dialectScope": "kabardian",
+    "translations": {
+      "tr": "",
+      "en": ""
+    },
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "б",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "Amaltus (Суффиксальные морфы. Непродуктивные): спина, хребет, задний двор; позади, сзади; поверхность; сверху, наверху"
+      }
+    ],
+    "notes": "-б Обозначает место: щIы-б \"спина, хребет, задний двор\" в значении послелога \"позади, сзади\", ср. щIы-Iу \"поверхность\", в значении послелога \"сверху, наверху\".",
+    "legacy": {
+      "id": "M-AM-B-SFX",
+      "form": "-б",
+      "type": "grammatical",
+      "origin": "AG-DICT-AMALTUS-INTEGRATION-2026",
+      "amaltusKey": "б",
+      "amaltusFuncIndex": 1,
+      "amaltusCategory": "Суффиксальные морфы. Непродуктивные",
+      "amaltusRef": null
+    },
+    "productivity": "low",
+    "dialectEquivalents": {
+      "kabardian": "-б",
+      "adyghe": ""
+    }
+  },
+  {
+    "idStatus": "CONFIRMED",
+    "id": "M-AM-B-PFX",
+    "form": "б-",
+    "ipa": "",
+    "gloss": "ты покрасил то; ты видел то; ты сделал то; ты делаешь то; ты говоришь то; он принес с тобой то; они написали тебе то; они понесли за тобой т",
+    "role": "inflectional",
+    "autonomy": "bound",
+    "attachment": "prefix",
+    "dialectScope": "kabardian",
+    "translations": {
+      "tr": "",
+      "en": ""
+    },
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "б",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "Amaltus (Словоизменительные морфы. Личные префиксы): ты покрасил то; ты видел то; ты сделал то; ты делаешь то; ты говоришь то; он принес с тобой то; они написали тебе то; они понесли за тобой т"
+      },
+      {
+        "sourceId": "KCHYA_2VOL",
+        "locator": "s. 120",
+        "evidenceType": "bibliographic",
+        "verification": "verified_page",
+        "reviewNote": "KCHYA_2VOL s. 120 biçim doğrulaması (б-)."
+      }
+    ],
+    "notes": "б- 1) Показывает лицо субъекта переходным глаголов. п-, пI аллофоны префикса б- , б-лащ \"ты покрасил то\", п-лъэгъуащ \"ты видел то\", пI-щIащ \"ты сделал то\". В разговорной речи: б-ощI \"ты делаешь то\", жы-б-оIэ \"ты говоришь то\"; 2) префикс косвенного объекта переходных и непереходных глаголов: къы-б-дихьащ \"он принес с тобой то\", п-хуатхащ \"они написали тебе то\", ны-пI-кIэлъахьащ \"они понесли за тобой то\", къы-б-докIуэ \"он идет с тобой сюда\", п-хуокIуэ \"он идет ради тебя\".",
+    "legacy": {
+      "id": "M-AM-B-PFX",
+      "form": "б-",
+      "type": "grammatical",
+      "origin": "AG-DICT-AMALTUS-INTEGRATION-2026",
+      "amaltusKey": "б",
+      "amaltusFuncIndex": 4,
+      "amaltusCategory": "Словоизменительные морфы. Личные префиксы",
+      "amaltusRef": null
+    },
+    "dialectEquivalents": {
+      "kabardian": "б-",
+      "adyghe": ""
+    }
+  },
+  {
+    "idStatus": "CONFIRMED",
+    "id": "M-AM-BAZHE-RT",
+    "form": "бажэ",
+    "ipa": "",
+    "gloss": "лиса",
+    "role": "lexical_root",
+    "autonomy": "free",
+    "attachment": "free",
+    "dialectScope": "kabardian",
+    "translations": {
+      "tr": "",
+      "en": ""
+    },
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "бажэ",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "Amaltus (Корневые морфемы существительных, непродуктивные): лиса"
+      }
+    ],
+    "notes": "бажэ \"лиса\". (77)",
+    "legacy": {
+      "id": "M-AM-BAZHE-RT",
+      "form": "бажэ",
+      "type": "lexical",
+      "origin": "AG-DICT-AMALTUS-INTEGRATION-2026",
+      "amaltusKey": "бажэ",
+      "amaltusFuncIndex": 1,
+      "amaltusCategory": "Корневые морфемы существительных, непродуктивные",
+      "amaltusRef": "77"
+    },
+    "wordClass": "noun",
+    "productivity": "low",
+    "dialectEquivalents": {
+      "kabardian": "бажэ",
+      "adyghe": ""
+    }
+  },
+  {
+    "idStatus": "CONFIRMED",
+    "id": "M-AM-BAMP1E-RT",
+    "form": "бампӀэ-",
+    "ipa": "",
+    "gloss": "тосковать, грусть, тоска",
+    "role": "lexical_root",
+    "autonomy": "bound",
+    "attachment": "unspecified",
+    "dialectScope": "kabardian",
+    "translations": {
+      "tr": "",
+      "en": ""
+    },
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "бампIэ",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "Amaltus (Глагольные корневые морфы, непродуктивные): тосковать, грусть, тоска"
+      }
+    ],
+    "notes": "бампIэ- \"тосковать, грусть, тоска\". (1003)",
+    "legacy": {
+      "id": "M-AM-BAMP1E-RT",
+      "form": "бампӀэ-",
+      "type": "lexical",
+      "origin": "AG-DICT-AMALTUS-INTEGRATION-2026",
+      "amaltusKey": "бампIэ",
+      "amaltusFuncIndex": 1,
+      "amaltusCategory": "Глагольные корневые морфы, непродуктивные",
+      "amaltusRef": "1003"
+    },
+    "wordClass": "verb",
+    "productivity": "low",
+    "dialectEquivalents": {
+      "kabardian": "бампӀэ-",
+      "adyghe": ""
+    }
+  },
+  {
+    "idStatus": "CONFIRMED",
+    "id": "M-AM-BAMYK1-RT",
+    "form": "бамыкӀ",
+    "ipa": "",
+    "gloss": "клещ",
+    "role": "lexical_root",
+    "autonomy": "free",
+    "attachment": "free",
+    "dialectScope": "adyghe",
+    "translations": {
+      "tr": "",
+      "en": ""
+    },
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "бамыкI",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "Amaltus (Корневые морфемы существительных, непродуктивные): клещ"
+      }
+    ],
+    "notes": "бамыкI адыг. \"клещ\" (78)",
+    "legacy": {
+      "id": "M-AM-BAMYK1-RT",
+      "form": "бамыкӀ",
+      "type": "lexical",
+      "origin": "AG-DICT-AMALTUS-INTEGRATION-2026",
+      "amaltusKey": "бамыкI",
+      "amaltusFuncIndex": 1,
+      "amaltusCategory": "Корневые морфемы существительных, непродуктивные",
+      "amaltusRef": "78"
+    },
+    "wordClass": "noun",
+    "productivity": "low",
+    "dialectEquivalents": {
+      "kabardian": "",
+      "adyghe": "бамыкӀ"
+    }
+  },
+  {
+    "idStatus": "CONFIRMED",
+    "id": "M-AM-BANE-RT",
+    "form": "банэ",
+    "ipa": "",
+    "gloss": "колючка",
+    "role": "lexical_root",
+    "autonomy": "free",
+    "attachment": "free",
+    "dialectScope": "kabardian",
+    "translations": {
+      "tr": "",
+      "en": ""
+    },
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "банэ",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "Amaltus (Корневые морфемы существительных, непродуктивные): колючка"
+      }
+    ],
+    "notes": "банэ \"колючка\" отрезок нэ является аффиксом (79)",
+    "legacy": {
+      "id": "M-AM-BANE-RT",
+      "form": "банэ",
+      "type": "lexical",
+      "origin": "AG-DICT-AMALTUS-INTEGRATION-2026",
+      "amaltusKey": "банэ",
+      "amaltusFuncIndex": 1,
+      "amaltusCategory": "Корневые морфемы существительных, непродуктивные",
+      "amaltusRef": "79"
+    },
+    "wordClass": "noun",
+    "productivity": "low",
+    "dialectEquivalents": {
+      "kabardian": "банэ",
+      "adyghe": ""
+    }
+  },
+  {
+    "idStatus": "CONFIRMED",
+    "id": "M-AM-BANE-RT-2",
+    "form": "банэ-",
+    "ipa": "",
+    "gloss": "банэ- лаять",
+    "role": "lexical_root",
+    "autonomy": "bound",
+    "attachment": "unspecified",
+    "dialectScope": "kabardian",
+    "translations": {
+      "tr": "",
+      "en": ""
+    },
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "банэ",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "Amaltus (Глагольные корневые морфемы, малопродуктивные): банэ- лаять"
+      }
+    ],
+    "notes": "банэ- лаять (952)",
+    "legacy": {
+      "id": "M-AM-BANE-RT-2",
+      "form": "банэ-",
+      "type": "lexical",
+      "origin": "AG-DICT-AMALTUS-INTEGRATION-2026",
+      "amaltusKey": "банэ",
+      "amaltusFuncIndex": 2,
+      "amaltusCategory": "Глагольные корневые морфемы, малопродуктивные",
+      "amaltusRef": "952"
+    },
+    "wordClass": "verb",
+    "productivity": "medium",
+    "dialectEquivalents": {
+      "kabardian": "банэ-",
+      "adyghe": ""
+    }
+  },
+  {
+    "idStatus": "CONFIRMED",
+    "id": "M-AM-BANE-RT-3",
+    "form": "банэ-",
+    "ipa": "",
+    "gloss": "бороться",
+    "role": "lexical_root",
+    "autonomy": "bound",
+    "attachment": "unspecified",
+    "dialectScope": "kabardian",
+    "translations": {
+      "tr": "",
+      "en": ""
+    },
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "банэ",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "Amaltus (Глагольные корневые морфы, непродуктивные): бороться"
+      }
+    ],
+    "notes": "банэ- \"бороться\". (1004)",
+    "legacy": {
+      "id": "M-AM-BANE-RT-3",
+      "form": "банэ-",
+      "type": "lexical",
+      "origin": "AG-DICT-AMALTUS-INTEGRATION-2026",
+      "amaltusKey": "банэ",
+      "amaltusFuncIndex": 3,
+      "amaltusCategory": "Глагольные корневые морфы, непродуктивные",
+      "amaltusRef": "1004"
+    },
+    "wordClass": "verb",
+    "productivity": "low",
+    "dialectEquivalents": {
+      "kabardian": "банэ-",
+      "adyghe": ""
+    }
+  },
+  {
+    "idStatus": "CONFIRMED",
+    "id": "M-AM-BARINA-RT",
+    "form": "барина",
+    "ipa": "",
+    "gloss": "кудрявый",
+    "role": "lexical_root",
+    "autonomy": "free",
+    "attachment": "free",
+    "dialectScope": "kabardian",
+    "translations": {
+      "tr": "",
+      "en": ""
+    },
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "барина",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "Amaltus (Корневые морфемы прилагательных, непродуктивные): кудрявый"
+      }
+    ],
+    "notes": "барина ср. бырыб \"кудрявый\" (639)",
+    "legacy": {
+      "id": "M-AM-BARINA-RT",
+      "form": "барина",
+      "type": "lexical",
+      "origin": "AG-DICT-AMALTUS-INTEGRATION-2026",
+      "amaltusKey": "барина",
+      "amaltusFuncIndex": 1,
+      "amaltusCategory": "Корневые морфемы прилагательных, непродуктивные",
+      "amaltusRef": "639"
+    },
+    "wordClass": "adjective",
+    "productivity": "low",
+    "dialectEquivalents": {
+      "kabardian": "барина",
+      "adyghe": ""
+    }
+  },
+  {
+    "idStatus": "CONFIRMED",
+    "id": "M-AM-BATE-RT",
+    "form": "батэ-",
+    "ipa": "",
+    "gloss": "разбить, разбиться",
+    "role": "lexical_root",
+    "autonomy": "bound",
+    "attachment": "unspecified",
+    "dialectScope": "adyghe",
+    "translations": {
+      "tr": "",
+      "en": ""
+    },
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "батэ",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "Amaltus (Глагольные корневые морфы, непродуктивные): разбить, разбиться"
+      }
+    ],
+    "notes": "-батэ адыг.: убэтэн \"разбить, разбиться\" ( у- префикс). (1005)",
+    "legacy": {
+      "id": "M-AM-BATE-RT",
+      "form": "батэ-",
+      "type": "lexical",
+      "origin": "AG-DICT-AMALTUS-INTEGRATION-2026",
+      "amaltusKey": "батэ",
+      "amaltusFuncIndex": 1,
+      "amaltusCategory": "Глагольные корневые морфы, непродуктивные",
+      "amaltusRef": "1005"
+    },
+    "wordClass": "verb",
+    "productivity": "low",
+    "dialectEquivalents": {
+      "kabardian": "",
+      "adyghe": "батэ-"
+    }
+  },
+  {
+    "idStatus": "CONFIRMED",
+    "id": "M-AM-BAUE-RT",
+    "form": "бауэ-",
+    "ipa": "",
+    "gloss": "дышать; дыхание",
+    "role": "lexical_root",
+    "autonomy": "bound",
+    "attachment": "unspecified",
+    "dialectScope": "kabardian",
+    "translations": {
+      "tr": "",
+      "en": ""
+    },
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "бауэ",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "Amaltus (Глагольные корневые морфы, непродуктивные): дышать; дыхание"
+      }
+    ],
+    "notes": "бауэ- \"дышать\", \"дыхание\". (1006)",
+    "legacy": {
+      "id": "M-AM-BAUE-RT",
+      "form": "бауэ-",
+      "type": "lexical",
+      "origin": "AG-DICT-AMALTUS-INTEGRATION-2026",
+      "amaltusKey": "бауэ",
+      "amaltusFuncIndex": 1,
+      "amaltusCategory": "Глагольные корневые морфы, непродуктивные",
+      "amaltusRef": "1006"
+    },
+    "wordClass": "verb",
+    "productivity": "low",
+    "dialectEquivalents": {
+      "kabardian": "бауэ-",
+      "adyghe": ""
+    }
+  },
+  {
+    "idStatus": "CONFIRMED",
+    "id": "M-AM-BAF-RT",
+    "form": "баф",
+    "ipa": "",
+    "gloss": "бахвал",
+    "role": "lexical_root",
+    "autonomy": "free",
+    "attachment": "free",
+    "dialectScope": "adyghe",
+    "translations": {
+      "tr": "",
+      "en": ""
+    },
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "баф",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "Amaltus (Корневые морфемы существительных, непродуктивные): бахвал"
+      }
+    ],
+    "notes": "баф адыг. \"бахвал\". (80)",
+    "legacy": {
+      "id": "M-AM-BAF-RT",
+      "form": "баф",
+      "type": "lexical",
+      "origin": "AG-DICT-AMALTUS-INTEGRATION-2026",
+      "amaltusKey": "баф",
+      "amaltusFuncIndex": 1,
+      "amaltusCategory": "Корневые морфемы существительных, непродуктивные",
+      "amaltusRef": "80"
+    },
+    "wordClass": "noun",
+    "productivity": "low",
+    "dialectEquivalents": {
+      "kabardian": "",
+      "adyghe": "баф"
+    }
+  },
+  {
+    "idStatus": "CONFIRMED",
+    "id": "M-AM-BASH-RT",
+    "form": "баш",
+    "ipa": "",
+    "gloss": "палка",
+    "role": "lexical_root",
+    "autonomy": "free",
+    "attachment": "free",
+    "dialectScope": "kabardian",
+    "translations": {
+      "tr": "",
+      "en": ""
+    },
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "баш",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "Amaltus (Корневые морфемы существительных, непродуктивные): палка"
+      }
+    ],
+    "notes": "баш \"палка\". (81)",
+    "legacy": {
+      "id": "M-AM-BASH-RT",
+      "form": "баш",
+      "type": "lexical",
+      "origin": "AG-DICT-AMALTUS-INTEGRATION-2026",
+      "amaltusKey": "баш",
+      "amaltusFuncIndex": 1,
+      "amaltusCategory": "Корневые морфемы существительных, непродуктивные",
+      "amaltusRef": "81"
+    },
+    "wordClass": "noun",
+    "productivity": "low",
+    "dialectEquivalents": {
+      "kabardian": "баш",
+      "adyghe": ""
+    }
+  },
+  {
+    "idStatus": "CONFIRMED",
+    "id": "M-AM-BGANE-RT",
+    "form": "бганэ",
+    "ipa": "",
+    "gloss": "перевясло; сноп",
+    "role": "lexical_root",
+    "autonomy": "free",
+    "attachment": "free",
+    "dialectScope": "kabardian",
+    "translations": {
+      "tr": "",
+      "en": ""
+    },
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "бганэ",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "Amaltus (Корневые морфемы существительных, непродуктивные): перевясло; сноп"
+      }
+    ],
+    "notes": "бганэ \"перевясло\", адыг. \"сноп\". (84)",
+    "legacy": {
+      "id": "M-AM-BGANE-RT",
+      "form": "бганэ",
+      "type": "lexical",
+      "origin": "AG-DICT-AMALTUS-INTEGRATION-2026",
+      "amaltusKey": "бганэ",
+      "amaltusFuncIndex": 1,
+      "amaltusCategory": "Корневые морфемы существительных, непродуктивные",
+      "amaltusRef": "84"
+    },
+    "wordClass": "noun",
+    "productivity": "low",
+    "dialectEquivalents": {
+      "kabardian": "бганэ",
+      "adyghe": ""
+    }
+  },
+  {
+    "idStatus": "CONFIRMED",
+    "id": "M-AM-BGHU-RT",
+    "form": "бгъу",
+    "ipa": "",
+    "gloss": "бок, сторона; расстелить; широкий",
+    "role": "lexical_root",
+    "autonomy": "free",
+    "attachment": "free",
+    "dialectScope": "kabardian",
+    "translations": {
+      "tr": "",
+      "en": ""
+    },
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "бгъу",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "Amaltus (Корневые морфемы существительных, многовалентные): бок, сторона; расстелить; широкий"
+      }
+    ],
+    "notes": "бгъу \"бок, сторона\": убгъу- \"расстелить\" ( у- префикс), бгъуэ \"широкий\" (2)",
+    "legacy": {
+      "id": "M-AM-BGHU-RT",
+      "form": "бгъу",
+      "type": "lexical",
+      "origin": "AG-DICT-AMALTUS-INTEGRATION-2026",
+      "amaltusKey": "бгъу",
+      "amaltusFuncIndex": 1,
+      "amaltusCategory": "Корневые морфемы существительных, многовалентные",
+      "amaltusRef": "2"
+    },
+    "wordClass": "noun",
+    "productivity": "high",
+    "dialectEquivalents": {
+      "kabardian": "бгъу",
+      "adyghe": ""
+    }
+  },
+  {
+    "idStatus": "CONFIRMED",
+    "id": "M-AM-BGHU-RT-2",
+    "form": "бгъу",
+    "ipa": "",
+    "gloss": "девять; одна девятая; девятка",
+    "role": "lexical_root",
+    "autonomy": "free",
+    "attachment": "free",
+    "dialectScope": "kabardian",
+    "translations": {
+      "tr": "",
+      "en": ""
+    },
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "бгъу",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "Amaltus (Корневые морфемы имен числительных, непродуктивные): девять; одна девятая; девятка"
+      }
+    ],
+    "notes": "бгъу \"девять\", ср. бгъуанэ \"одна девятая\" ( -анэ суффикс), нибгъу \"девятка\" (778)",
+    "legacy": {
+      "id": "M-AM-BGHU-RT-2",
+      "form": "бгъу",
+      "type": "lexical",
+      "origin": "AG-DICT-AMALTUS-INTEGRATION-2026",
+      "amaltusKey": "бгъу",
+      "amaltusFuncIndex": 2,
+      "amaltusCategory": "Корневые морфемы имен числительных, непродуктивные",
+      "amaltusRef": "778"
+    },
+    "wordClass": "numeral",
+    "productivity": "low",
+    "dialectEquivalents": {
+      "kabardian": "бгъу",
+      "adyghe": ""
+    }
+  },
+  {
+    "idStatus": "CONFIRMED",
+    "id": "M-AM-BGHUPSHCH-RT",
+    "form": "бгъупщ",
+    "ipa": "",
+    "gloss": "солома, просяная полова",
+    "role": "lexical_root",
+    "autonomy": "free",
+    "attachment": "free",
+    "dialectScope": "kabardian",
+    "translations": {
+      "tr": "",
+      "en": ""
+    },
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "бгъупщ",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "Amaltus (Корневые морфемы существительных, непродуктивные): солома, просяная полова"
+      }
+    ],
+    "notes": "бгъупщ \"солома, просяная полова\". (162)",
+    "legacy": {
+      "id": "M-AM-BGHUPSHCH-RT",
+      "form": "бгъупщ",
+      "type": "lexical",
+      "origin": "AG-DICT-AMALTUS-INTEGRATION-2026",
+      "amaltusKey": "бгъупщ",
+      "amaltusFuncIndex": 1,
+      "amaltusCategory": "Корневые морфемы существительных, непродуктивные",
+      "amaltusRef": "162"
+    },
+    "wordClass": "noun",
+    "productivity": "low",
+    "dialectEquivalents": {
+      "kabardian": "бгъупщ",
+      "adyghe": ""
+    }
+  },
+  {
+    "idStatus": "CONFIRMED",
+    "id": "M-AM-BGHUR-PRV",
+    "form": "бгъур-",
+    "ipa": "",
+    "gloss": "бгъур- означает нахождение сбоку, рядом: бгъуры-щIащ пристегнут сбоку (к лошади), бгъур-елъхьэ кладет сбоку, бгъуры-тын стоять рядом. Отрезо",
+    "role": "derivational",
+    "autonomy": "bound",
+    "attachment": "prefix",
+    "dialectScope": "kabardian",
+    "translations": {
+      "tr": "",
+      "en": ""
+    },
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "бгъур",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "Amaltus (Локативные превербы. Продуктивные префиксальные морфемы): бгъур- означает нахождение сбоку, рядом: бгъуры-щIащ пристегнут сбоку (к лошади), бгъур-елъхьэ кладет сбоку, бгъуры-тын стоять рядом."
+      }
+    ],
+    "notes": "бгъур- означает нахождение сбоку, рядом: бгъуры-щIащ пристегнут сбоку (к лошади), бгъур-елъхьэ кладет сбоку, бгъуры-тын стоять рядом. Отрезок преверба бгъу- восходит к именному корню бгъу бок, а -ры интерфикс.",
+    "legacy": {
+      "id": "M-AM-BGHUR-PRV",
+      "form": "бгъур-",
+      "type": "grammatical",
+      "origin": "AG-DICT-AMALTUS-INTEGRATION-2026",
+      "amaltusKey": "бгъур",
+      "amaltusFuncIndex": 1,
+      "amaltusCategory": "Локативные превербы. Продуктивные префиксальные морфемы",
+      "amaltusRef": null
+    },
+    "productivity": "high",
+    "dialectEquivalents": {
+      "kabardian": "бгъур-",
+      "adyghe": ""
+    }
+  },
+  {
+    "idStatus": "CONFIRMED",
+    "id": "M-AM-BGHE-RT",
+    "form": "бгъэ",
+    "ipa": "",
+    "gloss": "грудь; грудинка курицы, птицы",
+    "role": "lexical_root",
+    "autonomy": "free",
+    "attachment": "free",
+    "dialectScope": "kabardian",
+    "translations": {
+      "tr": "",
+      "en": ""
+    },
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "бгъэ",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "Amaltus (Корневые морфемы существительных, малопродуктивные): грудь; грудинка курицы, птицы"
+      }
+    ],
+    "notes": "бгъэ \"грудь\", ср. бгъэлыгубэ \"грудинка курицы, птицы\". (35)",
+    "legacy": {
+      "id": "M-AM-BGHE-RT",
+      "form": "бгъэ",
+      "type": "lexical",
+      "origin": "AG-DICT-AMALTUS-INTEGRATION-2026",
+      "amaltusKey": "бгъэ",
+      "amaltusFuncIndex": 1,
+      "amaltusCategory": "Корневые морфемы существительных, малопродуктивные",
+      "amaltusRef": "35"
+    },
+    "wordClass": "noun",
+    "productivity": "medium",
+    "dialectEquivalents": {
+      "kabardian": "бгъэ",
+      "adyghe": ""
+    }
+  },
+  {
+    "idStatus": "CONFIRMED",
+    "id": "M-AM-BGHE-RT-2",
+    "form": "бгъэ",
+    "ipa": "",
+    "gloss": "орел",
+    "role": "lexical_root",
+    "autonomy": "free",
+    "attachment": "free",
+    "dialectScope": "kabardian",
+    "translations": {
+      "tr": "",
+      "en": ""
+    },
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "бгъэ",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "Amaltus (Корневые морфемы существительных, непродуктивные): орел"
+      }
+    ],
+    "notes": "бгъэ \"орел\". (87)",
+    "legacy": {
+      "id": "M-AM-BGHE-RT-2",
+      "form": "бгъэ",
+      "type": "lexical",
+      "origin": "AG-DICT-AMALTUS-INTEGRATION-2026",
+      "amaltusKey": "бгъэ",
+      "amaltusFuncIndex": 2,
+      "amaltusCategory": "Корневые морфемы существительных, непродуктивные",
+      "amaltusRef": "87"
+    },
+    "wordClass": "noun",
+    "productivity": "low",
+    "dialectEquivalents": {
+      "kabardian": "бгъэ",
+      "adyghe": ""
+    }
+  },
+  {
+    "idStatus": "CONFIRMED",
+    "id": "M-AM-BGHE-RT-3",
+    "form": "бгъэ",
+    "ipa": "",
+    "gloss": "яловый, бесплодный, недостаток, слабый; слабый ветер; ветер; слабое зрение; глаз",
+    "role": "lexical_root",
+    "autonomy": "free",
+    "attachment": "free",
+    "dialectScope": "kabardian",
+    "translations": {
+      "tr": "",
+      "en": ""
+    },
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "бгъэ",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "Amaltus (Корневые морфемы прилагательных, непродуктивные): яловый, бесплодный, недостаток, слабый; слабый ветер; ветер; слабое зрение; глаз"
+      }
+    ],
+    "notes": "бгъэ \"яловый, бесплодный, недостаток, слабый\" жьыбгъэ \"слабый ветер\" ( жьы \"ветер\"), набгъэ \"слабое зрение\" ( нэ \"глаз\") (642)",
+    "legacy": {
+      "id": "M-AM-BGHE-RT-3",
+      "form": "бгъэ",
+      "type": "lexical",
+      "origin": "AG-DICT-AMALTUS-INTEGRATION-2026",
+      "amaltusKey": "бгъэ",
+      "amaltusFuncIndex": 3,
+      "amaltusCategory": "Корневые морфемы прилагательных, непродуктивные",
+      "amaltusRef": "642"
+    },
+    "wordClass": "adjective",
+    "productivity": "low",
+    "dialectEquivalents": {
+      "kabardian": "бгъэ",
+      "adyghe": ""
+    }
+  },
+  {
+    "idStatus": "CONFIRMED",
+    "id": "M-AM-BGHE-RT-4",
+    "form": "бгъэ-",
+    "ipa": "",
+    "gloss": "бгъэ- покрыть постройку (соломой, осокой и т. д.)",
+    "role": "lexical_root",
+    "autonomy": "bound",
+    "attachment": "unspecified",
+    "dialectScope": "kabardian",
+    "translations": {
+      "tr": "",
+      "en": ""
+    },
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "бгъэ",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "Amaltus (Глагольные корневые морфемы, малопродуктивные): бгъэ- покрыть постройку (соломой, осокой и т. д.)"
+      }
+    ],
+    "notes": "бгъэ- покрыть постройку (соломой, осокой и т. д.) (953)",
+    "legacy": {
+      "id": "M-AM-BGHE-RT-4",
+      "form": "бгъэ-",
+      "type": "lexical",
+      "origin": "AG-DICT-AMALTUS-INTEGRATION-2026",
+      "amaltusKey": "бгъэ",
+      "amaltusFuncIndex": 4,
+      "amaltusCategory": "Глагольные корневые морфемы, малопродуктивные",
+      "amaltusRef": "953"
+    },
+    "wordClass": "verb",
+    "productivity": "medium",
+    "dialectEquivalents": {
+      "kabardian": "бгъэ-",
+      "adyghe": ""
+    }
+  },
+  {
+    "idStatus": "CONFIRMED",
+    "id": "M-AM-BGHE-RT-5",
+    "form": "бгъэ-",
+    "ipa": "",
+    "gloss": "сердце; обидеться на кого - л.; обида, порицание",
+    "role": "lexical_root",
+    "autonomy": "bound",
+    "attachment": "unspecified",
+    "dialectScope": "kabardian",
+    "translations": {
+      "tr": "",
+      "en": ""
+    },
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "бгъэ",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "Amaltus (Глагольные корневые морфы, непродуктивные): сердце; обидеться на кого - л.; обида, порицание"
+      }
+    ],
+    "notes": "-бгъэ употребляется с префиксом е- , зэ- и в сочетании с именем гу \"сердце\": игу ебгъэн \"обидеться на кого - л.\", губгъэн \"обида, порицание\". (1010)",
+    "legacy": {
+      "id": "M-AM-BGHE-RT-5",
+      "form": "бгъэ-",
+      "type": "lexical",
+      "origin": "AG-DICT-AMALTUS-INTEGRATION-2026",
+      "amaltusKey": "бгъэ",
+      "amaltusFuncIndex": 5,
+      "amaltusCategory": "Глагольные корневые морфы, непродуктивные",
+      "amaltusRef": "1010"
+    },
+    "wordClass": "verb",
+    "productivity": "low",
+    "dialectEquivalents": {
+      "kabardian": "бгъэ-",
+      "adyghe": ""
+    }
+  },
+  {
+    "idStatus": "CONFIRMED",
+    "id": "M-AM-BGHE-RT-6",
+    "form": "бгъэ-",
+    "ipa": "",
+    "gloss": ": ( пэ",
+    "role": "lexical_root",
+    "autonomy": "bound",
+    "attachment": "unspecified",
+    "dialectScope": "kabardian",
+    "translations": {
+      "tr": "",
+      "en": ""
+    },
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "бгъэ",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "Amaltus (Глагольные корневые морфы, непродуктивные): : ( пэ"
+      }
+    ],
+    "notes": "-бгъэ пэбгъэн стремиться к чему - л.\": ( пэ \"перед, нос\"). (1011)",
+    "legacy": {
+      "id": "M-AM-BGHE-RT-6",
+      "form": "бгъэ-",
+      "type": "lexical",
+      "origin": "AG-DICT-AMALTUS-INTEGRATION-2026",
+      "amaltusKey": "бгъэ",
+      "amaltusFuncIndex": 6,
+      "amaltusCategory": "Глагольные корневые морфы, непродуктивные",
+      "amaltusRef": "1011"
+    },
+    "wordClass": "verb",
+    "productivity": "low",
+    "dialectEquivalents": {
+      "kabardian": "бгъэ-",
+      "adyghe": ""
+    }
+  },
+  {
+    "idStatus": "CONFIRMED",
+    "id": "M-AM-BGHEDY-PRV",
+    "form": "бгъэды-",
+    "ipa": "",
+    "gloss": "бгъэды- Первой стоит исходная форма префикса, за ним следует алломорф. Префикс показывает, что действие происходит около, вблизи, вплотную к",
+    "role": "derivational",
+    "autonomy": "bound",
+    "attachment": "prefix",
+    "dialectScope": "kabardian",
+    "translations": {
+      "tr": "",
+      "en": ""
+    },
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "бгъэды",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "Amaltus (Локативные превербы. Продуктивные префиксальные морфемы): бгъэды- Первой стоит исходная форма префикса, за ним следует алломорф. Префикс показывает, что действие происходит около, вблизи, впл"
+      },
+      {
+        "sourceId": "KCHYA_2VOL",
+        "locator": "s. 136",
+        "evidenceType": "bibliographic",
+        "verification": "verified_page",
+        "reviewNote": "KCHYA_2VOL s. 136 biçim doğrulaması (бгъэды-)."
+      }
+    ],
+    "notes": "бгъэды- Первой стоит исходная форма префикса, за ним следует алломорф. Префикс показывает, что действие происходит около, вблизи, вплотную к кому - чему - л., рядом с кем - чем - л. зэ-бгъэдэ-кIыжын разойтись, отойти друг от друга, развестись; бгъэды-зоху отгоняю от него, бгъэд-охьэ подходит к нему, бгъэдэ-тын стоять около, рядом, возле. Преверб бгъэдэ- образовался из бгъэ грудь + локативный преверб дэ - .",
+    "legacy": {
+      "id": "M-AM-BGHEDY-PRV",
+      "form": "бгъэды-",
+      "type": "grammatical",
+      "origin": "AG-DICT-AMALTUS-INTEGRATION-2026",
+      "amaltusKey": "бгъэды",
+      "amaltusFuncIndex": 1,
+      "amaltusCategory": "Локативные превербы. Продуктивные префиксальные морфемы",
+      "amaltusRef": null
+    },
+    "productivity": "high",
+    "dialectEquivalents": {
+      "kabardian": "бгъэды-",
+      "adyghe": ""
+    }
+  },
+  {
+    "idStatus": "CONFIRMED",
+    "id": "M-AM-BGY-RT",
+    "form": "бгы",
+    "ipa": "",
+    "gloss": "талия, поясница, перен. середина; полночь, середина ночи; ночь; хребет носа, переносица; нос",
+    "role": "lexical_root",
+    "autonomy": "free",
+    "attachment": "free",
+    "dialectScope": "kabardian",
+    "translations": {
+      "tr": "",
+      "en": ""
+    },
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "бгы",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "Amaltus (Корневые морфемы существительных, непродуктивные): талия, поясница, перен. середина; полночь, середина ночи; ночь; хребет носа, переносица; нос"
+      }
+    ],
+    "notes": "бгы \"талия, поясница, перен. середина\"; жэщыбг \"полночь, середина ночи\" ( жэщ \"ночь\"), пэбг \"хребет носа, переносица\" ( пэ \"нос\"). (85)",
+    "legacy": {
+      "id": "M-AM-BGY-RT",
+      "form": "бгы",
+      "type": "lexical",
+      "origin": "AG-DICT-AMALTUS-INTEGRATION-2026",
+      "amaltusKey": "бгы",
+      "amaltusFuncIndex": 1,
+      "amaltusCategory": "Корневые морфемы существительных, непродуктивные",
+      "amaltusRef": "85"
+    },
+    "wordClass": "noun",
+    "productivity": "low",
+    "dialectEquivalents": {
+      "kabardian": "бгы",
+      "adyghe": ""
+    }
+  },
+  {
+    "idStatus": "CONFIRMED",
+    "id": "M-AM-BGY-RT-2",
+    "form": "бгы",
+    "ipa": "",
+    "gloss": "возвышение, холм, обрыв, яр",
+    "role": "lexical_root",
+    "autonomy": "free",
+    "attachment": "free",
+    "dialectScope": "kabardian",
+    "translations": {
+      "tr": "",
+      "en": ""
+    },
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "бгы",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "Amaltus (Корневые морфемы существительных, непродуктивные): возвышение, холм, обрыв, яр"
+      }
+    ],
+    "notes": "бгы \"возвышение, холм, обрыв, яр\", ср. бгыIу то же. (86)",
+    "legacy": {
+      "id": "M-AM-BGY-RT-2",
+      "form": "бгы",
+      "type": "lexical",
+      "origin": "AG-DICT-AMALTUS-INTEGRATION-2026",
+      "amaltusKey": "бгы",
+      "amaltusFuncIndex": 2,
+      "amaltusCategory": "Корневые морфемы существительных, непродуктивные",
+      "amaltusRef": "86"
+    },
+    "wordClass": "noun",
+    "productivity": "low",
+    "dialectEquivalents": {
+      "kabardian": "бгы",
+      "adyghe": ""
+    }
+  },
+  {
+    "idStatus": "CONFIRMED",
+    "id": "M-AM-BGYED-PRV",
+    "form": "бгьэд-",
+    "ipa": "",
+    "gloss": "бгьэд- Первой стоит исходная форма префикса, за ним следует алломорф. Префикс показывает, что действие происходит около, вблизи, вплотную к ",
+    "role": "derivational",
+    "autonomy": "bound",
+    "attachment": "prefix",
+    "dialectScope": "kabardian",
+    "translations": {
+      "tr": "",
+      "en": ""
+    },
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "бгьэд",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "Amaltus (Локативные превербы. Продуктивные префиксальные морфемы): бгьэд- Первой стоит исходная форма префикса, за ним следует алломорф. Префикс показывает, что действие происходит около, вблизи, впло"
+      }
+    ],
+    "notes": "бгьэд- Первой стоит исходная форма префикса, за ним следует алломорф. Префикс показывает, что действие происходит около, вблизи, вплотную к кому - чему - л., рядом с кем - чем - л. зэ-бгъэдэ-кIыжын разойтись, отойти друг от друга, развестись; бгъэды-зоху отгоняю от него, бгъэд-охьэ подходит к нему, бгъэдэ-тын стоять около, рядом, возле. Преверб бгъэдэ- образовался из бгъэ грудь + локативный преверб дэ - .",
+    "legacy": {
+      "id": "M-AM-BGYED-PRV",
+      "form": "бгьэд-",
+      "type": "grammatical",
+      "origin": "AG-DICT-AMALTUS-INTEGRATION-2026",
+      "amaltusKey": "бгьэд",
+      "amaltusFuncIndex": 1,
+      "amaltusCategory": "Локативные превербы. Продуктивные префиксальные морфемы",
+      "amaltusRef": null
+    },
+    "productivity": "high",
+    "dialectEquivalents": {
+      "kabardian": "бгьэд-",
+      "adyghe": ""
+    }
+  },
+  {
+    "idStatus": "CONFIRMED",
+    "id": "M-AM-V-SFX",
+    "form": "-в",
+    "ipa": "",
+    "gloss": "щенок; собака",
+    "role": "derivational",
+    "autonomy": "bound",
+    "attachment": "suffix",
+    "dialectScope": "kabardian",
+    "translations": {
+      "tr": "",
+      "en": ""
+    },
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "в",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "Amaltus (Суффиксальные морфы. Непродуктивные): щенок; собака"
+      }
+    ],
+    "notes": "-в хьэ-в \"щенок\" ( хьэ \"собака\"),",
+    "legacy": {
+      "id": "M-AM-V-SFX",
+      "form": "-в",
+      "type": "grammatical",
+      "origin": "AG-DICT-AMALTUS-INTEGRATION-2026",
+      "amaltusKey": "в",
+      "amaltusFuncIndex": 2,
+      "amaltusCategory": "Суффиксальные морфы. Непродуктивные",
+      "amaltusRef": null
+    },
+    "productivity": "low",
+    "dialectEquivalents": {
+      "kabardian": "-в",
+      "adyghe": ""
+    }
+  },
+  {
+    "idStatus": "CONFIRMED",
+    "id": "M-AM-V-PFX",
+    "form": "в-",
+    "ipa": "",
+    "gloss": "в- см. префикс ф- .",
+    "role": "inflectional",
+    "autonomy": "bound",
+    "attachment": "prefix",
+    "dialectScope": "kabardian",
+    "translations": {
+      "tr": "",
+      "en": ""
+    },
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "в",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "Amaltus (Словоизменительные морфы. Личные префиксы): в- см. префикс ф- ."
+      },
+      {
+        "sourceId": "KCHYA_2VOL",
+        "locator": "s. 138",
+        "evidenceType": "bibliographic",
+        "verification": "verified_page",
+        "reviewNote": "KCHYA_2VOL s. 138 biçim doğrulaması (в-)."
+      }
+    ],
+    "notes": "в- см. префикс ф- .",
+    "legacy": {
+      "id": "M-AM-V-PFX",
+      "form": "в-",
+      "type": "grammatical",
+      "origin": "AG-DICT-AMALTUS-INTEGRATION-2026",
+      "amaltusKey": "в",
+      "amaltusFuncIndex": 3,
+      "amaltusCategory": "Словоизменительные морфы. Личные префиксы",
+      "amaltusRef": null
+    },
+    "dialectEquivalents": {
+      "kabardian": "в-",
+      "adyghe": ""
+    }
+  },
+  {
+    "idStatus": "CONFIRMED",
+    "id": "M-AM-VAGHUE-RT",
+    "form": "вагъуэ",
+    "ipa": "",
+    "gloss": "звезда",
+    "role": "lexical_root",
+    "autonomy": "free",
+    "attachment": "free",
+    "dialectScope": "kabardian",
+    "translations": {
+      "tr": "",
+      "en": ""
+    },
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "вагъуэ",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "Amaltus (Корневые морфемы существительных, непродуктивные): звезда"
+      }
+    ],
+    "notes": "вагъуэ \"звезда\" (122)",
+    "legacy": {
+      "id": "M-AM-VAGHUE-RT",
+      "form": "вагъуэ",
+      "type": "lexical",
+      "origin": "AG-DICT-AMALTUS-INTEGRATION-2026",
+      "amaltusKey": "вагъуэ",
+      "amaltusFuncIndex": 1,
+      "amaltusCategory": "Корневые морфемы существительных, непродуктивные",
+      "amaltusRef": "122"
+    },
+    "wordClass": "noun",
+    "productivity": "low",
+    "dialectEquivalents": {
+      "kabardian": "вагъуэ",
+      "adyghe": ""
+    }
+  },
+  {
+    "idStatus": "CONFIRMED",
+    "id": "M-AM-VAKQE-RT",
+    "form": "вакъэ",
+    "ipa": "",
+    "gloss": "обувь",
+    "role": "lexical_root",
+    "autonomy": "free",
+    "attachment": "free",
+    "dialectScope": "kabardian",
+    "translations": {
+      "tr": "",
+      "en": ""
+    },
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "вакъэ",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "Amaltus (Корневые морфемы существительных, непродуктивные): обувь"
+      }
+    ],
+    "notes": "вакъэ \"обувь\" (123)",
+    "legacy": {
+      "id": "M-AM-VAKQE-RT",
+      "form": "вакъэ",
+      "type": "lexical",
+      "origin": "AG-DICT-AMALTUS-INTEGRATION-2026",
+      "amaltusKey": "вакъэ",
+      "amaltusFuncIndex": 1,
+      "amaltusCategory": "Корневые морфемы существительных, непродуктивные",
+      "amaltusRef": "123"
+    },
+    "wordClass": "noun",
+    "productivity": "low",
+    "dialectEquivalents": {
+      "kabardian": "вакъэ",
+      "adyghe": ""
+    }
+  },
+  {
+    "idStatus": "CONFIRMED",
+    "id": "M-AM-VU-RT",
+    "form": "ву-",
+    "ipa": "",
+    "gloss": "гудеть; загудеть",
+    "role": "lexical_root",
+    "autonomy": "bound",
+    "attachment": "unspecified",
+    "dialectScope": "kabardian",
+    "translations": {
+      "tr": "",
+      "en": ""
+    },
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "ву",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "Amaltus (Глагольные корневые морфы, непродуктивные): гудеть; загудеть"
+      }
+    ],
+    "notes": "ву- \"гудеть\". Звукоподражательная основа. Ср. зэщIэвууэн \"загудеть\", где зэщIэ- префикс, -у интерфикс, -э суффикс. (1022)",
+    "legacy": {
+      "id": "M-AM-VU-RT",
+      "form": "ву-",
+      "type": "lexical",
+      "origin": "AG-DICT-AMALTUS-INTEGRATION-2026",
+      "amaltusKey": "ву",
+      "amaltusFuncIndex": 1,
+      "amaltusCategory": "Глагольные корневые морфы, непродуктивные",
+      "amaltusRef": "1022"
+    },
+    "wordClass": "verb",
+    "productivity": "low",
+    "dialectEquivalents": {
+      "kabardian": "ву-",
+      "adyghe": ""
+    }
+  },
+  {
+    "idStatus": "CONFIRMED",
+    "id": "M-AM-VY-RT",
+    "form": "вы",
+    "ipa": "",
+    "gloss": "вол, бык; подпорка, свая; дрова",
+    "role": "lexical_root",
+    "autonomy": "free",
+    "attachment": "free",
+    "dialectScope": "kabardian",
+    "translations": {
+      "tr": "",
+      "en": ""
+    },
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "вы",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "Amaltus (Корневые морфемы существительных, непродуктивные): вол, бык; подпорка, свая; дрова"
+      }
+    ],
+    "notes": "вы \"вол, бык\", ср. пхъэв \"подпорка, свая\" ( пхъэ \"дрова\"). (127)",
+    "legacy": {
+      "id": "M-AM-VY-RT",
+      "form": "вы",
+      "type": "lexical",
+      "origin": "AG-DICT-AMALTUS-INTEGRATION-2026",
+      "amaltusKey": "вы",
+      "amaltusFuncIndex": 1,
+      "amaltusCategory": "Корневые морфемы существительных, непродуктивные",
+      "amaltusRef": "127"
+    },
+    "wordClass": "noun",
+    "productivity": "low",
+    "dialectEquivalents": {
+      "kabardian": "вы",
+      "adyghe": ""
+    }
+  },
+  {
+    "idStatus": "CONFIRMED",
+    "id": "M-AM-VY-RT-2",
+    "form": "вы",
+    "ipa": "",
+    "gloss": "узкий, тесный; узкий; бок; толстый; устье, край; большой подъем ступни; толстый, полный (о человеке); неотесанный, невоспитанный",
+    "role": "lexical_root",
+    "autonomy": "free",
+    "attachment": "free",
+    "dialectScope": "kabardian",
+    "translations": {
+      "tr": "",
+      "en": ""
+    },
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "вы",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "Amaltus (Корневые морфемы прилагательных, непродуктивные): узкий, тесный; узкий; бок; толстый; устье, край; большой подъем ступни; толстый, полный (о человеке); неотесанный, невоспитанный"
+      }
+    ],
+    "notes": "-вы зэв \"узкий, тесный\". Отрезок зэ- , по - видимому, тот же зэ- , что в бгъузэ \"узкий\" (см. бгъу \"бок\"), Iув \"толстый\", где Iу \"устье, край\", лъэщхьэвэ \"большой подъем ступни\", тIыгурывэ разг. \"толстый, полный (о человеке)\" перен. \"неотесанный, невоспитанный\" (650)",
+    "legacy": {
+      "id": "M-AM-VY-RT-2",
+      "form": "вы",
+      "type": "lexical",
+      "origin": "AG-DICT-AMALTUS-INTEGRATION-2026",
+      "amaltusKey": "вы",
+      "amaltusFuncIndex": 2,
+      "amaltusCategory": "Корневые морфемы прилагательных, непродуктивные",
+      "amaltusRef": "650"
+    },
+    "wordClass": "adjective",
+    "productivity": "low",
+    "dialectEquivalents": {
+      "kabardian": "вы",
+      "adyghe": ""
+    }
+  },
+  {
+    "idStatus": "CONFIRMED",
+    "id": "M-AM-VY-RT-3",
+    "form": "вы-",
+    "ipa": "",
+    "gloss": "ставить; поставить, ставить что - л.; перестать; останови автобус",
+    "role": "lexical_root",
+    "autonomy": "bound",
+    "attachment": "unspecified",
+    "dialectScope": "kabardian",
+    "translations": {
+      "tr": "",
+      "en": ""
+    },
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "вы",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "Amaltus (Глагольные корневые морфемы, многовалентные): ставить; поставить, ставить что - л.; перестать; останови автобус"
+      }
+    ],
+    "notes": "-вы увын \"ставить\" ( у- префикс). гъэувын произносят и как гъувын \"поставить, ставить что - л. \". УвыIэн \"перестать\": УвыIэ – прекрати! Автобусыр къэгъэувыIэ – \"останови автобус\" (813)",
+    "legacy": {
+      "id": "M-AM-VY-RT-3",
+      "form": "вы-",
+      "type": "lexical",
+      "origin": "AG-DICT-AMALTUS-INTEGRATION-2026",
+      "amaltusKey": "вы",
+      "amaltusFuncIndex": 3,
+      "amaltusCategory": "Глагольные корневые морфемы, многовалентные",
+      "amaltusRef": "813"
+    },
+    "wordClass": "verb",
+    "productivity": "high",
+    "dialectEquivalents": {
+      "kabardian": "вы-",
+      "adyghe": ""
+    }
+  },
+  {
+    "idStatus": "CONFIRMED",
+    "id": "M-AM-VY-RT-4",
+    "form": "вы-",
+    "ipa": "",
+    "gloss": "таять, растаять, расплавиться; лед в горах тает, вода стекает вниз",
+    "role": "lexical_root",
+    "autonomy": "bound",
+    "attachment": "unspecified",
+    "dialectScope": "kabardian",
+    "translations": {
+      "tr": "",
+      "en": ""
+    },
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "вы",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "Amaltus (Глагольные корневые морфемы, многовалентные): таять, растаять, расплавиться; лед в горах тает, вода стекает вниз"
+      }
+    ],
+    "notes": "вы- \"таять, растаять, расплавиться\" къурш мылыр мэвыри, псыкIэ къежэх – \"лед в горах тает, вода стекает вниз\" (814)",
+    "legacy": {
+      "id": "M-AM-VY-RT-4",
+      "form": "вы-",
+      "type": "lexical",
+      "origin": "AG-DICT-AMALTUS-INTEGRATION-2026",
+      "amaltusKey": "вы",
+      "amaltusFuncIndex": 4,
+      "amaltusCategory": "Глагольные корневые морфемы, многовалентные",
+      "amaltusRef": "814"
+    },
+    "wordClass": "verb",
+    "productivity": "high",
+    "dialectEquivalents": {
+      "kabardian": "вы-",
+      "adyghe": ""
+    }
+  },
+  {
+    "idStatus": "CONFIRMED",
+    "id": "M-AM-VY-RT-5",
+    "form": "вы-",
+    "ipa": "",
+    "gloss": "просочиться; просочиться сквозь что - л.",
+    "role": "lexical_root",
+    "autonomy": "bound",
+    "attachment": "unspecified",
+    "dialectScope": "kabardian",
+    "translations": {
+      "tr": "",
+      "en": ""
+    },
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "вы",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "Amaltus (Глагольные корневые морфы, непродуктивные): просочиться; просочиться сквозь что - л."
+      }
+    ],
+    "notes": "-вы встречается в производных основах къривын \"просочиться\", къыпхивын, къыпхыривын \"просочиться сквозь что - л.\" (1023)",
+    "legacy": {
+      "id": "M-AM-VY-RT-5",
+      "form": "вы-",
+      "type": "lexical",
+      "origin": "AG-DICT-AMALTUS-INTEGRATION-2026",
+      "amaltusKey": "вы",
+      "amaltusFuncIndex": 5,
+      "amaltusCategory": "Глагольные корневые морфы, непродуктивные",
+      "amaltusRef": "1023"
+    },
+    "wordClass": "verb",
+    "productivity": "low",
+    "dialectEquivalents": {
+      "kabardian": "вы-",
+      "adyghe": ""
+    }
+  },
+  {
+    "idStatus": "CONFIRMED",
+    "id": "M-AM-VYNTS-RT",
+    "form": "вынц",
+    "ipa": "",
+    "gloss": "заросший; заросло густо",
+    "role": "lexical_root",
+    "autonomy": "free",
+    "attachment": "free",
+    "dialectScope": "kabardian",
+    "translations": {
+      "tr": "",
+      "en": ""
+    },
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "вынц",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "Amaltus (Корневые морфемы прилагательных, непродуктивные): заросший; заросло густо"
+      }
+    ],
+    "notes": "вынц \"заросший\" вынцу зэщIэкIащ \"заросло густо\". (651)",
+    "legacy": {
+      "id": "M-AM-VYNTS-RT",
+      "form": "вынц",
+      "type": "lexical",
+      "origin": "AG-DICT-AMALTUS-INTEGRATION-2026",
+      "amaltusKey": "вынц",
+      "amaltusFuncIndex": 1,
+      "amaltusCategory": "Корневые морфемы прилагательных, непродуктивные",
+      "amaltusRef": "651"
+    },
+    "wordClass": "adjective",
+    "productivity": "low",
+    "dialectEquivalents": {
+      "kabardian": "вынц",
+      "adyghe": ""
+    }
+  },
+  {
+    "idStatus": "CONFIRMED",
+    "id": "M-AM-VYRQH-SFX",
+    "form": "-вырхъ",
+    "ipa": "",
+    "gloss": "-вырхъ Встречается в цIынэ-вырхъ \"совсем сырой, очень непрочный.",
+    "role": "inflectional",
+    "autonomy": "bound",
+    "attachment": "suffix",
+    "dialectScope": "kabardian",
+    "translations": {
+      "tr": "",
+      "en": ""
+    },
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "вырхъ",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "Amaltus (Формообразующие суффиксы. Морфы, выражающие высокую степень проявления признака): -вырхъ Встречается в цIынэ-вырхъ \"совсем сырой, очень непрочный."
+      }
+    ],
+    "notes": "-вырхъ Встречается в цIынэ-вырхъ \"совсем сырой, очень непрочный.",
+    "legacy": {
+      "id": "M-AM-VYRQH-SFX",
+      "form": "-вырхъ",
+      "type": "grammatical",
+      "origin": "AG-DICT-AMALTUS-INTEGRATION-2026",
+      "amaltusKey": "вырхъ",
+      "amaltusFuncIndex": 1,
+      "amaltusCategory": "Формообразующие суффиксы. Морфы, выражающие высокую степень проявления признака",
+      "amaltusRef": null
+    },
+    "dialectEquivalents": {
+      "kabardian": "-вырхъ",
+      "adyghe": ""
+    }
+  },
+  {
+    "idStatus": "CONFIRMED",
+    "id": "M-AM-VE-RT",
+    "form": "вэ",
+    "ipa": "",
+    "gloss": "стог, скирда; ячмень",
+    "role": "lexical_root",
+    "autonomy": "free",
+    "attachment": "free",
+    "dialectScope": "kabardian",
+    "translations": {
+      "tr": "",
+      "en": ""
+    },
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "вэ",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "Amaltus (Корневые морфемы существительных, непродуктивные): стог, скирда; ячмень"
+      }
+    ],
+    "notes": "-вэ хьэвэ \"стог, скирда\" ( хьэ \"ячмень\"). (124)",
+    "legacy": {
+      "id": "M-AM-VE-RT",
+      "form": "вэ",
+      "type": "lexical",
+      "origin": "AG-DICT-AMALTUS-INTEGRATION-2026",
+      "amaltusKey": "вэ",
+      "amaltusFuncIndex": 1,
+      "amaltusCategory": "Корневые морфемы существительных, непродуктивные",
+      "amaltusRef": "124"
+    },
+    "wordClass": "noun",
+    "productivity": "low",
+    "dialectEquivalents": {
+      "kabardian": "вэ",
+      "adyghe": ""
+    }
+  },
+  {
+    "idStatus": "CONFIRMED",
+    "id": "M-AM-VE-RT-2",
+    "form": "вэ-",
+    "ipa": "",
+    "gloss": "пахать; пахота; если удод встретится – он зовет: выходи на пашню",
+    "role": "lexical_root",
+    "autonomy": "bound",
+    "attachment": "unspecified",
+    "dialectScope": "kabardian",
+    "translations": {
+      "tr": "",
+      "en": ""
+    },
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "вэ",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "Amaltus (Глагольные корневые морфемы, многовалентные): пахать; пахота; если удод встретится – он зовет: выходи на пашню"
+      }
+    ],
+    "notes": "вэ- вэн ( евэ ): щIы щхьэфэр пхъэIэщэкIэ къызэгъэдзэкIын \"пахать\". Вэн-сэн пахота с севом. ВакIуэ – \"пахота\": хьэрэхьупыр къыхуэзэхукIэ къоджэ: вакIуэ дэкI – \"если удод встретится – он зовет: выходи на пашню\". Вагъэбдзумэ – пласт вспаханной земли (811)",
+    "legacy": {
+      "id": "M-AM-VE-RT-2",
+      "form": "вэ-",
+      "type": "lexical",
+      "origin": "AG-DICT-AMALTUS-INTEGRATION-2026",
+      "amaltusKey": "вэ",
+      "amaltusFuncIndex": 2,
+      "amaltusCategory": "Глагольные корневые морфемы, многовалентные",
+      "amaltusRef": "811"
+    },
+    "wordClass": "verb",
+    "productivity": "high",
+    "dialectEquivalents": {
+      "kabardian": "вэ-",
+      "adyghe": ""
+    }
+  },
+  {
+    "idStatus": "CONFIRMED",
+    "id": "M-AM-VE-RT-3",
+    "form": "вэ-",
+    "ipa": "",
+    "gloss": "вариться, бродить, кипеть; кипеть",
+    "role": "lexical_root",
+    "autonomy": "bound",
+    "attachment": "unspecified",
+    "dialectScope": "kabardian",
+    "translations": {
+      "tr": "",
+      "en": ""
+    },
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "вэ",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "Amaltus (Глагольные корневые морфемы, многовалентные): вариться, бродить, кипеть; кипеть"
+      }
+    ],
+    "notes": "вэ- псы къэкъуалъэм хэлъурэ шхын гуэрыр хьэзыр хъун \"вариться, бродить, кипеть\", Лыр ва мясо сварилось; джэдыкIэ гъава – варёные яички. Къэвэн ( къовэ ) ткIуаткIуэ гуэр (псы) къэпщтыру бахъэ къихиху, къэкъуалъэу хъун: \"кипеть\". Шейр къовэ – чай кипит. Iусыпсыр къэващ – варево для скота готово. КIартоф схуэгъавэ – свари мне картофель. Лы гъава – вареное мясо. ХьэлIамэ гъава – блюдо из вареной муки. Слово хьэлIамэ употребляется как синоним понятия пустоты: ХьатIламэ! – шиш тебе! ХьэлIамэ гъава ухуэйкъэ – а не хочешь ли хатламы?! Къэвэн закипеть, его синоним къэкъуалъэ – бурлит, кипит. (812)",
+    "legacy": {
+      "id": "M-AM-VE-RT-3",
+      "form": "вэ-",
+      "type": "lexical",
+      "origin": "AG-DICT-AMALTUS-INTEGRATION-2026",
+      "amaltusKey": "вэ",
+      "amaltusFuncIndex": 3,
+      "amaltusCategory": "Глагольные корневые морфемы, многовалентные",
+      "amaltusRef": "812"
+    },
+    "wordClass": "verb",
+    "productivity": "high",
+    "dialectEquivalents": {
+      "kabardian": "вэ-",
+      "adyghe": ""
+    }
+  },
+  {
+    "idStatus": "CONFIRMED",
+    "id": "M-AM-VE-RT-4",
+    "form": "вэ-",
+    "ipa": "",
+    "gloss": "опоздать",
+    "role": "lexical_root",
+    "autonomy": "bound",
+    "attachment": "unspecified",
+    "dialectScope": "kabardian",
+    "translations": {
+      "tr": "",
+      "en": ""
+    },
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "вэ",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "Amaltus (Глагольные корневые морфы, непродуктивные): опоздать"
+      }
+    ],
+    "notes": "-вэ гувэн \"опоздать\". (1021)",
+    "legacy": {
+      "id": "M-AM-VE-RT-4",
+      "form": "вэ-",
+      "type": "lexical",
+      "origin": "AG-DICT-AMALTUS-INTEGRATION-2026",
+      "amaltusKey": "вэ",
+      "amaltusFuncIndex": 5,
+      "amaltusCategory": "Глагольные корневые морфы, непродуктивные",
+      "amaltusRef": "1021"
+    },
+    "wordClass": "verb",
+    "productivity": "low",
+    "dialectEquivalents": {
+      "kabardian": "вэ-",
+      "adyghe": ""
+    }
+  },
+  {
+    "idStatus": "CONFIRMED",
+    "id": "M-AM-VEN-RT",
+    "form": "вэн",
+    "ipa": "",
+    "gloss": "помет; помет рогатого скота; вол",
+    "role": "lexical_root",
+    "autonomy": "free",
+    "attachment": "free",
+    "dialectScope": "kabardian",
+    "translations": {
+      "tr": "",
+      "en": ""
+    },
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "вэн",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "Amaltus (Корневые морфемы существительных, непродуктивные): помет; помет рогатого скота; вол"
+      }
+    ],
+    "notes": "вэн- употребляется только в сочетании с основой вей \"помет\": вэнвей \"помет рогатого скота\". Может быть, вэн фонетический вариант основы вы \"вол\". (125)",
+    "legacy": {
+      "id": "M-AM-VEN-RT",
+      "form": "вэн",
+      "type": "lexical",
+      "origin": "AG-DICT-AMALTUS-INTEGRATION-2026",
+      "amaltusKey": "вэн",
+      "amaltusFuncIndex": 1,
+      "amaltusCategory": "Корневые морфемы существительных, непродуктивные",
+      "amaltusRef": "125"
+    },
+    "wordClass": "noun",
+    "productivity": "low",
+    "dialectEquivalents": {
+      "kabardian": "вэн",
+      "adyghe": ""
+    }
+  },
+  {
+    "idStatus": "CONFIRMED",
+    "id": "M-AM-VESE-RT",
+    "form": "вэсэ",
+    "ipa": "",
+    "gloss": "позавчера; ночь; день; вечер; позавчера ночью; вчера",
+    "role": "lexical_root",
+    "autonomy": "free",
+    "attachment": "free",
+    "dialectScope": "kabardian",
+    "translations": {
+      "tr": "",
+      "en": ""
+    },
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "вэсэ",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "Amaltus (Корневые морфемы наречий): позавчера; ночь; день; вечер; позавчера ночью; вчера"
+      }
+    ],
+    "notes": "вэсэ- вэсэ \"позавчера\", вэсэ- выступает в сочетании с именными основами жэщ \"ночь\", махуэ \"день\", пшыхь \"вечер\": вэсэжэщ \"позавчера ночью\"; вэсэ- допустимо расчленить на вэ- и сэ- и последний увязать с элементом -сэ в дыгъуасэ \"вчера\". (1271)",
+    "legacy": {
+      "id": "M-AM-VESE-RT",
+      "form": "вэсэ",
+      "type": "lexical",
+      "origin": "AG-DICT-AMALTUS-INTEGRATION-2026",
+      "amaltusKey": "вэсэ",
+      "amaltusFuncIndex": 1,
+      "amaltusCategory": "Корневые морфемы наречий",
+      "amaltusRef": "1271"
+    },
+    "wordClass": "adverb",
+    "dialectEquivalents": {
+      "kabardian": "вэсэ",
+      "adyghe": ""
+    }
+  },
+  {
+    "idStatus": "CONFIRMED",
+    "id": "M-AM-GA-SFX",
+    "form": "-га",
+    "ipa": "",
+    "gloss": "высокий; нога; гордый; возвышенность, вершина",
+    "role": "derivational",
+    "autonomy": "bound",
+    "attachment": "suffix",
+    "dialectScope": "kabardian",
+    "translations": {
+      "tr": "",
+      "en": ""
+    },
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "га",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "Amaltus (Непродуктивные суффиксальные морфы): высокий; нога; гордый; возвышенность, вершина"
+      }
+    ],
+    "notes": "-га лъа-гэ \"высокий\" от лъэ \"нога\", па-гэ \"гордый\". В суффиксе гласный э переходит в а при образовании существительных, например, лъэ-га-пIэ \"возвышенность, вершина\".",
+    "legacy": {
+      "id": "M-AM-GA-SFX",
+      "form": "-га",
+      "type": "grammatical",
+      "origin": "AG-DICT-AMALTUS-INTEGRATION-2026",
+      "amaltusKey": "га",
+      "amaltusFuncIndex": 1,
+      "amaltusCategory": "Непродуктивные суффиксальные морфы",
+      "amaltusRef": null
+    },
+    "productivity": "low",
+    "dialectEquivalents": {
+      "kabardian": "-га",
+      "adyghe": ""
+    }
+  },
+  {
+    "idStatus": "CONFIRMED",
+    "id": "M-AM-GU-RT",
+    "form": "гу",
+    "ipa": "",
+    "gloss": "сердце; тоска, горе; трудный; сохнуть; добро, приятное дело; слабодушный; отчаяться",
+    "role": "lexical_root",
+    "autonomy": "free",
+    "attachment": "free",
+    "dialectScope": "kabardian",
+    "translations": {
+      "tr": "",
+      "en": ""
+    },
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "гу",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "Amaltus (Корневые морфемы существительных, многовалентные): сердце; тоска, горе; трудный; сохнуть; добро, приятное дело; слабодушный; отчаяться"
+      }
+    ],
+    "notes": "гу \"сердце\": гугъу \"тоска, горе\", \"трудный\" ( гъу- \"сохнуть\"), гуапэ \"добро, приятное дело\", гуджэ \"слабодушный\", гужьеин \"отчаяться\", ( -жьей уменьшительный суффикс) (4)",
+    "legacy": {
+      "id": "M-AM-GU-RT",
+      "form": "гу",
+      "type": "lexical",
+      "origin": "AG-DICT-AMALTUS-INTEGRATION-2026",
+      "amaltusKey": "гу",
+      "amaltusFuncIndex": 1,
+      "amaltusCategory": "Корневые морфемы существительных, многовалентные",
+      "amaltusRef": "4"
+    },
+    "wordClass": "noun",
+    "productivity": "high",
+    "dialectEquivalents": {
+      "kabardian": "гу",
+      "adyghe": ""
+    }
+  },
+  {
+    "idStatus": "CONFIRMED",
+    "id": "M-AM-GU-RT-2",
+    "form": "гу",
+    "ipa": "",
+    "gloss": "телега, арба, подвода, экипаж; навес, сарай; арба",
+    "role": "lexical_root",
+    "autonomy": "free",
+    "attachment": "free",
+    "dialectScope": "kabardian",
+    "translations": {
+      "tr": "",
+      "en": ""
+    },
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "гу",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "Amaltus (Корневые морфемы существительных, малопродуктивные): телега, арба, подвода, экипаж; навес, сарай; арба"
+      }
+    ],
+    "notes": "гу \"телега, арба, подвода, экипаж\": гуэщ \"навес, сарай\" ( -щ суффикс), гуимэ уст. \"арба\" (о -и-мэ см. стр. 238). (37)",
+    "legacy": {
+      "id": "M-AM-GU-RT-2",
+      "form": "гу",
+      "type": "lexical",
+      "origin": "AG-DICT-AMALTUS-INTEGRATION-2026",
+      "amaltusKey": "гу",
+      "amaltusFuncIndex": 2,
+      "amaltusCategory": "Корневые морфемы существительных, малопродуктивные",
+      "amaltusRef": "37"
+    },
+    "wordClass": "noun",
+    "productivity": "medium",
+    "dialectEquivalents": {
+      "kabardian": "гу",
+      "adyghe": ""
+    }
+  },
+  {
+    "idStatus": "CONFIRMED",
+    "id": "M-AM-GU-RT-3",
+    "form": "гу",
+    "ipa": "",
+    "gloss": "поле; широкий; поверхность земли; земля; ладонь; язык; небесный, небо; атмосфера; центр; душа; глаз; лицо; верх, поверхность чего - л.",
+    "role": "lexical_root",
+    "autonomy": "free",
+    "attachment": "free",
+    "dialectScope": "kabardian",
+    "translations": {
+      "tr": "",
+      "en": ""
+    },
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "гу",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "Amaltus (Корневые морфемы существительных, непродуктивные): поле; широкий; поверхность земли; земля; ладонь; язык; небесный, небо; атмосфера; центр; душа; глаз; лицо; верх, поверхность чего - л."
+      }
+    ],
+    "notes": "гу- губгъуэ \"поле\", бгъуэ \"широкий\", щIыгу \"поверхность земли\" ( щIы \"земля\"), Iэгу \"ладонь\", Iэгуэ пятерня (ладонь и пальцы), бзэгу \"язык\", уэгу \"небесный, небо\" ( уэ \"атмосфера\"), уэфэгу то же, гупсэ \"центр\" ( псэ \"душа\"). В комплексе с нэ \"глаз\" согласный гу корня -гу имеет фонетические варианты кIу и Iу : нэкIу \"лицо\", нэIу то же. Согласный кIу абруптивная пара звонкого гу , а Iу- рефлекс звука кIу . Возможно, элемент Iу основы щIыIу \"верх, поверхность чего - л.\" увязывается с -гу (140)",
+    "legacy": {
+      "id": "M-AM-GU-RT-3",
+      "form": "гу",
+      "type": "lexical",
+      "origin": "AG-DICT-AMALTUS-INTEGRATION-2026",
+      "amaltusKey": "гу",
+      "amaltusFuncIndex": 3,
+      "amaltusCategory": "Корневые морфемы существительных, непродуктивные",
+      "amaltusRef": "140"
+    },
+    "wordClass": "noun",
+    "productivity": "low",
+    "dialectEquivalents": {
+      "kabardian": "гу",
+      "adyghe": ""
+    }
+  },
+  {
+    "idStatus": "CONFIRMED",
+    "id": "M-AM-GU-RT-4",
+    "form": "гу-",
+    "ipa": "",
+    "gloss": "загнать, запихнуть что - л. куда - л. во что - л.; затупить, притупить; толочь",
+    "role": "lexical_root",
+    "autonomy": "bound",
+    "attachment": "unspecified",
+    "dialectScope": "kabardian",
+    "translations": {
+      "tr": "",
+      "en": ""
+    },
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "гу",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "Amaltus (Глагольные корневые морфемы, многовалентные): загнать, запихнуть что - л. куда - л. во что - л.; затупить, притупить; толочь"
+      }
+    ],
+    "notes": "-гу употребляется с локальными превербами: игуэн \"загнать, запихнуть что - л. куда - л. во что - л.\", Iугуэн \"затупить, притупить\", гун \"толочь\" (816)",
+    "legacy": {
+      "id": "M-AM-GU-RT-4",
+      "form": "гу-",
+      "type": "lexical",
+      "origin": "AG-DICT-AMALTUS-INTEGRATION-2026",
+      "amaltusKey": "гу",
+      "amaltusFuncIndex": 4,
+      "amaltusCategory": "Глагольные корневые морфемы, многовалентные",
+      "amaltusRef": "816"
+    },
+    "wordClass": "verb",
+    "productivity": "high",
+    "dialectEquivalents": {
+      "kabardian": "гу-",
+      "adyghe": ""
+    }
+  },
+  {
+    "idStatus": "CONFIRMED",
+    "id": "M-AM-GU-RT-5",
+    "form": "гу-",
+    "ipa": "",
+    "gloss": "задержаться",
+    "role": "lexical_root",
+    "autonomy": "bound",
+    "attachment": "unspecified",
+    "dialectScope": "kabardian",
+    "translations": {
+      "tr": "",
+      "en": ""
+    },
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "гу",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "Amaltus (Глагольные корневые морфы, непродуктивные): задержаться"
+      }
+    ],
+    "notes": "гу- гувэн \"задержаться\", \"задержаться\". (1027)",
+    "legacy": {
+      "id": "M-AM-GU-RT-5",
+      "form": "гу-",
+      "type": "lexical",
+      "origin": "AG-DICT-AMALTUS-INTEGRATION-2026",
+      "amaltusKey": "гу",
+      "amaltusFuncIndex": 6,
+      "amaltusCategory": "Глагольные корневые морфы, непродуктивные",
+      "amaltusRef": "1027"
+    },
+    "wordClass": "verb",
+    "productivity": "low",
+    "dialectEquivalents": {
+      "kabardian": "гу-",
+      "adyghe": ""
+    }
+  },
+  {
+    "idStatus": "CONFIRMED",
+    "id": "M-AM-GU-PRV",
+    "form": "гу-",
+    "ipa": "",
+    "gloss": "гу- Преверб выражает нахождение рядом, сбоку: гуэ-тын быть приставленным сбоку, гу-зодэ пришиваю что - л. к чему - л. сбоку, гу-и-тхъащ отор",
+    "role": "derivational",
+    "autonomy": "bound",
+    "attachment": "prefix",
+    "dialectScope": "kabardian",
+    "translations": {
+      "tr": "",
+      "en": ""
+    },
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "гу",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "Amaltus (Локативные превербы. Продуктивные префиксальные морфемы): гу- Преверб выражает нахождение рядом, сбоку: гуэ-тын быть приставленным сбоку, гу-зодэ пришиваю что - л. к чему - л. сбоку, гу-и-тхъ"
+      },
+      {
+        "sourceId": "KCHYA_2VOL",
+        "locator": "s. 205",
+        "evidenceType": "bibliographic",
+        "verification": "verified_page",
+        "reviewNote": "KCHYA_2VOL s. 205 biçim doğrulaması (гу-)."
+      }
+    ],
+    "notes": "гу- Преверб выражает нахождение рядом, сбоку: гуэ-тын быть приставленным сбоку, гу-зодэ пришиваю что - л. к чему - л. сбоку, гу-и-тхъащ оторвал сбоку, гуэ-шын делить на части.",
+    "legacy": {
+      "id": "M-AM-GU-PRV",
+      "form": "гу-",
+      "type": "grammatical",
+      "origin": "AG-DICT-AMALTUS-INTEGRATION-2026",
+      "amaltusKey": "гу",
+      "amaltusFuncIndex": 7,
+      "amaltusCategory": "Локативные превербы. Продуктивные префиксальные морфемы",
+      "amaltusRef": null
+    },
+    "productivity": "high",
+    "dialectEquivalents": {
+      "kabardian": "гу-",
+      "adyghe": ""
+    }
+  },
+  {
+    "idStatus": "CONFIRMED",
+    "id": "M-AM-GUA-SFX",
+    "form": "-гуа",
+    "ipa": "",
+    "gloss": "-гуа см. суффикс –гуэ- .",
+    "role": "derivational",
+    "autonomy": "bound",
+    "attachment": "suffix",
+    "dialectScope": "kabardian",
+    "translations": {
+      "tr": "",
+      "en": ""
+    },
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "гуа",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "Amaltus (Суффиксальные морфы, образующие имена прилагательные от основ существительных. Продуктивные и малопродуктивные): -гуа см. суффикс –гуэ- ."
+      }
+    ],
+    "notes": "-гуа см. суффикс –гуэ- .",
+    "legacy": {
+      "id": "M-AM-GUA-SFX",
+      "form": "-гуа",
+      "type": "grammatical",
+      "origin": "AG-DICT-AMALTUS-INTEGRATION-2026",
+      "amaltusKey": "гуа",
+      "amaltusFuncIndex": 1,
+      "amaltusCategory": "Суффиксальные морфы, образующие имена прилагательные от основ существительных. Продуктивные и малопродуктивные",
+      "amaltusRef": null
+    },
+    "productivity": "medium",
+    "dialectEquivalents": {
+      "kabardian": "-гуа",
+      "adyghe": ""
+    }
+  },
+  {
+    "idStatus": "CONFIRMED",
+    "id": "M-AM-GUAZHE-RT",
+    "form": "гуажьэ",
+    "ipa": "",
+    "gloss": "колено; нога",
+    "role": "lexical_root",
+    "autonomy": "free",
+    "attachment": "free",
+    "dialectScope": "kabardian",
+    "translations": {
+      "tr": "",
+      "en": ""
+    },
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "гуажьэ",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "Amaltus (Корневые морфемы существительных, непродуктивные): колено; нога"
+      }
+    ],
+    "notes": "-гуажьэ лъэгуажьэ \"колено\" ( лъэ \"нога\"). (129)",
+    "legacy": {
+      "id": "M-AM-GUAZHE-RT",
+      "form": "гуажьэ",
+      "type": "lexical",
+      "origin": "AG-DICT-AMALTUS-INTEGRATION-2026",
+      "amaltusKey": "гуажьэ",
+      "amaltusFuncIndex": 1,
+      "amaltusCategory": "Корневые морфемы существительных, непродуктивные",
+      "amaltusRef": "129"
+    },
+    "wordClass": "noun",
+    "productivity": "low",
+    "dialectEquivalents": {
+      "kabardian": "гуажьэ",
+      "adyghe": ""
+    }
+  },
+  {
+    "idStatus": "CONFIRMED",
+    "id": "M-AM-GUANE-RT",
+    "form": "гуанэ",
+    "ipa": "",
+    "gloss": "сук, сучок",
+    "role": "lexical_root",
+    "autonomy": "free",
+    "attachment": "free",
+    "dialectScope": "kabardian",
+    "translations": {
+      "tr": "",
+      "en": ""
+    },
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "гуанэ",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "Amaltus (Корневые морфемы существительных, непродуктивные): сук, сучок"
+      }
+    ],
+    "notes": "гуанэ \"сук, сучок\". Возможно, элемент нэ < мэ является детерминативным суффиксом. (130)",
+    "legacy": {
+      "id": "M-AM-GUANE-RT",
+      "form": "гуанэ",
+      "type": "lexical",
+      "origin": "AG-DICT-AMALTUS-INTEGRATION-2026",
+      "amaltusKey": "гуанэ",
+      "amaltusFuncIndex": 1,
+      "amaltusCategory": "Корневые морфемы существительных, непродуктивные",
+      "amaltusRef": "130"
+    },
+    "wordClass": "noun",
+    "productivity": "low",
+    "dialectEquivalents": {
+      "kabardian": "гуанэ",
+      "adyghe": ""
+    }
+  },
+  {
+    "idStatus": "CONFIRMED",
+    "id": "M-AM-GUARTSE-RT",
+    "form": "гуарцэ",
+    "ipa": "",
+    "gloss": "кизяк",
+    "role": "lexical_root",
+    "autonomy": "free",
+    "attachment": "free",
+    "dialectScope": "kabardian",
+    "translations": {
+      "tr": "",
+      "en": ""
+    },
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "гуарцэ",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "Amaltus (Корневые морфемы существительных, непродуктивные): кизяк"
+      }
+    ],
+    "notes": "гуарцэ \"кизяк\". (131)",
+    "legacy": {
+      "id": "M-AM-GUARTSE-RT",
+      "form": "гуарцэ",
+      "type": "lexical",
+      "origin": "AG-DICT-AMALTUS-INTEGRATION-2026",
+      "amaltusKey": "гуарцэ",
+      "amaltusFuncIndex": 1,
+      "amaltusCategory": "Корневые морфемы существительных, непродуктивные",
+      "amaltusRef": "131"
+    },
+    "wordClass": "noun",
+    "productivity": "low",
+    "dialectEquivalents": {
+      "kabardian": "гуарцэ",
+      "adyghe": ""
+    }
+  },
+  {
+    "idStatus": "CONFIRMED",
+    "id": "M-AM-GUAQHUE-RT",
+    "form": "гуахъуэ",
+    "ipa": "",
+    "gloss": "вилы, вилка; напарник; палец (руки)",
+    "role": "lexical_root",
+    "autonomy": "free",
+    "attachment": "free",
+    "dialectScope": "kabardian",
+    "translations": {
+      "tr": "",
+      "en": ""
+    },
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "гуахъуэ",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "Amaltus (Корневые морфемы существительных, непродуктивные): вилы, вилка; напарник; палец (руки)"
+      }
+    ],
+    "notes": "гуахъуэ \"вилы, вилка\". Допустимо сравнить отрезок гуэ с гуэ основы гуэгъу \"напарник\", а хъуэ с хъуэ в основе Iэпхъуамбэ \"палец (руки)\". (132)",
+    "legacy": {
+      "id": "M-AM-GUAQHUE-RT",
+      "form": "гуахъуэ",
+      "type": "lexical",
+      "origin": "AG-DICT-AMALTUS-INTEGRATION-2026",
+      "amaltusKey": "гуахъуэ",
+      "amaltusFuncIndex": 1,
+      "amaltusCategory": "Корневые морфемы существительных, непродуктивные",
+      "amaltusRef": "132"
+    },
+    "wordClass": "noun",
+    "productivity": "low",
+    "dialectEquivalents": {
+      "kabardian": "гуахъуэ",
+      "adyghe": ""
+    }
+  },
+  {
+    "idStatus": "CONFIRMED",
+    "id": "M-AM-GUASHCH1E-RT",
+    "form": "гуащӀэ",
+    "ipa": "",
+    "gloss": "сила, крепкий, кислый; немощный, хилый; осилить",
+    "role": "lexical_root",
+    "autonomy": "free",
+    "attachment": "free",
+    "dialectScope": "kabardian",
+    "translations": {
+      "tr": "",
+      "en": ""
+    },
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "гуащIэ",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "Amaltus (Корневые морфемы существительных, непродуктивные): сила, крепкий, кислый; немощный, хилый; осилить"
+      }
+    ],
+    "notes": "гуащIэ \"сила, крепкий, кислый\" гуэщIаджэ \"немощный, хилый\", угуэщIын \"осилить\" ( у- префикс). (134)",
+    "legacy": {
+      "id": "M-AM-GUASHCH1E-RT",
+      "form": "гуащӀэ",
+      "type": "lexical",
+      "origin": "AG-DICT-AMALTUS-INTEGRATION-2026",
+      "amaltusKey": "гуащIэ",
+      "amaltusFuncIndex": 1,
+      "amaltusCategory": "Корневые морфемы существительных, непродуктивные",
+      "amaltusRef": "134"
+    },
+    "wordClass": "noun",
+    "productivity": "low",
+    "dialectEquivalents": {
+      "kabardian": "гуащӀэ",
+      "adyghe": ""
+    }
+  },
+  {
+    "idStatus": "CONFIRMED",
+    "id": "M-AM-GUASHCHE-RT",
+    "form": "гуащэ",
+    "ipa": "",
+    "gloss": "свекровь, княгиня, княжна",
+    "role": "lexical_root",
+    "autonomy": "free",
+    "attachment": "free",
+    "dialectScope": "kabardian",
+    "translations": {
+      "tr": "",
+      "en": ""
+    },
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "гуащэ",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "Amaltus (Корневые морфемы существительных, непродуктивные): свекровь, княгиня, княжна"
+      }
+    ],
+    "notes": "гуащэ \"свекровь, княгиня, княжна\". (133)",
+    "legacy": {
+      "id": "M-AM-GUASHCHE-RT",
+      "form": "гуащэ",
+      "type": "lexical",
+      "origin": "AG-DICT-AMALTUS-INTEGRATION-2026",
+      "amaltusKey": "гуащэ",
+      "amaltusFuncIndex": 1,
+      "amaltusCategory": "Корневые морфемы существительных, непродуктивные",
+      "amaltusRef": "133"
+    },
+    "wordClass": "noun",
+    "productivity": "low",
+    "dialectEquivalents": {
+      "kabardian": "гуащэ",
+      "adyghe": ""
+    }
+  },
+  {
+    "idStatus": "CONFIRMED",
+    "id": "M-AM-GUZHER-RT",
+    "form": "гужьэр",
+    "ipa": "",
+    "gloss": "узор, рисунок",
+    "role": "lexical_root",
+    "autonomy": "free",
+    "attachment": "free",
+    "dialectScope": "kabardian",
+    "translations": {
+      "tr": "",
+      "en": ""
+    },
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "гужьэр",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "Amaltus (Корневые морфемы существительных, непродуктивные): узор, рисунок"
+      }
+    ],
+    "notes": "гужьэр \"узор, рисунок\". (141)",
+    "legacy": {
+      "id": "M-AM-GUZHER-RT",
+      "form": "гужьэр",
+      "type": "lexical",
+      "origin": "AG-DICT-AMALTUS-INTEGRATION-2026",
+      "amaltusKey": "гужьэр",
+      "amaltusFuncIndex": 1,
+      "amaltusCategory": "Корневые морфемы существительных, непродуктивные",
+      "amaltusRef": "141"
+    },
+    "wordClass": "noun",
+    "productivity": "low",
+    "dialectEquivalents": {
+      "kabardian": "гужьэр",
+      "adyghe": ""
+    }
+  },
+  {
+    "idStatus": "CONFIRMED",
+    "id": "M-AM-GULH-RT",
+    "form": "гулъ",
+    "ipa": "",
+    "gloss": "цветок",
+    "role": "lexical_root",
+    "autonomy": "free",
+    "attachment": "free",
+    "dialectScope": "kabardian",
+    "translations": {
+      "tr": "",
+      "en": ""
+    },
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "гулъ",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "Amaltus (Корневые морфемы существительных, непродуктивные): цветок"
+      }
+    ],
+    "notes": "гулъ \"цветок\". (142)",
+    "legacy": {
+      "id": "M-AM-GULH-RT",
+      "form": "гулъ",
+      "type": "lexical",
+      "origin": "AG-DICT-AMALTUS-INTEGRATION-2026",
+      "amaltusKey": "гулъ",
+      "amaltusFuncIndex": 1,
+      "amaltusCategory": "Корневые морфемы существительных, непродуктивные",
+      "amaltusRef": "142"
+    },
+    "wordClass": "noun",
+    "productivity": "low",
+    "dialectEquivalents": {
+      "kabardian": "гулъ",
+      "adyghe": ""
+    }
+  },
+  {
+    "idStatus": "CONFIRMED",
+    "id": "M-AM-GULH-RT-2",
+    "form": "гулъ",
+    "ipa": "",
+    "gloss": "почка; слива; сердце, сердцевина; лежать",
+    "role": "lexical_root",
+    "autonomy": "free",
+    "attachment": "free",
+    "dialectScope": "kabardian",
+    "translations": {
+      "tr": "",
+      "en": ""
+    },
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "гулъ",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "Amaltus (Корневые морфемы существительных, непродуктивные): почка; слива; сердце, сердцевина; лежать"
+      }
+    ],
+    "notes": "гулъ \"почка\", ср. пхъэгулъ \"слива\". Возможно, гулъ состоит из гу \"сердце, сердцевина\" и лъы- \"лежать\". (143)",
+    "legacy": {
+      "id": "M-AM-GULH-RT-2",
+      "form": "гулъ",
+      "type": "lexical",
+      "origin": "AG-DICT-AMALTUS-INTEGRATION-2026",
+      "amaltusKey": "гулъ",
+      "amaltusFuncIndex": 2,
+      "amaltusCategory": "Корневые морфемы существительных, непродуктивные",
+      "amaltusRef": "143"
+    },
+    "wordClass": "noun",
+    "productivity": "low",
+    "dialectEquivalents": {
+      "kabardian": "гулъ",
+      "adyghe": ""
+    }
+  },
+  {
+    "idStatus": "CONFIRMED",
+    "id": "M-AM-GUR-PFX",
+    "form": "гур-",
+    "ipa": "",
+    "gloss": "внутреннее, сердечное понимание",
+    "role": "derivational",
+    "autonomy": "bound",
+    "attachment": "prefix",
+    "dialectScope": "kabardian",
+    "translations": {
+      "tr": "",
+      "en": ""
+    },
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "гур",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "Amaltus (Непродуктивные префиксальные морфы): внутреннее, сердечное понимание"
+      }
+    ],
+    "notes": "гур- Выражает понятие \"внутреннее, сердечное понимание\": зэ-гуры-Iуэн договориться между собой, ужиться, гур-игъэIуащI он ему объяснил, растолковал то, къыгурыIуэжын осознать что - л. Преверб гуры- образует глагольную основу только от одного корня Iуэ- понять, говорить. Элемент -ры- в превербе - фонетическое наращение.",
+    "legacy": {
+      "id": "M-AM-GUR-PFX",
+      "form": "гур-",
+      "type": "grammatical",
+      "origin": "AG-DICT-AMALTUS-INTEGRATION-2026",
+      "amaltusKey": "гур",
+      "amaltusFuncIndex": 1,
+      "amaltusCategory": "Непродуктивные префиксальные морфы",
+      "amaltusRef": null
+    },
+    "productivity": "low",
+    "dialectEquivalents": {
+      "kabardian": "гур-",
+      "adyghe": ""
+    }
+  },
+  {
+    "idStatus": "CONFIRMED",
+    "id": "M-AM-GURYM-RT",
+    "form": "гурым-",
+    "ipa": "",
+    "gloss": "стонать; гнев",
+    "role": "lexical_root",
+    "autonomy": "bound",
+    "attachment": "unspecified",
+    "dialectScope": "kabardian",
+    "translations": {
+      "tr": "",
+      "en": ""
+    },
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "гурым",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "Amaltus (Глагольные корневые морфы, непродуктивные): стонать; гнев"
+      }
+    ],
+    "notes": "гурым- \"стонать; гнев\" (1028)",
+    "legacy": {
+      "id": "M-AM-GURYM-RT",
+      "form": "гурым-",
+      "type": "lexical",
+      "origin": "AG-DICT-AMALTUS-INTEGRATION-2026",
+      "amaltusKey": "гурым",
+      "amaltusFuncIndex": 1,
+      "amaltusCategory": "Глагольные корневые морфы, непродуктивные",
+      "amaltusRef": "1028"
+    },
+    "wordClass": "verb",
+    "productivity": "low",
+    "dialectEquivalents": {
+      "kabardian": "гурым-",
+      "adyghe": ""
+    }
+  },
+  {
+    "idStatus": "CONFIRMED",
+    "id": "M-AM-GUSHCH-RT",
+    "form": "гущ",
+    "ipa": "",
+    "gloss": "нормальный, хороший, добрый",
+    "role": "lexical_root",
+    "autonomy": "free",
+    "attachment": "free",
+    "dialectScope": "kabardian",
+    "translations": {
+      "tr": "",
+      "en": ""
+    },
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "гущ",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "Amaltus (Корневые морфемы прилагательных, непродуктивные): нормальный, хороший, добрый"
+      }
+    ],
+    "notes": "-гущ зэгущ \"нормальный, хороший, добрый\" ( зэ- преф, -щ суфф. см.703). (653)",
+    "legacy": {
+      "id": "M-AM-GUSHCH-RT",
+      "form": "гущ",
+      "type": "lexical",
+      "origin": "AG-DICT-AMALTUS-INTEGRATION-2026",
+      "amaltusKey": "гущ",
+      "amaltusFuncIndex": 1,
+      "amaltusCategory": "Корневые морфемы прилагательных, непродуктивные",
+      "amaltusRef": "653"
+    },
+    "wordClass": "adjective",
+    "productivity": "low",
+    "dialectEquivalents": {
+      "kabardian": "гущ",
+      "adyghe": ""
+    }
+  },
+  {
+    "idStatus": "CONFIRMED",
+    "id": "M-AM-GUSHCH1E-RT",
+    "form": "гущӀэ-",
+    "ipa": "",
+    "gloss": "навалом",
+    "role": "lexical_root",
+    "autonomy": "bound",
+    "attachment": "unspecified",
+    "dialectScope": "kabardian",
+    "translations": {
+      "tr": "",
+      "en": ""
+    },
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "гущIэ",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "Amaltus (Глагольные корневые морфы, непродуктивные): навалом"
+      }
+    ],
+    "notes": "-гущIэ зэтегущIауэ \"навалом\", где зэ-те- преверб. (1029)",
+    "legacy": {
+      "id": "M-AM-GUSHCH1E-RT",
+      "form": "гущӀэ-",
+      "type": "lexical",
+      "origin": "AG-DICT-AMALTUS-INTEGRATION-2026",
+      "amaltusKey": "гущIэ",
+      "amaltusFuncIndex": 1,
+      "amaltusCategory": "Глагольные корневые морфы, непродуктивные",
+      "amaltusRef": "1029"
+    },
+    "wordClass": "verb",
+    "productivity": "low",
+    "dialectEquivalents": {
+      "kabardian": "гущӀэ-",
+      "adyghe": ""
+    }
+  },
+  {
+    "idStatus": "CONFIRMED",
+    "id": "M-AM-GUSHCHE-RT",
+    "form": "гущэ",
+    "ipa": "",
+    "gloss": "колыбель, люлька; телега, арба",
+    "role": "lexical_root",
+    "autonomy": "free",
+    "attachment": "free",
+    "dialectScope": "kabardian",
+    "translations": {
+      "tr": "",
+      "en": ""
+    },
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "гущэ",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "Amaltus (Корневые морфемы существительных, непродуктивные): колыбель, люлька; телега, арба"
+      }
+    ],
+    "notes": "гущэ \"колыбель, люлька\". Элемент гу семантически сближается с именной основой гу \"телега, арба\" (144)",
+    "legacy": {
+      "id": "M-AM-GUSHCHE-RT",
+      "form": "гущэ",
+      "type": "lexical",
+      "origin": "AG-DICT-AMALTUS-INTEGRATION-2026",
+      "amaltusKey": "гущэ",
+      "amaltusFuncIndex": 1,
+      "amaltusCategory": "Корневые морфемы существительных, непродуктивные",
+      "amaltusRef": "144"
+    },
+    "wordClass": "noun",
+    "productivity": "low",
+    "dialectEquivalents": {
+      "kabardian": "гущэ",
+      "adyghe": ""
+    }
+  },
+  {
+    "idStatus": "CONFIRMED",
+    "id": "M-AM-D-PRV",
+    "form": "д-",
+    "ipa": "",
+    "gloss": "д- Преверб означает нахождение среди, между: дэ-тын стоять между чем - л. например, во дворе, д-ихащ вынес, например, со двора, ды-задз выбр",
+    "role": "derivational",
+    "autonomy": "bound",
+    "attachment": "prefix",
+    "dialectScope": "kabardian",
+    "translations": {
+      "tr": "",
+      "en": ""
+    },
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "д",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "Amaltus (Локативные превербы. Продуктивные префиксальные морфемы): д- Преверб означает нахождение среди, между: дэ-тын стоять между чем - л. например, во дворе, д-ихащ вынес, например, со двора, ды-за"
+      },
+      {
+        "sourceId": "KCHYA_2VOL",
+        "locator": "s. 51",
+        "evidenceType": "bibliographic",
+        "verification": "verified_page",
+        "reviewNote": "KCHYA_2VOL s. 51 biçim doğrulaması (д-)."
+      }
+    ],
+    "notes": "д- Преверб означает нахождение среди, между: дэ-тын стоять между чем - л. например, во дворе, д-ихащ вынес, например, со двора, ды-задз выбрасываю что - то с чего - то. Префикс дэ- иногда абстрактен: дэ-гъуэн найти недостаток, сделать замечание, дэ-лъэн гладить что - л. чём - л., погрозить кому - л. чём - л., дэ-хын свернуть с чего - л.",
+    "legacy": {
+      "id": "M-AM-D-PRV",
+      "form": "д-",
+      "type": "grammatical",
+      "origin": "AG-DICT-AMALTUS-INTEGRATION-2026",
+      "amaltusKey": "д",
+      "amaltusFuncIndex": 1,
+      "amaltusCategory": "Локативные превербы. Продуктивные префиксальные морфемы",
+      "amaltusRef": null
+    },
+    "productivity": "high",
+    "dialectEquivalents": {
+      "kabardian": "д-",
+      "adyghe": ""
+    }
+  },
+  {
+    "idStatus": "CONFIRMED",
+    "id": "M-AM-D-PFX",
+    "form": "д-",
+    "ipa": "",
+    "gloss": "д- Выражает союзность: а) субъектов ( вместе с кем - чем - л. ): дэ-жьыщIын стирать что - л. вместе с кем - л., д-еджэн читать что - л. вмес",
+    "role": "inflectional",
+    "autonomy": "bound",
+    "attachment": "prefix",
+    "dialectScope": "kabardian",
+    "translations": {
+      "tr": "",
+      "en": ""
+    },
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "д",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "Amaltus (Префикс союзности): д- Выражает союзность: а) субъектов ( вместе с кем - чем - л. ): дэ-жьыщIын стирать что - л. вместе с кем - л., д-еджэн читать что - л. вмес"
+      },
+      {
+        "sourceId": "KCHYA_2VOL",
+        "locator": "s. 51",
+        "evidenceType": "bibliographic",
+        "verification": "verified_page",
+        "reviewNote": "KCHYA_2VOL s. 51 biçim doğrulaması (д-)."
+      }
+    ],
+    "notes": "д- Выражает союзность: а) субъектов ( вместе с кем - чем - л. ): дэ-жьыщIын стирать что - л. вместе с кем - л., д-еджэн читать что - л. вместе с кем - л., ды-хэсэн посадить что - л. вместе с кем - л., ды-щытын стоять вместе с кем - л. ; б) объектов ( вместе, одновременно с кем - чем - л. ): дэ-жьыщIын стирать что - л. одновременно с чём - л., д-егъэхьын послать что - л. одновременно с чём - л., ды-Iуышын уводить кого - л. одновременно с кем - л.",
+    "legacy": {
+      "id": "M-AM-D-PFX",
+      "form": "д-",
+      "type": "grammatical",
+      "origin": "AG-DICT-AMALTUS-INTEGRATION-2026",
+      "amaltusKey": "д",
+      "amaltusFuncIndex": 2,
+      "amaltusCategory": "Префикс союзности",
+      "amaltusRef": null
+    },
+    "dialectEquivalents": {
+      "kabardian": "д-",
+      "adyghe": ""
+    }
+  },
+  {
+    "idStatus": "CONFIRMED",
+    "id": "M-AM-D-SFX",
+    "form": "-д",
+    "ipa": "",
+    "gloss": "-д см. суффикс -дэ .",
+    "role": "derivational",
+    "autonomy": "bound",
+    "attachment": "suffix",
+    "dialectScope": "kabardian",
+    "translations": {
+      "tr": "",
+      "en": ""
+    },
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "д",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "Amaltus (Суффиксальные морфы. Непродуктивные): -д см. суффикс -дэ ."
+      },
+      {
+        "sourceId": "KCHYA_2VOL",
+        "locator": "s. 122",
+        "evidenceType": "bibliographic",
+        "verification": "verified_page",
+        "reviewNote": "KCHYA_2VOL s. 122 biçim doğrulaması (-д)."
+      }
+    ],
+    "notes": "-д см. суффикс -дэ .",
+    "legacy": {
+      "id": "M-AM-D-SFX",
+      "form": "-д",
+      "type": "grammatical",
+      "origin": "AG-DICT-AMALTUS-INTEGRATION-2026",
+      "amaltusKey": "д",
+      "amaltusFuncIndex": 3,
+      "amaltusCategory": "Суффиксальные морфы. Непродуктивные",
+      "amaltusRef": null
+    },
+    "productivity": "low",
+    "dialectEquivalents": {
+      "kabardian": "-д",
+      "adyghe": ""
+    }
+  },
+  {
+    "idStatus": "CONFIRMED",
+    "id": "M-AM-D-SFX-2",
+    "form": "-д",
+    "ipa": "",
+    "gloss": "-д см. суффикс -дэ .",
+    "role": "derivational",
+    "autonomy": "bound",
+    "attachment": "suffix",
+    "dialectScope": "kabardian",
+    "translations": {
+      "tr": "",
+      "en": ""
+    },
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "д",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "Amaltus (Суффиксальные морфы, образующие наречия и местоимения): -д см. суффикс -дэ ."
+      },
+      {
+        "sourceId": "KCHYA_2VOL",
+        "locator": "s. 122",
+        "evidenceType": "bibliographic",
+        "verification": "verified_page",
+        "reviewNote": "KCHYA_2VOL s. 122 biçim doğrulaması (-д)."
+      }
+    ],
+    "notes": "-д см. суффикс -дэ .",
+    "legacy": {
+      "id": "M-AM-D-SFX-2",
+      "form": "-д",
+      "type": "grammatical",
+      "origin": "AG-DICT-AMALTUS-INTEGRATION-2026",
+      "amaltusKey": "д",
+      "amaltusFuncIndex": 4,
+      "amaltusCategory": "Суффиксальные морфы, образующие наречия и местоимения",
+      "amaltusRef": null
+    },
+    "dialectEquivalents": {
+      "kabardian": "-д",
+      "adyghe": ""
+    }
+  },
+  {
+    "idStatus": "CONFIRMED",
+    "id": "M-AM-D-SFX-3",
+    "form": "-д",
+    "ipa": "",
+    "gloss": "бить; выбить что - л. из чего - л; повалить друг друга",
+    "role": "derivational",
+    "autonomy": "bound",
+    "attachment": "suffix",
+    "dialectScope": "kabardian",
+    "translations": {
+      "tr": "",
+      "en": ""
+    },
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "д",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "Amaltus (Суффиксальные морфы, образующие глаголы. Продуктивные): бить; выбить что - л. из чего - л; повалить друг друга"
+      },
+      {
+        "sourceId": "KCHYA_2VOL",
+        "locator": "s. 122",
+        "evidenceType": "bibliographic",
+        "verification": "verified_page",
+        "reviewNote": "KCHYA_2VOL s. 122 biçim doğrulaması (-д)."
+      }
+    ],
+    "notes": "-д Вместе с каким - либо локальным превербом соединяется с глагольным корнем уэ- \"бить\": хэ-у-дын \"выбить что - л. из чего - л\". зарэ-у-дын \"повалить друг друга\". Морф -д в таких образованиях выражает центробежное значение, он антонимичен морфу –кIы .",
+    "legacy": {
+      "id": "M-AM-D-SFX-3",
+      "form": "-д",
+      "type": "grammatical",
+      "origin": "AG-DICT-AMALTUS-INTEGRATION-2026",
+      "amaltusKey": "д",
+      "amaltusFuncIndex": 5,
+      "amaltusCategory": "Суффиксальные морфы, образующие глаголы. Продуктивные",
+      "amaltusRef": null
+    },
+    "productivity": "high",
+    "dialectEquivalents": {
+      "kabardian": "-д",
+      "adyghe": ""
+    }
+  },
+  {
+    "idStatus": "CONFIRMED",
+    "id": "M-AM-D-SFX-4",
+    "form": "-д",
+    "ipa": "",
+    "gloss": "гореть: къэлыд-ын; , зэпэлын-д-ыжу; ), лы-",
+    "role": "derivational",
+    "autonomy": "bound",
+    "attachment": "suffix",
+    "dialectScope": "kabardian",
+    "translations": {
+      "tr": "",
+      "en": ""
+    },
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "д",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "Amaltus (Суффиксальные морфы, образующие глаголы. Непродуктивные): гореть: къэлыд-ын; , зэпэлын-д-ыжу; ), лы-"
+      },
+      {
+        "sourceId": "KCHYA_2VOL",
+        "locator": "s. 122",
+        "evidenceType": "bibliographic",
+        "verification": "verified_page",
+        "reviewNote": "KCHYA_2VOL s. 122 biçim doğrulaması (-д)."
+      }
+    ],
+    "notes": "-д Сочетается с корнем лы- \"гореть: къэлыд-ын \"вспыхнуть, воспламениться\", зэпэлын-д-ыжу \"блестя\"), лы- \"жечь, палить\".",
+    "legacy": {
+      "id": "M-AM-D-SFX-4",
+      "form": "-д",
+      "type": "grammatical",
+      "origin": "AG-DICT-AMALTUS-INTEGRATION-2026",
+      "amaltusKey": "д",
+      "amaltusFuncIndex": 6,
+      "amaltusCategory": "Суффиксальные морфы, образующие глаголы. Непродуктивные",
+      "amaltusRef": null
+    },
+    "productivity": "low",
+    "dialectEquivalents": {
+      "kabardian": "-д",
+      "adyghe": ""
+    }
+  },
+  {
+    "idStatus": "CONFIRMED",
+    "id": "M-AM-D-SFX-5",
+    "form": "-д",
+    "ipa": "",
+    "gloss": "-д см. суффикс -дэ .",
+    "role": "derivational",
+    "autonomy": "bound",
+    "attachment": "suffix",
+    "dialectScope": "kabardian",
+    "translations": {
+      "tr": "",
+      "en": ""
+    },
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "д",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "Amaltus (Суффиксальные морфы, образующие глаголы. Непродуктивные): -д см. суффикс -дэ ."
+      },
+      {
+        "sourceId": "KCHYA_2VOL",
+        "locator": "s. 122",
+        "evidenceType": "bibliographic",
+        "verification": "verified_page",
+        "reviewNote": "KCHYA_2VOL s. 122 biçim doğrulaması (-д)."
+      }
+    ],
+    "notes": "-д см. суффикс -дэ .",
+    "legacy": {
+      "id": "M-AM-D-SFX-5",
+      "form": "-д",
+      "type": "grammatical",
+      "origin": "AG-DICT-AMALTUS-INTEGRATION-2026",
+      "amaltusKey": "д",
+      "amaltusFuncIndex": 7,
+      "amaltusCategory": "Суффиксальные морфы, образующие глаголы. Непродуктивные",
+      "amaltusRef": null
+    },
+    "productivity": "low",
+    "dialectEquivalents": {
+      "kabardian": "-д",
+      "adyghe": ""
+    }
+  },
+  {
+    "idStatus": "CONFIRMED",
+    "id": "M-AM-DADZHE-RT",
+    "form": "даджэ",
+    "ipa": "",
+    "gloss": "кастрированный козел; яловая коза; яловая",
+    "role": "lexical_root",
+    "autonomy": "free",
+    "attachment": "free",
+    "dialectScope": "kabardian",
+    "translations": {
+      "tr": "",
+      "en": ""
+    },
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "даджэ",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "Amaltus (Корневые морфемы существительных, непродуктивные): кастрированный козел; яловая коза; яловая"
+      }
+    ],
+    "notes": "даджэ- дэджэхъу \"кастрированный козел\", дэджабгъэ \"яловая коза\" ( бгъэ \"яловая\"). (163)",
+    "legacy": {
+      "id": "M-AM-DADZHE-RT",
+      "form": "даджэ",
+      "type": "lexical",
+      "origin": "AG-DICT-AMALTUS-INTEGRATION-2026",
+      "amaltusKey": "даджэ",
+      "amaltusFuncIndex": 1,
+      "amaltusCategory": "Корневые морфемы существительных, непродуктивные",
+      "amaltusRef": "163"
+    },
+    "wordClass": "noun",
+    "productivity": "low",
+    "dialectEquivalents": {
+      "kabardian": "даджэ",
+      "adyghe": ""
+    }
+  },
+  {
+    "idStatus": "CONFIRMED",
+    "id": "M-AM-DAYE-RT",
+    "form": "дайэ",
+    "ipa": "",
+    "gloss": "женщина, ухаживающая за больным, воспитанником",
+    "role": "lexical_root",
+    "autonomy": "free",
+    "attachment": "free",
+    "dialectScope": "adyghe",
+    "translations": {
+      "tr": "",
+      "en": ""
+    },
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "дайэ",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "Amaltus (Корневые морфемы существительных, непродуктивные): женщина, ухаживающая за больным, воспитанником"
+      }
+    ],
+    "notes": "дайэ адыг. уст. \"женщина, ухаживающая за больным, воспитанником\". (164)",
+    "legacy": {
+      "id": "M-AM-DAYE-RT",
+      "form": "дайэ",
+      "type": "lexical",
+      "origin": "AG-DICT-AMALTUS-INTEGRATION-2026",
+      "amaltusKey": "дайэ",
+      "amaltusFuncIndex": 1,
+      "amaltusCategory": "Корневые морфемы существительных, непродуктивные",
+      "amaltusRef": "164"
+    },
+    "wordClass": "noun",
+    "productivity": "low",
+    "dialectEquivalents": {
+      "kabardian": "",
+      "adyghe": "дайэ"
+    }
+  },
+  {
+    "idStatus": "CONFIRMED",
+    "id": "M-AM-DAKQE-RT",
+    "form": "дакъэ",
+    "ipa": "",
+    "gloss": "рукоять, приклад, утолщенный конец чего - л.; пень, коренник",
+    "role": "lexical_root",
+    "autonomy": "free",
+    "attachment": "free",
+    "dialectScope": "kabardian",
+    "translations": {
+      "tr": "",
+      "en": ""
+    },
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "дакъэ",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "Amaltus (Корневые морфемы существительных, непродуктивные): рукоять, приклад, утолщенный конец чего - л.; пень, коренник"
+      }
+    ],
+    "notes": "дакъэ \"рукоять, приклад, утолщенный конец чего - л.\"; \"пень, коренник\". (165)",
+    "legacy": {
+      "id": "M-AM-DAKQE-RT",
+      "form": "дакъэ",
+      "type": "lexical",
+      "origin": "AG-DICT-AMALTUS-INTEGRATION-2026",
+      "amaltusKey": "дакъэ",
+      "amaltusFuncIndex": 1,
+      "amaltusCategory": "Корневые морфемы существительных, непродуктивные",
+      "amaltusRef": "165"
+    },
+    "wordClass": "noun",
+    "productivity": "low",
+    "dialectEquivalents": {
+      "kabardian": "дакъэ",
+      "adyghe": ""
+    }
+  },
+  {
+    "idStatus": "CONFIRMED",
+    "id": "M-AM-DALHE-RT",
+    "form": "далъэ-",
+    "ipa": "",
+    "gloss": "размахивать, грозить чем - л.",
+    "role": "lexical_root",
+    "autonomy": "bound",
+    "attachment": "unspecified",
+    "dialectScope": "kabardian",
+    "translations": {
+      "tr": "",
+      "en": ""
+    },
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "далъэ",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "Amaltus (Глагольные корневые морфы, непродуктивные): размахивать, грозить чем - л."
+      }
+    ],
+    "notes": "далъэ- \"размахивать, грозить чем - л.\" (1038)",
+    "legacy": {
+      "id": "M-AM-DALHE-RT",
+      "form": "далъэ-",
+      "type": "lexical",
+      "origin": "AG-DICT-AMALTUS-INTEGRATION-2026",
+      "amaltusKey": "далъэ",
+      "amaltusFuncIndex": 1,
+      "amaltusCategory": "Глагольные корневые морфы, непродуктивные",
+      "amaltusRef": "1038"
+    },
+    "wordClass": "verb",
+    "productivity": "low",
+    "dialectEquivalents": {
+      "kabardian": "далъэ-",
+      "adyghe": ""
+    }
+  },
+  {
+    "idStatus": "CONFIRMED",
+    "id": "M-AM-DALE-RT",
+    "form": "далэ",
+    "ipa": "",
+    "gloss": "партия при игре",
+    "role": "lexical_root",
+    "autonomy": "free",
+    "attachment": "free",
+    "dialectScope": "kabardian",
+    "translations": {
+      "tr": "",
+      "en": ""
+    },
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "далэ",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "Amaltus (Корневые морфемы существительных, непродуктивные): партия при игре"
+      }
+    ],
+    "notes": "далэ уст. \"партия при игре\". (166)",
+    "legacy": {
+      "id": "M-AM-DALE-RT",
+      "form": "далэ",
+      "type": "lexical",
+      "origin": "AG-DICT-AMALTUS-INTEGRATION-2026",
+      "amaltusKey": "далэ",
+      "amaltusFuncIndex": 1,
+      "amaltusCategory": "Корневые морфемы существительных, непродуктивные",
+      "amaltusRef": "166"
+    },
+    "wordClass": "noun",
+    "productivity": "low",
+    "dialectEquivalents": {
+      "kabardian": "далэ",
+      "adyghe": ""
+    }
+  },
+  {
+    "idStatus": "CONFIRMED",
+    "id": "M-AM-DAME-RT",
+    "form": "дамэ",
+    "ipa": "",
+    "gloss": "крылья, крыло, плечо; ветка",
+    "role": "lexical_root",
+    "autonomy": "free",
+    "attachment": "free",
+    "dialectScope": "kabardian",
+    "translations": {
+      "tr": "",
+      "en": ""
+    },
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "дамэ",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "Amaltus (Корневые морфемы существительных, малопродуктивные): крылья, крыло, плечо; ветка"
+      }
+    ],
+    "notes": "дамэ \"крылья, крыло, плечо\". В дамэ корень -мэ , да- префикс, къудамэ \"ветка\". (39)",
+    "legacy": {
+      "id": "M-AM-DAME-RT",
+      "form": "дамэ",
+      "type": "lexical",
+      "origin": "AG-DICT-AMALTUS-INTEGRATION-2026",
+      "amaltusKey": "дамэ",
+      "amaltusFuncIndex": 1,
+      "amaltusCategory": "Корневые морфемы существительных, малопродуктивные",
+      "amaltusRef": "39"
+    },
+    "wordClass": "noun",
+    "productivity": "medium",
+    "dialectEquivalents": {
+      "kabardian": "дамэ",
+      "adyghe": ""
+    }
+  },
+  {
+    "idStatus": "CONFIRMED",
+    "id": "M-AM-DAPKQE-RT",
+    "form": "дапкъэ",
+    "ipa": "",
+    "gloss": "стена; полка на стене; полка",
+    "role": "lexical_root",
+    "autonomy": "free",
+    "attachment": "free",
+    "dialectScope": "kabardian",
+    "translations": {
+      "tr": "",
+      "en": ""
+    },
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "дапкъэ",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "Amaltus (Корневые морфемы существительных, непродуктивные): стена; полка на стене; полка"
+      }
+    ],
+    "notes": "дапкъэ \"стена\", \"полка на стене\", имеется вариант дапхъэ \"полка\" (167)",
+    "legacy": {
+      "id": "M-AM-DAPKQE-RT",
+      "form": "дапкъэ",
+      "type": "lexical",
+      "origin": "AG-DICT-AMALTUS-INTEGRATION-2026",
+      "amaltusKey": "дапкъэ",
+      "amaltusFuncIndex": 1,
+      "amaltusCategory": "Корневые морфемы существительных, непродуктивные",
+      "amaltusRef": "167"
+    },
+    "wordClass": "noun",
+    "productivity": "low",
+    "dialectEquivalents": {
+      "kabardian": "дапкъэ",
+      "adyghe": ""
+    }
+  },
+  {
+    "idStatus": "CONFIRMED",
+    "id": "M-AM-DARE-RT",
+    "form": "дарэ-",
+    "ipa": "",
+    "gloss": "приятель; согласиться, выбирать",
+    "role": "lexical_root",
+    "autonomy": "bound",
+    "attachment": "unspecified",
+    "dialectScope": "kabardian",
+    "translations": {
+      "tr": "",
+      "en": ""
+    },
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "дарэ",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "Amaltus (Глагольные корневые морфы, непродуктивные): приятель; согласиться, выбирать"
+      }
+    ],
+    "notes": "дарэ- дэрэгъу уст. \"приятель\" ( -гъу суффикс). Может быть, элемент дэ- соотносится с дэ- \"согласиться, выбирать\" (1039)",
+    "legacy": {
+      "id": "M-AM-DARE-RT",
+      "form": "дарэ-",
+      "type": "lexical",
+      "origin": "AG-DICT-AMALTUS-INTEGRATION-2026",
+      "amaltusKey": "дарэ",
+      "amaltusFuncIndex": 1,
+      "amaltusCategory": "Глагольные корневые морфы, непродуктивные",
+      "amaltusRef": "1039"
+    },
+    "wordClass": "verb",
+    "productivity": "low",
+    "dialectEquivalents": {
+      "kabardian": "дарэ-",
+      "adyghe": ""
+    }
+  },
+  {
+    "idStatus": "CONFIRMED",
+    "id": "M-AM-DAFE-RT",
+    "form": "дафэ-",
+    "ipa": "",
+    "gloss": "-дафэ удэфэн буйствовать, обнаглеть ( у- окаменелый префикс).",
+    "role": "lexical_root",
+    "autonomy": "bound",
+    "attachment": "unspecified",
+    "dialectScope": "kabardian",
+    "translations": {
+      "tr": "",
+      "en": ""
+    },
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "дафэ",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "Amaltus (Глагольные корневые морфемы, малопродуктивные): -дафэ удэфэн буйствовать, обнаглеть ( у- окаменелый префикс)."
+      }
+    ],
+    "notes": "-дафэ удэфэн буйствовать, обнаглеть ( у- окаменелый префикс). (960)",
+    "legacy": {
+      "id": "M-AM-DAFE-RT",
+      "form": "дафэ-",
+      "type": "lexical",
+      "origin": "AG-DICT-AMALTUS-INTEGRATION-2026",
+      "amaltusKey": "дафэ",
+      "amaltusFuncIndex": 1,
+      "amaltusCategory": "Глагольные корневые морфемы, малопродуктивные",
+      "amaltusRef": "960"
+    },
+    "wordClass": "verb",
+    "productivity": "medium",
+    "dialectEquivalents": {
+      "kabardian": "дафэ-",
+      "adyghe": ""
+    }
+  },
+  {
+    "idStatus": "CONFIRMED",
+    "id": "M-AM-DAQHUE-RT",
+    "form": "дахъуэ",
+    "ipa": "",
+    "gloss": "подол; хвост",
+    "role": "lexical_root",
+    "autonomy": "free",
+    "attachment": "free",
+    "dialectScope": "kabardian",
+    "translations": {
+      "tr": "",
+      "en": ""
+    },
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "дахъуэ",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "Amaltus (Корневые морфемы существительных, непродуктивные): подол; хвост"
+      }
+    ],
+    "notes": "-дахъуэ кIэдахъуэ \"подол\" ( кIэ \"хвост\") (168)",
+    "legacy": {
+      "id": "M-AM-DAQHUE-RT",
+      "form": "дахъуэ",
+      "type": "lexical",
+      "origin": "AG-DICT-AMALTUS-INTEGRATION-2026",
+      "amaltusKey": "дахъуэ",
+      "amaltusFuncIndex": 1,
+      "amaltusCategory": "Корневые морфемы существительных, непродуктивные",
+      "amaltusRef": "168"
+    },
+    "wordClass": "noun",
+    "productivity": "low",
+    "dialectEquivalents": {
+      "kabardian": "дахъуэ",
+      "adyghe": ""
+    }
+  },
+  {
+    "idStatus": "CONFIRMED",
+    "id": "M-AM-DAKHE-RT",
+    "form": "дахэ",
+    "ipa": "",
+    "gloss": "красивый",
+    "role": "lexical_root",
+    "autonomy": "free",
+    "attachment": "free",
+    "dialectScope": "kabardian",
+    "translations": {
+      "tr": "",
+      "en": ""
+    },
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "дахэ",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "Amaltus (Корневые морфемы прилагательных, непродуктивные): красивый"
+      }
+    ],
+    "notes": "дахэ \"красивый\" (659)",
+    "legacy": {
+      "id": "M-AM-DAKHE-RT",
+      "form": "дахэ",
+      "type": "lexical",
+      "origin": "AG-DICT-AMALTUS-INTEGRATION-2026",
+      "amaltusKey": "дахэ",
+      "amaltusFuncIndex": 1,
+      "amaltusCategory": "Корневые морфемы прилагательных, непродуктивные",
+      "amaltusRef": "659"
+    },
+    "wordClass": "adjective",
+    "productivity": "low",
+    "dialectEquivalents": {
+      "kabardian": "дахэ",
+      "adyghe": ""
+    }
+  },
+  {
+    "idStatus": "CONFIRMED",
+    "id": "M-AM-DZH-SFX",
+    "form": "-дж",
+    "ipa": "",
+    "gloss": "-дж см. суффикс –джэ .",
+    "role": "derivational",
+    "autonomy": "bound",
+    "attachment": "suffix",
+    "dialectScope": "kabardian",
+    "translations": {
+      "tr": "",
+      "en": ""
+    },
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "дж",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "Amaltus (Суффиксальные морфы, образующие имена прилагательные от основ существительных. Продуктивные и малопродуктивные): -дж см. суффикс –джэ ."
+      }
+    ],
+    "notes": "-дж см. суффикс –джэ .",
+    "legacy": {
+      "id": "M-AM-DZH-SFX",
+      "form": "-дж",
+      "type": "grammatical",
+      "origin": "AG-DICT-AMALTUS-INTEGRATION-2026",
+      "amaltusKey": "дж",
+      "amaltusFuncIndex": 1,
+      "amaltusCategory": "Суффиксальные морфы, образующие имена прилагательные от основ существительных. Продуктивные и малопродуктивные",
+      "amaltusRef": null
+    },
+    "productivity": "medium",
+    "dialectEquivalents": {
+      "kabardian": "-дж",
+      "adyghe": ""
+    }
+  },
+  {
+    "idStatus": "CONFIRMED",
+    "id": "M-AM-DZHA-SFX",
+    "form": "-джа",
+    "ipa": "",
+    "gloss": "-джа см. суффикс –джэ .",
+    "role": "derivational",
+    "autonomy": "bound",
+    "attachment": "suffix",
+    "dialectScope": "kabardian",
+    "translations": {
+      "tr": "",
+      "en": ""
+    },
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "джа",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "Amaltus (Суффиксальные морфы, образующие имена прилагательные от основ существительных. Продуктивные и малопродуктивные): -джа см. суффикс –джэ ."
+      }
+    ],
+    "notes": "-джа см. суффикс –джэ .",
+    "legacy": {
+      "id": "M-AM-DZHA-SFX",
+      "form": "-джа",
+      "type": "grammatical",
+      "origin": "AG-DICT-AMALTUS-INTEGRATION-2026",
+      "amaltusKey": "джа",
+      "amaltusFuncIndex": 1,
+      "amaltusCategory": "Суффиксальные морфы, образующие имена прилагательные от основ существительных. Продуктивные и малопродуктивные",
+      "amaltusRef": null
+    },
+    "productivity": "medium",
+    "dialectEquivalents": {
+      "kabardian": "-джа",
+      "adyghe": ""
+    }
+  },
+  {
+    "idStatus": "CONFIRMED",
+    "id": "M-AM-DZHAZHE-RT",
+    "form": "джажэ",
+    "ipa": "",
+    "gloss": "шпоры на ногах (у птиц петухов); нога",
+    "role": "lexical_root",
+    "autonomy": "free",
+    "attachment": "free",
+    "dialectScope": "kabardian",
+    "translations": {
+      "tr": "",
+      "en": ""
+    },
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "джажэ",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "Amaltus (Корневые морфемы существительных, непродуктивные): шпоры на ногах (у птиц петухов); нога"
+      }
+    ],
+    "notes": "-джажэ лъэджажэ \"шпоры на ногах (у птиц петухов)\", где лъэ \"нога\". (183)",
+    "legacy": {
+      "id": "M-AM-DZHAZHE-RT",
+      "form": "джажэ",
+      "type": "lexical",
+      "origin": "AG-DICT-AMALTUS-INTEGRATION-2026",
+      "amaltusKey": "джажэ",
+      "amaltusFuncIndex": 1,
+      "amaltusCategory": "Корневые морфемы существительных, непродуктивные",
+      "amaltusRef": "183"
+    },
+    "wordClass": "noun",
+    "productivity": "low",
+    "dialectEquivalents": {
+      "kabardian": "джажэ",
+      "adyghe": ""
+    }
+  },
+  {
+    "idStatus": "CONFIRMED",
+    "id": "M-AM-DZHY-RT",
+    "form": "джы-",
+    "ipa": "",
+    "gloss": "джы- прясть, сучить (нити) : бэдж паук , где бэ много , джылъ пряденая нитка , мыджэмыпцIэ плохо заквасившееся молоко , см. 611",
+    "role": "lexical_root",
+    "autonomy": "bound",
+    "attachment": "unspecified",
+    "dialectScope": "kabardian",
+    "translations": {
+      "tr": "",
+      "en": ""
+    },
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "джы",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "Amaltus (Глагольные корневые морфемы, малопродуктивные): джы- прясть, сучить (нити) : бэдж паук , где бэ много , джылъ пряденая нитка , мыджэмыпцIэ плохо заквасившееся молоко , см. 611"
+      }
+    ],
+    "notes": "джы- прясть, сучить (нити) : бэдж паук , где бэ много , джылъ пряденая нитка , мыджэмыпцIэ плохо заквасившееся молоко , см. 611 (963)",
+    "legacy": {
+      "id": "M-AM-DZHY-RT",
+      "form": "джы-",
+      "type": "lexical",
+      "origin": "AG-DICT-AMALTUS-INTEGRATION-2026",
+      "amaltusKey": "джы",
+      "amaltusFuncIndex": 1,
+      "amaltusCategory": "Глагольные корневые морфемы, малопродуктивные",
+      "amaltusRef": "963"
+    },
+    "wordClass": "verb",
+    "productivity": "medium",
+    "dialectEquivalents": {
+      "kabardian": "джы-",
+      "adyghe": ""
+    }
+  },
+  {
+    "idStatus": "CONFIRMED",
+    "id": "M-AM-DZHY-RT-2",
+    "form": "джы",
+    "ipa": "",
+    "gloss": "теперь; потом; и; в скором будущем; недавно; теперешний; сейчас; пока",
+    "role": "lexical_root",
+    "autonomy": "free",
+    "attachment": "free",
+    "dialectScope": "kabardian",
+    "translations": {
+      "tr": "",
+      "en": ""
+    },
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "джы",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "Amaltus (Корневые морфемы наречий): теперь; потом; и; в скором будущем; недавно; теперешний; сейчас; пока"
+      }
+    ],
+    "notes": "джы не употребляется без притяжательного префикса и- : иджы \"теперь\". В разговорной речи вместо и- могут подставить ны- : ныджы \"теперь\". Такое чередование сонантов й / н может быть и в других основах: нытIанэ < итIанэ \"потом\", ныкIи < икIи \"и\". В сочинительном союзе икIий \"и\" вместо дж выступает кI ; иджы сочетается с суффиксами и частицами: иджыблагъэ \"в скором будущем\", \"недавно\", иджырей \"теперешний\", иджыпсту \"сейчас\", иджыркIэ \"пока\". Примечательно, что в двухсложной основе иджы ударение сохранилось на конечном гласном ы . 1272",
+    "legacy": {
+      "id": "M-AM-DZHY-RT-2",
+      "form": "джы",
+      "type": "lexical",
+      "origin": "AG-DICT-AMALTUS-INTEGRATION-2026",
+      "amaltusKey": "джы",
+      "amaltusFuncIndex": 2,
+      "amaltusCategory": "Корневые морфемы наречий",
+      "amaltusRef": null
+    },
+    "wordClass": "adverb",
+    "dialectEquivalents": {
+      "kabardian": "джы",
+      "adyghe": ""
+    }
+  },
+  {
+    "idStatus": "CONFIRMED",
+    "id": "M-AM-DZHYKQHE-SFX",
+    "form": "-джыкхъэ",
+    "ipa": "",
+    "gloss": "невзрачный; кожа, цвет, вид",
+    "role": "derivational",
+    "autonomy": "bound",
+    "attachment": "suffix",
+    "dialectScope": "kabardian",
+    "translations": {
+      "tr": "",
+      "en": ""
+    },
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "джыкхъэ",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "Amaltus (Непродуктивные суффиксальные морфы): невзрачный; кожа, цвет, вид"
+      }
+    ],
+    "notes": "-джыкхъэ фэ-джыкхъэ \"невзрачный\" ( фэ \"кожа, цвет, вид\"),",
+    "legacy": {
+      "id": "M-AM-DZHYKQHE-SFX",
+      "form": "-джыкхъэ",
+      "type": "grammatical",
+      "origin": "AG-DICT-AMALTUS-INTEGRATION-2026",
+      "amaltusKey": "джыкхъэ",
+      "amaltusFuncIndex": 1,
+      "amaltusCategory": "Непродуктивные суффиксальные морфы",
+      "amaltusRef": null
+    },
+    "productivity": "low",
+    "dialectEquivalents": {
+      "kabardian": "-джыкхъэ",
+      "adyghe": ""
+    }
+  },
+  {
+    "idStatus": "CONFIRMED",
+    "id": "M-AM-DZHYL-RT",
+    "form": "джыл-",
+    "ipa": "",
+    "gloss": "щекотаться, щекотка; чувство стыда, почтение; лицо; глаз",
+    "role": "lexical_root",
+    "autonomy": "bound",
+    "attachment": "unspecified",
+    "dialectScope": "kabardian",
+    "translations": {
+      "tr": "",
+      "en": ""
+    },
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "джыл",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "Amaltus (Глагольные корневые морфы, непродуктивные): щекотаться, щекотка; чувство стыда, почтение; лицо; глаз"
+      }
+    ],
+    "notes": "джыл- \"щекотаться, щекотка\". имеется вариант кIыл . Можно полагать, что имеет место метатеза, так как встречается и форма в сложной основе Iулыдж \"чувство стыда, почтение\", Улигов (фамилия). Элемент Iу- восходит к кIу < гу , ср. нэIу < нэкIу < нэгу \"лицо\", где нэ \"глаз\". (1049)",
+    "legacy": {
+      "id": "M-AM-DZHYL-RT",
+      "form": "джыл-",
+      "type": "lexical",
+      "origin": "AG-DICT-AMALTUS-INTEGRATION-2026",
+      "amaltusKey": "джыл",
+      "amaltusFuncIndex": 1,
+      "amaltusCategory": "Глагольные корневые морфы, непродуктивные",
+      "amaltusRef": "1049"
+    },
+    "wordClass": "verb",
+    "productivity": "low",
+    "dialectEquivalents": {
+      "kabardian": "джыл-",
+      "adyghe": ""
+    }
+  },
+  {
+    "idStatus": "CONFIRMED",
+    "id": "M-AM-YE-RT",
+    "form": "е",
+    "ipa": "",
+    "gloss": "плохой, зло, беда; разбушеваться; повредить кому - л.; жадный; глаз; душа; мусор, сор; подметать; отруби; яростный, мужественный, злой",
+    "role": "lexical_root",
+    "autonomy": "free",
+    "attachment": "free",
+    "dialectScope": "kabardian",
+    "translations": {
+      "tr": "",
+      "en": ""
+    },
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "е",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "Amaltus (Корневые морфемы имен прилагательных, продуктивные): плохой, зло, беда; разбушеваться; повредить кому - л.; жадный; глаз; душа; мусор, сор; подметать; отруби; яростный, мужественный, злой"
+      }
+    ],
+    "notes": "е \"плохой, зло, беда\"; етэн \"разбушеваться\" ( -тэ – суффикс), ягъэ ягъэкIын \"повредить кому - л.\" ( -гъэ суффикс), нэпсей \"жадный\" нэ \"глаз\", псэ \"душа\"), пхъэнкIий \"мусор, сор\" ( пхъэнкI \"подметать\"), хуэнщIей \"отруби\", ябгэ \"яростный, мужественный, злой\". Возможно, элемент -бгэ усилительный суффикс (607)",
+    "legacy": {
+      "id": "M-AM-YE-RT",
+      "form": "е",
+      "type": "lexical",
+      "origin": "AG-DICT-AMALTUS-INTEGRATION-2026",
+      "amaltusKey": "е",
+      "amaltusFuncIndex": 1,
+      "amaltusCategory": "Корневые морфемы имен прилагательных, продуктивные",
+      "amaltusRef": "607"
+    },
+    "wordClass": "adjective",
+    "productivity": "high",
+    "dialectEquivalents": {
+      "kabardian": "е",
+      "adyghe": ""
+    }
+  },
+  {
+    "idStatus": "CONFIRMED",
+    "id": "M-AM-YE-RT-2",
+    "form": "е",
+    "ipa": "",
+    "gloss": "он сам; там у самого, сам у себя; один из них; там у одного из них; одного из нескольких; некоторые из них, несколько человек из множества",
+    "role": "lexical_root",
+    "autonomy": "free",
+    "attachment": "free",
+    "dialectScope": "kabardian",
+    "translations": {
+      "tr": "",
+      "en": ""
+    },
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "е",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "Amaltus (Местоименные корневые морфемы, непродуктивные): он сам; там у самого, сам у себя; один из них; там у одного из них; одного из нескольких; некоторые из них, несколько человек из множества"
+      }
+    ],
+    "notes": "е- езы \"он сам\", езбы \"там у самого, сам у себя\", язы \"один из них\", язбы \"там у одного из них\", езыхэз : языхэз \"одного из нескольких\", языныкъуэ \"некоторые из них, несколько человек из множества\" е- как полагают,— местоимение 3 л., не сохранившееся в языке. (794)",
+    "legacy": {
+      "id": "M-AM-YE-RT-2",
+      "form": "е",
+      "type": "lexical",
+      "origin": "AG-DICT-AMALTUS-INTEGRATION-2026",
+      "amaltusKey": "е",
+      "amaltusFuncIndex": 2,
+      "amaltusCategory": "Местоименные корневые морфемы, непродуктивные",
+      "amaltusRef": "794"
+    },
+    "wordClass": "pronoun",
+    "productivity": "low",
+    "dialectEquivalents": {
+      "kabardian": "е",
+      "adyghe": ""
+    }
+  },
+  {
+    "idStatus": "CONFIRMED",
+    "id": "M-AM-YE-CONJ",
+    "form": "е",
+    "ipa": "",
+    "gloss": "или; или иди, или не иди",
+    "role": "lexical_word",
+    "autonomy": "free",
+    "attachment": "free",
+    "dialectScope": "kabardian",
+    "translations": {
+      "tr": "",
+      "en": ""
+    },
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "е",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "Amaltus (Союз): или; или иди, или не иди"
+      }
+    ],
+    "notes": "е сочинительный союз \"или\": е кIуэ , е умыкIуэ \"или иди, или не иди\" О союзах - суффиксах см. стр. 291—294. (1280)",
+    "legacy": {
+      "id": "M-AM-YE-CONJ",
+      "form": "е",
+      "type": "lexical",
+      "origin": "AG-DICT-AMALTUS-INTEGRATION-2026",
+      "amaltusKey": "е",
+      "amaltusFuncIndex": 3,
+      "amaltusCategory": "Союз",
+      "amaltusRef": "1280"
+    },
+    "wordClass": "conjunction",
+    "dialectEquivalents": {
+      "kabardian": "е",
+      "adyghe": ""
+    }
+  },
+  {
+    "idStatus": "CONFIRMED",
+    "id": "M-AM-YEBZ-RT",
+    "form": "ебз",
+    "ipa": "",
+    "gloss": "навозная жижа; плохое; зло; вода; жвачка (непереваренная пища)",
+    "role": "lexical_root",
+    "autonomy": "free",
+    "attachment": "free",
+    "dialectScope": "kabardian",
+    "translations": {
+      "tr": "",
+      "en": ""
+    },
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "ебз",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "Amaltus (Корневые морфемы существительных, непродуктивные): навозная жижа; плохое; зло; вода; жвачка (непереваренная пища)"
+      }
+    ],
+    "notes": "ебз \"навозная жижа\" Допустимо увязать отрезок е с корнем е \"плохое\", \"зло\", а бз с корнем псы \"вода\" Ср. екхъу \"жвачка (непереваренная пища)\". (230)",
+    "legacy": {
+      "id": "M-AM-YEBZ-RT",
+      "form": "ебз",
+      "type": "lexical",
+      "origin": "AG-DICT-AMALTUS-INTEGRATION-2026",
+      "amaltusKey": "ебз",
+      "amaltusFuncIndex": 1,
+      "amaltusCategory": "Корневые морфемы существительных, непродуктивные",
+      "amaltusRef": "230"
+    },
+    "wordClass": "noun",
+    "productivity": "low",
+    "dialectEquivalents": {
+      "kabardian": "ебз",
+      "adyghe": ""
+    }
+  },
+  {
+    "idStatus": "CONFIRMED",
+    "id": "M-AM-YEDEU-RT",
+    "form": "едэу",
+    "ipa": "",
+    "gloss": "болезненный, худой; беда, плохой",
+    "role": "lexical_root",
+    "autonomy": "free",
+    "attachment": "free",
+    "dialectScope": "kabardian",
+    "translations": {
+      "tr": "",
+      "en": ""
+    },
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "едэу",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "Amaltus (Корневые морфемы прилагательных, непродуктивные): болезненный, худой; беда, плохой"
+      }
+    ],
+    "notes": "едэу \"болезненный, худой\". Отрезок -дэу можно сравнить с элементом -дэу основы псэудэу . Часть основы е- можно увязать с корнем е \"беда, плохой\" 678)",
+    "legacy": {
+      "id": "M-AM-YEDEU-RT",
+      "form": "едэу",
+      "type": "lexical",
+      "origin": "AG-DICT-AMALTUS-INTEGRATION-2026",
+      "amaltusKey": "едэу",
+      "amaltusFuncIndex": 1,
+      "amaltusCategory": "Корневые морфемы прилагательных, непродуктивные",
+      "amaltusRef": null
+    },
+    "wordClass": "adjective",
+    "productivity": "low",
+    "dialectEquivalents": {
+      "kabardian": "едэу",
+      "adyghe": ""
+    }
+  },
+  {
+    "idStatus": "CONFIRMED",
+    "id": "M-AM-YEN-RT",
+    "form": "ен",
+    "ipa": "",
+    "gloss": "постоянно; целый, весь",
+    "role": "lexical_root",
+    "autonomy": "free",
+    "attachment": "free",
+    "dialectScope": "kabardian",
+    "translations": {
+      "tr": "",
+      "en": ""
+    },
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "ен",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "Amaltus (Корневые морфемы прилагательных, непродуктивные): постоянно; целый, весь"
+      }
+    ],
+    "notes": "ен \"постоянно\" \"целый, весь\". (679)",
+    "legacy": {
+      "id": "M-AM-YEN-RT",
+      "form": "ен",
+      "type": "lexical",
+      "origin": "AG-DICT-AMALTUS-INTEGRATION-2026",
+      "amaltusKey": "ен",
+      "amaltusFuncIndex": 1,
+      "amaltusCategory": "Корневые морфемы прилагательных, непродуктивные",
+      "amaltusRef": "679"
+    },
+    "wordClass": "adjective",
+    "productivity": "low",
+    "dialectEquivalents": {
+      "kabardian": "ен",
+      "adyghe": ""
+    }
+  },
+  {
+    "idStatus": "CONFIRMED",
+    "id": "M-AM-YENTYR-RT",
+    "form": "ентыр",
+    "ipa": "",
+    "gloss": "бревно; круглый; вага (длинный шест)",
+    "role": "lexical_root",
+    "autonomy": "free",
+    "attachment": "free",
+    "dialectScope": "kabardian",
+    "translations": {
+      "tr": "",
+      "en": ""
+    },
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "ентыр",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "Amaltus (Корневые морфемы прилагательных, непродуктивные): бревно; круглый; вага (длинный шест)"
+      }
+    ],
+    "notes": "ентыр \"бревно\", \"круглый\" ср. енцI \"вага (длинный шест)\". (680)",
+    "legacy": {
+      "id": "M-AM-YENTYR-RT",
+      "form": "ентыр",
+      "type": "lexical",
+      "origin": "AG-DICT-AMALTUS-INTEGRATION-2026",
+      "amaltusKey": "ентыр",
+      "amaltusFuncIndex": 1,
+      "amaltusCategory": "Корневые морфемы прилагательных, непродуктивные",
+      "amaltusRef": "680"
+    },
+    "wordClass": "adjective",
+    "productivity": "low",
+    "dialectEquivalents": {
+      "kabardian": "ентыр",
+      "adyghe": ""
+    }
+  },
+  {
+    "idStatus": "CONFIRMED",
+    "id": "M-AM-YES-RT",
+    "form": "ес",
+    "ipa": "",
+    "gloss": "мужественный, стройный, статный",
+    "role": "lexical_root",
+    "autonomy": "free",
+    "attachment": "free",
+    "dialectScope": "kabardian",
+    "translations": {
+      "tr": "",
+      "en": ""
+    },
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "ес",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "Amaltus (Корневые морфемы прилагательных, непродуктивные): мужественный, стройный, статный"
+      }
+    ],
+    "notes": "ес \"мужественный, стройный, статный\" (681)",
+    "legacy": {
+      "id": "M-AM-YES-RT",
+      "form": "ес",
+      "type": "lexical",
+      "origin": "AG-DICT-AMALTUS-INTEGRATION-2026",
+      "amaltusKey": "ес",
+      "amaltusFuncIndex": 1,
+      "amaltusCategory": "Корневые морфемы прилагательных, непродуктивные",
+      "amaltusRef": "681"
+    },
+    "wordClass": "adjective",
+    "productivity": "low",
+    "dialectEquivalents": {
+      "kabardian": "ес",
+      "adyghe": ""
+    }
+  },
+  {
+    "idStatus": "CONFIRMED",
+    "id": "M-AM-YEUDEU-RT",
+    "form": "еудэу",
+    "ipa": "",
+    "gloss": "болезненный, худой; беда, плохой",
+    "role": "lexical_root",
+    "autonomy": "free",
+    "attachment": "free",
+    "dialectScope": "kabardian",
+    "translations": {
+      "tr": "",
+      "en": ""
+    },
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "еудэу",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "Amaltus (Корневые морфемы прилагательных, непродуктивные): болезненный, худой; беда, плохой"
+      }
+    ],
+    "notes": "еудэу \"болезненный, худой\". Отрезок -дэу можно сравнить с элементом -дэу основы псэудэу . Часть основы е- можно увязать с корнем е \"беда, плохой\" 678)",
+    "legacy": {
+      "id": "M-AM-YEUDEU-RT",
+      "form": "еудэу",
+      "type": "lexical",
+      "origin": "AG-DICT-AMALTUS-INTEGRATION-2026",
+      "amaltusKey": "еудэу",
+      "amaltusFuncIndex": 1,
+      "amaltusCategory": "Корневые морфемы прилагательных, непродуктивные",
+      "amaltusRef": null
+    },
+    "wordClass": "adjective",
+    "productivity": "low",
+    "dialectEquivalents": {
+      "kabardian": "еудэу",
+      "adyghe": ""
+    }
+  },
+  {
+    "idStatus": "CONFIRMED",
+    "id": "M-AM-YEUUYEY-INTJ",
+    "form": "еууей",
+    "ipa": "",
+    "gloss": "еууей выражает сожаление. На самом деле говорят еууей мыгъуэ !",
+    "role": "lexical_word",
+    "autonomy": "free",
+    "attachment": "free",
+    "dialectScope": "kabardian",
+    "translations": {
+      "tr": "",
+      "en": ""
+    },
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "еууей",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "Amaltus (Междометия): еууей выражает сожаление. На самом деле говорят еууей мыгъуэ !"
+      }
+    ],
+    "notes": "еууей выражает сожаление. На самом деле говорят еууей мыгъуэ ! (1294)",
+    "legacy": {
+      "id": "M-AM-YEUUYEY-INTJ",
+      "form": "еууей",
+      "type": "lexical",
+      "origin": "AG-DICT-AMALTUS-INTEGRATION-2026",
+      "amaltusKey": "еууей",
+      "amaltusFuncIndex": 1,
+      "amaltusCategory": "Междометия",
+      "amaltusRef": "1294"
+    },
+    "wordClass": "interjection",
+    "dialectEquivalents": {
+      "kabardian": "еууей",
+      "adyghe": ""
+    }
+  },
+  {
+    "idStatus": "CONFIRMED",
+    "id": "M-AM-ZH-RT",
+    "form": "ж",
+    "ipa": "",
+    "gloss": "козел - производитель; подснежник; молодой козел в возрасте от одного до двух лет до холощения",
+    "role": "lexical_root",
+    "autonomy": "free",
+    "attachment": "free",
+    "dialectScope": "kabardian",
+    "translations": {
+      "tr": "",
+      "en": ""
+    },
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "ж",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "Amaltus (Корневые морфемы существительных, непродуктивные): козел - производитель; подснежник; молодой козел в возрасте от одного до двух лет до холощения"
+      }
+    ],
+    "notes": "-ж ажэ \"козел - производитель\" ( а древний префикс), ажэгъуэмэ \"подснежник\". Корень жэ Н. Ф. Яковлев отмечает и в основе дэджажэ \"молодой козел в возрасте от одного до двух лет до холощения\". (203)",
+    "legacy": {
+      "id": "M-AM-ZH-RT",
+      "form": "ж",
+      "type": "lexical",
+      "origin": "AG-DICT-AMALTUS-INTEGRATION-2026",
+      "amaltusKey": "ж",
+      "amaltusFuncIndex": 1,
+      "amaltusCategory": "Корневые морфемы существительных, непродуктивные",
+      "amaltusRef": "203"
+    },
+    "wordClass": "noun",
+    "productivity": "low",
+    "dialectEquivalents": {
+      "kabardian": "ж",
+      "adyghe": ""
+    }
+  },
+  {
+    "idStatus": "CONFIRMED",
+    "id": "M-AM-ZHAN-RT",
+    "form": "жан",
+    "ipa": "",
+    "gloss": "острый; перочинный нож, бритва; расторопный; бегать, течь, резать",
+    "role": "lexical_root",
+    "autonomy": "free",
+    "attachment": "free",
+    "dialectScope": "kabardian",
+    "translations": {
+      "tr": "",
+      "en": ""
+    },
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "жан",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "Amaltus (Корневые морфемы прилагательных, непродуктивные): острый; перочинный нож, бритва; расторопный; бегать, течь, резать"
+      }
+    ],
+    "notes": "жан \"острый; перочинный нож, бритва; расторопный\". Может быть, имеет связь с жэ \"бегать, течь, резать\". (667)",
+    "legacy": {
+      "id": "M-AM-ZHAN-RT",
+      "form": "жан",
+      "type": "lexical",
+      "origin": "AG-DICT-AMALTUS-INTEGRATION-2026",
+      "amaltusKey": "жан",
+      "amaltusFuncIndex": 1,
+      "amaltusCategory": "Корневые морфемы прилагательных, непродуктивные",
+      "amaltusRef": "667"
+    },
+    "wordClass": "adjective",
+    "productivity": "low",
+    "dialectEquivalents": {
+      "kabardian": "жан",
+      "adyghe": ""
+    }
+  },
+  {
+    "idStatus": "CONFIRMED",
+    "id": "M-AM-ZHYEY-RT",
+    "form": "жей",
+    "ipa": "",
+    "gloss": "суровые нитки, дратва; обувь",
+    "role": "lexical_root",
+    "autonomy": "free",
+    "attachment": "free",
+    "dialectScope": "kabardian",
+    "translations": {
+      "tr": "",
+      "en": ""
+    },
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "жей",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "Amaltus (Корневые морфемы существительных, непродуктивные): суровые нитки, дратва; обувь"
+      }
+    ],
+    "notes": "-жей вэкъэнжей \"суровые нитки, дратва\" вакъэ \"обувь\". (211)",
+    "legacy": {
+      "id": "M-AM-ZHYEY-RT",
+      "form": "жей",
+      "type": "lexical",
+      "origin": "AG-DICT-AMALTUS-INTEGRATION-2026",
+      "amaltusKey": "жей",
+      "amaltusFuncIndex": 1,
+      "amaltusCategory": "Корневые морфемы существительных, непродуктивные",
+      "amaltusRef": "211"
+    },
+    "wordClass": "noun",
+    "productivity": "low",
+    "dialectEquivalents": {
+      "kabardian": "жей",
+      "adyghe": ""
+    }
+  },
+  {
+    "idStatus": "CONFIRMED",
+    "id": "M-AM-ZHY-RT",
+    "form": "жы",
+    "ipa": "",
+    "gloss": "семена, семя; семена; селение; продукты, продовольствие; есть, съесть",
+    "role": "lexical_root",
+    "autonomy": "free",
+    "attachment": "free",
+    "dialectScope": "kabardian",
+    "translations": {
+      "tr": "",
+      "en": ""
+    },
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "жы",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "Amaltus (Корневые морфемы существительных, малопродуктивные): семена, семя; семена; селение; продукты, продовольствие; есть, съесть"
+      }
+    ],
+    "notes": "жы- жылэ \"семена, семя\", жылапхъэ \"семена\" жылэ \"семена, семя\" и жылэ \"селение\". Элемент -лэ ср. с -лэ в шхылэ , шхылапхъэ \"продукты, продовольствие\", где шхы- \"есть, съесть\", -пхъэ суффикс. (41)",
+    "legacy": {
+      "id": "M-AM-ZHY-RT",
+      "form": "жы",
+      "type": "lexical",
+      "origin": "AG-DICT-AMALTUS-INTEGRATION-2026",
+      "amaltusKey": "жы",
+      "amaltusFuncIndex": 1,
+      "amaltusCategory": "Корневые морфемы существительных, малопродуктивные",
+      "amaltusRef": "41"
+    },
+    "wordClass": "noun",
+    "productivity": "medium",
+    "dialectEquivalents": {
+      "kabardian": "жы",
+      "adyghe": ""
+    }
+  },
+  {
+    "idStatus": "CONFIRMED",
+    "id": "M-AM-ZHY-RT-2",
+    "form": "жы",
+    "ipa": "",
+    "gloss": "молочная сыворотка; молоко; вода; молочно - восковая спелость (злаков, например, кукурузы); остов, костяк; стебель, остов",
+    "role": "lexical_root",
+    "autonomy": "free",
+    "attachment": "free",
+    "dialectScope": "kabardian",
+    "translations": {
+      "tr": "",
+      "en": ""
+    },
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "жы",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "Amaltus (Корневые морфемы существительных, непродуктивные): молочная сыворотка; молоко; вода; молочно - восковая спелость (злаков, например, кукурузы); остов, костяк; стебель, остов"
+      }
+    ],
+    "notes": "-жы- шэжыпс \"молочная сыворотка\" ( шэ \"молоко\", пс \"вода\"), шэжыпкъ \"молочно - восковая спелость (злаков, например, кукурузы)\", где пкъы \"остов, костяк\", ср. жэпкъ \"стебель, остов\". (212)",
+    "legacy": {
+      "id": "M-AM-ZHY-RT-2",
+      "form": "жы",
+      "type": "lexical",
+      "origin": "AG-DICT-AMALTUS-INTEGRATION-2026",
+      "amaltusKey": "жы",
+      "amaltusFuncIndex": 2,
+      "amaltusCategory": "Корневые морфемы существительных, непродуктивные",
+      "amaltusRef": "212"
+    },
+    "wordClass": "noun",
+    "productivity": "low",
+    "dialectEquivalents": {
+      "kabardian": "жы",
+      "adyghe": ""
+    }
+  },
+  {
+    "idStatus": "CONFIRMED",
+    "id": "M-AM-ZHY-RT-3",
+    "form": "жы-",
+    "ipa": "",
+    "gloss": "затвердеть, застыть; сталь",
+    "role": "lexical_root",
+    "autonomy": "bound",
+    "attachment": "unspecified",
+    "dialectScope": "kabardian",
+    "translations": {
+      "tr": "",
+      "en": ""
+    },
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "жы",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "Amaltus (Глагольные корневые морфемы, многовалентные): затвердеть, застыть; сталь"
+      }
+    ],
+    "notes": "жы- \"затвердеть, застыть\", жыр \"сталь\" ( -р аффикс). (837)",
+    "legacy": {
+      "id": "M-AM-ZHY-RT-3",
+      "form": "жы-",
+      "type": "lexical",
+      "origin": "AG-DICT-AMALTUS-INTEGRATION-2026",
+      "amaltusKey": "жы",
+      "amaltusFuncIndex": 3,
+      "amaltusCategory": "Глагольные корневые морфемы, многовалентные",
+      "amaltusRef": "837"
+    },
+    "wordClass": "verb",
+    "productivity": "high",
+    "dialectEquivalents": {
+      "kabardian": "жы-",
+      "adyghe": ""
+    }
+  },
+  {
+    "idStatus": "CONFIRMED",
+    "id": "M-AM-ZHY-RT-4",
+    "form": "жы-",
+    "ipa": "",
+    "gloss": "молоть; ячмень; мука",
+    "role": "lexical_root",
+    "autonomy": "bound",
+    "attachment": "unspecified",
+    "dialectScope": "kabardian",
+    "translations": {
+      "tr": "",
+      "en": ""
+    },
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "жы",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "Amaltus (Глагольные корневые морфы, непродуктивные): молоть; ячмень; мука"
+      }
+    ],
+    "notes": "-жы хьэжын \"молоть\" ( хьэ \"ячмень\"), хьэжыгъэ \"мука\" ( -гъэ древняя форма прошедшего времени). (1054),",
+    "legacy": {
+      "id": "M-AM-ZHY-RT-4",
+      "form": "жы-",
+      "type": "lexical",
+      "origin": "AG-DICT-AMALTUS-INTEGRATION-2026",
+      "amaltusKey": "жы",
+      "amaltusFuncIndex": 4,
+      "amaltusCategory": "Глагольные корневые морфы, непродуктивные",
+      "amaltusRef": null
+    },
+    "wordClass": "verb",
+    "productivity": "low",
+    "dialectEquivalents": {
+      "kabardian": "жы-",
+      "adyghe": ""
+    }
+  },
+  {
+    "idStatus": "CONFIRMED",
+    "id": "M-AM-ZHY-PFX",
+    "form": "жы-",
+    "ipa": "",
+    "gloss": "жы- жыIэн говорить, сказать, назвать.",
+    "role": "inflectional",
+    "autonomy": "bound",
+    "attachment": "prefix",
+    "dialectScope": "kabardian",
+    "translations": {
+      "tr": "",
+      "en": ""
+    },
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "жы",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "Amaltus (Префикс косвенного отношения): жы- жыIэн говорить, сказать, назвать."
+      },
+      {
+        "sourceId": "KCHYA_2VOL",
+        "locator": "s. 189",
+        "evidenceType": "bibliographic",
+        "verification": "verified_page",
+        "reviewNote": "KCHYA_2VOL s. 189 biçim doğrulaması (жы-)."
+      }
+    ],
+    "notes": "жы- жыIэн говорить, сказать, назвать.",
+    "legacy": {
+      "id": "M-AM-ZHY-PFX",
+      "form": "жы-",
+      "type": "grammatical",
+      "origin": "AG-DICT-AMALTUS-INTEGRATION-2026",
+      "amaltusKey": "жы",
+      "amaltusFuncIndex": 5,
+      "amaltusCategory": "Префикс косвенного отношения",
+      "amaltusRef": null
+    },
+    "dialectEquivalents": {
+      "kabardian": "жы-",
+      "adyghe": ""
+    }
+  },
+  {
+    "idStatus": "CONFIRMED",
+    "id": "M-AM-ZHYG-RT",
+    "form": "жыг",
+    "ipa": "",
+    "gloss": "дерево; дуб; дерево сизое",
+    "role": "lexical_root",
+    "autonomy": "free",
+    "attachment": "free",
+    "dialectScope": "kabardian",
+    "translations": {
+      "tr": "",
+      "en": ""
+    },
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "жыг",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "Amaltus (Корневые морфемы существительных, непродуктивные): дерево; дуб; дерево сизое"
+      }
+    ],
+    "notes": "жыг \"дерево\", ср. жыгей \"дуб\" (букв. \"дерево сизое\"). Возможно, жыг состоит из двух морфем (213)",
+    "legacy": {
+      "id": "M-AM-ZHYG-RT",
+      "form": "жыг",
+      "type": "lexical",
+      "origin": "AG-DICT-AMALTUS-INTEGRATION-2026",
+      "amaltusKey": "жыг",
+      "amaltusFuncIndex": 1,
+      "amaltusCategory": "Корневые морфемы существительных, непродуктивные",
+      "amaltusRef": "213"
+    },
+    "wordClass": "noun",
+    "productivity": "low",
+    "dialectEquivalents": {
+      "kabardian": "жыг",
+      "adyghe": ""
+    }
+  },
+  {
+    "idStatus": "CONFIRMED",
+    "id": "M-AM-ZHYZHE-RT",
+    "form": "жыжьэ",
+    "ipa": "",
+    "gloss": "далёкий, дальний, даль. А. К. Шагиров членит на жы-; и жьэ",
+    "role": "lexical_root",
+    "autonomy": "free",
+    "attachment": "free",
+    "dialectScope": "kabardian",
+    "translations": {
+      "tr": "",
+      "en": ""
+    },
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "жыжьэ",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "Amaltus (Корневые морфемы прилагательных, непродуктивные): далёкий, дальний, даль. А. К. Шагиров членит на жы-; и жьэ"
+      }
+    ],
+    "notes": "жыжьэ \"далёкий, дальний, даль. А. К. Шагиров членит на жы- \"пробежать\" и жьэ \"отправляться\" (668)",
+    "legacy": {
+      "id": "M-AM-ZHYZHE-RT",
+      "form": "жыжьэ",
+      "type": "lexical",
+      "origin": "AG-DICT-AMALTUS-INTEGRATION-2026",
+      "amaltusKey": "жыжьэ",
+      "amaltusFuncIndex": 1,
+      "amaltusCategory": "Корневые морфемы прилагательных, непродуктивные",
+      "amaltusRef": "668"
+    },
+    "wordClass": "adjective",
+    "productivity": "low",
+    "dialectEquivalents": {
+      "kabardian": "жыжьэ",
+      "adyghe": ""
     }
   }
 ]
