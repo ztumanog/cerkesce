@@ -108,7 +108,7 @@ describe('AG-DICT-GRAPH-M3-RESOLUTION-050 — M3 Tüketici Güvenliği ve Builde
     const stdout = execFileSync(process.execPath, [BUILDER_PATH], { cwd: ROOT, encoding: 'utf-8' });
     const parsed = JSON.parse(stdout) as Record<string, unknown>;
     expect(parsed.mode).toBe('DRY_RUN');
-    expect(parsed.existingRecords).toBe(1273);
+    expect(parsed.existingRecords).toBe(1903);
     expect(parsed.wouldOverwriteExisting).toBe(true);
     expect(sha256(V2_PATH)).toBe(v2HashBefore);
   });

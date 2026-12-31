@@ -36,17 +36,17 @@ describe('ADY-127 — ADY-111..126 Büyütme Serisi Teknik Kapanış Değişmezl
   const families = JSON.parse(fs.readFileSync(path.join(LING, 'families.json'), 'utf8')) as Array<{ id: string }>;
 
   it('1) preserves exact canonical inventory after ADY-111..126 closure', () => {
-    expect(lexemes).toHaveLength(52948);
-    expect(concepts).toHaveLength(20538);
+    expect(lexemes).toHaveLength(53046);
+    expect(concepts).toHaveLength(20578);
     expect(roots).toHaveLength(4645);
-    expect(wordFamilies).toHaveLength(7978);
-    expect(families).toHaveLength(7978);
+    expect(wordFamilies).toHaveLength(7979);
+    expect(families).toHaveLength(7979);
 
     const byDialect = { ADY: 0, KBD: 0, COMMON: 0 } as Record<string, number>;
     for (const lx of lexemes) {
       byDialect[lx.dialect] = (byDialect[lx.dialect] ?? 0) + 1;
     }
-    expect(byDialect).toEqual({ ADY: 13516, KBD: 33243, COMMON: 6189 });
+    expect(byDialect).toEqual({ ADY: 13614, KBD: 33243, COMMON: 6189 });
   });
 
   it('2) guarantees zero duplicate IDs, zero invalid/empty etymologyType, zero broken references, zero empty WFs, and zero Cyrillic IPA', () => {

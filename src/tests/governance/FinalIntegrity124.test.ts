@@ -45,16 +45,16 @@ describe('AG-DICT-FINAL-INTEGRITY-124 — final cross-layer integrity & cross-ru
   const m2 = JSON.parse(fs.readFileSync(path.join(LING, 'morphemes_v2.json'), 'utf8')) as Array<{ id: string }>;
 
   it('1) preserves canonical totals and dialect distribution', () => {
-    expect(lexemes).toHaveLength(52948);
-    expect(concepts).toHaveLength(20538);
+    expect(lexemes).toHaveLength(53046);
+    expect(concepts).toHaveLength(20578);
     expect(roots).toHaveLength(4645);
-    expect(wfs).toHaveLength(7978);
-    expect(fams).toHaveLength(7978);
+    expect(wfs).toHaveLength(7979);
+    expect(fams).toHaveLength(7979);
     expect(m1).toHaveLength(373);
-    expect(m2).toHaveLength(1273);
+    expect(m2).toHaveLength(1903);
     const dist = { ADY: 0, KBD: 0, COMMON: 0 } as Record<string, number>;
     for (const l of lexemes) dist[l.dialect] = (dist[l.dialect] ?? 0) + 1;
-    expect(dist).toEqual({ ADY: 13516, KBD: 33243, COMMON: 6189 });
+    expect(dist).toEqual({ ADY: 13614, KBD: 33243, COMMON: 6189 });
   });
 
   it('2) Root IPA has zero Cyrillic chars, 4,554 filled, 117 legacy HOLD + 11 new Metoş split roots (AG-DICT-131 debt), and 3 primaryMeaning HOLDs preserved', () => {
