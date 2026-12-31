@@ -43,18 +43,33 @@ describe('AG-DICT-AMALTUS-V2-INTEGRATION-109 — 5 ProposedMorphemeV2 regression
   const sourceMap = new Map(sourceRegistry.sources.map((s) => [s.sourceId, s]));
   const registry = createMorphemeReferenceRegistry(v2, v1);
 
-  it('1) maintains exact totals (440 = 433 CONFIRMED + 6 PROPOSED + 1 HOLD), frozen V1 (373), and unique keys', () => {
+  it('1) maintains exact totals (1273 = 1254 CONFIRMED + 18 PROPOSED + 1 HOLD), frozen V1 (373), and unique keys', () => {
     const confirmed = v2.filter((r) => r.idStatus === 'CONFIRMED');
     const proposed = v2.filter((r) => r.idStatus === 'PROPOSED');
     const hold = v2.filter((r) => r.idStatus === 'HOLD');
 
     expect(v1).toHaveLength(373);
-    expect(v2).toHaveLength(440);
-    expect(confirmed).toHaveLength(433);
-    expect(proposed).toHaveLength(6);
+    expect(v2).toHaveLength(1273);
+    expect(confirmed).toHaveLength(1254);
+    expect(proposed).toHaveLength(18);
     expect(hold).toHaveLength(1);
     expect(new Set(confirmed.map((r) => r.id)).size).toBe(confirmed.length);
-    expect(proposed.map((r) => r.legacyId)).toEqual(['R-SHU', ...TARGET_IDS]);
+    expect(proposed.map((r) => r.legacyId)).toEqual([
+      'R-SHU',
+      ...TARGET_IDS,
+      'M-AM-BE-ADJ-SFX',
+      'M-AM-BE-ADV-SFX',
+      'M-AM-BGY-PFX',
+      'M-AM-VE-RT-5',
+      'M-AM-VE-ABUND-SFX',
+      'M-AM-GU-RT-6',
+      'M-AM-DE-V-SFX',
+      'M-AM-D-1PL-INTR-PFX',
+      'M-AM-D-1PL-TR-PFX',
+      'M-AM-DZHE-PRIV-SFX',
+      'M-AM-ZH-ADJ-SFX',
+      'M-AM-ZH-PRON-SFX',
+    ]);
     expect(hold.map((r) => r.legacyId)).toEqual(['R-GE']);
   });
 

@@ -52,10 +52,10 @@ describe('AG-DICT-AMALTUS-M3-IMPORT-099 regression checks (Batch 1 + Batch 2)', 
   const v2 = JSON.parse(fs.readFileSync(V2_PATH, 'utf8')) as MorphemeV2Record[];
   const sourceRegistry = JSON.parse(fs.readFileSync(SOURCES_PATH, 'utf8')) as SourceRegistry;
 
-  it('maintains exact V2 counts (440 total: 433 CONFIRMED, 6 PROPOSED, 1 HOLD) and zero duplicate CONFIRMED IDs', () => {
+  it('maintains exact V2 counts (1273 total: 1254 CONFIRMED, 18 PROPOSED, 1 HOLD) and zero duplicate CONFIRMED IDs', () => {
     const confirmed = v2.filter((r) => r.idStatus === 'CONFIRMED');
-    expect(v2).toHaveLength(440);
-    expect(confirmed).toHaveLength(433);
+    expect(v2).toHaveLength(1273);
+    expect(confirmed).toHaveLength(1254);
     expect(v2.filter((r) => r.idStatus === 'PROPOSED').map((r) => r.legacyId)).toEqual([
       'R-SHU',
       'M-GHEY',
@@ -63,6 +63,18 @@ describe('AG-DICT-AMALTUS-M3-IMPORT-099 regression checks (Batch 1 + Batch 2)', 
       'M-VEKH',
       'M-ZEGUY',
       'M-RIZE',
+      'M-AM-BE-ADJ-SFX',
+      'M-AM-BE-ADV-SFX',
+      'M-AM-BGY-PFX',
+      'M-AM-VE-RT-5',
+      'M-AM-VE-ABUND-SFX',
+      'M-AM-GU-RT-6',
+      'M-AM-DE-V-SFX',
+      'M-AM-D-1PL-INTR-PFX',
+      'M-AM-D-1PL-TR-PFX',
+      'M-AM-DZHE-PRIV-SFX',
+      'M-AM-ZH-ADJ-SFX',
+      'M-AM-ZH-PRON-SFX',
     ]);
     expect(v2.filter((r) => r.idStatus === 'HOLD').map((r) => r.legacyId)).toEqual(['R-GE']);
     expect(new Set(confirmed.map((r) => r.id)).size).toBe(confirmed.length);

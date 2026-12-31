@@ -37,6 +37,7 @@ interface MorphemeV2Record {
   dialectScope: string;
   dialectEquivalents?: Record<string, string>;
   sources?: MorphemeSourceRef[];
+  allomorphs?: Array<{ sources?: MorphemeSourceRef[] }>;
   notes?: string;
   legacy: { id: string; form?: string; ipa?: string; [key: string]: unknown };
 }
@@ -62,14 +63,14 @@ describe('AG-DICT-M3-FINAL-DECISIONS-093 regression checks', () => {
   const sourceRegistry = JSON.parse(fs.readFileSync(SOURCES_PATH, 'utf8')) as SourceRegistry;
   const roots = JSON.parse(fs.readFileSync(ROOTS_PATH, 'utf8')) as Array<{ id: string }>;
 
-  it('maintains exact V2 status counts (440 total: 433 CONFIRMED, 6 PROPOSED, 1 HOLD after 109) and zero duplicate CONFIRMED IDs', () => {
+  it('maintains exact V2 status counts (1273 total: 1254 CONFIRMED, 18 PROPOSED, 1 HOLD) and zero duplicate CONFIRMED IDs', () => {
     const confirmed = v2.filter((r) => r.idStatus === 'CONFIRMED');
     const proposed = v2.filter((r) => r.idStatus === 'PROPOSED');
     const hold = v2.filter((r) => r.idStatus === 'HOLD');
 
-    expect(v2).toHaveLength(440);
-    expect(confirmed).toHaveLength(433);
-    expect(proposed).toHaveLength(6);
+    expect(v2).toHaveLength(1273);
+    expect(confirmed).toHaveLength(1254);
+    expect(proposed).toHaveLength(18);
     expect(hold).toHaveLength(1);
     expect(new Set(confirmed.map((r) => r.id)).size).toBe(confirmed.length);
   });
@@ -135,6 +136,18 @@ describe('AG-DICT-M3-FINAL-DECISIONS-093 regression checks', () => {
       'M-VEKH',
       'M-ZEGUY',
       'M-RIZE',
+      'M-AM-BE-ADJ-SFX',
+      'M-AM-BE-ADV-SFX',
+      'M-AM-BGY-PFX',
+      'M-AM-VE-RT-5',
+      'M-AM-VE-ABUND-SFX',
+      'M-AM-GU-RT-6',
+      'M-AM-DE-V-SFX',
+      'M-AM-D-1PL-INTR-PFX',
+      'M-AM-D-1PL-TR-PFX',
+      'M-AM-DZHE-PRIV-SFX',
+      'M-AM-ZH-ADJ-SFX',
+      'M-AM-ZH-PRON-SFX',
     ]);
     expect(v2.filter((r) => r.idStatus === 'HOLD').map((r) => r.legacyId)).toEqual(['R-GE']);
     expect(v2.some((r) => r.idStatus === 'CONFIRMED' && r.id === 'M-GA')).toBe(true);
@@ -151,8 +164,16 @@ describe('AG-DICT-M3-FINAL-DECISIONS-093 regression checks', () => {
       for (const pe of source.pageEvidence) {
         const rec = v2ByKey.get(pe.recordId);
         expect(rec, `${source.sourceId} references unknown ${pe.recordId}`).toBeDefined();
+        const matchesRecordRef = rec?.sources?.some(
+          (ref) => ref.sourceId === source.sourceId && ref.locator === pe.locator,
+        );
+        const matchesAllomorphRef = rec?.allomorphs?.some((allo) =>
+          allo.sources?.some(
+            (ref) => ref.sourceId === source.sourceId && ref.locator === pe.locator,
+          ),
+        );
         expect(
-          rec?.sources?.some((ref) => ref.sourceId === source.sourceId && ref.locator === pe.locator),
+          Boolean(matchesRecordRef || matchesAllomorphRef),
           `${pe.recordId} missing ref (${source.sourceId}, ${pe.locator})`,
         ).toBe(true);
       }

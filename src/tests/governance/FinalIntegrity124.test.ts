@@ -47,11 +47,11 @@ describe('AG-DICT-FINAL-INTEGRITY-124 — final cross-layer integrity & cross-ru
   it('1) preserves canonical totals and dialect distribution', () => {
     expect(lexemes).toHaveLength(52948);
     expect(concepts).toHaveLength(20538);
-    expect(roots).toHaveLength(4643);
-    expect(wfs).toHaveLength(7976);
-    expect(fams).toHaveLength(7976);
+    expect(roots).toHaveLength(4645);
+    expect(wfs).toHaveLength(7978);
+    expect(fams).toHaveLength(7978);
     expect(m1).toHaveLength(373);
-    expect(m2).toHaveLength(440);
+    expect(m2).toHaveLength(1273);
     const dist = { ADY: 0, KBD: 0, COMMON: 0 } as Record<string, number>;
     for (const l of lexemes) dist[l.dialect] = (dist[l.dialect] ?? 0) + 1;
     expect(dist).toEqual({ ADY: 13516, KBD: 33243, COMMON: 6189 });

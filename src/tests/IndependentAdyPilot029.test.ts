@@ -80,9 +80,9 @@ describe('TASK-INDEPENDENT-ADY-LEXEME-PILOT-029 — İkinci Pilot (25 Bağımsı
     expect(lexemes.filter((l) => l.dialect === 'ADY')).toHaveLength(13516);
     expect(lexemes.filter((l) => l.dialect === 'KBD')).toHaveLength(33243);
     expect(lexemes.filter((l) => l.dialect === 'COMMON')).toHaveLength(6189);
-    expect(roots).toHaveLength(4643);
-    expect(families).toHaveLength(7976);
-    expect(wordFamilies).toHaveLength(7976);
+    expect(roots).toHaveLength(4645);
+    expect(families).toHaveLength(7978);
+    expect(wordFamilies).toHaveLength(7978);
     expect(activeConcepts).toHaveLength(20538);
   });
 

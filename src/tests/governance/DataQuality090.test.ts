@@ -42,9 +42,9 @@ describe('AG-DICT-DATA-QUALITY-090 — Veri Kalitesi Regresyon Testleri', () => 
     const wordFamilies = readJson<Array<Record<string, any>>>(path.join(LINGUISTIC_DIR, 'word_families.json'));
     const families = readJson<Array<Record<string, any>>>(path.join(LINGUISTIC_DIR, 'families.json'));
 
-    expect(roots).toHaveLength(4643);
-    expect(wordFamilies).toHaveLength(7976);
-    expect(families).toHaveLength(7976);
+    expect(roots).toHaveLength(4645);
+    expect(wordFamilies).toHaveLength(7978);
+    expect(families).toHaveLength(7978);
     expect(roots.some((r) => r.id === 'R-PSHCHTE' || r.id === 'R-KOMANDIROVK')).toBe(false);
     expect(wordFamilies.some((w) => w.id === 'WF-PSHCHTE')).toBe(false);
     expect(families.some((f) => f.id === 'WF-PSHCHTE')).toBe(false);

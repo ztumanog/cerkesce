@@ -58,11 +58,11 @@ describe('AG-DICT-ADY-MORPHEME-101 regression checks (Batch A + Batch B)', () =>
   const byId = new Map(v2.filter((r) => r.id).map((r) => [r.id as string, r]));
   const sourceMap = new Map(sourceRegistry.sources.map((s) => [s.sourceId, s]));
 
-  it('maintains exact V2 totals (440 total: 433 CONFIRMED, 6 PROPOSED, 1 HOLD), zero duplicate IDs, and frozen V1 (373)', () => {
+  it('maintains exact V2 totals (1273 total: 1254 CONFIRMED, 18 PROPOSED, 1 HOLD), zero duplicate IDs, and frozen V1 (373)', () => {
     const confirmed = v2.filter((r) => r.idStatus === 'CONFIRMED');
     expect(v1).toHaveLength(373);
-    expect(v2).toHaveLength(440);
-    expect(confirmed).toHaveLength(433);
+    expect(v2).toHaveLength(1273);
+    expect(confirmed).toHaveLength(1254);
     expect(v2.filter((r) => r.idStatus === 'PROPOSED').map((r) => r.legacyId)).toEqual([
       'R-SHU',
       'M-GHEY',
@@ -70,6 +70,18 @@ describe('AG-DICT-ADY-MORPHEME-101 regression checks (Batch A + Batch B)', () =>
       'M-VEKH',
       'M-ZEGUY',
       'M-RIZE',
+      'M-AM-BE-ADJ-SFX',
+      'M-AM-BE-ADV-SFX',
+      'M-AM-BGY-PFX',
+      'M-AM-VE-RT-5',
+      'M-AM-VE-ABUND-SFX',
+      'M-AM-GU-RT-6',
+      'M-AM-DE-V-SFX',
+      'M-AM-D-1PL-INTR-PFX',
+      'M-AM-D-1PL-TR-PFX',
+      'M-AM-DZHE-PRIV-SFX',
+      'M-AM-ZH-ADJ-SFX',
+      'M-AM-ZH-PRON-SFX',
     ]);
     expect(v2.filter((r) => r.idStatus === 'HOLD').map((r) => r.legacyId)).toEqual(['R-GE']);
     expect(new Set(confirmed.map((r) => r.id)).size).toBe(confirmed.length);
@@ -86,8 +98,14 @@ describe('AG-DICT-ADY-MORPHEME-101 regression checks (Batch A + Batch B)', () =>
       expect(rec?.dialectScope).toBe(id === 'M-BY-ERG-KBD' ? 'kabardian' : 'adyghe');
       expect(rec?.sources?.length).toBeGreaterThan(0);
 
+      expect(rec?.sources?.some((s) => s.verification === 'verified_page')).toBe(true);
+
       for (const ref of rec?.sources ?? []) {
-        expect(ref.verification).toBe('verified_page');
+        if (ref.sourceId === 'AMALTUS_MORF') {
+          expect(ref.verification).toBe('verified_entry');
+        } else {
+          expect(ref.verification).toBe('verified_page');
+        }
         const entry = sourceMap.get(ref.sourceId);
         expect(entry, `Missing source ${ref.sourceId}`).toBeDefined();
         expect(
