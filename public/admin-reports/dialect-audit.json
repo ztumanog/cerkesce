@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-30T21:56:36.653Z",
+  "generatedAt": "2026-12-31T13:39:59.608Z",
   "dialectDistribution": {
     "KBD": 33243,
     "COMMON": 6189,
-    "ADY": 12616
+    "ADY": 12962
   },
   "invalidDialect": 0,
   "apazhevMarked": 518,
@@ -39,7 +39,7 @@
       ]
     }
   ],
-  "homonymCrossDialectForms": 29,
+  "homonymCrossDialectForms": 30,
   "homonymSamples": [
     {
       "form": "бгъуэ",
@@ -458,6 +458,21 @@
           "id": "L-AUTO-00249",
           "dialect": "ADY",
           "conceptId": "BARLEY"
+        }
+      ]
+    },
+    {
+      "form": "ӀэпыкӀыжын",
+      "entries": [
+        {
+          "id": "L-KBD-00187",
+          "dialect": "KBD",
+          "conceptId": "RELEASE"
+        },
+        {
+          "id": "ADY-128-0010",
+          "dialect": "ADY",
+          "conceptId": "DIVORCE"
         }
       ]
     },

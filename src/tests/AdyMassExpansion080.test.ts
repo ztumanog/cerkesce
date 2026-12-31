@@ -29,13 +29,13 @@ describe('TASK-ADY-17000-MASS-EXPANSION-080 (+2,580 Attested ADY Lexemes across 
   ) as Array<Record<string, any>>;
 
   it('1) canonical totals match +2,580 ADY (47,579 total / 8,164 ADY) with KBD/COMMON/Concepts/Roots/WF untouched', () => {
-    expect(lexemes.length).toBe(52048);
-    expect(lexemes.filter((m) => m.dialect === 'ADY').length).toBe(12616);
+    expect(lexemes.length).toBe(52394);
+    expect(lexemes.filter((m) => m.dialect === 'ADY').length).toBe(12962);
     expect(lexemes.filter((m) => m.dialect === 'KBD').length).toBe(33243);
     expect(lexemes.filter((m) => m.dialect === 'COMMON').length).toBe(6189);
-    expect(activeConcepts.size).toBe(20152);
+    expect(activeConcepts.size).toBe(20288);
     expect(roots.length).toBe(4643);
-    expect(wordFamilies.length).toBe(7960);
+    expect(wordFamilies.length).toBe(7967);
   });
 
   it('2) all 2,580 L-ADY-M80-* records satisfy provenance, trust-tier separation, IPA, POS, Concept, and morph guards', () => {

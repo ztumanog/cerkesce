@@ -39,13 +39,13 @@ describe('TASK-084 (+58 Verified Multi-Source ADY Lexemes)', () => {
   }
 
   it('1) canonical totals match +58 ADY (47,579 total / 8,164 ADY) with KBD/COMMON/Concepts/Roots/WF untouched', () => {
-    expect(lexemes.length).toBe(52048);
-    expect(lexemes.filter((m) => m.dialect === 'ADY').length).toBe(12616);
+    expect(lexemes.length).toBe(52394);
+    expect(lexemes.filter((m) => m.dialect === 'ADY').length).toBe(12962);
     expect(lexemes.filter((m) => m.dialect === 'KBD').length).toBe(33243);
     expect(lexemes.filter((m) => m.dialect === 'COMMON').length).toBe(6189);
-    expect(activeConcepts.size).toBe(20152);
+    expect(activeConcepts.size).toBe(20288);
     expect(roots.length).toBe(4643);
-    expect(wordFamilies.length).toBe(7960);
+    expect(wordFamilies.length).toBe(7967);
   });
 
   it('2) all 58 L-ADY-T84-* records satisfy independent tradition, IPA, POS, Concept, TR/RU, and morph guards', () => {

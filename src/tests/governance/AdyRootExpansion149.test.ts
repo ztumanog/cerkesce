@@ -57,11 +57,11 @@ describe('AG-DICT-149 — ADY Root Expansion & Canonical Unused Root Cleanup', (
   it('preserves exact post-AG-DICT-149 canonical inventory and M3 NO-GO status', () => {
     expect(lexemes.length).toBeGreaterThanOrEqual(52048);
     expect(roots).toHaveLength(4643);
-    expect(wordFamilies).toHaveLength(7960);
-    expect(families).toHaveLength(7960);
+    expect(wordFamilies).toHaveLength(7967);
+    expect(families).toHaveLength(7967);
     expect(rootsAudit.unusedWordFamilies).toBe(0);
     expect(rootsAudit.brokenRootRefs).toBe(0);
-    expect(rootsAudit.unusedRoots).toBe(30);
+    expect(rootsAudit.unusedRoots).toBe(21);
     expect(wordFamilies.filter((w) => String(w.id).startsWith('WF-NE'))).toHaveLength(46);
     expect(lexemes.filter((l) => l.wordFamilyId === 'WF-BORROWING')).toHaveLength(418);
 
