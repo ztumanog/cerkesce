@@ -2634,36 +2634,6 @@
     },
     "allomorphs": [
       {
-        "surfaceForm": "-б",
-        "dialect": "kabardian",
-        "condition": "-б см. суффикс -бэ .",
-        "conditionType": "unknown",
-        "certainty": "attested",
-        "sources": [
-          {
-            "sourceId": "AMALTUS_MORF",
-            "locator": "б",
-            "evidenceType": "bibliographic",
-            "verification": "verified_entry"
-          }
-        ]
-      },
-      {
-        "surfaceForm": "-ба",
-        "dialect": "kabardian",
-        "condition": "-ба см. суффикс -бэ .",
-        "conditionType": "unknown",
-        "certainty": "attested",
-        "sources": [
-          {
-            "sourceId": "AMALTUS_MORF",
-            "locator": "ба",
-            "evidenceType": "bibliographic",
-            "verification": "verified_entry"
-          }
-        ]
-      },
-      {
         "surfaceForm": "-п",
         "dialect": "kabardian",
         "condition": "-п см. суффикс -бэ .",
@@ -4362,7 +4332,7 @@
         "locator": "ж",
         "evidenceType": "bibliographic",
         "verification": "verified_entry",
-        "reviewNote": "Amaltus (Непродуктивные суффиксальные морфы): косой, кривой; косой, наклонный; неправильный, обратный; задняя часть; неглубокий, мелкий"
+        "reviewNote": "Amaltus (Суффиксальные морфы, образующие глаголы. Продуктивные): возвратный/повторный суффикс (обратно, повторно, еще раз)"
       }
     ]
   },
@@ -4583,47 +4553,7 @@
       ],
       "notes": "derivation.components taramasindan uretildi; kaynak: root.primaryMeaning; 141 lexeme'de bilesen"
     },
-    "sources": [
-      {
-        "sourceId": "AMALTUS_MORF",
-        "locator": "анэ",
-        "evidenceType": "bibliographic",
-        "verification": "verified_entry",
-        "reviewNote": "Amaltus (Суффиксальные морфы, образующие разряды имен числительных): одна четвертая; одна пятая; одна двадцатая; и одна десятая; б) в сочетании с префиксом йэ- образует порядковые числительные: е-тIуа"
-      }
-    ],
-    "allomorphs": [
-      {
-        "surfaceForm": "-ан",
-        "dialect": "kabardian",
-        "condition": "-ан см. суффикс -анэ .",
-        "conditionType": "unknown",
-        "certainty": "attested",
-        "sources": [
-          {
-            "sourceId": "AMALTUS_MORF",
-            "locator": "ан",
-            "evidenceType": "bibliographic",
-            "verification": "verified_entry"
-          }
-        ]
-      },
-      {
-        "surfaceForm": "-эн",
-        "dialect": "kabardian",
-        "condition": "-эн см. суффикс -анэ .",
-        "conditionType": "unknown",
-        "certainty": "attested",
-        "sources": [
-          {
-            "sourceId": "AMALTUS_MORF",
-            "locator": "эн",
-            "evidenceType": "bibliographic",
-            "verification": "verified_entry"
-          }
-        ]
-      }
-    ]
+    "sources": []
   },
   {
     "idStatus": "CONFIRMED",
@@ -5524,15 +5454,7 @@
       ],
       "notes": "derivation.components taramasindan uretildi; kaynak: lexeme.literalMeaning; 34 lexeme'de bilesen"
     },
-    "sources": [
-      {
-        "sourceId": "AMALTUS_MORF",
-        "locator": "бгы",
-        "evidenceType": "bibliographic",
-        "verification": "verified_entry",
-        "reviewNote": "Amaltus (Непродуктивные префиксальные морфы): забросить кого что - л., покинуть кого - что - л"
-      }
-    ]
+    "sources": []
   },
   {
     "idStatus": "CONFIRMED",
@@ -7600,6 +7522,13 @@
         "evidenceType": "bibliographic",
         "verification": "verified_page",
         "reviewNote": "AG-DICT-M3-EVIDENCE-DECISION-092: KBD иджы zaman zarfı teyidi."
+      },
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "джы",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "Amaltus (Корневые морфемы наречий, 1272): иджы 'теперь'"
       }
     ],
     "notes": "[092 CONFIRMED] ADY джы / KBD иджы zaman zarfı.",
@@ -9491,15 +9420,7 @@
       ],
       "notes": "-вэ хьэвэ \"стог, скирда\" ( хьэ \"ячмень\"). (124)"
     },
-    "sources": [
-      {
-        "sourceId": "AMALTUS_MORF",
-        "locator": "вэ",
-        "evidenceType": "bibliographic",
-        "verification": "verified_entry",
-        "reviewNote": "Amaltus (Суффиксальные морфы. Непродуктивные): большой подъем ноги; щиколотка; песчаное место; слюнявый; толстый, густой"
-      }
-    ],
+    "sources": [],
     "allomorphs": [
       {
         "surfaceForm": "-в",
@@ -11627,7 +11548,7 @@
         "locator": "да",
         "evidenceType": "bibliographic",
         "verification": "verified_entry",
-        "reviewNote": "Amaltus (Суффиксальные морфы, образующие глаголы. Непродуктивные): похудеть ослабеть; преть, гнить (от сырости и тепла); завянуть; отсыреть; ругаться; смеяться; засмеяться; пропасть, погибнуть, испорт"
+        "reviewNote": "Amaltus (Суффиксальные морфы, образующие глаголы. Непродуктивные): -да Выражает недостаток: схъы-дэ-н \"похудеть ослабеть\", тэ-дэ-н \"преть, гнить (от сырости и тепла)\" хуэдэ-н \"завянуть; отсыреть\". В приведен"
       }
     ]
   },
@@ -20398,7 +20319,24 @@
     "dialectEquivalents": {
       "kabardian": "бгъэды-",
       "adyghe": ""
-    }
+    },
+    "allomorphs": [
+      {
+        "surfaceForm": "бгьэд-",
+        "dialect": "kabardian",
+        "condition": "бгьэд- Первой стоит исходная форма префикса, за ним следует алломорф. Префикс показывает, что действие происходит около, вблизи, вплотную к кому - чему - л., рядом с кем - чем - л. зэ-бгъэдэ-кIыжын разойтись, отойти друг",
+        "conditionType": "unknown",
+        "certainty": "attested",
+        "sources": [
+          {
+            "sourceId": "AMALTUS_MORF",
+            "locator": "бгьэд",
+            "evidenceType": "bibliographic",
+            "verification": "verified_entry"
+          }
+        ]
+      }
+    ]
   },
   {
     "idStatus": "CONFIRMED",
@@ -20484,46 +20422,6 @@
   },
   {
     "idStatus": "CONFIRMED",
-    "id": "M-AM-BGYED-PRV",
-    "form": "бгьэд-",
-    "ipa": "",
-    "gloss": "бгьэд- Первой стоит исходная форма префикса, за ним следует алломорф. Префикс показывает, что действие происходит около, вблизи, вплотную к ",
-    "role": "derivational",
-    "autonomy": "bound",
-    "attachment": "prefix",
-    "dialectScope": "kabardian",
-    "translations": {
-      "tr": "",
-      "en": ""
-    },
-    "sources": [
-      {
-        "sourceId": "AMALTUS_MORF",
-        "locator": "бгьэд",
-        "evidenceType": "bibliographic",
-        "verification": "verified_entry",
-        "reviewNote": "Amaltus (Локативные превербы. Продуктивные префиксальные морфемы): бгьэд- Первой стоит исходная форма префикса, за ним следует алломорф. Префикс показывает, что действие происходит около, вблизи, впло"
-      }
-    ],
-    "notes": "бгьэд- Первой стоит исходная форма префикса, за ним следует алломорф. Префикс показывает, что действие происходит около, вблизи, вплотную к кому - чему - л., рядом с кем - чем - л. зэ-бгъэдэ-кIыжын разойтись, отойти друг от друга, развестись; бгъэды-зоху отгоняю от него, бгъэд-охьэ подходит к нему, бгъэдэ-тын стоять около, рядом, возле. Преверб бгъэдэ- образовался из бгъэ грудь + локативный преверб дэ - .",
-    "legacy": {
-      "id": "M-AM-BGYED-PRV",
-      "form": "бгьэд-",
-      "type": "grammatical",
-      "origin": "AG-DICT-AMALTUS-INTEGRATION-2026",
-      "amaltusKey": "бгьэд",
-      "amaltusFuncIndex": 1,
-      "amaltusCategory": "Локативные превербы. Продуктивные префиксальные морфемы",
-      "amaltusRef": null
-    },
-    "productivity": "high",
-    "dialectEquivalents": {
-      "kabardian": "бгьэд-",
-      "adyghe": ""
-    }
-  },
-  {
-    "idStatus": "CONFIRMED",
     "id": "M-AM-V-SFX",
     "form": "-в",
     "ipa": "",
@@ -20559,52 +20457,6 @@
     "productivity": "low",
     "dialectEquivalents": {
       "kabardian": "-в",
-      "adyghe": ""
-    }
-  },
-  {
-    "idStatus": "CONFIRMED",
-    "id": "M-AM-V-PFX",
-    "form": "в-",
-    "ipa": "",
-    "gloss": "в- см. префикс ф- .",
-    "role": "inflectional",
-    "autonomy": "bound",
-    "attachment": "prefix",
-    "dialectScope": "kabardian",
-    "translations": {
-      "tr": "",
-      "en": ""
-    },
-    "sources": [
-      {
-        "sourceId": "AMALTUS_MORF",
-        "locator": "в",
-        "evidenceType": "bibliographic",
-        "verification": "verified_entry",
-        "reviewNote": "Amaltus (Словоизменительные морфы. Личные префиксы): в- см. префикс ф- ."
-      },
-      {
-        "sourceId": "KCHYA_2VOL",
-        "locator": "s. 138",
-        "evidenceType": "bibliographic",
-        "verification": "verified_page",
-        "reviewNote": "KCHYA_2VOL s. 138 biçim doğrulaması (в-)."
-      }
-    ],
-    "notes": "в- см. префикс ф- .",
-    "legacy": {
-      "id": "M-AM-V-PFX",
-      "form": "в-",
-      "type": "grammatical",
-      "origin": "AG-DICT-AMALTUS-INTEGRATION-2026",
-      "amaltusKey": "в",
-      "amaltusFuncIndex": 3,
-      "amaltusCategory": "Словоизменительные морфы. Личные префиксы",
-      "amaltusRef": null
-    },
-    "dialectEquivalents": {
-      "kabardian": "в-",
       "adyghe": ""
     }
   },
@@ -21555,46 +21407,6 @@
   },
   {
     "idStatus": "CONFIRMED",
-    "id": "M-AM-GUA-SFX",
-    "form": "-гуа",
-    "ipa": "",
-    "gloss": "-гуа см. суффикс –гуэ- .",
-    "role": "derivational",
-    "autonomy": "bound",
-    "attachment": "suffix",
-    "dialectScope": "kabardian",
-    "translations": {
-      "tr": "",
-      "en": ""
-    },
-    "sources": [
-      {
-        "sourceId": "AMALTUS_MORF",
-        "locator": "гуа",
-        "evidenceType": "bibliographic",
-        "verification": "verified_entry",
-        "reviewNote": "Amaltus (Суффиксальные морфы, образующие имена прилагательные от основ существительных. Продуктивные и малопродуктивные): -гуа см. суффикс –гуэ- ."
-      }
-    ],
-    "notes": "-гуа см. суффикс –гуэ- .",
-    "legacy": {
-      "id": "M-AM-GUA-SFX",
-      "form": "-гуа",
-      "type": "grammatical",
-      "origin": "AG-DICT-AMALTUS-INTEGRATION-2026",
-      "amaltusKey": "гуа",
-      "amaltusFuncIndex": 1,
-      "amaltusCategory": "Суффиксальные морфы, образующие имена прилагательные от основ существительных. Продуктивные и малопродуктивные",
-      "amaltusRef": null
-    },
-    "productivity": "medium",
-    "dialectEquivalents": {
-      "kabardian": "-гуа",
-      "adyghe": ""
-    }
-  },
-  {
-    "idStatus": "CONFIRMED",
     "id": "M-AM-GUAZHE-RT",
     "form": "гуажьэ",
     "ipa": "",
@@ -22261,99 +22073,6 @@
   },
   {
     "idStatus": "CONFIRMED",
-    "id": "M-AM-D-SFX",
-    "form": "-д",
-    "ipa": "",
-    "gloss": "-д см. суффикс -дэ .",
-    "role": "derivational",
-    "autonomy": "bound",
-    "attachment": "suffix",
-    "dialectScope": "kabardian",
-    "translations": {
-      "tr": "",
-      "en": ""
-    },
-    "sources": [
-      {
-        "sourceId": "AMALTUS_MORF",
-        "locator": "д",
-        "evidenceType": "bibliographic",
-        "verification": "verified_entry",
-        "reviewNote": "Amaltus (Суффиксальные морфы. Непродуктивные): -д см. суффикс -дэ ."
-      },
-      {
-        "sourceId": "KCHYA_2VOL",
-        "locator": "s. 122",
-        "evidenceType": "bibliographic",
-        "verification": "verified_page",
-        "reviewNote": "KCHYA_2VOL s. 122 biçim doğrulaması (-д)."
-      }
-    ],
-    "notes": "-д см. суффикс -дэ .",
-    "legacy": {
-      "id": "M-AM-D-SFX",
-      "form": "-д",
-      "type": "grammatical",
-      "origin": "AG-DICT-AMALTUS-INTEGRATION-2026",
-      "amaltusKey": "д",
-      "amaltusFuncIndex": 3,
-      "amaltusCategory": "Суффиксальные морфы. Непродуктивные",
-      "amaltusRef": null
-    },
-    "productivity": "low",
-    "dialectEquivalents": {
-      "kabardian": "-д",
-      "adyghe": ""
-    }
-  },
-  {
-    "idStatus": "CONFIRMED",
-    "id": "M-AM-D-SFX-2",
-    "form": "-д",
-    "ipa": "",
-    "gloss": "-д см. суффикс -дэ .",
-    "role": "derivational",
-    "autonomy": "bound",
-    "attachment": "suffix",
-    "dialectScope": "kabardian",
-    "translations": {
-      "tr": "",
-      "en": ""
-    },
-    "sources": [
-      {
-        "sourceId": "AMALTUS_MORF",
-        "locator": "д",
-        "evidenceType": "bibliographic",
-        "verification": "verified_entry",
-        "reviewNote": "Amaltus (Суффиксальные морфы, образующие наречия и местоимения): -д см. суффикс -дэ ."
-      },
-      {
-        "sourceId": "KCHYA_2VOL",
-        "locator": "s. 122",
-        "evidenceType": "bibliographic",
-        "verification": "verified_page",
-        "reviewNote": "KCHYA_2VOL s. 122 biçim doğrulaması (-д)."
-      }
-    ],
-    "notes": "-д см. суффикс -дэ .",
-    "legacy": {
-      "id": "M-AM-D-SFX-2",
-      "form": "-д",
-      "type": "grammatical",
-      "origin": "AG-DICT-AMALTUS-INTEGRATION-2026",
-      "amaltusKey": "д",
-      "amaltusFuncIndex": 4,
-      "amaltusCategory": "Суффиксальные морфы, образующие наречия и местоимения",
-      "amaltusRef": null
-    },
-    "dialectEquivalents": {
-      "kabardian": "-д",
-      "adyghe": ""
-    }
-  },
-  {
-    "idStatus": "CONFIRMED",
     "id": "M-AM-D-SFX-3",
     "form": "-д",
     "ipa": "",
@@ -22437,53 +22156,6 @@
       "origin": "AG-DICT-AMALTUS-INTEGRATION-2026",
       "amaltusKey": "д",
       "amaltusFuncIndex": 6,
-      "amaltusCategory": "Суффиксальные морфы, образующие глаголы. Непродуктивные",
-      "amaltusRef": null
-    },
-    "productivity": "low",
-    "dialectEquivalents": {
-      "kabardian": "-д",
-      "adyghe": ""
-    }
-  },
-  {
-    "idStatus": "CONFIRMED",
-    "id": "M-AM-D-SFX-5",
-    "form": "-д",
-    "ipa": "",
-    "gloss": "-д см. суффикс -дэ .",
-    "role": "derivational",
-    "autonomy": "bound",
-    "attachment": "suffix",
-    "dialectScope": "kabardian",
-    "translations": {
-      "tr": "",
-      "en": ""
-    },
-    "sources": [
-      {
-        "sourceId": "AMALTUS_MORF",
-        "locator": "д",
-        "evidenceType": "bibliographic",
-        "verification": "verified_entry",
-        "reviewNote": "Amaltus (Суффиксальные морфы, образующие глаголы. Непродуктивные): -д см. суффикс -дэ ."
-      },
-      {
-        "sourceId": "KCHYA_2VOL",
-        "locator": "s. 122",
-        "evidenceType": "bibliographic",
-        "verification": "verified_page",
-        "reviewNote": "KCHYA_2VOL s. 122 biçim doğrulaması (-д)."
-      }
-    ],
-    "notes": "-д см. суффикс -дэ .",
-    "legacy": {
-      "id": "M-AM-D-SFX-5",
-      "form": "-д",
-      "type": "grammatical",
-      "origin": "AG-DICT-AMALTUS-INTEGRATION-2026",
-      "amaltusKey": "д",
-      "amaltusFuncIndex": 7,
       "amaltusCategory": "Суффиксальные морфы, образующие глаголы. Непродуктивные",
       "amaltusRef": null
     },
@@ -22946,86 +22618,6 @@
   },
   {
     "idStatus": "CONFIRMED",
-    "id": "M-AM-DZH-SFX",
-    "form": "-дж",
-    "ipa": "",
-    "gloss": "-дж см. суффикс –джэ .",
-    "role": "derivational",
-    "autonomy": "bound",
-    "attachment": "suffix",
-    "dialectScope": "kabardian",
-    "translations": {
-      "tr": "",
-      "en": ""
-    },
-    "sources": [
-      {
-        "sourceId": "AMALTUS_MORF",
-        "locator": "дж",
-        "evidenceType": "bibliographic",
-        "verification": "verified_entry",
-        "reviewNote": "Amaltus (Суффиксальные морфы, образующие имена прилагательные от основ существительных. Продуктивные и малопродуктивные): -дж см. суффикс –джэ ."
-      }
-    ],
-    "notes": "-дж см. суффикс –джэ .",
-    "legacy": {
-      "id": "M-AM-DZH-SFX",
-      "form": "-дж",
-      "type": "grammatical",
-      "origin": "AG-DICT-AMALTUS-INTEGRATION-2026",
-      "amaltusKey": "дж",
-      "amaltusFuncIndex": 1,
-      "amaltusCategory": "Суффиксальные морфы, образующие имена прилагательные от основ существительных. Продуктивные и малопродуктивные",
-      "amaltusRef": null
-    },
-    "productivity": "medium",
-    "dialectEquivalents": {
-      "kabardian": "-дж",
-      "adyghe": ""
-    }
-  },
-  {
-    "idStatus": "CONFIRMED",
-    "id": "M-AM-DZHA-SFX",
-    "form": "-джа",
-    "ipa": "",
-    "gloss": "-джа см. суффикс –джэ .",
-    "role": "derivational",
-    "autonomy": "bound",
-    "attachment": "suffix",
-    "dialectScope": "kabardian",
-    "translations": {
-      "tr": "",
-      "en": ""
-    },
-    "sources": [
-      {
-        "sourceId": "AMALTUS_MORF",
-        "locator": "джа",
-        "evidenceType": "bibliographic",
-        "verification": "verified_entry",
-        "reviewNote": "Amaltus (Суффиксальные морфы, образующие имена прилагательные от основ существительных. Продуктивные и малопродуктивные): -джа см. суффикс –джэ ."
-      }
-    ],
-    "notes": "-джа см. суффикс –джэ .",
-    "legacy": {
-      "id": "M-AM-DZHA-SFX",
-      "form": "-джа",
-      "type": "grammatical",
-      "origin": "AG-DICT-AMALTUS-INTEGRATION-2026",
-      "amaltusKey": "джа",
-      "amaltusFuncIndex": 1,
-      "amaltusCategory": "Суффиксальные морфы, образующие имена прилагательные от основ существительных. Продуктивные и малопродуктивные",
-      "amaltusRef": null
-    },
-    "productivity": "medium",
-    "dialectEquivalents": {
-      "kabardian": "-джа",
-      "adyghe": ""
-    }
-  },
-  {
-    "idStatus": "CONFIRMED",
     "id": "M-AM-DZHAZHE-RT",
     "form": "джажэ",
     "ipa": "",
@@ -23103,46 +22695,6 @@
     "productivity": "medium",
     "dialectEquivalents": {
       "kabardian": "джы-",
-      "adyghe": ""
-    }
-  },
-  {
-    "idStatus": "CONFIRMED",
-    "id": "M-AM-DZHY-RT-2",
-    "form": "джы",
-    "ipa": "",
-    "gloss": "теперь; потом; и; в скором будущем; недавно; теперешний; сейчас; пока",
-    "role": "lexical_root",
-    "autonomy": "free",
-    "attachment": "free",
-    "dialectScope": "kabardian",
-    "translations": {
-      "tr": "",
-      "en": ""
-    },
-    "sources": [
-      {
-        "sourceId": "AMALTUS_MORF",
-        "locator": "джы",
-        "evidenceType": "bibliographic",
-        "verification": "verified_entry",
-        "reviewNote": "Amaltus (Корневые морфемы наречий): теперь; потом; и; в скором будущем; недавно; теперешний; сейчас; пока"
-      }
-    ],
-    "notes": "джы не употребляется без притяжательного префикса и- : иджы \"теперь\". В разговорной речи вместо и- могут подставить ны- : ныджы \"теперь\". Такое чередование сонантов й / н может быть и в других основах: нытIанэ < итIанэ \"потом\", ныкIи < икIи \"и\". В сочинительном союзе икIий \"и\" вместо дж выступает кI ; иджы сочетается с суффиксами и частицами: иджыблагъэ \"в скором будущем\", \"недавно\", иджырей \"теперешний\", иджыпсту \"сейчас\", иджыркIэ \"пока\". Примечательно, что в двухсложной основе иджы ударение сохранилось на конечном гласном ы . 1272",
-    "legacy": {
-      "id": "M-AM-DZHY-RT-2",
-      "form": "джы",
-      "type": "lexical",
-      "origin": "AG-DICT-AMALTUS-INTEGRATION-2026",
-      "amaltusKey": "джы",
-      "amaltusFuncIndex": 2,
-      "amaltusCategory": "Корневые морфемы наречий",
-      "amaltusRef": null
-    },
-    "wordClass": "adverb",
-    "dialectEquivalents": {
-      "kabardian": "джы",
       "adyghe": ""
     }
   },
@@ -35614,7 +35166,24 @@
     "dialectEquivalents": {
       "kabardian": "ф-",
       "adyghe": ""
-    }
+    },
+    "allomorphs": [
+      {
+        "surfaceForm": "в-",
+        "dialect": "kabardian",
+        "condition": "в- см. префикс ф- .",
+        "conditionType": "unknown",
+        "certainty": "attested",
+        "sources": [
+          {
+            "sourceId": "AMALTUS_MORF",
+            "locator": "в",
+            "evidenceType": "bibliographic",
+            "verification": "verified_entry"
+          }
+        ]
+      }
+    ]
   },
   {
     "idStatus": "CONFIRMED",
@@ -47182,7 +46751,24 @@
     "dialectEquivalents": {
       "kabardian": "-гуэ",
       "adyghe": ""
-    }
+    },
+    "allomorphs": [
+      {
+        "surfaceForm": "-гуа",
+        "dialect": "kabardian",
+        "condition": "-гуа см. суффикс –гуэ- .",
+        "conditionType": "unknown",
+        "certainty": "attested",
+        "sources": [
+          {
+            "sourceId": "AMALTUS_MORF",
+            "locator": "гуа",
+            "evidenceType": "bibliographic",
+            "verification": "verified_entry"
+          }
+        ]
+      }
+    ]
   },
   {
     "idStatus": "CONFIRMED",
@@ -51489,7 +51075,24 @@
     "dialectEquivalents": {
       "kabardian": "-дэ",
       "adyghe": ""
-    }
+    },
+    "allomorphs": [
+      {
+        "surfaceForm": "-д",
+        "dialect": "kabardian",
+        "condition": "[Суффиксальные морфы. Непродуктивные] -д см. суффикс -дэ .",
+        "conditionType": "unknown",
+        "certainty": "attested",
+        "sources": [
+          {
+            "sourceId": "AMALTUS_MORF",
+            "locator": "д",
+            "evidenceType": "bibliographic",
+            "verification": "verified_entry"
+          }
+        ]
+      }
+    ]
   },
   {
     "idStatus": "CONFIRMED",
@@ -51582,7 +51185,24 @@
     "dialectEquivalents": {
       "kabardian": "-дэ",
       "adyghe": ""
-    }
+    },
+    "allomorphs": [
+      {
+        "surfaceForm": "-д",
+        "dialect": "kabardian",
+        "condition": "[Суффиксальные морфы, образующие наречия и местоимения] -д см. суффикс -дэ .",
+        "conditionType": "unknown",
+        "certainty": "attested",
+        "sources": [
+          {
+            "sourceId": "AMALTUS_MORF",
+            "locator": "д",
+            "evidenceType": "bibliographic",
+            "verification": "verified_entry"
+          }
+        ]
+      }
+    ]
   },
   {
     "idStatus": "CONFIRMED",
@@ -53296,6 +52916,711 @@
     "dialectEquivalents": {
       "kabardian": "ку-",
       "adyghe": ""
+    }
+  },
+  {
+    "idStatus": "CONFIRMED",
+    "id": "M-AM-ANE-SFX",
+    "form": "-анэ",
+    "ipa": "",
+    "gloss": "kesir ve sıra sayısı oluşturur (йэ- ile)",
+    "role": "derivational",
+    "autonomy": "bound",
+    "attachment": "suffix",
+    "dialectScope": "kabardian",
+    "translations": {
+      "tr": "",
+      "en": ""
+    },
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "анэ",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "Amaltus (Суффиксальные морфы, образующие разряды имен числительных): -анэ образует: а) дробные числительные: плIанэ \"одна четвертая\", тхуанэ \"одна пятая\", тIощIанэ \"одна двадцатая\", пщIан-и<пщIанэ-и \"и одна десятая; б) в сочетании с префиксом йэ- образует порядковые числительные: е-тIуанэ \"второй\", е-пIлIанэ \"четвертый\", е-щэщIанэ \"тридцатый\". Гласный а , стоящий перед суффиксом -нэ , отдельными исследователями включается в состав суффикса. Другие считают его корневым. Ср. мэкъу-а-уэ \"косарь\", гъуэгу-а-нэ \"дорога, путь следования\", где присутствует интерфикс -а ."
+      }
+    ],
+    "notes": "-анэ образует: а) дробные числительные: плIанэ \"одна четвертая\", тхуанэ \"одна пятая\", тIощIанэ \"одна двадцатая\", пщIан-и<пщIанэ-и \"и одна десятая; б) в сочетании с префиксом йэ- образует порядковые числительные: е-тIуанэ \"второй\", е-пIлIанэ \"четвертый\", е-щэщIанэ \"тридцатый\". Гласный а , стоящий перед суффиксом -нэ , отдельными исследователями включается в состав суффикса. Другие считают его корневым. Ср. мэкъу-а-уэ \"косарь\", гъуэгу-а-нэ \"дорога, путь следования\", где присутствует интерфикс -а .\nNot: baştaki а'nın soneke mi köke mi ait olduğu tartışmalıdır; -нэ çözümlemesi de vardır (ara ek -а). Statü: CONFIRMED (uzman onayı verildi).",
+    "legacy": {
+      "id": "M-AM-ANE-SFX",
+      "form": "-анэ",
+      "type": "grammatical",
+      "origin": "AG-DICT-AMALTUS-INTEGRATION-2026",
+      "amaltusKey": "анэ",
+      "amaltusFuncIndex": 1,
+      "amaltusCategory": "Суффиксальные морфы, образующие разряды имен числительных",
+      "amaltusRef": null
+    },
+    "dialectEquivalents": {
+      "kabardian": "-анэ",
+      "adyghe": ""
+    },
+    "allomorphs": [
+      {
+        "surfaceForm": "-ан",
+        "dialect": "kabardian",
+        "condition": "-ан см. суффикс -анэ .",
+        "conditionType": "unknown",
+        "certainty": "attested",
+        "sources": [
+          {
+            "sourceId": "AMALTUS_MORF",
+            "locator": "ан",
+            "evidenceType": "bibliographic",
+            "verification": "verified_entry"
+          }
+        ]
+      },
+      {
+        "surfaceForm": "-эн",
+        "dialect": "kabardian",
+        "condition": "-эн см. суффикс -анэ .",
+        "conditionType": "unknown",
+        "certainty": "attested",
+        "sources": [
+          {
+            "sourceId": "AMALTUS_MORF",
+            "locator": "эн",
+            "evidenceType": "bibliographic",
+            "verification": "verified_entry"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "idStatus": "PROPOSED",
+    "id": null,
+    "legacyId": "M-AM-BE-ADJ-SFX",
+    "legacyIds": [
+      "M-AM-BE-ADJ-SFX"
+    ],
+    "proposedId": "M-AM-BE-ADJ-SFX",
+    "expertApproval": "PENDING",
+    "form": "-бэ",
+    "ipa": "",
+    "gloss": "sıfat tabanlarından yeni sıfat yapan sonek (ща-бэ, щэ-ба-бзэ)",
+    "role": "derivational",
+    "autonomy": "bound",
+    "attachment": "suffix",
+    "dialectScope": "kabardian",
+    "translations": {
+      "tr": "",
+      "en": ""
+    },
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "бэ",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "Amaltus (Суффиксальные морфы, образующие новые имена прилагательные от основ прилагательных): sıfat tabanlarından yeni sıfat yapan sonek (ща-бэ, щэ-ба-бзэ)"
+      }
+    ],
+    "notes": "-бэ ща-бэ \"мягкий\", щэ-ба-бзэ \"совсем мягкий\", ща-б-и \"ведь мягкий\". Ср. -бэ с элементом -бэ в хуабэ \"теплый\".",
+    "legacy": {
+      "id": "M-AM-BE-ADJ-SFX",
+      "form": "-бэ",
+      "type": "grammatical",
+      "origin": "AG-DICT-AMALTUS-HOLD24-FIX-2026",
+      "amaltusKey": "бэ",
+      "amaltusCategory": "Суффиксальные морфы, образующие новые имена прилагательные от основ прилагательных",
+      "amaltusRef": null
+    },
+    "allomorphs": [
+      {
+        "surfaceForm": "-б",
+        "dialect": "kabardian",
+        "condition": "[Суффиксальные морфы, образующие новые имена прилагательные от основ прилагательных] -б см. суффикс -бэ .",
+        "conditionType": "unknown",
+        "certainty": "attested",
+        "sources": [
+          {
+            "sourceId": "AMALTUS_MORF",
+            "locator": "б",
+            "evidenceType": "bibliographic",
+            "verification": "verified_entry"
+          }
+        ]
+      },
+      {
+        "surfaceForm": "-ба",
+        "dialect": "kabardian",
+        "condition": "[Суффиксальные морфы, образующие новые имена прилагательные от основ прилагательных] -ба см. суффикс -бэ .",
+        "conditionType": "unknown",
+        "certainty": "attested",
+        "sources": [
+          {
+            "sourceId": "AMALTUS_MORF",
+            "locator": "ба",
+            "evidenceType": "bibliographic",
+            "verification": "verified_entry"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "idStatus": "PROPOSED",
+    "id": null,
+    "legacyId": "M-AM-BE-ADV-SFX",
+    "legacyIds": [
+      "M-AM-BE-ADV-SFX"
+    ],
+    "proposedId": "M-AM-BE-ADV-SFX",
+    "expertApproval": "PENDING",
+    "form": "-бэ",
+    "ipa": "",
+    "gloss": "zaman zarfı ve zamir yapım soneki (но-бэ, нэгъабэ, ныжэ-бэ)",
+    "role": "derivational",
+    "autonomy": "bound",
+    "attachment": "suffix",
+    "dialectScope": "kabardian",
+    "translations": {
+      "tr": "",
+      "en": ""
+    },
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "бэ",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "Amaltus (Суффиксальные морфы, образующие наречия и местоимения): zaman zarfı ve zamir yapım soneki (но-бэ, нэгъабэ, ныжэ-бэ)"
+      }
+    ],
+    "notes": "-бэ Встречается в наречиях, выражающих время: но-бэ \"сегодня\", нэгъабэ \"в прошлом году\", ныжэ-бэ \"сегодня ночью\".",
+    "legacy": {
+      "id": "M-AM-BE-ADV-SFX",
+      "form": "-бэ",
+      "type": "grammatical",
+      "origin": "AG-DICT-AMALTUS-HOLD24-FIX-2026",
+      "amaltusKey": "бэ",
+      "amaltusCategory": "Суффиксальные морфы, образующие наречия и местоимения",
+      "amaltusRef": null
+    },
+    "allomorphs": [
+      {
+        "surfaceForm": "-б",
+        "dialect": "kabardian",
+        "condition": "[Суффиксальные морфы, образующие наречия и местоимения] -б см. суффикс -бэ .",
+        "conditionType": "unknown",
+        "certainty": "attested",
+        "sources": [
+          {
+            "sourceId": "AMALTUS_MORF",
+            "locator": "б",
+            "evidenceType": "bibliographic",
+            "verification": "verified_entry"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "idStatus": "PROPOSED",
+    "id": null,
+    "legacyId": "M-AM-BGY-PFX",
+    "legacyIds": [
+      "M-AM-BGY-PFX"
+    ],
+    "proposedId": "M-AM-BGY-PFX",
+    "expertApproval": "PENDING",
+    "form": "бгы-",
+    "ipa": "",
+    "gloss": "bırakma / terk etme bildiren üretken olmayan önek (бгы-нэн)",
+    "role": "derivational",
+    "autonomy": "bound",
+    "attachment": "prefix",
+    "dialectScope": "kabardian",
+    "translations": {
+      "tr": "",
+      "en": ""
+    },
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "бгы",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "Amaltus (Непродуктивные префиксальные морфы): bırakma / terk etme bildiren üretken olmayan önek (бгы-нэн)"
+      }
+    ],
+    "notes": "бгы- Выражает понятие \"забросить кого что - л., покинуть кого - что - л\" -бгы-нэн . См. зэ-бгыры- .",
+    "legacy": {
+      "id": "M-AM-BGY-PFX",
+      "form": "бгы-",
+      "type": "grammatical",
+      "origin": "AG-DICT-AMALTUS-HOLD24-FIX-2026",
+      "amaltusKey": "бгы",
+      "amaltusCategory": "Непродуктивные префиксальные морфы",
+      "amaltusRef": null
+    },
+    "productivity": "low"
+  },
+  {
+    "idStatus": "PROPOSED",
+    "id": null,
+    "legacyId": "M-AM-VE-RT-5",
+    "legacyIds": [
+      "M-AM-VE-RT-5"
+    ],
+    "proposedId": "M-AM-VE-RT-5",
+    "expertApproval": "PENDING",
+    "form": "вэ-",
+    "ipa": "",
+    "gloss": "boş konuşmak, gevezelik etmek (вэ-, Ӏуэрвэр; 812а)",
+    "role": "lexical_root",
+    "autonomy": "bound",
+    "attachment": "unspecified",
+    "dialectScope": "kabardian",
+    "translations": {
+      "tr": "",
+      "en": ""
+    },
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "вэ",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "Amaltus (Глагольные корневые морфемы, многовалентные): boş konuşmak, gevezelik etmek (вэ-, Ӏуэрвэр; 812а)"
+      }
+    ],
+    "notes": "вэ- \"говорить пустое, несерьезное\". Iуэрвэр \"болтун\", ( Iуэ- говорить). Укъэмывэ: не болтай. Ар къовэ – он болтает (сочиняет небылицы), къовэрей – сочинитель. Вэржьэр – шум, гам от множества разговоров в одном помещении (812 а)",
+    "legacy": {
+      "id": "M-AM-VE-RT-5",
+      "form": "вэ-",
+      "type": "lexical",
+      "origin": "AG-DICT-AMALTUS-HOLD24-FIX-2026",
+      "amaltusKey": "вэ",
+      "amaltusCategory": "Глагольные корневые морфемы, многовалентные",
+      "amaltusRef": "812а"
+    },
+    "wordClass": "verb",
+    "productivity": "high"
+  },
+  {
+    "idStatus": "PROPOSED",
+    "id": null,
+    "legacyId": "M-AM-VE-ABUND-SFX",
+    "legacyIds": [
+      "M-AM-VE-ABUND-SFX"
+    ],
+    "proposedId": "M-AM-VE-ABUND-SFX",
+    "expertApproval": "PENDING",
+    "form": "-вэ",
+    "ipa": "",
+    "gloss": "bolluk / yoğunluk bildiren üretken olmayan sonek (лъэщхьэ-вэ, пшэхъуа-вэ)",
+    "role": "derivational",
+    "autonomy": "bound",
+    "attachment": "suffix",
+    "dialectScope": "kabardian",
+    "translations": {
+      "tr": "",
+      "en": ""
+    },
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "вэ",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "Amaltus (Суффиксальные морфы. Непродуктивные): bolluk / yoğunluk bildiren üretken olmayan sonek (лъэщхьэ-вэ, пшэхъуа-вэ)"
+      }
+    ],
+    "notes": "-вэ Указывает на наличие в большом количестве того, что обозначается мотивирующей основой: лъэщхьэ-вэ \"большой подъем ноги\" ( лъащхьэ \"щиколотка\"), пшэхъуа-вэ \"песчаное место\", Iупсы-вэ \"слюнявый\", ср. Iув \"толстый, густой\".",
+    "legacy": {
+      "id": "M-AM-VE-ABUND-SFX",
+      "form": "-вэ",
+      "type": "grammatical",
+      "origin": "AG-DICT-AMALTUS-HOLD24-FIX-2026",
+      "amaltusKey": "вэ",
+      "amaltusCategory": "Суффиксальные морфы. Непродуктивные",
+      "amaltusRef": null
+    },
+    "productivity": "low"
+  },
+  {
+    "idStatus": "PROPOSED",
+    "id": null,
+    "legacyId": "M-AM-GU-RT-6",
+    "legacyIds": [
+      "M-AM-GU-RT-6"
+    ],
+    "proposedId": "M-AM-GU-RT-6",
+    "expertApproval": "PENDING",
+    "form": "гу-",
+    "ipa": "",
+    "gloss": "dövmek, kabuğunu ayırmak (darı); гу- (1026)",
+    "role": "lexical_root",
+    "autonomy": "bound",
+    "attachment": "unspecified",
+    "dialectScope": "kabardian",
+    "translations": {
+      "tr": "",
+      "en": ""
+    },
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "гу",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "Amaltus (Глагольные корневые морфы, непродуктивные): dövmek, kabuğunu ayırmak (darı); гу- (1026)"
+      }
+    ],
+    "notes": "гу- \"толочь, рушить (пшено)\", ср. игуэн \"запихнуть\", хугу \"пшено\" ( ху \"просо\"), гухъу \"ступка\" (1026)",
+    "legacy": {
+      "id": "M-AM-GU-RT-6",
+      "form": "гу-",
+      "type": "lexical",
+      "origin": "AG-DICT-AMALTUS-HOLD24-FIX-2026",
+      "amaltusKey": "гу",
+      "amaltusCategory": "Глагольные корневые морфы, непродуктивные",
+      "amaltusRef": "1026"
+    },
+    "wordClass": "verb",
+    "productivity": "low"
+  },
+  {
+    "idStatus": "PROPOSED",
+    "id": null,
+    "legacyId": "M-AM-DE-V-SFX",
+    "legacyIds": [
+      "M-AM-DE-V-SFX"
+    ],
+    "proposedId": "M-AM-DE-V-SFX",
+    "expertApproval": "PENDING",
+    "form": "-дэ",
+    "ipa": "",
+    "gloss": "fiil yapım soneki -дэ (Amaltus -д/-да göndermelerinin hedefi)",
+    "role": "derivational",
+    "autonomy": "bound",
+    "attachment": "suffix",
+    "dialectScope": "kabardian",
+    "translations": {
+      "tr": "",
+      "en": ""
+    },
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "да",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "Amaltus (Суффиксальные морфы, образующие глаголы. Непродуктивные): fiil yapım soneki -дэ (Amaltus -д/-да göndermelerinin hedefi)"
+      }
+    ],
+    "notes": "-да см. суффикс -дэ .",
+    "legacy": {
+      "id": "M-AM-DE-V-SFX",
+      "form": "-дэ",
+      "type": "grammatical",
+      "origin": "AG-DICT-AMALTUS-HOLD24-FIX-2026",
+      "amaltusKey": "да",
+      "amaltusCategory": "Суффиксальные морфы, образующие глаголы. Непродуктивные",
+      "amaltusRef": null
+    },
+    "productivity": "low",
+    "allomorphs": [
+      {
+        "surfaceForm": "-д",
+        "dialect": "kabardian",
+        "condition": "[Суффиксальные морфы, образующие глаголы. Непродуктивные] -д см. суффикс -дэ .",
+        "conditionType": "unknown",
+        "certainty": "attested",
+        "sources": [
+          {
+            "sourceId": "AMALTUS_MORF",
+            "locator": "д",
+            "evidenceType": "bibliographic",
+            "verification": "verified_entry"
+          }
+        ]
+      },
+      {
+        "surfaceForm": "-да",
+        "dialect": "kabardian",
+        "condition": "[Суффиксальные морфы, образующие глаголы. Непродуктивные] -да см. суффикс -дэ .",
+        "conditionType": "unknown",
+        "certainty": "attested",
+        "sources": [
+          {
+            "sourceId": "AMALTUS_MORF",
+            "locator": "да",
+            "evidenceType": "bibliographic",
+            "verification": "verified_entry"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "idStatus": "PROPOSED",
+    "id": null,
+    "legacyId": "M-AM-D-1PL-INTR-PFX",
+    "legacyIds": [
+      "M-AM-D-1PL-INTR-PFX"
+    ],
+    "proposedId": "M-AM-D-1PL-INTR-PFX",
+    "expertApproval": "PENDING",
+    "form": "д-",
+    "ipa": "",
+    "gloss": "1. çoğul geçişsiz fiil ve isim yüklemi özne öneki (ды-лэжъащ, докӀуэ)",
+    "role": "inflectional",
+    "autonomy": "bound",
+    "attachment": "prefix",
+    "dialectScope": "kabardian",
+    "translations": {
+      "tr": "",
+      "en": ""
+    },
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "д",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "Amaltus (Словоизменительные морфы. Личные префиксы): 1. çoğul geçişsiz fiil ve isim yüklemi özne öneki (ды-лэжъащ, докӀуэ)"
+      }
+    ],
+    "notes": "д- Личный префикс субъекта непереходных глаголов и именных сказуемых: ды-лэжъащ \"мы работали\", дыпхъашэщ \"мы плотники\", докIуэ \"мы идем\" (ср. ды-кIуэнущ \"мы пойдем\"),",
+    "legacy": {
+      "id": "M-AM-D-1PL-INTR-PFX",
+      "form": "д-",
+      "type": "grammatical",
+      "origin": "AG-DICT-AMALTUS-HOLD24-FIX-2026",
+      "amaltusKey": "д",
+      "amaltusCategory": "Словоизменительные морфы. Личные префиксы",
+      "amaltusRef": null
+    }
+  },
+  {
+    "idStatus": "PROPOSED",
+    "id": null,
+    "legacyId": "M-AM-D-1PL-TR-PFX",
+    "legacyIds": [
+      "M-AM-D-1PL-TR-PFX"
+    ],
+    "proposedId": "M-AM-D-1PL-TR-PFX",
+    "expertApproval": "PENDING",
+    "form": "д-",
+    "ipa": "",
+    "gloss": "1. çoğul geçişli özne ve dolaylı nesne kişi öneki (д-ващ, т-тхащ, къы-д-эт)",
+    "role": "inflectional",
+    "autonomy": "bound",
+    "attachment": "prefix",
+    "dialectScope": "kabardian",
+    "translations": {
+      "tr": "",
+      "en": ""
+    },
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "д",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "Amaltus (Словоизменительные морфы. Личные префиксы): 1. çoğul geçişli özne ve dolaylı nesne kişi öneki (д-ващ, т-тхащ, къы-д-эт)"
+      }
+    ],
+    "notes": "д- 1) Личный префикс субъекта переходных глаголов: д-ващ \"мы вспахали то\", т-тхащ \"мы написали то\", т-щIащ \"мы сделали то\", 2) личный префикс косвенного объекта переходных и непереходных глаголов; къыд-докIуэ \"идет с нами сюда\", къы-д-эт \"ты дай нам то, къы-т-хуэтхащ \"они написали нам то\", къы-тI-щIоупщэ \"тот про нас спрашивает\". т- и тI- , соответственно, глухой и абруптивный варианты личного префикса д- .",
+    "legacy": {
+      "id": "M-AM-D-1PL-TR-PFX",
+      "form": "д-",
+      "type": "grammatical",
+      "origin": "AG-DICT-AMALTUS-HOLD24-FIX-2026",
+      "amaltusKey": "д",
+      "amaltusCategory": "Словоизменительные морфы. Личные префиксы",
+      "amaltusRef": null
+    },
+    "allomorphs": [
+      {
+        "surfaceForm": "т-",
+        "dialect": "kabardian",
+        "condition": "1PL geçişli/nesne ötümsüz alomorfu (т-тхащ, т-щӀащ)",
+        "conditionType": "unknown",
+        "certainty": "attested",
+        "sources": [
+          {
+            "sourceId": "AMALTUS_MORF",
+            "locator": "д",
+            "evidenceType": "bibliographic",
+            "verification": "verified_entry"
+          }
+        ]
+      },
+      {
+        "surfaceForm": "тӀ-",
+        "dialect": "kabardian",
+        "condition": "1PL dolaylı nesne gırtlaksıl alomorfu (къы-тӀ-щӀоупщэ)",
+        "conditionType": "unknown",
+        "certainty": "attested",
+        "sources": [
+          {
+            "sourceId": "AMALTUS_MORF",
+            "locator": "д",
+            "evidenceType": "bibliographic",
+            "verification": "verified_entry"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "idStatus": "PROPOSED",
+    "id": null,
+    "legacyId": "M-AM-DZHE-PRIV-SFX",
+    "legacyIds": [
+      "M-AM-DZHE-PRIV-SFX"
+    ],
+    "proposedId": "M-AM-DZHE-PRIV-SFX",
+    "expertApproval": "PENDING",
+    "form": "-джэ",
+    "ipa": "",
+    "gloss": "yokluk / eksiklik bildiren sıfat yapım soneki (ныба-джэ, фа-джэ)",
+    "role": "derivational",
+    "autonomy": "bound",
+    "attachment": "suffix",
+    "dialectScope": "kabardian",
+    "translations": {
+      "tr": "",
+      "en": ""
+    },
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "джэ",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "Amaltus (Суффиксальные морфы, образующие имена прилагательные от основ существительных. Продуктивные и малопродуктивные): yokluk / eksiklik bildiren sıfat yapım soneki (ныба-джэ, фа-джэ)"
+      }
+    ],
+    "notes": "-джэ Выражает отсутствие, недостаток признака: ныба-джэ \"захудалый, голодный\" (от ныбэ \"живот\"), фа-джэ \"невзрачный\" (от фэ \"вид, цвет, кожа\"), игъуэ-джэ \"парадоксальный\", скорее \"неприличный, неприемлемый\" (от игъуэ \"нормальный, своевременный\"), бза-джэ \"злой\" (от бзэ \"язык, речь\").",
+    "legacy": {
+      "id": "M-AM-DZHE-PRIV-SFX",
+      "form": "-джэ",
+      "type": "grammatical",
+      "origin": "AG-DICT-AMALTUS-HOLD24-FIX-2026",
+      "amaltusKey": "джэ",
+      "amaltusCategory": "Суффиксальные морфы, образующие имена прилагательные от основ существительных. Продуктивные и малопродуктивные",
+      "amaltusRef": null
+    },
+    "productivity": "medium",
+    "allomorphs": [
+      {
+        "surfaceForm": "-дж",
+        "dialect": "kabardian",
+        "condition": "[Суффиксальные морфы, образующие имена прилагательные от основ существительных. Продуктивные и малопродуктивные] -дж см. суффикс –джэ .",
+        "conditionType": "unknown",
+        "certainty": "attested",
+        "sources": [
+          {
+            "sourceId": "AMALTUS_MORF",
+            "locator": "дж",
+            "evidenceType": "bibliographic",
+            "verification": "verified_entry"
+          }
+        ]
+      },
+      {
+        "surfaceForm": "-джа",
+        "dialect": "kabardian",
+        "condition": "[Суффиксальные морфы, образующие имена прилагательные от основ существительных. Продуктивные и малопродуктивные] -джа см. суффикс –джэ .",
+        "conditionType": "unknown",
+        "certainty": "attested",
+        "sources": [
+          {
+            "sourceId": "AMALTUS_MORF",
+            "locator": "джа",
+            "evidenceType": "bibliographic",
+            "verification": "verified_entry"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "idStatus": "PROPOSED",
+    "id": null,
+    "legacyId": "M-AM-ZH-ADJ-SFX",
+    "legacyIds": [
+      "M-AM-ZH-ADJ-SFX"
+    ],
+    "proposedId": "M-AM-ZH-ADJ-SFX",
+    "expertApproval": "PENDING",
+    "form": "-ж",
+    "ipa": "",
+    "gloss": "sıfatlarda eğrilik/çarpıklık bildiren üretken olmayan sonek (бгъунж, пхэнж)",
+    "role": "derivational",
+    "autonomy": "bound",
+    "attachment": "suffix",
+    "dialectScope": "kabardian",
+    "translations": {
+      "tr": "",
+      "en": ""
+    },
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "ж",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "Amaltus (Непродуктивные суффиксальные морфы): sıfatlarda eğrilik/çarpıklık bildiren üretken olmayan sonek (бгъунж, пхэнж)"
+      }
+    ],
+    "notes": "-ж В прилагательных обозначает \"косой, кривой\": бгъунж \"косой, наклонный\", пхэнж \"неправильный, обратный\" ( пхэ \"задняя часть\"), ср. чэ-нж \"неглубокий, мелкий\". Не исключена связь -ж с суффиксом отрицания -джэ .",
+    "legacy": {
+      "id": "M-AM-ZH-ADJ-SFX",
+      "form": "-ж",
+      "type": "grammatical",
+      "origin": "AG-DICT-AMALTUS-HOLD24-FIX-2026",
+      "amaltusKey": "ж",
+      "amaltusCategory": "Непродуктивные суффиксальные морфы",
+      "amaltusRef": null
+    },
+    "productivity": "low"
+  },
+  {
+    "idStatus": "PROPOSED",
+    "id": null,
+    "legacyId": "M-AM-ZH-PRON-SFX",
+    "legacyIds": [
+      "M-AM-ZH-PRON-SFX"
+    ],
+    "proposedId": "M-AM-ZH-PRON-SFX",
+    "expertApproval": "PENDING",
+    "form": "-ж",
+    "ipa": "",
+    "gloss": "zamir/belgisizlik soneki (щхьа-ж 'her biri')",
+    "role": "derivational",
+    "autonomy": "bound",
+    "attachment": "suffix",
+    "dialectScope": "kabardian",
+    "translations": {
+      "tr": "",
+      "en": ""
+    },
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "ж",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "Amaltus (Суффиксальные морфы, образующие наречия и местоимения): zamir/belgisizlik soneki (щхьа-ж 'her biri')"
+      }
+    ],
+    "notes": "-ж Выделяется в местоимении: щхьа-ж \"каждый\" ( щхьа \"голова\").",
+    "legacy": {
+      "id": "M-AM-ZH-PRON-SFX",
+      "form": "-ж",
+      "type": "grammatical",
+      "origin": "AG-DICT-AMALTUS-HOLD24-FIX-2026",
+      "amaltusKey": "ж",
+      "amaltusCategory": "Суффиксальные морфы, образующие наречия и местоимения",
+      "amaltusRef": null
     }
   }
 ]
