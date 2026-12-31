@@ -11,6 +11,7 @@ import ImportExport from "./ImportExport";
 import EditForm, { type LexemeEditInitial } from "../[id]/EditForm";
 import FamilyList from "../[id]/FamilyList";
 import { buildLexemeEditInitial } from "@/lib/curation/buildLexemeEditInitial";
+import { getReviewQueueReasons, isReviewQueueIssue } from "@/lib/curation/reviewQueue";
 
 type Lexeme = { id: string; [key: string]: unknown };
 type FamilyInfo = NonNullable<LexemeEditInitial["resolvedFamily"]>;
@@ -31,16 +32,10 @@ function rootsText(r: Lexeme | null): string {
   return text(r?.rootIds ?? r?.rootId);
 }
 function isSorunlu(r: Lexeme): boolean {
-  return text(translations(r).tr).includes("?")
-    || text(r.literalMeaning).includes("<")
-    || !text(r.conceptId);
+  return isReviewQueueIssue(r);
 }
 function sorunNedeni(r: Lexeme): string {
-  const o: string[] = [];
-  if (text(translations(r).tr).includes("?")) o.push("tr'de ?");
-  if (text(r.literalMeaning).includes("<")) o.push("literal'de HTML");
-  if (!text(r.conceptId)) o.push("conceptId boş");
-  return o.join(" - ");
+  return getReviewQueueReasons(r).join(" - ");
 }
 
 function SinglePageContent() {

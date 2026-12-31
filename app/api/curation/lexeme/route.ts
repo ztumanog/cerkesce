@@ -1,4 +1,5 @@
 import { verifyCurationAccess } from '@/lib/security/curationGuard';
+import { hasCorruptedQuestionMark } from '@/lib/curation/reviewQueue';
 import { NextResponse } from "next/server";
 import fs from "fs";
 import path from "path";
@@ -39,7 +40,7 @@ export async function PATCH(req: Request) {
 
     // 1) DOĞRULAMA
     const errors: string[] = [];
-    if (tr !== undefined && tr.includes("?")) errors.push("tr içinde ? olamaz (dayan?kl? örneği)");
+    if (tr !== undefined && hasCorruptedQuestionMark(tr)) errors.push("tr içinde bozuk ? olamaz (dayan?kl? örneği)");
     if (lit !== undefined && lit.includes("<")) errors.push("literalMeaning içinde < / HTML olamaz");
     if (tr !== undefined && !tr.trim()) errors.push("tr boş olamaz");
     if (newRootIds !== undefined && newRootIds.some((r) => !r.startsWith("R-"))) errors.push("rootIds R- ile başlamalı");

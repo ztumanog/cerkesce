@@ -1,5 +1,6 @@
 "use client";
 import { useMemo, useRef, useState } from "react";
+import { hasCorruptedQuestionMark } from "@/lib/curation/reviewQueue";
 type Lexeme = { id: string; [k: string]: any };
 type Props = { lexemes: Lexeme[]; filtered: Lexeme[]; onDone?: () => void };
 const s = (v: any) => (typeof v === "string" ? v : v == null ? "" : String(v));
@@ -88,7 +89,7 @@ export default function ImportExport({ lexemes, filtered, onDone }: Props) {
       const checked: Array<{ id: string; patch: Record<string, any>; error?: string }> = updates.map(u => {
         if (!byId.has(u.id)) return { ...u, error: "ID bulunamadi" };
         const tr = u.patch.translations?.tr;
-        if (typeof tr === "string" && tr.includes("?")) return { ...u, error: "tr icinde ? var" };
+        if (typeof tr === "string" && hasCorruptedQuestionMark(tr)) return { ...u, error: "tr icinde bozuk ? var" };
         if (typeof u.patch.literalMeaning === "string" && String(u.patch.literalMeaning).includes("<")) return { ...u, error: "literalMeaning icinde < var" };
         return u;
       });
