@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-31T15:39:45.597Z",
+  "generatedAt": "2026-12-31T16:20:54.901Z",
   "schemaVersion": "data-health-v2",
-  "gitCommit": "d5966dca",
+  "gitCommit": "e777465b",
   "lexemes": 52644,
   "roots": 4643,
   "wordFamilies": 7972,
@@ -16,7 +16,7 @@
     "duplicateMorphemeIds": 0,
     "invalidDerivationLinks": 0,
     "totalStructuralErrors": 0,
-    "emptyRootLinksNotAnError": 8524,
+    "emptyRootLinksNotAnError": 8518,
     "emptyWordFamilyLinksNotAnError": 7990
   },
   "byDialect": {
@@ -26,11 +26,11 @@
       "brokenRefs": 0,
       "fill": {
         "root": {
-          "filled": 44120,
-          "absent": 8523,
+          "filled": 44126,
+          "absent": 8517,
           "empty": 1,
-          "totalMissing": 8524,
-          "fillPct": 83.81
+          "totalMissing": 8518,
+          "fillPct": 83.82
         },
         "wordFamily": {
           "filled": 44654,
@@ -96,11 +96,11 @@
       "brokenRefs": 0,
       "fill": {
         "root": {
-          "filled": 4731,
-          "absent": 8481,
+          "filled": 4737,
+          "absent": 8475,
           "empty": 0,
-          "totalMissing": 8481,
-          "fillPct": 35.81
+          "totalMissing": 8475,
+          "fillPct": 35.85
         },
         "wordFamily": {
           "filled": 5266,
@@ -378,7 +378,7 @@
       "m3V2Proposed": 6,
       "m3V2Hold": 1,
       "ady031UniqueOpenKeys": 25,
-      "emptyRootLinks": 8524,
+      "emptyRootLinks": 8518,
       "emptyWordFamilyLinks": 7990,
       "emptyExamples": 12926,
       "emptyTranslations": {
