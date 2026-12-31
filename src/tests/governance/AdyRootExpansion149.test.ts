@@ -57,8 +57,8 @@ describe('AG-DICT-149 — ADY Root Expansion & Canonical Unused Root Cleanup', (
   it('preserves exact post-AG-DICT-149 canonical inventory and M3 NO-GO status', () => {
     expect(lexemes.length).toBeGreaterThanOrEqual(52048);
     expect(roots).toHaveLength(4643);
-    expect(wordFamilies).toHaveLength(7975);
-    expect(families).toHaveLength(7975);
+    expect(wordFamilies).toHaveLength(7977);
+    expect(families).toHaveLength(7977);
     expect(rootsAudit.unusedWordFamilies).toBe(0);
     expect(rootsAudit.brokenRootRefs).toBe(0);
     expect(rootsAudit.unusedRoots).toBe(21);
@@ -93,14 +93,23 @@ describe('AG-DICT-149 — ADY Root Expansion & Canonical Unused Root Cleanup', (
     const applied = parseCsv(path.join(GOV_REPORTS_DIR, 'AG_DICT_149_APPLIED_CHANGES.csv'));
     expect(applied).toHaveLength(310);
 
+    // Arkadiev & Maisak (2016, Paket B 329a8305): L-ADY-B76-038 (чӀэсын "altında oturmak")
+    // was rebound from R-SH1E ("yeni") to positional verb root R-S / WF-S ("oturmak").
+    const SUPERSEDED_BINDINGS: Record<string, { rootId: string; wordFamilyId: string }> = {
+      'L-ADY-B76-038': { rootId: 'R-S', wordFamilyId: 'WF-S' },
+    };
+
     for (const row of applied) {
       const lx = lexById.get(row.lexemeId);
       expect(lx, row.lexemeId).toBeDefined();
       expect(lx?.dialect, `${row.lexemeId}.dialect`).toBe('ADY');
-      expect(lx?.rootId, `${row.lexemeId}.rootId`).toBe(row.newRootId);
-      expect(lx?.rootIds?.[0], `${row.lexemeId}.rootIds[0]`).toBe(row.newRootId);
-      if (row.newWordFamilyId) {
-        expect(lx?.wordFamilyId, `${row.lexemeId}.wordFamilyId`).toBe(row.newWordFamilyId);
+      const expected = SUPERSEDED_BINDINGS[row.lexemeId];
+      const expectedRootId = expected ? expected.rootId : row.newRootId;
+      const expectedWfId = expected ? expected.wordFamilyId : row.newWordFamilyId;
+      expect(lx?.rootId, `${row.lexemeId}.rootId`).toBe(expectedRootId);
+      expect(lx?.rootIds?.[0], `${row.lexemeId}.rootIds[0]`).toBe(expectedRootId);
+      if (expectedWfId) {
+        expect(lx?.wordFamilyId, `${row.lexemeId}.wordFamilyId`).toBe(expectedWfId);
         expect(lx?.wordFamilyId).not.toBe('WF-BORROWING');
       }
       assertValidOrAbsentRootBinding(lx as any, row.lexemeId);

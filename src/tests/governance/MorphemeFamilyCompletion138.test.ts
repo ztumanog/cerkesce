@@ -80,10 +80,10 @@ describe('AG-DICT-138 — Üyesiz Word Family Temizliği ve Doğrulanmış deriv
   const morphemeById = new Map(morphemes.map((m) => [String(m.id), m]));
 
   it('Paket A: 10 üyesiz Word Family her iki katalogdan kaldırılmış ve 7960/0 üyesiz WF sağlanmıştır', () => {
-    expect(lexemes).toHaveLength(52841);
+    expect(lexemes).toHaveLength(52948);
     expect(roots).toHaveLength(4643);
-    expect(wordFamilies).toHaveLength(7975);
-    expect(families).toHaveLength(7975);
+    expect(wordFamilies).toHaveLength(7977);
+    expect(families).toHaveLength(7977);
 
     const wfIds = new Set(wordFamilies.map((w) => String(w.id)));
     const famIds = new Set(families.map((f) => String(f.id)));
