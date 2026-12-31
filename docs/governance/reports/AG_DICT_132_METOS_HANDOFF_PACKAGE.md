@@ -121,3 +121,95 @@ Metoş `55` lexeme'i `lexemes.json`'a eklediğinde:
 - `npm run report:governance` → `public/admin-reports/*.json` yenilenmeli
 - Sabit sayı testleri (37 dosya): `49044 → 49099`, `9612 → 9667`
 - `DataQuality090.test.ts`: `arEmpty` (`+42` yeni `ar`'sız kayıt) ve `lexemes` (`49099`) güncellenmeli
+
+---
+
+## 7. EK — Son Geliştirilen Yöntem ve Usuller (A–F)
+
+> Eklenme tarihi: 2026-12-31 (başa sarmamak için proje sahibi/Metoş devir eki; mevcut 1–6. bölümlere dokunulmamıştır).
+
+```text
+EK — SON GELİŞTİRİLEN YÖNTEM VE USULLER (başa sarmamak için)
+
+A) CONVERTER KURAL DENEME USULÜ
+1. Ölçüm kümesi: lexemes.json dialectVariants adyghe!=kabardian,
+   tekilleştirilmiş 11.553 çift. Script: _scripts/249_conv.ts
+2. Palochka normalize (ӏ->Ӏ) sadece ölçümde.
+3. Kayıp desenleri: _scripts/254_conv.ts
+   (ilk fark noktasından 3 harf, sıklık sıralı)
+4. Kural önce SİMÜLASYONDA ölçülür, koda yazılmaz:
+   kazanç = tutmayan->tutan, kayıp = tutan->tutmayan, net = kazanç-kayıp
+   Net pozitif değilse kural girmez.
+5. Daraltma sırası: genel -> konum (baş/son) -> komşu harf -> ADY aslı şartı
+   Örnekler:
+   - ты->ды sadece гъ/жь/хь/м/пӀ önünde: net +28
+   - ADY aslı -жьын ise -жын: net +28 (ADY -жын ise KBD -жьын, tersi)
+   - -пӀ->-пӀэ: net +6, diğer final э kuralları net negatif
+6. Kural koda girince: 249 tekrar + converter testleri 45/45 şartı.
+7. Ölçülüp REDDEDİLENLER (tekrar deneme):
+   sonda ж->жь, о->уэ lookahead genişletme, genel final э ekleme,
+   кӀ->щӀ (her konum), ьын->ын, хуэ->фэ, щын->шын, хун->фын,
+   son ху->ф, акӀ->экӀ, чэт->джэт
+   Sebep: bunlar ses kuralı değil ek/sözlük işi, ayrım ADY yazımında
+   silinmiş (ш/шъ, ж/жь) veya morfem bazlı (-кӀэ- -> -щӀэ-).
+
+B) KÖKSÜZ ADAY ÜRETİMİ
+1. _scripts/268_koksuz.py: köksüz lexeme TR anlamı (;, ile böl, parantez at,
+   küçük harf) köklü KBD/COMMON anlamıyla birebir + tek rootId şartı.
+   fnorm ile kaba benzerlik >=0.6. Çıktı output/koksuz_aday2.csv
+   (CSV Excel'de açıksa PermissionError verir, aday2/aday3 diye yaz)
+2. _scripts/273a.py: CSV -> output/koksuz_aday2.json
+3. _scripts/273_analyzer.ts: ID temelli, her aday için
+   converted=convertAdyToKbd(ady_form),
+   MorphologyAnalyzer(DictionaryProvider+roots+lexemes) ile
+   converted ve kbd_form çözümlemesi -> output/koksuz_analyzer.json
+4. _scripts/275_analyzer.py: score=SequenceMatcher(converted,kbd_form),
+   rootForm=roots.json form, rootInConv/rootInKbd, sources
+   -> output/koksuz_analyzer2.json
+
+C) KANIT KADEMELERİ
+- score sadece sıralama, asla tek başına bağlama sebebi değil
+- Bağlama şartı üçü birden:
+  score bandı + rootInConv (rootForm >=3 harf) + sources çok tanıklı
+- Bantlar sırayla işlendi: >=0.75, 0.70-0.75, 0.65-0.70, <0.65
+  Scriptler: 276, 278, 280, 282_analyzer.py
+  Çıktılar: output/koksuz_guvenli1..4.json
+- Her bantta liste gözle okunur, şüpheli HOLD'a ayrılır:
+  genel ek kökleri (пӀэ, щӀэ, кӀэ), anlam-kök uyumsuzları
+  (джэдыгу->джэд, ныбгъу->бгъу, налышъу->нал)
+- R-GU her zaman elenir, kısa kök (<3) kanıt sayılmaz
+- Analyzer convRootId eşleşmesi zayıf (261'de 8), sadece destek
+
+D) YAZMA USULÜ (her parti)
+1. DRY liste: id, form, mevcut rootId, hedef rootId+wordFamilyId
+2. Yedek: storage/snapshots/lexemes.json.bak_<ts>
+3. Sadece rootId, rootIds=[rootId], wordFamilyId yazılır, ID ile,
+   rootId zaten doluysa dokunulmaz (tekrar çalıştırma güvenli)
+4. python -B _scripts\158_onarim2.py
+5. python -B _scripts\205_lemma.py
+6. npm run validate:data -> SONUC: TUM KONTROLLER GECTI şartı
+7. python -B _scripts\214_tablo.py ile köksüz sayısı doğrulanır
+8. Commit sadece 4 canonical JSON, push, SHA raporlanır
+9. Yazıcı scriptler: 277, 279, 281, 283_bagla.py (aynı desen, kopyala-uyarla)
+10. lexemes.json tek satır canonical, indent yok, ensure_ascii=False
+
+E) SÜRÜM USULÜ
+1. validate:data + npx tsc --noEmit
+2. npx vitest run --maxWorkers=2 (uzun, ~270 sn)
+3. Tek fail admin-reports ise: npm run report:governance,
+   sonra GovernanceIntegrity017 testi, raporları ayrı commit
+4. npm run build (kilit hatası verirse bekleyip tekrar)
+5. Tag: git tag -a vX.Y.Z -m "..." + git push origin vX.Y.Z
+6. Çalışma ağacındaki başkalarının işi (Footer, docs, matcher)
+   ayrı commit, sürüm commit'ine karıştırılmaz
+
+F) ÇALIŞMA USULÜ
+- Kullanıcı PowerShell bloğunu çalıştırır, çıktıyı yapıştırır
+- Eski çıktı tekrarı sık olur: beklenen çıktıyla karşılaştır,
+  uymuyorsa sadece o bloğu tekrar iste
+- Başkaları (Claude/Gravity) aynı ağaçta commit atabilir:
+  commit öncesi git log --oneline -3 ve git status kontrol et,
+  HEAD değişmişse önce onu oku, üstüne yazma
+- Commit'siz dosya build'i kırıyorsa önce git status ile
+  tracked mı bak, minimal düzelt, sahibinin işini silme
+```
