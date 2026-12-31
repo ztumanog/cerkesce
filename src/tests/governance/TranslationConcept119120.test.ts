@@ -73,8 +73,8 @@ describe('AG-DICT-TRANSLATION-CONCEPT-119-120 — verified translation repairs a
   const lexById = new Map(lexemes.map((l) => [l.id, l]));
 
   it('1) preserves lexeme and concept totals', () => {
-    expect(lexemes).toHaveLength(52394);
-    expect(concepts).toHaveLength(20288);
+    expect(lexemes).toHaveLength(52644);
+    expect(concepts).toHaveLength(20403);
   });
 
   it('2) all 27 repaired Package 119 EN translations contain no Russian transliteration leaks', () => {

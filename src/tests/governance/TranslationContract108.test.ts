@@ -66,7 +66,7 @@ describe('AG-DICT-TRANSLATION-CONTRACT-108 — Non-destructive contract & charac
   });
 
   it('2) verifies canonical translations.* contract and preserved top-level meaning on live lexemes.json', () => {
-    expect(lexemes).toHaveLength(52394);
+    expect(lexemes).toHaveLength(52644);
     let withTransObj = 0;
     let trEmpty = 0;
     let enEmpty = 0;
@@ -88,8 +88,8 @@ describe('AG-DICT-TRANSLATION-CONTRACT-108 — Non-destructive contract & charac
       if (nonEmpty(lx.meaning)) meaningPresent += 1;
     }
 
-    expect(withTransObj).toBe(52394);
-    expect(meaningPresent).toBe(52394);
+    expect(withTransObj).toBe(52644);
+    expect(meaningPresent).toBe(52644);
     expect(trEmpty).toBe(trAudit.trEmpty);
     expect(enEmpty).toBe(trAudit.enEmpty);
     expect(ruEmpty).toBe(trAudit.ruEmpty);

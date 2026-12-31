@@ -76,14 +76,14 @@ describe('TASK-INDEPENDENT-ADY-LEXEME-PILOT-029 — İkinci Pilot (25 Bağımsı
   const groupsByConcept = getProjectedGroups();
 
   it('1) kanonik sayılar hedef değerlerle birebir eşleşir', () => {
-    expect(lexemes).toHaveLength(52394);
-    expect(lexemes.filter((l) => l.dialect === 'ADY')).toHaveLength(12962);
+    expect(lexemes).toHaveLength(52644);
+    expect(lexemes.filter((l) => l.dialect === 'ADY')).toHaveLength(13212);
     expect(lexemes.filter((l) => l.dialect === 'KBD')).toHaveLength(33243);
     expect(lexemes.filter((l) => l.dialect === 'COMMON')).toHaveLength(6189);
     expect(roots).toHaveLength(4643);
-    expect(families).toHaveLength(7967);
-    expect(wordFamilies).toHaveLength(7967);
-    expect(activeConcepts).toHaveLength(20288);
+    expect(families).toHaveLength(7972);
+    expect(wordFamilies).toHaveLength(7972);
+    expect(activeConcepts).toHaveLength(20403);
   });
 
   it('2) 25 yeni ADY kaydının şeması, kaynakları ve kanıtsız kök/aile yasağı korunur', () => {

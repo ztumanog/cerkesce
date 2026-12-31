@@ -35,8 +35,9 @@ describe('CEFR-ADMIN-EXPORT-001', () => {
     expect(v.filter((x) => x.kbd).length).toBe(802);
     expect(v.filter((x) => x.kbdSource === 'variants').length).toBe(788);
     expect(v.filter((x) => x.kbdSource === 'dialect').length).toBe(14);
-    expect(v.filter((x) => x.ady).length).toBe(783);
-    expect(v.filter((x) => x.adySource === 'variants').length).toBe(783);
+    // ADY-135..139 added 1 attested ADY variant matching an existing CEFR concept (783 -> 784)
+    expect(v.filter((x) => x.ady).length).toBe(784);
+    expect(v.filter((x) => x.adySource === 'variants').length).toBe(784);
     expect(inv.summary.missing.lexemes).toBe(1);
     expect(inv.summary.missing.tr).toBe(1);
   });
