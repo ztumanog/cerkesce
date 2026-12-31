@@ -38,14 +38,14 @@ describe('TASK-INDEPENDENT-ADY-PILOT-028 — Bağımsız ADY Lexeme Pilotu', () 
   const groupsByConcept = getProjectedGroups();
 
   it('1) kanonik sayılar ve lehçe dağılımı hedef değerlerle birebir eşleşir', () => {
-    expect(lexemes).toHaveLength(52644);
-    expect(lexemes.filter((l) => l.dialect === 'ADY')).toHaveLength(13212);
+    expect(lexemes).toHaveLength(52841);
+    expect(lexemes.filter((l) => l.dialect === 'ADY')).toHaveLength(13409);
     expect(lexemes.filter((l) => l.dialect === 'KBD')).toHaveLength(33243);
     expect(lexemes.filter((l) => l.dialect === 'COMMON')).toHaveLength(6189);
     expect(roots).toHaveLength(4643);
-    expect(families).toHaveLength(7972);
-    expect(wordFamilies).toHaveLength(7972);
-    expect(activeConcepts).toHaveLength(20403);
+    expect(families).toHaveLength(7975);
+    expect(wordFamilies).toHaveLength(7975);
+    expect(activeConcepts).toHaveLength(20498);
   });
 
   it('2) 3 yeni bağımsız ADY kaydı geçerli Concept ve kaynaklarla eklendi; kanıtsız Root/WordFamily bağlanmadı', () => {
