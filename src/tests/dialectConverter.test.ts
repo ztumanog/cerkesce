@@ -1,5 +1,9 @@
 import { describe, it, expect } from "vitest";
-import { convertAdyToKbd, convertKbdToAdy } from "../lib/dialectConverter";
+import {
+  convertAdyToKbd,
+  convertDialectTextDetailed,
+  convertKbdToAdy,
+} from "../lib/dialectConverter";
 
 describe("Saf Kural Motoru - ADY -> KBD", () => {
   const cases: [string, string][] = [
@@ -99,5 +103,29 @@ describe("щ/ш Ayrimi, Palochka (Ӏ/ӏ/I) ve Latin Korumasi", () => {
     expect(convertAdyToKbd("shhe")).toBe("shhe");
     expect(convertKbdToAdy("shhe")).toBe("shhe");
     expect(convertAdyToKbd("Ighe")).toBe("Ighe");
+  });
+});
+
+describe("ADY-128-0038 / Ӏоф-Ӏуэху ve маф$-махуэ donusum korumasi", () => {
+  it("Ӏоф ve bilesik Ӏоф- formlari KBD'de Ӏуэху olur (Ӏоху hibriti uretmez)", () => {
+    expect(convertAdyToKbd("Ӏоф")).toBe("Ӏуэху");
+    expect(convertAdyToKbd("ӀофшӀэгъумаф")).toBe("ӀуэхущӀэгъумахуэ");
+    expect(convertAdyToKbd("ӀофшӀэгъумаф")).not.toBe("ӀохущӀэгъумаху");
+    expect(convertDialectTextDetailed("ӀофшӀэгъу маф", "W2E").output).toBe("ӀуэхущӀэгъу махуэ");
+    expect(convertAdyToKbd("Ӏофтхьабз")).toBe("Ӏуэхутхьабз");
+    expect(convertDialectTextDetailed("Ӏофыбэ зиӀ", "W2E").output).toBe("Ӏуэхубэ зиӀ");
+    expect(convertAdyToKbd("Ӏофзехь")).toBe("Ӏуэхузехь");
+    expect(convertAdyToKbd("маф")).toBe("махуэ");
+  });
+
+  it("KBD bilesik Ӏуэху- ters yonde Ӏоф- olur (Ӏуэф hibriti uretmez)", () => {
+    const out = convertKbdToAdy("ӀуэхущӀэгъумахуэ");
+    expect(out.startsWith("Ӏоф")).toBe(true);
+    expect(out.startsWith("Ӏуэф")).toBe(false);
+  });
+
+  it("Digraf sonrasi korunur (гъэшӀофэт / кӀуэхукӀэ)", () => {
+    expect(convertAdyToKbd("гъэшӀофэт")).toBe("гъафӀэхуэт");
+    expect(convertKbdToAdy("кӀуэхукӀэ")).toBe("кӀокъэс");
   });
 });

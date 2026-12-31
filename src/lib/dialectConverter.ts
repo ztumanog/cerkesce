@@ -348,6 +348,10 @@ export function convertAdyToKbdDetailed(word: string): DialectConversionResult {
   }
   c = c.replace(/офы$/, "уэху");
 
+  // ADY Ӏоф / Ӏоф- (iş) -> KBD Ӏуэху (digraf sonrası шӀоф/кӀоф hariç); kelime sonu маф$ -> махуэ
+  c = c.replace(/(?<![кптшчцлфщ])Ӏоф(?![Ӏӏ])/g, "Ӏуэху");
+  c = c.replace(/маф$/, "махуэ");
+
   // 'ф' ezici kuralı. (Maskelediğimiz yeni 'ф'ler ve фӀ korunacak)
   c = c.replace(/фы$/, "ху");
   c = c.replace(/ф(?![Ӏӏ])/g, "ху");
@@ -450,6 +454,8 @@ export function convertKbdToAdyDetailed(word: string): DialectConversionResult {
   c = c.replace(/^ва/, "жъуа"); 
   c = c.replace(/хуабэ/g, "фабэ");
   c = c.replace(/махуэ/g, "мафэ");
+  // KBD bileşik Ӏуэху- -> ADY Ӏоф- (digraf sonrası кӀуэху hariç)
+  c = c.replace(/(?<![кптшчцлфщ])Ӏуэху/g, "Ӏоф");
   c = c.replace(/хун$/g, "фын");
    c = c.replace(/ыхьэн$/g, "ыхьан");
 
