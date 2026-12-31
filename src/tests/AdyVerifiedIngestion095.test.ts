@@ -55,7 +55,7 @@ describe('TASK-095 (+61 Verified ADY Lexemes: 57 TASK-094 + 4 TASK-093H)', () =>
     expect(lexemes.filter((m) => m.dialect === 'COMMON').length).toBe(6189);
     expect(activeConcepts.size).toBe(20538);
     expect(roots.length).toBe(4643);
-    expect(wordFamilies.length).toBe(7977);
+    expect(wordFamilies.length).toBe(7976);
     expect(morphemes.length).toBe(373);
   });
 

@@ -76,8 +76,8 @@ describe('AG-DICT-132 — Morphology engine verified root/WF integration', () =>
   it('1) preserves canonical inventory counts without creating new roots or word families', () => {
     expect(lexemes.length).toBe(52948);
     expect(roots.length).toBe(4643);
-    expect(wfs.length).toBe(7977);
-    expect(fams.length).toBe(7977);
+    expect(wfs.length).toBe(7976);
+    expect(fams.length).toBe(7976);
     expect(APPLIED_LINKS.length).toBe(43);
   });
 

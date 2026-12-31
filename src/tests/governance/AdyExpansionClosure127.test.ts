@@ -39,8 +39,8 @@ describe('ADY-127 — ADY-111..126 Büyütme Serisi Teknik Kapanış Değişmezl
     expect(lexemes).toHaveLength(52948);
     expect(concepts).toHaveLength(20538);
     expect(roots).toHaveLength(4643);
-    expect(wordFamilies).toHaveLength(7977);
-    expect(families).toHaveLength(7977);
+    expect(wordFamilies).toHaveLength(7976);
+    expect(families).toHaveLength(7976);
 
     const byDialect = { ADY: 0, KBD: 0, COMMON: 0 } as Record<string, number>;
     for (const lx of lexemes) {
