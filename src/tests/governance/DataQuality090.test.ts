@@ -99,7 +99,8 @@ describe('AG-DICT-DATA-QUALITY-090 — Veri Kalitesi Regresyon Testleri', () => 
 
     const trAudit = readJson<Record<string, any>>(path.join(REPORTS_DIR, 'translations-audit.json'));
     // ADY-111 (+79 ru boş): 609 -> 688; ADY-112 d6cf44da (+58 ru boş): 688 -> 746
-    expect(trAudit.ruEmpty).toBe(3903);
+    // Enrichment Batches 1-5: 3903 -> 3791 (-112 verified RU translations)
+    expect(trAudit.ruEmpty).toBe(3791);
     expect(trAudit.ruLatinWords).toBe(0);
   });
 
@@ -128,7 +129,8 @@ describe('AG-DICT-DATA-QUALITY-090 — Veri Kalitesi Regresyon Testleri', () => 
 
     const trAudit = readJson<Record<string, any>>(path.join(REPORTS_DIR, 'translations-audit.json'));
     // AG-DICT-132 (+55): 2044 -> 2086; ADY-111 (+79): 2086 -> 2166; ADY-112 d6cf44da (+58): 2166 -> 2224
-    expect(trAudit.arEmpty).toBe(5381);
+    // Enrichment Batches 1-5 (minus L-ADY-COV-217 & 6 L-HARVEST-ADY-* restored): 5381 -> 5252 (-129 verified AR translations)
+    expect(trAudit.arEmpty).toBe(5252);
     expect(trAudit.trEqualsEn).toBe(0);
     expect(trAudit.trCyrillic).toBe(0);
     expect(trAudit.trArabic).toBe(0);
