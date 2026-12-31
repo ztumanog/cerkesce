@@ -17,8 +17,8 @@ import {
 const ROOT = process.cwd();
 
 describe('AG-DICT-139 — Kanonik Kaynak Kataloğu, Kaynaklar UI ve Amaltus/KCHYA 2013 Düzeltmesi', () => {
-  it('1) Katalog 5 kategoride 63 benzersiz kaynak içerir; mükerrer ID veya takma ad çakışması yoktur', () => {
-    expect(CANONICAL_SOURCE_CATALOG).toHaveLength(63);
+  it('1) Katalog 5 kategoride 65 benzersiz kaynak içerir; mükerrer ID veya takma ad çakışması yoktur', () => {
+    expect(CANONICAL_SOURCE_CATALOG).toHaveLength(65);
     expect(SOURCE_CATEGORIES.map((c) => c.id)).toEqual([
       'dictionaries',
       'grammar_morphology',
@@ -38,7 +38,7 @@ describe('AG-DICT-139 — Kanonik Kaynak Kataloğu, Kaynaklar UI ve Amaltus/KCHY
     expect(byCat).toEqual({
       dictionaries: 42,
       grammar_morphology: 13,
-      academic_studies: 3,
+      academic_studies: 5,
       corpora_texts: 3,
       digital_sources: 2,
     });
@@ -114,6 +114,8 @@ describe('AG-DICT-139 — Kanonik Kaynak Kataloğu, Kaynaklar UI ve Amaltus/KCHY
     expect(resolveSourceTag('Kuipers 1960: 76-78').sourceId).toBe('KUIPERS_1960');
     expect(resolveSourceTag('urusov-1980-b72').sourceId).toBe('URUSOV_1980');
     expect(resolveSourceTag('Wiktionary (2023)').sourceId).toBe('WIKTIONARY_KBD');
+    expect(resolveSourceTag('MOROZ_2015').sourceId).toBe('MOROZ_2015');
+    expect(resolveSourceTag('KAMBACHOKOV_KAVKAZOLOGIYA').sourceId).toBe('KAMBACHOKOV_KAVKAZOLOGIYA');
     expect(resolveSourceTag('КӀыщокъуэ Алим (БищӀо Б.Ч.)').sourceId).toBe('ALMATUS_KESHOKOV');
 
     for (const internalTag of [
