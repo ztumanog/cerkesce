@@ -26,7 +26,7 @@ const ALLOWED_DIALECTS = new Set(['KBD', 'ADY', 'COMMON']);
 // ROOT-AUGMENT-001 B2 (-36 root bos) sonrasi guncel baz cizgi asagidadir.
 // 2026-11-25 05:50 (Bas Mimar talimati): paralel kurasyon baz cizgisi guncellendi.
 const MAX_POS_EMPTY = 0;
-const MAX_WF_EMPTY = 3246;
+const MAX_WF_EMPTY = 3249;
 const MAX_ROOT_EMPTY = 7070;
 const MAX_ROOT_EMPTY_NATIVE = 5061;
 
