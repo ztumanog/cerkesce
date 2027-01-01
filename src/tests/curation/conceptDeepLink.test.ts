@@ -51,6 +51,21 @@ describe('CURATION-CEFR-DEEPLINK-FIX-001 resolveConceptDeepLink', () => {
     expect(resolveConceptDeepLink('?concept=SOIL', onlySecondary)).toEqual({ kind: 'match', id: 'L-SEC-ONLY' });
   });
 
+  it('legacy ust-duzey conceptIds yokken senses[].conceptId ve senses[].conceptIds uzerinden cozumler', () => {
+    const withSenses = [
+      {
+        id: 'L-SENSE-1',
+        conceptId: 'PRIMARY',
+        senses: [
+          { conceptId: 'SECONDARY_A' },
+          { conceptIds: ['SECONDARY_B', 'SECONDARY_C'] },
+        ],
+      },
+    ];
+    expect(resolveConceptDeepLink('?concept=SECONDARY_A', withSenses)).toEqual({ kind: 'match', id: 'L-SENSE-1' });
+    expect(resolveConceptDeepLink('?concept=SECONDARY_C', withSenses)).toEqual({ kind: 'match', id: 'L-SENSE-1' });
+  });
+
   it('sayfa durum gecisleri (none/match/miss/manuel secim/URL degisimi/temizleme) tutarli calisir', () => {
     const applyState = (search: string) => {
       const r = resolveConceptDeepLink(search, lex);

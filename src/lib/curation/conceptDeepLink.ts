@@ -16,14 +16,37 @@ function conceptIdsOf(l: LexemeLike): string[] {
 }
 
 function secondaryConceptIdsOf(l: LexemeLike): string[] {
-  if (!Array.isArray(l.conceptIds)) return [];
-  return l.conceptIds.map(norm).filter((v) => v.length > 0);
+  const out: string[] = [];
+  if (Array.isArray(l.senses)) {
+    for (const s of l.senses) {
+      if (!s || typeof s !== 'object') continue;
+      const sense = s as Record<string, unknown>;
+      if (sense.conceptId !== undefined && sense.conceptId !== null) {
+        const cid = norm(sense.conceptId);
+        if (cid.length > 0) out.push(cid);
+      }
+      if (Array.isArray(sense.conceptIds)) {
+        for (const v of sense.conceptIds) {
+          const cid = norm(v);
+          if (cid.length > 0) out.push(cid);
+        }
+      }
+    }
+  }
+  // @deprecated ADR-GOV-015: 4.162 legacy ust-duzey lexeme.conceptIds kaydi temizlenene kadar yedek okuma
+  if (Array.isArray(l.conceptIds)) {
+    for (const v of l.conceptIds) {
+      const cid = norm(v);
+      if (cid.length > 0) out.push(cid);
+    }
+  }
+  return out;
 }
 
 /**
  * URL'deki ?concept= degerini lexeme listesiyle eslestirir.
  * - Parametre yoksa: none (varsayilan ilk kayit korunur)
- * - Eslesme varsa: match (once birincil conceptId, yoksa conceptIds icinden kaydin id'si)
+ * - Eslesme varsa: match (once birincil conceptId, sonra senses[].conceptId / senses[].conceptIds, yedek olarak legacy conceptIds)
  * - Eslesme yoksa: miss (cagiran ilk kaydi secer ve uyari gosterir)
  */
 export function resolveConceptDeepLink(

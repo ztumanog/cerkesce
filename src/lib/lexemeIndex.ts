@@ -5,6 +5,7 @@ export interface Lexeme {
   form?: string;
   literalMeaning?: string;
   conceptId?: string;
+  /** @deprecated ADR-GOV-015: tek kanonik alan conceptId; coklu anlam icin senses[].conceptIds kullanin */
   conceptIds?: string[];
   pos?: string;
   partOfSpeech?: string;

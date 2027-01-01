@@ -250,15 +250,9 @@ export function applyLexemeDiff(
     } else if (field === 'conceptId') {
       const nextCid = String(newValue ?? '').trim() || null;
       updated.conceptId = nextCid;
-      if (
-        nextCid &&
-        Array.isArray(currentItem.conceptIds) &&
-        currentItem.conceptIds.length > 0
-      ) {
-        updated.conceptIds = [
-          nextCid,
-          ...currentItem.conceptIds.filter((c: unknown) => c !== nextCid),
-        ];
+      // ADR-GOV-015: tek kanonik ust-duzey alan conceptId'dir; coklu anlam icin senses[].conceptIds korunur.
+      if ('conceptIds' in updated) {
+        delete updated.conceptIds;
       }
     } else if (field === 'wordFamilyId') {
       updated.wordFamilyId = computed.normalizedWordFamilyId || null;
