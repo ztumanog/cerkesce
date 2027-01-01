@@ -104,9 +104,9 @@ describe('AG-DICT-DATA-QUALITY-P2-117 — P2 veri kalitesi regresyon testleri', 
   it('4) P2-E: verified root primaryMeaning values filled; unresolved roots remain HOLD', () => {
     expect(rootById.get('R-LHE-2')?.primaryMeaning).toBe('soy, kabile, ulus; cins, tür, çeşit');
     expect(rootById.get('R-MYSYR-DZHED')?.primaryMeaning).toContain('Kafkas tetrası');
-    for (const id of ['R-FYKH', 'R-UUTS1', 'R-PYL1E']) {
-      expect(nonEmpty(rootById.get(id)?.primaryMeaning)).toBe(false);
-    }
+    expect(rootById.get('R-FYKH')?.primaryMeaning).toBe('çürümek, dağılmak');
+    expect(rootById.get('R-UUTS1')?.primaryMeaning).toBe('yayılıp yatmak');
+    expect(nonEmpty(rootById.get('R-PYL1E')?.primaryMeaning)).toBe(false);
   });
 
   it('5) P2-D / 124-C2: Root IPA invariant — zero Cyrillic; 117 legacy HOLD + 11 new Metoş split roots (AG-DICT-131 debt)', () => {

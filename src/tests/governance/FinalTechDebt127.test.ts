@@ -83,9 +83,9 @@ describe('AG-DICT-127 — Concept EN/AR, RU stubs, Root IPA, ESLint 9 & baseline
     expect(rootById.get('R-MYZHYQH')?.ipa).toBe('/məˈʑəq/');
     expect(rootById.get('R-GUPSYS')?.ipa).toBe('/ɡʷ+psəs/');
 
-    for (const rid of ['R-FYKH', 'R-UUTS1', 'R-PYL1E']) {
-      expect(nonEmpty(rootById.get(rid)?.primaryMeaning)).toBe(false);
-    }
+    expect(rootById.get('R-FYKH')?.primaryMeaning).toBe('çürümek, dağılmak');
+    expect(rootById.get('R-UUTS1')?.primaryMeaning).toBe('yayılıp yatmak');
+    expect(nonEmpty(rootById.get('R-PYL1E')?.primaryMeaning)).toBe(false);
   });
 
   it('4) Task 127 RU cross-ref stub repairs preserved and Task 126B examples baseline maintained', () => {

@@ -73,9 +73,9 @@ describe('AG-DICT-FINAL-INTEGRITY-124 — final cross-layer integrity & cross-ru
       expect(cyrRe.test(String(r.ipa)), `${r.id}: ${r.ipa}`).toBe(false);
     }
     const rootById = new Map(roots.map((r) => [r.id, r]));
-    for (const id of ['R-FYKH', 'R-UUTS1', 'R-PYL1E']) {
-      expect(String(rootById.get(id)?.primaryMeaning ?? '').trim()).toBe('');
-    }
+    expect(rootById.get('R-FYKH')?.primaryMeaning).toBe('çürümek, dağılmak');
+    expect(rootById.get('R-UUTS1')?.primaryMeaning).toBe('yayılıp yatmak');
+    expect(String(rootById.get('R-PYL1E')?.primaryMeaning ?? '').trim()).toBe('');
   });
 
   it('3) Phase B repaired EN translit leaks and RU stubs are clean', () => {
