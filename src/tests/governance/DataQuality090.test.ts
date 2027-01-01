@@ -42,9 +42,9 @@ describe('AG-DICT-DATA-QUALITY-090 — Veri Kalitesi Regresyon Testleri', () => 
     const wordFamilies = readJson<Array<Record<string, any>>>(path.join(LINGUISTIC_DIR, 'word_families.json'));
     const families = readJson<Array<Record<string, any>>>(path.join(LINGUISTIC_DIR, 'families.json'));
 
-    expect(roots).toHaveLength(4645);
-    expect(wordFamilies).toHaveLength(7982);
-    expect(families).toHaveLength(7982);
+    expect(roots).toHaveLength(4646);
+    expect(wordFamilies).toHaveLength(7980);
+    expect(families).toHaveLength(7980);
     expect(roots.some((r) => r.id === 'R-PSHCHTE' || r.id === 'R-KOMANDIROVK')).toBe(false);
     expect(wordFamilies.some((w) => w.id === 'WF-PSHCHTE')).toBe(false);
     expect(families.some((f) => f.id === 'WF-PSHCHTE')).toBe(false);
@@ -101,7 +101,8 @@ describe('AG-DICT-DATA-QUALITY-090 — Veri Kalitesi Regresyon Testleri', () => 
     // ADY-111 (+79 ru boş): 609 -> 688; ADY-112 d6cf44da (+58 ru boş): 688 -> 746
     // Enrichment Batches 1-5: 3903 -> 3791 (-112 verified RU translations)
     // Enrichment Round 2: 3791 -> 3744 (-47 verified RU translations)
-    expect(trAudit.ruEmpty).toBe(4594);
+    // ADY-147 9ef7b0c5 (+15 ADY): 4594 -> 4609
+    expect(trAudit.ruEmpty).toBe(4609);
     expect(trAudit.ruLatinWords).toBe(0);
   });
 
@@ -132,7 +133,8 @@ describe('AG-DICT-DATA-QUALITY-090 — Veri Kalitesi Regresyon Testleri', () => 
     // AG-DICT-132 (+55): 2044 -> 2086; ADY-111 (+79): 2086 -> 2166; ADY-112 d6cf44da (+58): 2166 -> 2224
     // Enrichment Batches 1-5 (minus L-ADY-COV-217 & 6 L-HARVEST-ADY-* restored): 5381 -> 5252 (-129 verified AR translations)
     // Enrichment Round 2: 5252 -> 5221 (-31 verified AR translations)
-    expect(trAudit.arEmpty).toBe(6071);
+    // ADY-147 9ef7b0c5 (+15 ADY): 6071 -> 6086
+    expect(trAudit.arEmpty).toBe(6086);
     expect(trAudit.trEqualsEn).toBe(0);
     expect(trAudit.trCyrillic).toBe(0);
     expect(trAudit.trArabic).toBe(0);

@@ -72,13 +72,19 @@ describe('WP 071 — 657 Karantina Graph Kenarı İzole Geri Dönüş Doğrulama
     expect(liveEdgeCount).toBe(archive.retainedCount);
     expect(liveEdgeCount).toBe(1532);
 
+    // Retired empty WFs superseded by subsequent canonical root splits (immutable archive preserved)
+    const RETIRED_ARCHIVE_WF_REPLACEMENTS: Record<string, string> = {
+      'WF-TKHE-LEAF': 'WF-TKHEMPE', // Kloş e85f0226 + 71c912a3
+    };
+
     // Every archived edge must resolve cleanly to live canonical entities
     for (const e of archive.edges) {
       expect(lexemeById.has(e.lexemeId)).toBe(true);
       expect(conceptSet.has(e.sourceConceptId)).toBe(true);
       expect(conceptSet.has(e.targetConceptId)).toBe(true);
       expect(rootSet.has(e.rootId)).toBe(true);
-      expect(wfSet.has(e.wordFamilyId)).toBe(true);
+      const effectiveWf = RETIRED_ARCHIVE_WF_REPLACEMENTS[e.wordFamilyId] ?? e.wordFamilyId;
+      expect(wfSet.has(effectiveWf)).toBe(true);
       expect(e.targetConceptId).not.toBe(e.sourceConceptId);
     }
 

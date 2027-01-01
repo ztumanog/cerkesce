@@ -113,9 +113,10 @@ describe('AG-DICT-DATA-QUALITY-P2-117 — P2 veri kalitesi regresyon testleri', 
     const newSplitEmptyIpaDebt = new Set([
       'R-P1AU', 'R-P1E-COVER', 'R-P1ERE', 'R-P1EREP1E-CHATTER', 'R-P1EREP1E-HUGE',
       'R-P1ESHCH1', 'R-P1ET1AU', 'R-P1EZH', 'R-P1Y-RAISE', 'R-P1YV', 'R-SAMP1E',
+      'R-TXY', // Kloş 6ef6330c ("sırt")
     ]);
     const emptyRoots = roots.filter((r) => !nonEmpty(r.ipa));
-    expect(emptyRoots.length).toBeLessThanOrEqual(120);
+    expect(emptyRoots.length).toBeLessThanOrEqual(121);
     expect(emptyRoots.filter((r) => !newSplitEmptyIpaDebt.has(r.id)).length).toBeLessThanOrEqual(117);
     const cyrRe = /[А-Яа-яЁёӀӏІі]/;
     for (const r of roots) {

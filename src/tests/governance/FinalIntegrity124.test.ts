@@ -47,9 +47,9 @@ describe('AG-DICT-FINAL-INTEGRITY-124 — final cross-layer integrity & cross-ru
   it('1) preserves canonical totals and dialect distribution', () => {
     expect(lexemes).toHaveLength(53259);
     expect(concepts).toHaveLength(20667);
-    expect(roots).toHaveLength(4645);
-    expect(wfs).toHaveLength(7982);
-    expect(fams).toHaveLength(7982);
+    expect(roots).toHaveLength(4646);
+    expect(wfs).toHaveLength(7980);
+    expect(fams).toHaveLength(7980);
     expect(m1).toHaveLength(373);
     expect(m2).toHaveLength(1888);
     const dist = { ADY: 0, KBD: 0, COMMON: 0 } as Record<string, number>;
@@ -61,12 +61,13 @@ describe('AG-DICT-FINAL-INTEGRITY-124 — final cross-layer integrity & cross-ru
     const newSplitEmptyIpaDebt = new Set([
       'R-P1AU', 'R-P1E-COVER', 'R-P1ERE', 'R-P1EREP1E-CHATTER', 'R-P1EREP1E-HUGE',
       'R-P1ESHCH1', 'R-P1ET1AU', 'R-P1EZH', 'R-P1Y-RAISE', 'R-P1YV', 'R-SAMP1E',
+      'R-TXY', // Kloş 6ef6330c ("sırt")
     ]);
     const cyrRe = /[А-Яа-яЁёӀӏІі]/;
     const filled = roots.filter((r) => typeof r.ipa === 'string' && r.ipa.trim().length > 0);
     const empty = roots.filter((r) => typeof r.ipa !== 'string' || !r.ipa.trim());
     expect(filled.length).toBeGreaterThanOrEqual(4525);
-    expect(empty.length).toBeLessThanOrEqual(120);
+    expect(empty.length).toBeLessThanOrEqual(121);
     expect(empty.filter((r) => !newSplitEmptyIpaDebt.has(r.id)).length).toBeLessThanOrEqual(117);
     for (const r of filled) {
       expect(cyrRe.test(String(r.ipa)), `${r.id}: ${r.ipa}`).toBe(false);

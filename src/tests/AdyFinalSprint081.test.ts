@@ -34,8 +34,8 @@ describe('TASK-ADY-FINAL-SPRINT-081 (+796 Multi-Source ADY Lexemes)', () => {
     expect(lexemes.filter((m) => m.dialect === 'KBD').length).toBe(33243);
     expect(lexemes.filter((m) => m.dialect === 'COMMON').length).toBe(6189);
     expect(activeConcepts.size).toBe(20667);
-    expect(roots.length).toBe(4645);
-    expect(wordFamilies.length).toBe(7982);
+    expect(roots.length).toBe(4646);
+    expect(wordFamilies.length).toBe(7980);
   });
 
   it('2) all 796 L-ADY-S81-* records satisfy multi-source provenance, IPA, POS, Concept, TR/RU, and morph guards', () => {

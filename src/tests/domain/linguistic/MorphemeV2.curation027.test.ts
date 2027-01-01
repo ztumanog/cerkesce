@@ -175,16 +175,13 @@ describe('AG-DICT-M3-CURATION-027: Kalıcı M3 regresyon testleri', () => {
     expect(normPalochkaLowerFirst('щӀэ-')).toBe(normPalochkaLowerFirst('щӏэ'));
   });
 
-  it('5) Root / Morpheme eşseslilik ve R-GE HOLD izolasyonu', () => {
+  it('5) Root / Morpheme eşseslilik ve HOLD izolasyonu (canlı HOLD=0 sonrası)', () => {
     const byKey = new Map<string, AnyRec>(
       v2.map((r) => [String(r.id ?? r.legacyId), r]),
     );
-    const rGe = byKey.get('R-GE');
-    expect(rGe).toBeDefined();
-    expect(rGe?.idStatus).toBe('HOLD');
-    expect(rGe?.id).toBeNull();
-    expect(rGe?.proposedId).toBeNull();
-    expect(rGe?.equivalenceStatus).toBe('UNVERIFIED');
+    expect(v2.filter((r) => r.idStatus === 'HOLD')).toHaveLength(0);
+    expect(byKey.get('M-GA')?.idStatus).toBe('CONFIRMED');
+    expect(byKey.get('M-GHE')?.idStatus).toBe('CONFIRMED');
 
     // Eşsesli çiftler pozisyon veya rol bakımından ayrık olmalıdır
     const pairs: Array<[string, string]> = [

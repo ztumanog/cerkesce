@@ -74,7 +74,8 @@ describe('WP 051 — M3 Referans ve Derivation Bütünlüğü Regresyon Korumas�
     expect(v1IdSet.size).toBe(v1Morphemes.length);
     const confirmedCount = v2Morphemes.filter((m) => m.idStatus === 'CONFIRMED').length;
     expect(v2ConfirmedMap.size).toBe(confirmedCount);
-    expect(v2Morphemes.filter((m) => m.idStatus === 'HOLD').length).toBeGreaterThanOrEqual(1);
+    // 220891da ile 32 HOLD kaydının tamamı çözüldü (canlı HOLD = 0)
+    expect(v2Morphemes.filter((m) => m.idStatus === 'HOLD').length).toBe(0);
   });
 
   it('2) Canlı lexemes.json içindeki tüm derivation.morphemeIds V1 ve V2 CONFIRMED içinde geçerlidir (0 kırık)', () => {

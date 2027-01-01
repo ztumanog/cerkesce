@@ -111,13 +111,13 @@ describe('AG-DICT-ADY-MORPH-EVIDENCE-031 — M3 V2 ADY morpheme regressions', ()
     expect(ma3sg.status === 'RESOLVED' && meNeg.status === 'RESOLVED' && ma3sg.record.id !== meNeg.record.id).toBe(true);
   });
 
-  it('keeps V1 frozen (373), zero duplicate CONFIRMED IDs, R-GE HOLD, and M3 runtime isolation (NO-GO)', () => {
+  it('keeps V1 frozen (373), zero duplicate CONFIRMED IDs, 0 HOLD / 13 PROPOSED, and M3 runtime isolation (NO-GO)', () => {
     expect(v1).toHaveLength(373);
     const confirmedIds = v2.filter((r) => r.idStatus === 'CONFIRMED').map((r) => r.id);
     expect(new Set(confirmedIds).size).toBe(confirmedIds.length);
     const holdIds = v2.filter((r) => r.idStatus === 'HOLD').map((r) => r.legacyId);
-    expect(holdIds).toContain('R-GE');
-    expect(v2.filter((r) => r.idStatus === 'PROPOSED')).toHaveLength(99);
+    expect(holdIds).toHaveLength(0);
+    expect(v2.filter((r) => r.idStatus === 'PROPOSED')).toHaveLength(13);
 
     for (const rel of [
       'src/domain/morphology/VerbPrefixDecompiler.ts',

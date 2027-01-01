@@ -102,16 +102,29 @@ describe('AG-DICT-M3-CONSUMER-CONTRACT-030: M3 V1/V2 referans sözleşmesi', () 
     expect(out.components).toContain('-гъэн');
   });
 
-  it('4) PROPOSED ve HOLD (R-GE) morfemlerin otomatik bağlanmasını engeller', () => {
+  it('4) PROPOSED ve HOLD (sentetik R-GE fikstürü) morfemlerin otomatik bağlanmasını engeller', () => {
+    const syntheticHold = {
+      idStatus: 'HOLD' as const,
+      id: null,
+      legacyId: 'R-GE' as const,
+      legacyIds: ['R-GE' as const],
+      proposedId: null,
+      holdReason: 'Sentetik HOLD güvenlik fikstürü (canlı HOLD=0 sonrası koruma testi).',
+      equivalenceStatus: 'UNVERIFIED' as const,
+      expertDecision: 'REQUIRED' as const,
+      form: 'гэ',
+      gloss: 'sentetik hold',
+      legacy: { id: 'R-GE', type: 'prefix' },
+    };
+    const registryWithHold = createMorphemeReferenceRegistry([...v2, syntheticHold], v1);
     const res = validateDerivationMorphemeIds(
-      registry,
-      ['R-GE', 'R-SHU', 'M-SHU'],
+      registryWithHold,
+      ['R-GE', 'M-AM-DE-V-SFX'],
       { dialect: 'KBD' },
     );
     expect(res.valid).toBe(false);
     expect(res.errors.find((e) => e.id === 'R-GE')?.code).toBe('HOLD_MORPHEME_FORBIDDEN');
-    expect(res.errors.find((e) => e.id === 'R-SHU')?.code).toBe('PROPOSED_MORPHEME_FORBIDDEN');
-    expect(res.errors.find((e) => e.id === 'M-SHU')?.code).toBe('PROPOSED_MORPHEME_FORBIDDEN');
+    expect(res.errors.find((e) => e.id === 'M-AM-DE-V-SFX')?.code).toBe('PROPOSED_MORPHEME_FORBIDDEN');
   });
 
   it('5) Kök/serbest sözcük reddini ve bileşik preverb ayrımını zorunlu kılar', () => {

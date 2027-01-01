@@ -67,9 +67,10 @@ describe('AG-DICT-127 — Concept EN/AR, RU stubs, Root IPA, ESLint 9 & baseline
     const newSplitEmptyIpaDebt = new Set([
       'R-P1AU', 'R-P1E-COVER', 'R-P1ERE', 'R-P1EREP1E-CHATTER', 'R-P1EREP1E-HUGE',
       'R-P1ESHCH1', 'R-P1ET1AU', 'R-P1EZH', 'R-P1Y-RAISE', 'R-P1YV', 'R-SAMP1E',
+      'R-TXY', // Kloş 6ef6330c ("sırt")
     ]);
     const emptyIpaRoots = roots.filter((r) => !nonEmpty(r.ipa));
-    expect(emptyIpaRoots.length).toBeLessThanOrEqual(120);
+    expect(emptyIpaRoots.length).toBeLessThanOrEqual(121);
     expect(emptyIpaRoots.filter((r) => !newSplitEmptyIpaDebt.has(r.id)).length).toBeLessThanOrEqual(109);
 
     const cyrRe = /[А-Яа-яЁёӀӏІі]/;

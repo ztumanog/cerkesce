@@ -56,9 +56,9 @@ describe('AG-DICT-149 — ADY Root Expansion & Canonical Unused Root Cleanup', (
 
   it('preserves exact post-AG-DICT-149 canonical inventory and M3 NO-GO status', () => {
     expect(lexemes.length).toBeGreaterThanOrEqual(52048);
-    expect(roots).toHaveLength(4645);
-    expect(wordFamilies).toHaveLength(7982);
-    expect(families).toHaveLength(7982);
+    expect(roots).toHaveLength(4646);
+    expect(wordFamilies).toHaveLength(7980);
+    expect(families).toHaveLength(7980);
     expect(rootsAudit.unusedWordFamilies).toBe(0);
     expect(rootsAudit.brokenRootRefs).toBe(0);
     expect(rootsAudit.unusedRoots).toBe(21);

@@ -99,9 +99,9 @@ describe('TASK-ADY-EXPANSION-031 — İkinci 50 Kaynaklı Bağımsız ADY Lexeme
     expect(lexemes.filter((l) => l.dialect === 'ADY')).toHaveLength(13827);
     expect(lexemes.filter((l) => l.dialect === 'KBD')).toHaveLength(33243);
     expect(lexemes.filter((l) => l.dialect === 'COMMON')).toHaveLength(6189);
-    expect(roots).toHaveLength(4645);
-    expect(families).toHaveLength(7982);
-    expect(wordFamilies).toHaveLength(7982);
+    expect(roots).toHaveLength(4646);
+    expect(families).toHaveLength(7980);
+    expect(wordFamilies).toHaveLength(7980);
     expect(activeConcepts).toHaveLength(20667);
     expect(morphemes).toHaveLength(373);
   });

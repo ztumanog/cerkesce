@@ -40,9 +40,9 @@ describe('TASK-WAVE-3B-036 — POS, Homonim ve Rusça Parser Kalitesi', () => {
     expect(lexemes.filter((l) => l.dialect === 'KBD')).toHaveLength(33243);
     expect(lexemes.filter((l) => l.dialect === 'COMMON')).toHaveLength(6189);
     expect(concepts.filter((c) => c.status === 'active')).toHaveLength(20667);
-    expect(roots).toHaveLength(4645);
-    expect(families).toHaveLength(7982);
-    expect(wordFamilies).toHaveLength(7982);
+    expect(roots).toHaveLength(4646);
+    expect(families).toHaveLength(7980);
+    expect(wordFamilies).toHaveLength(7980);
     expect(morphemes).toHaveLength(373);
   });
 
