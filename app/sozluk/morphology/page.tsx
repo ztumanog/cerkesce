@@ -132,7 +132,6 @@ export default function MorphologyPage() {
 
   return (
     <SozlukWorkspaceShell
-      activeTab="morphology"
       eyebrow="MORFOLOJİ & SENTAKS"
       title="Morfoloji ve Sentaks Analizi"
       description="Tekil sözcük morfolojisi, tamlama öbekleri ve cümle sentaks dizilimini (Özne-Nesne-Yüklem) ortak akıllı klavye ve Latin–Kiril dönüştürme ile otomatik çözümleyin."

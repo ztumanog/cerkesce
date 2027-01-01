@@ -60,7 +60,7 @@ describe('AG-DICT-RADIX-DESIGN-SYSTEM-081R — Radix UI, ortak tasarım değişk
     const conv = readSrc('src/components/dictionary/DialectConverter.tsx');
     const klavye = readSrc('src/components/features/AkilliKlavye.tsx');
 
-    expect(shell).toContain('RadixDropdownNav');
+    expect(shell).not.toContain('RadixDropdownNav');
     expect(shell).toContain('RadixHelpDialog');
     expect(scriptBar).toContain('RadixTooltip');
     expect(searchBox).toContain('RadixTooltip');

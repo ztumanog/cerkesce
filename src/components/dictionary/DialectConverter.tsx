@@ -213,7 +213,6 @@ export function DialectConverterComponent() {
 
   return (
     <SozlukWorkspaceShell
-      activeTab="converter"
       eyebrow="LEHÇE DÖNÜŞTÜRÜCÜ · ADR-GOV-014"
       title="Lehçe Dönüştürücü"
       description={`Adıgece ↔ Kabardeyce • Yetki sırası: Doğrulanmış Harita (${converterStats.exactCount} EXACT / ${converterStats.revCount} REV) → Huvaj Sözlüğü (${converterStats.huvajAdyToKbdCount} / ${converterStats.huvajKbdToAdyCount}) → Kural Motoru (Fallback)`}

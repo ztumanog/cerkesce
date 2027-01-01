@@ -81,7 +81,7 @@ describe('AG-DICT-UI-SPACING-CONSISTENCY-081S — Ortak ölçü, genişlik, yük
 
     expect(klavye).toContain('applyNativeElementValue');
     expect(klavye).toContain('onMouseDown={keepFocus}');
-    expect(shell).toContain('RadixDropdownNav');
+    expect(shell).not.toContain('RadixDropdownNav');
     expect(shell).toContain('RadixHelpDialog');
     expect(searchBox).toContain('RadixTooltip');
 

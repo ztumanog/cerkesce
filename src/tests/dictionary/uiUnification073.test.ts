@@ -71,16 +71,22 @@ describe('AG-DICT-UI-UNIFICATION-073 — İmleç koruma, ortak tasarım ve eriş
     const morphology = readSrc('app/sozluk/morphology/page.tsx');
     const converter = readSrc('src/components/dictionary/DialectConverter.tsx');
     const shell = readSrc('src/components/dictionary/SozlukWorkspaceShell.tsx');
+    const header = readSrc('src/components/layout/UnifiedHeader.tsx');
     const klavye = readSrc('src/components/features/AkilliKlavye.tsx');
     const unifiedField = readSrc('src/components/dictionary/UnifiedSearchField.tsx');
 
-    // Ortak kabuk ve aktif sekme erişilebilirliği
-    expect(shell).toContain("aria-current={active ? 'page' : undefined}");
-    expect(shell).toContain('/sozluk/morphology');
-    expect(shell).toContain('/sozluk/converter');
-    expect(sozluk).toContain('activeTab="sozluk"');
-    expect(morphology).toContain('activeTab="morphology"');
-    expect(converter).toContain('activeTab="converter"');
+    // Ortak kabuk: üç sayfa aynı kabuğu kullanır; tek menü global UnifiedHeader'dadır
+    // (kabuk içinde ikinci bir menü tekrarlanmaz, sadece başlık + Yardım bulunur).
+    expect(sozluk).toContain('<SozlukWorkspaceShell');
+    expect(morphology).toContain('<SozlukWorkspaceShell');
+    expect(converter).toContain('<SozlukWorkspaceShell');
+    expect(shell).toContain('RadixHelpDialog');
+    expect(shell).not.toContain('Sözlük araçları');
+    expect(shell).not.toContain('href="/sozluk');
+    expect(shell).not.toContain('MOBILE_MORE_NAV');
+    expect(header).toContain("href=\"/sozluk/morphology\"");
+    expect(header).toContain("href=\"/sozluk/converter\"");
+    expect(header).toContain("pathname?.startsWith('/admin')");
 
     // Sabit koyu tema kilidi kaldırıldı (Morfoloji)
     expect(morphology).not.toContain('bg-[#070b14]');

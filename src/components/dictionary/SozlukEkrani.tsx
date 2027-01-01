@@ -436,7 +436,6 @@ export default function SozlukEkrani({ initialData, initialQuery }: SozlukEkrani
 
   return (
     <SozlukWorkspaceShell
-      activeTab="sozluk"
       eyebrow="ÇERKESÇE SÖZLÜK VE DİL KORPUSU"
       title="Çerkesçe Sözlük"
       description="Batı Adığece (ADY) ve Doğu Çerkesçesi / Kabardeyce (KBD) söz varlığını Türkçe, İngilizce, Rusça ve Arapça karşılıklarıyla araştırın; ortak akıllı klavye ve Latin–Kiril dönüştürücüyü kullanın."

@@ -4,7 +4,7 @@
  * BİRLEŞİK ÜST ÇUBUK (Parti 2-C).
  * Eski Navbar (menü) + eski Header (erişilebilirlik kontrolleri) tek bileşende birleşti.
  * - Sol: logo + başlık
- * - Orta: menü (Sözlük ▾ · Morfoloji · Converter · Yönetim)
+ * - Orta: menü (Sözlük ▾ · Morfoloji · Converter; Yönetim yalnızca /admin sayfalarında)
  * - Sağ: erişilebilirlik (yazı boyutu, satır aralığı, harf aralığı, kontrast,
  *        favoriler, tema düğmesi)
  * Tema değiştirme yalnızca useTheme hook'u üzerinden (Parti 3-B).
@@ -255,12 +255,14 @@ export default function UnifiedHeader() {
           >
             Converter
           </Link>
-          <Link
-            href="/admin/yonetim"
-            className={`${topLink} ${pathname?.startsWith('/admin') ? activeLink : ''}`}
-          >
-            Yönetim
-          </Link>
+          {pathname?.startsWith('/admin') && pathname !== '/admin/giris' && (
+            <Link
+              href="/admin/yonetim"
+              className={`${topLink} ${activeLink}`}
+            >
+              Yönetim
+            </Link>
+          )}
         </nav>
 
         {/* SAĞ: erişilebilirlik (eski Header'dan) */}
