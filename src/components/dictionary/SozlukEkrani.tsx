@@ -1,6 +1,6 @@
 'use client';
 
-import { useState, useCallback, useMemo, useRef } from 'react';
+import { useState, useCallback, useEffect, useMemo, useRef } from 'react';
 import { resolveCanonicalTranslation } from '@/lib/search/translationFieldResolver';
 import {
   Box,
@@ -59,9 +59,11 @@ const POS_FILTER_OPTIONS: ReadonlyArray<{ value: PosFilterValue; label: string }
 
 export interface SozlukEkraniProps {
   initialData?: HomepageInitialData;
+  /** URL'den gelen başlangıç araması (ör. /sozluk?q=псы) */
+  initialQuery?: string;
 }
 
-export default function SozlukEkrani({ initialData }: SozlukEkraniProps = {}) {
+export default function SozlukEkrani({ initialData, initialQuery }: SozlukEkraniProps = {}) {
   const [sonuclar, setSonuclar] = useState<KelimeItem[]>([]);
   const [yukleniyor, setYukleniyor] = useState<boolean>(false);
   const [aramaHatasi, setAramaHatasi] = useState<string>('');
@@ -251,6 +253,15 @@ export default function SozlukEkrani({ initialData }: SozlukEkraniProps = {}) {
     },
     [gecmiseEkle]
   );
+
+  useEffect(() => {
+    const q = initialQuery?.trim();
+    if (q) {
+      handleSearch(q, 'baslayan');
+    }
+    // Yalnızca sayfa açılışındaki ilk sorgu için çalışır; sonraki aramalar kullanıcı kontrolündedir.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
 
   const handleKelimeSec = (kelime: KelimeItem) => {
     const dictionaryEntry: DictionaryEntry = {

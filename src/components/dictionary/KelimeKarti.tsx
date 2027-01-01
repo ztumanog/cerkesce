@@ -250,6 +250,7 @@ export const KelimeKarti: React.FC<KelimeKartiProps> = ({
               </Badge>
               <Badge size="1" color="sky" variant="surface" highContrast>
                 <Text size="1" weight="bold">KBD:</Text> {dialectDisplay.kabardianPrimary}
+                {dialectDisplay.kabardianAlternatives[0] ? ` (${dialectDisplay.kabardianAlternatives[0].form})` : ''}
               </Badge>
             </Flex>
           )}

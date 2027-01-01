@@ -626,6 +626,9 @@ const variantDisplay = resolveDialectVariantDisplay({
                   <Flex wrap="wrap" align="center" gap="2">
                     <Badge size="1" color="sky" variant="solid" highContrast>KBD</Badge>
                     <Text size="3" weight="bold">{variantDisplay.kabardianPrimary}</Text>
+                    {variantDisplay.kabardianAlternatives.map((alt) => (
+                      <Badge key={alt.form} size="1" color="gray" variant="soft">alt: <strong>{alt.form}</strong> ({alt.sourceLabel})</Badge>
+                    ))}
                   </Flex>
                 </Flex>
               </Card>

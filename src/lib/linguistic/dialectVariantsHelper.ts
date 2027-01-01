@@ -76,14 +76,20 @@ export function resolveDialectVariantDisplay(input: {
   }
   if (!adyBase && kbdBase) {
     const conv = convertKbdToAdyDetailed(kbdBase);
-    adyBase = norm(conv.output);
     adygheSourceLayer = conv.layer;
+    // PASSTHROUGH çıktısı gerçek bir ADY karşılığı değildir; taban olarak kullanılırsa
+    // geri dönüşüm hayalet "Dönüştürücü Karşılığı" alternatifi üretir.
+    if (conv.layer !== 'PASSTHROUGH') {
+      adyBase = norm(conv.output);
+    }
   }
   if (!kbdBase && !adyBase && form) {
     kbdBase = form;
     const conv = convertKbdToAdyDetailed(form);
-    adyBase = norm(conv.output);
     adygheSourceLayer = conv.layer;
+    if (conv.layer !== 'PASSTHROUGH') {
+      adyBase = norm(conv.output);
+    }
   }
 
   if (!adyBase && !kbdBase) return null;
