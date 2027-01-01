@@ -58,20 +58,23 @@ describe('AG-DICT-ADY-MORPHEME-101 regression checks (Batch A + Batch B)', () =>
   const byId = new Map(v2.filter((r) => r.id).map((r) => [r.id as string, r]));
   const sourceMap = new Map(sourceRegistry.sources.map((s) => [s.sourceId, s]));
 
-  it('maintains exact V2 totals (1903 total: 1772 CONFIRMED, 99 PROPOSED, 32 HOLD), zero duplicate IDs, and frozen V1 (373)', () => {
+  it('maintains exact V2 totals (1888 total: 1875 CONFIRMED, 13 PROPOSED, 0 HOLD), zero duplicate IDs, and frozen V1 (373)', () => {
     const confirmed = v2.filter((r) => r.idStatus === 'CONFIRMED');
+    const confirmedIds = new Set(confirmed.map((r) => r.id));
     const proposedIds = v2.filter((r) => r.idStatus === 'PROPOSED').map((r) => r.legacyId);
     const holdIds = v2.filter((r) => r.idStatus === 'HOLD').map((r) => r.legacyId);
     expect(v1).toHaveLength(373);
-    expect(v2).toHaveLength(1903);
-    expect(confirmed).toHaveLength(1772);
-    expect(proposedIds).toHaveLength(99);
+    expect(v2).toHaveLength(1888);
+    expect(confirmed).toHaveLength(1875);
+    expect(proposedIds).toHaveLength(13);
     expect(proposedIds).toEqual(
-      expect.arrayContaining(['R-SHU', 'M-GHEY', 'M-XXE', 'M-VEKH', 'M-ZEGUY', 'M-RIZE']),
+      expect.arrayContaining(['M-AM-DE-V-SFX', 'M-AM-NE-RT-3', 'M-AM-PSY-RT-6']),
     );
-    expect(holdIds).toHaveLength(32);
-    expect(holdIds).toContain('R-GE');
-    expect(new Set(confirmed.map((r) => r.id)).size).toBe(confirmed.length);
+    expect([...confirmedIds]).toEqual(
+      expect.arrayContaining(['M-SHU', 'M-GHEY', 'M-XXE', 'M-VEKH', 'M-ZEGUY', 'M-RIZE']),
+    );
+    expect(holdIds).toHaveLength(0);
+    expect(confirmedIds.size).toBe(confirmed.length);
   });
 
   it('validates TAOV_1967 and all 11 Batch A morphemes (10 ADY + 1 KBD) with bi-directional verified_page provenance', () => {
@@ -146,8 +149,8 @@ describe('AG-DICT-ADY-MORPHEME-101 regression checks (Batch A + Batch B)', () =>
     for (const id of ['M-SYD', 'M-ARA', 'M-GA', 'M-GHE', 'M-ME', 'M-M', 'M-WE', 'M-SHCH', 'M-BY']) {
       expect(byId.get(id)?.idStatus, `Expected ${id} CONFIRMED`).toBe('CONFIRMED');
     }
-    expect(v2.find((r) => r.legacyId === 'R-SHU')?.idStatus).toBe('PROPOSED');
-    expect(v2.find((r) => r.legacyId === 'R-GE')?.idStatus).toBe('HOLD');
+    expect(v2.find((r) => r.id === 'M-SHU')?.idStatus).toBe('CONFIRMED');
+    expect(v2.filter((r) => r.idStatus === 'HOLD')).toHaveLength(0);
 
     for (const rel of [
       'src/domain/morphology/MorphologyAnalyzer.ts',

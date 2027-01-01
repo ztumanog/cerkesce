@@ -63,15 +63,15 @@ describe('AG-DICT-M3-FINAL-DECISIONS-093 regression checks', () => {
   const sourceRegistry = JSON.parse(fs.readFileSync(SOURCES_PATH, 'utf8')) as SourceRegistry;
   const roots = JSON.parse(fs.readFileSync(ROOTS_PATH, 'utf8')) as Array<{ id: string }>;
 
-  it('maintains exact V2 status counts (1903 total: 1772 CONFIRMED, 99 PROPOSED, 32 HOLD) and zero duplicate CONFIRMED IDs', () => {
+  it('maintains exact V2 status counts (1888 total: 1875 CONFIRMED, 13 PROPOSED, 0 HOLD) and zero duplicate CONFIRMED IDs', () => {
     const confirmed = v2.filter((r) => r.idStatus === 'CONFIRMED');
     const proposed = v2.filter((r) => r.idStatus === 'PROPOSED');
     const hold = v2.filter((r) => r.idStatus === 'HOLD');
 
-    expect(v2).toHaveLength(1903);
-    expect(confirmed).toHaveLength(1772);
-    expect(proposed).toHaveLength(99);
-    expect(hold).toHaveLength(32);
+    expect(v2).toHaveLength(1888);
+    expect(confirmed).toHaveLength(1875);
+    expect(proposed).toHaveLength(13);
+    expect(hold).toHaveLength(0);
     expect(new Set(confirmed.map((r) => r.id)).size).toBe(confirmed.length);
   });
 
@@ -125,18 +125,21 @@ describe('AG-DICT-M3-FINAL-DECISIONS-093 regression checks', () => {
     }
   });
 
-  it('preserves all 11 092 CONFIRMED records, keeps R-SHU PROPOSED and R-GE HOLD, and preserves M-GA/M-GHE', () => {
+  it('preserves all 11 092 CONFIRMED records, reflects M-SHU/etc. promotions, 13 PROPOSED, 0 HOLD, and preserves M-GA/M-GHE', () => {
     for (const id of PROMOTED_092_IDS) {
       expect(v2.some((r) => r.idStatus === 'CONFIRMED' && r.id === id), `Missing 092 record ${id}`).toBe(true);
     }
+    const confirmedIds = v2.filter((r) => r.idStatus === 'CONFIRMED').map((r) => r.id);
+    expect(confirmedIds).toEqual(
+      expect.arrayContaining(['M-SHU', 'M-GHEY', 'M-XXE', 'M-VEKH', 'M-ZEGUY', 'M-RIZE']),
+    );
     const proposedIds = v2.filter((r) => r.idStatus === 'PROPOSED').map((r) => r.legacyId);
     const holdIds = v2.filter((r) => r.idStatus === 'HOLD').map((r) => r.legacyId);
-    expect(proposedIds).toHaveLength(99);
+    expect(proposedIds).toHaveLength(13);
     expect(proposedIds).toEqual(
-      expect.arrayContaining(['R-SHU', 'M-GHEY', 'M-XXE', 'M-VEKH', 'M-ZEGUY', 'M-RIZE']),
+      expect.arrayContaining(['M-AM-DE-V-SFX', 'M-AM-NE-RT-3', 'M-AM-PSY-RT-6']),
     );
-    expect(holdIds).toHaveLength(32);
-    expect(holdIds).toContain('R-GE');
+    expect(holdIds).toHaveLength(0);
     expect(v2.some((r) => r.idStatus === 'CONFIRMED' && r.id === 'M-GA')).toBe(true);
     expect(v2.some((r) => r.idStatus === 'CONFIRMED' && r.id === 'M-GHE')).toBe(true);
   });

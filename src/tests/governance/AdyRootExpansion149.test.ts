@@ -57,8 +57,8 @@ describe('AG-DICT-149 — ADY Root Expansion & Canonical Unused Root Cleanup', (
   it('preserves exact post-AG-DICT-149 canonical inventory and M3 NO-GO status', () => {
     expect(lexemes.length).toBeGreaterThanOrEqual(52048);
     expect(roots).toHaveLength(4645);
-    expect(wordFamilies).toHaveLength(7979);
-    expect(families).toHaveLength(7979);
+    expect(wordFamilies).toHaveLength(7982);
+    expect(families).toHaveLength(7982);
     expect(rootsAudit.unusedWordFamilies).toBe(0);
     expect(rootsAudit.brokenRootRefs).toBe(0);
     expect(rootsAudit.unusedRoots).toBe(21);
@@ -95,8 +95,14 @@ describe('AG-DICT-149 — ADY Root Expansion & Canonical Unused Root Cleanup', (
 
     // Arkadiev & Maisak (2016, Paket B 329a8305): L-ADY-B76-038 (чӀэсын "altında oturmak")
     // was rebound from R-SH1E ("yeni") to positional verb root R-S / WF-S ("oturmak").
+    // Kloş e85f0226: L-ADY-M75-144 (тхьакӀум "kulak") and L-HARVEST-ADY-00807 (тхьакӏумэ "kulak")
+    // moved from R-TKH ("tanrı") to R-TKHEK1UME ("kulak").
+    // Kloş 413f2d2b: L-ADY-M80-0520 (гъотыгъуай "zor bulunur") moved from R-GHWALH to R-GHUETYN ("bulmak").
     const SUPERSEDED_BINDINGS: Record<string, { rootId: string; wordFamilyId: string }> = {
       'L-ADY-B76-038': { rootId: 'R-S', wordFamilyId: 'WF-S' },
+      'L-ADY-M75-144': { rootId: 'R-TKHEK1UME', wordFamilyId: 'WF-TKHEK1UME' },
+      'L-HARVEST-ADY-00807': { rootId: 'R-TKHEK1UME', wordFamilyId: 'WF-TKHEK1UME' },
+      'L-ADY-M80-0520': { rootId: 'R-GHUETYN', wordFamilyId: 'WF-GHUETYN' },
     };
 
     for (const row of applied) {

@@ -171,11 +171,11 @@ describe('AG-DICT-ADY-HARVEST-ENRICHMENT-110 regression checks', () => {
   const finalDecisions = parseDecisions(FINAL_DECISIONS_PATH);
 
   it('1) preserves exact canonical inventory after phase 2 (+ 121 & 130-B expansion; 49,044 lexemes / 9,612 ADY / 17,916 concepts)', () => {
-    expect(lexemes).toHaveLength(53046);
+    expect(lexemes).toHaveLength(53259);
     const dist = { ADY: 0, KBD: 0, COMMON: 0 } as Record<string, number>;
     for (const l of lexemes) dist[l.dialect] = (dist[l.dialect] ?? 0) + 1;
-    expect(dist).toEqual({ ADY: 13614, KBD: 33243, COMMON: 6189 });
-    expect(concepts).toHaveLength(20578);
+    expect(dist).toEqual({ ADY: 13827, KBD: 33243, COMMON: 6189 });
+    expect(concepts).toHaveLength(20667);
     expect(phase1Harvest).toHaveLength(127);
     expect(phase2Harvest).toHaveLength(49);
     expect(harvest).toHaveLength(183); // 176 (110) + 7 (116 P1-C)

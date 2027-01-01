@@ -66,15 +66,15 @@ describe('AG-DICT-M3-EVIDENCE-DECISION-092 regression checks', () => {
   const sourceRegistry = JSON.parse(fs.readFileSync(SOURCES_PATH, 'utf8')) as SourceRegistry;
   const roots = JSON.parse(fs.readFileSync(ROOTS_PATH, 'utf8')) as Array<{ id: string }>;
 
-  it('maintains exact V2 status counts (1903 total: 1772 CONFIRMED, 99 PROPOSED, 32 HOLD) and zero duplicate CONFIRMED IDs', () => {
+  it('maintains exact V2 status counts (1888 total: 1875 CONFIRMED, 13 PROPOSED, 0 HOLD) and zero duplicate CONFIRMED IDs', () => {
     const confirmed = v2.filter((r) => r.idStatus === 'CONFIRMED');
     const proposed = v2.filter((r) => r.idStatus === 'PROPOSED');
     const hold = v2.filter((r) => r.idStatus === 'HOLD');
 
-    expect(v2).toHaveLength(1903);
-    expect(confirmed).toHaveLength(1772);
-    expect(proposed).toHaveLength(99);
-    expect(hold).toHaveLength(32);
+    expect(v2).toHaveLength(1888);
+    expect(confirmed).toHaveLength(1875);
+    expect(proposed).toHaveLength(13);
+    expect(hold).toHaveLength(0);
 
     const confirmedIds = confirmed.map((r) => r.id);
     expect(new Set(confirmedIds).size).toBe(confirmedIds.length);
@@ -151,21 +151,29 @@ describe('AG-DICT-M3-EVIDENCE-DECISION-092 regression checks', () => {
     }
   });
 
-  it('keeps remaining disputed/uncertain records untouched (R-SHU PROPOSED; R-GE HOLD)', () => {
+  it('reflects promoted M-SHU/M-GHEY/etc., 13 remaining PROPOSED, and 0 HOLD', () => {
+    const confirmedIds = v2
+      .filter((r) => r.idStatus === 'CONFIRMED')
+      .map((r) => r.id);
+    expect(confirmedIds).toEqual(
+      expect.arrayContaining(['M-GHEY', 'M-RIZE', 'M-VEKH', 'M-XXE', 'M-ZEGUY', 'M-SHU']),
+    );
+    const mShu = v2.find((r) => r.idStatus === 'CONFIRMED' && r.id === 'M-SHU');
+    expect(mShu?.legacyIds).toEqual(['R-SHU']);
+
     const proposedLegacyIds = v2
       .filter((r) => r.idStatus === 'PROPOSED')
       .map((r) => r.legacyId)
       .sort();
-    expect(proposedLegacyIds).toHaveLength(99);
+    expect(proposedLegacyIds).toHaveLength(13);
     expect(proposedLegacyIds).toEqual(
-      expect.arrayContaining(['M-GHEY', 'M-RIZE', 'M-VEKH', 'M-XXE', 'M-ZEGUY', 'R-SHU']),
+      expect.arrayContaining(['M-AM-DE-V-SFX', 'M-AM-NE-RT-3', 'M-AM-PSY-RT-6']),
     );
 
     const holdLegacyIds = v2
       .filter((r) => r.idStatus === 'HOLD')
       .map((r) => r.legacyId);
-    expect(holdLegacyIds).toHaveLength(32);
-    expect(holdLegacyIds).toContain('R-GE');
+    expect(holdLegacyIds).toHaveLength(0);
   });
 
   it('keeps V1 frozen at 373, preserves colliding root IDs in roots.json, and enforces M3 NO-GO runtime isolation', () => {

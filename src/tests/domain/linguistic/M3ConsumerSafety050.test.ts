@@ -6,7 +6,7 @@ import path from 'node:path';
 import { describe, expect, it } from 'vitest';
 import { InflectionHandler } from '@/domain/linguistic/InflectionHandler';
 import { createMorphemeReferenceRegistry } from '@/domain/linguistic/MorphemeReferenceContract';
-import type { MorphemeV2Record } from '@/domain/linguistic/MorphemeV2';
+import type { HoldMorphemeV2, MorphemeV2Record } from '@/domain/linguistic/MorphemeV2';
 
 const ROOT = process.cwd();
 const V1_PATH = path.join(ROOT, 'public', 'data', 'linguistic', 'morphemes.json');
@@ -56,8 +56,22 @@ describe('AG-DICT-GRAPH-M3-RESOLUTION-050 — M3 Tüketici Güvenliği ve Builde
     expect(out.contractIssues?.length).toBe(4);
   });
 
-  it('4) PROPOSED ve HOLD (R-GE) kimlikleri engellenir ve uygulanmaz', () => {
-    const handler = new InflectionHandler(sampleRoots, v1, {}, registry);
+  it('4) PROPOSED ve HOLD (sentetik R-GE fikstürü) kimlikleri engellenir ve uygulanmaz', () => {
+    const syntheticHold: HoldMorphemeV2 = {
+      idStatus: 'HOLD',
+      id: null,
+      legacyId: 'R-GE',
+      legacyIds: ['R-GE'],
+      proposedId: null,
+      holdReason: 'Sentetik HOLD güvenlik fikstürü (canlı HOLD=0 sonrası koruma testi).',
+      equivalenceStatus: 'UNVERIFIED',
+      expertDecision: 'REQUIRED',
+      form: 'гэ',
+      gloss: 'sentetik hold',
+      legacy: { id: 'R-GE', type: 'prefix' },
+    };
+    const registryWithHold = createMorphemeReferenceRegistry([...v2, syntheticHold], v1);
+    const handler = new InflectionHandler(sampleRoots, v1, {}, registryWithHold);
     const proposed = v2.find((r) => r.idStatus === 'PROPOSED');
     expect(proposed && proposed.idStatus === 'PROPOSED').toBe(true);
     const proposedLegacyId = proposed && proposed.idStatus === 'PROPOSED' ? proposed.legacyId : '';
@@ -108,7 +122,7 @@ describe('AG-DICT-GRAPH-M3-RESOLUTION-050 — M3 Tüketici Güvenliği ve Builde
     const stdout = execFileSync(process.execPath, [BUILDER_PATH], { cwd: ROOT, encoding: 'utf-8' });
     const parsed = JSON.parse(stdout) as Record<string, unknown>;
     expect(parsed.mode).toBe('DRY_RUN');
-    expect(parsed.existingRecords).toBe(1903);
+    expect(parsed.existingRecords).toBe(1888);
     expect(parsed.wouldOverwriteExisting).toBe(true);
     expect(sha256(V2_PATH)).toBe(v2HashBefore);
   });

@@ -6,7 +6,7 @@ import {
   resolveMorphemeReference,
   validateDerivationMorphemeIds,
 } from '@/domain/linguistic/MorphemeReferenceContract';
-import { isProposedMorphemeV2, type MorphemeV2Record } from '@/domain/linguistic/MorphemeV2';
+import { type MorphemeV2Record } from '@/domain/linguistic/MorphemeV2';
 
 const ROOT = process.cwd();
 const V1_PATH = path.join(ROOT, 'public/data/linguistic/morphemes.json');
@@ -27,8 +27,15 @@ interface LexemeLike {
 }
 
 const TARGET_IDS = ['M-GHEY', 'M-XXE', 'M-VEKH', 'M-ZEGUY', 'M-RIZE'] as const;
+const REMAINING_PROPOSED_IDS = [
+  'M-AM-DE-V-SFX',
+  'M-AM-NE-RT-3',
+  'M-AM-PSY-RT-6',
+  'M-AM-PSY-RT-8',
+  'M-AM-SHY-RT-12',
+] as const;
 
-describe('AG-DICT-AMALTUS-V2-INTEGRATION-109 — 5 ProposedMorphemeV2 regression checks', () => {
+describe('AG-DICT-AMALTUS-V2-INTEGRATION-109 — 5 promoted records & PROPOSED guard regression checks', () => {
   const v1 = JSON.parse(fs.readFileSync(V1_PATH, 'utf8')) as Array<{ id: string }>;
   const v2 = JSON.parse(fs.readFileSync(V2_PATH, 'utf8')) as MorphemeV2Record[];
   const sourceRegistry = JSON.parse(fs.readFileSync(SOURCES_PATH, 'utf8')) as SourceRegistry;
@@ -43,34 +50,33 @@ describe('AG-DICT-AMALTUS-V2-INTEGRATION-109 — 5 ProposedMorphemeV2 regression
   const sourceMap = new Map(sourceRegistry.sources.map((s) => [s.sourceId, s]));
   const registry = createMorphemeReferenceRegistry(v2, v1);
 
-  it('1) maintains exact totals (1903 = 1772 CONFIRMED + 99 PROPOSED + 32 HOLD), frozen V1 (373), and unique keys', () => {
+  it('1) maintains exact totals (1888 = 1875 CONFIRMED + 13 PROPOSED + 0 HOLD), frozen V1 (373), and unique keys', () => {
     const confirmed = v2.filter((r) => r.idStatus === 'CONFIRMED');
     const proposed = v2.filter((r) => r.idStatus === 'PROPOSED');
     const hold = v2.filter((r) => r.idStatus === 'HOLD');
 
     expect(v1).toHaveLength(373);
-    expect(v2).toHaveLength(1903);
-    expect(confirmed).toHaveLength(1772);
-    expect(proposed).toHaveLength(99);
-    expect(hold).toHaveLength(32);
+    expect(v2).toHaveLength(1888);
+    expect(confirmed).toHaveLength(1875);
+    expect(proposed).toHaveLength(13);
+    expect(hold).toHaveLength(0);
     expect(new Set(confirmed.map((r) => r.id)).size).toBe(confirmed.length);
-    expect(proposed.map((r) => r.legacyId)).toEqual(
-      expect.arrayContaining(['R-SHU', ...TARGET_IDS]),
+    expect(confirmed.map((r) => r.id)).toEqual(
+      expect.arrayContaining(['M-SHU', ...TARGET_IDS]),
     );
-    expect(hold.map((r) => r.legacyId)).toContain('R-GE');
+    expect(proposed.map((r) => r.legacyId)).toEqual(
+      expect.arrayContaining([...REMAINING_PROPOSED_IDS]),
+    );
   });
 
-  it('2) enforces strict ProposedMorphemeV2 MSD-1.1 contract on all 5 records without promoting to CONFIRMED', () => {
+  it('2) validates all 5 promoted records as CONFIRMED with preserved legacy provenance and compound components', () => {
     for (const pid of TARGET_IDS) {
-      const rec = v2.find((r) => isProposedMorphemeV2(r) && r.proposedId === pid);
-      expect(rec, `Missing ProposedMorphemeV2 ${pid}`).toBeDefined();
-      if (!rec || !isProposedMorphemeV2(rec)) continue;
+      const rec = confirmedById.get(pid);
+      expect(rec, `Missing CONFIRMED record ${pid}`).toBeDefined();
+      if (!rec) continue;
 
-      expect(rec.idStatus).toBe('PROPOSED');
-      expect(rec.id).toBeNull();
-      expect(rec.legacyId).toBe(pid);
-      expect(rec.legacyIds).toEqual([pid]);
-      expect(rec.expertApproval).toBe('PENDING');
+      expect(rec.idStatus).toBe('CONFIRMED');
+      expect(rec.id).toBe(pid);
       expect(rec.ipa).toBe('');
       expect(rec.dialectScope).toBe('kabardian');
       expect(typeof rec.legacy?.type).toBe('string');
@@ -90,7 +96,7 @@ describe('AG-DICT-AMALTUS-V2-INTEGRATION-109 — 5 ProposedMorphemeV2 regression
 
   it('3) maintains bidirectional provenance between morphemes_v2.json sources[] and morpheme_sources.json pageEvidence[]', () => {
     for (const pid of TARGET_IDS) {
-      const rec = v2.find((r) => isProposedMorphemeV2(r) && r.proposedId === pid);
+      const rec = confirmedById.get(pid);
       expect(rec).toBeDefined();
       for (const sref of rec?.sources ?? []) {
         const entry = sourceMap.get(sref.sourceId);
@@ -103,13 +109,13 @@ describe('AG-DICT-AMALTUS-V2-INTEGRATION-109 — 5 ProposedMorphemeV2 regression
     }
   });
 
-  it('4) excludes M-GHYM and has zero live lexeme references to any of the 5 PROPOSED IDs', () => {
+  it('4) excludes M-GHYM and has zero live lexeme references to any of the 5 target IDs', () => {
     expect(
       v2.some(
         (r) =>
           r.id === 'M-GHYM' ||
           r.legacyId === 'M-GHYM' ||
-          (isProposedMorphemeV2(r) && r.proposedId === 'M-GHYM'),
+          (r.idStatus === 'PROPOSED' && r.proposedId === 'M-GHYM'),
       ),
     ).toBe(false);
 
@@ -126,18 +132,18 @@ describe('AG-DICT-AMALTUS-V2-INTEGRATION-109 — 5 ProposedMorphemeV2 regression
     expect(badLexemes).toEqual([]);
   });
 
-  it('5) blocks all 5 PROPOSED IDs from live derivation (PROPOSED_MORPHEME_FORBIDDEN) and preserves M3 NO-GO isolation', () => {
-    for (const pid of TARGET_IDS) {
+  it('5) blocks 5 live PROPOSED IDs from live derivation (PROPOSED_MORPHEME_FORBIDDEN) and preserves M3 NO-GO isolation', () => {
+    for (const pid of REMAINING_PROPOSED_IDS) {
       expect(resolveMorphemeReference(registry, pid).status).toBe('REJECTED_PROPOSED');
     }
-    const validation = validateDerivationMorphemeIds(registry, TARGET_IDS, {
+    const validation = validateDerivationMorphemeIds(registry, [...REMAINING_PROPOSED_IDS], {
       dialect: 'KBD',
       requireEvidence: true,
       evidenceSources: ['AMALTUS_MORF'],
     });
     expect(validation.valid).toBe(false);
     expect(validation.errors.map((e) => e.code)).toEqual(
-      TARGET_IDS.map(() => 'PROPOSED_MORPHEME_FORBIDDEN'),
+      REMAINING_PROPOSED_IDS.map(() => 'PROPOSED_MORPHEME_FORBIDDEN'),
     );
 
     for (const rel of [

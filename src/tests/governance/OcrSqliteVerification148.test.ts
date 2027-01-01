@@ -55,10 +55,10 @@ describe('AG-DICT-148 — Existing OCR/SQLite Corpus Verification & Canonical Fi
   });
 
   it('preserves canonical inventory counts, zero drift, and M3 NO-GO status', () => {
-    expect(lexemes).toHaveLength(53046);
+    expect(lexemes).toHaveLength(53259);
     expect(roots).toHaveLength(4645);
-    expect(wordFamilies).toHaveLength(7979);
-    expect(families).toHaveLength(7979);
+    expect(wordFamilies).toHaveLength(7982);
+    expect(families).toHaveLength(7982);
     expect(rootsAudit.unusedWordFamilies).toBe(0);
     expect(rootsAudit.brokenRootRefs).toBe(0);
 

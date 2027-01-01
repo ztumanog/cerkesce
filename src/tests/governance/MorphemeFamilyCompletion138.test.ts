@@ -80,10 +80,10 @@ describe('AG-DICT-138 — Üyesiz Word Family Temizliği ve Doğrulanmış deriv
   const morphemeById = new Map(morphemes.map((m) => [String(m.id), m]));
 
   it('Paket A: 10 üyesiz Word Family her iki katalogdan kaldırılmış ve 7960/0 üyesiz WF sağlanmıştır', () => {
-    expect(lexemes).toHaveLength(53046);
+    expect(lexemes).toHaveLength(53259);
     expect(roots).toHaveLength(4645);
-    expect(wordFamilies).toHaveLength(7979);
-    expect(families).toHaveLength(7979);
+    expect(wordFamilies).toHaveLength(7982);
+    expect(families).toHaveLength(7982);
 
     const wfIds = new Set(wordFamilies.map((w) => String(w.id)));
     const famIds = new Set(families.map((f) => String(f.id)));
@@ -112,10 +112,10 @@ describe('AG-DICT-138 — Üyesiz Word Family Temizliği ve Doğrulanmış deriv
   });
 
   it('Paket B: derivation.morphemeIds 16 -> 166 genişlemiş ve %100 CONFIRMED V2 morfemlerine bağlıdır', () => {
-    expect(morphemes).toHaveLength(1903);
-    expect(morphemes.filter((m) => m.idStatus === 'CONFIRMED')).toHaveLength(1772);
-    expect(morphemes.filter((m) => m.idStatus === 'PROPOSED')).toHaveLength(99);
-    expect(morphemes.filter((m) => m.idStatus === 'HOLD')).toHaveLength(32);
+    expect(morphemes).toHaveLength(1888);
+    expect(morphemes.filter((m) => m.idStatus === 'CONFIRMED')).toHaveLength(1875);
+    expect(morphemes.filter((m) => m.idStatus === 'PROPOSED')).toHaveLength(13);
+    expect(morphemes.filter((m) => m.idStatus === 'HOLD')).toHaveLength(0);
 
     const linked = lexemes.filter(
       (l) => l.derivation && Array.isArray(l.derivation.morphemeIds) && l.derivation.morphemeIds.length > 0,

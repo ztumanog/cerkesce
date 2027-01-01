@@ -52,19 +52,22 @@ describe('AG-DICT-AMALTUS-M3-IMPORT-099 regression checks (Batch 1 + Batch 2)', 
   const v2 = JSON.parse(fs.readFileSync(V2_PATH, 'utf8')) as MorphemeV2Record[];
   const sourceRegistry = JSON.parse(fs.readFileSync(SOURCES_PATH, 'utf8')) as SourceRegistry;
 
-  it('maintains exact V2 counts (1903 total: 1772 CONFIRMED, 99 PROPOSED, 32 HOLD) and zero duplicate CONFIRMED IDs', () => {
+  it('maintains exact V2 counts (1888 total: 1875 CONFIRMED, 13 PROPOSED, 0 HOLD) and zero duplicate CONFIRMED IDs', () => {
     const confirmed = v2.filter((r) => r.idStatus === 'CONFIRMED');
+    const confirmedIds = new Set(confirmed.map((r) => r.id));
     const proposedIds = v2.filter((r) => r.idStatus === 'PROPOSED').map((r) => r.legacyId);
     const holdIds = v2.filter((r) => r.idStatus === 'HOLD').map((r) => r.legacyId);
-    expect(v2).toHaveLength(1903);
-    expect(confirmed).toHaveLength(1772);
-    expect(proposedIds).toHaveLength(99);
+    expect(v2).toHaveLength(1888);
+    expect(confirmed).toHaveLength(1875);
+    expect(proposedIds).toHaveLength(13);
     expect(proposedIds).toEqual(
-      expect.arrayContaining(['R-SHU', 'M-GHEY', 'M-XXE', 'M-VEKH', 'M-ZEGUY', 'M-RIZE']),
+      expect.arrayContaining(['M-AM-DE-V-SFX', 'M-AM-NE-RT-3', 'M-AM-PSY-RT-6']),
     );
-    expect(holdIds).toHaveLength(32);
-    expect(holdIds).toContain('R-GE');
-    expect(new Set(confirmed.map((r) => r.id)).size).toBe(confirmed.length);
+    expect([...confirmedIds]).toEqual(
+      expect.arrayContaining(['M-SHU', 'M-GHEY', 'M-XXE', 'M-VEKH', 'M-ZEGUY', 'M-RIZE']),
+    );
+    expect(holdIds).toHaveLength(0);
+    expect(confirmedIds.size).toBe(confirmed.length);
   });
 
   it('validates all 25 Batch 1 bound KBD affixes/preverbs and bi-directional source links', () => {
@@ -155,7 +158,7 @@ describe('AG-DICT-AMALTUS-M3-IMPORT-099 regression checks (Batch 1 + Batch 2)', 
     const mMe = v2.find((r) => r.id === 'M-ME');
     expect(mMe?.idStatus).toBe('CONFIRMED');
     expect(mMe?.sources?.some((s) => s.sourceId === 'KUMAKHOV_VAMLING_1995')).toBe(false);
-    expect(v2.find((r) => r.legacyId === 'R-SHU')?.idStatus).toBe('PROPOSED');
-    expect(v2.find((r) => r.legacyId === 'R-GE')?.idStatus).toBe('HOLD');
+    expect(v2.find((r) => r.id === 'M-SHU')?.idStatus).toBe('CONFIRMED');
+    expect(v2.filter((r) => r.idStatus === 'HOLD')).toHaveLength(0);
   });
 });

@@ -74,10 +74,10 @@ describe('AG-DICT-132 — Morphology engine verified root/WF integration', () =>
   const famById = new Map(fams.map((f) => [f.id as string, f]));
 
   it('1) preserves canonical inventory counts without creating new roots or word families', () => {
-    expect(lexemes.length).toBe(53046);
+    expect(lexemes.length).toBe(53259);
     expect(roots.length).toBe(4645);
-    expect(wfs.length).toBe(7979);
-    expect(fams.length).toBe(7979);
+    expect(wfs.length).toBe(7982);
+    expect(fams.length).toBe(7982);
     expect(APPLIED_LINKS.length).toBe(43);
   });
 
