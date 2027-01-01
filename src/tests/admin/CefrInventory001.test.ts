@@ -37,7 +37,10 @@ describe('CEFR-ADMIN-EXPORT-001', () => {
     expect(v.filter((x) => x.kbdSource === 'dialect').length).toBe(14);
     // ADY-135..139 added 1 attested ADY variant matching an existing CEFR concept (783 -> 784)
     expect(v.filter((x) => x.ady).length).toBe(784);
-    expect(v.filter((x) => x.adySource === 'variants').length).toBe(784);
+    // Faz B2 (COMMON kopya adyghe varyantı temizliği): 4 kavram (YOUNG, IMPACT, CURIOSITY, COMPREHENSIVE)
+    // variants -> common kaynağına geçti; toplam ADY kapsamı 784 olarak korunur (780 variants + 4 common)
+    expect(v.filter((x) => x.adySource === 'variants').length).toBe(780);
+    expect(v.filter((x) => x.adySource === 'common').length).toBe(4);
     expect(inv.summary.missing.lexemes).toBe(1);
     expect(inv.summary.missing.tr).toBe(1);
   });
