@@ -470,6 +470,8 @@ export function convertKbdToAdyDetailed(word: string): DialectConversionResult {
   c = c.replace(/щ[Ӏӏ]/g, "чӀ"); // HUVAJ-180: KBD щӏ -> ADY чӏ (щ->шъ kuralindan ONCE)
   c = c.replace(/фӀы/g, "шӀуэ");
   // HUVAJ TERS: жын->чъын (7/0), жэхын->чъэхын (4), щы->шы (12). Hepsi щ->шъ'den ONCE.
+  // Tek başına пщы ("prens, bey") ADY'de пщы olarak kalır (пшы = "sürünmek/ödemek").
+  c = c.replace(/^пщы$/, "___MASK_PSHCHY___");
   c = c.replace(/жэхын/g, "чъэхын");
   c = c.replace(/жэх/g, "чъэх");
   c = c.replace(/жын/g, "чъын");
@@ -480,6 +482,7 @@ export function convertKbdToAdyDetailed(word: string): DialectConversionResult {
   c = c.replace(/ху/g, "ф");
   c = c.replace(/нщ$/g, "щт");
   c = c.replace(/^ды/g, "ты");
+  c = c.replace(/___MASK_PSHCHY___/g, "пщы");
   c = c.replace(/___MASK_QEU___/g, "къэу");
   c = c.replace(/___MASK_NEUZH_SOFT___/g, "нэужь"); // maskeyi ac
   c = c.replace(/___MASK_NEUZH___/g, "нэуж"); // maskeyi ac // maskeyi ac

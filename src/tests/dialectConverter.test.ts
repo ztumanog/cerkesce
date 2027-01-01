@@ -129,3 +129,20 @@ describe("ADY-128-0038 / Ӏоф-Ӏуэху ve маф$-махуэ donusum korumas
     expect(convertKbdToAdy("кӀуэхукӀэ")).toBe("кӀокъэс");
   });
 });
+
+describe("ADY tanik pilotu duzeltmeleri — гущыӀэ ve tekil пщы", () => {
+  it("huvajLexicon псалъэ <-> гущыӀэ palochka yazim hatasi duzeltildi", () => {
+    expect(convertKbdToAdy("псалъэ")).toBe("гущыӀэ");
+    expect(convertKbdToAdy("псалъэ")).not.toBe("гущ\u04CFы\u04CFэ");
+    expect(convertAdyToKbd("гущыӀэ")).toBe("псалъэ");
+    expect(convertAdyToKbd("гущы\u04CFэ")).toBe("псалъэ");
+  });
+
+  it("RULE katmani tekil KBD пщы (bey) sozcugunu пщы olarak korur; turev/fiil kurallari bozulmaz", () => {
+    expect(convertKbdToAdy("пщы")).toBe("пщы");
+    expect(convertKbdToAdy("пщы")).not.toBe("пшы");
+    expect(convertKbdToAdy("пщын")).toBe("пшын");
+    expect(convertKbdToAdy("гупщысэн")).toBe("гупшысэн");
+    expect(convertDialectTextDetailed("пщы псалъэ", "E2W").output).toBe("пщы гущыӀэ");
+  });
+});
