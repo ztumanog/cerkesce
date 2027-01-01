@@ -14166,6 +14166,157 @@
           "summary": "circassian_corpus.db doğrulaması (еупсэин: приставить, прислонить)"
         }
       ]
+    },
+    {
+      "sourceId": "LINGCONLAB_ADYGHE_CORPUS",
+      "author": "Timofey Arkhangelskiy, Yury Lander, et al. (HSE Linguistic Convergence Laboratory)",
+      "title": "Adyghe Corpus (Адыгейский корпус)",
+      "transliteratedTitle": "Adygejskij korpus",
+      "year": null,
+      "publisher": "HSE University, Linguistic Convergence Laboratory (Tsakorpus)",
+      "url": "https://lingconlab.ru/adyghe/",
+      "scope": "Batı Adığece (ADY) morfolojik etiketli çevrim içi metin korpusu (Tsakorpus)",
+      "usageArea": "Morfem ve sözcük ADY korpus tanıklığı, lemma/POS doğrulaması",
+      "citation": "Arkhangelskiy, T., & Lander, Y. (HSE Linguistic Convergence Laboratory). Adyghe Corpus (Tsakorpus). https://lingconlab.ru/adyghe/",
+      "work": "HSE Linguistic Convergence Laboratory — Adyghe Corpus (Адыгейский корпус, Tsakorpus). https://lingconlab.ru/adyghe/",
+      "bibliographicVerification": "verified_entry",
+      "evidenceType": "corpus",
+      "notes": "Batı Adığece (ADY) Tsakorpus çevrim içi korpusu; palochka indeksi Latin 'I' (U+0049) kullanır. Sayfa kanıtı (pageEvidence) yerine korpus sorgu kanıtı (corpusEvidence) ile 11 PROPOSED kaydı doğrulandı.",
+      "pageEvidence": [],
+      "corpusEvidence": [
+        {
+          "recordId": "M-SHU",
+          "form": "шу",
+          "adyForm": "шыу",
+          "queryField": "lex1",
+          "hits": 6279,
+          "sentences": 5799,
+          "documents": 817,
+          "sampleLemmaPos": "шыу / N",
+          "locator": "lex1=шыу (6279 biçim, 5799 cümle, 817 belge)",
+          "relation": "supports"
+        },
+        {
+          "recordId": "M-AM-D-1PL-TR-PFX",
+          "form": "д-",
+          "adyForm": "къытэт",
+          "queryField": "wf1",
+          "hits": 56,
+          "sentences": 56,
+          "documents": 48,
+          "sampleLemmaPos": "къытэт (lex=тын / V)",
+          "locator": "wf1=къытэт (56 biçim, 56 cümle, 48 belge)",
+          "relation": "supports"
+        },
+        {
+          "recordId": "M-AM-ZH-PRON-SFX",
+          "form": "-ж",
+          "adyForm": "шъхьадж",
+          "queryField": "lex1",
+          "hits": 1073,
+          "sentences": 1057,
+          "documents": 542,
+          "sampleLemmaPos": "шъхьадж / A",
+          "locator": "lex1=шъхьадж (1073 biçim, 1057 cümle, 542 belge)",
+          "relation": "supports"
+        },
+        {
+          "recordId": "M-AM-KQUDYEY-RT",
+          "form": "къудей",
+          "adyForm": "къодый",
+          "queryField": "lex1",
+          "hits": 3018,
+          "sentences": 2998,
+          "documents": 1046,
+          "sampleLemmaPos": "къодый / A",
+          "locator": "lex1=къодый (3018 biçim, 2998 cümle, 1046 belge)",
+          "relation": "supports"
+        },
+        {
+          "recordId": "M-AM-PSY-RT-5",
+          "form": "псы-",
+          "adyForm": "упсын",
+          "queryField": "lex1",
+          "hits": 372,
+          "sentences": 359,
+          "documents": 148,
+          "sampleLemmaPos": "упсын / V",
+          "locator": "lex1=упсын (372 biçim, 359 cümle, 148 belge)",
+          "relation": "supports"
+        },
+        {
+          "recordId": "M-AM-PQHE-RT-3",
+          "form": "пхъэ-",
+          "adyForm": "пхъашэ",
+          "queryField": "lex1",
+          "hits": 1528,
+          "sentences": 1503,
+          "documents": 684,
+          "sampleLemmaPos": "пхъашэ / A",
+          "locator": "lex1=пхъашэ (1528 biçim, 1503 cümle, 684 belge)",
+          "relation": "supports"
+        },
+        {
+          "recordId": "M-AM-PSHCHE-RT-2",
+          "form": "пщэ-",
+          "adyForm": "епщэн",
+          "queryField": "lex1",
+          "hits": 1278,
+          "sentences": 1225,
+          "documents": 364,
+          "sampleLemmaPos": "епщэн / V",
+          "locator": "lex1=епщэн (1278 biçim, 1225 cümle, 364 belge)",
+          "relation": "supports"
+        },
+        {
+          "recordId": "M-AM-TKHY-RT-2",
+          "form": "тхы-",
+          "adyForm": "тхытхын",
+          "queryField": "lex1",
+          "hits": 79,
+          "sentences": 79,
+          "documents": 49,
+          "sampleLemmaPos": "тхытхын / V",
+          "locator": "lex1=тхытхын (79 biçim, 79 cümle, 49 belge)",
+          "relation": "supports"
+        },
+        {
+          "recordId": "M-AM-SHCHE-RT-7",
+          "form": "щэ",
+          "adyForm": "шъэ",
+          "queryField": "lex1",
+          "hits": 1324,
+          "sentences": 1308,
+          "documents": 604,
+          "sampleLemmaPos": "шъэ / NUM",
+          "locator": "lex1=шъэ (1324 biçim, 1308 cümle, 604 belge)",
+          "relation": "supports"
+        },
+        {
+          "recordId": "M-AM-SHCHE-SFX-4",
+          "form": "-щэ",
+          "adyForm": "иныщэ",
+          "queryField": "wf1",
+          "hits": 4,
+          "sentences": 4,
+          "documents": 4,
+          "sampleLemmaPos": "иныщэ (lex=ины / A)",
+          "locator": "wf1=иныщэ (4 biçim, 4 cümle, 4 belge)",
+          "relation": "supports"
+        },
+        {
+          "recordId": "M-AM-KQUE-SFX",
+          "form": "-къуэ",
+          "adyForm": "закъо",
+          "queryField": "lex1",
+          "hits": 14601,
+          "sentences": 14249,
+          "documents": 2453,
+          "sampleLemmaPos": "закъо / A",
+          "locator": "lex1=закъо (14601 biçim, 14249 cümle, 2453 belge)",
+          "relation": "supports"
+        }
+      ]
     }
   ]
 }

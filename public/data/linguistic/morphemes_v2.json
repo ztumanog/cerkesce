@@ -8290,25 +8290,19 @@
     }
   },
   {
-    "idStatus": "PROPOSED",
-    "id": null,
-    "legacyId": "R-SHU",
+    "idStatus": "CONFIRMED",
+    "id": "M-SHU",
     "legacyIds": [
       "R-SHU"
     ],
-    "proposedId": "M-SHU",
-    "collisionTypes": [
-      "ROOT_ID_COLLISION"
-    ],
-    "expertApproval": "PENDING",
     "form": "шу",
     "ipa": "/ʃwə/",
     "gloss": "atli, suvari",
-    "role": "unclassified",
-    "autonomy": "unknown",
-    "attachment": "unspecified",
+    "role": "lexical_word",
+    "autonomy": "free",
+    "attachment": "free",
     "wordClass": "noun",
-    "dialectScope": "unspecified",
+    "dialectScope": "both",
     "translations": {
       "tr": "atli, suvari",
       "en": "horseman, rider"
@@ -8333,7 +8327,20 @@
       ],
       "ipa": "/ʃwə/",
       "gloss": "atli, suvari"
-    }
+    },
+    "dialectEquivalents": {
+      "adyghe": "шыу",
+      "kabardian": "шу"
+    },
+    "sources": [
+      {
+        "sourceId": "LINGCONLAB_ADYGHE_CORPUS",
+        "locator": "lex1=шыу (6279 biçim, 5799 cümle, 817 belge)",
+        "evidenceType": "corpus",
+        "verification": "verified_entry",
+        "reviewNote": "LingConLab ADY korpus sorgu doğrulaması (lex1=шыу -> 6279 biçim, 5799 cümle, 817 belge; örnek: шыу / N)"
+      }
+    ]
   },
   {
     "idStatus": "CONFIRMED",
@@ -54034,21 +54041,15 @@
     }
   },
   {
-    "idStatus": "PROPOSED",
-    "id": null,
-    "legacyId": "M-AM-D-1PL-TR-PFX",
-    "legacyIds": [
-      "M-AM-D-1PL-TR-PFX"
-    ],
-    "proposedId": "M-AM-D-1PL-TR-PFX",
-    "expertApproval": "PENDING",
+    "idStatus": "CONFIRMED",
+    "id": "M-AM-D-1PL-TR-PFX",
     "form": "д-",
     "ipa": "",
     "gloss": "1. çoğul geçişli özne ve dolaylı nesne kişi öneki (д-ващ, т-тхащ, къы-д-эт)",
     "role": "inflectional",
     "autonomy": "bound",
     "attachment": "prefix",
-    "dialectScope": "kabardian",
+    "dialectScope": "both",
     "translations": {
       "tr": "",
       "en": ""
@@ -54060,6 +54061,13 @@
         "evidenceType": "bibliographic",
         "verification": "verified_entry",
         "reviewNote": "Amaltus (Словоизменительные морфы. Личные префиксы): 1. çoğul geçişli özne ve dolaylı nesne kişi öneki (д-ващ, т-тхащ, къы-д-эт)"
+      },
+      {
+        "sourceId": "LINGCONLAB_ADYGHE_CORPUS",
+        "locator": "wf1=къытэт (56 biçim, 56 cümle, 48 belge)",
+        "evidenceType": "corpus",
+        "verification": "verified_entry",
+        "reviewNote": "LingConLab ADY korpus sorgu doğrulaması (wf1=къытэт -> 56 biçim, 56 cümle, 48 belge; örnek: къытэт (lex=тын / V))"
       }
     ],
     "notes": "д- 1) Личный префикс субъекта переходных глаголов: д-ващ \"мы вспахали то\", т-тхащ \"мы написали то\", т-щIащ \"мы сделали то\", 2) личный префикс косвенного объекта переходных и непереходных глаголов; къыд-докIуэ \"идет с нами сюда\", къы-д-эт \"ты дай нам то, къы-т-хуэтхащ \"они написали нам то\", къы-тI-щIоупщэ \"тот про нас спрашивает\". т- и тI- , соответственно, глухой и абруптивный варианты личного префикса д- .",
@@ -54103,7 +54111,11 @@
           }
         ]
       }
-    ]
+    ],
+    "dialectEquivalents": {
+      "kabardian": "д-",
+      "adyghe": "д- / т-"
+    }
   },
   {
     "idStatus": "CONFIRMED",
@@ -54230,21 +54242,15 @@
     }
   },
   {
-    "idStatus": "PROPOSED",
-    "id": null,
-    "legacyId": "M-AM-ZH-PRON-SFX",
-    "legacyIds": [
-      "M-AM-ZH-PRON-SFX"
-    ],
-    "proposedId": "M-AM-ZH-PRON-SFX",
-    "expertApproval": "PENDING",
+    "idStatus": "CONFIRMED",
+    "id": "M-AM-ZH-PRON-SFX",
     "form": "-ж",
     "ipa": "",
     "gloss": "zamir/belgisizlik soneki (щхьа-ж 'her biri')",
     "role": "derivational",
     "autonomy": "bound",
     "attachment": "suffix",
-    "dialectScope": "kabardian",
+    "dialectScope": "both",
     "translations": {
       "tr": "",
       "en": ""
@@ -54256,6 +54262,13 @@
         "evidenceType": "bibliographic",
         "verification": "verified_entry",
         "reviewNote": "Amaltus (Суффиксальные морфы, образующие наречия и местоимения): zamir/belgisizlik soneki (щхьа-ж 'her biri')"
+      },
+      {
+        "sourceId": "LINGCONLAB_ADYGHE_CORPUS",
+        "locator": "lex1=шъхьадж (1073 biçim, 1057 cümle, 542 belge)",
+        "evidenceType": "corpus",
+        "verification": "verified_entry",
+        "reviewNote": "LingConLab ADY korpus sorgu doğrulaması (lex1=шъхьадж -> 1073 biçim, 1057 cümle, 542 belge; örnek: шъхьадж / A)"
       }
     ],
     "notes": "-ж Выделяется в местоимении: щхьа-ж \"каждый\" ( щхьа \"голова\").",
@@ -54267,6 +54280,10 @@
       "amaltusKey": "ж",
       "amaltusCategory": "Суффиксальные морфы, образующие наречия и местоимения",
       "amaltusRef": null
+    },
+    "dialectEquivalents": {
+      "kabardian": "-ж",
+      "adyghe": "-дж"
     }
   },
   {
@@ -55956,21 +55973,15 @@
     }
   },
   {
-    "idStatus": "PROPOSED",
-    "id": null,
-    "legacyId": "M-AM-KQUDYEY-RT",
-    "legacyIds": [
-      "M-AM-KQUDYEY-RT"
-    ],
-    "proposedId": "M-AM-KQUDYEY-RT",
-    "expertApproval": "PENDING",
+    "idStatus": "CONFIRMED",
+    "id": "M-AM-KQUDYEY-RT",
     "form": "къудей",
     "ipa": "",
     "gloss": "без ничего, только",
     "role": "lexical_root",
     "autonomy": "free",
     "attachment": "free",
-    "dialectScope": "kabardian",
+    "dialectScope": "both",
     "translations": {
       "tr": "",
       "en": ""
@@ -55982,6 +55993,13 @@
         "evidenceType": "bibliographic",
         "verification": "verified_entry",
         "reviewNote": "Amaltus (Корневые морфемы прилагательных, непродуктивные): без ничего, только"
+      },
+      {
+        "sourceId": "LINGCONLAB_ADYGHE_CORPUS",
+        "locator": "lex1=къодый (3018 biçim, 2998 cümle, 1046 belge)",
+        "evidenceType": "corpus",
+        "verification": "verified_entry",
+        "reviewNote": "LingConLab ADY korpus sorgu doğrulaması (lex1=къодый -> 3018 biçim, 2998 cümle, 1046 belge; örnek: къодый / A)"
       }
     ],
     "notes": "къудей \"без ничего, только\" (694)",
@@ -55996,7 +56014,11 @@
       "amaltusRef": "694"
     },
     "wordClass": "adjective",
-    "productivity": "low"
+    "productivity": "low",
+    "dialectEquivalents": {
+      "kabardian": "къудей",
+      "adyghe": "къодый"
+    }
   },
   {
     "idStatus": "CONFIRMED",
@@ -59724,21 +59746,15 @@
     }
   },
   {
-    "idStatus": "PROPOSED",
-    "id": null,
-    "legacyId": "M-AM-PSY-RT-5",
-    "legacyIds": [
-      "M-AM-PSY-RT-5"
-    ],
-    "proposedId": "M-AM-PSY-RT-5",
-    "expertApproval": "PENDING",
+    "idStatus": "CONFIRMED",
+    "id": "M-AM-PSY-RT-5",
     "form": "псы-",
     "ipa": "",
     "gloss": "связанный корень (прим.: брить, побрить, стругать; рубанок)",
     "role": "lexical_root",
     "autonomy": "bound",
     "attachment": "unspecified",
-    "dialectScope": "kabardian",
+    "dialectScope": "both",
     "translations": {
       "tr": "",
       "en": ""
@@ -59750,6 +59766,13 @@
         "evidenceType": "bibliographic",
         "verification": "verified_entry",
         "reviewNote": "Amaltus (Глагольные корневые морфемы, многовалентные): связанный корень (прим.: брить, побрить, стругать; рубанок)"
+      },
+      {
+        "sourceId": "LINGCONLAB_ADYGHE_CORPUS",
+        "locator": "lex1=упсын (372 biçim, 359 cümle, 148 belge)",
+        "evidenceType": "corpus",
+        "verification": "verified_entry",
+        "reviewNote": "LingConLab ADY korpus sorgu doğrulaması (lex1=упсын -> 372 biçim, 359 cümle, 148 belge; örnek: упсын / V)"
       }
     ],
     "notes": "-псы упсын \"брить, побрить, стругать\" ( у- префикс), ср. пхъэпс \"рубанок\" ( пхъэ \"дрова\"). (870)",
@@ -59764,7 +59787,11 @@
       "amaltusRef": "870"
     },
     "wordClass": "verb",
-    "productivity": "high"
+    "productivity": "high",
+    "dialectEquivalents": {
+      "kabardian": "псы-",
+      "adyghe": "псы-"
+    }
   },
   {
     "idStatus": "PROPOSED",
@@ -60591,21 +60618,15 @@
     }
   },
   {
-    "idStatus": "PROPOSED",
-    "id": null,
-    "legacyId": "M-AM-PQHE-RT-3",
-    "legacyIds": [
-      "M-AM-PQHE-RT-3"
-    ],
-    "proposedId": "M-AM-PQHE-RT-3",
-    "expertApproval": "PENDING",
+    "idStatus": "CONFIRMED",
+    "id": "M-AM-PQHE-RT-3",
     "form": "пхъэ-",
     "ipa": "",
     "gloss": "хрупкий, жесткий, шероховатый; горячий, ретивый",
     "role": "lexical_root",
     "autonomy": "bound",
     "attachment": "unspecified",
-    "dialectScope": "kabardian",
+    "dialectScope": "both",
     "translations": {
       "tr": "",
       "en": ""
@@ -60617,6 +60638,13 @@
         "evidenceType": "bibliographic",
         "verification": "verified_entry",
         "reviewNote": "Amaltus (Глагольные корневые морфы, непродуктивные): хрупкий, жесткий, шероховатый; горячий, ретивый"
+      },
+      {
+        "sourceId": "LINGCONLAB_ADYGHE_CORPUS",
+        "locator": "lex1=пхъашэ (1528 biçim, 1503 cümle, 684 belge)",
+        "evidenceType": "corpus",
+        "verification": "verified_entry",
+        "reviewNote": "LingConLab ADY korpus sorgu doğrulaması (lex1=пхъашэ -> 1528 biçim, 1503 cümle, 684 belge; örnek: пхъашэ / A)"
       }
     ],
     "notes": "пхъэ- пхъашэ \"хрупкий, жесткий, шероховатый\"; перен. \"горячий, ретивый\", пхъэхын \"обветриться\", где -хы- \"снять, убрать\". Ср. вэпхъын \"слегка свариться\". (1118)",
@@ -60631,7 +60659,11 @@
       "amaltusRef": "1118"
     },
     "wordClass": "verb",
-    "productivity": "low"
+    "productivity": "low",
+    "dialectEquivalents": {
+      "kabardian": "пхъэ-",
+      "adyghe": "пхъэ-"
+    }
   },
   {
     "idStatus": "CONFIRMED",
@@ -63238,21 +63270,15 @@
     }
   },
   {
-    "idStatus": "PROPOSED",
-    "id": null,
-    "legacyId": "M-AM-PSHCHE-RT-2",
-    "legacyIds": [
-      "M-AM-PSHCHE-RT-2"
-    ],
-    "proposedId": "M-AM-PSHCHE-RT-2",
-    "expertApproval": "PENDING",
+    "idStatus": "CONFIRMED",
+    "id": "M-AM-PSHCHE-RT-2",
     "form": "пщэ-",
     "ipa": "",
     "gloss": "связанный корень (прим.: вздуться; вечеринка, устраиваемая для раненого)",
     "role": "lexical_root",
     "autonomy": "bound",
     "attachment": "unspecified",
-    "dialectScope": "kabardian",
+    "dialectScope": "both",
     "translations": {
       "tr": "",
       "en": ""
@@ -63264,6 +63290,13 @@
         "evidenceType": "bibliographic",
         "verification": "verified_entry",
         "reviewNote": "Amaltus (Глагольные корневые морфемы, многовалентные): связанный корень (прим.: вздуться; вечеринка, устраиваемая для раненого)"
+      },
+      {
+        "sourceId": "LINGCONLAB_ADYGHE_CORPUS",
+        "locator": "lex1=епщэн (1278 biçim, 1225 cümle, 364 belge)",
+        "evidenceType": "corpus",
+        "verification": "verified_entry",
+        "reviewNote": "LingConLab ADY korpus sorgu doğrulaması (lex1=епщэн -> 1278 biçim, 1225 cümle, 364 belge; örnek: епщэн / V)"
       }
     ],
     "notes": "-пщэ- пщын \"вздуться\", щIопщакIуэ щIэпщакIуэ \"вечеринка, устраиваемая для раненого\", епщэн \"дуть на кого - что - л.\", (877)",
@@ -63278,7 +63311,11 @@
       "amaltusRef": "877"
     },
     "wordClass": "verb",
-    "productivity": "high"
+    "productivity": "high",
+    "dialectEquivalents": {
+      "kabardian": "пщэ-",
+      "adyghe": "пщэ-"
+    }
   },
   {
     "idStatus": "PROPOSED",
@@ -65323,21 +65360,15 @@
     }
   },
   {
-    "idStatus": "PROPOSED",
-    "id": null,
-    "legacyId": "M-AM-TKHY-RT-2",
-    "legacyIds": [
-      "M-AM-TKHY-RT-2"
-    ],
-    "proposedId": "M-AM-TKHY-RT-2",
-    "expertApproval": "PENDING",
+    "idStatus": "CONFIRMED",
+    "id": "M-AM-TKHY-RT-2",
     "form": "тхы-",
     "ipa": "",
     "gloss": "пробегает дрожь (по телу), трястись",
     "role": "lexical_root",
     "autonomy": "bound",
     "attachment": "unspecified",
-    "dialectScope": "kabardian",
+    "dialectScope": "both",
     "translations": {
       "tr": "",
       "en": ""
@@ -65349,6 +65380,13 @@
         "evidenceType": "bibliographic",
         "verification": "verified_entry",
         "reviewNote": "Amaltus (Глагольные корневые морфы, непродуктивные): пробегает дрожь (по телу), трястись"
+      },
+      {
+        "sourceId": "LINGCONLAB_ADYGHE_CORPUS",
+        "locator": "lex1=тхытхын (79 biçim, 79 cümle, 49 belge)",
+        "evidenceType": "corpus",
+        "verification": "verified_entry",
+        "reviewNote": "LingConLab ADY korpus sorgu doğrulaması (lex1=тхытхын -> 79 biçim, 79 cümle, 49 belge; örnek: тхытхын / V)"
       }
     ],
     "notes": "тхы- выступает в редуплицированной форме: тхытхын \"пробегает дрожь (по телу), трястись\". (1158)",
@@ -65363,7 +65401,11 @@
       "amaltusRef": "1158"
     },
     "wordClass": "verb",
-    "productivity": "low"
+    "productivity": "low",
+    "dialectEquivalents": {
+      "kabardian": "тхы-",
+      "adyghe": "тхы-"
+    }
   },
   {
     "idStatus": "CONFIRMED",
@@ -74321,21 +74363,15 @@
     }
   },
   {
-    "idStatus": "PROPOSED",
-    "id": null,
-    "legacyId": "M-AM-SHCHE-RT-7",
-    "legacyIds": [
-      "M-AM-SHCHE-RT-7"
-    ],
-    "proposedId": "M-AM-SHCHE-RT-7",
-    "expertApproval": "PENDING",
+    "idStatus": "CONFIRMED",
+    "id": "M-AM-SHCHE-RT-7",
     "form": "щэ",
     "ipa": "",
     "gloss": "сто",
     "role": "lexical_root",
     "autonomy": "free",
     "attachment": "free",
-    "dialectScope": "kabardian",
+    "dialectScope": "both",
     "translations": {
       "tr": "",
       "en": ""
@@ -74347,6 +74383,13 @@
         "evidenceType": "bibliographic",
         "verification": "verified_entry",
         "reviewNote": "Amaltus (Корневые морфемы имен числительных, непродуктивные): сто"
+      },
+      {
+        "sourceId": "LINGCONLAB_ADYGHE_CORPUS",
+        "locator": "lex1=шъэ (1324 biçim, 1308 cümle, 604 belge)",
+        "evidenceType": "corpus",
+        "verification": "verified_entry",
+        "reviewNote": "LingConLab ADY korpus sorgu doğrulaması (lex1=шъэ -> 1324 biçim, 1308 cümle, 604 belge; örnek: шъэ / NUM)"
       }
     ],
     "notes": "щэ \"сто\". (786)",
@@ -74361,7 +74404,11 @@
       "amaltusRef": "786"
     },
     "wordClass": "numeral",
-    "productivity": "low"
+    "productivity": "low",
+    "dialectEquivalents": {
+      "kabardian": "щэ",
+      "adyghe": "шъэ"
+    }
   },
   {
     "idStatus": "CONFIRMED",
@@ -74898,21 +74945,15 @@
     }
   },
   {
-    "idStatus": "PROPOSED",
-    "id": null,
-    "legacyId": "M-AM-SHCHE-SFX-4",
-    "legacyIds": [
-      "M-AM-SHCHE-SFX-4"
-    ],
-    "proposedId": "M-AM-SHCHE-SFX-4",
-    "expertApproval": "PENDING",
+    "idStatus": "CONFIRMED",
+    "id": "M-AM-SHCHE-SFX-4",
     "form": "-щэ",
     "ipa": "",
     "gloss": "По значению сближается с суффиксом -Iуэ",
     "role": "derivational",
     "autonomy": "bound",
     "attachment": "suffix",
-    "dialectScope": "kabardian",
+    "dialectScope": "both",
     "translations": {
       "tr": "",
       "en": ""
@@ -74924,6 +74965,13 @@
         "evidenceType": "bibliographic",
         "verification": "verified_entry",
         "reviewNote": "Amaltus (Суффиксальные морфы, образующие глаголы. Продуктивные): По значению сближается с суффиксом -Iуэ"
+      },
+      {
+        "sourceId": "LINGCONLAB_ADYGHE_CORPUS",
+        "locator": "wf1=иныщэ (4 biçim, 4 cümle, 4 belge)",
+        "evidenceType": "corpus",
+        "verification": "verified_entry",
+        "reviewNote": "LingConLab ADY korpus sorgu doğrulaması (wf1=иныщэ -> 4 biçim, 4 cümle, 4 belge; örnek: иныщэ (lex=ины / A))"
       }
     ],
     "notes": "-щэ. По значению сближается с суффиксом -Iуэ : игъэплъы-щ-ащ \"чересчур нагрел\", пIэщIэ-щ-ащ \"слишком поторопился\". В отличие от -Iуэ суффикс -щ/-щэ употребляется в отрицательной форме повелительного наклонения: умы-лъы-щэ \"слишком не точи\". В сочетании с прилагательным -щэ показывает превосходную степень.",
@@ -74937,7 +74985,11 @@
       "amaltusCategory": "Суффиксальные морфы, образующие глаголы. Продуктивные",
       "amaltusRef": null
     },
-    "productivity": "high"
+    "productivity": "high",
+    "dialectEquivalents": {
+      "kabardian": "-щэ",
+      "adyghe": "-щэ"
+    }
   },
   {
     "idStatus": "CONFIRMED",
@@ -77853,21 +77905,15 @@
     }
   },
   {
-    "idStatus": "PROPOSED",
-    "id": null,
-    "legacyId": "M-AM-KQUE-SFX",
-    "legacyIds": [
-      "M-AM-KQUE-SFX"
-    ],
-    "proposedId": "M-AM-KQUE-SFX",
-    "expertApproval": "PENDING",
+    "idStatus": "CONFIRMED",
+    "id": "M-AM-KQUE-SFX",
     "form": "-къуэ",
     "ipa": "",
     "gloss": "Суффиксальные морфы, образующие имена прилагательные от основ числительных и наречий (-къуэ)",
     "role": "derivational",
     "autonomy": "bound",
     "attachment": "suffix",
-    "dialectScope": "kabardian",
+    "dialectScope": "both",
     "translations": {
       "tr": "",
       "en": ""
@@ -77879,6 +77925,13 @@
         "evidenceType": "bibliographic",
         "verification": "verified_entry",
         "reviewNote": "Amaltus (Суффиксальные морфы, образующие имена прилагательные от основ числительных и наречий): Суффиксальные морфы, образующие имена прилагательные от основ числительных и наречий (-къуэ)"
+      },
+      {
+        "sourceId": "LINGCONLAB_ADYGHE_CORPUS",
+        "locator": "lex1=закъо (14601 biçim, 14249 cümle, 2453 belge)",
+        "evidenceType": "corpus",
+        "verification": "verified_entry",
+        "reviewNote": "LingConLab ADY korpus sorgu doğrulaması (lex1=закъо -> 14601 biçim, 14249 cümle, 2453 belge; örnek: закъо / A)"
       }
     ],
     "notes": "-къуэ за-къуэ \"одинокий\" (зы \"один\"), зэ-къуэ-тIа-къуэ \"отдельные, один - два\" ( тIа<тIу \"два\"), ща-къу-и в \"и тройной\", в адыг. \"треугольный\", плIа-къуэ \"четверной, четырехугольный\" къуэ – \"угол\". Гласный а перед -къуэ , очевидно, интерфикс. Возможно, в адыгских языках имелось слово + къуэ , которое обозначало двоичное число (угол имеет две стороны). Или, может быть, -къуэ увязывается с числительным \"два\", -къуэ (ср. шапс. д. тIкIуы \"два\", убых. тIкъуа \"два\", ср. также дыкъуа-къуэ \"развилка\", бжьа-къуэ \"рог\", лъа-къуэ \"нога\").",
@@ -77891,6 +77944,10 @@
       "amaltusFuncIndex": 16,
       "amaltusCategory": "Суффиксальные морфы, образующие имена прилагательные от основ числительных и наречий",
       "amaltusRef": null
+    },
+    "dialectEquivalents": {
+      "kabardian": "-къуэ",
+      "adyghe": "-къо"
     }
   },
   {
