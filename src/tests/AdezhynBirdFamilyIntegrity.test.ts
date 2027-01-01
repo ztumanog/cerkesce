@@ -11,9 +11,8 @@ function readJson<T>(fileName: string): T {
 
 describe('TASK-LEX-BRATOV-BIRD-001 — адэжын Kök ve Aile Ayrıştırması', () => {
   const BIRD_IDS = ['L-VERIFIED-00750', 'L-BRATOV-BIRD-001', 'L-BRATOV-027'] as const;
+  // 367a805e..93527869: L-ADE (R-AD) ve L-DADE (R-DADE) kendi köklerine ayrıldı; WF-ADA içinde 7 akrabalık kaydı kalır.
   const KINSHIP_IDS = [
-    'L-ADE',
-    'L-DADE',
     'L-SHYQHUADE',
     'L-ADEM',
     'L-ADEZH',
@@ -63,14 +62,14 @@ describe('TASK-LEX-BRATOV-BIRD-001 — адэжын Kök ve Aile Ayrıştırmas�
     expect(ptarmigan?.ipa).toBe('/aːdaʒənaxʷʐ/');
   });
 
-  it('2) R-ADA ve WF-ADA içinde kuş kaydı kalmaz; 9 akrabalık kaydı korunur', () => {
+  it('2) R-ADA ve WF-ADA içinde kuş kaydı kalmaz; 7 akrabalık kaydı korunur', () => {
     const lexemes = readJson<Array<Record<string, unknown>>>('lexemes.json');
     const roots = readJson<Array<Record<string, unknown>>>('roots.json');
     const families = readJson<Array<Record<string, unknown>>>('families.json');
     const wordFamilies = readJson<Array<Record<string, unknown>>>('word_families.json');
 
     const adaMembers = lexemes.filter((lx) => lx.wordFamilyId === 'WF-ADA').map((lx) => String(lx.id));
-    expect(adaMembers).toHaveLength(9);
+    expect(adaMembers).toHaveLength(7);
     for (const birdId of BIRD_IDS) {
       expect(adaMembers).not.toContain(birdId);
     }
@@ -83,7 +82,7 @@ describe('TASK-LEX-BRATOV-BIRD-001 — адэжын Kök ve Aile Ayrıştırmas�
     expect(rAda?.lexemeIds).toEqual([...KINSHIP_IDS]);
 
     const fAda = families.find((f) => f.id === 'WF-ADA');
-    expect(fAda?.lexemeCount).toBe(9);
+    expect(fAda?.lexemeCount).toBe(7);
     for (const birdId of BIRD_IDS) {
       expect(fAda?.lexemeIds).not.toContain(birdId);
     }

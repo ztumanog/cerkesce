@@ -55,9 +55,9 @@ describe('TASK-ARCHITECTURAL-EXECUTION-043B — 5 Kayıtlı Gerçek ADY Kabul Ha
     expect(lexemes.filter((l) => l.dialect === 'KBD')).toHaveLength(33243);
     expect(lexemes.filter((l) => l.dialect === 'COMMON')).toHaveLength(6183);
     expect(activeConcepts).toHaveLength(20667);
-    expect(roots).toHaveLength(4646);
-    expect(families).toHaveLength(7980);
-    expect(wordFamilies).toHaveLength(7980);
+    expect(roots).toHaveLength(4640);
+    expect(families).toHaveLength(7962);
+    expect(wordFamilies).toHaveLength(7962);
     expect(morphemes).toHaveLength(373);
   });
 

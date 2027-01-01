@@ -1,12 +1,17 @@
 {
-  "generatedAt": "2027-01-01T21:50:52.812Z",
+  "generatedAt": "2027-01-01T23:49:19.207Z",
   "rootIdMissing": 9020,
   "rootIdsMissing": 9020,
   "rootIdMissingWhenRootIdsPresent": 0,
   "rootIdMismatch": 0,
   "brokenRootRefs": 0,
-  "unusedRoots": 21,
+  "unusedRoots": 15,
   "orphanRoots": [
+    {
+      "id": "R-UFA",
+      "form": "уфа",
+      "primaryMeaning": "bükülmüş / sarılmış"
+    },
     {
       "id": "R-KYED",
       "form": "кед",
@@ -18,11 +23,6 @@
       "primaryMeaning": "üç ruble"
     },
     {
-      "id": "R-BEMP",
-      "form": "бэмпӀ",
-      "primaryMeaning": "özlemek"
-    },
-    {
       "id": "R-TOPGHA",
       "form": "топгъа",
       "primaryMeaning": "gunner"
@@ -31,11 +31,6 @@
       "id": "R-NYRYLAZHE",
       "form": "нырылажьэ",
       "primaryMeaning": "person who strictly observes the rites, etc"
-    },
-    {
-      "id": "R-MEZHAL",
-      "form": "мэжалӀ",
-      "primaryMeaning": "aç"
     },
     {
       "id": "R-UNKYBZ",
@@ -68,44 +63,19 @@
       "primaryMeaning": "itici"
     },
     {
-      "id": "R-KEPTS",
-      "form": "кӀэпцӀ",
-      "primaryMeaning": "KIZILAĞAÇ"
-    },
-    {
-      "id": "R-KALYENDAR",
-      "form": "календарь",
-      "primaryMeaning": "takvim"
-    },
-    {
-      "id": "R-MYSQHAR",
-      "form": "мыскъар",
-      "primaryMeaning": "ŞAKLABAN"
-    },
-    {
-      "id": "R-SHARF",
-      "form": "шарф",
-      "primaryMeaning": "atkı, kaşkol, boyun şalı"
-    },
-    {
       "id": "R-APSHCHEKE",
       "form": "апщэкӀэ",
       "primaryMeaning": "how much"
     },
     {
-      "id": "R-ZERYJYEY",
-      "form": "зэрыджей",
-      "primaryMeaning": "ADIKARTOPU"
-    },
-    {
-      "id": "R-DEZHYG",
-      "form": "дэжыг",
-      "primaryMeaning": "spekülatör"
-    },
-    {
       "id": "R-QHAMYSH",
       "form": "къамыш",
       "primaryMeaning": "kalfa"
+    },
+    {
+      "id": "R-ZERYB",
+      "form": "зэрыб",
+      "primaryMeaning": "güvey feneri"
     },
     {
       "id": "R-BASHCHXHWE",

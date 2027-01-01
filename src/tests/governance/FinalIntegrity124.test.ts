@@ -47,9 +47,9 @@ describe('AG-DICT-FINAL-INTEGRITY-124 — final cross-layer integrity & cross-ru
   it('1) preserves canonical totals and dialect distribution', () => {
     expect(lexemes).toHaveLength(53252);
     expect(concepts).toHaveLength(20667);
-    expect(roots).toHaveLength(4646);
-    expect(wfs).toHaveLength(7980);
-    expect(fams).toHaveLength(7980);
+    expect(roots).toHaveLength(4640);
+    expect(wfs).toHaveLength(7962);
+    expect(fams).toHaveLength(7962);
     expect(m1).toHaveLength(373);
     expect(m2).toHaveLength(1888);
     const dist = { ADY: 0, KBD: 0, COMMON: 0 } as Record<string, number>;
@@ -66,7 +66,8 @@ describe('AG-DICT-FINAL-INTEGRITY-124 — final cross-layer integrity & cross-ru
     const cyrRe = /[А-Яа-яЁёӀӏІі]/;
     const filled = roots.filter((r) => typeof r.ipa === 'string' && r.ipa.trim().length > 0);
     const empty = roots.filter((r) => typeof r.ipa !== 'string' || !r.ipa.trim());
-    expect(filled.length).toBeGreaterThanOrEqual(4525);
+    // dcadaac9 + 2027-01-02 temizliği: 4646 -> 4640 kök (6 boş kök silindi); dolu IPA: 4519, boş: 121.
+    expect(filled.length).toBeGreaterThanOrEqual(4519);
     expect(empty.length).toBeLessThanOrEqual(121);
     expect(empty.filter((r) => !newSplitEmptyIpaDebt.has(r.id)).length).toBeLessThanOrEqual(117);
     for (const r of filled) {

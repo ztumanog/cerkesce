@@ -28,13 +28,13 @@ describe('AG-DICT-141 — Final Completion, Integrity & Release Readiness', () =
 
   it('Paket B: 7960 Word Family, 0 üyesiz WF, WF-NE* (46) ve WF-BORROWING (418) korunmuştur', () => {
     expect(lexemes).toHaveLength(53252);
-    expect(roots).toHaveLength(4646);
-    expect(wordFamilies).toHaveLength(7980);
-    expect(families).toHaveLength(7980);
+    expect(roots).toHaveLength(4640);
+    expect(wordFamilies).toHaveLength(7962);
+    expect(families).toHaveLength(7962);
     expect(rootsAudit.unusedWordFamilies).toBe(0);
     expect(rootsAudit.brokenRootRefs).toBe(0);
     expect(wordFamilies.filter((w) => String(w.id).startsWith('WF-NE'))).toHaveLength(46);
-    expect(lexemes.filter((l) => l.wordFamilyId === 'WF-BORROWING')).toHaveLength(418);
+    expect(lexemes.filter((l) => l.wordFamilyId === 'WF-BORROWING')).toHaveLength(400);
   });
 
   it('Paket C: derivation.morphemeIds 166 -> 282 genişlemiş ve %100 V1 ∩ V2 CONFIRMED kesişimindedir', () => {

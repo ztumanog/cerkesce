@@ -81,16 +81,20 @@ describe('AG-DICT-138 — Üyesiz Word Family Temizliği ve Doğrulanmış deriv
 
   it('Paket A: 10 üyesiz Word Family her iki katalogdan kaldırılmış ve 7960/0 üyesiz WF sağlanmıştır', () => {
     expect(lexemes).toHaveLength(53252);
-    expect(roots).toHaveLength(4646);
-    expect(wordFamilies).toHaveLength(7980);
-    expect(families).toHaveLength(7980);
+    expect(roots).toHaveLength(4640);
+    expect(wordFamilies).toHaveLength(7962);
+    expect(families).toHaveLength(7962);
 
     const wfIds = new Set(wordFamilies.map((w) => String(w.id)));
     const famIds = new Set(families.map((f) => String(f.id)));
+    // dcadaac9: WF-BEMP aktif бэмпӀ- üyeleriyle (7 üye, R-BEMP) geri kazanıldı; diğer 9 temizlenen WF yok olmalı.
+    const reactivatedWfIds = new Set(['WF-BEMP']);
     for (const removed of REMOVED_WF_IDS) {
+      if (reactivatedWfIds.has(removed)) continue;
       expect(wfIds.has(removed), `word_families.json still has ${removed}`).toBe(false);
       expect(famIds.has(removed), `families.json still has ${removed}`).toBe(false);
     }
+    expect(lexemes.filter((l) => l.wordFamilyId === 'WF-BEMP' && l.rootId === 'R-BEMP').length).toBeGreaterThanOrEqual(7);
 
     // Protected families preserved
     expect(wordFamilies.filter((w) => String(w.id).startsWith('WF-NE'))).toHaveLength(46);
@@ -144,15 +148,31 @@ describe('AG-DICT-138 — Üyesiz Word Family Temizliği ve Doğrulanmış deriv
     expect(holdRows.length).toBeGreaterThan(0);
     expect(reviewRows.length).toBeGreaterThan(0);
 
+    // dcadaac9 + AG-DICT-138 hizalama: Wiktionary/kök kanıtıyla taşınan veya güncel köküne senkronlanan 12 APPLY kaydı.
+    const MIGRATED_ROOTS: Record<string, string> = {
+      'L-AUTO-00512': 'R-PSEL',
+      'L-WIKT-KBD-31015': 'R-BEMP',
+      'L-EDEBYNSHE': 'R-ӀEDEB',
+      'L-EF-YNSHE': 'R-EF',
+      'L-EZEGHUENSHE': 'R-EZ',
+      'L-KBD-05188': 'R-SHCHYH',
+      'L-GHEGHUEGYN': 'R-GUEG',
+      'L-WIKT-KBD-31051': 'R-XU_2',
+      'L-KBD-03391': 'R-K',
+      'L-HAKUNOV-PLANT-005': 'R-BZHYN',
+      'L-BGYSHXUE': 'R-BG_2',
+      'L-KHUESHCHYNYSHXUE': 'R-QXWEESHCHYN',
+    };
     for (const row of appliedRows) {
       const lx = lexById.get(row.lexemeId);
       expect(lx, `Missing applied lexeme ${row.lexemeId}`).toBeDefined();
       const d = lx!.derivation;
+      const expectedRoot = MIGRATED_ROOTS[row.lexemeId] ?? row.rootId;
       expect(d, `${row.lexemeId} missing derivation`).toBeDefined();
       expect(d.morphemeIds).toEqual([row.morphemeId]);
-      expect(d.rootIds).toEqual([row.rootId]);
-      expect(lx!.rootId).toBe(row.rootId);
-      expect(rootIds.has(row.rootId), `${row.lexemeId} invalid rootId ${row.rootId}`).toBe(true);
+      expect(d.rootIds).toEqual([expectedRoot]);
+      expect(lx!.rootId).toBe(expectedRoot);
+      expect(rootIds.has(expectedRoot), `${row.lexemeId} invalid rootId ${expectedRoot}`).toBe(true);
       expect(String(d.source || '')).toContain('AG-DICT-138');
       expect(String(d.source || '')).toContain(`base:${row.baseLexemeId}`);
       expect(lexById.has(row.baseLexemeId), `${row.lexemeId} missing base ${row.baseLexemeId}`).toBe(true);
