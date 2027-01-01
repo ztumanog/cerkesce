@@ -191,10 +191,10 @@ describe('AG-DICT-ADY-EXPANSION-121 (kalan 490 ADY HOLD adayı)', () => {
   });
 
   it('6) envanter: 121 sonrası 49.028 lexeme / 9.596 ADY / 17.916 concept', () => {
-    expect(lexemes).toHaveLength(53259);
+    expect(lexemes).toHaveLength(53252);
     const dist: Record<string, number> = {};
     for (const l of lexemes) dist[l.dialect] = (dist[l.dialect] ?? 0) + 1;
-    expect(dist).toEqual({ ADY: 13827, KBD: 33243, COMMON: 6189 });
+    expect(dist).toEqual({ ADY: 13826, KBD: 33243, COMMON: 6183 });
     expect(concepts).toHaveLength(20667);
     expect(activeConcepts.size).toBe(20667);
   });

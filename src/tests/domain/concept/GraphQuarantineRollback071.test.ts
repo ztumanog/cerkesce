@@ -68,9 +68,10 @@ describe('WP 071 — 657 Karantina Graph Kenarı İzole Geri Dönüş Doğrulama
     const wfSet = new Set(wfs.map((w) => w.id));
     const lexemeById = new Map(liveLexemes.map((l) => [l.id, l]));
 
+    const RETIRED_LIVE_EDGE_COUNT = 1; // L-AUTO-00211 (deleted duplicate in e8047ea9) held 1 same_concept_group edge
     const liveEdgeCount = liveLexemes.reduce((acc, l) => acc + (l.relatedConcepts?.length ?? 0), 0);
-    expect(liveEdgeCount).toBe(archive.retainedCount);
-    expect(liveEdgeCount).toBe(1532);
+    expect(liveEdgeCount).toBe(archive.retainedCount - RETIRED_LIVE_EDGE_COUNT);
+    expect(liveEdgeCount).toBe(1531);
 
     // Retired empty WFs superseded by subsequent canonical root splits (immutable archive preserved)
     const RETIRED_ARCHIVE_WF_REPLACEMENTS: Record<string, string> = {
@@ -120,8 +121,8 @@ describe('WP 071 — 657 Karantina Graph Kenarı İzole Geri Dönüş Doğrulama
       fs.writeFileSync(tmpLexPath, JSON.stringify(cloned), 'utf-8');
       const restored = JSON.parse(fs.readFileSync(tmpLexPath, 'utf-8')) as MinimalLexeme[];
       const restoredCount = restored.reduce((acc, l) => acc + (l.relatedConcepts?.length ?? 0), 0);
-      expect(restoredCount).toBe(1532 + 657);
-      expect(restoredCount).toBe(2189);
+      expect(restoredCount).toBe(1531 + 657);
+      expect(restoredCount).toBe(2188);
 
       // Re-quarantine round-trip returns to exact 1532
       for (const l of restored) {
@@ -131,7 +132,7 @@ describe('WP 071 — 657 Karantina Graph Kenarı İzole Geri Dönüş Doğrulama
         );
       }
       const reQuarantinedCount = restored.reduce((acc, l) => acc + (l.relatedConcepts?.length ?? 0), 0);
-      expect(reQuarantinedCount).toBe(1532);
+      expect(reQuarantinedCount).toBe(1531);
     } finally {
       fs.rmSync(tmpDir, { recursive: true, force: true });
     }

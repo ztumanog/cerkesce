@@ -73,7 +73,7 @@ describe('AG-DICT-TRANSLATION-CONCEPT-119-120 — verified translation repairs a
   const lexById = new Map(lexemes.map((l) => [l.id, l]));
 
   it('1) preserves lexeme and concept totals', () => {
-    expect(lexemes).toHaveLength(53259);
+    expect(lexemes).toHaveLength(53252);
     expect(concepts).toHaveLength(20667);
   });
 
