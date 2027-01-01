@@ -53591,14 +53591,8 @@
     ]
   },
   {
-    "idStatus": "PROPOSED",
-    "id": null,
-    "legacyId": "M-AM-BE-ADJ-SFX",
-    "legacyIds": [
-      "M-AM-BE-ADJ-SFX"
-    ],
-    "proposedId": "M-AM-BE-ADJ-SFX",
-    "expertApproval": "PENDING",
+    "idStatus": "CONFIRMED",
+    "id": "M-AM-BE-ADJ-SFX",
     "form": "-бэ",
     "ipa": "",
     "gloss": "sıfat tabanlarından yeni sıfat yapan sonek (ща-бэ, щэ-ба-бзэ)",
@@ -53617,6 +53611,13 @@
         "evidenceType": "bibliographic",
         "verification": "verified_entry",
         "reviewNote": "Amaltus (Суффиксальные морфы, образующие новые имена прилагательные от основ прилагательных): sıfat tabanlarından yeni sıfat yapan sonek (ща-бэ, щэ-ба-бзэ)"
+      },
+      {
+        "sourceId": "APAZHEV_KOKOV_2008",
+        "locator": "s. 63",
+        "evidenceType": "bibliographic",
+        "verification": "verified_page",
+        "reviewNote": "circassian_corpus.db doğrulaması (гу щабэ: мягкосердечный; щабэ yumuşak)"
       }
     ],
     "notes": "-бэ ща-бэ \"мягкий\", щэ-ба-бзэ \"совсем мягкий\", ща-б-и \"ведь мягкий\". Ср. -бэ с элементом -бэ в хуабэ \"теплый\".",
@@ -53660,7 +53661,11 @@
           }
         ]
       }
-    ]
+    ],
+    "dialectEquivalents": {
+      "kabardian": "-бэ",
+      "adyghe": ""
+    }
   },
   {
     "idStatus": "CONFIRMED",
@@ -53864,14 +53869,8 @@
     }
   },
   {
-    "idStatus": "PROPOSED",
-    "id": null,
-    "legacyId": "M-AM-GU-RT-6",
-    "legacyIds": [
-      "M-AM-GU-RT-6"
-    ],
-    "proposedId": "M-AM-GU-RT-6",
-    "expertApproval": "PENDING",
+    "idStatus": "CONFIRMED",
+    "id": "M-AM-GU-RT-6",
     "form": "гу-",
     "ipa": "",
     "gloss": "dövmek, kabuğunu ayırmak (darı); гу- (1026)",
@@ -53890,6 +53889,13 @@
         "evidenceType": "bibliographic",
         "verification": "verified_entry",
         "reviewNote": "Amaltus (Глагольные корневые морфы, непродуктивные): dövmek, kabuğunu ayırmak (darı); гу- (1026)"
+      },
+      {
+        "sourceId": "APAZHEV_KOKOV_2008",
+        "locator": "s. 167",
+        "evidenceType": "bibliographic",
+        "verification": "verified_page",
+        "reviewNote": "circassian_corpus.db doğrulaması (игуэн: впихнуть)"
       }
     ],
     "notes": "гу- \"толочь, рушить (пшено)\", ср. игуэн \"запихнуть\", хугу \"пшено\" ( ху \"просо\"), гухъу \"ступка\" (1026)",
@@ -53903,7 +53909,11 @@
       "amaltusRef": "1026"
     },
     "wordClass": "verb",
-    "productivity": "low"
+    "productivity": "low",
+    "dialectEquivalents": {
+      "kabardian": "гу-",
+      "adyghe": ""
+    }
   },
   {
     "idStatus": "PROPOSED",
@@ -56528,14 +56538,8 @@
     }
   },
   {
-    "idStatus": "PROPOSED",
-    "id": null,
-    "legacyId": "M-AM-LY-RT-3",
-    "legacyIds": [
-      "M-AM-LY-RT-3"
-    ],
-    "proposedId": "M-AM-LY-RT-3",
-    "expertApproval": "PENDING",
+    "idStatus": "CONFIRMED",
+    "id": "M-AM-LY-RT-3",
     "form": "лы-",
     "ipa": "",
     "gloss": "жечь, прожигать",
@@ -56554,6 +56558,13 @@
         "evidenceType": "bibliographic",
         "verification": "verified_entry",
         "reviewNote": "Amaltus (Глагольные корневые морфемы, многовалентные): жечь, прожигать"
+      },
+      {
+        "sourceId": "APAZHEV_KOKOV_2008",
+        "locator": "s. 295",
+        "evidenceType": "bibliographic",
+        "verification": "verified_page",
+        "reviewNote": "circassian_corpus.db doğrulaması (лыгъуэн: опалить, обжечь)"
       }
     ],
     "notes": "лы- \"жечь, прожигать\": лыгъуэн \"смолиться\", лыпщIын \"быстро гореть\", лынцIын \"обгореть\" ( цIы \"черный или сырой\" см 1214). Возможно, лы и блэ \"свети\" имеют общий корень лы (855)",
@@ -56568,7 +56579,11 @@
       "amaltusRef": "855"
     },
     "wordClass": "verb",
-    "productivity": "high"
+    "productivity": "high",
+    "dialectEquivalents": {
+      "kabardian": "лы-",
+      "adyghe": ""
+    }
   },
   {
     "idStatus": "CONFIRMED",
@@ -59886,14 +59901,8 @@
     "productivity": "low"
   },
   {
-    "idStatus": "PROPOSED",
-    "id": null,
-    "legacyId": "M-AM-PSY-RT-9",
-    "legacyIds": [
-      "M-AM-PSY-RT-9"
-    ],
-    "proposedId": "M-AM-PSY-RT-9",
-    "expertApproval": "PENDING",
+    "idStatus": "CONFIRMED",
+    "id": "M-AM-PSY-RT-9",
     "form": "псы-",
     "ipa": "",
     "gloss": "чихнуть; кашлять",
@@ -59912,6 +59921,13 @@
         "evidenceType": "bibliographic",
         "verification": "verified_entry",
         "reviewNote": "Amaltus (Глагольные корневые морфы, непродуктивные): чихнуть; кашлять"
+      },
+      {
+        "sourceId": "APAZHEV_KOKOV_2008",
+        "locator": "s. 241",
+        "evidenceType": "bibliographic",
+        "verification": "verified_page",
+        "reviewNote": "circassian_corpus.db doğrulaması (къепсын: чихнуть)"
       }
     ],
     "notes": "псы употребляется со сложным префиксом къе- : къепсын \"чихнуть\", псчэн \"кашлять\", где чэ- \"трескаться\" (1115",
@@ -59926,17 +59942,15 @@
       "amaltusRef": null
     },
     "wordClass": "verb",
-    "productivity": "low"
+    "productivity": "low",
+    "dialectEquivalents": {
+      "kabardian": "псы-",
+      "adyghe": ""
+    }
   },
   {
-    "idStatus": "PROPOSED",
-    "id": null,
-    "legacyId": "M-AM-PSY-RT-10",
-    "legacyIds": [
-      "M-AM-PSY-RT-10"
-    ],
-    "proposedId": "M-AM-PSY-RT-10",
-    "expertApproval": "PENDING",
+    "idStatus": "CONFIRMED",
+    "id": "M-AM-PSY-RT-10",
     "form": "псы-",
     "ipa": "",
     "gloss": "связанный корень (прим.: построить; - настроить)",
@@ -59955,6 +59969,13 @@
         "evidenceType": "bibliographic",
         "verification": "verified_entry",
         "reviewNote": "Amaltus (Глагольные корневые морфы, непродуктивные): связанный корень (прим.: построить; - настроить)"
+      },
+      {
+        "sourceId": "APAZHEV_KOKOV_2008",
+        "locator": "s. 71",
+        "evidenceType": "bibliographic",
+        "verification": "verified_page",
+        "reviewNote": "circassian_corpus.db doğrulaması (гъэпсын: строить, налаживать)"
       }
     ],
     "notes": "-псы гъэпсын \"построить; - настроить\" ( гьэ каузативный префикс). (1116)",
@@ -59969,7 +59990,11 @@
       "amaltusRef": "1116"
     },
     "wordClass": "verb",
-    "productivity": "low"
+    "productivity": "low",
+    "dialectEquivalents": {
+      "kabardian": "псы-",
+      "adyghe": ""
+    }
   },
   {
     "idStatus": "CONFIRMED",
@@ -60054,14 +60079,8 @@
     }
   },
   {
-    "idStatus": "PROPOSED",
-    "id": null,
-    "legacyId": "M-AM-PSE-RT-3",
-    "legacyIds": [
-      "M-AM-PSE-RT-3"
-    ],
-    "proposedId": "M-AM-PSE-RT-3",
-    "expertApproval": "PENDING",
+    "idStatus": "CONFIRMED",
+    "id": "M-AM-PSE-RT-3",
     "form": "псэ-",
     "ipa": "",
     "gloss": "еупсэин прислонить что - л. к чему - л . (йэупсэйын  ,  префиксы, -й - суффикс), кIэрыупсэен прислонить что - л. к чему ",
@@ -60080,6 +60099,13 @@
         "evidenceType": "bibliographic",
         "verification": "verified_entry",
         "reviewNote": "Amaltus (Глагольные корневые морфемы, малопродуктивные): еупсэин прислонить что - л. к чему - л . (йэупсэйын  ,  префиксы, -й - суффикс), кIэрыупсэен прислонить что - л. к чему "
+      },
+      {
+        "sourceId": "GISHEV_2008",
+        "locator": "s. 218",
+        "evidenceType": "bibliographic",
+        "verification": "verified_page",
+        "reviewNote": "circassian_corpus.db doğrulaması (еупсэин: приставить, прислонить)"
       }
     ],
     "notes": "-псэ- еупсэин прислонить что - л. к чему - л . (йэупсэйын йэ- , у- префиксы, -й - суффикс), кIэрыупсэен прислонить что - л. к чему - л. торчком ( кIэры преверб). Возможна связь -сэ- , -псэ- с несамостоятельным глагольным корнем сэ- садиться, сажать . (971)",
@@ -60094,7 +60120,11 @@
       "amaltusRef": "971"
     },
     "wordClass": "verb",
-    "productivity": "medium"
+    "productivity": "medium",
+    "dialectEquivalents": {
+      "kabardian": "псэ-",
+      "adyghe": ""
+    }
   },
   {
     "idStatus": "CONFIRMED",
@@ -68334,14 +68364,8 @@
     }
   },
   {
-    "idStatus": "PROPOSED",
-    "id": null,
-    "legacyId": "M-AM-KHY-SFX",
-    "legacyIds": [
-      "M-AM-KHY-SFX"
-    ],
-    "proposedId": "M-AM-KHY-SFX",
-    "expertApproval": "PENDING",
+    "idStatus": "CONFIRMED",
+    "id": "M-AM-KHY-SFX",
     "form": "-хы",
     "ipa": "",
     "gloss": "Суффиксальные морфы, образующие глаголы. Непродуктивные (-хы)",
@@ -68360,6 +68384,13 @@
         "evidenceType": "bibliographic",
         "verification": "verified_entry",
         "reviewNote": "Amaltus (Суффиксальные морфы, образующие глаголы. Непродуктивные): Суффиксальные морфы, образующие глаголы. Непродуктивные (-хы)"
+      },
+      {
+        "sourceId": "APAZHEV_KOKOV_2008",
+        "locator": "s. 594",
+        "evidenceType": "bibliographic",
+        "verification": "verified_page",
+        "reviewNote": "circassian_corpus.db doğrulaması (щхьэхын: лениться)"
       }
     ],
     "notes": "-хы щхьэ-х-ын \"лениться\" ( щхьэ \"голова\").",
@@ -68373,7 +68404,11 @@
       "amaltusCategory": "Суффиксальные морфы, образующие глаголы. Непродуктивные",
       "amaltusRef": null
     },
-    "productivity": "low"
+    "productivity": "low",
+    "dialectEquivalents": {
+      "kabardian": "-хы",
+      "adyghe": ""
+    }
   },
   {
     "idStatus": "CONFIRMED",
@@ -69126,14 +69161,8 @@
     }
   },
   {
-    "idStatus": "PROPOSED",
-    "id": null,
-    "legacyId": "M-AM-HE-RT-5",
-    "legacyIds": [
-      "M-AM-HE-RT-5"
-    ],
-    "proposedId": "M-AM-HE-RT-5",
-    "expertApproval": "PENDING",
+    "idStatus": "CONFIRMED",
+    "id": "M-AM-HE-RT-5",
     "form": "хьэ-",
     "ipa": "",
     "gloss": "паника; погоня",
@@ -69152,6 +69181,13 @@
         "evidenceType": "bibliographic",
         "verification": "verified_entry",
         "reviewNote": "Amaltus (Глагольные корневые морфы, непродуктивные): паника; погоня"
+      },
+      {
+        "sourceId": "APAZHEV_KOKOV_2008",
+        "locator": "s. 543",
+        "evidenceType": "bibliographic",
+        "verification": "verified_page",
+        "reviewNote": "circassian_corpus.db doğrulaması (хьэрпхъэр: паника)"
       }
     ],
     "notes": "хьэ- хьэрпхъэр \"паника\" пхъэр \"погоня\". Ср. Iэрпхъуэр \"торопливость\", хьэрхъуэр \"умелый, соревнование (См. хуэ- 1189). (1193)",
@@ -69166,7 +69202,11 @@
       "amaltusRef": "1193"
     },
     "wordClass": "verb",
-    "productivity": "low"
+    "productivity": "low",
+    "dialectEquivalents": {
+      "kabardian": "хьэ-",
+      "adyghe": ""
+    }
   },
   {
     "idStatus": "CONFIRMED",
@@ -70539,14 +70579,8 @@
     }
   },
   {
-    "idStatus": "PROPOSED",
-    "id": null,
-    "legacyId": "M-AM-SHY-RT-8",
-    "legacyIds": [
-      "M-AM-SHY-RT-8"
-    ],
-    "proposedId": "M-AM-SHY-RT-8",
-    "expertApproval": "PENDING",
+    "idStatus": "CONFIRMED",
+    "id": "M-AM-SHY-RT-8",
     "form": "шы-",
     "ipa": "",
     "gloss": "къэушын проснуться (  ,  префиксы)",
@@ -70565,6 +70599,13 @@
         "evidenceType": "bibliographic",
         "verification": "verified_entry",
         "reviewNote": "Amaltus (Глагольные корневые морфемы, малопродуктивные): къэушын проснуться (  ,  префиксы)"
+      },
+      {
+        "sourceId": "APAZHEV_KOKOV_2008",
+        "locator": "s. 235",
+        "evidenceType": "bibliographic",
+        "verification": "verified_page",
+        "reviewNote": "circassian_corpus.db doğrulaması (къэушын: просыпаться, проснуться)"
       }
     ],
     "notes": "-шы къэушын проснуться ( къэ- , у- префиксы). (996)",
@@ -70579,7 +70620,11 @@
       "amaltusRef": "996"
     },
     "wordClass": "verb",
-    "productivity": "medium"
+    "productivity": "medium",
+    "dialectEquivalents": {
+      "kabardian": "шы-",
+      "adyghe": ""
+    }
   },
   {
     "idStatus": "CONFIRMED",
@@ -70678,14 +70723,8 @@
     }
   },
   {
-    "idStatus": "PROPOSED",
-    "id": null,
-    "legacyId": "M-AM-SHY-RT-11",
-    "legacyIds": [
-      "M-AM-SHY-RT-11"
-    ],
-    "proposedId": "M-AM-SHY-RT-11",
-    "expertApproval": "PENDING",
+    "idStatus": "CONFIRMED",
+    "id": "M-AM-SHY-RT-11",
     "form": "шы-",
     "ipa": "",
     "gloss": "решето для веялок; веялка",
@@ -70704,6 +70743,13 @@
         "evidenceType": "bibliographic",
         "verification": "verified_entry",
         "reviewNote": "Amaltus (Глагольные корневые морфы, непродуктивные): решето для веялок; веялка"
+      },
+      {
+        "sourceId": "APAZHEV_KOKOV_2008",
+        "locator": "s. 458",
+        "evidenceType": "bibliographic",
+        "verification": "verified_page",
+        "reviewNote": "circassian_corpus.db doğrulaması (ушыбзын: веять, провеивать зерно)"
       }
     ],
     "notes": "шы- шыбзэ \"решето для веялок\", \"веялка\", бзэ \"механизм\"), у-шыбзын \"веять, провеять\", где у префикс. Не исключена связь -бзэ с корнем -бзэ в къабзэ \"чистый\" (1230)",
@@ -70718,7 +70764,11 @@
       "amaltusRef": "1230"
     },
     "wordClass": "verb",
-    "productivity": "low"
+    "productivity": "low",
+    "dialectEquivalents": {
+      "kabardian": "шы-",
+      "adyghe": ""
+    }
   },
   {
     "idStatus": "PROPOSED",
@@ -70764,14 +70814,8 @@
     "productivity": "low"
   },
   {
-    "idStatus": "PROPOSED",
-    "id": null,
-    "legacyId": "M-AM-SHY-RT-13",
-    "legacyIds": [
-      "M-AM-SHY-RT-13"
-    ],
-    "proposedId": "M-AM-SHY-RT-13",
-    "expertApproval": "PENDING",
+    "idStatus": "CONFIRMED",
+    "id": "M-AM-SHY-RT-13",
     "form": "шы-",
     "ipa": "",
     "gloss": "связанный корень (прим.: делить)",
@@ -70790,6 +70834,13 @@
         "evidenceType": "bibliographic",
         "verification": "verified_entry",
         "reviewNote": "Amaltus (Глагольные корневые морфы, непродуктивные): связанный корень (прим.: делить)"
+      },
+      {
+        "sourceId": "APAZHEV_KOKOV_2008",
+        "locator": "s. 59",
+        "evidenceType": "bibliographic",
+        "verification": "verified_page",
+        "reviewNote": "circassian_corpus.db doğrulaması (гуэшын: делить, разделить)"
       }
     ],
     "notes": "-шы гуэшын \"делить\" ( гуэ- локальный преверб), значение -шы неясно (1232)",
@@ -70804,7 +70855,11 @@
       "amaltusRef": "1232"
     },
     "wordClass": "verb",
-    "productivity": "low"
+    "productivity": "low",
+    "dialectEquivalents": {
+      "kabardian": "шы-",
+      "adyghe": ""
+    }
   },
   {
     "idStatus": "CONFIRMED",
@@ -71552,14 +71607,8 @@
     }
   },
   {
-    "idStatus": "PROPOSED",
-    "id": null,
-    "legacyId": "M-AM-SHE-RT-7",
-    "legacyIds": [
-      "M-AM-SHE-RT-7"
-    ],
-    "proposedId": "M-AM-SHE-RT-7",
-    "expertApproval": "PENDING",
+    "idStatus": "CONFIRMED",
+    "id": "M-AM-SHE-RT-7",
     "form": "шэ-",
     "ipa": "",
     "gloss": "связанный корень (прим.: петь (о птице); сочинять (стихи))",
@@ -71578,6 +71627,13 @@
         "evidenceType": "bibliographic",
         "verification": "verified_entry",
         "reviewNote": "Amaltus (Глагольные корневые морфы, непродуктивные): связанный корень (прим.: петь (о птице); сочинять (стихи))"
+      },
+      {
+        "sourceId": "APAZHEV_KOKOV_2008",
+        "locator": "s. 458",
+        "evidenceType": "bibliographic",
+        "verification": "verified_page",
+        "reviewNote": "circassian_corpus.db doğrulaması (ушэн: петь, щебетать (о птицах))"
       }
     ],
     "notes": "-шэ ушэн \"петь (о птице)\", ср. усэн \"сочинять (стихи)\", где у- префикс. (1217)",
@@ -71592,17 +71648,15 @@
       "amaltusRef": "1217"
     },
     "wordClass": "verb",
-    "productivity": "low"
+    "productivity": "low",
+    "dialectEquivalents": {
+      "kabardian": "шэ-",
+      "adyghe": ""
+    }
   },
   {
-    "idStatus": "PROPOSED",
-    "id": null,
-    "legacyId": "M-AM-SHE-RT-8",
-    "legacyIds": [
-      "M-AM-SHE-RT-8"
-    ],
-    "proposedId": "M-AM-SHE-RT-8",
-    "expertApproval": "PENDING",
+    "idStatus": "CONFIRMED",
+    "id": "M-AM-SHE-RT-8",
     "form": "шэ-",
     "ipa": "",
     "gloss": "завиться; виться, кудрявиться",
@@ -71621,6 +71675,13 @@
         "evidenceType": "bibliographic",
         "verification": "verified_entry",
         "reviewNote": "Amaltus (Глагольные корневые морфы, непродуктивные): завиться; виться, кудрявиться"
+      },
+      {
+        "sourceId": "APAZHEV_KOKOV_2008",
+        "locator": "s. 567",
+        "evidenceType": "bibliographic",
+        "verification": "verified_page",
+        "reviewNote": "circassian_corpus.db doğrulaması (шэрэзын: завиваться, завиться)"
       }
     ],
     "notes": "шэ- шэрэзын \"завиться\". ср. тIэрэзын \" виться, кудрявиться\" (1218)",
@@ -71635,7 +71696,11 @@
       "amaltusRef": "1218"
     },
     "wordClass": "verb",
-    "productivity": "low"
+    "productivity": "low",
+    "dialectEquivalents": {
+      "kabardian": "шэ-",
+      "adyghe": ""
+    }
   },
   {
     "idStatus": "PROPOSED",
@@ -71724,14 +71789,8 @@
     "productivity": "low"
   },
   {
-    "idStatus": "PROPOSED",
-    "id": null,
-    "legacyId": "M-AM-SHE-RT-11",
-    "legacyIds": [
-      "M-AM-SHE-RT-11"
-    ],
-    "proposedId": "M-AM-SHE-RT-11",
-    "expertApproval": "PENDING",
+    "idStatus": "CONFIRMED",
+    "id": "M-AM-SHE-RT-11",
     "form": "шэ-",
     "ipa": "",
     "gloss": "обольститься чем - л.",
@@ -71750,6 +71809,13 @@
         "evidenceType": "bibliographic",
         "verification": "verified_entry",
         "reviewNote": "Amaltus (Глагольные корневые морфы, непродуктивные): обольститься чем - л."
+      },
+      {
+        "sourceId": "APAZHEV_KOKOV_2008",
+        "locator": "s. 567",
+        "evidenceType": "bibliographic",
+        "verification": "verified_page",
+        "reviewNote": "circassian_corpus.db doğrulaması (шэншэн: обольщаться, обольститься)"
       }
     ],
     "notes": "шэ- шэншэн \"обольститься чем - л.\" (1221)",
@@ -71764,7 +71830,11 @@
       "amaltusRef": "1221"
     },
     "wordClass": "verb",
-    "productivity": "low"
+    "productivity": "low",
+    "dialectEquivalents": {
+      "kabardian": "шэ-",
+      "adyghe": ""
+    }
   },
   {
     "idStatus": "CONFIRMED",
@@ -72668,14 +72738,8 @@
     }
   },
   {
-    "idStatus": "PROPOSED",
-    "id": null,
-    "legacyId": "M-AM-SHCHHE-RT-2",
-    "legacyIds": [
-      "M-AM-SHCHHE-RT-2"
-    ],
-    "proposedId": "M-AM-SHCHHE-RT-2",
-    "expertApproval": "PENDING",
+    "idStatus": "CONFIRMED",
+    "id": "M-AM-SHCHHE-RT-2",
     "form": "щхьэ-",
     "ipa": "",
     "gloss": "завершение уразы принятием пищи после захода солнца",
@@ -72694,6 +72758,13 @@
         "evidenceType": "bibliographic",
         "verification": "verified_entry",
         "reviewNote": "Amaltus (Глагольные корневые морфы, непродуктивные): завершение уразы принятием пищи после захода солнца"
+      },
+      {
+        "sourceId": "APAZHEV_KOKOV_2008",
+        "locator": "s. 493",
+        "evidenceType": "bibliographic",
+        "verification": "verified_page",
+        "reviewNote": "circassian_corpus.db doğrulaması (хэщхьэжын: принять пищу во время уразы)"
       }
     ],
     "notes": "щхьэ- хэщхьэжын \"завершение уразы принятием пищи после захода солнца\", (1239)",
@@ -72708,7 +72779,11 @@
       "amaltusRef": "1239"
     },
     "wordClass": "verb",
-    "productivity": "low"
+    "productivity": "low",
+    "dialectEquivalents": {
+      "kabardian": "щхьэ-",
+      "adyghe": ""
+    }
   },
   {
     "idStatus": "CONFIRMED",
@@ -75200,14 +75275,8 @@
     }
   },
   {
-    "idStatus": "PROPOSED",
-    "id": null,
-    "legacyId": "M-AM-1E-RT-5",
-    "legacyIds": [
-      "M-AM-1E-RT-5"
-    ],
-    "proposedId": "M-AM-1E-RT-5",
-    "expertApproval": "PENDING",
+    "idStatus": "CONFIRMED",
+    "id": "M-AM-1E-RT-5",
     "form": "Ӏэ-",
     "ipa": "",
     "gloss": "связанный корень (прим.: красить)",
@@ -75226,6 +75295,13 @@
         "evidenceType": "bibliographic",
         "verification": "verified_entry",
         "reviewNote": "Amaltus (Глагольные корневые морфы, непродуктивные): связанный корень (прим.: красить)"
+      },
+      {
+        "sourceId": "APAZHEV_KOKOV_2008",
+        "locator": "s. 183",
+        "evidenceType": "bibliographic",
+        "verification": "verified_page",
+        "reviewNote": "circassian_corpus.db doğrulaması (иӀэн I: красить бурку в черный цвет)"
       }
     ],
     "notes": "-Iэ иIэн \"красить\" ( и- префикс, вероятно, восходит к местному превербу и- ). (1259)",
@@ -75240,7 +75316,11 @@
       "amaltusRef": "1259"
     },
     "wordClass": "verb",
-    "productivity": "low"
+    "productivity": "low",
+    "dialectEquivalents": {
+      "kabardian": "Ӏэ-",
+      "adyghe": ""
+    }
   },
   {
     "idStatus": "CONFIRMED",

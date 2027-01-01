@@ -14024,6 +14024,148 @@
       "evidenceType": "bibliographic",
       "notes": "Kaynak kataloğu tanımı (henüz doğrudan morfem kaydı bağlı değil).",
       "pageEvidence": []
+    },
+    {
+      "sourceId": "APAZHEV_KOKOV_2008",
+      "author": "M. L. Apazhev, Dzh. N. Kokov (М. Л. Апажев, Дж. Н. Коков)",
+      "title": "Кабардино-черкесско-русский словарь (около 27 000 слов)",
+      "transliteratedTitle": "Kabardino-čerkessko-russkij slovar'",
+      "year": 2008,
+      "publisher": "Nalchik: Эльбрус (под ред. Б. Ч. Бижоева)",
+      "citation": "Apazhev, M. L., & Kokov, Dzh. N. (2008). Kabardino-čerkessko-russkij slovar' (B. Č. Bižoev, Ed.). Nalchik: Elbrus.",
+      "work": "Apazhev, M. L., & Kokov, Dzh. N. (2008). Кабардино-черкесско-русский словарь. Нальчик: Эльбрус.",
+      "bibliographicVerification": "verified_entry",
+      "evidenceType": "bibliographic",
+      "notes": "circassian_corpus.db doc 26 (Апажев М. Л., Коков Дж. Н., 2008) üzerinden sayfa doğrulaması.",
+      "pageEvidence": [
+        {
+          "recordId": "M-AM-BE-ADJ-SFX",
+          "form": "-бэ",
+          "locator": "s. 63",
+          "relation": "supports",
+          "summary": "circassian_corpus.db doğrulaması (гу щабэ: мягкосердечный; щабэ yumuşak)"
+        },
+        {
+          "recordId": "M-AM-KHY-SFX",
+          "form": "-хы",
+          "locator": "s. 594",
+          "relation": "supports",
+          "summary": "circassian_corpus.db doğrulaması (щхьэхын: лениться)"
+        },
+        {
+          "recordId": "M-AM-GU-RT-6",
+          "form": "гу-",
+          "locator": "s. 167",
+          "relation": "supports",
+          "summary": "circassian_corpus.db doğrulaması (игуэн: впихнуть)"
+        },
+        {
+          "recordId": "M-AM-LY-RT-3",
+          "form": "лы-",
+          "locator": "s. 295",
+          "relation": "supports",
+          "summary": "circassian_corpus.db doğrulaması (лыгъуэн: опалить, обжечь)"
+        },
+        {
+          "recordId": "M-AM-PSY-RT-9",
+          "form": "псы-",
+          "locator": "s. 241",
+          "relation": "supports",
+          "summary": "circassian_corpus.db doğrulaması (къепсын: чихнуть)"
+        },
+        {
+          "recordId": "M-AM-PSY-RT-10",
+          "form": "псы-",
+          "locator": "s. 71",
+          "relation": "supports",
+          "summary": "circassian_corpus.db doğrulaması (гъэпсын: строить, налаживать)"
+        },
+        {
+          "recordId": "M-AM-HE-RT-5",
+          "form": "хьэ-",
+          "locator": "s. 543",
+          "relation": "supports",
+          "summary": "circassian_corpus.db doğrulaması (хьэрпхъэр: паника)"
+        },
+        {
+          "recordId": "M-AM-SHY-RT-8",
+          "form": "шы-",
+          "locator": "s. 235",
+          "relation": "supports",
+          "summary": "circassian_corpus.db doğrulaması (къэушын: просыпаться, проснуться)"
+        },
+        {
+          "recordId": "M-AM-SHY-RT-11",
+          "form": "шы-",
+          "locator": "s. 458",
+          "relation": "supports",
+          "summary": "circassian_corpus.db doğrulaması (ушыбзын: веять, провеивать зерно)"
+        },
+        {
+          "recordId": "M-AM-SHY-RT-13",
+          "form": "шы-",
+          "locator": "s. 59",
+          "relation": "supports",
+          "summary": "circassian_corpus.db doğrulaması (гуэшын: делить, разделить)"
+        },
+        {
+          "recordId": "M-AM-SHE-RT-7",
+          "form": "шэ-",
+          "locator": "s. 458",
+          "relation": "supports",
+          "summary": "circassian_corpus.db doğrulaması (ушэн: петь, щебетать (о птицах))"
+        },
+        {
+          "recordId": "M-AM-SHE-RT-8",
+          "form": "шэ-",
+          "locator": "s. 567",
+          "relation": "supports",
+          "summary": "circassian_corpus.db doğrulaması (шэрэзын: завиваться, завиться)"
+        },
+        {
+          "recordId": "M-AM-SHE-RT-11",
+          "form": "шэ-",
+          "locator": "s. 567",
+          "relation": "supports",
+          "summary": "circassian_corpus.db doğrulaması (шэншэн: обольщаться, обольститься)"
+        },
+        {
+          "recordId": "M-AM-SHCHHE-RT-2",
+          "form": "щхьэ-",
+          "locator": "s. 493",
+          "relation": "supports",
+          "summary": "circassian_corpus.db doğrulaması (хэщхьэжын: принять пищу во время уразы)"
+        },
+        {
+          "recordId": "M-AM-1E-RT-5",
+          "form": "Ӏэ-",
+          "locator": "s. 183",
+          "relation": "supports",
+          "summary": "circassian_corpus.db doğrulaması (иӀэн I: красить бурку в черный цвет)"
+        }
+      ]
+    },
+    {
+      "sourceId": "GISHEV_2008",
+      "author": "N. T. Gishev (Н. Т. Гишев)",
+      "title": "Сравнительный анализ адыгских языков",
+      "transliteratedTitle": "Sravnitel'nyj analiz adygskix jazykov",
+      "year": 2008,
+      "publisher": "Maykop: ООО «Качество» (ред. М. Л. Апажев)",
+      "citation": "Gishev, N. T. (2008). Sravnitel'nyj analiz adygskix jazykov (M. L. Apazhev, Ed.). Maykop: Kačestvo.",
+      "work": "Gishev, N. T. (2008). Сравнительный анализ адыгских языков. Майкоп: Качество.",
+      "bibliographicVerification": "verified_entry",
+      "evidenceType": "bibliographic",
+      "notes": "circassian_corpus.db doc 340 (Гишев Н. Т., 2008) üzerinden sayfa doğrulaması.",
+      "pageEvidence": [
+        {
+          "recordId": "M-AM-PSE-RT-3",
+          "form": "псэ-",
+          "locator": "s. 218",
+          "relation": "supports",
+          "summary": "circassian_corpus.db doğrulaması (еупсэин: приставить, прислонить)"
+        }
+      ]
     }
   ]
 }
