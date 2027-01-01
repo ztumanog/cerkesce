@@ -82,8 +82,8 @@ describe('AG-DICT-138 — Üyesiz Word Family Temizliği ve Doğrulanmış deriv
   it('Paket A: 10 üyesiz Word Family her iki katalogdan kaldırılmış ve 7960/0 üyesiz WF sağlanmıştır', () => {
     expect(lexemes).toHaveLength(53252);
     expect(roots).toHaveLength(4646);
-    expect(wordFamilies).toHaveLength(7979);
-    expect(families).toHaveLength(7979);
+    expect(wordFamilies).toHaveLength(7980);
+    expect(families).toHaveLength(7980);
 
     const wfIds = new Set(wordFamilies.map((w) => String(w.id)));
     const famIds = new Set(families.map((f) => String(f.id)));

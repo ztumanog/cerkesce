@@ -45,7 +45,7 @@ describe('TASK-085 (+31 Verified Concept/POS ADY Lexemes)', () => {
     expect(lexemes.filter((m) => m.dialect === 'COMMON').length).toBe(6183);
     expect(activeConcepts.size).toBe(20667);
     expect(roots.length).toBe(4646);
-    expect(wordFamilies.length).toBe(7979);
+    expect(wordFamilies.length).toBe(7980);
   });
 
   it('2) all 31 L-ADY-T85-* records satisfy editorial tradition independence, IPA, POS, Concept, TR/RU, and morph guards', () => {

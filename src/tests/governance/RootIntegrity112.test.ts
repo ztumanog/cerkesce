@@ -51,8 +51,8 @@ describe('AG-DICT-ROOT-INTEGRITY-112 — verified root defects and 4-file sync',
   it('1) preserves canonical counts and dialect distribution', () => {
     expect(lexemes).toHaveLength(53252);
     expect(roots).toHaveLength(4646);
-    expect(wfs).toHaveLength(7979);
-    expect(fams).toHaveLength(7979);
+    expect(wfs).toHaveLength(7980);
+    expect(fams).toHaveLength(7980);
     const dist = { ADY: 0, KBD: 0, COMMON: 0 } as Record<string, number>;
     for (const l of lexemes) dist[l.dialect] = (dist[l.dialect] ?? 0) + 1;
     expect(dist).toEqual({ ADY: 13826, KBD: 33243, COMMON: 6183 });

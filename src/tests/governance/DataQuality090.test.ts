@@ -43,8 +43,8 @@ describe('AG-DICT-DATA-QUALITY-090 — Veri Kalitesi Regresyon Testleri', () => 
     const families = readJson<Array<Record<string, any>>>(path.join(LINGUISTIC_DIR, 'families.json'));
 
     expect(roots).toHaveLength(4646);
-    expect(wordFamilies).toHaveLength(7979);
-    expect(families).toHaveLength(7979);
+    expect(wordFamilies).toHaveLength(7980);
+    expect(families).toHaveLength(7980);
     expect(roots.some((r) => r.id === 'R-PSHCHTE' || r.id === 'R-KOMANDIROVK')).toBe(false);
     expect(wordFamilies.some((w) => w.id === 'WF-PSHCHTE')).toBe(false);
     expect(families.some((f) => f.id === 'WF-PSHCHTE')).toBe(false);

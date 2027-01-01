@@ -103,8 +103,8 @@ describe('TASK-ADY-EXPANSION-034 — 50 Kaynaklı Bağımsız ADY Lexeme Genişl
     expect(lexemes.filter((l) => l.dialect === 'KBD')).toHaveLength(33243);
     expect(lexemes.filter((l) => l.dialect === 'COMMON')).toHaveLength(6183);
     expect(roots).toHaveLength(4646);
-    expect(families).toHaveLength(7979);
-    expect(wordFamilies).toHaveLength(7979);
+    expect(families).toHaveLength(7980);
+    expect(wordFamilies).toHaveLength(7980);
     expect(activeConcepts).toHaveLength(20667);
     expect(morphemes).toHaveLength(373);
   });

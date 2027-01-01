@@ -45,8 +45,8 @@ describe('TASK-CONCEPT-IDENTITY-RESOLUTION-033 — Kavram Kimliği, Homonim Ayr�
     expect(concepts).toHaveLength(20667);
     expect(concepts.every((c) => c.status === 'active')).toBe(true);
     expect(roots).toHaveLength(4646);
-    expect(families).toHaveLength(7979);
-    expect(wordFamilies).toHaveLength(7979);
+    expect(families).toHaveLength(7980);
+    expect(wordFamilies).toHaveLength(7980);
     expect(morphemes).toHaveLength(373);
   });
 
