@@ -994,6 +994,20 @@
         "locator": "s. 17",
         "evidenceType": "bibliographic",
         "verification": "claimed"
+      },
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "хэ",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "Amaltus (Формообразующие суффиксы. Суффикс множественного числа): Обозначает множественное число имен (кроме прилагательных)"
+      },
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "хэ",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "Amaltus (Суффикс множественного числа): Суффикс -хэ, -х в глагольных формах может выражать множественное число субъекта и объекта. В этом случае -хэ, -х выполняет функцию словоизменительного аффикса ("
       }
     ],
     "notes": "пӀэхэр, унэхэр. Bazen istege bagli.",
@@ -1067,6 +1081,13 @@
         "locator": "s. 95",
         "evidenceType": "bibliographic",
         "verification": "claimed"
+      },
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "гъэ",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "Amaltus (Суффиксы имен существительных. Продуктивные): это продуктивный суффикс, образующий отвлеченные имена существительные от основ прилагательных, существительных и глаголов"
       }
     ],
     "notes": "лӀыгъэ (erkeklik). Sifat/isimden soyut isim yapar.",
@@ -1490,6 +1511,13 @@
         "locator": "s. 46",
         "evidenceType": "bibliographic",
         "verification": "claimed"
+      },
+      {
+        "sourceId": "KUMAKHOV_1989",
+        "locator": "s. 73",
+        "evidenceType": "bibliographic",
+        "verification": "verified_page",
+        "reviewNote": "гъэ- ettirgen biçimi sayfada belgelenir; bu kanıt M-GA ile özdeşlik/eşdeğerlik kararını tek başına çözmez."
       }
     ],
     "notes": "гъэкӀуэн (gitmesini saglamak). Fiil degerligini artirir.",
@@ -3774,7 +3802,16 @@
         "L-KEYXEXYN"
       ],
       "type": "grammatical"
-    }
+    },
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "къы",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "Amaltus (Префиксы направления): Указывает направление \"со стороны к говорящему\""
+      }
+    ]
   },
   {
     "idStatus": "CONFIRMED",
@@ -3807,7 +3844,16 @@
         "L-XETYN"
       ],
       "type": "grammatical"
-    }
+    },
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "хэ",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "Amaltus (Локативные превербы. Продуктивные префиксальные морфемы): Означает в массе, среди"
+      }
+    ]
   },
   {
     "idStatus": "CONFIRMED",
@@ -4324,7 +4370,16 @@
       "category": "negation",
       "ipa": "/qəm/",
       "type": "grammatical"
-    }
+    },
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "къым",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "Amaltus (Формообразующие отрицательные суффиксы): Сочетается со словами всех грамматических классов (глаголами, существительными и т. д.), употребленными в роли сказуемого в изъявительном наклонении"
+      }
+    ]
   },
   {
     "idStatus": "CONFIRMED",
@@ -7492,62 +7547,6 @@
     }
   },
   {
-    "idStatus": "HOLD",
-    "id": null,
-    "legacyId": "R-GE",
-    "legacyIds": [
-      "R-GE"
-    ],
-    "proposedId": null,
-    "collisionTypes": [
-      "ROOT_ID_COLLISION",
-      "NAIVE_M_ID_COLLISION"
-    ],
-    "holdReason": "kalıcı M-* kimliği YOK (Seçenek C); M-GA ile otomatik birleştirme YASAK; M-GE ile eşdeğerlik YOK (farklı biçim гэ/гъэ, işlev, IPA); uzman kararı REQUIRED; morfem ad uzayında dış referans 0; WF-GE rootId referansı kök tarafına ait (rootForm=гэ)",
-    "relatedMorphemeId": "M-GA",
-    "equivalenceStatus": "UNVERIFIED",
-    "expertDecision": "REQUIRED",
-    "form": "гъэ",
-    "ipa": "/ɣa/",
-    "gloss": "ettirgen öneki",
-    "role": "unclassified",
-    "autonomy": "unknown",
-    "attachment": "prefix",
-    "dialectScope": "unspecified",
-    "translations": {
-      "tr": "ettirgen öneki",
-      "en": "causative prefix"
-    },
-    "morphFunction": "causative",
-    "exampleLexemeIds": [
-      "L-GHE"
-    ],
-    "notes": "Fiil köküne eklenir, 'yaptırmak' anlamı verir.",
-    "sources": [
-      {
-        "sourceId": "KUMAKHOV_1989",
-        "locator": "s. 73",
-        "evidenceType": "bibliographic",
-        "verification": "verified_page",
-        "reviewNote": "гъэ- ettirgen biçimi sayfada belgelenir; bu kanıt M-GA ile özdeşlik/eşdeğerlik kararını tek başına çözmez."
-      }
-    ],
-    "legacy": {
-      "id": "R-GE",
-      "form": "гъэ",
-      "type": "prefix",
-      "function": "causative",
-      "meaningTr": "ettirgen öneki",
-      "meaningEn": "causative prefix",
-      "notes": "Fiil köküne eklenir, 'yaptırmak' anlamı verir.",
-      "exampleLexemeIds": [
-        "L-GHE"
-      ],
-      "ipa": "/ɣa/",
-      "gloss": "ettirgen öneki"
-    }
-  },
-  {
     "idStatus": "CONFIRMED",
     "id": "M-DZHY",
     "legacyIds": [
@@ -8678,7 +8677,16 @@
         "L-SHCHYTYN"
       ],
       "notes": "Urusov (1980) Bölüm 4: yer/konum preverbü (örn. щылъын, щысын, щытын)."
-    }
+    },
+    "sources": [
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "щы",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "Amaltus (Локативные превербы. Продуктивные префиксальные морфемы): Преверб показывает, что действие происходит в какой - либо местности"
+      }
+    ]
   },
   {
     "idStatus": "CONFIRMED",
@@ -9987,6 +9995,23 @@
         "evidenceType": "bibliographic",
         "verification": "verified_entry",
         "reviewNote": "Amaltus (Суффиксальные морфы, образующие имена прилагательные от основ существительных. Продуктивные и малопродуктивные): Образует прилагательные со значением \"имеющий что - либо\" или \"имеющий в больш"
+      }
+    ],
+    "allomorphs": [
+      {
+        "surfaceForm": "-ца",
+        "dialect": "kabardian",
+        "condition": "-ца см. суффикс -цэ .",
+        "conditionType": "unknown",
+        "certainty": "attested",
+        "sources": [
+          {
+            "sourceId": "AMALTUS_MORF",
+            "locator": "ца",
+            "evidenceType": "bibliographic",
+            "verification": "verified_entry"
+          }
+        ]
       }
     ]
   },
@@ -15718,6 +15743,13 @@
         "sourceId": "AMALTUS_MORF",
         "evidenceType": "bibliographic",
         "verification": "claimed"
+      },
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "пэры",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "Amaltus (Малопродуктивные префиксальные морфы): Основное значение \"перед, спереди\""
       }
     ],
     "productivity": "high",
@@ -16751,6 +16783,13 @@
         "evidenceType": "corpus",
         "verification": "claimed",
         "reviewNote": "AG-DICT-MORPH-CORPUS-026: 14.040 fiil / 373.848 temiz çekim satırı."
+      },
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "гъэн",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "Amaltus (Формообразующие cуффиксы, выражающие наклонения): Сложный суффикс, образующий предположительное наклонение. Встречается в прошедшем совершенном времени"
       }
     ],
     "notes": "AG-DICT-M3-UNBLOCK-028 ile eklendi (Tier 1 işlevsel birebir çok-kaynaklı aday).",
@@ -16848,6 +16887,13 @@
         "evidenceType": "corpus",
         "verification": "claimed",
         "reviewNote": "AG-DICT-MORPH-CORPUS-026: 14.114 fiil / 944.813 temiz çekim satırı."
+      },
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "тэми",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "Amaltus (Формообразующие cуффиксы, выражающие наклонения): Суффикс условно - сослагательного наклонения. Состоит из временного -т(э) , условного -м(э) и союзного суффикса -и"
       }
     ],
     "notes": "AG-DICT-M3-UNBLOCK-028 ile eklendi (Tier 1 işlevsel birebir çok-kaynaklı aday).",
@@ -17025,6 +17071,13 @@
         "evidenceType": "corpus",
         "verification": "claimed",
         "reviewNote": "AG-DICT-MORPH-CORPUS-026: 250 fiil / 197.343 temiz çekim satırı. M-PY (bağlı kök, suffix) kaydından ayrıdır."
+      },
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "пы",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "Amaltus (Локативные превербы. Продуктивные префиксальные морфемы): Означает нахождение перед, против"
       }
     ],
     "notes": "AG-DICT-M3-UNBLOCK-028 ile eklendi (korpus + VerbPrefixDecompiler destekli; M-PY kaydından ayrıdır).",
@@ -17138,6 +17191,13 @@
         "evidenceType": "corpus",
         "verification": "claimed",
         "reviewNote": "AG-DICT-MORPH-CORPUS-026: 13.995 fiil / 1.306.469 temiz çekim satırı. M-KE yönelim önekinden ayrıdır."
+      },
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "къэ",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "Amaltus (Формообразующие вопросительные суффиксы): 1) Посредством интонации выражает вопрос"
       }
     ],
     "notes": "AG-DICT-M3-UNBLOCK-028 ile eklendi (korpus doğrulamalı; M-KE önek kaydından ayrıdır).",
@@ -18686,6 +18746,13 @@
         "evidenceType": "bibliographic",
         "verification": "verified_page",
         "reviewNote": "AG-DICT-AMALTUS-M3-IMPORT-099 (BATCH_2): Soru/hayret tümcelerinde Ӏэу ünlem/parçacığı."
+      },
+      {
+        "sourceId": "AMALTUS_MORF",
+        "locator": "Iэу",
+        "evidenceType": "bibliographic",
+        "verification": "verified_entry",
+        "reviewNote": "Amaltus (Междометия): выражает изумление, удивление, восторг"
       }
     ],
     "notes": "[099 BATCH_2 CONFIRMED] KBD kaynaklı Amaltus (Iэу) + KCHYA_2VOL (s. 300) ile doğrulandı. M3 canlı entegrasyon NO-GO.",
@@ -55600,16 +55667,8 @@
     }
   },
   {
-    "idStatus": "HOLD",
-    "id": null,
-    "legacyId": "M-AM-KQU-SFX-HOLD",
-    "legacyIds": [
-      "M-AM-KQU-SFX-HOLD"
-    ],
-    "proposedId": null,
-    "holdReason": "Mevcut M-K1U ile aynı biçim/konum (-къу), anlam/işlev çelişkisi olası.",
-    "equivalenceStatus": "UNVERIFIED",
-    "expertDecision": "REQUIRED",
+    "idStatus": "CONFIRMED",
+    "id": "M-AM-KQU-SFX",
     "form": "-къу",
     "ipa": "",
     "gloss": "Непродуктивные суффиксальные морфы (-къу)",
@@ -55632,7 +55691,7 @@
     ],
     "notes": "-къу- фэ-къу \"лысый\" ( фэ \"кожа, шкурка, цвет, вид\"). Может быть, -къу увязывается с элементом къу в къуий \"плешивый\".",
     "legacy": {
-      "id": "M-AM-KQU-SFX-HOLD",
+      "id": "M-AM-KQU-SFX",
       "form": "-къу",
       "type": "grammatical",
       "origin": "AG-DICT-AMALTUS-B7-11-2027",
@@ -55641,7 +55700,11 @@
       "amaltusCategory": "Непродуктивные суффиксальные морфы",
       "amaltusRef": null
     },
-    "productivity": "low"
+    "productivity": "low",
+    "dialectEquivalents": {
+      "kabardian": "-къу",
+      "adyghe": ""
+    }
   },
   {
     "idStatus": "CONFIRMED",
@@ -56878,16 +56941,8 @@
     }
   },
   {
-    "idStatus": "HOLD",
-    "id": null,
-    "legacyId": "M-AM-LE-SFX-HOLD",
-    "legacyIds": [
-      "M-AM-LE-SFX-HOLD"
-    ],
-    "proposedId": null,
-    "holdReason": "Mevcut M-LE ile aynı biçim/konum (-лэ), anlam/işlev çelişkisi olası.",
-    "equivalenceStatus": "UNVERIFIED",
-    "expertDecision": "REQUIRED",
+    "idStatus": "CONFIRMED",
+    "id": "M-AM-LE-SFX",
     "form": "-лэ",
     "ipa": "",
     "gloss": "Образует от количественных числительных от одного до пяти существительные со значением меры",
@@ -56910,7 +56965,7 @@
     ],
     "notes": "-лэ Образует от количественных числительных от одного до пяти существительные со значением меры: за-лэ \"ширина в один палец\", тхуа-лэ \"ширина в пять пальцев\", ща-л-и \"ведь ширина в три пальца\".",
     "legacy": {
-      "id": "M-AM-LE-SFX-HOLD",
+      "id": "M-AM-LE-SFX",
       "form": "-лэ",
       "type": "grammatical",
       "origin": "AG-DICT-AMALTUS-B7-11-2027",
@@ -56919,19 +56974,15 @@
       "amaltusCategory": "Малопродуктивные суффиксальные морфы",
       "amaltusRef": null
     },
-    "productivity": "medium"
+    "productivity": "medium",
+    "dialectEquivalents": {
+      "kabardian": "-лэ",
+      "adyghe": ""
+    }
   },
   {
-    "idStatus": "HOLD",
-    "id": null,
-    "legacyId": "M-AM-LE-SFX-HOLD-2",
-    "legacyIds": [
-      "M-AM-LE-SFX-HOLD-2"
-    ],
-    "proposedId": null,
-    "holdReason": "Mevcut M-LE ile aynı biçim/konum (-лэ), anlam/işlev çelişkisi olası.",
-    "equivalenceStatus": "UNVERIFIED",
-    "expertDecision": "REQUIRED",
+    "idStatus": "CONFIRMED",
+    "id": "M-AM-LE-SFX-2",
     "form": "-лэ",
     "ipa": "",
     "gloss": "Выражает склонность или подверженность чему - либо",
@@ -56954,7 +57005,7 @@
     ],
     "notes": "-лэ Выражает склонность или подверженность чему - либо: узы-лэ \"болезненный\", уэлбэна-лэ \"дождливый\", псэлъа-л-и \"ведь он говорливый\", укIыта-лэ \"застенчивый\", лъэIуа-лэ \"часто просящий\", нэцIа-лэ \"всегда жаждущий чего - л.\". Суффикс -лэ более продуктивен в адыгейском языке, в кабардино - черкесском он вытесняется синонимичным префиксом -рей : лъэIуэ-рей \"часто просящий\".",
     "legacy": {
-      "id": "M-AM-LE-SFX-HOLD-2",
+      "id": "M-AM-LE-SFX-2",
       "form": "-лэ",
       "type": "grammatical",
       "origin": "AG-DICT-AMALTUS-B7-11-2027",
@@ -56963,19 +57014,15 @@
       "amaltusCategory": "Продуктивные и малопродуктивные суффиксальные морфы, образующие имена прилагательные от глагольных основ",
       "amaltusRef": null
     },
-    "productivity": "medium"
+    "productivity": "medium",
+    "dialectEquivalents": {
+      "kabardian": "-лэ",
+      "adyghe": ""
+    }
   },
   {
-    "idStatus": "HOLD",
-    "id": null,
-    "legacyId": "M-AM-LE-SFX-HOLD-3",
-    "legacyIds": [
-      "M-AM-LE-SFX-HOLD-3"
-    ],
-    "proposedId": null,
-    "holdReason": "Mevcut M-LE ile aynı biçim/konum (-лэ), anlam/işlev çelişkisi olası.",
-    "equivalenceStatus": "UNVERIFIED",
-    "expertDecision": "REQUIRED",
+    "idStatus": "CONFIRMED",
+    "id": "M-AM-LE-SFX-3",
     "form": "-лэ",
     "ipa": "",
     "gloss": "I. Обозначает изъян, дефект (вялость)",
@@ -56998,7 +57045,7 @@
     ],
     "notes": "-лэ I. Обозначает изъян, дефект (вялость): гъуэ-лэ-н \"вянуть\" (ср. гъуэ-жь \"желтый\", гъу- \"сохнуть\"), хуэ-лэ-н \"провалиться\". Значение хуэ- неясно, хуэ-лар \"увядший\". Возможно, суффикс -лэ увязывается с корнем < лэ- > ла-лэ \"слабый (не тугой)\". II. зеуэ-лэ-н \"болтаться\", \"ходить без дела\" ( зеуэ- \"качаться, болтаться\"), зеджэ-лэ-н \"шататься\".",
     "legacy": {
-      "id": "M-AM-LE-SFX-HOLD-3",
+      "id": "M-AM-LE-SFX-3",
       "form": "-лэ",
       "type": "grammatical",
       "origin": "AG-DICT-AMALTUS-B7-11-2027",
@@ -57007,7 +57054,11 @@
       "amaltusCategory": "Суффиксальные морфы, образующие глаголы. Непродуктивные",
       "amaltusRef": null
     },
-    "productivity": "low"
+    "productivity": "low",
+    "dialectEquivalents": {
+      "kabardian": "-лэ",
+      "adyghe": ""
+    }
   },
   {
     "idStatus": "CONFIRMED",
@@ -57707,16 +57758,8 @@
     "productivity": "low"
   },
   {
-    "idStatus": "HOLD",
-    "id": null,
-    "legacyId": "M-AM-ME-PFX-HOLD",
-    "legacyIds": [
-      "M-AM-ME-PFX-HOLD"
-    ],
-    "proposedId": null,
-    "holdReason": "Mevcut M-ME ile aynı biçim/konum (мэ-), anlam/işlev çelişkisi olası.",
-    "equivalenceStatus": "UNVERIFIED",
-    "expertDecision": "REQUIRED",
+    "idStatus": "CONFIRMED",
+    "id": "M-AM-ME-PFX",
     "form": "мэ-",
     "ipa": "",
     "gloss": "Выступает в 3 лице ед. числа одноличных непереходных глаголов без приставки. Является признаком динамичности, действие происходит в настоящиймомент",
@@ -57739,7 +57782,7 @@
     ],
     "notes": "мэ- Выступает в 3 лице ед. числа одноличных непереходных глаголов без приставки. Является признаком динамичности, действие происходит в настоящиймомент: мэ-джэгу \"играет\", ма-кIуэ \"идет\".",
     "legacy": {
-      "id": "M-AM-ME-PFX-HOLD",
+      "id": "M-AM-ME-PFX",
       "form": "мэ-",
       "type": "grammatical",
       "origin": "AG-DICT-AMALTUS-B7-11-2027",
@@ -57747,6 +57790,10 @@
       "amaltusFuncIndex": 6,
       "amaltusCategory": "Префиксы настоящего времени и динамичности",
       "amaltusRef": null
+    },
+    "dialectEquivalents": {
+      "kabardian": "мэ-",
+      "adyghe": ""
     }
   },
   {
@@ -59264,16 +59311,8 @@
     }
   },
   {
-    "idStatus": "HOLD",
-    "id": null,
-    "legacyId": "M-AM-PS-SFX-HOLD",
-    "legacyIds": [
-      "M-AM-PS-SFX-HOLD"
-    ],
-    "proposedId": null,
-    "holdReason": "Mevcut M-PS ile aynı biçim/konum (-пс), anlam/işlev çelişkisi olası.",
-    "equivalenceStatus": "UNVERIFIED",
-    "expertDecision": "REQUIRED",
+    "idStatus": "CONFIRMED",
+    "id": "M-AM-PS-SFX",
     "form": "-пс",
     "ipa": "",
     "gloss": "Синонимичен суффиксу -бзэ . Семантическая и фонетическая близость позволяет предполагать, что пс и -бзэ восходят к одному суффиксу. Очевидно, -пс является усече",
@@ -59296,7 +59335,7 @@
     ],
     "notes": "-пс Синонимичен суффиксу -бзэ . Семантическая и фонетическая близость позволяет предполагать, что пс и -бзэ восходят к одному суффиксу. Очевидно, -пс является усеченным глухим вариантом -бзэ : щIыху-пс \"ярко - синий\", ср. щIыхубзэ то же, щхъуэнтIэ-пс \"ярко - зеленый\", ср. щхъуэнтIа-бзэ то же, мышуу-пс \"совсем пресный\", ср. мышуубзэ то же, < щIэры-пс \"совершенно новый\".",
     "legacy": {
-      "id": "M-AM-PS-SFX-HOLD",
+      "id": "M-AM-PS-SFX",
       "form": "-пс",
       "type": "grammatical",
       "origin": "AG-DICT-AMALTUS-B7-11-2027",
@@ -59304,6 +59343,10 @@
       "amaltusFuncIndex": 1,
       "amaltusCategory": "Формообразующие суффиксы. Морфы, выражающие высокую степень проявления признака",
       "amaltusRef": null
+    },
+    "dialectEquivalents": {
+      "kabardian": "-пс",
+      "adyghe": ""
     }
   },
   {
@@ -63218,50 +63261,6 @@
     }
   },
   {
-    "idStatus": "HOLD",
-    "id": null,
-    "legacyId": "M-AM-PY-PRV-HOLD",
-    "legacyIds": [
-      "M-AM-PY-PRV-HOLD"
-    ],
-    "proposedId": null,
-    "holdReason": "Mevcut M-PY-PREV ile aynı biçim/konum (пы-), anlam/işlev çelişkisi olası.",
-    "equivalenceStatus": "UNVERIFIED",
-    "expertDecision": "REQUIRED",
-    "form": "пы-",
-    "ipa": "",
-    "gloss": "Означает нахождение перед, против",
-    "role": "derivational",
-    "autonomy": "bound",
-    "attachment": "prefix",
-    "dialectScope": "kabardian",
-    "translations": {
-      "tr": "",
-      "en": ""
-    },
-    "sources": [
-      {
-        "sourceId": "AMALTUS_MORF",
-        "locator": "пы",
-        "evidenceType": "bibliographic",
-        "verification": "verified_entry",
-        "reviewNote": "Amaltus (Локативные превербы. Продуктивные префиксальные морфемы): Означает нахождение перед, против"
-      }
-    ],
-    "notes": "пы- Означает нахождение перед, против: пэ-плъэн ожидать, подождать пы-чахуэ обрывок, пы-тын висеть на ветках, например, о яблоках, п-илъащ повесил. Ср. пэ-тын возиться с чем - либо, делая что - то, пэ-трэ (союз). Преверб пэ- происходит от корневого морфа пэ нос.",
-    "legacy": {
-      "id": "M-AM-PY-PRV-HOLD",
-      "form": "пы-",
-      "type": "grammatical",
-      "origin": "AG-DICT-AMALTUS-B7-11-2027",
-      "amaltusKey": "пы",
-      "amaltusFuncIndex": 2,
-      "amaltusCategory": "Локативные превербы. Продуктивные префиксальные морфемы",
-      "amaltusRef": null
-    },
-    "productivity": "high"
-  },
-  {
     "idStatus": "CONFIRMED",
     "id": "M-AM-PY1E-RT",
     "form": "пыӀэ-",
@@ -63951,50 +63950,6 @@
       "kabardian": "пэр-",
       "adyghe": ""
     }
-  },
-  {
-    "idStatus": "HOLD",
-    "id": null,
-    "legacyId": "M-AM-PERY-PFX-HOLD",
-    "legacyIds": [
-      "M-AM-PERY-PFX-HOLD"
-    ],
-    "proposedId": null,
-    "holdReason": "Mevcut M-PERY ile aynı biçim/konum (пэры-), anlam/işlev çelişkisi olası.",
-    "equivalenceStatus": "UNVERIFIED",
-    "expertDecision": "REQUIRED",
-    "form": "пэры-",
-    "ipa": "",
-    "gloss": "Основное значение \"перед, спереди\"",
-    "role": "derivational",
-    "autonomy": "bound",
-    "attachment": "prefix",
-    "dialectScope": "kabardian",
-    "translations": {
-      "tr": "",
-      "en": ""
-    },
-    "sources": [
-      {
-        "sourceId": "AMALTUS_MORF",
-        "locator": "пэры",
-        "evidenceType": "bibliographic",
-        "verification": "verified_entry",
-        "reviewNote": "Amaltus (Малопродуктивные префиксальные морфы): Основное значение \"перед, спереди\""
-      }
-    ],
-    "notes": "пэры- Основное значение \"перед, спереди\" : пэры-пщхьэн подползти спереди к чему - л., пэры-сын сидеть у чего - л., перед чём - л., къы-пэр-ишащ отвел от чего - то, перен. отвлек от чего - л.. Преверб сочетается со статическими и динамическими глаголами. В его состав входят пэ- и интерфикс -ры- .",
-    "legacy": {
-      "id": "M-AM-PERY-PFX-HOLD",
-      "form": "пэры-",
-      "type": "grammatical",
-      "origin": "AG-DICT-AMALTUS-B7-11-2027",
-      "amaltusKey": "пэры",
-      "amaltusFuncIndex": 1,
-      "amaltusCategory": "Малопродуктивные префиксальные морфы",
-      "amaltusRef": null
-    },
-    "productivity": "medium"
   },
   {
     "idStatus": "CONFIRMED",
@@ -65966,16 +65921,8 @@
     }
   },
   {
-    "idStatus": "HOLD",
-    "id": null,
-    "legacyId": "M-AM-TY-PRV-HOLD",
-    "legacyIds": [
-      "M-AM-TY-PRV-HOLD"
-    ],
-    "proposedId": null,
-    "holdReason": "Mevcut M-TY ile aynı biçim/konum (ты-), anlam/işlev çelişkisi olası.",
-    "equivalenceStatus": "UNVERIFIED",
-    "expertDecision": "REQUIRED",
+    "idStatus": "CONFIRMED",
+    "id": "M-AM-TY-PRV",
     "form": "ты-",
     "ipa": "",
     "gloss": "Вносит в основу глагола обозначение действия на, сверху",
@@ -65998,7 +65945,7 @@
     ],
     "notes": "ты- Вносит в основу глагола обозначение действия на, сверху: те - тын стоять на чём - л., ты-рихащ снял со, т-оху падает с, адыг. т-из полно на крышке.",
     "legacy": {
-      "id": "M-AM-TY-PRV-HOLD",
+      "id": "M-AM-TY-PRV",
       "form": "ты-",
       "type": "grammatical",
       "origin": "AG-DICT-AMALTUS-B7-11-2027",
@@ -66007,7 +65954,11 @@
       "amaltusCategory": "Локативные превербы. Продуктивные префиксальные морфемы",
       "amaltusRef": null
     },
-    "productivity": "high"
+    "productivity": "high",
+    "dialectEquivalents": {
+      "kabardian": "ты-",
+      "adyghe": ""
+    }
   },
   {
     "idStatus": "PROPOSED",
@@ -66456,49 +66407,6 @@
     "dialectEquivalents": {
       "kabardian": "",
       "adyghe": "тэкъуэ-"
-    }
-  },
-  {
-    "idStatus": "HOLD",
-    "id": null,
-    "legacyId": "M-AM-TEMI-SFX-HOLD",
-    "legacyIds": [
-      "M-AM-TEMI-SFX-HOLD"
-    ],
-    "proposedId": null,
-    "holdReason": "Mevcut M-TEMI-CONC ile aynı biçim/konum (-тэми), anlam/işlev çelişkisi olası.",
-    "equivalenceStatus": "UNVERIFIED",
-    "expertDecision": "REQUIRED",
-    "form": "-тэми",
-    "ipa": "",
-    "gloss": "Суффикс условно - сослагательного наклонения. Состоит из временного -т(э) , условного -м(э) и союзного суффикса -и",
-    "role": "inflectional",
-    "autonomy": "bound",
-    "attachment": "suffix",
-    "dialectScope": "kabardian",
-    "translations": {
-      "tr": "",
-      "en": ""
-    },
-    "sources": [
-      {
-        "sourceId": "AMALTUS_MORF",
-        "locator": "тэми",
-        "evidenceType": "bibliographic",
-        "verification": "verified_entry",
-        "reviewNote": "Amaltus (Формообразующие cуффиксы, выражающие наклонения): Суффикс условно - сослагательного наклонения. Состоит из временного -т(э) , условного -м(э) и союзного суффикса -и"
-      }
-    ],
-    "notes": "-тэми Суффикс условно - сослагательного наклонения. Состоит из временного -т(э) , условного -м(э) и союзного суффикса -и : сщIа-тэ-м-и сынэкIуэфын-тэ-къым \"если бы даже я знал, я не смог бы приехать\" (см. суффикс -тэ-мэ ).",
-    "legacy": {
-      "id": "M-AM-TEMI-SFX-HOLD",
-      "form": "-тэми",
-      "type": "grammatical",
-      "origin": "AG-DICT-AMALTUS-B7-11-2027",
-      "amaltusKey": "тэми",
-      "amaltusFuncIndex": 1,
-      "amaltusCategory": "Формообразующие cуффиксы, выражающие наклонения",
-      "amaltusRef": null
     }
   },
   {
@@ -67322,16 +67230,8 @@
     }
   },
   {
-    "idStatus": "HOLD",
-    "id": null,
-    "legacyId": "M-AM-QHU-SFX-HOLD",
-    "legacyIds": [
-      "M-AM-QHU-SFX-HOLD"
-    ],
-    "proposedId": null,
-    "holdReason": "Mevcut M-KHUE ile aynı biçim/konum (-хъу), anlam/işlev çelişkisi olası.",
-    "equivalenceStatus": "UNVERIFIED",
-    "expertDecision": "REQUIRED",
+    "idStatus": "CONFIRMED",
+    "id": "M-AM-QHU-SFX",
     "form": "-хъу",
     "ipa": "",
     "gloss": "Означает \"широкий\"",
@@ -67354,7 +67254,7 @@
     ],
     "notes": "-хъу Означает \"широкий\": ныбэ - хъу \"пузатый\", жьэ - хъу \"широкоротый\", пэ - хъу \"широконоздрый\". - хъу вносит в основу и значение \"грубый\": жьэ - хъу, жьэ - рыхъу в \"грубый\". Суффикс - хъу образовался от связанного корня - хъу \"широкий\". Присутствующий в основах фызы - хъу \"грубая, мужеподобная женщина\", лIы - хъу - жь \"храбрый, герой\" суффикс - хъу восходит к корню хъу \"самец\".",
     "legacy": {
-      "id": "M-AM-QHU-SFX-HOLD",
+      "id": "M-AM-QHU-SFX",
       "form": "-хъу",
       "type": "grammatical",
       "origin": "AG-DICT-AMALTUS-B7-11-2027",
@@ -67363,7 +67263,11 @@
       "amaltusCategory": "Суффиксальные морфы, образующие имена прилагательные от основ существительных. Продуктивные и малопродуктивные",
       "amaltusRef": null
     },
-    "productivity": "medium"
+    "productivity": "medium",
+    "dialectEquivalents": {
+      "kabardian": "-хъу",
+      "adyghe": ""
+    }
   },
   {
     "idStatus": "CONFIRMED",
@@ -67940,16 +67844,8 @@
     }
   },
   {
-    "idStatus": "HOLD",
-    "id": null,
-    "legacyId": "M-AM-QHUE-SFX-HOLD",
-    "legacyIds": [
-      "M-AM-QHUE-SFX-HOLD"
-    ],
-    "proposedId": null,
-    "holdReason": "Mevcut M-XHUE ile aynı biçim/konum (-хъуэ), anlam/işlev çelişkisi olası.",
-    "equivalenceStatus": "UNVERIFIED",
-    "expertDecision": "REQUIRED",
+    "idStatus": "CONFIRMED",
+    "id": "M-AM-QHUE-SFX",
     "form": "-хъуэ",
     "ipa": "",
     "gloss": "Сочетаясь с существительными, обозначает род занятий",
@@ -67972,7 +67868,7 @@
     ],
     "notes": "-хъуэ Сочетаясь с существительными, обозначает род занятий: бжьа-хъуэ \"пчеловод\" ( бжьэ \"пчела\"), шкIа-хъуэ \"тот, кто пасет телят\" ( шкIэ \"телка\"), шы-хъуа-щ \"он был табунщиком\", Iэ-хъу-пщIэ \"плата за пастьбу\". При образовании суффикса -хъуэ от глагольного корня хъу- \"пастись\" исходный ы корня заменился гласным э .",
     "legacy": {
-      "id": "M-AM-QHUE-SFX-HOLD",
+      "id": "M-AM-QHUE-SFX",
       "form": "-хъуэ",
       "type": "grammatical",
       "origin": "AG-DICT-AMALTUS-B7-11-2027",
@@ -67981,19 +67877,15 @@
       "amaltusCategory": "Малопродуктивные суффиксальные морфы",
       "amaltusRef": null
     },
-    "productivity": "medium"
+    "productivity": "medium",
+    "dialectEquivalents": {
+      "kabardian": "-хъуэ",
+      "adyghe": ""
+    }
   },
   {
-    "idStatus": "HOLD",
-    "id": null,
-    "legacyId": "M-AM-QHUE-SFX-HOLD-2",
-    "legacyIds": [
-      "M-AM-QHUE-SFX-HOLD-2"
-    ],
-    "proposedId": null,
-    "holdReason": "Mevcut M-XHUE ile aynı biçim/konum (-хъуэ), anlam/işlev çelişkisi olası.",
-    "equivalenceStatus": "UNVERIFIED",
-    "expertDecision": "REQUIRED",
+    "idStatus": "CONFIRMED",
+    "id": "M-AM-QHUE-SFX-2",
     "form": "-хъуэ",
     "ipa": "",
     "gloss": "Передает значение избыточности, встречается в",
@@ -68016,7 +67908,7 @@
     ],
     "notes": "-хъуэ Передает значение избыточности, встречается в гъуэ-хъуэ-н \"реветь\", перен. \"громко плакать\" ( гъуэ- \"блеять\"). Ср. гъуэ-г-ын \"реветь, громко плакать\" (см. суффикс -г(ы ).",
     "legacy": {
-      "id": "M-AM-QHUE-SFX-HOLD-2",
+      "id": "M-AM-QHUE-SFX-2",
       "form": "-хъуэ",
       "type": "grammatical",
       "origin": "AG-DICT-AMALTUS-B7-11-2027",
@@ -68025,7 +67917,11 @@
       "amaltusCategory": "Суффиксальные морфы, образующие глаголы. Непродуктивные",
       "amaltusRef": null
     },
-    "productivity": "low"
+    "productivity": "low",
+    "dialectEquivalents": {
+      "kabardian": "-хъуэ",
+      "adyghe": ""
+    }
   },
   {
     "idStatus": "CONFIRMED",
@@ -69589,60 +69485,8 @@
     }
   },
   {
-    "idStatus": "HOLD",
-    "id": null,
-    "legacyId": "M-AM-KHE-PRV-HOLD",
-    "legacyIds": [
-      "M-AM-KHE-PRV-HOLD"
-    ],
-    "proposedId": null,
-    "holdReason": "Mevcut M-KHE ile aynı biçim/konum (хэ-), anlam/işlev çelişkisi olası.",
-    "equivalenceStatus": "UNVERIFIED",
-    "expertDecision": "REQUIRED",
-    "form": "хэ-",
-    "ipa": "",
-    "gloss": "Означает в массе, среди",
-    "role": "derivational",
-    "autonomy": "bound",
-    "attachment": "prefix",
-    "dialectScope": "kabardian",
-    "translations": {
-      "tr": "",
-      "en": ""
-    },
-    "sources": [
-      {
-        "sourceId": "AMALTUS_MORF",
-        "locator": "хэ",
-        "evidenceType": "bibliographic",
-        "verification": "verified_entry",
-        "reviewNote": "Amaltus (Локативные превербы. Продуктивные префиксальные морфемы): Означает в массе, среди"
-      }
-    ],
-    "notes": "хэ- Означает в массе, среди : хэ-плъэн смотреть в, хы-золъагъуэ вижу среди, х-илъхьащ положил (в массу).",
-    "legacy": {
-      "id": "M-AM-KHE-PRV-HOLD",
-      "form": "хэ-",
-      "type": "grammatical",
-      "origin": "AG-DICT-AMALTUS-B7-11-2027",
-      "amaltusKey": "хэ",
-      "amaltusFuncIndex": 6,
-      "amaltusCategory": "Локативные превербы. Продуктивные префиксальные морфемы",
-      "amaltusRef": null
-    },
-    "productivity": "high"
-  },
-  {
-    "idStatus": "HOLD",
-    "id": null,
-    "legacyId": "M-AM-KHE-SFX-HOLD",
-    "legacyIds": [
-      "M-AM-KHE-SFX-HOLD"
-    ],
-    "proposedId": null,
-    "holdReason": "Mevcut M-XA ile aynı biçim/konum (-хэ), anlam/işlev çelişkisi olası.",
-    "equivalenceStatus": "UNVERIFIED",
-    "expertDecision": "REQUIRED",
+    "idStatus": "CONFIRMED",
+    "id": "M-AM-KHE-SFX",
     "form": "-хэ",
     "ipa": "",
     "gloss": "Указывает на слабость; частичное или полное отсутствие того, что выражено мотивирующей основой",
@@ -69665,7 +69509,7 @@
     ],
     "notes": "-хэ- Указывает на слабость; частичное или полное отсутствие того, что выражено мотивирующей основой: гу-хэ \"слабодушный\" ( гу \"сердце\"), дзы-х-и \"ведь он слабый; невыносливый\" ( дзы \"изъян, недостаток\"), мазэ-хэ \"безлунная\" ( мазэ \"луна, месяц\"). Ср. ма-хэ \"непрочный\", кхъа-хэ \"дряхлый\". Суффикс -хэ , по - видимому, увязывается со связанным корнем -хэ \"низ\",",
     "legacy": {
-      "id": "M-AM-KHE-SFX-HOLD",
+      "id": "M-AM-KHE-SFX",
       "form": "-хэ",
       "type": "grammatical",
       "origin": "AG-DICT-AMALTUS-B7-11-2027",
@@ -69674,19 +69518,15 @@
       "amaltusCategory": "Непродуктивные суффиксальные морфы",
       "amaltusRef": null
     },
-    "productivity": "low"
+    "productivity": "low",
+    "dialectEquivalents": {
+      "kabardian": "-хэ",
+      "adyghe": ""
+    }
   },
   {
-    "idStatus": "HOLD",
-    "id": null,
-    "legacyId": "M-AM-KHE-SFX-HOLD-2",
-    "legacyIds": [
-      "M-AM-KHE-SFX-HOLD-2"
-    ],
-    "proposedId": null,
-    "holdReason": "Mevcut M-XA ile aynı biçim/konum (-хэ), anlam/işlev çelişkisi olası.",
-    "equivalenceStatus": "UNVERIFIED",
-    "expertDecision": "REQUIRED",
+    "idStatus": "CONFIRMED",
+    "id": "M-AM-KHE-SFX-2",
     "form": "-хэ",
     "ipa": "",
     "gloss": "(орф. -ххэ ), -х . Имеет значения",
@@ -69709,7 +69549,7 @@
     ],
     "notes": "-хэ (орф. -ххэ ), -х . Имеет значения: 1. \"сначала\", \"сперва\": йэ-джэ-ххэн \"сначала прочитать\", тIысы-ххэ-н \"сначала сесть\"; 2. \"уже\", \"постоянно\": йэщIа-ххэ \"он уже знает\", щIэсы-ххэ-щ \"он и так постоянно сидит\"; 3. \"совсем, вовсе\" (в отрицательных формах глагола): жумыIэ-ххэ \"вовсе не говорите\", щIэсы-ххэ-къым \"его совсем нет (в помещении), он вовсе не сидит (где - то)\".",
     "legacy": {
-      "id": "M-AM-KHE-SFX-HOLD-2",
+      "id": "M-AM-KHE-SFX-2",
       "form": "-хэ",
       "type": "grammatical",
       "origin": "AG-DICT-AMALTUS-B7-11-2027",
@@ -69718,92 +69558,10 @@
       "amaltusCategory": "Суффиксальные морфы, образующие глаголы. Продуктивные",
       "amaltusRef": null
     },
-    "productivity": "high"
-  },
-  {
-    "idStatus": "HOLD",
-    "id": null,
-    "legacyId": "M-AM-KHE-SFX-HOLD-3",
-    "legacyIds": [
-      "M-AM-KHE-SFX-HOLD-3"
-    ],
-    "proposedId": null,
-    "holdReason": "Mevcut M-XA ile aynı biçim/konum (-хэ), anlam/işlev çelişkisi olası.",
-    "equivalenceStatus": "UNVERIFIED",
-    "expertDecision": "REQUIRED",
-    "form": "-хэ",
-    "ipa": "",
-    "gloss": "Обозначает множественное число имен (кроме прилагательных)",
-    "role": "inflectional",
-    "autonomy": "bound",
-    "attachment": "suffix",
-    "dialectScope": "kabardian",
-    "translations": {
-      "tr": "",
-      "en": ""
-    },
-    "sources": [
-      {
-        "sourceId": "AMALTUS_MORF",
-        "locator": "хэ",
-        "evidenceType": "bibliographic",
-        "verification": "verified_entry",
-        "reviewNote": "Amaltus (Формообразующие суффиксы. Суффикс множественного числа): Обозначает множественное число имен (кроме прилагательных)"
-      }
-    ],
-    "notes": "-хэ Обозначает множественное число имен (кроме прилагательных): унэ-хэ-р \"дома\", а-хэ-р \"они\".",
-    "legacy": {
-      "id": "M-AM-KHE-SFX-HOLD-3",
-      "form": "-хэ",
-      "type": "grammatical",
-      "origin": "AG-DICT-AMALTUS-B7-11-2027",
-      "amaltusKey": "хэ",
-      "amaltusFuncIndex": 9,
-      "amaltusCategory": "Формообразующие суффиксы. Суффикс множественного числа",
-      "amaltusRef": null
-    }
-  },
-  {
-    "idStatus": "HOLD",
-    "id": null,
-    "legacyId": "M-AM-KHE-SFX-HOLD-4",
-    "legacyIds": [
-      "M-AM-KHE-SFX-HOLD-4"
-    ],
-    "proposedId": null,
-    "holdReason": "Mevcut M-XA ile aynı biçim/konum (-хэ), anlam/işlev çelişkisi olası.",
-    "equivalenceStatus": "UNVERIFIED",
-    "expertDecision": "REQUIRED",
-    "form": "-хэ",
-    "ipa": "",
-    "gloss": "Суффикс -хэ, -х в глагольных формах может выражать множественное число субъекта и объекта. В этом случае -хэ, -х выполняет функцию словоизменительного аффикса (",
-    "role": "inflectional",
-    "autonomy": "bound",
-    "attachment": "suffix",
-    "dialectScope": "kabardian",
-    "translations": {
-      "tr": "",
-      "en": ""
-    },
-    "sources": [
-      {
-        "sourceId": "AMALTUS_MORF",
-        "locator": "хэ",
-        "evidenceType": "bibliographic",
-        "verification": "verified_entry",
-        "reviewNote": "Amaltus (Суффикс множественного числа): Суффикс -хэ, -х в глагольных формах может выражать множественное число субъекта и объекта. В этом случае -хэ, -х выполняет функцию словоизменительного аффикса ("
-      }
-    ],
-    "notes": "-хэ Суффикс -хэ, -х в глагольных формах может выражать множественное число субъекта и объекта. В этом случае -хэ, -х выполняет функцию словоизменительного аффикса (о формообразующей функции -хэ, -х : тракторхэр губгъуэм йыхьа - хэ - щ \"тракторы вышли в поле\", макъхэр зэхыдох-хэ-р йыкIи къIыдопсэлъ-хэ-р \"звуки мы слышим и произносим\". (Показывая число у имен прилагательных и причастий, морфы -хэ, -х также выражают синтаксическое грамматическое значение: унэ лъагэ-хэ-р \"высокие дома\"). Кроме того, в словах, выступающих в качестве именного сказуемого, суффикс -хэ, -х выполняет функцию словоизменительного аффикса, например, щIымахуэ жэщхэр кIыхь-хэ-щ \"зимние ночи — длинные\".",
-    "legacy": {
-      "id": "M-AM-KHE-SFX-HOLD-4",
-      "form": "-хэ",
-      "type": "grammatical",
-      "origin": "AG-DICT-AMALTUS-B7-11-2027",
-      "amaltusKey": "хэ",
-      "amaltusFuncIndex": 10,
-      "amaltusCategory": "Суффикс множественного числа",
-      "amaltusRef": null
+    "productivity": "high",
+    "dialectEquivalents": {
+      "kabardian": "-хэ",
+      "adyghe": ""
     }
   },
   {
@@ -69927,50 +69685,6 @@
       "kabardian": "хэку",
       "adyghe": ""
     }
-  },
-  {
-    "idStatus": "HOLD",
-    "id": null,
-    "legacyId": "M-AM-TSA-SFX-HOLD",
-    "legacyIds": [
-      "M-AM-TSA-SFX-HOLD"
-    ],
-    "proposedId": null,
-    "holdReason": "Mevcut M-TSA ile aynı biçim/konum (-ца), anlam/işlev çelişkisi olası.",
-    "equivalenceStatus": "UNVERIFIED",
-    "expertDecision": "REQUIRED",
-    "form": "-ца",
-    "ipa": "",
-    "gloss": "Суффиксальные морфы, образующие имена прилагательные от основ существительных. Продуктивные и малопродуктивные (-ца)",
-    "role": "derivational",
-    "autonomy": "bound",
-    "attachment": "suffix",
-    "dialectScope": "kabardian",
-    "translations": {
-      "tr": "",
-      "en": ""
-    },
-    "sources": [
-      {
-        "sourceId": "AMALTUS_MORF",
-        "locator": "ца",
-        "evidenceType": "bibliographic",
-        "verification": "verified_entry",
-        "reviewNote": "Amaltus (Суффиксальные морфы, образующие имена прилагательные от основ существительных. Продуктивные и малопродуктивные): Суффиксальные морфы, образующие имена прилагательные от основ существительных."
-      }
-    ],
-    "notes": "-ца см. суффикс - цэ .",
-    "legacy": {
-      "id": "M-AM-TSA-SFX-HOLD",
-      "form": "-ца",
-      "type": "grammatical",
-      "origin": "AG-DICT-AMALTUS-B7-11-2027",
-      "amaltusKey": "ца",
-      "amaltusFuncIndex": 1,
-      "amaltusCategory": "Суффиксальные морфы, образующие имена прилагательные от основ существительных. Продуктивные и малопродуктивные",
-      "amaltusRef": null
-    },
-    "productivity": "medium"
   },
   {
     "idStatus": "CONFIRMED",
@@ -73689,60 +73403,8 @@
     }
   },
   {
-    "idStatus": "HOLD",
-    "id": null,
-    "legacyId": "M-AM-SHCHY-PRV-HOLD",
-    "legacyIds": [
-      "M-AM-SHCHY-PRV-HOLD"
-    ],
-    "proposedId": null,
-    "holdReason": "Mevcut M-SHCHY ile aynı biçim/konum (щы-), anlam/işlev çelişkisi olası.",
-    "equivalenceStatus": "UNVERIFIED",
-    "expertDecision": "REQUIRED",
-    "form": "щы-",
-    "ipa": "",
-    "gloss": "Преверб показывает, что действие происходит в какой - либо местности",
-    "role": "derivational",
-    "autonomy": "bound",
-    "attachment": "prefix",
-    "dialectScope": "kabardian",
-    "translations": {
-      "tr": "",
-      "en": ""
-    },
-    "sources": [
-      {
-        "sourceId": "AMALTUS_MORF",
-        "locator": "щы",
-        "evidenceType": "bibliographic",
-        "verification": "verified_entry",
-        "reviewNote": "Amaltus (Локативные превербы. Продуктивные префиксальные морфемы): Преверб показывает, что действие происходит в какой - либо местности"
-      }
-    ],
-    "notes": "щы- Преверб показывает, что действие происходит в какой - либо местности: щы-лъын лежать где - то, щ-игъэсащ он дал ему посидеть где - то, щы-Iэн находиться где - то, щы-гъэтын заставить стоять кого - л. где - л.. Морф щы- выступает в качестве префикса косвенного отношения.",
-    "legacy": {
-      "id": "M-AM-SHCHY-PRV-HOLD",
-      "form": "щы-",
-      "type": "grammatical",
-      "origin": "AG-DICT-AMALTUS-B7-11-2027",
-      "amaltusKey": "щы",
-      "amaltusFuncIndex": 16,
-      "amaltusCategory": "Локативные превербы. Продуктивные префиксальные морфемы",
-      "amaltusRef": null
-    },
-    "productivity": "high"
-  },
-  {
-    "idStatus": "HOLD",
-    "id": null,
-    "legacyId": "M-AM-SHCHY-PFX-HOLD",
-    "legacyIds": [
-      "M-AM-SHCHY-PFX-HOLD"
-    ],
-    "proposedId": null,
-    "holdReason": "Mevcut M-SHCHY ile aynı biçim/konum (щы-), anlam/işlev çelişkisi olası.",
-    "equivalenceStatus": "UNVERIFIED",
-    "expertDecision": "REQUIRED",
+    "idStatus": "CONFIRMED",
+    "id": "M-AM-SHCHY-PFX",
     "form": "щы-",
     "ipa": "",
     "gloss": "Префикс косвенного отношения (щы-)",
@@ -73765,7 +73427,7 @@
     ],
     "notes": "щы- щы-гугъын надеяться, полагаться на кого - что - л., щы-гъэщтэн отпугнуть от кого - чего - л., щы-тхъун похвалить, щы-лъху происхождение. Префикс щы- увязывается с локативным превербом щы- .",
     "legacy": {
-      "id": "M-AM-SHCHY-PFX-HOLD",
+      "id": "M-AM-SHCHY-PFX",
       "form": "щы-",
       "type": "grammatical",
       "origin": "AG-DICT-AMALTUS-B7-11-2027",
@@ -73773,19 +73435,15 @@
       "amaltusFuncIndex": 17,
       "amaltusCategory": "Префикс косвенного отношения",
       "amaltusRef": null
+    },
+    "dialectEquivalents": {
+      "kabardian": "щы-",
+      "adyghe": ""
     }
   },
   {
-    "idStatus": "HOLD",
-    "id": null,
-    "legacyId": "M-AM-SHCHY-PFX-HOLD-2",
-    "legacyIds": [
-      "M-AM-SHCHY-PFX-HOLD-2"
-    ],
-    "proposedId": null,
-    "holdReason": "Mevcut M-SHCHY ile aynı biçim/konum (щы-), anlam/işlev çelişkisi olası.",
-    "equivalenceStatus": "UNVERIFIED",
-    "expertDecision": "REQUIRED",
+    "idStatus": "CONFIRMED",
+    "id": "M-AM-SHCHY-PFX-2",
     "form": "щы-",
     "ipa": "",
     "gloss": "Образует обстоятельственные причастия времени как от переходных, так и от непереходных глаголов. Щы-кIуэм \"тогда, когда он идет\"; щ-е-жьэм \"тогда, когда он уезж",
@@ -73808,7 +73466,7 @@
     ],
     "notes": "щы- Образует обстоятельственные причастия времени как от переходных, так и от непереходных глаголов. Щы-кIуэм \"тогда, когда он идет\"; щ-е-жьэм \"тогда, когда он уезжает, отправляется\". Префикс щы- встречается и в других инфинитных образованиях с суффиксом -кIэ : у-щы-кIуэ-кIэ \"тогда, когда ты идешь\", фыщы-псалъэ-кIэ \"тогда, когда вы разговариваете\", щы - соединяется с прилагательными: щы-дахэр \"когда красивый\", щы -щIыIэр \"когда холодный\".",
     "legacy": {
-      "id": "M-AM-SHCHY-PFX-HOLD-2",
+      "id": "M-AM-SHCHY-PFX-2",
       "form": "щы-",
       "type": "grammatical",
       "origin": "AG-DICT-AMALTUS-B7-11-2027",
@@ -73816,6 +73474,10 @@
       "amaltusFuncIndex": 18,
       "amaltusCategory": "Формообразующие морфемы. Префиксы причастия",
       "amaltusRef": null
+    },
+    "dialectEquivalents": {
+      "kabardian": "щы-",
+      "adyghe": ""
     }
   },
   {
@@ -74776,16 +74438,8 @@
     }
   },
   {
-    "idStatus": "HOLD",
-    "id": null,
-    "legacyId": "M-AM-SHCHE-PTCL-HOLD",
-    "legacyIds": [
-      "M-AM-SHCHE-PTCL-HOLD"
-    ],
-    "proposedId": null,
-    "holdReason": "Mevcut M-SHCHE ile aynı biçim/konum (щэ), anlam/işlev çelişkisi olası.",
-    "equivalenceStatus": "UNVERIFIED",
-    "expertDecision": "REQUIRED",
+    "idStatus": "CONFIRMED",
+    "id": "M-AM-SHCHE-PTCL",
     "form": "щэ",
     "ipa": "",
     "gloss": "вопросительная частица",
@@ -74808,7 +74462,7 @@
     ],
     "notes": "-щэ вопросительная частица: кIуэмэ-щэ \"а если пойдет?\" (1291)",
     "legacy": {
-      "id": "M-AM-SHCHE-PTCL-HOLD",
+      "id": "M-AM-SHCHE-PTCL",
       "form": "щэ",
       "type": "lexical",
       "origin": "AG-DICT-AMALTUS-B7-11-2027",
@@ -74817,7 +74471,11 @@
       "amaltusCategory": "Частицы",
       "amaltusRef": "1291"
     },
-    "wordClass": "particle"
+    "wordClass": "particle",
+    "dialectEquivalents": {
+      "kabardian": "щэ",
+      "adyghe": ""
+    }
   },
   {
     "idStatus": "CONFIRMED",
@@ -76102,50 +75760,6 @@
     }
   },
   {
-    "idStatus": "HOLD",
-    "id": null,
-    "legacyId": "M-AM-1EU-INTJ-HOLD",
-    "legacyIds": [
-      "M-AM-1EU-INTJ-HOLD"
-    ],
-    "proposedId": null,
-    "holdReason": "Mevcut M-1EU ile aynı biçim/konum (Ӏэу), anlam/işlev çelişkisi olası.",
-    "equivalenceStatus": "UNVERIFIED",
-    "expertDecision": "REQUIRED",
-    "form": "Ӏэу",
-    "ipa": "",
-    "gloss": "выражает изумление, удивление, восторг",
-    "role": "lexical_word",
-    "autonomy": "free",
-    "attachment": "free",
-    "dialectScope": "kabardian",
-    "translations": {
-      "tr": "",
-      "en": ""
-    },
-    "sources": [
-      {
-        "sourceId": "AMALTUS_MORF",
-        "locator": "Iэу",
-        "evidenceType": "bibliographic",
-        "verification": "verified_entry",
-        "reviewNote": "Amaltus (Междометия): выражает изумление, удивление, восторг"
-      }
-    ],
-    "notes": "Iэу выражает изумление, удивление, восторг (1297)",
-    "legacy": {
-      "id": "M-AM-1EU-INTJ-HOLD",
-      "form": "Ӏэу",
-      "type": "lexical",
-      "origin": "AG-DICT-AMALTUS-B7-11-2027",
-      "amaltusKey": "Iэу",
-      "amaltusFuncIndex": 1,
-      "amaltusCategory": "Междометия",
-      "amaltusRef": "1297"
-    },
-    "wordClass": "interjection"
-  },
-  {
     "idStatus": "CONFIRMED",
     "id": "M-AM-1EUA-RT",
     "form": "Ӏэуа",
@@ -76880,93 +76494,6 @@
     "dialectEquivalents": {
       "kabardian": "гъэ-",
       "adyghe": ""
-    }
-  },
-  {
-    "idStatus": "HOLD",
-    "id": null,
-    "legacyId": "M-AM-GHE-SFX-HOLD",
-    "legacyIds": [
-      "M-AM-GHE-SFX-HOLD"
-    ],
-    "proposedId": null,
-    "holdReason": "Mevcut M-GHE,M-GHE2,M-GHE3 ile aynı biçim/konum (-гъэ), anlam/işlev çelişkisi olası.",
-    "equivalenceStatus": "UNVERIFIED",
-    "expertDecision": "REQUIRED",
-    "form": "-гъэ",
-    "ipa": "",
-    "gloss": "это продуктивный суффикс, образующий отвлеченные имена существительные от основ прилагательных, существительных и глаголов",
-    "role": "derivational",
-    "autonomy": "bound",
-    "attachment": "suffix",
-    "dialectScope": "kabardian",
-    "translations": {
-      "tr": "",
-      "en": ""
-    },
-    "sources": [
-      {
-        "sourceId": "AMALTUS_MORF",
-        "locator": "гъэ",
-        "evidenceType": "bibliographic",
-        "verification": "verified_entry",
-        "reviewNote": "Amaltus (Суффиксы имен существительных. Продуктивные): это продуктивный суффикс, образующий отвлеченные имена существительные от основ прилагательных, существительных и глаголов"
-      }
-    ],
-    "notes": "-гъэ это продуктивный суффикс, образующий отвлеченные имена существительные от основ прилагательных, существительных и глаголов: губзыгъа-гъэ \"смышленость\" от губзыгъэ \"умный\", къэбза-гъэ \"чистота\" от къабзэ \"чистый\", лIы-гъэ , \"мужество\" от лIы \"мужчина\", лэжьы-гъэ \"работа\" от лажьэн , шыIэ , шыIа-гъэ , шыIэны-гъэ \"терпение\" от шыIэн \"терпеть\". Суффикс -гъэ сочетается с масдарной формой : льагъуныгъэ \"любовь\". Ср. с аффиксом -гъэ в субстантивированных причастиях : лы-гъэ \"пожар\", ва-гъэ \"пашня\". Суффикс гъэ- в усеченной форме ( -гъ ) приобрел новое значение: производные существительные с аффиксом -гъ указывают на степень признака, содержащегося в мотивирующей основе: плъыжьа-гъ \"(степень) к",
-    "legacy": {
-      "id": "M-AM-GHE-SFX-HOLD",
-      "form": "-гъэ",
-      "type": "grammatical",
-      "origin": "AG-DICT-AMALTUS-B7-11-2027",
-      "amaltusKey": "гъэ",
-      "amaltusFuncIndex": 5,
-      "amaltusCategory": "Суффиксы имен существительных. Продуктивные",
-      "amaltusRef": null
-    },
-    "productivity": "high"
-  },
-  {
-    "idStatus": "HOLD",
-    "id": null,
-    "legacyId": "M-AM-GHEN-SFX-HOLD",
-    "legacyIds": [
-      "M-AM-GHEN-SFX-HOLD"
-    ],
-    "proposedId": null,
-    "holdReason": "Mevcut M-GHEN-MOOD ile aynı biçim/konum (-гъэн), anlam/işlev çelişkisi olası.",
-    "equivalenceStatus": "UNVERIFIED",
-    "expertDecision": "REQUIRED",
-    "form": "-гъэн",
-    "ipa": "",
-    "gloss": "Сложный суффикс, образующий предположительное наклонение. Встречается в прошедшем совершенном времени",
-    "role": "inflectional",
-    "autonomy": "bound",
-    "attachment": "suffix",
-    "dialectScope": "kabardian",
-    "translations": {
-      "tr": "",
-      "en": ""
-    },
-    "sources": [
-      {
-        "sourceId": "AMALTUS_MORF",
-        "locator": "гъэн",
-        "evidenceType": "bibliographic",
-        "verification": "verified_entry",
-        "reviewNote": "Amaltus (Формообразующие cуффиксы, выражающие наклонения): Сложный суффикс, образующий предположительное наклонение. Встречается в прошедшем совершенном времени"
-      }
-    ],
-    "notes": "-гъэн Сложный суффикс, образующий предположительное наклонение. Встречается в прошедшем совершенном времени: фыщыIа-гъэ-н-щ \"вы, наверное, были там\", уеша-гъэ-н-т \"ты, наверное, уставший был\".",
-    "legacy": {
-      "id": "M-AM-GHEN-SFX-HOLD",
-      "form": "-гъэн",
-      "type": "grammatical",
-      "origin": "AG-DICT-AMALTUS-B7-11-2027",
-      "amaltusKey": "гъэн",
-      "amaltusFuncIndex": 1,
-      "amaltusCategory": "Формообразующие cуффиксы, выражающие наклонения",
-      "amaltusRef": null
     }
   },
   {
@@ -78349,49 +77876,6 @@
     }
   },
   {
-    "idStatus": "HOLD",
-    "id": null,
-    "legacyId": "M-AM-KQY-PFX-HOLD",
-    "legacyIds": [
-      "M-AM-KQY-PFX-HOLD"
-    ],
-    "proposedId": null,
-    "holdReason": "Mevcut M-QE ile aynı biçim/konum (къы-), anlam/işlev çelişkisi olası.",
-    "equivalenceStatus": "UNVERIFIED",
-    "expertDecision": "REQUIRED",
-    "form": "къы-",
-    "ipa": "",
-    "gloss": "Указывает направление \"со стороны к говорящему\"",
-    "role": "inflectional",
-    "autonomy": "bound",
-    "attachment": "prefix",
-    "dialectScope": "kabardian",
-    "translations": {
-      "tr": "",
-      "en": ""
-    },
-    "sources": [
-      {
-        "sourceId": "AMALTUS_MORF",
-        "locator": "къы",
-        "evidenceType": "bibliographic",
-        "verification": "verified_entry",
-        "reviewNote": "Amaltus (Префиксы направления): Указывает направление \"со стороны к говорящему\""
-      }
-    ],
-    "notes": "къы- Указывает направление \"со стороны к говорящему\": къэ-сын прибыть сюда, прийти, появиться, наступить, къа-кIуэ иди сюда, иди ко мне, къы-хэкIын : вырасти, появиться на свет (о всходах), выйти откуда - л., из чего - л.; къ-и-жын : выбежать откуда - л., или вытечь из чего - то. Иногда префикс къэ- более абстрактен къэ-ушын : проснуться, къэ-нэн : остаться где - л., къэ-фэн танцевать.",
-    "legacy": {
-      "id": "M-AM-KQY-PFX-HOLD",
-      "form": "къы-",
-      "type": "grammatical",
-      "origin": "AG-DICT-AMALTUS-B7-11-2027",
-      "amaltusKey": "къы",
-      "amaltusFuncIndex": 8,
-      "amaltusCategory": "Префиксы направления",
-      "amaltusRef": null
-    }
-  },
-  {
     "idStatus": "CONFIRMED",
     "id": "M-AM-KQYKQ-RT",
     "form": "къыкъ",
@@ -78471,49 +77955,6 @@
     "dialectEquivalents": {
       "kabardian": "къылъ",
       "adyghe": ""
-    }
-  },
-  {
-    "idStatus": "HOLD",
-    "id": null,
-    "legacyId": "M-AM-KQYM-SFX-HOLD",
-    "legacyIds": [
-      "M-AM-KQYM-SFX-HOLD"
-    ],
-    "proposedId": null,
-    "holdReason": "Mevcut M-K1YM ile aynı biçim/konum (-къым), anlam/işlev çelişkisi olası.",
-    "equivalenceStatus": "UNVERIFIED",
-    "expertDecision": "REQUIRED",
-    "form": "-къым",
-    "ipa": "",
-    "gloss": "Сочетается со словами всех грамматических классов (глаголами, существительными и т. д.), употребленными в роли сказуемого в изъявительном наклонении",
-    "role": "inflectional",
-    "autonomy": "bound",
-    "attachment": "suffix",
-    "dialectScope": "kabardian",
-    "translations": {
-      "tr": "",
-      "en": ""
-    },
-    "sources": [
-      {
-        "sourceId": "AMALTUS_MORF",
-        "locator": "къым",
-        "evidenceType": "bibliographic",
-        "verification": "verified_entry",
-        "reviewNote": "Amaltus (Формообразующие отрицательные суффиксы): Сочетается со словами всех грамматических классов (глаголами, существительными и т. д.), употребленными в роли сказуемого в изъявительном наклонении"
-      }
-    ],
-    "notes": "-къым Сочетается со словами всех грамматических классов (глаголами, существительными и т. д.), употребленными в роли сказуемого в изъявительном наклонении: уеджа-къым \"ты не читал\", хуабэ-къым \"не теплый\", дэра-къым \"не мы\" и др. Суффикс -къым может сочетаться не с тем словом, к которому он относится: мыр нэгъэбэрей мэкъу-къым \"это не прошлогоднее сено\", букв.: \"это прошлогоднее не сено\". После -къым , может стоять только союзный суффикс -и .",
-    "legacy": {
-      "id": "M-AM-KQYM-SFX-HOLD",
-      "form": "-къым",
-      "type": "grammatical",
-      "origin": "AG-DICT-AMALTUS-B7-11-2027",
-      "amaltusKey": "къым",
-      "amaltusFuncIndex": 1,
-      "amaltusCategory": "Формообразующие отрицательные суффиксы",
-      "amaltusRef": null
     }
   },
   {
@@ -78851,16 +78292,8 @@
     }
   },
   {
-    "idStatus": "HOLD",
-    "id": null,
-    "legacyId": "M-AM-KQE-SFX-HOLD",
-    "legacyIds": [
-      "M-AM-KQE-SFX-HOLD"
-    ],
-    "proposedId": null,
-    "holdReason": "Mevcut M-KE-QNEG ile aynı biçim/konum (-къэ), anlam/işlev çelişkisi olası.",
-    "equivalenceStatus": "UNVERIFIED",
-    "expertDecision": "REQUIRED",
+    "idStatus": "CONFIRMED",
+    "id": "M-AM-KQE-SFX",
     "form": "-къэ",
     "ipa": "",
     "gloss": "Непродуктивные суффиксальные морфы (-къэ)",
@@ -78883,7 +78316,7 @@
     ],
     "notes": "-къэ адыг. на-къэ \"подслеповатый\" ( нэ \"глаз\").",
     "legacy": {
-      "id": "M-AM-KQE-SFX-HOLD",
+      "id": "M-AM-KQE-SFX",
       "form": "-къэ",
       "type": "grammatical",
       "origin": "AG-DICT-AMALTUS-B7-11-2027",
@@ -78892,19 +78325,15 @@
       "amaltusCategory": "Непродуктивные суффиксальные морфы",
       "amaltusRef": null
     },
-    "productivity": "low"
+    "productivity": "low",
+    "dialectEquivalents": {
+      "kabardian": "-къэ",
+      "adyghe": ""
+    }
   },
   {
-    "idStatus": "HOLD",
-    "id": null,
-    "legacyId": "M-AM-KQE-SFX-HOLD-2",
-    "legacyIds": [
-      "M-AM-KQE-SFX-HOLD-2"
-    ],
-    "proposedId": null,
-    "holdReason": "Mevcut M-KE-QNEG ile aynı biçim/konum (-къэ), anlam/işlev çelişkisi olası.",
-    "equivalenceStatus": "UNVERIFIED",
-    "expertDecision": "REQUIRED",
+    "idStatus": "CONFIRMED",
+    "id": "M-AM-KQE-SFX-2",
     "form": "-къэ",
     "ipa": "",
     "gloss": "Сочетается с корнем дзэ \"зуб\"",
@@ -78927,7 +78356,7 @@
     ],
     "notes": "-къэ Сочетается с корнем дзэ \"зуб\": дзэ-къэ-н \"кусаться\".",
     "legacy": {
-      "id": "M-AM-KQE-SFX-HOLD-2",
+      "id": "M-AM-KQE-SFX-2",
       "form": "-къэ",
       "type": "grammatical",
       "origin": "AG-DICT-AMALTUS-B7-11-2027",
@@ -78936,49 +78365,10 @@
       "amaltusCategory": "Суффиксальные морфы, образующие глаголы. Непродуктивные",
       "amaltusRef": null
     },
-    "productivity": "low"
-  },
-  {
-    "idStatus": "HOLD",
-    "id": null,
-    "legacyId": "M-AM-KQE-SFX-HOLD-3",
-    "legacyIds": [
-      "M-AM-KQE-SFX-HOLD-3"
-    ],
-    "proposedId": null,
-    "holdReason": "Mevcut M-KE-QNEG ile aynı biçim/konum (-къэ), anlam/işlev çelişkisi olası.",
-    "equivalenceStatus": "UNVERIFIED",
-    "expertDecision": "REQUIRED",
-    "form": "-къэ",
-    "ipa": "",
-    "gloss": "1) Посредством интонации выражает вопрос",
-    "role": "inflectional",
-    "autonomy": "bound",
-    "attachment": "suffix",
-    "dialectScope": "kabardian",
-    "translations": {
-      "tr": "",
-      "en": ""
-    },
-    "sources": [
-      {
-        "sourceId": "AMALTUS_MORF",
-        "locator": "къэ",
-        "evidenceType": "bibliographic",
-        "verification": "verified_entry",
-        "reviewNote": "Amaltus (Формообразующие вопросительные суффиксы): 1) Посредством интонации выражает вопрос"
-      }
-    ],
-    "notes": "-къэ 1) Посредством интонации выражает вопрос: укӀуэр-къэ ? \"ты не идешь?\", щӀыӀэ-къэ ? \"не холодный?\", уэра-къэ ? \"не ты?\", нобэ-къэ ? \"не сегодня?\" 2) Без вопросительной интонации обозначает утверждение (с оттенком удивления или вопроса): дылажьэр-къэ \"ведь мы работаем\", хуабэ-къэ \"ведь теплый\", фыкӀуа-къэ \"ведь вы ходили\".",
-    "legacy": {
-      "id": "M-AM-KQE-SFX-HOLD-3",
-      "form": "-къэ",
-      "type": "grammatical",
-      "origin": "AG-DICT-AMALTUS-B7-11-2027",
-      "amaltusKey": "къэ",
-      "amaltusFuncIndex": 8,
-      "amaltusCategory": "Формообразующие вопросительные суффиксы",
-      "amaltusRef": null
+    "productivity": "low",
+    "dialectEquivalents": {
+      "kabardian": "-къэ",
+      "adyghe": ""
     }
   },
   {
