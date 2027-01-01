@@ -137,7 +137,8 @@ export function resolveDialectVariantDisplay(input: {
 
   for (const eq of crossKbdList) {
     const eqKey = eq.toLocaleLowerCase('ru');
-    if (!kbdSeen.has(eqKey)) {
+    // ADY sütununda zaten gösterilen bir biçim KBD alternatifi olarak tekrarlanmaz.
+    if (!kbdSeen.has(eqKey) && !adySeen.has(eqKey)) {
       kbdSeen.add(eqKey);
       kabardianAlternatives.push({
         form: eq,
@@ -151,7 +152,8 @@ export function resolveDialectVariantDisplay(input: {
     engineKbdDetail &&
     engineKbdDetail.layer !== 'PASSTHROUGH' &&
     kabardianPrimary &&
-    !kbdSeen.has(engineKbd.toLocaleLowerCase('ru'))
+    !kbdSeen.has(engineKbd.toLocaleLowerCase('ru')) &&
+    !adySeen.has(engineKbd.toLocaleLowerCase('ru'))
   ) {
     kbdSeen.add(engineKbd.toLocaleLowerCase('ru'));
     kabardianAlternatives.push({

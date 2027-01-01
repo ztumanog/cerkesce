@@ -221,4 +221,49 @@ describe("TASK-DIALECT-CONVERTER-FIX-001 — ADR-GOV-014 Yetki Sırası ve Kayı
     expect(multi.isSentence).toBe(true);
     expect(multi.detectedHomonyms.map((h) => h.form)).toEqual(["упщӀэ", "шэ", "къо"]);
   });
+
+  it("12) KBD alternatifleri: boş/mükerrer/ana biçimle aynı ve ADY sütunuyla çakışan biçimler filtrelenir; PASSTHROUGH korunur", () => {
+    // Boş, mükerrer ve ana KBD biçimiyle aynı alternatifler elenir
+    const filtered = resolveDialectVariantDisplay({
+      form: "абэ",
+      dialect: "ADY",
+      dialectVariants: { adyghe: "абэ", kabardian: "уабэ" },
+      crossDialectEquivalents: { kabardian: ["уабэ", "уабэ", "", "   "] },
+    });
+    expect(filtered?.kabardianPrimary).toBe("уабэ");
+    expect(filtered?.kabardianAlternatives).toEqual([]);
+
+    // KBD alternatifi ADY sütununda gösterilen biçimle aynıysa KBD satırında tekrarlanmaz (щыун)
+    const shyun = resolveDialectVariantDisplay({
+      form: "щыун",
+      dialect: "COMMON",
+      dialectVariants: { adyghe: "щыун", kabardian: "щыун" },
+    });
+    expect(shyun?.adygheAlternatives.map((a) => a.form)).toEqual(["шыун"]);
+    expect(shyun?.kabardianAlternatives).toEqual([]);
+
+    // KBD alternatifleri ADY listesine karışmaz (пэфыкъ: alternatif yalnızca KBD satırında)
+    const pefyq = resolveDialectVariantDisplay({
+      form: "пэфыкъ",
+      dialect: "COMMON",
+      dialectVariants: { adyghe: "пэфыкъ", kabardian: "пэфыкъ" },
+    });
+    expect(pefyq?.adygheAlternatives).toEqual([]);
+    expect(pefyq?.kabardianAlternatives.map((a) => a.form)).toEqual(["пэхукъ"]);
+
+    // PASSTHROUGH tabanlı hayalet alternatif üretilmez (ефэн)
+    const efen = resolveDialectVariantDisplay({
+      form: "ефэн",
+      dialect: "KBD",
+      dialectVariants: { kabardian: "ефэн" },
+    });
+    expect(efen).toMatchObject({
+      adyghePrimary: "ефэн",
+      kabardianPrimary: "ефэн",
+      adygheSourceLayer: "PASSTHROUGH",
+      hasDifference: false,
+    });
+    expect(efen?.adygheAlternatives).toEqual([]);
+    expect(efen?.kabardianAlternatives).toEqual([]);
+  });
 });
