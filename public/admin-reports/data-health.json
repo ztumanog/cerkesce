@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2027-01-01T18:59:54.084Z",
+  "generatedAt": "2027-01-01T19:40:25.497Z",
   "schemaVersion": "data-health-v2",
-  "gitCommit": "e8047ea9",
+  "gitCommit": "5cfe8144",
   "lexemes": 53252,
   "roots": 4646,
   "wordFamilies": 7979,
@@ -16,8 +16,8 @@
     "duplicateMorphemeIds": 0,
     "invalidDerivationLinks": 0,
     "totalStructuralErrors": 0,
-    "emptyRootLinksNotAnError": 9063,
-    "emptyWordFamilyLinksNotAnError": 7941
+    "emptyRootLinksNotAnError": 9031,
+    "emptyWordFamilyLinksNotAnError": 7913
   },
   "byDialect": {
     "ALL": {
@@ -26,18 +26,18 @@
       "brokenRefs": 0,
       "fill": {
         "root": {
-          "filled": 44189,
-          "absent": 9062,
+          "filled": 44221,
+          "absent": 9030,
           "empty": 1,
-          "totalMissing": 9063,
-          "fillPct": 82.98
+          "totalMissing": 9031,
+          "fillPct": 83.04
         },
         "wordFamily": {
-          "filled": 45311,
-          "absent": 7940,
+          "filled": 45339,
+          "absent": 7912,
           "empty": 1,
-          "totalMissing": 7941,
-          "fillPct": 85.09
+          "totalMissing": 7913,
+          "fillPct": 85.14
         },
         "concept": {
           "filled": 53252,
@@ -96,18 +96,18 @@
       "brokenRefs": 0,
       "fill": {
         "root": {
-          "filled": 4806,
-          "absent": 9020,
+          "filled": 4838,
+          "absent": 8988,
           "empty": 0,
-          "totalMissing": 9020,
-          "fillPct": 34.76
+          "totalMissing": 8988,
+          "fillPct": 34.99
         },
         "wordFamily": {
-          "filled": 5929,
-          "absent": 7897,
+          "filled": 5957,
+          "absent": 7869,
           "empty": 0,
-          "totalMissing": 7897,
-          "fillPct": 42.88
+          "totalMissing": 7869,
+          "fillPct": 43.09
         },
         "concept": {
           "filled": 13826,
@@ -378,8 +378,8 @@
       "m3V2Proposed": 13,
       "m3V2Hold": 0,
       "ady031UniqueOpenKeys": 25,
-      "emptyRootLinks": 9063,
-      "emptyWordFamilyLinks": 7941,
+      "emptyRootLinks": 9031,
+      "emptyWordFamilyLinks": 7913,
       "emptyExamples": 13538,
       "emptyTranslations": {
         "en": 4180,
