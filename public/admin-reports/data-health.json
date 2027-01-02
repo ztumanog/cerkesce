@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2027-01-01T23:49:19.207Z",
+  "generatedAt": "2027-01-02T01:54:09.999Z",
   "schemaVersion": "data-health-v2",
-  "gitCommit": "dcadaac9",
+  "gitCommit": "1a121e35",
   "lexemes": 53252,
-  "roots": 4640,
-  "wordFamilies": 7962,
+  "roots": 4632,
+  "wordFamilies": 7951,
   "activeConcepts": 20667,
   "otherOrInvalidDialectCount": 0,
   "structuralIntegrity": {
@@ -16,8 +16,8 @@
     "duplicateMorphemeIds": 0,
     "invalidDerivationLinks": 0,
     "totalStructuralErrors": 0,
-    "emptyRootLinksNotAnError": 9020,
-    "emptyWordFamilyLinksNotAnError": 7902
+    "emptyRootLinksNotAnError": 9017,
+    "emptyWordFamilyLinksNotAnError": 7900
   },
   "byDialect": {
     "ALL": {
@@ -26,17 +26,17 @@
       "brokenRefs": 0,
       "fill": {
         "root": {
-          "filled": 44232,
-          "absent": 9020,
+          "filled": 44235,
+          "absent": 9017,
           "empty": 0,
-          "totalMissing": 9020,
-          "fillPct": 83.06
+          "totalMissing": 9017,
+          "fillPct": 83.07
         },
         "wordFamily": {
-          "filled": 45350,
-          "absent": 7902,
+          "filled": 45352,
+          "absent": 7900,
           "empty": 0,
-          "totalMissing": 7902,
+          "totalMissing": 7900,
           "fillPct": 85.16
         },
         "concept": {
@@ -166,18 +166,18 @@
       "brokenRefs": 0,
       "fill": {
         "root": {
-          "filled": 33208,
-          "absent": 35,
+          "filled": 33211,
+          "absent": 32,
           "empty": 0,
-          "totalMissing": 35,
-          "fillPct": 99.89
+          "totalMissing": 32,
+          "fillPct": 99.9
         },
         "wordFamily": {
-          "filled": 33208,
-          "absent": 35,
+          "filled": 33210,
+          "absent": 33,
           "empty": 0,
-          "totalMissing": 35,
-          "fillPct": 99.89
+          "totalMissing": 33,
+          "fillPct": 99.9
         },
         "concept": {
           "filled": 33243,
@@ -378,8 +378,8 @@
       "m3V2Proposed": 13,
       "m3V2Hold": 0,
       "ady031UniqueOpenKeys": 25,
-      "emptyRootLinks": 9020,
-      "emptyWordFamilyLinks": 7902,
+      "emptyRootLinks": 9017,
+      "emptyWordFamilyLinks": 7900,
       "emptyExamples": 13538,
       "emptyTranslations": {
         "en": 4180,

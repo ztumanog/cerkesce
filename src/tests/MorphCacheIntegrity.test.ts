@@ -46,9 +46,9 @@ describe('TASK-MORPH-CACHE-INTEGRITY-002 — Morfolojik Önbellek Bütünlüğü
 
   it('1) kanonik kayıt sayıları korunur (42.429 lexeme, 4.674 root, 7.952 family/WF)', () => {
     expect(lexemes).toHaveLength(53252);
-    expect(roots).toHaveLength(4640);
-    expect(families).toHaveLength(7962);
-    expect(wordFamilies).toHaveLength(7962);
+    expect(roots).toHaveLength(4632);
+    expect(families).toHaveLength(7951);
+    expect(wordFamilies).toHaveLength(7951);
   });
 
   it('2) families.json türetilmiş alanları (lexemeCount, dialects, conceptIds, rootIds, rootCount) eksiksiz eşleşir', () => {
@@ -200,10 +200,11 @@ describe('TASK-MORPH-CACHE-INTEGRITY-002 — Morfolojik Önbellek Bütünlüğü
 
     // AG-DICT-132 / 8445f104: R-BZ (26) ve R-BZE (172) -> AG-DICT-149 (+3 ADY): R-BZE (175) -> +1 ADY (ADY-125-0393): R-BZE (176)
     // 367a805e..93527869 Wiktionary kök taşımaları sonrası: R-BZE (166)
+    // 86dcf903: 6 dil-dışı bileşik (L-ADYGESH, L-KBD-00075, L-KBD-00256, L-KBD-00643, L-KBD-04150, L-VERIFIED-00308) ilk köküne taşındı -> R-BZE (160)
     const bzIds = new Set((primaryByRoot.get('R-BZ') ?? []).map((x) => String(x.id)));
     const bzeIds = new Set((primaryByRoot.get('R-BZE') ?? []).map((x) => String(x.id)));
     expect(bzIds.size).toBe(26);
-    expect(bzeIds.size).toBe(166);
+    expect(bzeIds.size).toBe(160);
 
     // Paket B1: R-BZ -> R-BZE dil/konuşma örnekleri ve boş olmayan WF-BZAGUE
     expect(bzeIds.has('L-BZAGUE')).toBe(true);

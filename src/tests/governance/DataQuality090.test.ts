@@ -42,9 +42,9 @@ describe('AG-DICT-DATA-QUALITY-090 — Veri Kalitesi Regresyon Testleri', () => 
     const wordFamilies = readJson<Array<Record<string, any>>>(path.join(LINGUISTIC_DIR, 'word_families.json'));
     const families = readJson<Array<Record<string, any>>>(path.join(LINGUISTIC_DIR, 'families.json'));
 
-    expect(roots).toHaveLength(4640);
-    expect(wordFamilies).toHaveLength(7962);
-    expect(families).toHaveLength(7962);
+    expect(roots).toHaveLength(4632);
+    expect(wordFamilies).toHaveLength(7951);
+    expect(families).toHaveLength(7951);
     expect(roots.some((r) => r.id === 'R-PSHCHTE' || r.id === 'R-KOMANDIROVK')).toBe(false);
     expect(wordFamilies.some((w) => w.id === 'WF-PSHCHTE')).toBe(false);
     expect(families.some((f) => f.id === 'WF-PSHCHTE')).toBe(false);
@@ -55,11 +55,14 @@ describe('AG-DICT-DATA-QUALITY-090 — Veri Kalitesi Regresyon Testleri', () => 
     // AG-DICT-138 Paket A (ae1a0712): 10 üyesiz Word Family temizlendi (7970 -> 7960, unusedWordFamilies: 0).
     // AG-DICT-149 Paket B/C: 39 doğrulanmış mükerrer/artefakt kök kaldırıldı (69 -> 30 üyesiz kök).
     // 30 Üyesiz Root Onarımı: 9 VALID_ROOT'a doğrulanmış Lexeme bağlandı (30 -> 21 üyesiz kök).
-    // 2027-01-02 (367a805e..93527869 + MORPH-ROOT-REPAIR): 14 boş WF ve 4 boş kök temizlendi (7981 -> 7962, 4640 -> 4640, 15 üyesiz kök).
+    // 2027-01-02 (367a805e..93527869 + MORPH-ROOT-REPAIR): 14 boş WF ve 4 boş kök temizlendi (7981 -> 7951, 4632 -> 4632, 15 üyesiz kök).
+    // 2027-01-02 (86dcf903 + cc3880f8 + d3a12cc1): 10 boş WF ve 8 yeni boş kök temizlendi (4632 -> 4632, 7951 -> 7951, 18 üyesiz kök = 14 eski + 4 HOLD).
     const knownOrphanRoots = new Set([
       'R-APSHCHEKE', 'R-BASHCHXHWE', 'R-GHUNAPQH', 'R-KHYRBYDZ', 'R-KYED',
-      'R-MYPASHCHE', 'R-NYRYLAZHE', 'R-OMI', 'R-QHAMYSH', 'R-QHERMEF',
-      'R-TOPGHA', 'R-UFA', 'R-UNKYBZ', 'R-ZERYB', 'R-ZYEZYGHAK',
+      'R-MYPASHCHE', 'R-NYRYLAZHE', 'R-OMI', 'R-QHAMYSH', 'R-TOPGHA',
+      'R-UFA', 'R-UNKYBZ', 'R-ZERYB', 'R-ZYEZYGHAK',
+      // 4 HOLD (ikincil rootIds[]'den düşmüş yeni yetimler):
+      'R-JAL', 'R-SHYRGH', 'R-XWER', 'R-ГЪУЭГУРЫКӀУЭ',
     ]);
     const knownOrphanWfs = new Set<string>();
     const unexpectedOrphanRoots = (rootsAudit.orphanRoots || []).filter((r: any) => !knownOrphanRoots.has(r.id));

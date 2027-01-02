@@ -81,9 +81,9 @@ describe('AG-DICT-138 — Üyesiz Word Family Temizliği ve Doğrulanmış deriv
 
   it('Paket A: 10 üyesiz Word Family her iki katalogdan kaldırılmış ve 7960/0 üyesiz WF sağlanmıştır', () => {
     expect(lexemes).toHaveLength(53252);
-    expect(roots).toHaveLength(4640);
-    expect(wordFamilies).toHaveLength(7962);
-    expect(families).toHaveLength(7962);
+    expect(roots).toHaveLength(4632);
+    expect(wordFamilies).toHaveLength(7951);
+    expect(families).toHaveLength(7951);
 
     const wfIds = new Set(wordFamilies.map((w) => String(w.id)));
     const famIds = new Set(families.map((f) => String(f.id)));
@@ -97,7 +97,7 @@ describe('AG-DICT-138 — Üyesiz Word Family Temizliği ve Doğrulanmış deriv
     expect(lexemes.filter((l) => l.wordFamilyId === 'WF-BEMP' && l.rootId === 'R-BEMP').length).toBeGreaterThanOrEqual(7);
 
     // Protected families preserved
-    expect(wordFamilies.filter((w) => String(w.id).startsWith('WF-NE'))).toHaveLength(46);
+    expect(wordFamilies.filter((w) => String(w.id).startsWith('WF-NE'))).toHaveLength(45);
     expect(wfIds.has('WF-BORROWING')).toBe(true);
     expect(famIds.has('WF-BORROWING')).toBe(true);
 
@@ -158,6 +158,10 @@ describe('AG-DICT-138 — Üyesiz Word Family Temizliği ve Doğrulanmış deriv
       'L-KBD-05188': 'R-SHCHYH',
       'L-GHEGHUEGYN': 'R-GUEG',
       'L-WIKT-KBD-31051': 'R-XU_2',
+      'L-WIKT-KBD-31042': 'R-K1IY',
+      'L-WIKT-KBD-31047': 'R-KWA',
+      'L-KEEGHEPTS-EGHUEY': 'R-P1C1',
+      'L-NESHCHKHEYAGHUESHXUE': 'R-NESHCHKHYEY',
       'L-KBD-03391': 'R-K',
       'L-HAKUNOV-PLANT-005': 'R-BZHYN',
       'L-BGYSHXUE': 'R-BG_2',

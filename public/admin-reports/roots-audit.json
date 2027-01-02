@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2027-01-01T23:49:19.207Z",
-  "rootIdMissing": 9020,
-  "rootIdsMissing": 9020,
+  "generatedAt": "2027-01-02T01:54:10.000Z",
+  "rootIdMissing": 9017,
+  "rootIdsMissing": 9017,
   "rootIdMissingWhenRootIdsPresent": 0,
   "rootIdMismatch": 0,
   "brokenRootRefs": 0,
-  "unusedRoots": 15,
+  "unusedRoots": 18,
   "orphanRoots": [
     {
       "id": "R-UFA",
@@ -21,6 +21,11 @@
       "id": "R-OMI",
       "form": "оми",
       "primaryMeaning": "üç ruble"
+    },
+    {
+      "id": "R-JAL",
+      "form": "джал",
+      "primaryMeaning": "смерть, смертный час Хьадэгъу Аджалым рифыжьагъ"
     },
     {
       "id": "R-TOPGHA",
@@ -53,11 +58,6 @@
       "primaryMeaning": "YAVAŞ-CA"
     },
     {
-      "id": "R-QHERMEF",
-      "form": "къэрмэф",
-      "primaryMeaning": "karanfil"
-    },
-    {
       "id": "R-ZYEZYGHAK",
       "form": "зезыгъакӀ",
       "primaryMeaning": "itici"
@@ -78,9 +78,24 @@
       "primaryMeaning": "güvey feneri"
     },
     {
+      "id": "R-XWER",
+      "form": "хуэр",
+      "primaryMeaning": "IDDIACI"
+    },
+    {
+      "id": "R-SHYRGH",
+      "form": "шыргъ",
+      "primaryMeaning": "büyük; buyuk"
+    },
+    {
       "id": "R-BASHCHXHWE",
       "form": "бащхъу",
       "primaryMeaning": "uykulu uykulu, mahmurlukla"
+    },
+    {
+      "id": "R-ГЪУЭГУРЫКӀУЭ",
+      "form": "гъуэгурыкӀуэ",
+      "primaryMeaning": "yolcu"
     }
   ],
   "unusedWordFamilies": 0,
@@ -100,9 +115,7 @@
     "L-VERIFIED-00350",
     "L-VERIFIED-01340",
     "L-KBD-00071",
-    "L-KBD-03542",
     "L-KBD-04019",
-    "L-KBD-04148",
     "L-KBD-04249",
     "L-KBD-05010",
     "L-UHEUT",
@@ -135,6 +148,8 @@
     "L-ADY-COV-107",
     "L-ADY-COV-109",
     "L-ADY-COV-110",
-    "L-ADY-COV-111"
+    "L-ADY-COV-111",
+    "L-KBD-COV-025",
+    "L-KBD-COV-032"
   ]
 }
